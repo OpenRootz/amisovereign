@@ -1,0 +1,114 @@
+# Sanctions regimes that orgs can be listed under (see `sanctions:` in data/orgs).
+# `short`: label for compact displays. `jurisdiction`: whose law makes the listing binding. `global: true` = binding on every UN member state.
+# `screening`: the machine-readable list used by `pnpm screen-sanctions`, if any. `opensanctions` + `dataset`: the
+#   OpenSanctions copy of the official list (screening input only; recorded listings cite the official source in `url`).
+# `kind: restriction`: export-control, procurement or investment lists. Recorded under `restrictions:` on orgs and
+#   counted as at most partial, since they do not make using a service unlawful.
+regimes:
+  - id: un
+    name: UN Security Council Consolidated List
+    short: UN
+    global: true
+    url: https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list
+    screening: un-xml
+  - id: us-ofac
+    name: US OFAC Specially Designated Nationals (SDN) List
+    short: US OFAC SDN
+    jurisdiction: US
+    url: https://sanctionssearch.ofac.treas.gov/
+    screening: ofac-sdn
+  - id: eu
+    name: EU Consolidated Financial Sanctions List
+    short: EU
+    jurisdiction: EU
+    url: https://data.europa.eu/data/datasets/consolidated-list-of-persons-groups-and-entities-subject-to-eu-financial-sanctions
+    screening: eu-fsf
+  - id: gb
+    name: UK Sanctions List
+    short: UK
+    jurisdiction: GB
+    url: https://www.gov.uk/government/publications/the-uk-sanctions-list
+    screening: uk
+  - id: ch
+    name: Swiss SECO sanctions list
+    short: Switzerland
+    jurisdiction: CH
+    url: https://www.sesam.search.admin.ch/sesam-search-web/pages/search.xhtml
+    screening: ch-seco
+  - id: ua
+    name: Ukraine NSDC sanctions (State Register of Sanctions)
+    short: Ukraine
+    jurisdiction: UA
+    url: https://drs.nsdc.gov.ua/
+    screening: opensanctions
+    dataset: ua_nsdc_sanctions
+  - id: ca
+    name: Canada Consolidated Autonomous Sanctions List (SEMA)
+    short: Canada
+    jurisdiction: CA
+    url: https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng
+    screening: opensanctions
+    dataset: ca_dfatd_sema_sanctions
+  - id: au
+    name: Australian Sanctions Consolidated List (DFAT)
+    short: Australia
+    jurisdiction: AU
+    url: https://www.dfat.gov.au/international-relations/security/sanctions/Pages/sanctions
+    screening: opensanctions
+    dataset: au_dfat_sanctions
+  - id: jp
+    name: Japan economic sanctions list (Ministry of Finance)
+    short: Japan
+    jurisdiction: JP
+    url: https://www.mof.go.jp/policy/international_policy/gaitame_kawase/gaitame/economic_sanctions/list.html
+    screening: opensanctions
+    dataset: jp_mof_sanctions
+  - id: nz
+    name: New Zealand Russia Sanctions Register (MFAT)
+    short: New Zealand
+    jurisdiction: NZ
+    url: https://www.mfat.govt.nz/en/countries-and-regions/europe/ukraine/russian-invasion-of-ukraine/sanctions/
+    screening: opensanctions
+    dataset: nz_russia_sanctions
+  # Restriction lists
+  - id: us-bis-entity
+    name: US Entity List (Commerce, BIS export controls)
+    short: US Entity List
+    kind: restriction
+    jurisdiction: US
+    url: https://www.bis.gov/entity-list
+    screening: opensanctions
+    dataset: us_trade_csl
+    filter: Entity List
+  - id: us-ofac-cons
+    name: US OFAC Consolidated non-SDN lists (incl. Chinese Military-Industrial Complex investment ban)
+    short: US OFAC non-SDN
+    kind: restriction
+    jurisdiction: US
+    url: https://ofac.treasury.gov/consolidated-sanctions-list-non-sdn-lists
+    screening: opensanctions
+    dataset: us_ofac_cons
+  - id: us-fcc-covered
+    name: US FCC Covered List (equipment and services deemed a national security risk)
+    short: US FCC Covered List
+    kind: restriction
+    jurisdiction: US
+    url: https://www.fcc.gov/supplychain/coveredlist
+    screening: opensanctions
+    dataset: us_fcc_covered_list
+  - id: us-dod-1260h
+    name: US Department of Defense list of Chinese military companies (section 1260H)
+    short: US DoD 1260H
+    kind: restriction
+    jurisdiction: US
+    url: https://www.war.gov/News/Releases/Release/Article/4511232/dow-releases-list-of-chinese-military-companies-in-accordance-with-section-1260/
+    screening: opensanctions
+    dataset: us_dod_chinese_milcorps
+  - id: jp-meti-eul
+    name: Japan End User List (METI export controls)
+    short: Japan End User List
+    kind: restriction
+    jurisdiction: JP
+    url: https://www.meti.go.jp/english/policy/external_economy/trade_control/index.html#Endu
+    screening: opensanctions
+    dataset: jp_meti_eul
