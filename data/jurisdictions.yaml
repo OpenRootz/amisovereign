@@ -1,0 +1,11 @@
+# Groups of countries. Countries themselves are ISO 3166-1 alpha-2 codes and need no entry.
+blocs:
+  - id: EU
+    name: European Union
+    members: [AT, BE, BG, HR, CY, CZ, DK, EE, FI, FR, DE, GR, HU, IE, IT, LV, LT, LU, MT, NL, PL, PT, RO, SK, SI, ES, SE]
+  - id: EEA
+    name: European Economic Area
+    members: [AT, BE, BG, HR, CY, CZ, DK, EE, FI, FR, DE, GR, HU, IE, IT, LV, LT, LU, MT, NL, PL, PT, RO, SK, SI, ES, SE, IS, LI, "NO"]
+  - id: FIVE_EYES
+    name: Five Eyes
+    members: [US, GB, CA, AU, NZ]

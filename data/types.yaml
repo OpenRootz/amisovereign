@@ -1,0 +1,317 @@
+# What a tool is for, narrower than its category: only tools that share a type are shown as alternatives to each other.
+# Two tools share a type if one can replace the other. A tool with no such counterpart has no type.
+types:
+  # cms
+  - { id: cms, category: cms, name: "Content management systems" }
+  - { id: enterprise-cms, category: cms, name: "Enterprise content & experience platforms" }
+  - { id: headless-cms, category: cms, name: "Headless CMS" }
+  - { id: site-builder, category: cms, name: "Website builders" }
+  - { id: forum, category: cms, name: "Forum software" }
+  - { id: publishing, category: cms, name: "Blog & newsletter publishing" }
+  - { id: wp-performance, category: cms, name: "WordPress caching & performance" }
+  - { id: wp-page-builder, category: cms, name: "WordPress page builders" }
+  - { id: wp-slider, category: cms, name: "WordPress sliders" }
+  - { id: site-translation, category: cms, name: "Website translation" }
+  # ecommerce
+  - { id: online-shop, category: ecommerce, name: "Online shop platforms" }
+  - { id: enterprise-shop, category: ecommerce, name: "Enterprise commerce platforms" }
+  - { id: shop-cart, category: ecommerce, name: "Cart & checkout for existing websites" }
+  - { id: marketplace, category: ecommerce, name: "Online marketplaces" }
+  - { id: merch, category: ecommerce, name: "Merchandise & print on demand" }
+  - { id: digital-products, category: ecommerce, name: "Selling digital products" }
+  - { id: site-search, category: ecommerce, name: "Site search & product discovery" }
+  - { id: shop-page-builder, category: ecommerce, name: "Shopify page builders" }
+  - { id: shop-upsell, category: ecommerce, name: "Upsell & recommendation apps" }
+  - { id: dropshipping, category: ecommerce, name: "Dropshipping suppliers" }
+  - { id: product-information, category: ecommerce, name: "Product information management" }
+  - { id: shop-subscriptions, category: ecommerce, name: "Subscriptions for online shops" }
+  - { id: marketplace-software, category: ecommerce, name: "Marketplace software" }
+  - { id: shop-checkout, category: ecommerce, name: "Checkout for online shops" }
+  - { id: order-management, category: ecommerce, name: "Order & inventory management" }
+  # hosting
+  - { id: web-hosting, category: hosting, name: "Web hosting" }
+  - { id: cloud-platform, category: hosting, name: "Cloud platforms" }
+  - { id: servers, category: hosting, name: "Virtual & dedicated servers" }
+  - { id: colocation, category: hosting, name: "Data centres & colocation" }
+  - { id: managed-cloud, category: hosting, name: "Managed & private cloud" }
+  - { id: cdn, category: hosting, name: "Content delivery networks" }
+  - { id: managed-wordpress, category: hosting, name: "Managed WordPress hosting" }
+  - { id: app-platform, category: hosting, name: "App hosting platforms" }
+  - { id: app-database, category: hosting, name: "Managed databases & app backends" }
+  - { id: hosting-panel, category: hosting, name: "Hosting control panels" }
+  # dns
+  - { id: domain-registrar, category: dns, name: "Domain registrars" }
+  - { id: dns-hosting, category: dns, name: "DNS hosting" }
+  - { id: corporate-domains, category: dns, name: "Corporate domain management" }
+  - { id: domain-reseller, category: dns, name: "Domain reseller platforms" }
+  - { id: domain-market, category: dns, name: "Domain marketplaces & parking" }
+  # consent
+  - { id: consent-management, category: consent, name: "Cookie consent" }
+  # shipping
+  - { id: parcel-carrier, category: shipping, name: "Parcel carriers" }
+  - { id: freight-software, category: shipping, name: "Freight & transport management software" }
+  - { id: freight-forwarding, category: shipping, name: "Freight forwarding & logistics" }
+  - { id: shipping-platform, category: shipping, name: "Multi-carrier shipping" }
+  - { id: delivery-checkout, category: shipping, name: "Delivery options at checkout" }
+  - { id: parcel-tracking, category: shipping, name: "Parcel tracking & post-purchase" }
+  - { id: returns, category: shipping, name: "Returns management" }
+  - { id: shipping-protection, category: shipping, name: "Shipping protection" }
+  - { id: last-mile, category: shipping, name: "Last-mile delivery software" }
+  - { id: warehouse, category: shipping, name: "Warehouse management" }
+  - { id: fulfilment, category: shipping, name: "Fulfilment services" }
+  - { id: proxy-shopping, category: shipping, name: "Forwarding from Japan" }
+  # maps
+  - { id: maps-api, category: maps, name: "Maps & geocoding" }
+  - { id: gis, category: maps, name: "Location analytics & GIS" }
+  # certificates
+  - { id: tls-certificates, category: certificates, name: "TLS certificates" }
+  # accessibility
+  - { id: accessibility-tools, category: accessibility, name: "Accessibility tools" }
+  # fonts-media
+  - { id: web-fonts, category: fonts-media, name: "Web fonts" }
+  - { id: stock-media, category: fonts-media, name: "Stock photos & media" }
+  - { id: image-cdn, category: fonts-media, name: "Image delivery" }
+  - { id: wp-images, category: fonts-media, name: "WordPress image compression" }
+  # erp
+  - { id: erp, category: erp, name: "ERP" }
+  # mailbox
+  - { id: email-provider, category: mailbox, name: "Email providers" }
+  - { id: mail-server, category: mailbox, name: "Mail server software" }
+  - { id: email-forwarding, category: mailbox, name: "Email forwarding" }
+  - { id: email-signature, category: mailbox, name: "Email signature management" }
+  # email-client
+  - { id: email-client, category: email-client, name: "Email clients" }
+  # email-sending
+  - { id: newsletter, category: email-sending, name: "Newsletters & email marketing" }
+  - { id: transactional-email, category: email-sending, name: "Transactional email & SMTP" }
+  # messaging
+  - { id: team-chat, category: messaging, name: "Team messaging" }
+  - { id: messenger, category: messaging, name: "Private messengers" }
+  - { id: chat-server, category: messaging, name: "Chat servers" }
+  # cloud-storage
+  - { id: cloud-storage, category: cloud-storage, name: "Cloud storage" }
+  - { id: file-transfer, category: cloud-storage, name: "File transfer" }
+  - { id: document-management, category: cloud-storage, name: "Document management" }
+  # video
+  - { id: video-meetings, category: video, name: "Video meetings" }
+  - { id: webinars, category: video, name: "Webinars" }
+  - { id: video-hosting, category: video, name: "Business video hosting" }
+  - { id: video-platform, category: video, name: "Video platforms" }
+  - { id: async-video, category: video, name: "Video messages" }
+  # office
+  - { id: office-suite, category: office, name: "Office suites" }
+  - { id: pdf-tools, category: office, name: "PDF tools" }
+  # project-management
+  - { id: project-management, category: project-management, name: "Project & work management" }
+  - { id: issue-tracking, category: project-management, name: "Issue tracking" }
+  - { id: agency-management, category: project-management, name: "Agency & services management" }
+  - { id: nocode-database, category: project-management, name: "No-code databases" }
+  # knowledge
+  - { id: wiki, category: knowledge, name: "Wikis & team knowledge bases" }
+  - { id: docs-publishing, category: knowledge, name: "Documentation publishing" }
+  - { id: notes, category: knowledge, name: "Notes" }
+  - { id: employee-app, category: knowledge, name: "Intranet & employee apps" }
+  # design
+  - { id: ui-design, category: design, name: "Interface design" }
+  - { id: graphic-design, category: design, name: "Graphic design" }
+  - { id: whiteboard, category: design, name: "Online whiteboards & diagrams" }
+  - { id: presentations, category: design, name: "Presentations" }
+  # e-signature
+  - { id: e-signature, category: e-signature, name: "Electronic signatures" }
+  - { id: contract-management, category: e-signature, name: "Contract lifecycle management" }
+  # crm
+  - { id: crm, category: crm, name: "CRM" }
+  - { id: sales-intelligence, category: crm, name: "Sales intelligence & contact data" }
+  # marketing
+  - { id: marketing-automation, category: marketing, name: "Marketing automation" }
+  - { id: customer-engagement, category: marketing, name: "Cross-channel customer messaging" }
+  - { id: shop-marketing, category: marketing, name: "Email & SMS for online shops" }
+  - { id: ad-platform, category: marketing, name: "Advertising platforms" }
+  - { id: ad-tech, category: marketing, name: "Programmatic advertising" }
+  - { id: account-based-marketing, category: marketing, name: "Account-based marketing" }
+  - { id: digital-assets, category: marketing, name: "Digital asset management" }
+  - { id: seo-tools, category: marketing, name: "SEO tools" }
+  - { id: wp-seo, category: marketing, name: "WordPress SEO" }
+  - { id: affiliate, category: marketing, name: "Affiliate networks" }
+  - { id: customer-reviews, category: marketing, name: "Customer reviews for shops" }
+  - { id: local-reputation, category: marketing, name: "Local listings & reputation" }
+  - { id: social-media-management, category: marketing, name: "Social media management" }
+  - { id: public-relations, category: marketing, name: "PR & media monitoring" }
+  - { id: popups, category: marketing, name: "Popups & lead capture" }
+  - { id: landing-pages, category: marketing, name: "Landing pages" }
+  - { id: audience-data, category: marketing, name: "Audience data" }
+  - { id: sales-enablement, category: marketing, name: "Sales enablement" }
+  - { id: link-shortener, category: marketing, name: "Short links" }
+  - { id: loyalty, category: marketing, name: "Loyalty programmes" }
+  # developer
+  - { id: code-hosting, category: developer, name: "Code hosting" }
+  - { id: ci-cd, category: developer, name: "Build & deployment" }
+  - { id: rich-text-editor, category: developer, name: "Rich-text editors" }
+  - { id: feature-flags, category: developer, name: "Feature flags" }
+  - { id: low-code, category: developer, name: "Low-code app builders" }
+  # monitoring
+  - { id: observability, category: monitoring, name: "Observability" }
+  - { id: error-tracking, category: monitoring, name: "Error tracking" }
+  # payments
+  - { id: payment-gateway, category: payments, name: "Payment gateways" }
+  - { id: buy-now-pay-later, category: payments, name: "Buy now, pay later" }
+  - { id: payment-method, category: payments, name: "Wallets & payment methods" }
+  - { id: card-network, category: payments, name: "Card networks" }
+  - { id: merchant-of-record, category: payments, name: "Merchants of record" }
+  - { id: subscription-billing, category: payments, name: "Subscription billing" }
+  - { id: crypto-payments, category: payments, name: "Crypto payments" }
+  - { id: creator-support, category: payments, name: "Tips & creator memberships" }
+  - { id: fraud-prevention, category: payments, name: "Fraud prevention" }
+  - { id: business-fx, category: payments, name: "International business payments" }
+  - { id: direct-debit, category: payments, name: "Direct debit" }
+  - { id: point-of-sale, category: payments, name: "Point of sale" }
+  - { id: bill-presentment, category: payments, name: "Bill payment for billers" }
+  # accounting
+  - { id: bookkeeping, category: accounting, name: "Bookkeeping & invoicing" }
+  - { id: tax-preparation, category: accounting, name: "Tax preparation" }
+  - { id: accounting-practice, category: accounting, name: "Accounting practice management" }
+  - { id: audit, category: accounting, name: "Audit software" }
+  - { id: expense-management, category: accounting, name: "Expenses & company cards" }
+  - { id: procurement, category: accounting, name: "Procurement" }
+  - { id: financial-close, category: accounting, name: "Financial close" }
+  - { id: accounts-payable, category: accounting, name: "Accounts payable" }
+  # banking
+  - { id: financial-planning, category: banking, name: "Financial planning for advisers" }
+  - { id: business-banking, category: banking, name: "Business banking" }
+  - { id: consumer-banking, category: banking, name: "Consumer banking & investing" }
+  - { id: core-banking, category: banking, name: "Core banking" }
+  - { id: market-data, category: banking, name: "Financial market data" }
+  - { id: business-funding, category: banking, name: "Business funding" }
+  # hr
+  - { id: hr-suite, category: hr, name: "HR & payroll" }
+  - { id: performance-management, category: hr, name: "Performance & engagement" }
+  - { id: shift-planning, category: hr, name: "Shift planning" }
+  - { id: employer-of-record, category: hr, name: "Employer of record" }
+  # recruiting
+  - { id: applicant-tracking, category: recruiting, name: "Applicant tracking" }
+  - { id: staffing-software, category: recruiting, name: "Staffing agency software" }
+  - { id: background-checks, category: recruiting, name: "Background checks" }
+  # support
+  - { id: help-desk, category: support, name: "Help desks" }
+  - { id: live-chat, category: support, name: "Live chat" }
+  # telephony
+  - { id: business-phone, category: telephony, name: "Business phone systems" }
+  - { id: contact-centre, category: telephony, name: "Contact centres" }
+  - { id: communication-api, category: telephony, name: "Voice & SMS APIs" }
+  # identity
+  - { id: password-manager, category: identity, name: "Password managers" }
+  - { id: login-sso, category: identity, name: "Login & single sign-on" }
+  - { id: identity-verification, category: identity, name: "Identity verification" }
+  # security
+  - { id: email-security, category: security, name: "Email security" }
+  - { id: dmarc, category: security, name: "DMARC monitoring" }
+  - { id: email-encryption, category: security, name: "Secure email exchange" }
+  - { id: captcha, category: security, name: "CAPTCHA & bot protection" }
+  - { id: endpoint-security, category: security, name: "Endpoint protection" }
+  - { id: vulnerability-management, category: security, name: "Vulnerability management" }
+  - { id: ddos-protection, category: security, name: "DDoS protection & web firewall" }
+  - { id: compliance-automation, category: security, name: "Compliance automation" }
+  - { id: governance-risk, category: security, name: "Governance, risk & compliance" }
+  - { id: ad-security, category: security, name: "Ad fraud protection" }
+  - { id: backup, category: security, name: "Backup" }
+  # it-management
+  - { id: it-service-management, category: it-management, name: "IT service management" }
+  - { id: remote-monitoring, category: it-management, name: "Remote monitoring for IT providers" }
+  - { id: device-management, category: it-management, name: "Device management" }
+  - { id: saas-management, category: it-management, name: "SaaS spend management" }
+  # analytics
+  - { id: web-analytics, category: analytics, name: "Web analytics" }
+  - { id: product-analytics, category: analytics, name: "Product analytics" }
+  - { id: behaviour-analytics, category: analytics, name: "Heatmaps & session recording" }
+  - { id: ab-testing, category: analytics, name: "A/B testing" }
+  - { id: mobile-attribution, category: analytics, name: "Mobile attribution" }
+  - { id: tag-management, category: analytics, name: "Tag management" }
+  - { id: audience-measurement, category: analytics, name: "Audience measurement" }
+  - { id: publisher-analytics, category: analytics, name: "Analytics for publishers" }
+  - { id: customer-data, category: analytics, name: "Customer data platforms" }
+  - { id: shop-tracking, category: analytics, name: "Ad tracking for shops" }
+  - { id: wp-analytics, category: analytics, name: "WordPress analytics plugins" }
+  # data
+  - { id: data-integration, category: data, name: "Data pipelines" }
+  - { id: business-intelligence, category: data, name: "Business intelligence" }
+  # automation
+  - { id: workflow-automation, category: automation, name: "Workflow automation" }
+  - { id: integration-platform, category: automation, name: "Integration platforms" }
+  # ai
+  - { id: ai-assistant, category: ai, name: "AI assistants" }
+  - { id: ai-models, category: ai, name: "AI model APIs" }
+  - { id: translation, category: ai, name: "Translation" }
+  - { id: ai-notetaker, category: ai, name: "AI meeting notes" }
+  - { id: ai-writing, category: ai, name: "AI writing" }
+  - { id: ai-media, category: ai, name: "AI image & video generation" }
+  # forms
+  - { id: form-builder, category: forms, name: "Form builders" }
+  - { id: survey, category: forms, name: "Surveys" }
+  - { id: wp-forms, category: forms, name: "WordPress forms" }
+  # scheduling
+  - { id: time-tracking, category: scheduling, name: "Time tracking" }
+  - { id: appointment-booking, category: scheduling, name: "Appointment booking" }
+  # healthcare
+  - { id: medical-records, category: healthcare, name: "Medical records & practice software" }
+  - { id: therapy-practice, category: healthcare, name: "Therapy & allied health practice software" }
+  - { id: hospital-records, category: healthcare, name: "Hospital information systems" }
+  - { id: telehealth, category: healthcare, name: "Virtual care" }
+  - { id: medical-scribe, category: healthcare, name: "AI medical scribes" }
+  - { id: care-homes, category: healthcare, name: "Home & long-term care" }
+  - { id: patient-booking, category: healthcare, name: "Patient booking & intake" }
+  # legal
+  - { id: law-practice, category: legal, name: "Law practice management" }
+  - { id: board-portal, category: legal, name: "Board portals" }
+  - { id: contract-review, category: legal, name: "Contract review" }
+  - { id: legal-ai, category: legal, name: "Legal AI assistants" }
+  - { id: legal-research, category: legal, name: "Legal research" }
+  - { id: e-discovery, category: legal, name: "E-discovery" }
+  - { id: legal-documents, category: legal, name: "Legal document management" }
+  # education
+  - { id: learning-management, category: education, name: "Learning platforms" }
+  - { id: corporate-training, category: education, name: "Corporate training" }
+  - { id: student-information, category: education, name: "Student information systems" }
+  - { id: university-administration, category: education, name: "University administration" }
+  - { id: library-systems, category: education, name: "Library systems" }
+  - { id: school-communication, category: education, name: "School communication" }
+  - { id: online-courses, category: education, name: "Selling online courses" }
+  - { id: exam-proctoring, category: education, name: "Exam supervision" }
+  - { id: classroom-tools, category: education, name: "Interactive classroom tools" }
+  # real-estate
+  - { id: real-estate-crm, category: real-estate, name: "Real-estate CRM" }
+  - { id: property-management, category: real-estate, name: "Property management" }
+  - { id: landlord-software, category: real-estate, name: "Software for small landlords" }
+  - { id: showing-scheduling, category: real-estate, name: "Property showings" }
+  - { id: real-estate-transactions, category: real-estate, name: "Real-estate transactions" }
+  # construction
+  - { id: construction-management, category: construction, name: "Construction management" }
+  - { id: cad, category: construction, name: "CAD & 3D modelling" }
+  - { id: fleet-telematics, category: construction, name: "Fleet telematics" }
+  # mining
+  - { id: mine-planning, category: mining, name: "Mine planning" }
+  - { id: geological-modelling, category: mining, name: "Geological modelling" }
+  - { id: mine-operations, category: mining, name: "Mine fleet & operations" }
+  # hospitality
+  - { id: restaurant-pos, category: hospitality, name: "Restaurant point of sale" }
+  - { id: ticketing, category: hospitality, name: "Event ticketing" }
+  - { id: hotel-management, category: hospitality, name: "Hotel management" }
+  - { id: vacation-rental, category: hospitality, name: "Vacation rental management" }
+  - { id: restaurant-reservations, category: hospitality, name: "Restaurant reservations" }
+  - { id: food-delivery, category: hospitality, name: "Food delivery" }
+  - { id: studio-management, category: hospitality, name: "Gym & studio management" }
+  # government
+  - { id: permitting, category: government, name: "Permits & licensing" }
+  - { id: civic-communication, category: government, name: "Citizen communication" }
+  - { id: public-budgeting, category: government, name: "Public budgeting" }
+  - { id: public-assets, category: government, name: "Public asset management" }
+  # nonprofit
+  - { id: donations, category: nonprofit, name: "Donations & fundraising" }
+  - { id: donor-management, category: nonprofit, name: "Donor management" }
+  - { id: checkout-giving, category: nonprofit, name: "Giving at checkout" }
+  - { id: workplace-giving, category: nonprofit, name: "Workplace giving" }
+  - { id: membership-management, category: nonprofit, name: "Membership management" }
+  # insurance
+  - { id: insurance-broker, category: insurance, name: "Insurance broker management" }
+  # social
+  - { id: share-buttons, category: social, name: "Share buttons" }
+  - { id: social-network, category: social, name: "Social networks" }

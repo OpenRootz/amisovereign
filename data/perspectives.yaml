@@ -1,0 +1,17 @@
+# Presets offered in the perspective picker. Visitors can also set any custom trust list (?trust=DE,CH).
+# default_for: visitors whose guessed country is listed (directly or via a bloc) get this preset by default.
+perspectives:
+  - { id: eu, label: European Union, trust: [EU], default_for: [EU] }
+  - { id: eea, label: European Economic Area, trust: [EEA], default_for: [IS, LI, "NO"] }
+  - { id: us, label: United States, trust: [US], default_for: [US] }
+  - { id: gb, label: United Kingdom, trust: [GB], default_for: [GB] }
+  - { id: ch, label: Switzerland, trust: [CH], default_for: [CH] }
+  - { id: ca, label: Canada, trust: [CA], default_for: [CA] }
+  - { id: au, label: Australia, trust: [AU], default_for: [AU] }
+  - { id: nz, label: New Zealand, trust: [NZ], default_for: [NZ] }
+  - { id: jp, label: Japan, trust: [JP], default_for: [JP] }
+  - { id: kr, label: South Korea, trust: [KR], default_for: [KR] }
+  - { id: in, label: India, trust: [IN], default_for: [IN] }
+  - { id: br, label: Brazil, trust: [BR], default_for: [BR] }
+  - { id: ua, label: Ukraine, trust: [UA], default_for: [UA] }
+  - { id: cn, label: China, trust: [CN], default_for: [CN] }
