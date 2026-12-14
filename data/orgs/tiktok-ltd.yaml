@@ -1,0 +1,18 @@
+id: tiktok-ltd
+name: TikTok Ltd
+country: KY
+kind: company
+owners:
+  - org: bytedance
+    share: "presumed majority (parent company of TikTok Ltd; no primary source linking the Cayman entity to ByteDance is documented)"
+    certainty: presumed
+    sources:
+      - url: https://en.wikipedia.org/wiki/TikTok
+        updated_at: 2026-12-01
+website: https://www.tiktok.com
+notes: "Incorporated in the Cayman Islands and based in Singapore and Los Angeles (per Wikipedia). EEA and UK users are handled by TikTok Technology Limited (Ireland) and TikTok Information Technologies UK Limited as joint controllers (privacy policy)."
+sources:
+  - url: https://en.wikipedia.org/wiki/TikTok
+    updated_at: 2026-12-01
+  - url: https://www.tiktok.com/legal/page/global/privacy-policy/en
+    updated_at: 2026-12-01

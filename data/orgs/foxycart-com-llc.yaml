@@ -1,0 +1,13 @@
+id: foxycart-com-llc
+name: "FoxyCart.com, LLC"
+country: US
+kind: company
+website: https://foxy.io
+notes: "Named as the service provider in the Foxy terms of service and privacy policy. Terms give an Austin, TX address and Texas governing law. The about page calls the business a bootstrapped Canadian-run small business; the contracting entity is a US LLC, so country is US. No owner stated."
+sources:
+  - url: https://foxy.io/terms-of-service
+    updated_at: 2026-12-02
+  - url: https://foxy.io/privacy-policy
+    updated_at: 2026-12-02
+  - url: https://foxy.io/about
+    updated_at: 2026-12-02

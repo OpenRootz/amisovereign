@@ -1,0 +1,26 @@
+id: genesys
+name: Genesys
+country: US
+kind: company
+owners:
+  - org: permira
+    share: "majority (jointly with Hellman & Friedman)"
+    sources:
+      - url: https://en.wikipedia.org/wiki/Genesys_(company)
+        updated_at: 2026-11-26
+  - org: hellman-and-friedman
+    share: "majority (jointly with Permira)"
+    sources:
+      - url: https://en.wikipedia.org/wiki/Genesys_(company)
+        updated_at: 2026-11-26
+  - org: tcv
+    share: "minority (listed as an owner on Wikipedia; stake not stated)"
+    control: false
+    sources:
+      - url: https://en.wikipedia.org/wiki/Genesys_(company)
+        updated_at: 2026-11-26
+website: https://www.genesys.com
+notes: "Headquartered in Menlo Park, California. Owned by private equity firms Permira and Hellman & Friedman with Technology Crossover Ventures (TCV) as a minority owner (per Wikipedia). Contracting entity name Genesys Cloud Services, Inc. Not confirmed from the cited sources."
+sources:
+  - url: https://en.wikipedia.org/wiki/Genesys_(company)
+    updated_at: 2026-11-25

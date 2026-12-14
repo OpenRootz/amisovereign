@@ -1,0 +1,15 @@
+id: general-logistics-systems
+name: General Logistics Systems B.V.
+country: NL
+kind: company
+website: https://www.gls-group.eu
+owners:
+  - org: international-distribution-services
+    share: "majority (described as a subsidiary of IDS; percentage not stated)"
+    sources:
+      - url: https://gls-group.eu/EU/en/about-us/
+        updated_at: 2026-12-05
+notes: "Headquartered in Amsterdam according to Wikipedia. GLS describes itself as a subsidiary of International Distribution Services; no percentage given."
+sources:
+  - url: https://en.wikipedia.org/wiki/GLS_Group
+    updated_at: 2026-12-01

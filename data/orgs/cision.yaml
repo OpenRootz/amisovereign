@@ -1,0 +1,11 @@
+id: cision
+name: "Cision"
+country: US
+kind: company
+owners:
+  - { org: platinum-equity, share: "100%" }
+website: https://www.cision.com
+notes: "Taken private by Platinum Equity in January 2020. Chicago address per Platinum Equity portfolio page. Reported 2025 lender negotiations (Bloomberg Law). Legal entity name not confirmed."
+sources:
+  - url: https://www.platinumequity.com/portfolio/cision/
+    updated_at: 2026-11-25

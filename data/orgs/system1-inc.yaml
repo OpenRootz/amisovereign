@@ -1,0 +1,11 @@
+id: system1-inc
+name: System1, Inc.
+country: US
+kind: company
+website: https://system1.com
+notes: "Listed company (ticker SST) headquartered in Marina del Rey, Los Angeles, per Wikipedia and Yahoo Finance. Acquired MapQuest from Verizon Media in 2019. Legal entity that holds MapQuest not confirmed. No controlling shareholder stated."
+sources:
+  - url: https://system1.com/
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/MapQuest
+    updated_at: 2026-12-01

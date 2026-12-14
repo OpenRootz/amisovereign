@@ -1,0 +1,19 @@
+id: isolved-hcm
+name: isolved HCM LLC
+country: US
+kind: company
+owners:
+  - org: accel-kkr
+    share: "majority"
+    sources:
+      - url: https://www.accel-kkr.com/accel-kkr-closes-1-9-billion-continuation-fund-to-support-further-growth-of-isolved/
+        updated_at: 2026-11-26
+website: https://www.isolvedhcm.com
+notes: "Charlotte, NC per company site and Better Business Bureau listing. Accel-KKR (invested since 2011) holds isolved through continuation funds; the August 2025 USD 1.9 billion continuation fund extends that ownership. Exact stake not stated."
+sources:
+  - url: https://www.isolvedhcm.com/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://www.accel-kkr.com/portfolio-company/isolvedhcm/
+    updated_at: 2026-11-25
+  - url: https://www.accel-kkr.com/accel-kkr-closes-1-9-billion-continuation-fund-to-support-further-growth-of-isolved/
+    updated_at: 2026-11-26

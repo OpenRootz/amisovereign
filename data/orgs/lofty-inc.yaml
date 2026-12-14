@@ -1,0 +1,19 @@
+id: lofty-inc
+name: Lofty Inc.
+country: US
+kind: company
+owners:
+  - org: moatable
+    share: "majority (Moatable 10-K calls Lofty Inc. its majority-owned subsidiary)"
+    sources:
+      - url: https://sec.gov/Archives/edgar/data/1509223/000141057824000425/mtbl-20231231x10k.htm
+        updated_at: 2026-11-26
+website: https://lofty.com
+notes: "Formerly Chime Technologies (renamed Nov 2023). HQ Phoenix, Arizona. Moatable, Inc. (formerly Renren) reports Lofty as its majority-owned Delaware subsidiary; exact percentage not stated."
+sources:
+  - url: https://lofty.com/news/chime-is-now-lofty
+    updated_at: 2026-11-25
+  - url: https://www.globenewswire.com/de/news-release/2023/11/07/2775135/0/en/Chime-Technologies-Rebrands-as-Lofty-Inc.html
+    updated_at: 2026-11-25
+  - url: https://sec.gov/Archives/edgar/data/1509223/000141057824000425/mtbl-20231231x10k.htm
+    updated_at: 2026-11-26

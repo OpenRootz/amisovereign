@@ -1,0 +1,11 @@
+id: eurodns-sa
+name: EuroDNS S.A.
+country: LU
+kind: company
+website: https://www.eurodns.com
+notes: "Headquartered in Luxembourg (EuroDNS about page). The about page says it is part of the Namespace group; that group's legal seat and ownership were not confirmed, so no owner is recorded."
+sources:
+  - url: https://www.eurodns.com/about
+    updated_at: 2026-12-01
+  - url: https://www.eurodns.com/terms-and-conditions
+    updated_at: 2026-12-01

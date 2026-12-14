@@ -1,0 +1,21 @@
+id: yandex-llc
+name: Yandex LLC
+aliases: ["Yandex", "ООО «Яндекс»", "Яндекс"]
+country: RU
+kind: company
+sanctions:
+  - regime: ua
+    since: 2023-04-15
+    program: "Ukraine NSDC decision enacted by presidential decree 227/2023; until 2033-04-15 (some measures lifted). INN 7736207543. Listed since 2017 (decree 133/2017)"
+    sources:
+      - url: https://www.opensanctions.org/entities/NK-aiQQoseKHgyxRRMHb77jYG/
+        updated_at: 2026-12-02
+website: https://yandex.com
+notes: "Named as data controller in the Yandex privacy policy (head office Moscow). Former holding Yandex N.V. (now Nebius Group, Netherlands) sold its Russian assets in July 2024 to a group of buyers reported as individuals and intermediaries, with Lukoil reported at 15 percent. No controlling owner identified in sources, so no owner recorded. INN 7736207543 and OGRN 1027700229193 as given on the Ukraine NSDC list."
+sources:
+  - url: https://yandex.com/legal/privacy/
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Yandex
+    updated_at: 2026-12-01
+screening_cleared:
+  - { regime: ca, reference: "NK-aiQQoseKHgyxRRMHb77jYG", note: "Canada lists «Yandex Pay» (2023-07-19) with the Russian name ООО «Яндекс»; unclear whether Yandex LLC is meant, so not recorded" }

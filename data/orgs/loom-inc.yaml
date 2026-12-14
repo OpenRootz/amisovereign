@@ -1,0 +1,13 @@
+id: loom-inc
+name: Loom, Inc.
+country: US
+kind: company
+owners:
+  - { org: atlassian, share: "100%" }
+website: https://www.loom.com
+notes: Acquired by Atlassian, closed 30 November 2023.
+sources:
+  - url: https://www.businesswire.com/news/home/20231129694662/en/Atlassian-Completes-Acquisition-of-Loom
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Loom,_Inc.
+    updated_at: 2026-11-25

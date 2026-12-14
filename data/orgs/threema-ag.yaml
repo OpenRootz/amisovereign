@@ -1,0 +1,13 @@
+id: threema-ag
+name: Threema AG
+country: CH
+kind: company
+owners:
+  - { org: comitis-capital, share: majority }
+website: https://threema.ch
+notes: "Pfaeffikon SZ, Company ID CHE-487.082.806. Threema FAQ says ownership moved from Afinum to Comitis Capital GmbH at the start of 2026; the exact stake is not stated."
+sources:
+  - url: https://threema.ch/impressum
+    updated_at: 2026-11-30
+  - url: https://threema.com/en/faq/owners
+    updated_at: 2026-11-30

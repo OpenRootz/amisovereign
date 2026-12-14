@@ -1,0 +1,11 @@
+id: mux-inc
+name: Mux, Inc.
+country: US
+kind: company
+website: https://www.mux.com
+notes: "Operator named in the privacy policy, with a San Francisco address; legal seat not stated in the privacy policy, so US is taken from the address and the policy's statement that data is transferred to and processed in the US. No parent or owner is named."
+sources:
+  - url: https://mux.com/privacy
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Mux_(company)
+    updated_at: 2026-12-01

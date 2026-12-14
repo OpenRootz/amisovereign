@@ -1,0 +1,15 @@
+id: vshosting-sro
+name: VSHosting s.r.o.
+country: CZ
+kind: company
+owners:
+  - org: contabo
+    share: "majority (site says VSHosting is part of the Contabo Group; stake not stated)"
+    sources:
+      - url: https://www.vshosting.cz/
+        updated_at: 2026-12-05
+website: https://vshosting.cz
+notes: "Legal name from the site's structured data (VSHosting s.r.o.). The VSHosting site says it operates within the Contabo Group."
+sources:
+  - url: https://vshosting.cz/
+    updated_at: 2026-12-01

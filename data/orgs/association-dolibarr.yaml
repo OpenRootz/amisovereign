@@ -1,0 +1,11 @@
+id: association-dolibarr
+name: "Association Dolibarr"
+country: "FR"
+kind: nonprofit
+website: https://www.dolibarr.org
+notes: "French association, 265 rue de la vallée, 45160 Olivet."
+sources:
+  - url: https://wiki.dolibarr.org/index.php/Office_and_Board_Members
+    updated_at: 2026-12-02
+  - url: https://dolibarr.org/legal-privacy-gdpr.php
+    updated_at: 2026-12-02

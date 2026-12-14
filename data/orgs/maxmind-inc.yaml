@@ -1,0 +1,11 @@
+id: maxmind-inc
+name: MaxMind, Inc.
+country: US
+kind: company
+website: https://www.maxmind.com
+notes: "Malden, Massachusetts. Privately held per Wikipedia; founded 2002. Privacy policy says data may be stored and used in the U.S. and other unnamed jurisdictions."
+sources:
+  - url: https://www.maxmind.com/en/privacy-policy
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/MaxMind
+    updated_at: 2026-12-01

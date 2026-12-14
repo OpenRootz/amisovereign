@@ -1,0 +1,8 @@
+id: whos-amung-us
+name: "whos.amung.us Inc."
+kind: company
+website: https://whos.amung.us
+notes: "The sources name the company but not its country of incorporation. The terms choose the law of Alberta, Canada."
+sources:
+  - url: https://whos.amung.us/legal/terms/
+    updated_at: 2026-12-14

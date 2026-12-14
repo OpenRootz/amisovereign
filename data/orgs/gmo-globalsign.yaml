@@ -1,0 +1,20 @@
+id: gmo-globalsign
+name: GMO GlobalSign Ltd
+country: GB
+kind: company
+owners:
+  - org: gmo-internet-group
+    share: "indirect, via GMO GlobalSign K.K. (presumed chain)"
+    certainty: presumed
+    sources:
+      - url: https://www.gmogshd.com/english/aboutus/group/
+        updated_at: 2026-12-01
+      - url: https://www.globalsign.com/en/repository/GMO_Internet_Group_UK_Tax_Strategy.pdf
+        updated_at: 2026-12-01
+website: https://www.globalsign.com
+notes: "UK company in the GMO Internet Group. Owns GlobalSign NV (Belgium) per group structure. Chain Japan K.K. to UK Ltd to NV is taken from Japanese filings and the group page; not stated as one diagram. Wikipedia gives 2007 for the acquisition; filings say 2006."
+sources:
+  - url: https://www.gmogshd.com/english/aboutus/group/
+    updated_at: 2026-12-01
+  - url: https://www.globalsign.com/en/repository/GMO_Internet_Group_UK_Tax_Strategy.pdf
+    updated_at: 2026-12-01

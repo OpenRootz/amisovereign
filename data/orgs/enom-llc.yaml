@@ -1,0 +1,14 @@
+id: enom-llc
+name: "Enom LLC"
+country: US
+kind: company
+owners:
+  - org: tucows-inc
+    share: "majority (stake not stated)"
+website: https://www.enom.com
+notes: "The site says Enom is part of Tucows; reseller terms are under Washington law."
+sources:
+  - url: https://www.enom.com/
+    updated_at: 2026-12-14
+  - url: https://www.enom.com/reseller/legal-policy-agreements/certified-reseller-terms-and-conditions/
+    updated_at: 2026-12-14

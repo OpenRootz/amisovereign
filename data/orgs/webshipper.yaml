@@ -1,0 +1,19 @@
+id: webshipper
+name: "Webshipper ApS"
+country: DK
+kind: company
+owners:
+  - org: nshift
+    share: "100% (acquired by nShift, September 2021, and merged into nShift; per Marlin Equity press release)"
+    sources:
+      - url: https://www.marlinequity.com/news/marlin-portfolio-company-nshift-acquires-webshipper
+        updated_at: 2026-12-05
+      - url: https://www.marlinequity.com/news/marlin-portfolio-company-nshift-acquires-webshipper
+        updated_at: 2026-12-05
+      - url: https://www.marlinequity.com/?p=4419
+        updated_at: 2026-12-01
+website: https://webshipper.io
+notes: "Danish e-commerce shipping platform. Acquired by nShift in September 2021 and merged into nShift, per Marlin Equity's release. Legal entity name from third-party sources."
+sources:
+  - url: https://www.marlinequity.com/?p=4419
+    updated_at: 2026-12-01

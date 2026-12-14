@@ -1,0 +1,21 @@
+id: kahoot
+name: Kahoot! ASA
+country: NO
+kind: company
+owners:
+  - org: kangaroo-bidco-as
+    share: "100%"
+    sources:
+      - url: https://am.gs.com/en-int/advisors/news/press-release/2024/kahoot-delisted-from-oslo-bors-following-successful-acquisition-led-by-goldman-sachs-asset-management
+        updated_at: 2026-11-26
+      - url: https://live.euronext.com/en/products/equities/company-news/2024-01-15-kangaroo-bidco-announces-compulsory-acquisition-shares
+        updated_at: 2026-11-26
+website: https://kahoot.com
+notes: "Delisted from Oslo Bors in January 2024 after Kangaroo BidCo AS (acquisition vehicle) took it private for about USD 1.72 billion and completed the compulsory acquisition of the remaining shares. Confirmed by the Goldman Sachs Asset Management release: Kangaroo BidCo was formed for the offer and is indirectly owned by funds managed by Goldman Sachs Asset Management, alongside co-investors (KIRKBI, General Atlantic, CEO vehicle Glitrafjord). Individual stakes not disclosed. Owner of Clever (acquired 2021)."
+sources:
+  - url: https://en.wikipedia.org/wiki/Kahoot!
+    updated_at: 2026-11-25
+  - url: https://trust.kahoot.com/privacy-policy/
+    updated_at: 2026-11-25
+  - url: https://am.gs.com/en-int/advisors/news/press-release/2024/kahoot-delisted-from-oslo-bors-following-successful-acquisition-led-by-goldman-sachs-asset-management
+    updated_at: 2026-11-26

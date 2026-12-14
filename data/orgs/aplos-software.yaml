@@ -1,0 +1,11 @@
+id: aplos-software
+name: Aplos Software, LLC
+country: US
+kind: company
+owners:
+  - { org: alpine-software-group, share: "majority" }
+website: https://www.aplos.com
+notes: "Founded in Fresno, California. Acquired by Alpine Software Group in February 2022. Legal entity name not confirmed."
+sources:
+  - url: https://www.businesswire.com/news/home/20220223005285/en/5154028/Aplos-Joins-ASG-to-Scale-Up-Industry-leading-Nonprofit-Software-Platform
+    updated_at: 2026-11-25

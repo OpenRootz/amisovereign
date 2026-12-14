@@ -1,0 +1,15 @@
+id: synacor
+name: Synacor, Inc.
+country: US
+kind: company
+owners:
+  - org: centre-lane-partners
+    share: "majority (tender offer completed 31 Mar 2021; later merger not stated; stake after the second step not stated)"
+    sources:
+      - url: https://www.centrelanepartners.com/2021/03/31/centre-lane-partners-successfully-completes-tender-offer-for-shares-of-synacor/
+        updated_at: 2026-12-05
+website: https://www.synacor.com
+notes: "HQ Buffalo, New York. Acquired Zimbra in 2015. Centre Lane Partners completed a tender offer for all outstanding shares on 31 March 2021, taking Synacor private and delisting it from Nasdaq."
+sources:
+  - url: https://en.wikipedia.org/wiki/Synacor
+    updated_at: 2026-12-01

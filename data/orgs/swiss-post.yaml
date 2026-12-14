@@ -1,0 +1,13 @@
+id: swiss-post
+name: Die Schweizerische Post AG (Swiss Post)
+country: CH
+kind: company
+owners:
+  - { org: schweizerische-eidgenossenschaft, share: "100%" }
+website: https://digital-solutions.post.ch
+notes: "Swiss national postal operator, a public company owned by the Swiss Confederation."
+sources:
+  - url: https://en.wikipedia.org/wiki/Swiss_Post
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Tresorit
+    updated_at: 2026-11-25

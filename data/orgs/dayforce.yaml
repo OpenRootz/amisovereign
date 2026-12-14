@@ -1,0 +1,17 @@
+id: dayforce
+name: Dayforce, Inc.
+country: US
+kind: company
+owners:
+  - org: thoma-bravo
+    share: "controlling"
+    sources:
+      - url: https://en.wikipedia.org/wiki/Dayforce
+        updated_at: 2026-11-26
+website: https://www.dayforce.com
+notes: "Formerly Ceridian. Privacy statement covers Dayforce, Inc. and affiliates. Thoma Bravo completed the take-private (about USD 12.3 billion) in February 2026, with a significant minority investment from the Abu Dhabi Investment Authority (per Wikipedia)."
+sources:
+  - url: https://www.dayforce.com/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Dayforce
+    updated_at: 2026-11-26

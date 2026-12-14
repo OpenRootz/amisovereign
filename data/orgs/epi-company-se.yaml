@@ -1,0 +1,11 @@
+id: epi-company-se
+name: EPI Company SE
+country: BE
+kind: company
+website: https://epicompany.eu
+notes: "Operator of Wero and owner of Currence iDEAL B.V. and Payconiq International S.A. (acquired October 2023). Address De Lignestraat 13, Brussels. Shareholders are European banks and payment providers (18 per the site FAQ), none recorded as controlling."
+sources:
+  - url: https://epicompany.eu/
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/European_Payments_Initiative
+    updated_at: 2026-12-01

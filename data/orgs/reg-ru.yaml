@@ -1,0 +1,19 @@
+id: reg-ru
+name: REG.RU LLC
+aliases: ["Registrator domennykh imen REG.RU", "ООО «Регистратор доменных имён РЕГ.РУ»", "REG.RU"]
+country: RU
+kind: company
+sanctions:
+  - regime: ua
+    since: 2023-03-10
+    program: "Ukraine NSDC decision enacted by presidential decree 145/2023; until 2073-03-10 (some measures lifted). INN 7733568767"
+    sources:
+      - url: https://www.opensanctions.org/entities/NK-iFMsC9Neee7yP5c2XhHgQn/
+        updated_at: 2026-12-02
+website: https://www.reg.ru
+notes: "Registrar and hosting provider headquartered in Moscow. A 2021 ComNews report says Ru-Web Investments LLC bought 100 percent, with 75 percent held by a consortium led by Proxima Capital Group and 25 percent by an RBC holding. Not confirmed as current, so no owner is recorded. The legal name is not confirmed. INN 7733568767 and OGRN 1067746613494 as given on the Ukraine NSDC list."
+sources:
+  - url: https://www.comnews.ru/content/216921/2021-10-15/2021-w41/rynok-registratorov-domennykh-imen-poluchil-dominantu
+    updated_at: 2026-12-01
+  - url: https://www.reg.ru/company/news/11633
+    updated_at: 2026-12-01

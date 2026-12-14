@@ -1,0 +1,9 @@
+id: news-corp
+name: News Corp
+country: US
+kind: company
+website: https://newscorp.com
+notes: "Holds 80% of Move, Inc. (per Wikipedia). Ultimate control is not covered here."
+sources:
+  - url: https://en.wikipedia.org/wiki/Move,_Inc.
+    updated_at: 2026-11-25

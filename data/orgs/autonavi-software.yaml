@@ -1,0 +1,14 @@
+id: autonavi-software
+name: AutoNavi Software Co., Ltd.
+aliases: ["高德软件有限公司"]
+country: CN
+kind: company
+owners:
+  - { org: alibaba-group, share: "100%" }
+website: https://lbs.amap.com
+notes: "Operates Amap (Gaode). Alibaba bought the remaining shares in July 2014 after a 28 percent stake in 2013 (Alibaba 6-K filing)."
+sources:
+  - url: https://www.sec.gov/Archives/edgar/data/0001577552/000104746914009142/a2222186zex-99_3.htm
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/AutoNavi
+    updated_at: 2026-12-01

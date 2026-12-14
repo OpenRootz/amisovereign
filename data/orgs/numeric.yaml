@@ -1,0 +1,9 @@
+id: numeric
+name: Numeric
+country: US
+kind: company
+website: https://www.numeric.io
+notes: "Legal entity name and ownership not confirmed; subprocessor page lists AWS (USA)."
+sources:
+  - url: https://help.numeric.io/articles/8337651077-subprocessors
+    updated_at: 2026-11-25

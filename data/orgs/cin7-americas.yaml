@@ -1,0 +1,15 @@
+id: cin7-americas
+name: Cin7 Americas, Inc.
+country: US
+kind: company
+owners:
+  - { org: rubicon-technology-partners, share: "majority", control: true }
+website: https://www.cin7.com
+notes: "Operator named in Cin7 privacy policy (Denver, CO mailing address). Cin7 traces its origins to New Zealand; the parent-group legal structure beyond this US entity was not confirmed. Rubicon Technology Partners made a majority investment in 2019 and extended its holding via a 2024 continuation fund."
+sources:
+  - url: https://www.cin7.com/privacy-policy/
+    updated_at: 2026-11-25
+  - url: https://fintech.global/2019/09/26/cin7-receives-strategic-investment-from-a-private-equity-firm/
+    updated_at: 2026-11-25
+  - url: https://www.cvc.com/media/news/2024/2024-11-18-rubicon-technology-partners-closes-500-million-single-asset-continuation-fund-to-support-the-continued-growth-of-cin7/
+    updated_at: 2026-11-25

@@ -1,0 +1,20 @@
+id: acumatica-inc
+name: Acumatica, Inc.
+country: US
+kind: company
+owners:
+  - org: vista-equity-partners
+    share: "presumed majority (deal announced May 2025; closing not confirmed by a primary source)"
+    certainty: presumed
+    sources:
+      - url: https://eqtgroup.com/en/news/eqt-to-sell-acumatica-to-vista-equity-partners-following-transformational-growth-journey-2025-05-29
+        updated_at: 2026-11-25
+      - url: https://www.acumatica.com/corporate-newsroom/press-releases/acumatica-to-be-acquired-by-vista-equity-partners/
+        updated_at: 2026-11-25
+website: https://www.acumatica.com
+notes: "Vista agreed to acquire from EQT (announced May 2025). Share held not confirmed beyond acquisition."
+sources:
+  - url: https://eqtgroup.com/en/news/eqt-to-sell-acumatica-to-vista-equity-partners-following-transformational-growth-journey-2025-05-29
+    updated_at: 2026-11-25
+  - url: https://www.acumatica.com/corporate-newsroom/press-releases/acumatica-to-be-acquired-by-vista-equity-partners/
+    updated_at: 2026-11-25

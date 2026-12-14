@@ -1,0 +1,30 @@
+id: vk-company
+name: VK Company Limited
+aliases: ["VK", "MKPAO VK", "МКПАО «ВК»", "Компания ВК", "Mail.ru Group"]
+country: RU
+kind: company
+sanctions:
+  - regime: eu
+    since: 2026-07-13
+    program: "RUS, Council Implementing Regulation (EU) 2026/1708. Listed as «VK», INN 3900015862 (the Kaliningrad-redomiciled VK parent)"
+    reference: "EU.15011.39"
+    sources:
+      - url: https://data.europa.eu/data/datasets/consolidated-list-of-persons-groups-and-entities-subject-to-eu-financial-sanctions
+        updated_at: 2026-12-02
+  - regime: ua
+    since: 2023-04-15
+    program: "Ukraine NSDC decision enacted by presidential decree 227/2023; until 2033-04-15. Listed as LLC «Компания ВК», Leningradsky pr. 39 bld. 79 (no INN given). VKontakte LLC is listed separately (280/2023)"
+    sources:
+      - url: https://www.opensanctions.org/entities/NK-FGcN8kh5ye3bMLnVM2AfJ4/
+        updated_at: 2026-12-02
+website: https://vk.com
+notes: "Formerly Mail.ru Group, renamed October 2021. HQ Moscow. Controlled by MF Tekhnologii (57.3 percent per Wikipedia). Sogaz Group bought USM's indirect stake in MF Tekhnologii in December 2021; Sberbank agreed to sell its 36 percent of MF Tekhnologii to Gazprombank (Nov 2021)."
+owners:
+  - org: mf-tekhnologii
+    share: "57.3%"
+    sources:
+      - url: https://en.wikipedia.org/wiki/VK_(company)
+        updated_at: 2026-12-02
+sources:
+  - url: https://en.wikipedia.org/wiki/VK_(company)
+    updated_at: 2026-12-01

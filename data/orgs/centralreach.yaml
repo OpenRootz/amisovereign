@@ -1,0 +1,13 @@
+id: centralreach
+name: CentralReach, LLC
+country: US
+kind: company
+owners:
+  - { org: roper-technologies, share: "100%" }
+website: https://centralreach.com
+notes: Data controller address in Holmdel, New Jersey. Insight Partners sold CentralReach to Roper Technologies in March 2025 (about USD 1.65 billion).
+sources:
+  - url: https://blogs.mcguirewoods.com/2025/03/28/healthcare-life-sciences-private-equity-deal-tracker-insight-partners-sells-centralreach-for-1-65-billion/
+    updated_at: 2026-11-25
+  - url: https://centralreach.com/privacy-policy/
+    updated_at: 2026-11-25

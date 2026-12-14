@@ -1,0 +1,11 @@
+id: acronis
+name: Acronis International GmbH
+country: CH
+kind: company
+owners:
+  - { org: eqt, share: "majority" }
+website: https://www.acronis.com
+notes: "Incorporated in Switzerland (2008), headquartered in Schaffhausen. EQT (Swedish PE) acquired a majority stake in 2025 per Wikipedia; exact percentage not confirmed."
+sources:
+  - url: https://en.wikipedia.org/wiki/Acronis
+    updated_at: 2026-11-25

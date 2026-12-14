@@ -1,0 +1,15 @@
+id: gmo-makeshop
+name: GMO MAKESHOP Co., Ltd.
+country: JP
+kind: company
+owners:
+  - org: gmo-internet-group
+    share: "majority (stake not stated; site says it is part of the GMO Internet Group)"
+    sources:
+      - url: https://www.makeshop.jp/
+        updated_at: 2026-12-05
+website: https://www.makeshop.jp
+notes: "Company name from the copyright line on makeshop.jp (English form). Japanese registered name and head office address not stated in the cited sources."
+sources:
+  - url: https://www.makeshop.jp/
+    updated_at: 2026-12-02

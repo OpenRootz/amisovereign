@@ -1,0 +1,11 @@
+id: reown-inc
+name: reown inc.
+country: US
+kind: company
+website: https://reown.com
+notes: "Provider named in the Reown terms with a Newark, Delaware address; the terms are governed by Delaware law but do not state the state of incorporation. Shopify and Kraken Ventures are investors per a Reown funding post (minority, no controlling owner). Formerly WalletConnect. Whether WalletConnect, Inc. is a separate legal entity was not confirmed."
+sources:
+  - url: https://reown.com/terms-of-service
+    updated_at: 2026-12-02
+  - url: https://reown.com/blog/reown-raises-usd13-million-from-shopify-and-kraken-ventures
+    updated_at: 2026-12-02

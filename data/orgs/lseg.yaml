@@ -1,0 +1,10 @@
+id: lseg
+name: London Stock Exchange Group plc
+aliases: [LSEG]
+country: GB
+kind: company
+website: https://www.lseg.com
+notes: "Listed on the London Stock Exchange; owns Refinitiv (Eikon/Workspace). No controlling shareholder identified in the cited sources."
+sources:
+  - url: https://en.wikipedia.org/wiki/London_Stock_Exchange_Group
+    updated_at: 2026-11-25

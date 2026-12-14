@@ -1,0 +1,9 @@
+id: google
+name: Google LLC
+country: US
+kind: company
+owners:
+  - { org: alphabet, share: "100%" }
+website: https://about.google
+sources:
+  - url: https://en.wikipedia.org/wiki/Google

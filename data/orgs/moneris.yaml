@@ -1,0 +1,18 @@
+id: moneris
+name: "Moneris Solutions Corporation"
+country: CA
+kind: company
+owners:
+  - { org: bank-of-montreal, share: "50%" }
+  - { org: royal-bank-of-canada, share: "50%" }
+website: https://www.moneris.com
+notes: "Joint venture of BMO and RBC (50/50). On 10 August 2026 BMO and RBC announced the sale of Moneris to Francisco Partners for about C$2.0 billion; closing is expected by the end of Q1 of BMO fiscal 2027, subject to regulatory approvals, so the owners above remain current until then. Toronto HQ."
+sources:
+  - url: https://en.wikipedia.org/wiki/Moneris
+    updated_at: 2026-11-25
+  - url: https://www.fintechfutures.com/m-a/bmo-and-rbc-sell-moneris-to-francisco-partners
+    updated_at: 2026-11-25
+  - url: https://newsroom.bmo.com/2026-08-10-BMO-Announces-Sale-of-Moneris
+    updated_at: 2026-11-26
+  - url: https://www.moneris.com/en/media-room/news/moneris-announces-acquisition-by-francisco-partners
+    updated_at: 2026-11-26

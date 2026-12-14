@@ -1,0 +1,17 @@
+id: kashoo-systems
+name: Kashoo Systems Inc.
+country: CA
+kind: company
+owners:
+  - org: harvest-group
+    share: "parent ('Kashoo is a Harvest Group company'; stake not stated)"
+    sources:
+      - url: https://kashoo.com/about/
+        updated_at: 2026-11-26
+website: https://kashoo.com
+notes: "Vancouver, BC cloud accounting vendor. A Canadian federal corporation record belongs to another company (Calsoft Systems Canada Inc.) and is not Kashoo. The about-page footer says 'Kashoo is a Harvest Group company', linking to harvest-group.ca; it also says Kashoo has never raised venture funding. A Wikipedia mirror says Kashoo was acquired by Farm Business Consultants Inc. in 2009 (unconfirmed, likely outdated)."
+sources:
+  - url: https://kashoo.com/press/
+    updated_at: 2026-11-26
+  - url: https://kashoo.com/about/
+    updated_at: 2026-11-26

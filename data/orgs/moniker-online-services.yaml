@@ -1,0 +1,17 @@
+id: moniker-online-services
+name: "Moniker Online Services, LLC"
+country: US
+kind: company
+owners:
+  - org: team-internet-group
+    share: "majority (held via KeyDrive, which joined Team Internet Group in 2018; stake not stated)"
+    sources:
+      - url: https://www.moniker.com/en/aboutus.html
+        updated_at: 2026-12-05
+website: https://www.moniker.com
+notes: "Legal name and address (1994 East Sunrise Boulevard, Fort Lauderdale FL 33304) from the Moniker terms and About pages."
+sources:
+  - url: https://www.moniker.com/en/terms-and-conditions
+    updated_at: 2026-12-02
+  - url: https://www.moniker.com/en/aboutus.html
+    updated_at: 2026-12-02

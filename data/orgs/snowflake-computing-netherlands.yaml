@@ -1,0 +1,8 @@
+id: snowflake-computing-netherlands
+name: Snowflake Computing Netherlands B.V.
+country: NL
+kind: company
+notes: "Sub-processor named by Didomi (hosts raw and client data in AWS eu-central-1, Frankfurt). Parent group (Snowflake Inc., US) not confirmed."
+sources:
+  - url: https://www.didomi.io/sub-processors
+    updated_at: 2026-11-25

@@ -1,0 +1,17 @@
+id: iris-software-group
+name: IRIS Software Group
+country: GB
+kind: company
+owners:
+  - { org: hg-capital, share: "joint control with Leonard Green (co-controlling stake per Hg/IRIS Dec 2023 announcement; stake not published)", sources: [{ url: "https://hgcapital.com/insights/iris-software-group-secures-major-us-investment-from-leonard-green-and", updated_at: 2026-11-25 }, { url: "https://ec.europa.eu/competition/mergers/cases1/202410/M_11455_9946079_122_3.pdf", updated_at: 2026-11-25 }] }
+  - { org: leonard-green-partners, share: "joint control with Hg (co-controlling stake per Dec 2023 announcement; stake not published)", sources: [{ url: "https://www.iris.co.uk/news/iris-software-group-secures-major-us-investment-from-leonard-green-partners/", updated_at: 2026-11-25 }, { url: "https://ec.europa.eu/competition/mergers/cases1/202410/M_11455_9946079_122_3.pdf", updated_at: 2026-11-25 }] }
+  - { org: intermediate-capital-group, share: "minority (stake not published; ICG remained as minority investor in the Dec 2023 deal)", control: false, sources: [{ url: "https://hgcapital.com/insights/iris-software-group-secures-major-us-investment-from-leonard-green-and", updated_at: 2026-11-26 }, { url: "https://www.icgam.com/wp-content/uploads/2025/06/ICG_AR2025_ARFS.pdf", updated_at: 2026-11-26 }] }
+website: https://www.iris.co.uk
+notes: 'Legal entities: the top company is Perennial Newco 2 Ltd (UK 11370428, formerly IRIS Group Topco Ltd, active per Companies House; named in EC case M.11455 as "IRIS"); IRIS Software Group Limited (06295385) is a dormant-classified brand company. Dec 2023 deal gave Leonard Green a co-controlling stake alongside Hg; ICG confirmed as remaining minority investor. Current (2026) ownership not confirmed.'
+sources:
+  - url: https://www.iris.co.uk/news/iris-completes-dext-acquisition/
+    updated_at: 2026-11-25
+  - url: https://find-and-update.company-information.service.gov.uk/company/11370428
+    updated_at: 2026-11-26
+  - url: https://find-and-update.company-information.service.gov.uk/company/06295385
+    updated_at: 2026-11-26

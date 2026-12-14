@@ -1,0 +1,16 @@
+id: well-emr-group
+name: Well EMR Group
+country: CA
+kind: company
+owners:
+  - org: well-health
+    share: "stake not stated (WELL Health's own site lists WELL EMR Group within WELL Health Universe)"
+    sources:
+      - url: https://well.company/well-emr-group/
+        updated_at: 2026-12-05
+      - url: https://www.canhealth.com/2020/05/06/well-health-mcmaster-collaborate-with-oscar/
+        updated_at: 2026-11-26
+notes: Manages OSCAR 19 and OSCAR Pro under a 2020 agreement with McMaster University (exclusive use of the OSCAR Pro brand).
+sources:
+  - url: https://www.canhealth.com/2020/05/06/well-health-mcmaster-collaborate-with-oscar/
+    updated_at: 2026-11-26

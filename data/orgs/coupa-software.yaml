@@ -1,0 +1,15 @@
+id: coupa-software
+name: Coupa Software Inc.
+country: US
+kind: company
+owners:
+  - { org: thoma-bravo, share: "majority (take-private closed 28 Feb 2023; a wholly owned subsidiary of the Abu Dhabi Investment Authority is a significant minority co-investor, stake not stated)" }
+website: https://www.coupa.com
+notes: "Thoma Bravo's take-private of Coupa closed on 28 February 2023 at USD 81.00 per share in cash (about USD 8.0bn transaction value); Coupa shares were delisted from Nasdaq. Not sole ownership: ADIA subsidiary co-invested. Exact percentages not disclosed."
+sources:
+  - url: https://www.thomabravo.com/press-releases/thoma-bravo-completes-acquisition-of-coupa-software
+    updated_at: 2026-11-26
+  - url: https://www.coupa.com/newsroom/thoma-bravo-completes-acquisition-coupa-software/
+    updated_at: 2026-11-26
+  - url: https://en.wikipedia.org/wiki/Thoma_Bravo
+    updated_at: 2026-11-25

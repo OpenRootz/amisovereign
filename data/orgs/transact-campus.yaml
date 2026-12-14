@@ -1,0 +1,14 @@
+id: transact-campus
+name: Transact Campus, Inc.
+country: "US"
+kind: company
+website: https://www.transact.com
+owners:
+  - org: roper-technologies
+    sources:
+      - url: https://www.transact.com/privacy-policy
+        updated_at: 2026-12-02
+notes: "Campus payments and credentials company; a Roper Technologies subsidiary (acquired 2024)."
+sources:
+  - url: https://www.transact.com/privacy-policy
+    updated_at: 2026-12-02

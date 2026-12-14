@@ -1,0 +1,9 @@
+id: deutsche-telekom
+name: "Deutsche Telekom AG"
+country: DE
+kind: company
+website: https://www.telekom.com
+notes: "Parent of the Telekom group. Its shareholders are not covered by the source cited here, so no owner is recorded."
+sources:
+  - url: https://www.telesec.de/
+    updated_at: 2026-12-14

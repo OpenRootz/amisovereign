@@ -1,0 +1,11 @@
+id: canopy-tax-inc
+name: Canopy Tax, Inc.
+country: US
+kind: company
+website: https://www.getcanopy.com
+notes: "Based in Utah according to its terms of service. Ownership not confirmed."
+sources:
+  - url: https://www.getcanopy.com/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://getcanopy.com/terms-of-service
+    updated_at: 2026-11-25

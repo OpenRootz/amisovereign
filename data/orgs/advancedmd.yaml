@@ -1,0 +1,13 @@
+id: advancedmd
+name: AdvancedMD, Inc.
+country: US
+kind: company
+owners:
+  - { org: francisco-partners, share: "100%" }
+website: https://www.advancedmd.com
+notes: Headquartered in South Jordan, Utah. Francisco Partners re-acquired the company in December 2024 (about USD 1.1 billion), after Global Payments (2018-2024).
+sources:
+  - url: https://en.wikipedia.org/wiki/AdvancedMD
+    updated_at: 2026-11-25
+  - url: https://www.advancedmd.com/privacy-policy/
+    updated_at: 2026-11-25

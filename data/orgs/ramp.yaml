@@ -1,0 +1,11 @@
+id: ramp
+name: Ramp Business Corporation
+country: US
+kind: company
+website: https://ramp.com
+notes: "Private, venture-backed; no controlling owner identified in sources."
+sources:
+  - url: https://ramp.com/security
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Ramp_(company)
+    updated_at: 2026-11-25

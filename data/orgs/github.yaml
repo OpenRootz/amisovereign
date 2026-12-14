@@ -1,0 +1,13 @@
+id: github
+name: GitHub, Inc.
+country: US
+kind: company
+owners:
+  - { org: microsoft, share: "100%" }
+website: https://github.com
+notes: Headquartered in San Francisco. Operated as a Microsoft subsidiary since the acquisition closed on 2018-10-26.
+sources:
+  - url: https://en.wikipedia.org/wiki/GitHub
+    updated_at: 2026-11-25
+  - url: https://docs.github.com/en/enterprise-cloud@latest/admin/data-residency/about-github-enterprise-cloud-with-data-residency
+    updated_at: 2026-11-25

@@ -1,0 +1,9 @@
+id: payro-sa
+name: PayPro SA
+country: PL
+kind: company
+website: https://www.przelewy24.pl
+notes: "Poznan seat, KRS 0000347935, registered as a domestic payment institution with the Polish financial regulator (KNF, IP24/2014). Share capital PLN 4,737,100. Parent or shareholders not stated in the terms."
+sources:
+  - url: https://www.przelewy24.pl/regulamin
+    updated_at: 2026-12-01

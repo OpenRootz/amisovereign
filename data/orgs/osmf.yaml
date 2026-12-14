@@ -1,0 +1,11 @@
+id: osmf
+name: OpenStreetMap Foundation
+country: GB
+kind: nonprofit
+website: https://osmfoundation.org
+notes: "Company limited by guarantee registered in England and Wales, founded 2006 (Wikipedia). Registration number not stated in the cited sources. The OSMF page does not say who runs the openstreetmap.org tile servers."
+sources:
+  - url: https://en.wikipedia.org/wiki/OpenStreetMap_Foundation
+    updated_at: 2026-12-01
+  - url: https://www.openstreetmap.org/copyright
+    updated_at: 2026-12-01

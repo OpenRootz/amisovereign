@@ -1,0 +1,13 @@
+id: elavon
+name: Elavon, Inc.
+country: US
+kind: company
+owners:
+  - { org: us-bancorp, share: "100% (wholly owned subsidiary of U.S. Bank)", sources: [{ url: https://www.elavon.com/company-news/2025/elavon-jumps-two-spots-in-2025-nilson-report-ratings.html, updated_at: 2026-12-01 }] }
+website: https://www.elavon.com
+notes: "Legal entity name not confirmed (Elavon, Inc. is the name used by the US company). Elavon acquired Sage Pay in 2019 and rebranded it Opayo; the 2019 Sage Pay deal is described in a U.S. Bank release. Opayo is run for UK and Irish merchants; the operating entity was not confirmed."
+sources:
+  - url: https://www.elavon.com/company-news/2025/elavon-jumps-two-spots-in-2025-nilson-report-ratings.html
+    updated_at: 2026-12-01
+  - url: https://www.usbank.com/about-us-bank/news-and-stories/article-library/elavon-renews-partnership-with-sage-to-simplify-payments-for-growing-businesses.html
+    updated_at: 2026-12-01

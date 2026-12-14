@@ -1,0 +1,13 @@
+id: imperva
+name: Imperva, Inc.
+country: US
+kind: company
+owners:
+  - { org: thales, share: "100%" }
+website: https://www.imperva.com
+notes: "Acquired by Thales, completed 4 December 2023, after an earlier 2019 acquisition by Thoma Bravo."
+sources:
+  - url: https://en.wikipedia.org/wiki/Imperva
+    updated_at: 2026-12-01
+  - url: https://www.imperva.com/legal/privacy-policy/
+    updated_at: 2026-12-01

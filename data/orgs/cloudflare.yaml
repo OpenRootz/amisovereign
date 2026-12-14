@@ -1,0 +1,11 @@
+id: cloudflare
+name: Cloudflare, Inc.
+country: US
+kind: company
+website: https://www.cloudflare.com
+notes: "Listed on NYSE (NET). Controlling shareholder not established in the cited sources."
+sources:
+  - url: https://en.wikipedia.org/wiki/Cloudflare
+    updated_at: 2026-11-25
+  - url: https://www.cloudflare.com/gdpr/subprocessors/cloudflare-services/
+    updated_at: 2026-11-25

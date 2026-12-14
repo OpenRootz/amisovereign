@@ -1,0 +1,17 @@
+id: wizink-bank
+name: WiZink Bank, S.A.U.
+country: ES
+kind: company
+owners:
+  - org: varde-partners
+    share: "100%"
+    sources:
+      - url: https://varde.com/varde-partners-completes-acquisition-of-wizink/
+        updated_at: 2026-12-02
+website: https://www.wizink.es
+notes: "Spanish bank (CIF A-81831067, Paseo de las Doce Estrellas 4, Madrid), named as the controller of the Aplazame data by aplazame.com's privacy text. Varde bought the 51% stake in 2014 and the remaining 49% in 2018 (press release on varde.com covers the second step)."
+sources:
+  - url: https://aplazame.com/legal/privacidad-clientes/
+    updated_at: 2026-12-02
+  - url: https://varde.com/varde-partners-completes-acquisition-of-wizink/
+    updated_at: 2026-12-02

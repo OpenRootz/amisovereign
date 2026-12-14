@@ -1,0 +1,11 @@
+id: autofi-inc
+name: AutoFi Inc.
+country: US
+kind: company
+website: https://www.autofi.com
+notes: "Legal name from the copyright footer of autofi.com (2026). Headquarters San Francisco, California per CB Insights and a secondary source. No owner documented on a primary page."
+sources:
+  - url: https://www.autofi.com/
+    updated_at: 2026-12-02
+  - url: https://www.cbinsights.com/company/autofi
+    updated_at: 2026-12-02

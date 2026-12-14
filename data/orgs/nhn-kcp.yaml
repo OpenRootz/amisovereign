@@ -1,0 +1,16 @@
+id: nhn-kcp
+name: NHN KCP Corp.
+country: KR
+kind: company
+owners:
+  - org: nhn
+    share: "about 44% (largest shareholder, not controlling)"
+    control: false
+    sources:
+      - url: https://simplywall.st/stocks/kr/diversified-financials/kosdaq-a060250/nhn-kcp-shares/ownership
+        updated_at: 2026-12-02
+website: https://kcp.co.kr
+notes: "Listed on KOSDAQ (060250). No controlling shareholder is documented in the cited sources. The NHN Corp share range is 42-44% in secondary sources, not from a DART filing. Registered address not stated on the homepage. The Korean-language site and footer name NHN KCP Corp."
+sources:
+  - url: https://kcp.co.kr/
+    updated_at: 2026-12-02

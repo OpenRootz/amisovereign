@@ -1,0 +1,14 @@
+id: ionos
+name: IONOS SE
+country: DE
+kind: company
+owners:
+  - { org: united-internet, share: "63.8%" }
+website: https://www.ionos.com
+notes: "Listed on the Frankfurt exchange (IONOS Group SE). Free float about 31.2%; 5.0% held by Helikon Long Short Equity Fund Master ICAV (as of 31 Dec 2025 per IONOS financial statements)."
+screening_cleared:
+  - { regime: eu, reference: "EU.19810.64", note: "Russian drone/lighting maker LLC IONOS; unrelated to IONOS SE" }
+  - { regime: ch, reference: "107260", note: "Russian drone/lighting maker LLC IONOS (ionos.ru, INN 6168719068); unrelated to IONOS SE" }
+sources:
+  - url: https://www.ionos-group.com/fileadmin/Publications/Berichte/FY_2025/IONOS_Group_SE_Financial_Statements_2025.pdf
+    updated_at: 2026-11-25

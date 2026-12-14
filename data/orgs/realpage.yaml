@@ -1,0 +1,13 @@
+id: realpage
+name: RealPage, Inc.
+country: US
+kind: company
+owners:
+  - { org: thoma-bravo, share: "majority" }
+website: https://www.realpage.com
+notes: "Headquartered in Richardson, Texas. Owned by private equity firm Thoma Bravo (acquisition announced Dec 2020, completed April 2021; Wikipedia describes RealPage as privately held). Acquired Buildium in 2019 per Wikipedia."
+sources:
+  - url: https://en.wikipedia.org/wiki/RealPage
+    updated_at: 2026-11-25
+  - url: https://www.realpage.com/legal/
+    updated_at: 2026-11-25

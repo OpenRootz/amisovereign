@@ -1,0 +1,14 @@
+id: gmo-digirock
+name: GMO DigiRock, Inc.
+country: "JP"
+kind: company
+owners:
+  - org: gmo-internet-group
+    share: "majority (acquired 2011 per GMO Internet press release; stake not stated)"
+    sources:
+      - url: https://gmo.jp/en/news/article/507
+        updated_at: 2026-12-05
+notes: "Operator of Value Domain (Osaka per a secondary source). Legal entity name from the GMO service list; the ownership link is not confirmed by a primary source."
+sources:
+  - url: https://gmo.jp/en/news/article/507
+    updated_at: 2026-12-01

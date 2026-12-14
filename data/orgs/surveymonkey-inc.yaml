@@ -1,0 +1,13 @@
+id: surveymonkey-inc
+name: SurveyMonkey Inc.
+country: US
+kind: company
+owners:
+  - { org: symphony-technology-group, share: "not disclosed", control: true }
+website: https://www.surveymonkey.com
+notes: Headquartered in San Mateo, California. Acquired in March 2023 (as Momentive, rebranded SurveyMonkey in June 2023) by an investor group led by Symphony Technology Group; exact stake not disclosed in the source.
+sources:
+  - url: https://www.surveymonkey.com/mp/legal/privacy/
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/SurveyMonkey
+    updated_at: 2026-11-25

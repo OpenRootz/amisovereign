@@ -1,0 +1,11 @@
+id: parchment
+name: Parchment, LLC
+country: US
+kind: company
+owners:
+  - { org: instructure, share: "100%" }
+website: https://www.parchment.com
+notes: "Acquired by Instructure, completed 1 February 2024. Legal entity name not confirmed."
+sources:
+  - url: https://www.parchment.com/privacy-policy
+    updated_at: 2026-11-25

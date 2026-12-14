@@ -1,0 +1,13 @@
+id: altercation-company
+name: The Altercation Company Inc.
+country: CA
+kind: company
+website: https://augureai.ca
+notes: "Operates Augure; registered in Ontario, Canada (privacy policy and terms). The site states it has no US corporate parent and no US investors; owners are not published."
+sources:
+  - url: https://augureai.ca/privacy
+    updated_at: 2026-11-26
+  - url: https://augureai.ca/terms
+    updated_at: 2026-11-26
+  - url: https://augureai.ca/security
+    updated_at: 2026-11-26

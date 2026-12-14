@@ -1,0 +1,11 @@
+id: sendsmaily-ou
+name: Sendsmaily OÜ
+country: "EE"
+kind: company
+website: https://smaily.com
+notes: "Estonian registry code 12837097, Tallinn address per terms of service. Secondary sources disagree on shareholders (Smaily International OÜ is listed as a shareholder, and a holding company linked to the founder appears on the register). No controlling owner recorded."
+sources:
+  - url: https://smaily.com/terms-of-service/
+    updated_at: 2026-12-01
+  - url: https://smaily.com/privacy-policy/
+    updated_at: 2026-12-01

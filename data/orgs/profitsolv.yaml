@@ -1,0 +1,32 @@
+id: profitsolv
+name: ProfitSolv
+country: US
+kind: company
+owners:
+  - org: lightyear-capital
+    share: "presumed co-owner (formed by Lightyear in 2020; Lightyear retains a significant interest after the 2025 investment; control split not stated)"
+    certainty: presumed
+    sources:
+      - url: https://fintechfutures.com/?p=15216283
+        updated_at: 2026-11-26
+      - url: https://legaltechnology.com/rocket-matter-acquired-by-pe-company-launched-to-consolidate-billing-and-payments-software/
+        updated_at: 2026-11-26
+      - url: https://ftvcapital.com/2025/profitsolv-secures-strategic-investment-co-led-by-ftv-capital-and-existing-investor-lightyear-capital/
+        updated_at: 2026-11-26
+      - url: https://www.lawnext.com/2025/06/profitsolv-parent-to-multiple-law-practice-management-platforms-secures-substantial-strategic-investment.html
+        updated_at: 2026-12-05
+  - org: ftv-capital
+    share: "presumed co-owner (co-led the June 2025 strategic investment with Lightyear; stakes not disclosed)"
+    certainty: presumed
+    sources:
+      - url: https://ftvcapital.com/2025/profitsolv-secures-strategic-investment-co-led-by-ftv-capital-and-existing-investor-lightyear-capital/
+        updated_at: 2026-11-26
+      - url: https://www.lawnext.com/2025/06/profitsolv-parent-to-multiple-law-practice-management-platforms-secures-substantial-strategic-investment.html
+        updated_at: 2026-11-26
+website: https://www.profitsolv.com
+notes: "Billing and payments software roll-up (Rocket Matter, TimeSolv, ImagineTime, CosmoLex, Tabs3). Launched by Lightyear Capital in 2020; FTV Capital and Lightyear co-led a strategic investment announced 24 June 2025 (terms undisclosed)."
+sources:
+  - url: https://legaltechnology.com/rocket-matter-acquired-by-pe-company-launched-to-consolidate-billing-and-payments-software/
+    updated_at: 2026-11-25
+  - url: https://www.lawnext.com/2020/09/pioneering-cloud-practice-management-platform-rocket-matter-acquired-by-private-equity-firm.html
+    updated_at: 2026-11-25

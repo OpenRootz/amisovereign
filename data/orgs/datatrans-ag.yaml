@@ -1,0 +1,14 @@
+id: datatrans-ag
+name: Datatrans AG
+country: CH
+kind: company
+owners:
+  - { org: advent-international, share: "joint control (with Eurazeo; both acquired 100% of share capital in November 2021)", sources: [{ url: https://datatrans.ch/en/about/press/pr-advent-international-and-eurazeo-acquire-datatrans, updated_at: 2026-12-01 }] }
+  - { org: eurazeo, share: "joint control (with Advent International)", sources: [{ url: https://datatrans.ch/en/about/press/pr-advent-international-and-eurazeo-acquire-datatrans, updated_at: 2026-12-01 }] }
+website: https://www.datatrans.ch
+notes: "Zurich headquarters (Kreuzbuehlstrasse 26 per 2021 annual report). Some secondary sources say owned by Planet; the company's own release names Advent and Eurazeo. Datatrans is brand-merged into Planet."
+sources:
+  - url: https://datatrans.ch/en/about/press/pr-advent-international-and-eurazeo-acquire-datatrans
+    updated_at: 2026-12-01
+  - url: https://www.walderwyss.com/en/news/2021-11-11_sale-of-datatrans-ag-to-planet-payment-group
+    updated_at: 2026-12-01

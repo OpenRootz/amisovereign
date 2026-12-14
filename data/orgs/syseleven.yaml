@@ -1,0 +1,15 @@
+id: syseleven
+name: SysEleven GmbH
+country: DE
+kind: company
+owners:
+  - org: secunet
+    share: "majority (described as a subsidiary of secunet Security Networks AG; stake not stated)"
+    sources:
+      - url: https://www.tyme-group.com/en/security
+        updated_at: 2026-11-30
+website: https://www.syseleven.de
+notes: "Berlin-based cloud provider operating six georedundant data centres in Germany (ISO 27001 on BSI IT-Grundschutz basis, ISO 27017, ISO 27018, BSI C5), per a customer's security page."
+sources:
+  - url: https://www.tyme-group.com/en/security
+    updated_at: 2026-11-30

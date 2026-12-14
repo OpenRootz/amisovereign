@@ -1,0 +1,11 @@
+id: filemail-as
+name: Filemail AS
+country: "NO"
+kind: company
+website: https://www.filemail.com
+notes: "Norwegian AS per about page and a Bronnoysund subsidiary entry. Addresses conflict (Oslo vs Ski). Parent and ownership not confirmed."
+sources:
+  - url: https://www.filemail.com/about-us
+    updated_at: 2026-11-30
+  - url: https://virksomhet.brreg.no/en/oppslag/underenheter/893836942
+    updated_at: 2026-11-30

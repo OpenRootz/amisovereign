@@ -1,0 +1,11 @@
+id: strapi
+name: Strapi Solutions SAS
+country: FR
+kind: company
+website: https://strapi.io
+notes: "Copyright holder of the Strapi open-source CMS. Strapi Cloud is contracted by the US entity Strapi, Inc. (Strapi, Inc.); how the two companies are related is not stated in the cited sources. Copyright line in the repository LICENSE names Strapi Solutions SAS. Backed by Index Ventures, Accel and Stride.VC per company site; no controlling owner documented in the cited sources."
+sources:
+  - url: https://github.com/strapi/strapi/blob/develop/LICENSE
+    updated_at: 2026-11-25
+  - url: https://strapi.io/about-us
+    updated_at: 2026-11-25

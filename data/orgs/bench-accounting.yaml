@@ -1,0 +1,20 @@
+id: bench-accounting
+name: Bench Accounting USA Inc.
+country: US
+kind: company
+owners:
+  - org: employer-com
+    share: "presumed majority (Employer.com announced acquisition of Bench, Dec 2024; closing and parent of Bench Accounting USA Inc. not confirmed on a primary page)"
+    certainty: presumed
+    sources:
+      - url: https://techcrunch.com/2024/12/30/bench-to-be-acquired-after-abruptly-shutting-down
+        updated_at: 2026-11-26
+      - url: https://www.cpapracticeadvisor.com/2024/12/30/employer-com-set-to-acquire-bench-accounting/153755/
+        updated_at: 2026-11-26
+website: https://www.bench.co
+notes: "Current contracting entity per the Bench Terms of Service (last updated 3 March 2026): Bench Accounting USA Inc., a Delaware company with registered address in San Francisco, CA. Predecessor Bench Accounting (Vancouver, B.C.) shut down in Dec 2024 and filed for bankruptcy in Canada in January 2025 (debts over USD 65M); its assets were sold to Employer.com and operations resumed under it. Canadian legal seat is the historical entity, not the current contracting party."
+sources:
+  - url: https://www.bench.co/terms
+    updated_at: 2026-11-26
+  - url: https://en.wikipedia.org/wiki/Bench_Accounting
+    updated_at: 2026-11-26

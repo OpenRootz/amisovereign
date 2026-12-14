@@ -1,0 +1,22 @@
+id: gmo-pepabo
+name: GMO Pepabo, Inc.
+country: "JP"
+kind: company
+owners:
+  - org: gmo-internet-group
+    share: "presumed majority (consolidated subsidiary per JPX disclosure; percentage not confirmed)"
+    certainty: presumed
+    sources:
+      - url: https://www2.jpx.co.jp/disc/36330/140120250321597580.pdf
+        updated_at: 2026-12-01
+      - url: https://pdf.pepabo.com/other/pepabo_company_information_e.pdf
+        updated_at: 2026-12-01
+website: https://pepabo.com
+notes: "Tokyo Stock Exchange listed (TYO:3633). Runs the Lolipop! rental server and MuuMuu Domain brands. Sources name the parent as 'GMO Internet, Inc.', which was the name of today's GMO Internet Group, Inc. before 2022 (not the current GMO Internet, Inc. subsidiary); the parent is presumed to be GMO Internet Group, not confirmed. Restructuring into a holding company is announced for 1 April 2027."
+sources:
+  - url: https://www2.jpx.co.jp/disc/36330/140120250321597580.pdf
+    updated_at: 2026-12-01
+  - url: https://pdf.pepabo.com/other/pepabo_company_information_e.pdf
+    updated_at: 2026-12-01
+  - url: https://netshop.impress.co.jp/r/prtimes/items/000005602.000000136
+    updated_at: 2026-12-01

@@ -1,0 +1,16 @@
+id: lumapps
+name: "LumApps SAS"
+country: "FR"
+kind: company
+owners:
+  - org: bridgepoint
+    share: "majority"
+website: https://www.lumapps.com
+notes: "Bridgepoint funds took a majority stake in 2024 (TechCrunch). LumApps agreed to combine with Beekeeper AG (Zurich) in July 2025; the announcement says LumApps stays majority owned by Bridgepoint funds."
+sources:
+  - url: https://legal.lumapps.com/legal/lumapps-subcontractors-and-sub-processors?lang=en
+    updated_at: 2026-12-02
+  - url: https://techcrunch.com/2024/05/28/lumapps-the-french-intranet-superapp-sells-majority-stake-to-bridgepoint-in-a-650m-deal
+    updated_at: 2026-12-02
+  - url: https://www.lumapps.com/insights/news/lumapps-and-beekeeper-to-join-forces-creating-the-leading-employee-experience-platform-for-the-future-of-work
+    updated_at: 2026-12-02

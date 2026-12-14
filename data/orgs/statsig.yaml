@@ -1,0 +1,17 @@
+id: statsig
+name: Statsig, Inc.
+country: US
+kind: company
+owners:
+  - org: openai
+    share: "100% (acquisition completed per OpenAI announcement, September 2025)"
+    sources:
+      - url: https://openai.com/index/vijaye-raji-to-become-cto-of-applications-with-acquisition-of-statsig/
+        updated_at: 2026-12-05
+      - url: https://statsig.com/blog/openai-acquisition
+        updated_at: 2026-12-01
+website: https://www.statsig.com
+notes: "Seattle, Washington based per OpenAI announcement; OpenAI completed the acquisition in September 2025. The statsig.com privacy URL redirects to an Amplitude page that does not mention Statsig, so its entity name is not stated."
+sources:
+  - url: https://openai.com/index/vijaye-raji-to-become-cto-of-applications-with-acquisition-of-statsig/
+    updated_at: 2026-12-01

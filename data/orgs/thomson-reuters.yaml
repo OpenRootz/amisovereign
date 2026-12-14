@@ -1,0 +1,13 @@
+id: thomson-reuters
+name: Thomson Reuters Corporation
+country: CA
+kind: company
+owners:
+  - { org: woodbridge-company, share: "53%" }
+website: https://www.thomsonreuters.com
+notes: "Headquartered in Toronto. Controlled by The Woodbridge Company Limited, a holding company for the Thomson family."
+sources:
+  - url: https://en.wikipedia.org/wiki/Thomson_Reuters
+    updated_at: 2026-11-25
+  - url: https://www.thomsonreuters.com/en/privacy-statement.html
+    updated_at: 2026-11-25

@@ -1,0 +1,21 @@
+id: brokerbay
+name: BrokerBay Inc.
+country: CA
+kind: company
+owners:
+  - org: honeywell
+    share: "100% (acquired by Carrier Oct 2021 and folded into Supra; Honeywell bought Carrier Global Access Solutions incl. Supra in 2024; rebranded Supra One Jan 2026)"
+    sources:
+      - url: https://www.honeywell.com/us/en/news/press-releases/carrier-completes-acquisition-brokerbay-inc
+        updated_at: 2026-11-26
+      - url: https://www.honeywell.com/us/en/news/press-releases/honeywell-completes-acquisition-of-carriers-global-access-solutions-business-and-updates-2024-outlook
+        updated_at: 2026-11-26
+      - url: https://www.ncrmls.com/Supra-BrokerBay-Brand-Member-Comm_FAQ.pdf
+        updated_at: 2026-11-26
+website: https://brokerbay.com
+notes: "Toronto-based (366 Adelaide St W). Product renamed Supra One effective 27 Jan 2026, supported by Honeywell's Supra team."
+sources:
+  - url: https://brokerbay.com/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://www.ncrmls.com/Supra-BrokerBay-Brand-Member-Comm_FAQ.pdf
+    updated_at: 2026-11-26

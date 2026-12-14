@@ -1,0 +1,9 @@
+id: contao-association
+name: Contao Association
+country: CH
+kind: nonprofit
+website: https://contao.org
+notes: "Association that runs the Contao project; the legal notice gives its address as Lyss, Switzerland."
+sources:
+  - url: https://www.contao.org/en/legal-notice.html
+    updated_at: 2026-12-01

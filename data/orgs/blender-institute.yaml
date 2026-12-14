@@ -1,0 +1,13 @@
+id: blender-institute
+name: Blender Institute B.V.
+country: NL
+kind: company
+website: https://www.blender.org
+owners:
+  - { org: blender-foundation, share: "100%" }
+notes: Amsterdam company that runs Blender Studio under authority of Stichting Blender Foundation and describes itself as the Foundation's working company. The 100% share is not confirmed from a registry.
+sources:
+  - url: https://www.blender.org/about/institute
+    updated_at: 2026-11-25
+  - url: https://studio.blender.org/terms-and-conditions
+    updated_at: 2026-11-25

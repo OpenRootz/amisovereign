@@ -1,0 +1,10 @@
+id: poczta-polska
+name: Poczta Polska S.A.
+country: PL
+kind: company
+owners:
+  - { org: government-of-poland, share: "100%" }
+website: https://www.poczta-polska.pl
+sources:
+  - url: https://en.wikipedia.org/wiki/Poczta_Polska
+    updated_at: 2026-12-01

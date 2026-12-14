@@ -1,0 +1,11 @@
+id: trustpilot-group-plc
+name: Trustpilot Group plc
+country: DK
+kind: company
+website: https://www.trustpilot.com
+notes: "Country is the headquarters (Copenhagen); legal seat and incorporation were not stated in the cited sources. London Stock Exchange listed (ticker TRST) since March 2021 per Wikipedia. No controlling shareholder identified."
+sources:
+  - url: https://en.wikipedia.org/wiki/Trustpilot
+    updated_at: 2026-12-01
+  - url: https://www.trustpilot.com/about
+    updated_at: 2026-12-01

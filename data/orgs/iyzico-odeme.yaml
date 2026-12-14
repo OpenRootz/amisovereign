@@ -1,0 +1,11 @@
+id: iyzico-odeme
+name: iyzi ödeme ve Elektronik Para Hizmetleri Anonim Şirketi
+country: TR
+kind: company
+owners:
+  - { org: payu-fintech-holding, share: "99.98%" }
+website: https://www.iyzico.com
+notes: "Trade name iyzico. Shareholding table on the corporate governance page: PayU Fintech Holding B.V. 3,200,704,576 shares out of about 3,201,476,410 (the remaining 771,834 are held by the company itself). The chain above PayU Fintech Holding was not confirmed here."
+sources:
+  - url: https://www.iyzico.com/hakkimizda/kurumsal-yonetim/
+    updated_at: 2026-12-02

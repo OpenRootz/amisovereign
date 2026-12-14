@@ -1,0 +1,12 @@
+id: athenahealth
+name: athenahealth, Inc.
+country: US
+kind: company
+owners:
+  - { org: bain-capital, share: "joint control (split not published)" }
+  - { org: hellman-and-friedman, share: "joint control (split not published)" }
+website: https://www.athenahealth.com
+notes: "Acquired by Bain Capital and Hellman & Friedman in February 2022 (per Wikipedia)."
+sources:
+  - url: https://en.wikipedia.org/wiki/Athenahealth
+    updated_at: 2026-11-25

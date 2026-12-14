@@ -1,0 +1,19 @@
+id: litera
+name: Litera Microsystems
+country: US
+kind: company
+owners:
+  - org: hg-capital
+    share: "majority (acquired by Hg, stake not stated)"
+    sources:
+      - url: https://www.lawnext.com/2021/11/hg-doubles-down-on-its-investment-in-litera-to-drive-further-growth.html
+        updated_at: 2026-12-05
+      - url: https://hgcapital.com/insights/hg-invests-in-litera-microsystems
+        updated_at: 2026-11-26
+website: https://www.litera.com
+notes: "Headquartered in Chicago per secondary sources. Litera Group privacy notice (litera.com) says it applies to organizations held by Legal Holding Company, LLC and its subsidiaries; no source links that entity to Hg, so it is not recorded. Hg invested in Litera in 2019 (press reports say it bought from K1 Investment Management) and led a further majority investment in November 2021; LawNext refers to Hg having acquired Litera."
+sources:
+  - url: https://www.litera.com/privacy-policy
+    updated_at: 2026-11-26
+  - url: https://legaltechnology.com/breaking-news-hg-acquires-litera-microsystems/
+    updated_at: 2026-11-25

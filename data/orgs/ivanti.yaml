@@ -1,0 +1,11 @@
+id: ivanti
+name: Ivanti, Inc.
+country: US
+kind: company
+owners:
+  - { org: clearlake-capital, share: "majority" }
+website: https://www.ivanti.com
+notes: "Private company; Wikipedia names Clearlake Capital as controlling owner (no percentage given). Headquarters South Jordan, Utah. Legal entity name not confirmed."
+sources:
+  - url: https://en.wikipedia.org/wiki/Ivanti
+    updated_at: 2026-11-25

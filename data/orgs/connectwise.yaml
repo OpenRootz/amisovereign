@@ -1,0 +1,13 @@
+id: connectwise
+name: ConnectWise, LLC
+country: US
+kind: company
+owners:
+  - { org: thoma-bravo, share: "majority" }
+website: https://www.connectwise.com
+notes: "Acquired by Thoma Bravo in 2019 (estimated about 1.5 billion USD, terms undisclosed). No later ownership change stated in the cited sources. Privacy policy names ConnectWise, LLC and ConnectWise Ltd."
+sources:
+  - url: https://www.thomabravo.com/press-releases/connectwise-announces-pending-acquisition-by-thoma-bravo
+    updated_at: 2026-11-25
+  - url: https://www.connectwise.com/company/privacy-policy
+    updated_at: 2026-11-25

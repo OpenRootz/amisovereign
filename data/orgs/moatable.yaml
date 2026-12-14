@@ -1,0 +1,12 @@
+id: moatable
+name: Moatable, Inc.
+aliases: [Renren Inc.]
+country: KY
+kind: company
+website: https://www.moatable.com
+notes: "Cayman Islands company, principal office Phoenix, Arizona; formerly Renren Inc., renamed Moatable in June 2023. Listed; its 10-K says the largest shareholder is its founder, chairman and CEO, with a dual-class voting structure (person in notes only, no owner recorded). Subsidiaries: Lofty Inc. (real estate CRM), Trucker Path."
+sources:
+  - url: https://sec.gov/Archives/edgar/data/1509223/000141057824000425/mtbl-20231231x10k.htm
+    updated_at: 2026-11-26
+  - url: https://seekingalpha.com/pr/19376244-moatable-announces-name-change-from-renren-inc-to-moatable-inc
+    updated_at: 2026-11-26

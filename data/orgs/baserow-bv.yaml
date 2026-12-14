@@ -1,0 +1,13 @@
+id: baserow-bv
+name: Baserow B.V.
+country: NL
+kind: company
+website: https://baserow.io
+notes: "Dutch company behind Baserow (founded 2020, Bram Wiepjes). Seed round of EUR 5 million in July 2022 led by INKEF Capital with other investors; no controlling owner stated. City of seat differs between directory listings (Amsterdam, Soest, Zaandam); country NL is consistent. Terms give registered office Keurenplein 4, Amsterdam, KvK 81129254."
+sources:
+  - url: https://baserow.io/terms-and-conditions
+    updated_at: 2026-11-30
+  - url: https://github.com/baserow/baserow
+    updated_at: 2026-11-30
+  - url: https://baserow.io/about-us
+    updated_at: 2026-11-30

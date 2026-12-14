@@ -1,0 +1,17 @@
+id: plusgrade
+name: Plusgrade Inc.
+country: CA
+kind: company
+owners:
+  - org: general-atlantic
+    share: "majority (>50%)"
+    sources:
+      - url: https://thelogic.co/briefing/general-atlantic-buys-majority-stake-in-montreal-based-plusgrade/
+        updated_at: 2026-11-26
+      - url: https://www.osler.com/en/about-us/representative-work/caisse-de-depot-et-placement-du-quebec-6/
+        updated_at: 2026-11-26
+website: https://www.plusgrade.com
+notes: Montreal-based. General Atlantic took a majority stake (over 50%) in March 2024 per press and law-firm records; CDPQ remains a significant shareholder; Novacap and others hold stakes. Company has not itself published the cap table.
+sources:
+  - url: https://www.plusgrade.com/
+    updated_at: 2026-11-25

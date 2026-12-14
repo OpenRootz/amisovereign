@@ -1,0 +1,11 @@
+id: united-states-postal-service
+name: United States Postal Service
+country: US
+kind: public-body
+owners:
+  - { org: government-of-the-united-states, share: "100% (federal establishment; governed, not owned by shares)" }
+website: https://www.usps.com
+notes: "Independent establishment of the executive branch of the US government (39 U.S.C. 201, as cited on Wikipedia)."
+sources:
+  - url: https://en.wikipedia.org/wiki/United_States_Postal_Service
+    updated_at: 2026-12-01

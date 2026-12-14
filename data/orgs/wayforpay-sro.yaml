@@ -1,0 +1,11 @@
+id: wayforpay-sro
+name: WAYFORPAY s.r.o.
+country: "CZ"
+kind: company
+website: https://wayforpay.com
+notes: "Czech company, IČO 05903084, LEI 315700UBS26GS3MZ3D41 (EUID CZVROR.05903084), per the Czech business register. Ukrainian-founded payment service; no owner recorded."
+sources:
+  - url: https://ares.gov.cz/ekonomicke-subjekty?ico=05903084
+    updated_at: 2026-12-02
+  - url: https://help.wayforpay.com/view/755229227
+    updated_at: 2026-12-02

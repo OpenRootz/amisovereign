@@ -1,0 +1,11 @@
+id: zuora-inc
+name: Zuora, Inc.
+country: US
+kind: company
+owners:
+  - { org: silver-lake, share: "majority (take-private completed February 2025; GIC co-invested)", sources: [{ url: https://en.wikipedia.org/wiki/Zuora, updated_at: 2026-12-01 }] }
+website: https://www.zuora.com
+notes: "Redwood City, California. Founder and CEO Tien Tzuo rolled over a majority of his stake, per Wikipedia. Silver Lake and GIC share the controlling position. The exact split is not stated in the cited sources."
+sources:
+  - url: https://en.wikipedia.org/wiki/Zuora
+    updated_at: 2026-12-01

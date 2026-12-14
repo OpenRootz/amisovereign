@@ -1,0 +1,11 @@
+id: turnitin
+name: Turnitin, LLC
+country: US
+kind: company
+owners:
+  - { org: advance-publications, share: "100%" }
+website: https://www.turnitin.com
+notes: "Headquartered in Oakland, California (per Wikipedia). Privacy page is not covered by the cited sources."
+sources:
+  - url: https://en.wikipedia.org/wiki/Turnitin
+    updated_at: 2026-11-25

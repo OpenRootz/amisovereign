@@ -1,0 +1,11 @@
+id: northflank
+name: Northflank Ltd
+country: GB
+kind: company
+website: https://northflank.com
+notes: "Cloud deployment platform. Northflank Ltd is the data controller named in its privacy policy; Vendure's privacy policy lists Northflank under United Kingdom transfers."
+sources:
+  - url: https://northflank.com/legal/privacy
+    updated_at: 2026-12-05
+  - url: https://vendure.io/company/privacy-policy
+    updated_at: 2026-12-05

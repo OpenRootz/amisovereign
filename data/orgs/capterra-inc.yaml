@@ -1,0 +1,18 @@
+id: capterra-inc
+name: Capterra, Inc.
+country: US
+kind: company
+owners:
+  - org: g2-inc
+    share: "presumed majority (G2 agreed to acquire from Gartner, Jan 2026; closing not confirmed by a primary source)"
+    certainty: presumed
+    sources:
+      - url: https://en.wikipedia.org/wiki/Capterra
+        updated_at: 2026-12-01
+      - url: https://company.g2.com/news/g2-acquires-capterra-software-advice-getapp
+        updated_at: 2026-12-05
+website: https://www.capterra.com
+notes: "Founded 1999; acquired by Gartner in 2015 and sold to G2 in 2026 per Wikipedia. Virginia location per Wikipedia categories; current headquarters not stated in sources."
+sources:
+  - url: https://en.wikipedia.org/wiki/Capterra
+    updated_at: 2026-12-01

@@ -1,0 +1,15 @@
+id: worldstream-bv
+name: Worldstream B.V.
+country: NL
+kind: company
+owners:
+  - org: freshstream
+    share: "majority (company announcement, June 2024; exact stake not stated)"
+    sources:
+      - url: https://www.worldstream.com/en/freshstream-acquires-majority-stake-in-worldstream-and-strengthens-management-team
+        updated_at: 2026-12-01
+website: https://www.worldstream.com
+notes: "Dutch cloud infrastructure provider, seat in Naaldwijk (Industriestraat 53). Says it runs its own data centres; the city of those data centres is not stated in the cited sources."
+sources:
+  - url: https://www.worldstream.nl/en/about-us
+    updated_at: 2026-12-01

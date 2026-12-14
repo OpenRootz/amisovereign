@@ -1,0 +1,12 @@
+id: harvey
+name: Harvey AI Corporation
+aliases: [Counsel AI Corporation]
+country: US
+kind: company
+website: https://www.harvey.ai
+notes: "San Francisco headquarters per privacy policy; Dublin (Harvey AI Ireland Limited) as EU contact. Wikipedia names the developer as Counsel AI Corporation; the legal name used here is from the privacy policy. Investors include OpenAI Startup Fund, Sequoia, Kleiner Perkins, a16z and GIC; no controlling owner identified."
+sources:
+  - url: https://www.harvey.ai/privacy
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Harvey_(software)
+    updated_at: 2026-11-25

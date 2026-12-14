@@ -1,0 +1,15 @@
+id: linn-systems-ltd
+name: "Linn Systems Ltd"
+country: GB
+kind: company
+owners:
+  - org: marlin-equity-partners
+    share: "majority"
+    sources:
+      - url: https://www.linnworks.com/news/linnworks-investment-marlin-equity-partners/
+        updated_at: 2026-12-01
+website: https://www.linnworks.com
+notes: "Operates Linnworks (company number 06784391 per linnworks.com/contact). Legal name and Chichester registered office taken from a third-party register mirror."
+sources:
+  - url: https://www.linnworks.com/contact/
+    updated_at: 2026-12-01

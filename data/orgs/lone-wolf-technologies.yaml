@@ -1,0 +1,18 @@
+id: lone-wolf-technologies
+name: Lone Wolf Technologies Inc.
+country: US
+kind: company
+owners:
+  - org: stone-point-capital
+    share: "presumed (Stone Point Capital is lead institutional investor since Oct 2020; control and stake not stated)"
+    certainty: presumed
+    sources:
+      - url: https://www.stonepoint.com/news/lone-wolf-announces-strategic-investment-from-stone-point-capital-to-accelerate-growth/
+        updated_at: 2026-11-26
+      - url: https://inman.com/2020/10/23/vista-equity-partners-sells-stake-in-lone-wolf
+        updated_at: 2026-11-26
+website: https://lwolf.com
+notes: "Stone Point Capital (US private equity) became lead institutional investor in Oct 2020, after Vista Equity Partners exited. Terms and stake not disclosed, so the link is presumed."
+sources:
+  - url: https://lwolf.com/press-releases/lone-wolf-acquires-liondesk-and-homespotter-expanding-real-estates-leading-end-to-end-technology-suite
+    updated_at: 2026-11-25

@@ -1,0 +1,11 @@
+id: kfw
+name: KfW (Kreditanstalt für Wiederaufbau)
+country: DE
+kind: public-body
+owners:
+  - { org: bundesrepublik-deutschland, share: "80%" }
+website: https://www.kfw.de
+notes: "Owned by the Federal Republic of Germany (80%) and the German states (20%) per Wikipedia; the Laender share is not recorded separately."
+sources:
+  - url: https://en.wikipedia.org/wiki/KfW
+    updated_at: 2026-12-01

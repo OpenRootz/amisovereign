@@ -1,0 +1,16 @@
+id: ab-tasty
+name: AB Tasty SAS
+country: FR
+kind: company
+owners:
+  - org: wingify
+    share: "presumed majority (combination with Wingify announced Jan 2026, subject to closing; Everstone to keep majority control per TechCrunch; closing not confirmed)"
+    certainty: presumed
+    sources:
+      - url: https://techcrunch.com/2026/01/20/everstone-combines-wingify-ab-tasty-for-100m-digital-experience-optimization-platform/
+        updated_at: 2026-12-01
+website: https://www.abtasty.com
+notes: "French company (SAS); country not stated in the cited sources, legal seat not confirmed on the cited sources. Sources differ on whether AB Tasty was acquired by Wingify or combined under Everstone; the press reports are the only basis."
+sources:
+  - url: https://techcrunch.com/2026/01/20/everstone-combines-wingify-ab-tasty-for-100m-digital-experience-optimization-platform/
+    updated_at: 2026-12-01

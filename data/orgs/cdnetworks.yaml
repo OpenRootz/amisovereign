@@ -1,0 +1,15 @@
+id: cdnetworks
+name: CDNetworks Co., Ltd.
+country: KR
+kind: company
+owners:
+  - org: wangsu-science-technology
+    share: "100%"
+    sources:
+      - url: https://en.wikipedia.org/wiki/CDNetworks
+        updated_at: 2026-12-01
+website: https://www.cdnetworks.com
+notes: "Wikipedia: Wangsu Science & Technology bought 100% of CDNetworks from KDDI on 26 March 2017. Headquarters moved from Hong Kong to Singapore at end of 2018. Korean legal seat taken from the company name, not confirmed in a register."
+sources:
+  - url: https://www.cdnetworks.com/
+    updated_at: 2026-12-01

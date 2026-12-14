@@ -1,0 +1,18 @@
+id: modern-campus
+name: Modern Campus
+country: US
+kind: company
+owners:
+  - org: providence-equity-partners
+    share: "presumed majority (majority growth investment, Aug 2025; control stake not stated on Providence release)"
+    certainty: presumed
+    sources:
+      - url: https://www.provequity.com/news/modern-campus-announces-growth-investment-providence
+        updated_at: 2026-12-01
+      - url: https://www.businesswire.com/news/home/20250825602347/en
+        updated_at: 2026-12-01
+website: https://www.moderncampus.com
+notes: "Camarillo, California per secondary sources (one lists a Toronto address). Acalog came via the 2021 Digarc purchase. Sources conflict on whether Riverside Company or Providence is majority owner after 2025. The Providence release is followed. The privacy page is not covered by the cited sources."
+sources:
+  - url: https://www.businesswire.com/news/home/20250825602347/en
+    updated_at: 2026-12-01

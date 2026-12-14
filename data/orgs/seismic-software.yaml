@@ -1,0 +1,13 @@
+id: seismic-software
+name: Seismic Software, Inc.
+country: US
+kind: company
+owners:
+  - { org: permira, share: "controlling" }
+website: https://www.seismic.com
+notes: "San Diego headquarters. Permira-advised funds are the controlling shareholder per GeekWire (Feb-Aug 2026 coverage). Merged with Highspot on 2026-08-18 (product now branded Highspot by Seismic). Share percentage not confirmed."
+sources:
+  - url: https://www.geekwire.com/2026/seismic-completes-highspot-merger-says-seattle-will-remain-an-rd-location/
+    updated_at: 2026-11-25
+  - url: https://www.permira.com/news-and-insights/announcements/seismic-completes-merger-with-highspot-to-create-a-new-leader-in-go-to-market-performance
+    updated_at: 2026-11-25

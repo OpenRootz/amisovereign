@@ -1,0 +1,19 @@
+id: x-corp
+name: X Corp.
+country: US
+kind: company
+owners:
+  - org: xai
+    share: "100% (acquired by xAI in all-stock deal, March 2025)"
+    sources:
+      - url: https://techcrunch.com/2025/03/28/elon-musk-says-xai-acquired-x/
+        updated_at: 2026-12-05
+website: https://x.com
+notes: "Headquarters given as Bastrop, Texas in Wikipedia (move date not stated). Operates the X platform and X Ads. The ownership chain continues to xAI and SpaceX."
+sources:
+  - url: https://en.wikipedia.org/wiki/X_(social_network)
+    updated_at: 2026-12-01
+screening_cleared:
+  - { regime: gb, reference: "RUS3824", note: "Russian Holding Intelligent Computer Systems (alias X Holding); unrelated to X Corp." }
+  - { regime: ua, reference: "NK-Yb3SXm8wAwwfJH2qQ4DxGF", note: "Russian JSC «X-Holding»; unrelated to X Corp." }
+  - { regime: ua, reference: "NK-eUMYtVMbj4owy7F6gKJX3V", note: "Russian LLC «X Holding»; unrelated to X Corp." }

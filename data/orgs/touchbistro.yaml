@@ -1,0 +1,13 @@
+id: touchbistro
+name: TouchBistro Inc.
+country: CA
+kind: company
+owners:
+  - { org: harris-computer, share: "100%" }
+website: https://www.touchbistro.com
+notes: Headquartered in Toronto per the privacy notice (Toronto address). Acquisition by Harris Computer reported in July 2026.
+sources:
+  - url: https://www.touchbistro.com/privacy-policy/
+    updated_at: 2026-11-25
+  - url: https://betakit.com/touchbistro-acquired-by-subsidiary-of-constellation-software/
+    updated_at: 2026-11-25

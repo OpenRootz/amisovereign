@@ -1,0 +1,20 @@
+id: yoomoney-nko
+name: "ООО НКО «ЮМани»"
+aliases: ["YooMoney", "NKO YooMoney", "LLC NKO YooMoney", "ЮMoney", "ЮМани"]
+country: RU
+kind: company
+sanctions:
+  - regime: ua
+    program: "Ukraine NSDC decision enacted by presidential decree 340/2024 (first listed 203/2021). Same INN 7750005725"
+    sources:
+      - url: https://www.opensanctions.org/entities/NK-Kvm6ie3gDXawKW8YPqzmvH/
+        updated_at: 2026-12-02
+website: https://yoomoney.ru
+notes: "US OFAC lists a related company, LLC YooMoney (SDN 34597, INN 7736554890), not this NKO (INN 7750005725). Non-bank credit organisation (НКО) operating ЮMoney. The homepage footer names this legal entity. No controlling owner is documented in the cited sources: the Bank of Russia page lists the company as active, with ОГРН 1127711000031 and share capital of 90 million roubles, but shows no list of participants."
+sources:
+  - url: https://yoomoney.ru/
+    updated_at: 2026-12-01
+  - url: https://cbr.ru/finorg/foinfo/?ogrn=1127711000031
+    updated_at: 2026-12-01
+screening_cleared:
+  - { regime: us-ofac, reference: "34597", note: "LLC YooMoney, INN 7736554890; a different legal entity from this NKO (INN 7750005725)" }

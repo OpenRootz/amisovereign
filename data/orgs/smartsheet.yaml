@@ -1,0 +1,14 @@
+id: smartsheet
+name: Smartsheet Inc.
+country: US
+kind: company
+website: https://www.smartsheet.com
+owners:
+  - { org: blackstone, share: "not disclosed", control: true }
+  - { org: vista-equity-partners, share: "not disclosed", control: true }
+notes: "Bellevue, Washington. Taken private January 2025 by funds managed by Blackstone and Vista Equity Partners (about 8.4bn USD). Split between the two not disclosed in sources."
+sources:
+  - url: https://www.smartsheet.com/content-center/news/blackstone-and-vista-equity-partners-complete-acquisition-smartsheet
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Smartsheet
+    updated_at: 2026-11-25

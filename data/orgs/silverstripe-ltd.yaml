@@ -1,0 +1,11 @@
+id: silverstripe-ltd
+name: Silverstripe Ltd
+country: "NZ"
+kind: company
+website: https://www.silverstripe.org
+notes: "Privately held company headquartered in Wellington, New Zealand, per its own pages. No owner or parent company documented in the cited sources."
+sources:
+  - url: https://demo.silverstripe.org/about/silverstripe-ltd
+    updated_at: 2026-12-01
+  - url: https://github.com/silverstripe/silverstripe-framework
+    updated_at: 2026-12-01

@@ -1,0 +1,13 @@
+id: j2-global-canada
+name: J2 Global Canada, Inc.
+country: CA
+kind: company
+owners:
+  - { org: ziff-davis, share: "majority (privacy policy says the email marketing businesses are owned by Ziff Davis, Inc.; percentage not stated)" }
+website: https://www.smtp.com
+notes: "Contracting entity for SMTP.com per its terms of service (name as written there). Canada is taken from the name and the Ontario governing-law clause for non-US billing; the incorporation document was not confirmed."
+sources:
+  - url: https://www.smtp.com/policies/terms-and-conditions/
+    updated_at: 2026-12-02
+  - url: https://www.smtp.com/policies/privacy-policy/
+    updated_at: 2026-12-02

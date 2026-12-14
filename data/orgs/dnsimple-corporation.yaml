@@ -1,0 +1,11 @@
+id: dnsimple-corporation
+name: DNSimple Corporation
+country: "US"
+kind: company
+website: https://dnsimple.com
+notes: "Contracting entity named in DNSimple's terms; the trustee services agreement describes it as a Florida corporation. Current owners not stated; a secondary source gives a Boston address (unconfirmed)."
+sources:
+  - url: https://dnsimple.com/trustee-services-agreement
+    updated_at: 2026-12-01
+  - url: https://dnsimple.com/terms
+    updated_at: 2026-12-01

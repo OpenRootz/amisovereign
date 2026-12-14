@@ -1,0 +1,11 @@
+id: inxmail-gmbh
+name: Inxmail GmbH
+country: DE
+kind: company
+website: https://www.inxmail.com
+notes: "Registered seat Freiburg, commercial register HRB 5870 (Freiburg district court). Company describes itself as owner-managed; no parent company named. Not a Spotler brand (only an integration exists)."
+sources:
+  - url: https://www.inxmail.de/en/legal-notice/
+    updated_at: 2026-12-01
+  - url: https://www.inxmail.de/en/company/
+    updated_at: 2026-12-01

@@ -1,0 +1,20 @@
+id: personify
+name: Personify, Inc.
+country: US
+kind: company
+owners:
+  - org: momentive-software
+    share: "100%"
+    sources:
+      - url: https://www.pamlicocapital.com/news/momentive-software-accelerates-mission-driven-innovation-with-strategic-acquisition-of-personify
+        updated_at: 2026-11-26
+      - url: https://momentivesoftware.com/press-releases/personify-acquisition/
+        updated_at: 2026-11-26
+notes: "Headquarters Austin, Texas per its privacy policy; state of incorporation not stated. Owns Wild Apricot and MemberClicks. Acquired by Momentive Software in January 2026 (terms undisclosed); previously backed by Pamlico Capital (2018) and Rubicon Technology Partners."
+sources:
+  - url: https://personifycorp.com/privacy-policy/
+    updated_at: 2026-11-25
+  - url: https://www.pamlicocapital.com/news/momentive-software-accelerates-mission-driven-innovation-with-strategic-acquisition-of-personify
+    updated_at: 2026-11-26
+  - url: https://momentivesoftware.com/press-releases/personify-acquisition/
+    updated_at: 2026-11-26

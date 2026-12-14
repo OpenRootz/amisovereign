@@ -1,0 +1,18 @@
+id: rtcomm-jsc
+name: "АО «РТКомм.РУ» (JSC RTComm.RU)"
+aliases: ["RTComm.RU", "JSC RTComm.Ru", "АО «РТКомм.Ру»"]
+country: RU
+kind: company
+sanctions:
+  - regime: ua
+    program: "Ukraine NSDC decision enacted by presidential decree 494/2026. Same INN 7708126998"
+    sources:
+      - url: https://www.opensanctions.org/entities/NK-oH29D5NEj5p3tjuqxgXQKa/
+        updated_at: 2026-12-02
+website: https://www.rtcomm.ru
+notes: "Legal entity in the site footer and contacts page. Registered and office address: 108811 Moscow, Kievskoe shosse 22nd km, domovladenie 6 building 1. INN 7708126998. Part of the 'Компания РТКОММ' group per the site; no parent or owner stated. The Rostelecom link on the site is a service link only."
+sources:
+  - url: https://www.rtcomm.ru/contacts
+    updated_at: 2026-12-02
+  - url: https://www.rtcomm.ru/about
+    updated_at: 2026-12-02

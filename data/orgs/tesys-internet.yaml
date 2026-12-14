@@ -1,0 +1,17 @@
+id: tesys-internet
+name: Tesys Internet S.L.U.
+country: ES
+kind: company
+owners:
+  - org: ionos
+    share: "majority (member of the IONOS group per its legal page; stake not stated)"
+    sources:
+      - url: https://www.piensasolutions.com/legal
+        updated_at: 2026-12-05
+      - url: https://www.piensasolutions.com/
+        updated_at: 2026-12-01
+website: https://www.piensasolutions.com
+notes: "Legal page: NIF B-26309096; domicilio social Circunde 16, Poligono Industrial La Portalada, Logrono (La Rioja); Registro Mercantil de La Rioja, tomo 477, folio 76, hoja LO-7211. Incorporated 3 Nov 2000 per legal page. Brand: Piensa Solutions."
+sources:
+  - url: https://www.piensasolutions.com/legal
+    updated_at: 2026-12-01

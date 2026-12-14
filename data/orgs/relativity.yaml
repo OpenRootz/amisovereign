@@ -1,0 +1,22 @@
+id: relativity
+name: Relativity ODA LLC
+country: US
+kind: company
+owners:
+  - org: silver-lake
+    share: "significant minority; largest shareholder since March 2021 (valuation about USD 3.6 billion)"
+    control: false
+    sources:
+      - url: https://www.silverlake.com/relativity-announces-strategic-investment-from-silver-lake/
+        updated_at: 2026-11-26
+      - url: https://lawnext.com/2021/03/investment-in-relativity-puts-the-e-discovery-companys-valuation-at-reported-3-6-billion.html
+        updated_at: 2026-11-26
+website: https://www.relativity.com
+notes: "E-discovery vendor (formerly kCura). Silver Lake took a significant minority stake in March 2021 and became the largest shareholder with board seats; ICONIQ Growth remained a key shareholder. No controlling owner identified. Legal entity name not confirmed. Ownership changes after 2021 not confirmed."
+sources:
+  - url: https://www.relativity.com/news-events/press-release-relativity-announces-strategic-investment-from-silver-lake/
+    updated_at: 2026-11-25
+  - url: https://www.silverlake.com/relativity-announces-strategic-investment-from-silver-lake/
+    updated_at: 2026-11-26
+  - url: https://lawnext.com/2021/03/investment-in-relativity-puts-the-e-discovery-companys-valuation-at-reported-3-6-billion.html
+    updated_at: 2026-11-26

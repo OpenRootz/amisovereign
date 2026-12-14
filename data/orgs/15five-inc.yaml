@@ -1,0 +1,9 @@
+id: 15five-inc
+name: "15Five, Inc."
+country: US
+kind: company
+website: https://www.15five.com
+notes: "Country inferred from San Francisco postal address and CCPA references in privacy policy (incorporation not stated). Ownership not established in the cited sources."
+sources:
+  - url: https://www.15five.com/privacy
+    updated_at: 2026-11-25

@@ -1,0 +1,17 @@
+id: internetx-gmbh
+name: InterNetX GmbH
+country: DE
+kind: company
+owners:
+  - org: united-internet
+    share: "majority indirectly via IONOS SE (subsidiary of United Internet; stake not stated)"
+    sources:
+      - url: https://report.united-internet.de/annual-report/2024/management-report/group-and-company-profile/business-model.html
+        updated_at: 2026-12-05
+      - url: https://report.united-internet.de/annual-report/2019/management-report/group-and-company-profile.html
+        updated_at: 2026-12-01
+website: https://www.internetx.com
+notes: "Registered at Regensburg, Germany (imprint, Handelsregister HRB 7142). Listed among United Internet subsidiaries in its 2019 annual report; current ownership not confirmed."
+sources:
+  - url: https://www.internetx.com/impressum
+    updated_at: 2026-12-01

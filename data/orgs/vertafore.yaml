@@ -1,0 +1,13 @@
+id: vertafore
+name: Vertafore, Inc.
+country: US
+kind: company
+owners:
+  - { org: roper-technologies, share: "100%" }
+website: https://www.vertafore.com
+notes: "Denver, Colorado. Acquired by Roper Technologies for about USD 5.35 billion, completed 3 September 2020. Previously owned by Bain Capital and Vista Equity Partners."
+sources:
+  - url: https://www.businesswire.com/news/home/20200813005244/en/Vertafore-Acquired-Roper-Technologies
+    updated_at: 2026-11-25
+  - url: https://www.vertafore.com/privacy-policy
+    updated_at: 2026-11-25

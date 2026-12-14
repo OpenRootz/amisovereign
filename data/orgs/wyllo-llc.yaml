@@ -1,0 +1,18 @@
+id: wyllo-llc
+name: Wyllo LLC
+country: "US"
+kind: company
+website: https://wyllo.ai
+owners:
+  - org: psg-equity
+    share: "presumed (PSG Equity portfolio page lists Wyllo as invested 2020; stake and control not stated)"
+    certainty: presumed
+    sources:
+      - url: https://psgequity.com/portfolio/wyllo
+        updated_at: 2026-12-02
+notes: "Formerly NoFraud (rebranded March 2026). The wyllo.ai terms name Wyllo LLC as the contracting entity with Delaware governing law; state of formation not stated. PSG Equity lists Wyllo in its portfolio as majority investor (portfolio page)."
+sources:
+  - url: https://wyllo.ai/terms/
+    updated_at: 2026-12-02
+  - url: https://psgequity.com/portfolio/wyllo
+    updated_at: 2026-12-02

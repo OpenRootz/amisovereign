@@ -1,0 +1,13 @@
+id: one-and-one-mail-media
+name: 1&1 Mail & Media GmbH
+country: DE
+kind: company
+owners:
+  - { org: united-internet, share: "majority" }
+website: https://web.de
+notes: Operates WEB.DE and GMX mail. Lobby register (2026) says the company belongs to the United Internet group; name may now be 1&1 Mail & Media Applications SE.
+sources:
+  - url: https://web.de/impressum/
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/WEB.DE
+    updated_at: 2026-11-25

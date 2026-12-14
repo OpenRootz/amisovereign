@@ -1,0 +1,14 @@
+id: mondial-relay
+name: Mondial Relay SAS
+country: FR
+kind: company
+owners:
+  - org: inpost
+    share: "majority (acquisition completed 1 July 2021; stake not stated)"
+    sources:
+      - url: https://bliskociebie.inpost.pl/en/news-inpost-completes-acquisition-mondial-relay
+        updated_at: 2026-12-05
+notes: "Parcel-point network founded in 1997 as the parcel division of 3SI Group; sold by the Otto Group to InPost. Exact legal name not confirmed."
+sources:
+  - url: https://en.wikipedia.org/wiki/Mondial_Relay
+    updated_at: 2026-12-01

@@ -1,0 +1,23 @@
+id: beget
+name: Beget LLC
+country: RU
+kind: company
+sanctions:
+  - regime: eu
+    since: 2026-07-23
+    program: "UKR. Listed as «Beget» LLC, St. Petersburg, OGRN 1077847645590"
+    reference: "EU.17622.37"
+    sources:
+      - url: https://data.europa.eu/data/datasets/consolidated-list-of-persons-groups-and-entities-subject-to-eu-financial-sanctions
+        updated_at: 2026-12-02
+  - regime: ch
+    since: 2026-11-04
+    program: "Ordinance on Measures connected with the Situation in Ukraine, annex 8"
+    reference: "113735"
+    sources:
+      - url: https://www.sesam.search.admin.ch/sesam-search-web/pages/search.xhtml
+        updated_at: 2026-12-02
+notes: "Registered as OOO Beget in the RBC company register. No owner data is documented in the cited sources, so none is recorded."
+sources:
+  - url: https://companies.rbc.ru/id/1077847645590-ooo-beget/
+    updated_at: 2026-12-01

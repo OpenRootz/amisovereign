@@ -1,0 +1,57 @@
+id: t-bank
+name: "АО «Т-Банк» (T-Bank, formerly Tinkoff Bank)"
+aliases: ["T-Bank", "T-Bank JSC", "TBank", "Tinkoff Bank", "JSC Tinkoff Bank", "АО «Т-Банк»", "Т-Банк", "Тинькофф Банк"]
+country: RU
+kind: company
+sanctions:
+  - regime: us-ofac
+    program: "RUSSIA-EO14024; UKRAINE-EO13662"
+    reference: "44259"
+    sources:
+      - url: https://sanctionssearch.ofac.treas.gov/Details.aspx?id=44259
+        updated_at: 2026-12-02
+  - regime: eu
+    since: 2025-03-15
+    program: "UKR, Council Implementing Regulation (EU) 2025/527"
+    reference: "EU.9769.40"
+    sources:
+      - url: https://data.europa.eu/data/datasets/consolidated-list-of-persons-groups-and-entities-subject-to-eu-financial-sanctions
+        updated_at: 2026-12-02
+  - regime: gb
+    since: 2023-05-18
+    program: "The Russia (Sanctions) (EU Exit) Regulations 2019"
+    reference: "RUS1859"
+    sources:
+      - url: https://www.gov.uk/government/publications/the-uk-sanctions-list
+        updated_at: 2026-12-02
+  - regime: ch
+    since: 2023-03-02
+    program: "Ordinance on Measures connected with the Situation in Ukraine, annex 8"
+    reference: "60640"
+    sources:
+      - url: https://www.sesam.search.admin.ch/sesam-search-web/pages/search.xhtml
+        updated_at: 2026-12-02
+  - regime: ca
+    since: 2023-07-19
+    program: "Special Economic Measures (Russia) Regulations, Schedule 1 Part 2"
+    sources:
+      - url: https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng
+        updated_at: 2026-12-02
+  - regime: jp
+    program: "Asset freeze, specified Russian banks"
+    sources:
+      - url: https://www.mof.go.jp/policy/international_policy/gaitame_kawase/gaitame/economic_sanctions/list.html
+        updated_at: 2026-12-02
+owners:
+  - org: interros
+    share: "presumed majority (Wikipedia: taken over by Interros after 2022; 2022 purchase reported was 35% of TCS Group holding)"
+    certainty: presumed
+    sources:
+      - url: https://en.wikipedia.org/wiki/T-Bank
+        updated_at: 2026-12-02
+notes: "Parent of the Cloud group (CloudPayments, CloudKassir, CloudTips) per cloudpayments.ru/about. Legal form and registration taken from Wikipedia, not from a T-Bank primary page."
+sources:
+  - url: https://en.wikipedia.org/wiki/T-Bank
+    updated_at: 2026-12-02
+  - url: https://cloudpayments.ru/about/
+    updated_at: 2026-12-02

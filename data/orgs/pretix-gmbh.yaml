@@ -1,0 +1,9 @@
+id: pretix-gmbh
+name: pretix GmbH
+country: DE
+kind: company
+website: https://pretix.eu
+notes: "Heidelberg-based. Formerly rami.io GmbH; renamed to pretix GmbH in July 2025 per the company's notice. No controlling owner stated in sources."
+sources:
+  - url: https://rami.io/
+    updated_at: 2026-11-30

@@ -1,0 +1,15 @@
+id: seeweb-srl
+name: Seeweb S.r.l.
+country: IT
+kind: company
+website: https://www.seeweb.it
+notes: "VAT 02043220603 per Seeweb site. Seeweb states it is part of the DHH group."
+owners:
+  - org: dominion-hosting-holding
+    share: "majority (part of DHH since 2020; stake not stated)"
+    sources:
+      - url: https://www.seeweb.it/en/company/the-dhh-group
+        updated_at: 2026-12-05
+sources:
+  - url: https://www.seeweb.it/en/company/our-contacts
+    updated_at: 2026-11-30

@@ -1,0 +1,18 @@
+id: optimizely
+name: Optimizely North America Inc.
+country: US
+kind: company
+owners:
+  - org: insight-partners
+    share: "presumed majority (Insight Partners sponsored the 2018 Episerver investment and 2020 Optimizely deal; current stake not stated)"
+    certainty: presumed
+    sources:
+      - url: https://www.optimizely.com/company/press/insight-venture-partners-invests-in-episerver
+        updated_at: 2026-12-01
+      - url: https://techcrunch.com/2020/09/03/episerver-acquires-optimizely/
+        updated_at: 2026-12-01
+website: https://www.optimizely.com
+notes: "Operating entity taken from the privacy notice (Optimizely North America Inc. located in the US; Optimizely AB and Optimizely GmbH also named). Chain: Insight Partners controls Episerver, which acquired Optimizely in 2020. Current stake not confirmed."
+sources:
+  - url: https://www.optimizely.com/legal/privacy/
+    updated_at: 2026-12-01

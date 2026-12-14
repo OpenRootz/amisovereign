@@ -1,0 +1,17 @@
+id: fasthosts-internet-limited
+name: Fasthosts Internet Limited
+country: GB
+kind: company
+owners:
+  - org: ionos
+    share: "majority (subsidiary of IONOS SE per United Internet 2022 annual report; percentage not stated)"
+    sources:
+      - url: https://report.united-internet.de/annual-report/2022/management-report/group-and-company-profile/business-model.html
+        updated_at: 2026-12-05
+      - url: https://report.united-internet.de/annual-report/2022/management-report/group-and-company-profile/business-model.html
+        updated_at: 2026-12-05
+website: https://www.fasthosts.co.uk
+notes: "UK company named with 1&1 Internet Limited among the UK entities of United Internet AG (fasthosts.co.uk tax strategy page). Companies House number 03656438, not confirmed. Gloucester address not confirmed."
+sources:
+  - url: https://www.fasthosts.co.uk/terms/tax-strategy
+    updated_at: 2026-12-01

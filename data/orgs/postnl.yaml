@@ -1,0 +1,9 @@
+id: postnl
+name: PostNL N.V.
+country: NL
+kind: company
+website: https://www.postnl.nl
+notes: "Publicly listed on Euronext Amsterdam. No controlling shareholder is documented in the cited sources (Wikipedia does not give a shareholder table); no owner is recorded. Formerly TNT N.V."
+sources:
+  - url: https://en.wikipedia.org/wiki/PostNL
+    updated_at: 2026-12-01

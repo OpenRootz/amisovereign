@@ -1,0 +1,14 @@
+id: curious-four
+name: Curious Four (dba UserVoice)
+country: US
+kind: company
+website: https://www.uservoice.com
+notes: "UserVoice privacy policy names Curious Four dba UserVoice, Wilmington, DE. Acquired by the software holding company Curious on 2025-11-05 per its own announcement."
+owners:
+  - org: curious
+    sources:
+      - url: https://www.curious.vc/post/announcing-our-acquisition-of-uservoice
+        updated_at: 2026-12-02
+sources:
+  - url: https://www.uservoice.com/privacy
+    updated_at: 2026-12-01

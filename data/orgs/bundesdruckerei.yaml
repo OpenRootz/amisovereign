@@ -1,0 +1,11 @@
+id: bundesdruckerei
+name: Bundesdruckerei GmbH
+country: DE
+kind: company
+owners:
+  - { org: bundesrepublik-deutschland, share: "100% (indirect, via Bundesdruckerei Gruppe GmbH)" }
+website: https://www.bundesdruckerei.de
+notes: "Federal printing and digital-identity group. The group company is wholly owned by the federal government per the group page."
+sources:
+  - url: https://www.bundesdruckerei.de/en/group/group-structure
+    updated_at: 2026-12-01

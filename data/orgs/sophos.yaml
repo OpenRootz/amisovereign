@@ -1,0 +1,13 @@
+id: sophos
+name: Sophos Limited
+country: GB
+kind: company
+owners:
+  - { org: thoma-bravo, share: "100%" }
+website: https://www.sophos.com
+notes: "Taken private by Thoma Bravo (US PE) in March 2020, previously LSE-listed. Registered office Abingdon, England. Acquired Arco Cyber and SecureWorks (2025) per Wikipedia."
+sources:
+  - url: https://en.wikipedia.org/wiki/Sophos
+    updated_at: 2026-11-25
+  - url: https://www.sophos.com/en-us/legal/sophos-group-privacy-notice
+    updated_at: 2026-11-25

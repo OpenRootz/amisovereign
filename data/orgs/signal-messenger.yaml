@@ -1,0 +1,9 @@
+id: signal-messenger
+name: Signal Messenger LLC
+country: US
+kind: company
+owners:
+  - { org: signal-foundation, share: "100%" }
+website: https://signal.org
+sources:
+  - url: https://en.wikipedia.org/wiki/Signal_(software)

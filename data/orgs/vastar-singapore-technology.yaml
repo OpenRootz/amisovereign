@@ -1,0 +1,16 @@
+id: vastar-singapore-technology
+name: Vastar Singapore Technology Pte. Ltd.
+country: "SG"
+kind: company
+website: https://www.17track.net
+owners:
+  - org: dianxiaomi
+    share: "presumed (17TRACK privacy policy names Dianxiaomi as the operating entity outside mainland China; ownership not stated)"
+    certainty: presumed
+    sources:
+      - url: https://www.17track.net/en/about/privacy
+        updated_at: 2026-12-02
+notes: "Named in the 17TRACK privacy policy as the entity responsible for users outside mainland China; users in mainland China are served by Demon Network Tech Co., Ltd."
+sources:
+  - url: https://www.17track.net/en/about/privacy
+    updated_at: 2026-12-02

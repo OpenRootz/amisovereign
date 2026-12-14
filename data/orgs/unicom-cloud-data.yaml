@@ -1,0 +1,18 @@
+id: unicom-cloud-data
+name: 联通云数据有限公司 (Unicom Cloud Data Co., Ltd.)
+country: CN
+kind: company
+owners:
+  - org: china-united-network-communications
+    share: "presumed majority (cucloud.cn says Unicom Cloud is a China Unicom brand; developer's shareholder not stated)"
+    certainty: presumed
+    sources:
+      - url: https://cucloud.cn/
+        updated_at: 2026-12-02
+      - url: https://en.wikipedia.org/wiki/China_Unicom
+        updated_at: 2026-12-02
+website: https://cucloud.cn
+notes: "Named as the developer of Unicom Cloud (联通云) on cucloud.cn. Registration details not confirmed."
+sources:
+  - url: https://cucloud.cn/
+    updated_at: 2026-12-02

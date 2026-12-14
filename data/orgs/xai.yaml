@@ -1,0 +1,12 @@
+id: xai
+name: xAI
+country: US
+kind: company
+owners:
+  - { org: spacex, share: "100%" }
+notes: "Legal seat not confirmed in sources; country set from US headquarters. Wholly owned SpaceX subsidiary since the 2026 all-stock acquisition (per Wikipedia)."
+sources:
+  - url: https://en.wikipedia.org/wiki/SpaceX
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Grok
+    updated_at: 2026-11-25

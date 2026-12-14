@@ -1,0 +1,17 @@
+id: international-distribution-services
+name: International Distribution Services plc
+country: GB
+kind: company
+website: https://www.royalmail.com
+owners:
+  - org: ep-corporate-group
+    share: "100% (takeover finalized early June 2025)"
+    sources:
+      - url: https://english.radio.cz/node/8855208
+        updated_at: 2026-12-05
+      - url: https://www.gov.uk/government/publications/acquisition-of-international-distribution-services-plc-by-ep-uk-bidco-limited-notice-of-final-order/acquisition-of-international-distribution-services-plc-by-ep-uk-bidco-limited-notice-of-final-order
+        updated_at: 2026-12-01
+notes: "Parent of Royal Mail and GLS. EP Group (formerly EP Corporate Group) completed its takeover in June 2025 through EP UK Bidco Limited."
+sources:
+  - url: https://en.wikipedia.org/wiki/International_Distribution_Services
+    updated_at: 2026-12-01

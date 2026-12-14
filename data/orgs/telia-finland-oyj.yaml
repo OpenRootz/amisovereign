@@ -1,0 +1,17 @@
+id: telia-finland-oyj
+name: Telia Finland Oyj
+country: "FI"
+kind: company
+owners:
+  - org: telia-company-ab
+    share: "presumed majority (described as part of Telia Company AB in a CCADB record quoted on the Mozilla forum; percentage not stated)"
+    certainty: presumed
+    sources:
+      - url: https://groups.google.com/a/mozilla.org/g/dev-security-policy/c/52Gfr4dnJD8
+        updated_at: 2026-12-01
+notes: "Named as the entity that owns and controls the Telia CA certificates and keys, and that runs the publicly trusted CA services for the group, per Telia's root inclusion discussion. Cygate AB (SE) runs a second registration-authority team."
+sources:
+  - url: https://bugzilla.mozilla.org/show_bug.cgi?id=1664161
+    updated_at: 2026-12-01
+  - url: https://juolukka.cover.telia.fi/index_en.html
+    updated_at: 2026-12-01

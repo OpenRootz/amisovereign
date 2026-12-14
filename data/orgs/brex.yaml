@@ -1,0 +1,13 @@
+id: brex
+name: Brex, LLC
+country: US
+kind: company
+owners:
+  - { org: capital-one, share: "100%" }
+website: https://www.brex.com
+notes: "Wholly owned subsidiary of Capital One, N.A. (per Brex privacy policy); acquisition by Capital One completed April 2026."
+sources:
+  - url: https://www.brex.com/legal/privacy
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Brex
+    updated_at: 2026-11-25

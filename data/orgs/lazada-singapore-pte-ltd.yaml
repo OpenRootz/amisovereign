@@ -1,0 +1,17 @@
+id: lazada-singapore-pte-ltd
+name: Lazada Singapore Pte. Ltd.
+country: SG
+kind: company
+owners:
+  - org: alibaba-group
+    share: "83% (Alibaba raised its stake from 51% to about 83% in 2017; majority since April 2016)"
+    sources:
+      - url: https://www.alibabagroup.com/en-US/document-1491829286703726592
+        updated_at: 2026-12-05
+website: https://www.lazada.sg
+notes: "Operator named in the Lazada Singapore platform engagement terms (51 Bras Basah Road, Singapore 189554). Company registration number not stated on the page."
+sources:
+  - url: https://pages.lazada.sg/wow/i/sg/corp/termsandconditions-platform-engagement-tools
+    updated_at: 2026-12-02
+  - url: https://en.wikipedia.org/wiki/Lazada
+    updated_at: 2026-12-02

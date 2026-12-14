@@ -1,0 +1,13 @@
+id: magnolia-international
+name: Magnolia International Ltd
+country: CH
+kind: company
+owners:
+  - { org: genui-gmbh, share: "majority" }
+website: https://www.magnolia-cms.com
+notes: "Name and Basel (Muenchenstein) address from the contact page, which lists it as the Basel HQ. The company's About page says GENUI acquired a majority stake in 2022. Job boards say AG; not confirmed."
+sources:
+  - url: https://www.magnolia-cms.com/about/contact.html
+    updated_at: 2026-12-02
+  - url: https://www.magnolia-cms.com/about.html
+    updated_at: 2026-12-02

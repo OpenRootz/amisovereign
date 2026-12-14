@@ -1,0 +1,19 @@
+id: bill4time
+name: Bill4Time
+country: US
+kind: company
+owners:
+  - org: paradigm
+    share: "100% (Paradigm is the parent of Bill4Time)"
+    sources:
+      - url: https://www.lawnext.com/2022/02/paradigm-acquires-trustbooks-adding-accounting-to-its-suite-of-practice-management-products.html
+        updated_at: 2026-11-26
+website: https://www.bill4time.com
+notes: "Legal time-and-billing software. Acquired by Alpine Investors' ASG in 2017 and, with PracticePanther, part of Paradigm; Francisco Partners acquired/invested in Paradigm in October 2021 (Alpine exited)."
+sources:
+  - url: https://www.abajournal.com/news/article/practice-panther-and-bill4time-combine-to-become-asg-legaltech
+    updated_at: 2026-11-25
+  - url: https://www.lawnext.com/2022/02/paradigm-acquires-trustbooks-adding-accounting-to-its-suite-of-practice-management-products.html
+    updated_at: 2026-11-25
+  - url: https://www.lawnext.com/2021/10/paradigm-parent-to-three-practice-management-platforms-acquired-by-francisco-partners.html
+    updated_at: 2026-11-26

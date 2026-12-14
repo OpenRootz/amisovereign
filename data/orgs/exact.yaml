@@ -1,0 +1,16 @@
+id: exact
+name: Exact B.V.
+country: NL
+kind: company
+website: https://www.exact.com
+owners:
+  - { org: kkr, share: "majority" }
+  - { org: silver-lake, share: "minority", control: false }
+notes: "Registered in the Netherlands, registered office Delft (privacy statement). KKR acquired Exact in 2019 and remains the majority shareholder; Silver Lake took a minority stake in 2021."
+sources:
+  - url: https://www.exact.com/privacy-statement
+    updated_at: 2026-12-01
+  - url: https://www.exact.com/news/important-announcement-kkr-intends-to-acquire-exact
+    updated_at: 2026-12-01
+  - url: https://exact.com/news/silver-lake-announces-strategic-investment-in-exact
+    updated_at: 2026-12-01

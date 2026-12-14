@@ -1,0 +1,16 @@
+id: netfirms-inc
+name: Netfirms, Inc.
+country: CA
+kind: company
+owners:
+  - org: newfold-digital
+    share: "presumed majority (secondary sources only)"
+    certainty: presumed
+    sources:
+      - url: https://www.g2.com/products/netfirms/
+        updated_at: 2026-12-01
+website: https://www.netfirms.com
+notes: "Ontario corporation with head office in North York per a 2023 CIRA domain decision. Newfold ownership comes only from a G2 user-review page and a review site; no primary cited source."
+sources:
+  - url: https://cira.ca/uploads/2023/05/00121-netfirm.ca_.pdf
+    updated_at: 2026-12-01

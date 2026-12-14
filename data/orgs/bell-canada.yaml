@@ -1,0 +1,13 @@
+id: bell-canada
+name: Bell Canada
+country: CA
+kind: company
+owners:
+  - { org: bce, share: "100%" }
+website: https://www.bell.ca
+notes: "Operating company for Bell's business services. Held through Bell MTS Inc., a BCE subsidiary (intermediate entity not recorded)."
+sources:
+  - url: https://business.bell.ca/shop/medium-large/ai-fabric/sovereign-data-centres
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/BCE_Inc.
+    updated_at: 2026-11-25

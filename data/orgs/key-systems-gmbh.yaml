@@ -1,0 +1,15 @@
+id: key-systems-gmbh
+name: Key-Systems GmbH
+country: DE
+kind: company
+owners:
+  - org: team-internet-group
+    share: "subsidiary (part of Team Internet Group PLC; stake not stated)"
+    sources:
+      - url: https://www.key-systems.net/?p=190
+        updated_at: 2026-12-05
+website: https://www.key-systems.net
+notes: "Head office at Kaiserstrasse 172-174, St. Ingbert, Germany; Handelsregister HR B 18835 Saarbruecken (imprint). Managing director named in the imprint is not recorded here."
+sources:
+  - url: https://www.key-systems.net/impressum
+    updated_at: 2026-12-01

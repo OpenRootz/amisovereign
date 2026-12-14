@@ -1,0 +1,13 @@
+id: dreamhost
+name: DreamHost, LLC
+country: US
+kind: company
+owners:
+  - { org: new-dream-network, share: "100%" }
+website: https://www.dreamhost.com
+notes: "Copyright notice reads DreamHost, LLC. Business operations are in California according to the privacy policy."
+sources:
+  - url: https://www.dreamhost.com/legal/privacy-policy/
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/DreamHost
+    updated_at: 2026-12-01

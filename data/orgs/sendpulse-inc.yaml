@@ -1,0 +1,11 @@
+id: sendpulse-inc
+name: SendPulse Inc.
+country: US
+kind: company
+website: https://sendpulse.com
+notes: "Data controller named in the SendPulse privacy policy (New York address). The company's about page says its main office is in Ukraine; whether a separate Ukrainian entity is the contracting party was not confirmed. Ownership not stated."
+sources:
+  - url: https://sendpulse.com/legal/pp
+    updated_at: 2026-12-01
+  - url: https://sendpulse.com/about
+    updated_at: 2026-12-01

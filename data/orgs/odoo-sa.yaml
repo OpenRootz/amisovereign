@@ -1,0 +1,11 @@
+id: odoo-sa
+name: Odoo S.A.
+country: BE
+kind: company
+website: https://www.odoo.com
+notes: "Belgium-based developer of Odoo. Shareholder structure not confirmed."
+sources:
+  - url: https://en.wikipedia.com/wiki/Odoo
+    updated_at: 2026-11-25
+  - url: https://www.odoo.com/documentation/master/legal/licenses.html
+    updated_at: 2026-11-25

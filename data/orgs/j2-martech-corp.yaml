@@ -1,0 +1,14 @@
+id: j2-martech-corp
+name: "J2 Martech Corp."
+country: US
+kind: company
+owners:
+  - org: ziff-davis
+    share: "majority (stake not stated)"
+website: https://www.icontact.com
+notes: 'Notice address in New York. The site calls it "a Ziff Davis company".'
+sources:
+  - url: https://www.icontact.com/about-us/
+    updated_at: 2026-12-14
+  - url: https://www.icontact.com/legal/terms-conditions/
+    updated_at: 2026-12-14

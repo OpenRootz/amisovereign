@@ -1,0 +1,18 @@
+id: rackspace-technology
+name: Rackspace Technology, Inc.
+country: US
+kind: company
+owners:
+  - org: apollo-global-management
+    share: "presumed majority (Apollo-led investors took Rackspace private; an August 2025 SEC 13G/A filing reports about 54% for an Apollo entity)"
+    certainty: presumed
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1810019/000110465925078876/xslSCHEDULE_13G_X01/primary_doc.xml
+        updated_at: 2026-12-01
+      - url: https://www.rackspace.com/blog/its-official-rackspace-is-private
+        updated_at: 2026-12-01
+website: https://www.rackspace.com
+notes: "Nasdaq-listed as RXT. The filing figure was not confirmed. A Rackspace blog post says the company became private under Apollo-affiliated investors; the closing date was not confirmed."
+sources:
+  - url: https://www.rackspace.com/about/data-centers
+    updated_at: 2026-12-01

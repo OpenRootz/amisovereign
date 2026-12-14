@@ -1,0 +1,11 @@
+id: gitbook-inc
+name: GitBook Inc.
+country: "US"
+kind: company
+website: https://www.gitbook.com
+notes: "Delaware corporation per GitBook's terms of service, with a French subsidiary (GitBook SAS) per its security FAQ. Footer lists an address in Covina, California; headquarters not stated explicitly. No owner or controlling shareholder identified."
+sources:
+  - url: https://gitbook.com/docs/policies/terms
+    updated_at: 2026-12-01
+  - url: https://gitbook.com/docs/policies/privacy-and-security/security/subprocessors
+    updated_at: 2026-12-01

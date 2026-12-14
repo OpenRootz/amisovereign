@@ -1,0 +1,11 @@
+id: clarivate
+name: Clarivate Plc
+country: "JE"
+kind: company
+website: https://clarivate.com
+notes: "Incorporated in Jersey (Channel Islands), principal offices in London, listed on the NYSE (CLVT). No controlling shareholder is named in the sources. Ex Libris was acquired by ProQuest in 2015 and ProQuest was acquired by Clarivate in December 2021 (per Wikipedia)."
+sources:
+  - url: https://en.wikipedia.org/wiki/Clarivate
+    updated_at: 2026-12-01
+  - url: https://www.sec.gov/Archives/edgar/data/1764046/000176404622000064/clvt-20211231.htm
+    updated_at: 2026-12-01

@@ -1,0 +1,11 @@
+id: dsv
+name: "DSV A/S"
+country: DK
+kind: company
+website: https://www.dsv.com
+notes: "Headquartered in Hedehusene near Copenhagen. Acquired DB Schenker from Deutsche Bahn; completion 30 April 2025 per Wikipedia. Third-party data shows Ernst Stiftung 9.77% and Agility Global 8.09% (no date); no controlling holder confirmed, so no owners recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/DSV_(company)
+    updated_at: 2026-12-01
+  - url: https://www.dsv.com/de-de/ueber-dsv/presse/news/20260204-annual-report-2663874
+    updated_at: 2026-12-01

@@ -1,0 +1,14 @@
+id: unit4-group
+name: Unit4 Group B.V.
+country: NL
+kind: company
+owners:
+  - { org: ta-associates, share: "majority" }
+  - { org: partners-group, share: minority, control: false }
+website: https://www.unit4.com
+notes: "TA Associates majority with Partners Group minority since 2021. Reported (Aug 2025, Bloomberg) TA considering sale; no completed sale documented in the cited sources."
+sources:
+  - url: https://www.ta.com/about/news/unit4-announces-strategic-growth-buyout-by-ta-associates-for-a-transaction-value-in-excess-of-us2-billion
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Unit4
+    updated_at: 2026-11-25

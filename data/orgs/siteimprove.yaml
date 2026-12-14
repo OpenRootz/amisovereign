@@ -1,0 +1,13 @@
+id: siteimprove
+name: Siteimprove A/S
+country: DK
+kind: company
+website: https://www.siteimprove.com
+notes: "Founded in Denmark in 2003 and headquartered in Copenhagen (Wikipedia). Nordic Capital took a majority position in 2020 (Wikipedia)."
+owners:
+  - { org: nordic-capital, share: "majority (taken in 2020 per Wikipedia)" }
+sources:
+  - url: https://en.wikipedia.org/wiki/Siteimprove
+    updated_at: 2026-12-01
+  - url: https://www.siteimprove.com/privacy/
+    updated_at: 2026-12-01

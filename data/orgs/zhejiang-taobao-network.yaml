@@ -1,0 +1,14 @@
+id: zhejiang-taobao-network
+name: Zhejiang Taobao Network Co., Ltd.
+country: "CN"
+kind: company
+owners:
+  - org: alibaba-group
+    share: "majority (Taobao listed among Alibaba Group businesses on alibabagroup.com; stake not stated)"
+    sources:
+      - url: https://www.alibabagroup.com/en-US/about-taobao
+        updated_at: 2026-12-05
+notes: "Named as a Taobao service provider in the Taobao privacy policy. Registered country not stated in that policy; CN assumed from the Chinese company name. Wikipedia says Taobao.com was registered in 2003 by Alibaba Cloud Computing (Beijing) Co., Ltd."
+sources:
+  - url: https://terms.alicdn.com/legal-agreement/terms/suit_bu1_taobao/suit_bu1_taobao201703241622_61002.html
+    updated_at: 2026-12-01

@@ -1,0 +1,9 @@
+id: ordergroove-inc
+name: Ordergroove, Inc.
+country: US
+kind: company
+website: https://www.ordergroove.com
+notes: "Country inferred from US postal address (Miami, FL) and the privacy policy; state of incorporation not stated. Owner not named."
+sources:
+  - url: https://www.ordergroove.com/privacy-policy
+    updated_at: 2026-12-01

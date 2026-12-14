@@ -1,0 +1,16 @@
+id: liquid-web
+name: Liquid Web, LLC
+country: US
+kind: company
+owners:
+  - org: one-equity-partners
+    share: "presumed majority (company blog says prior investor sold its investment to One Equity Partners; stake and control not stated)"
+    certainty: presumed
+    sources:
+      - url: https://www.liquidweb.com/blog/carrie-wheeler-managed-apps-updates/
+        updated_at: 2026-12-01
+website: https://www.liquidweb.com
+notes: "Site footer reads Liquid Web, LLC by Nexcess Corp. Nexcess was absorbed into Liquid Web (TechRadar, October 2025)."
+sources:
+  - url: https://www.liquidweb.com/legal/
+    updated_at: 2026-12-01

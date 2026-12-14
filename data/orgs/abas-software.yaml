@@ -1,0 +1,21 @@
+id: abas-software
+name: abas Software AG
+country: DE
+kind: company
+owners:
+  - org: forterro
+    share: "majority (acquired by Forterro in 2019; abas says it is part of Forterro; stake not stated)"
+    sources:
+      - url: https://www.abas.de
+        updated_at: 2026-12-05
+      - url: https://forterro.com/en/news/forterro-acquires-abas
+        updated_at: 2026-11-25
+      - url: https://www.presseportal.de/en/print.htx?nr=4306227
+        updated_at: 2026-11-25
+website: https://www.abas.de
+notes: "Forterro agreed to acquire abas Software AG in June 2019; the abas website says abas is part of Forterro. Current legal entity may be abas Software GmbH."
+sources:
+  - url: https://forterro.com/en/news/forterro-acquires-abas
+    updated_at: 2026-11-25
+  - url: https://www.presseportal.de/en/print.htx?nr=4306227
+    updated_at: 2026-11-25

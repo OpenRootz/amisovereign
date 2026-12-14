@@ -1,0 +1,13 @@
+id: seequent
+name: Seequent Ltd
+country: NZ
+kind: company
+owners:
+  - { org: bentley-systems, share: "100%" }
+website: https://www.seequent.com
+notes: Headquartered in Christchurch, New Zealand; operates as a standalone business unit within Bentley Systems after the June 2021 acquisition.
+sources:
+  - url: https://www.seequent.com/bentley-systems-acquires-seequent-ltd/
+    updated_at: 2026-11-25
+  - url: https://www.christchurchnz.com/business/growth-sectors/christchurch-antarctic-gateway/christchurch-antarctic-network/listing/seequent
+    updated_at: 2026-11-25

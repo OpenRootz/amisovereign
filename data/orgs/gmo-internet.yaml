@@ -1,0 +1,11 @@
+id: gmo-internet
+name: GMO Internet, Inc.
+country: JP
+kind: company
+owners:
+  - { org: gmo-internet-group, share: "90.59% of voting rights" }
+website: https://internet.gmo
+notes: "Operates the onamae.com domain and hosting brands. Directly held 90.59% of voting rights by GMO Internet Group, Inc. as of 31 Dec 2025 per a March 2026 disclosure."
+sources:
+  - url: https://internet.gmo/en/ir/pdf/irlibrary/gmointernet_e_disclose_20260327.pdf
+    updated_at: 2026-11-25

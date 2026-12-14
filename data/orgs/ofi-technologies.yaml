@@ -1,0 +1,16 @@
+id: ofi-technologies
+name: OFi Technologies LLC
+country: US
+kind: company
+owners:
+  - org: open-finance-consortium
+    share: "majority (described as a subsidiary of OFiCo; percentage not stated)"
+    sources:
+      - url: https://opencollective.com/about
+        updated_at: 2026-12-05
+notes: "Address in the Open Collective privacy text: 440 N. Barranca Avenue #3489 (US format). The about page calls it OFiTech."
+sources:
+  - url: https://opencollective.com/privacypolicy
+    updated_at: 2026-12-02
+  - url: https://opencollective.com/about
+    updated_at: 2026-12-02

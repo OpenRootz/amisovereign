@@ -1,0 +1,14 @@
+id: epicor-software
+name: Epicor Software Corporation
+country: US
+kind: company
+owners:
+  - { org: clayton-dubilier-rice, share: "joint control with CVC" }
+  - { org: cvc-capital-partners, share: "joint control with CD&R" }
+website: https://www.epicor.com
+notes: "CVC joined CD&R as investment partner (completed 2024) with joint board governance. Exact stake split not confirmed."
+sources:
+  - url: https://www.cvc.com/media/news/2024/2024-08-13-cvc-joins-cdr-as-an-investment-partner-in-epicor/
+    updated_at: 2026-11-25
+  - url: https://www.epicor.com/en/newsroom/news-releases/cvc-close/
+    updated_at: 2026-11-25

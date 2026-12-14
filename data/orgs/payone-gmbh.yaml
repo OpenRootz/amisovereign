@@ -1,0 +1,17 @@
+id: payone-gmbh
+name: PAYONE GmbH
+country: DE
+kind: company
+website: https://www.payone.com
+owners:
+  - org: worldline
+    share: "60% (shared control with DSV-Gruppe, 40%; key decisions taken by consensus)"
+    sources:
+      - url: https://worldline.com/de-at/home/top-navigation/media-relations/press-release/pr-2021_03_01_01
+        updated_at: 2026-12-05
+      - url: https://www.t-online.de/finanzen/aktuelles/id_100790806/payone-enthuellungen-um-sparkassen-zahlungsdienstleister-.html
+        updated_at: 2026-12-01
+notes: "Joint venture: Worldline contributed its German and Austrian merchant services in 2021; Worldline's 2021 release gives Worldline 60 percent and the DSV Group (Sparkassen-Finanzgruppe) 40 percent."
+sources:
+  - url: https://www.payone.com/DE-de/ueber-uns/presse
+    updated_at: 2026-12-01

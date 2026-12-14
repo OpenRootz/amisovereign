@@ -1,0 +1,11 @@
+id: carriersource
+name: "CarrierSource, Inc."
+country: US
+kind: company
+website: https://www.carriersource.io
+notes: "Illinois corporation at 420 W Huron St, Chicago (terms of service). Owner not stated."
+sources:
+  - url: https://www.carriersource.io/terms-of-service
+    updated_at: 2026-12-02
+  - url: https://company.carriersource.io/about
+    updated_at: 2026-12-02

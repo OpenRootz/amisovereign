@@ -1,0 +1,14 @@
+id: newfold-digital
+name: Newfold Digital, Inc.
+country: US
+kind: company
+owners:
+  - { org: clearlake-capital, share: "joint control with Siris (split not confirmed)" }
+  - { org: siris-capital, share: "joint control with Clearlake (split not confirmed)" }
+website: https://www.newfold.com
+notes: "Jointly owned by Clearlake Capital and Siris Capital Group, per public reporting. Dec 2025 USD 100M recapitalisation reported as not changing ownership. Legal entity name and country of incorporation not confirmed in the cited sources."
+sources:
+  - url: https://clearlake.com/news/newfold-digital-completes-sale-of-markmonitor-to-com-laude/
+    updated_at: 2026-11-25
+  - url: https://www.siris.com/news/newfold-digital-to-sell-markmonitor-to-com-laude
+    updated_at: 2026-11-25

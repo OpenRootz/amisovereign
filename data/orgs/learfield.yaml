@@ -1,0 +1,29 @@
+id: learfield
+name: Learfield
+country: US
+kind: company
+owners:
+  - org: clearlake-capital
+    share: "joint majority (with Charlesbank and Fortress; stakes not stated)"
+    sources:
+      - url: https://charlesbank.com/news/learfield-announces-closing-of-recapitalization-transaction-and-equity-investment-positioning-the-company-for-continued-growth
+        updated_at: 2026-12-05
+  - org: charlesbank-capital-partners
+    share: "joint majority (with Clearlake and Fortress; stakes not stated)"
+    sources:
+      - url: https://charlesbank.com/news/learfield-announces-closing-of-recapitalization-transaction-and-equity-investment-positioning-the-company-for-continued-growth
+        updated_at: 2026-12-05
+  - org: fortress-investment-group
+    share: "joint majority (with Clearlake and Charlesbank; stakes not stated)"
+    sources:
+      - url: https://charlesbank.com/news/learfield-announces-closing-of-recapitalization-transaction-and-equity-investment-positioning-the-company-for-continued-growth
+        updated_at: 2026-12-05
+      - url: https://frontofficesports.com/learfield-recapitalization-extends-private-equity-presence-in-college-sports/
+        updated_at: 2026-12-02
+website: https://www.learfield.com
+notes: "Dallas, TX office on learfield.com; privacy policy names LEARFIELD as operator. Legal entity name not stated. Charlesbank's closing release (2023) says LEARFIELD's majority ownership now consists of its lead capital providers Clearlake Capital, Charlesbank and Fortress; former equity holders Endeavor, Silver Lake and Atairos keep a minor stake."
+sources:
+  - url: https://www.learfield.com/
+    updated_at: 2026-12-02
+  - url: https://www.sidearmsports.com/privacy-policy
+    updated_at: 2026-12-02

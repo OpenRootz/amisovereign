@@ -1,0 +1,16 @@
+id: arsys-internet-sl
+name: Arsys Internet S.L.U.
+country: "ES"
+kind: company
+owners:
+  - org: ionos
+    share: "100%"
+    sources:
+      - url: https://arsys.net/legal
+        updated_at: 2026-12-05
+      - url: https://arsys.net/legal
+        updated_at: 2026-12-05
+notes: "Registered at Logroño, Spain. The legal notice describes a sole-shareholder company belonging to the IONOS group ('An IONOS company')."
+sources:
+  - url: https://arsys.net/legal
+    updated_at: 2026-12-01

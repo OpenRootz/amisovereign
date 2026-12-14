@@ -1,0 +1,20 @@
+id: china-mobile-communications-group
+name: China Mobile Communications Group Co., Ltd.
+country: "CN"
+kind: company
+restrictions:
+  - regime: us-ofac-cons
+    program: "Non-SDN Chinese Military-Industrial Complex Companies List (EO 14032): ban on buying its securities"
+    sources:
+      - url: https://ofac.treasury.gov/consolidated-sanctions-list-non-sdn-lists
+        updated_at: 2026-12-02
+  - regime: us-dod-1260h
+    program: "Section 1260H list: Pentagon procurement ban"
+    sources:
+      - url: https://www.war.gov/News/Releases/Release/Article/4511232/dow-releases-list-of-chinese-military-companies-in-accordance-with-section-1260/
+        updated_at: 2026-12-02
+website: https://www.10086.cn
+notes: "State-owned telecom group (Chinese name 中国移动通信集团有限公司); controls the listed China Mobile Limited. Central government-owned enterprise; the state body is not recorded as an owner."
+sources:
+  - url: https://en.wikipedia.org/wiki/China_Mobile
+    updated_at: 2026-12-02

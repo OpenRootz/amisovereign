@@ -1,0 +1,16 @@
+id: japan-post-holdings
+name: Japan Post Holdings Co., Ltd.
+country: JP
+kind: company
+owners:
+  - org: government-of-japan
+    share: "38.8% (largest shareholder per Wikipedia; sources conflict and the state no longer holds a majority)"
+    control: false
+    sources:
+      - url: https://en.wikipedia.org/wiki/Japan_Post_Holdings
+        updated_at: 2026-12-01
+website: https://www.japanpost.jp
+notes: "Listed on the Tokyo Stock Exchange (6178) since 2015. Wikipedia: the government gave up its majority in October 2021 and still holds the largest share; the percentage is not dated and the other figure in the article is 57%, so treat as uncertain."
+sources:
+  - url: https://en.wikipedia.org/wiki/Japan_Post_Holdings
+    updated_at: 2026-12-01

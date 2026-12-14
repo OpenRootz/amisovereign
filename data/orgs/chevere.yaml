@@ -1,0 +1,10 @@
+id: chevere
+name: "Chevere SpA"
+kind: company
+website: https://chevereto.com
+notes: "The sources name the company but not its country of incorporation."
+sources:
+  - url: https://chevereto.com/
+    updated_at: 2026-12-14
+  - url: https://github.com/chevereto/chevereto
+    updated_at: 2026-12-14

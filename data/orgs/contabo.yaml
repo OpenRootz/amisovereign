@@ -1,0 +1,16 @@
+id: contabo
+name: Contabo GmbH
+country: DE
+kind: company
+owners:
+  - org: kkr
+    share: "presumed majority (KKR agreed to acquire a majority stake, June 2022; closing and split not confirmed)"
+    certainty: presumed
+    sources:
+      - url: https://www.kkr.com/content/dam/kkr/country-sites/de/press-release/20220608-pressemitteilung-kkr-erwirbt-mehrheitsbeteiligung-am-globalen-cloud-infrastruktur-und-hosting-anbieter-contabo.pdf
+        updated_at: 2026-12-01
+website: https://contabo.com
+notes: "Munich-based. Some sources list Oakley Capital as a minority holder. Its privacy policy names Contabo GmbH as the contracting entity."
+sources:
+  - url: https://contabo.com/en/legal/privacy/
+    updated_at: 2026-12-01

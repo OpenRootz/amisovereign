@@ -1,0 +1,11 @@
+id: domainfactory-gmbh
+name: DomainFactory GmbH
+country: DE
+kind: company
+website: https://www.df.eu
+notes: "Impressum (df.eu/de/impressum): DomainFactory GmbH, Amtsgericht München HRB 150294, address Neuturmstrasse 5, 80331 München. No shareholder or parent named in the Impressum. Host Europe Group (then Cinven-backed) acquired domainFactory in October 2013 per press reports; no current shareholder source documented, so no owner is recorded."
+sources:
+  - url: https://www.df.eu/de/impressum
+    updated_at: 2026-12-01
+  - url: https://www.cinven.com/news-insights/host-europe-group-acquires-domainfactory-further-enhancing-its-position-as-europes-leading-hosting-provider/
+    updated_at: 2026-12-01

@@ -1,0 +1,20 @@
+id: mouseflow-aps
+name: Mouseflow ApS
+country: DK
+kind: company
+owners:
+  - org: offspring-capital
+    share: "presumed majority (2018 company post headline says acquired by Offspring Capital; the same post also says 'Backed by Offspring Capital's investment'; stake not stated)"
+    certainty: presumed
+    sources:
+      - url: https://mouseflow.com/?p=994
+        updated_at: 2026-12-01
+      - url: https://pitchbook.com/profiles/company/233146-27
+        updated_at: 2026-12-01
+website: https://mouseflow.com
+notes: "Copenhagen registered company (estatistik.dk lists Mouseflow Holding ApS as a related Danish entity, relationship unconfirmed). Sources disagree on whether Offspring acquired or invested; PitchBook dates it 28 Aug 2025. A secondary source gives an Austin, Texas headquarters."
+sources:
+  - url: https://estatistik.dk/virksomhed/mouseflow-holding-aps/39826070
+    updated_at: 2026-12-01
+  - url: https://mouseflow.com/legal/privacy/
+    updated_at: 2026-12-01

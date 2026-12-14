@@ -1,0 +1,18 @@
+id: dreamscape-networks-international
+name: Dreamscape Networks International Pte Ltd
+country: SG
+kind: company
+owners:
+  - org: newfold-digital
+    share: "presumed majority (Web.com, now Newfold, acquired Dreamscape Networks Limited in 2019; link to the Singapore entity not confirmed)"
+    certainty: presumed
+    sources:
+      - url: https://newfold.com/newsroom/webcom-closes-acquisition-of-dreamscape-networks
+        updated_at: 2026-12-01
+website: https://crazydomains.com
+notes: "Singapore operating entity named as the division owner of Crazy Domains on the Crazy Domains help page. Headquarters moved from Perth to Singapore in 2018 per a secondary source. Shareholding between the former ASX parent and this entity not confirmed."
+sources:
+  - url: https://crazydomains.com/help/article/faq-freeparking-is-becoming-crazy-domains
+    updated_at: 2026-12-01
+  - url: https://newfold.com/newsroom/webcom-closes-acquisition-of-dreamscape-networks
+    updated_at: 2026-12-01

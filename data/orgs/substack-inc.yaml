@@ -1,0 +1,11 @@
+id: substack-inc
+name: Substack Inc.
+country: US
+kind: company
+website: https://substack.com
+notes: "Headquartered in San Francisco (Wikipedia). Venture-funded; investors named in press coverage but no controlling owner identified, so none recorded."
+sources:
+  - url: https://substack.com/privacy
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Substack
+    updated_at: 2026-12-01

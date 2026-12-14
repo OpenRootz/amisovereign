@@ -1,0 +1,19 @@
+id: colis-prive
+name: Colis Prive France SAS
+country: FR
+kind: company
+owners:
+  - org: cma-cgm
+    share: "100% (acquisition finalized April 2022 per CMA CGM; 51% preliminary agreement announced Jan 2022)"
+    sources:
+      - url: https://www.cmacgm-group.com/en/news-media/cma-cgm-finalizes-acquisition-leading-last-mile-provider-colis-prive
+        updated_at: 2026-12-05
+      - url: https://www.cmacgm-group.com/en/news-media/cma-cgm-group-expanding-last-mile-logistics-colis-prive
+        updated_at: 2026-12-01
+      - url: https://colisprive.fr/en/mentions-legales/
+        updated_at: 2026-12-01
+website: https://www.colisprive.fr
+notes: "Legal notice names Colis Prive France SAS (Marseille seat) and gives no shareholder. CMA CGM announced in April 2022 that it had finalised the acquisition of 100 percent of Colis Privé."
+sources:
+  - url: https://colisprive.fr/en/mentions-legales/
+    updated_at: 2026-12-01

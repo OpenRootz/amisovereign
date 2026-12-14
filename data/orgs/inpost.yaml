@@ -1,0 +1,13 @@
+id: inpost
+name: InPost S.A.
+country: LU
+kind: company
+website: https://inpost.eu
+notes: "Listed on Euronext Amsterdam (INPST). Wikipedia gives Krakow, Poland as seat and lists Integer.pl as parent without a percentage; the registered country is not stated in the cited sources. Feb 2026 agreed takeover by a consortium of Advent International (37% post-settlement), FedEx (37%), A&R (16%) and PPF (10%); in the cited sources the tender had 89.8% acceptance and the unconditional declaration and closing were not confirmed, so no owner is recorded as confirmed. Owns Mondial Relay (acquired 2021 per Wikipedia)."
+sources:
+  - url: https://en.wikipedia.org/wiki/InPost
+    updated_at: 2026-12-01
+  - url: https://www.morningstar.com/news/dow-jones/202602091530/advent-fedex-led-consortium-to-buy-parcel-delivery-provider-inpost-for-92-billion
+    updated_at: 2026-12-01
+  - url: https://www.ttnews.com/articles/fedex-buyout-poland-inpost
+    updated_at: 2026-12-01

@@ -1,0 +1,12 @@
+id: sevenrooms
+name: SEVENROOMS LLC
+country: US
+kind: company
+owners:
+  - { org: doordash, share: "100%" }
+notes: Operates as a DoorDash Inc. company per its privacy policy. DoorDash acquisition for USD 1.2 billion closed 13 June 2025 per the company page. New York City-based.
+sources:
+  - url: https://sevenrooms.com/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/SevenRooms
+    updated_at: 2026-11-25

@@ -1,0 +1,13 @@
+id: payplug
+name: PayPlug
+country: FR
+kind: company
+owners:
+  - { org: natixis, share: "majority (per PayPlug's own about page: Natixis became majority shareholder in April 2017)", sources: [{ url: https://www.payplug.com/about, updated_at: 2026-12-01 }] }
+website: https://www.payplug.com
+notes: "Legal entity name and registered seat not confirmed. Name taken from the brand. The 2022 BPCE reorganisation merged PayPlug with Dalenys under the PayPlug brand (BPCE press release, 15 September 2022)."
+sources:
+  - url: https://www.payplug.com/about
+    updated_at: 2026-12-01
+  - url: https://newsroom-en.groupebpce.fr/news/natixis-completes-the-acquisition-of-payplug-and-confirms-its-ambitions-on-the-e-commerce-market-4413-53927.html
+    updated_at: 2026-12-01

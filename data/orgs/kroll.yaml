@@ -1,0 +1,26 @@
+id: kroll
+name: Kroll, LLC
+country: US
+kind: company
+owners:
+  - org: stone-point-capital
+    share: "joint controlling (consortium led by Stone Point Capital and Further Global, completed April 2020; individual stakes not disclosed)"
+    sources:
+      - url: https://www.kroll.com/en/newsroom/duff-and-phelps-acquisition-completion-by-investor-consortium
+        updated_at: 2026-12-05
+      - url: https://www.kroll.com/en/newsroom/duff-and-phelps-acquired-by-global-investor-consortium
+        updated_at: 2026-11-26
+  - org: further-global
+    share: "joint controlling (consortium led by Stone Point Capital and Further Global, completed April 2020; individual stakes not disclosed)"
+    sources:
+      - url: https://www.kroll.com/en/newsroom/duff-and-phelps-acquisition-completion-by-investor-consortium
+        updated_at: 2026-12-05
+      - url: https://www.kroll.com/en/newsroom/duff-and-phelps-acquired-by-global-investor-consortium
+        updated_at: 2026-11-26
+website: https://www.kroll.com
+notes: "Risk and governance firm (formerly Duff & Phelps). Owned since April 2020 by an investor consortium led by funds managed by Stone Point Capital and Further Global (USD 4.2 billion); Permira funds kept a significant stake and management a meaningful equity stake. Individual stakes not disclosed; both are recorded as joint controllers."
+sources:
+  - url: https://www.businesswire.com/news/home/20200414005284/en/Duff-Phelps-Announces-Completion-of-Acquisition-by-Investor-Consortium
+    updated_at: 2026-11-25
+  - url: https://www.kroll.com/en/newsroom/duff-and-phelps-acquisition-completion-by-investor-consortium
+    updated_at: 2026-11-26

@@ -1,0 +1,20 @@
+id: aplus-net-inc
+name: "Aplus.net, Inc."
+country: CA
+kind: company
+owners:
+  - org: deluxe-corporation
+    share: "presumed majority (2010 Deluxe release calls Aplus.net a unit of Deluxe; no current source documented)"
+    certainty: presumed
+    sources:
+      - url: https://www.prnewswire.com/news-releases/new-mobile-website-service-from-aplusnet-helps-small-businesses-reach-customers-anytime-anywhere-105865018.html
+        updated_at: 2026-12-02
+website: https://www.aplus.net
+notes: "Named as the contracting party in the Aplus.net Terms and Conditions PDF (Ontario governing law; Corporate Headquarters Burlington, ON L7L 5H6, Canada, on the contact page). The company page lists data centres in Miami, Toronto and Dublin; the privacy section says data is stored primarily in Canada."
+sources:
+  - url: https://www.aplus.net/sites/aplus/files/Terms_and_Conditions.pdf
+    updated_at: 2026-12-02
+  - url: https://www.aplus.net/contact
+    updated_at: 2026-12-02
+  - url: https://www.aplus.net/company
+    updated_at: 2026-12-02

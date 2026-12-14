@@ -1,0 +1,16 @@
+id: la-poste
+name: La Poste SA
+country: FR
+kind: company
+website: https://www.laposte.fr
+owners:
+  - { org: caisse-des-depots, share: "66%" }
+  - { org: government-of-france, share: "34%", control: false }
+notes: "State-owned postal group. Caisse des Depots has held exclusive control since 4 March 2020 per the group share-capital filing. Owns Colissimo brand (La Poste directly provides parcel service under Colissimo, per Wikipedia)."
+sources:
+  - url: https://www.lapostegroupe.com/assets/media/le-groupe-laposte/adfoWJ1ZCF7ETDJG_Number_of_shares_and_voting_rights_in_the_share_capital_as_at_31122025.pdf
+    updated_at: 2026-12-01
+  - url: https://caissedesdepots.fr/en/node/344
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/La_Poste_(France)
+    updated_at: 2026-12-01

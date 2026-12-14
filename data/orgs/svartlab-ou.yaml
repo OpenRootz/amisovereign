@@ -1,0 +1,11 @@
+id: svartlab-ou
+name: Svartlab OÜ
+country: EE
+kind: company
+website: https://crypt.ee
+notes: "Estonian company operating crypt.ee per imprint and privacy policy. No corporate owner stated; founders are not recorded as owners."
+sources:
+  - url: https://crypt.ee/imprint
+    updated_at: 2026-11-30
+  - url: https://crypt.ee/privacy
+    updated_at: 2026-11-30

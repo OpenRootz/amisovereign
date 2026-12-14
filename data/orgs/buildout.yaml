@@ -1,0 +1,20 @@
+id: buildout
+name: Buildout
+country: US
+kind: company
+owners:
+  - org: riverside-company
+    share: "presumed majority (Riverside investing partner since July 2020; control not stated; Susquehanna Growth Equity remains a continuing partner; sources conflict on acquisition vs minority growth investment)"
+    certainty: presumed
+    sources:
+      - url: https://riversidecompany.com/currents/building-on-success-riverside-s-latest-software-investment-supports-commercial-real-estate-brokerages
+        updated_at: 2026-11-26
+      - url: https://www.buildout.com/press/buildout-announces-new-investment-partnership-with-the-riverside-company
+        updated_at: 2026-12-05
+website: https://www.buildout.com
+notes: "Company describes itself as headquartered in Chicago. The Riverside Company invested in Buildout in July 2020; Riverside itself reportedly describes this as a minority growth investment (with Susquehanna Growth Equity staying on as minority owner), while deal databases call it an acquisition, so control is not confirmed and Riverside is recorded only as presumed owner."
+sources:
+  - url: https://www.buildout.com/
+    updated_at: 2026-11-25
+  - url: https://riversidecompany.com/currents/building-on-success-riverside-s-latest-software-investment-supports-commercial-real-estate-brokerages
+    updated_at: 2026-11-26

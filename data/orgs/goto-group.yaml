@@ -1,0 +1,11 @@
+id: goto-group
+name: GoTo Group, Inc.
+country: US
+kind: company
+owners:
+  - { org: francisco-partners, share: "majority" }
+website: https://www.goto.com
+notes: "Formerly LogMeIn. Sources conflict on the owner share and the take-private date (2019 vs 2020)."
+sources:
+  - url: https://mergr.com/company/goto
+    updated_at: 2026-11-25

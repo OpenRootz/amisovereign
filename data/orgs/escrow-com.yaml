@@ -1,0 +1,15 @@
+id: escrow-com
+name: Escrow.com, Inc.
+country: US
+kind: company
+owners:
+  - org: freelancer-limited
+    share: "majority (site footer 'A company of Freelancer Limited'; stake not stated)"
+    sources:
+      - url: https://www.escrow.com/
+        updated_at: 2026-12-05
+website: https://www.escrow.com
+notes: "Site says the company is headquartered in California and names Escrow.com, Inc. in the copyright line. Operating subsidiaries are mentioned but not named."
+sources:
+  - url: https://www.escrow.com/
+    updated_at: 2026-12-02

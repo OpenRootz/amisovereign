@@ -1,0 +1,15 @@
+id: calytera
+name: Calytera US Inc.
+country: US
+kind: company
+owners:
+  - org: granicus
+    share: "100% (Granicus acquired Calytera in 2020)"
+    sources:
+      - url: https://www.govtech.com/biz/Granicus-Acquires-Gov-Focused-Software-Company-Calytera.html
+        updated_at: 2026-11-26
+website: https://www.calytera.com
+notes: Formerly CSDC Systems (Canadian Systems Development Company, Mississauga origins); Texas-based per GovTech. Trademark owner of AMANDA.
+sources:
+  - url: https://trademark.justia.com/owners/calytera-us-inc-4277764
+    updated_at: 2026-11-25

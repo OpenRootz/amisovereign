@@ -1,0 +1,26 @@
+id: accela
+name: Accela, Inc.
+country: US
+kind: company
+owners:
+  - org: berkshire-partners
+    share: "50% (joint, equal ownership; strategic investment announced 2023-09-06)"
+    sources:
+      - url: https://www.accela.com/press-releases/accela-advances-momentum-with-new-strategic-investment-from-francisco-partners/
+        updated_at: 2026-12-05
+      - url: https://govtech.com/biz/accela-takes-on-second-private-equity-investor-amid-growth
+        updated_at: 2026-12-05
+      - url: https://www.ropesgray.com/en/newsroom/news/2023/09/ropes-gray-represents-berkshire-partners-accela-securing-investment-francisco-partners
+        updated_at: 2026-11-25
+  - org: francisco-partners
+    share: "50% (joint, equal ownership; strategic investment announced 2023-09-06)"
+    sources:
+      - url: https://www.accela.com/press-releases/accela-advances-momentum-with-new-strategic-investment-from-francisco-partners/
+        updated_at: 2026-12-05
+      - url: https://govtech.com/biz/accela-takes-on-second-private-equity-investor-amid-growth
+        updated_at: 2026-12-05
+website: https://www.accela.com
+notes: "Sources describe Berkshire Partners and Francisco Partners as joint, equal shareholders since the September 2023 investment; exact percentages not published in the cited sources."
+sources:
+  - url: https://www.accela.com/privacy-policy/
+    updated_at: 2026-11-25

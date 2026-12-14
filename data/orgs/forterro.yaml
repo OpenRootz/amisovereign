@@ -1,0 +1,13 @@
+id: forterro
+name: Forterro
+country: US
+kind: company
+owners:
+  - { org: partners-group, share: "majority" }
+website: https://forterro.com
+notes: "Group of European ERP companies. Partners Group acquired majority from Battery Ventures (2022); Battery retains minority. Legal seat per sources described as Texas-headquartered."
+sources:
+  - url: https://www.businesswire.com/news/home/20220822005130/en/Battery-Ventures-Announces-Significant-Reinvestment-in-European-ERP-Software-Leader-Forterro
+    updated_at: 2026-11-25
+  - url: https://forterro.com/en/news/forterro-acquires-abas
+    updated_at: 2026-11-25

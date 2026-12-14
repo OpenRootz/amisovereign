@@ -1,0 +1,11 @@
+id: freewheel
+name: FreeWheel
+country: US
+kind: company
+owners:
+  - { org: comcast, share: "majority" }
+website: https://www.freewheel.com
+notes: "Comcast subsidiary headquartered in New York per job listings and company materials; legal entity name and state of incorporation not confirmed. Has a B.V. office in Amsterdam."
+sources:
+  - url: https://www.freewheel.com/about
+    updated_at: 2026-12-01

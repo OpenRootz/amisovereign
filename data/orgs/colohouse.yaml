@@ -1,0 +1,19 @@
+id: colohouse
+name: ColoHouse
+country: US
+kind: company
+owners:
+  - org: valterra-partners
+    share: "presumed majority (joint acquisition June 2021 with 1547 CSR; control split not stated)"
+    certainty: presumed
+    sources:
+      - url: https://www.businesswire.com/news/home/20210608005215/en/Valterra-Partners-Invests-in-Miami-Based-ColoHouse
+        updated_at: 2026-12-01
+      - url: https://mergr.com/company/colohouse/ownership
+        updated_at: 2026-12-01
+      - url: https://www.1547realty.com/resource/valterra-partners-invests-in-miami-based-colohouse/
+        updated_at: 2026-12-05
+notes: "Miami-based colocation company. Acquired Hivelocity in April 2024."
+sources:
+  - url: https://www.businesswire.com/news/home/20240402290109/en/
+    updated_at: 2026-12-01

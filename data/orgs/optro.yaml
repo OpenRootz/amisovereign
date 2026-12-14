@@ -1,0 +1,21 @@
+id: optro
+name: Optro, Inc.
+country: US
+kind: company
+owners:
+  - org: hg-capital
+    share: "majority"
+    sources:
+      - url: https://optro.ai/about
+        updated_at: 2026-11-26
+      - url: https://hgcapital.com/insights/auditboard-agrees-to-be-acquired-by-hg/
+        updated_at: 2026-11-26
+website: https://optro.ai
+notes: "Formerly AuditBoard, Inc. Hg acquired AuditBoard in May 2024 (over USD 3 billion; Optro about page states the acquisition as done). Registered address Wilmington, Delaware."
+sources:
+  - url: https://optro.ai/privacy-policy/
+    updated_at: 2026-11-25
+  - url: https://hgcapital.com/insights/auditboard-agrees-to-be-acquired-by-hg/
+    updated_at: 2026-11-25
+  - url: https://optro.ai/about
+    updated_at: 2026-11-26

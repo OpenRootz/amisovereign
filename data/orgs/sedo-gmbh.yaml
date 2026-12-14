@@ -1,0 +1,15 @@
+id: sedo-gmbh
+name: Sedo GmbH
+country: DE
+kind: company
+owners:
+  - org: united-internet
+    share: "subsidiary (member of United Internet AG since 2001; stake not stated)"
+    sources:
+      - url: https://sedo.com/about
+        updated_at: 2026-12-05
+website: https://www.sedo.com
+notes: "Sedo GmbH is based in Cologne. Sedo's about page says Sedo has been a member of United Internet AG since 2001; the United Internet 2024 annual report lists Sedo GmbH among its German companies."
+sources:
+  - url: https://en.wikipedia.org/wiki/Sedo
+    updated_at: 2026-12-01

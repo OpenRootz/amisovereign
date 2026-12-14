@@ -1,0 +1,9 @@
+id: elastic
+name: Elasticsearch B.V.
+country: NL
+kind: company
+website: https://www.elastic.co
+notes: "Operating subsidiary of Elastic N.V. (NYSE ESTC), which has no controlling owner. Country NL inferred from the B.V. suffix; not stated on the source page."
+sources:
+  - url: https://www.elastic.co/agreements/external_subprocessors
+    updated_at: 2026-11-25

@@ -1,0 +1,13 @@
+id: simpleview
+name: Simpleview, Inc.
+country: US
+kind: company
+owners:
+  - { org: granicus, share: "majority (acquired by Granicus, 5 Sept 2024)" }
+website: https://simpleviewinc.com
+notes: "Tucson, Arizona. Granicus acquired Simpleview on 5 Sept 2024; brand to be folded into Granicus. Earlier investors included The Jordan Company and Ridgemont Equity Partners."
+sources:
+  - url: https://granicus.com/?p=46986
+    updated_at: 2026-12-01
+  - url: https://simpleviewinc.com/company/our-story
+    updated_at: 2026-12-01

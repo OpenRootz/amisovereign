@@ -1,0 +1,11 @@
+id: j-t-global-express
+name: J&T Global Express Limited
+country: "KY"
+kind: company
+website: https://www.jtexpress.com
+notes: "Cayman Islands exempted company, incorporated 24 October 2019 (per HKEX offering documents). Shares listed in Hong Kong (stock code 1519); controlled through weighted voting rights, no controlling company identified. Chinese ICP filings on the site; China operations partly controlled by contractual arrangements."
+sources:
+  - url: https://www.jtexpress.com/
+    updated_at: 2026-12-01
+  - url: https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0305/2025030500532.pdf
+    updated_at: 2026-12-01

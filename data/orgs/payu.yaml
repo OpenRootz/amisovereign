@@ -1,0 +1,18 @@
+id: payu
+name: PayU Europe B.V.
+country: NL
+kind: company
+owners:
+  - org: naspers
+    share: "presumed majority (Wikipedia: parent Naspers via Prosus; the PayU Europe B.V. shareholding was not confirmed on a primary source)"
+    certainty: presumed
+    sources:
+      - url: https://en.wikipedia.org/wiki/PayU
+        updated_at: 2026-12-01
+website: https://corporate.payu.com
+notes: "Legal entity name not confirmed; PayU B.V. is the Dutch operating company per Wikipedia (headquarters Hoofddorp). Ownership is a Wikipedia statement and is not confirmed by Prosus or Naspers filings."
+sources:
+  - url: https://en.wikipedia.org/wiki/PayU
+    updated_at: 2026-12-01
+  - url: https://corporate.payu.com/
+    updated_at: 2026-12-01

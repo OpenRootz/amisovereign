@@ -1,0 +1,31 @@
+id: granicus
+name: Granicus LLC
+country: US
+kind: company
+owners:
+  - org: vista-equity-partners
+    share: "presumed joint majority (with Harvest Partners)"
+    certainty: presumed
+    sources:
+      - url: https://granicus.com/vista-equity-partners-and-harvest-partners/
+        updated_at: 2026-11-25
+      - url: https://www.businesswire.com/news/home/20201217005709/en/Granicus-Announces-Joint-Investment-From-Harvest-Partners-and-Vista-Equity-Partners
+        updated_at: 2026-11-25
+  - org: harvest-partners
+    share: "presumed joint investor (became a major investor alongside Vista and K1 in 2021; control not stated)"
+    certainty: presumed
+    sources:
+      - url: https://granicus.com/vista-equity-partners-and-harvest-partners/
+        updated_at: 2026-11-25
+  - org: k1-investment-management
+    share: "minority (stake not stated; K1 kept a minority position after the 2016 Vista deal, diluted by the 2020 Harvest investment)"
+    sources:
+      - url: https://k1.com/granicus-announces-joint-investment-from-harvest-partners-and-vista-equity-partners
+        updated_at: 2026-11-26
+website: https://granicus.com
+notes: "Denver-based government software. Vista Equity Partners acquired a majority in 2016 (K1 Investment Management kept a minority); Harvest Partners joined in December 2020 as a joint investor with Vista (per the company and Harvest/K1 announcements). A 2024 sale process was reported but no outcome is documented in the cited sources. Current stakes are not published."
+sources:
+  - url: https://granicus.com/privacy-policy/
+    updated_at: 2026-11-25
+  - url: https://granicus.com/vista-equity-partners-and-harvest-partners/
+    updated_at: 2026-11-26

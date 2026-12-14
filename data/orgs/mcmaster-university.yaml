@@ -1,0 +1,9 @@
+id: mcmaster-university
+name: McMaster University
+country: CA
+kind: public-body
+website: https://www.mcmaster.ca
+notes: "Origin of the OSCAR EMR project (Department of Family Medicine). Current deployed development coordinated with Well EMR Group and an open-source community."
+sources:
+  - url: https://fammed.mcmaster.ca/oscar-emr/
+    updated_at: 2026-11-25

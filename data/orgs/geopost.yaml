@@ -1,0 +1,15 @@
+id: geopost
+name: Geopost SA
+country: FR
+kind: company
+website: https://www.geopost.com
+owners:
+  - org: la-poste
+    share: "majority (part of La Poste group; stake not stated)"
+    sources:
+      - url: https://www.geopost.com/en/?p=33369
+        updated_at: 2026-12-05
+notes: "Parcel arm of La Poste (brands DPD, Chronopost, Seur, Speedy, BRT). Holds a stake in Aramex (20.15% per Wikipedia text; infobox says 28%)."
+sources:
+  - url: https://en.wikipedia.org/wiki/Geopost
+    updated_at: 2026-12-01

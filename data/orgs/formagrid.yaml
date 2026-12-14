@@ -1,0 +1,13 @@
+id: formagrid
+name: Formagrid Inc (d/b/a Airtable)
+country: US
+kind: company
+owners:
+  - { org: bending-spoons, share: "100%" }
+website: https://www.airtable.com
+notes: "Operating company behind Airtable. Country inferred from San Francisco mailing address in the privacy policy; registration not confirmed. Bending Spoons completed acquisition of 100% of Airtable shares in 2026."
+sources:
+  - url: https://airtable.com/privacy
+    updated_at: 2026-11-25
+  - url: https://techcrunch.com/2026/08/04/bending-spoons-to-buy-airtable-for-1-28b
+    updated_at: 2026-11-25

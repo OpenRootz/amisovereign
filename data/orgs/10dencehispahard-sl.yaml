@@ -1,0 +1,18 @@
+id: 10dencehispahard-sl
+name: 10dencehispahard S.L.
+country: ES
+kind: company
+owners:
+  - org: iridium-network-digital-technologies-sl
+    share: "presumed majority (sole partner per Spanish registry summary on infonif; BORME entry not confirmed)"
+    certainty: presumed
+    sources:
+      - url: https://infonif.economia3.com/ficha-empresa/10dencehispahard-sl
+        updated_at: 2026-12-01
+      - url: https://btw.media/en/10dencehispahard-s-l-and-the-capital-recovery-test-behind-local-network-control
+        updated_at: 2026-12-01
+website: https://www.cdmon.com
+notes: "Operator of the cdmon brand, registered in the Barcelona Commercial Registry (Malgrat de Mar). The cdmon site names this entity; tax number not confirmed on the page."
+sources:
+  - url: https://www.cdmon.com/en/about-us
+    updated_at: 2026-12-01

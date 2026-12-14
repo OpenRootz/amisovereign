@@ -1,0 +1,15 @@
+id: global-digital-niaga
+name: PT Global Digital Niaga Tbk
+country: "ID"
+kind: company
+owners:
+  - org: global-investama-andalan
+    share: "presumed majority (83.68% per Wikipedia infobox; Blibli primary investor page not stated)"
+    certainty: presumed
+    sources:
+      - url: https://en.wikipedia.org/wiki/Blibli
+        updated_at: 2026-12-01
+notes: "Operates Blibli, an Indonesian e-commerce company listed on the IDX as BELI. Wikipedia GDP Ventures section says GDP Ventures (founded by Martin Hartono) holds a majority stake; the infobox does not list it. Conflict not resolved, so the Djarum-linked holding is shown as presumed."
+sources:
+  - url: https://en.wikipedia.org/wiki/Blibli
+    updated_at: 2026-12-01

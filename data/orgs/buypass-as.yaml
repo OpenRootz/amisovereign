@@ -1,0 +1,13 @@
+id: buypass-as
+name: Buypass AS
+country: "NO"
+kind: company
+owners:
+  - { org: total-specific-solutions, share: "majority (acquired from Tietoevry and Norsk Tipping, 50% each; exact stake not restated)" }
+website: https://www.buypass.com
+notes: "Norwegian company. Ownership passed to TSS on 16 Oct 2024; Buypass says it remains an independent company."
+sources:
+  - url: https://buypass.com/news/change-of-ownership-in-buypass-as
+    updated_at: 2026-12-01
+  - url: https://tietoevry.com/en/newsroom/all-news-and-releases/other-news/2024/06/tietoevry-divesting-its-50-ownership-in-buypass-as
+    updated_at: 2026-12-01

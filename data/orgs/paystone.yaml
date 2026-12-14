@@ -1,0 +1,20 @@
+id: paystone
+name: Paystone
+country: CA
+kind: company
+owners:
+  - org: credit-mutuel-equity
+    share: "minority (CAD 30M investment, July 2021)"
+    control: false
+    sources:
+      - url: https://www.businesswire.com/news/home/20210723005065/en/Paystone-Adds-30-Million-in-Funding-with-Strategic-Backing-from-Cr%C3%A9dit-Mutuel-Equity
+        updated_at: 2026-11-26
+      - url: https://betakit.com/paystone-secures-30-million-from-credit-mutuel-equity-as-part-of-plan-to-expand-beyond-north-america/
+        updated_at: 2026-11-26
+website: https://www.paystone.com
+notes: "London, Ontario and Montreal; founder-led, VC-backed, acquisitive (CPS 2022, Ackroo). Crédit Mutuel Equity is a minority shareholder; other investors Canadian Business Growth Fund and National Bank of Canada; no controlling owner. Legal entity name not confirmed."
+sources:
+  - url: https://betakit.com/marking-its-sixth-acquisition-paystone-acquires-canadian-payment-services/
+    updated_at: 2026-11-25
+  - url: https://betakit.com/paystone-secures-30-million-from-credit-mutuel-equity-as-part-of-plan-to-expand-beyond-north-america/
+    updated_at: 2026-11-26

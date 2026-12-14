@@ -1,0 +1,24 @@
+id: zasilkovna
+name: Zasilkovna s.r.o.
+country: CZ
+kind: company
+owners:
+  - org: cvc-capital-partners
+    share: "joint control with EMMA Capital (consortium acquisition of Packeta closed March 2024)"
+    sources:
+      - url: https://www.cliffordchance.com/news/news/2024/04/clifford-chance-advises-club-of-banks-led-by-eska-spoitelna-in-f.html
+        updated_at: 2026-12-05
+      - url: https://www.emmacapital.cz/articles/cvc-and-emma-capital-win-tender-for-packeta
+        updated_at: 2026-12-01
+  - org: emma-capital
+    share: "joint control with CVC Capital Partners (consortium acquisition of Packeta closed March 2024)"
+    sources:
+      - url: https://www.cliffordchance.com/news/news/2024/04/clifford-chance-advises-club-of-banks-led-by-eska-spoitelna-in-f.html
+        updated_at: 2026-12-05
+      - url: https://www.emmacapital.cz/articles/cvc-and-emma-capital-win-tender-for-packeta
+        updated_at: 2026-12-01
+website: https://www.zasilkovna.cz
+notes: "Operating company of the Packeta Group (the group is the parent of Zasilkovna and Packeta eCommerce GmbH). The company page names Zasilkovna s.r.o. and gives no owner."
+sources:
+  - url: https://www.zasilkovna.cz/en/about
+    updated_at: 2026-12-01

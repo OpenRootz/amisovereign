@@ -1,0 +1,16 @@
+id: pagely-llc
+name: "Pagely, LLC"
+country: US
+kind: company
+owners:
+  - org: godaddy
+    share: "presumed majority (Pagely shares GoDaddy's legal address and terms)"
+    certainty: presumed
+    sources:
+      - url: https://pagely.com/legal/terms-of-service-agreement/
+        updated_at: 2026-12-14
+website: https://pagely.com
+notes: "Delaware limited liability company at GoDaddy's legal contact address; its terms incorporate the GoDaddy terms."
+sources:
+  - url: https://pagely.com/legal/terms-of-service-agreement/
+    updated_at: 2026-12-14

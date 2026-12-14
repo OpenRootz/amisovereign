@@ -1,0 +1,11 @@
+id: abusix-gmbh
+name: Abusix GmbH
+country: "DE"
+kind: company
+owners:
+  - { org: abusix-inc, share: "100%" }
+website: https://abusix.com
+notes: "Karlsruhe, Germany, founded 2009. The privacy policy says it is a wholly-owned subsidiary of Abusix, Inc."
+sources:
+  - url: https://abusix.com/privacy-policy/
+    updated_at: 2026-12-01

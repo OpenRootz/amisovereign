@@ -1,0 +1,17 @@
+id: ans-group-limited
+name: ANS Group Limited
+country: GB
+kind: company
+owners:
+  - org: inflexion-private-equity
+    share: "majority (Inflexion acquired ANS, June 2021; stake not stated)"
+    sources:
+      - url: https://www.privateequitywire.co.uk/inflexion-acquires-cloud-specialist-ans/
+        updated_at: 2026-12-05
+      - url: https://www.prolificnorth.co.uk/news/ukfast-owner-inflexion-acquires-ans/
+        updated_at: 2026-12-01
+website: https://www.ans.co.uk
+notes: "Registered in England and Wales, company number 03176761, registered office Manchester (site footer). Merged with UKFast; the combined group uses the ANS name."
+sources:
+  - url: https://www.ans.co.uk/
+    updated_at: 2026-12-01

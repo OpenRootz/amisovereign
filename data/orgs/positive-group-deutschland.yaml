@@ -1,0 +1,16 @@
+id: positive-group-deutschland
+name: Positive Group Deutschland GmbH
+country: DE
+kind: company
+owners:
+  - org: groupe-positive
+    share: "presumed majority (group parent of rapidmail, no share stated)"
+    certainty: presumed
+    sources:
+      - url: https://www.ypog.law/en/press/ypog-advises-positive-group-on-the-acquisition-of-mailingwork
+        updated_at: 2026-11-30
+website: https://www.rapidmail.com
+notes: "Operates rapidmail per the rapidmail imprint. Register number and managing directors not stated. Parent link is from press and secondary sources, not from the imprint."
+sources:
+  - url: https://www.rapidmail.com/impressum
+    updated_at: 2026-11-30

@@ -1,0 +1,21 @@
+id: auctane
+name: "Auctane, Inc."
+country: US
+kind: company
+owners:
+  - org: thoma-bravo
+    share: "majority (merger completed 2026-06-01; CVC holds a significant minority; Thoma Bravo percentage not stated)"
+    sources:
+      - url: https://www.thomabravo.com/press-releases/wwex-group-and-auctane-complete-merger-creating-leading-logistics-provider-shipstation-global
+        updated_at: 2026-12-05
+      - url: https://www.thomabravo.com/companies?id=auctane
+        updated_at: 2026-12-05
+  - org: cvc-capital-partners
+    share: "significant minority (percentage not stated)"
+    sources:
+      - url: https://www.cvc.com/media/news/2026/thoma-bravo-to-acquire-wwex-group-and-combine-with-auctane-to-form-global-logistics-leader/
+        updated_at: 2026-12-01
+notes: "Operator of ShipStation (footer: 'ShipStation Global - 2026 Auctane Inc.'). Merged with WWEX Group in 2026 under the ShipStation Global name; Texas base. Brands: Stamps.com, ShippingEasy, ShipWorks, ShipEngine, Endicia, Metapack per Thoma Bravo release. Legal seat not stated in the cited sources."
+sources:
+  - url: https://www.shipstation.com/
+    updated_at: 2026-12-01

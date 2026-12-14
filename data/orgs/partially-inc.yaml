@@ -1,0 +1,11 @@
+id: partially-inc
+name: Partially Inc
+country: US
+kind: company
+website: https://partial.ly
+notes: "Operator named on the Partial.ly About page and in the merchant terms, with a Dover, Delaware notices address and Florida governing law. Headquarters Tampa, Florida per secondary sources. State of incorporation not stated on a primary page. Founder and CEO named in a secondary source; no owner recorded."
+sources:
+  - url: https://partial.ly/terms/merchant
+    updated_at: 2026-12-02
+  - url: https://partial.ly/about
+    updated_at: 2026-12-02

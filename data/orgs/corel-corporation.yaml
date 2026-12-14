@@ -1,0 +1,15 @@
+id: corel-corporation
+name: Corel Corporation
+country: CA
+kind: company
+website: https://www.corel.com
+owners:
+  - org: vector-capital
+    share: "majority (stake not stated; Vector's acquisition of Corel's portfolio completed, announced 2026-05-05)"
+    sources:
+      - url: https://www.corel.com/en/newsroom/news/press-releases/20260505-corel-relaunches-as-independent-company-backed-by-vector-capital/
+        updated_at: 2026-12-05
+notes: "Data controller for Corel products per its privacy policy, located in Ottawa. KKR retained Parallels in the 2026 split. One older secondary source names Banneker Partners as a 2020 buyer; this conflicts with the other sources."
+sources:
+  - url: https://www.corel.com/en/privacy/
+    updated_at: 2026-12-01

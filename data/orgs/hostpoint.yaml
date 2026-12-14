@@ -1,0 +1,11 @@
+id: hostpoint
+name: Hostpoint AG
+country: CH
+kind: company
+website: https://www.hostpoint.ch
+notes: "Rapperswil-Jona, UID CHE-101.974.997, Handelsregister SG. Press describes it as 100% owner-operated; no controlling owner."
+sources:
+  - url: https://www.hostpoint.ch/hostpoint/kontakt-agb.html
+    updated_at: 2026-11-30
+  - url: https://www.moneycab.com/?p=1016873
+    updated_at: 2026-11-30

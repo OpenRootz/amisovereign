@@ -1,0 +1,21 @@
+id: qgenda
+name: QGenda, LLC
+country: US
+kind: company
+owners:
+  - org: hearst
+    share: "100%"
+    sources:
+      - url: https://www.healthcareittoday.com/2025/07/31/qgenda-announces-acquisition-of-new-innovations/
+        updated_at: 2026-11-26
+      - url: https://www.healthcareittoday.com/2024/09/05/hearst-agrees-to-acquire-qgenda-a-leader-in-healthcare-workforce-management-solutions/
+        updated_at: 2026-11-26
+website: https://www.qgenda.com
+notes: 'Headquartered in Atlanta, Georgia. Hearst agreed to acquire QGenda from Francisco Partners and ICONIQ (announced August/September 2024); by July 2025 QGenda describes itself as "a Hearst company".'
+sources:
+  - url: https://www.healthcareittoday.com/2024/09/05/hearst-agrees-to-acquire-qgenda-a-leader-in-healthcare-workforce-management-solutions/
+    updated_at: 2026-11-25
+  - url: https://www.qgenda.com/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://www.healthcareittoday.com/2025/07/31/qgenda-announces-acquisition-of-new-innovations/
+    updated_at: 2026-11-26

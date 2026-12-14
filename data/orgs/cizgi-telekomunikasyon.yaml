@@ -1,0 +1,15 @@
+id: cizgi-telekomunikasyon
+name: Çizgi Telekomünikasyon A.Ş.
+country: TR
+kind: company
+owners:
+  - org: team-blue
+    share: "presumed majority (team.blue announced it would acquire 100% of Natro shares, June 2020; Cizgi as Natro operator not confirmed by a primary source)"
+    certainty: presumed
+    sources:
+      - url: https://www.dailysabah.com/business/tech/turkish-hosting-provider-natro-acquired-by-teamblue
+        updated_at: 2026-12-02
+notes: "Operator of the Natro brand per a third-party copy of the Natro service agreement and a Turkish job-site profile (Şişli, Istanbul). Not confirmed on a Natro page or in the Turkish trade registry."
+sources:
+  - url: https://www.dailysabah.com/business/tech/turkish-hosting-provider-natro-acquired-by-teamblue
+    updated_at: 2026-12-02

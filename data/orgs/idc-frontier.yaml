@@ -1,0 +1,13 @@
+id: idc-frontier
+name: IDC Frontier Inc.
+country: "JP"
+kind: company
+owners:
+  - { org: softbank-corp, share: "100%" }
+website: https://www.idcf.jp/en/
+notes: "Company profile lists SoftBank Corp. as sole shareholder. Per IDC Frontier's history page, the data center business moved to SoftBank Corp. from April 2026 and the company focuses on cloud."
+sources:
+  - url: https://www.idcf.jp/en/company/about/company_profile/
+    updated_at: 2026-12-01
+  - url: https://www.idcf.jp/en//en/company/about/history/
+    updated_at: 2026-12-01

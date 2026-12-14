@@ -1,0 +1,13 @@
+id: acturis
+name: Acturis Ltd
+country: GB
+kind: company
+owners:
+  - { org: astorg, share: "52%" }
+website: https://www.acturis.com
+notes: UK insurance SaaS group (Acturis Group). Astorg took a minority stake in 2019 and later increased to about 52% per Acturis's release; founders and management hold a minority. Summit Partners exited in 2019.
+sources:
+  - url: https://www.acturis.com/?p=6832
+    updated_at: 2026-11-25
+  - url: https://www.insuranceage.co.uk/insight/7955122/astorg-takes-majority-stake-in-acturis
+    updated_at: 2026-11-25

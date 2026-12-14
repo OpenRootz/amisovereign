@@ -1,0 +1,13 @@
+id: mindbody
+name: Mindbody, Inc.
+country: US
+kind: company
+owners:
+  - { org: vista-equity-partners, share: "majority" }
+website: https://www.mindbodyonline.com
+notes: "Taken private by Vista Equity Partners in 2019; Mindbody acquired ClassPass in 2021. Mindbody, ClassPass and Booker are grouped under the Playlist brand, which agreed in 2026 to merge with EGYM (pending as of December 2026). Current stakes in the Playlist group not confirmed."
+sources:
+  - url: https://co.mindbodyonline.com/vista-equity-partners
+    updated_at: 2026-11-25
+  - url: https://www.mindbodyonline.com/company/press/mindbody-to-acquire-classpass
+    updated_at: 2026-11-25

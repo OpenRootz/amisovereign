@@ -1,0 +1,21 @@
+id: khoros
+name: "Khoros, LLC"
+country: US
+kind: company
+owners:
+  - org: ignitetech
+    share: "100%"
+    sources:
+      - url: https://khoros.com/press-release/2025/ignitetech-acquires-khoros-to-transform-customer-connections-in-the-ai-answer-engine-era
+        updated_at: 2026-11-26
+      - url: https://community.khoros.com/blog/release-notes/ignitetech-acquired-khoros-to-rebuild-it-here%E2%80%99s-what-that-looks-like-/772720
+        updated_at: 2026-11-26
+website: https://khoros.com
+notes: "Acquired by IgniteTech from Vista Equity Partners (announced 27 May 2025; IgniteTech CEO is also Khoros CEO). Khoros privacy page (khoros.ai) still names Vista as private equity sponsor and gives Austin, Texas as address; treat that page as possibly outdated."
+sources:
+  - url: https://khoros.com/press-release/2025/ignitetech-acquires-khoros-to-transform-customer-connections-in-the-ai-answer-engine-era
+    updated_at: 2026-11-25
+  - url: https://khoros.ai/privacy?fromcom=1&
+    updated_at: 2026-11-25
+  - url: https://community.khoros.com/blog/release-notes/ignitetech-acquired-khoros-to-rebuild-it-here%E2%80%99s-what-that-looks-like-/772720
+    updated_at: 2026-11-26

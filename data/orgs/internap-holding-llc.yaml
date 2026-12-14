@@ -1,0 +1,21 @@
+id: internap-holding-llc
+name: "Internap Holding LLC"
+country: US
+kind: company
+owners:
+  - org: summit-hosting
+    share: "majority (acquisition of HorizonIQ, the former INAP business, announced 2025-12-01; stake not stated)"
+    sources:
+      - url: https://markets.financialcontent.com/ricentral/article/gnwcq-2025-12-1-summit-expands-data-center-and-cloud-scale-with-acquisition-of-horizoniq
+        updated_at: 2026-12-05
+      - url: https://www.horizoniq.com/legal/terms-of-use/
+        updated_at: 2026-12-05
+      - url: https://www.globenewswire.com/news-release/2025/12/01/3197172/0/en/Summit-Expands-Data-Center-and-Cloud-Scale-with-Acquisition-of-HorizonIQ.html
+        updated_at: 2026-12-02
+website: https://www.horizoniq.com
+notes: "Contracting entity named in the HorizonIQ terms of use ('Internap Holding LLC and its affiliates ... (collectively HorizonIQ)'). Headquarters Norcross, Georgia per Wikipedia. State of organisation not confirmed. Silver Oak Services Partners is described as backing Summit, which is not recorded as a control claim."
+sources:
+  - url: https://www.horizoniq.com/legal/terms-of-use/
+    updated_at: 2026-12-02
+  - url: https://en.wikipedia.org/wiki/Internap
+    updated_at: 2026-12-02

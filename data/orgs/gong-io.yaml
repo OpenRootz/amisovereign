@@ -1,0 +1,11 @@
+id: gong-io
+name: Gong.io Ltd.
+country: IL
+kind: company
+website: https://www.gong.io
+notes: Israeli entity providing the Gong service per the sub-processor list. The DPA names Gong.io Inc. as contracting party and the footer reads Gong.io Ltd. Privately held; no controlling owner identified.
+sources:
+  - url: https://gong.io/legal/sub-processors
+    updated_at: 2026-11-25
+  - url: https://gong.io/legal/data-processing-addendum
+    updated_at: 2026-11-25

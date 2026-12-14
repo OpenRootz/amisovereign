@@ -1,0 +1,11 @@
+id: intercom
+name: Intercom, Inc.
+country: US
+kind: company
+website: https://www.intercom.com
+notes: "Delaware corporation with offices in San Francisco. No controlling owner identified in the cited sources; the privacy policy names affiliates in IE, GB, DE and AU."
+sources:
+  - url: https://www.intercom.com/legal/privacy
+    updated_at: 2026-11-25
+screening_cleared:
+  - { regime: us-bis-entity, reference: "NK-RzuVxJH4qcMpn8hKVzNHA2", note: "Intercom Ltd. on the Entity List; unrelated to the US Intercom, Inc." }

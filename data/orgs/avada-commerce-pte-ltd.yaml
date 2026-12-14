@@ -1,0 +1,9 @@
+id: avada-commerce-pte-ltd
+name: "Avada Commerce Pte. Ltd."
+country: SG
+kind: company
+website: https://avada.io
+notes: "Named as the company in the avada.io about page and copyright line. Pte. Ltd. is a Singapore company form, so country is SG (legal seat). The same about page says the company is headquartered in Vietnam, and a privacy policy names 'Avada Commerce, Inc.'; these conflicts are unresolved. The group owner is not identified (the site says Mageplaza is part of the Avada Group)."
+sources:
+  - url: https://avada.io/about-us
+    updated_at: 2026-12-02

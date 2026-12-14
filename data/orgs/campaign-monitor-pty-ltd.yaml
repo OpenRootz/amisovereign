@@ -1,0 +1,17 @@
+id: campaign-monitor-pty-ltd
+name: Campaign Monitor Pty Ltd
+country: AU
+kind: company
+owners:
+  - org: marigold
+    share: "majority (Campaign Monitor branded 'by Marigold' on its own site and listed as Marigold subsidiary by CB Insights; stake not stated)"
+    sources:
+      - url: https://campaignmonitor.com/company/
+        updated_at: 2026-12-05
+      - url: https://www.cbinsights.com/company/campaign-monitor
+        updated_at: 2026-12-01
+website: https://www.campaignmonitor.com
+notes: "Contracting party named in Campaign Monitor terms of use. Country inferred from the Pty Ltd name and New South Wales governing law; incorporation not stated on the page."
+sources:
+  - url: https://www.campaignmonitor.com/policies/
+    updated_at: 2026-12-01

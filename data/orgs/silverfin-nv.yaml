@@ -1,0 +1,19 @@
+id: silverfin-nv
+name: Silverfin NV
+country: BE
+kind: company
+owners:
+  - org: visma
+    share: "parent ('Silverfin is part of Visma'; stake not stated)"
+    sources:
+      - url: https://www.silverfin.com/legal
+        updated_at: 2026-11-26
+      - url: https://www.silverfin.com/terms-of-use
+        updated_at: 2026-11-26
+website: https://www.silverfin.com
+notes: "Terms of use are with Silverfin NV, a limited liability company (NV) with registered office at Gaston Crommenlaan 12, 9050 Gent, Belgium (KBO/CBE 0524.802.662). Website footer: 'Silverfin is part of Visma'. The stake is not stated."
+sources:
+  - url: https://www.silverfin.com/terms-of-use
+    updated_at: 2026-11-26
+  - url: https://www.silverfin.com/legal
+    updated_at: 2026-11-26

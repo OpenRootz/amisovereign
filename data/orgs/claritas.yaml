@@ -1,0 +1,15 @@
+id: claritas
+name: Claritas
+country: US
+kind: company
+owners:
+  - org: carlyle-group
+    share: "presumed majority (Carlyle-led purchase from Nielsen completed 2017 with Indian Hill Group; split not stated; no later sale documented)"
+    certainty: presumed
+    sources:
+      - url: https://www.research-live.com/article/news/carlyle-group-completes-claritas-purchase-from-nielsen/id/5016822
+        updated_at: 2026-12-01
+notes: "Headquartered in Cincinnati per a secondary source. Legal entity name not confirmed. Nielsen still supplies data under a reseller agreement."
+sources:
+  - url: https://claritas.com/about/
+    updated_at: 2026-12-01

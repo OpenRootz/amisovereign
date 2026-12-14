@@ -1,0 +1,17 @@
+id: shenzhen-tencent-computer-systems
+name: Shenzhen Tencent Computer Systems Company Limited
+country: CN
+kind: company
+owners:
+  - org: tencent-holdings
+    share: "presumed majority (control via contractual arrangements per 2007 HKEX filing; current equity not confirmed)"
+    certainty: presumed
+    sources:
+      - url: https://www.hkexnews.hk/listedco/listconews/sehk/2007/0402/00700/EWF115.pdf
+        updated_at: 2026-12-02
+notes: "Named in the Tencent Location Service terms as the provider; the terms are not among the cited sources. Tencent Holdings controls it through contractual arrangements per a 2007 HKEX filing; the current equity split was not confirmed, so the owner link is presumed."
+sources:
+  - url: https://www.hkexnews.hk/listedco/listconews/sehk/2007/0402/00700/EWF115.pdf
+    updated_at: 2026-12-02
+  - url: https://lbs.qq.com/
+    updated_at: 2026-12-02

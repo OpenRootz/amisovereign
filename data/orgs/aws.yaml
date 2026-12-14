@@ -1,0 +1,9 @@
+id: aws
+name: Amazon Web Services, Inc.
+country: US
+kind: company
+owners:
+  - { org: amazon, share: "100%" }
+website: https://aws.amazon.com
+sources:
+  - url: https://en.wikipedia.org/wiki/Amazon_Web_Services

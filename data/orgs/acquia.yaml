@@ -1,0 +1,16 @@
+id: acquia
+name: Acquia Inc.
+country: US
+kind: company
+owners:
+  - org: vista-equity-partners
+    share: "presumed majority (2021 press release: backed by Vista; control stake not stated)"
+    certainty: presumed
+    sources:
+      - url: https://www.acquia.com/newsroom/press-releases/acquia-acquires-widen
+        updated_at: 2026-11-25
+website: https://www.acquia.com
+notes: "Drupal-focused DXP vendor. Acquired Widen (DAM/PIM) in 2021. Press release says Acquia is backed by Vista Equity Partners; stake size not stated in the cited sources. Legal seat not confirmed."
+sources:
+  - url: https://www.acquia.com/newsroom/press-releases/acquia-acquires-widen
+    updated_at: 2026-11-25

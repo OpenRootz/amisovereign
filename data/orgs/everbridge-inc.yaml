@@ -1,0 +1,14 @@
+id: everbridge-inc
+name: "Everbridge, Inc."
+country: US
+kind: company
+owners:
+  - org: thoma-bravo
+    share: "majority (stake not stated)"
+website: https://www.everbridge.com
+notes: "Address in Vienna, Virginia. Taken private by Thoma Bravo in 2024."
+sources:
+  - url: https://en.wikipedia.org/wiki/Everbridge
+    updated_at: 2026-12-14
+  - url: https://www.everbridge.com/about/legal/everbridge-global-privacy-notice/
+    updated_at: 2026-12-14

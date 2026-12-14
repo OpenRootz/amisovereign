@@ -1,0 +1,11 @@
+id: barion-payment-zrt
+name: Barion Payment Zrt.
+country: HU
+kind: company
+website: https://www.barion.com
+notes: "Hungarian payment institution; the site footer links to the EBA register entry under HU_CBH. Company registration 01-10-048552 (not confirmed). Investors named in secondary sources (Home Credit, Financial Services Capital, Purple Ventures) and co-owner Tamas Biro; no controlling owner confirmed, so no owner is recorded."
+sources:
+  - url: https://www.barion.com/en/legal-information
+    updated_at: 2026-12-01
+  - url: https://www.barion.com
+    updated_at: 2026-12-01

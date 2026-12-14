@@ -1,0 +1,9 @@
+id: any-association
+name: "Any Association"
+country: "CH"
+kind: nonprofit
+website: https://anytype.io
+notes: "Swiss association, c/o Sielva Management AG, Gubelstrasse 11, 6300 Zug. EU representative Anylab GmbH, Berlin."
+sources:
+  - url: https://anytype.io/faq
+    updated_at: 2026-12-02

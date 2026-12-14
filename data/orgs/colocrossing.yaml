@@ -1,0 +1,16 @@
+id: colocrossing
+name: ColoCrossing
+country: "US"
+kind: company
+owners:
+  - org: hostpapa
+    share: "presumed majority (acquired by HostPapa June 2023 per secondary sources)"
+    certainty: presumed
+    sources:
+      - url: https://www.colocrossing.com/?p=5
+        updated_at: 2026-12-01
+website: https://www.colocrossing.com
+notes: "Buffalo, New York data centre operator; was an arm of Velocity Servers Inc. before the HostPapa acquisition. Legal entity name not confirmed."
+sources:
+  - url: https://www.colocrossing.com/?p=5
+    updated_at: 2026-12-01

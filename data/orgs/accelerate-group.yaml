@@ -1,0 +1,11 @@
+id: accelerate-group
+name: Accelerate Group Ltd
+country: GB
+kind: company
+website: https://www.webtrends-optimize.com
+notes: "Trades as Webtrends Optimize (footer copyright line, Egham address). Registration country inferred from the UK address, not stated. Owner not named on the page. Optimize was split from Webtrends by a 2018 management buyout."
+sources:
+  - url: https://www.webtrends-optimize.com/company/
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Webtrends
+    updated_at: 2026-12-01

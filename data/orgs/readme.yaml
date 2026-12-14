@@ -1,0 +1,10 @@
+id: readme
+name: "ReadMe"
+kind: company
+website: https://readme.com
+notes: 'The privacy policy calls the operator only "Company"; the terms choose California law. Legal company name, country and owner are not documented.'
+sources:
+  - url: https://readme.com/privacy
+    updated_at: 2026-12-14
+  - url: https://readme.com/tos
+    updated_at: 2026-12-14

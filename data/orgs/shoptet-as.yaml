@@ -1,0 +1,21 @@
+id: shoptet-as
+name: Shoptet, a.s.
+country: CZ
+kind: company
+owners:
+  - org: team-blue
+    share: "majority (acquisition of Shoptet completed 2025 per team.blue; stake not stated)"
+    sources:
+      - url: https://press.team.blue/253885-team-blue-strengthens-its-e-commerce-position-with-the-acquisition-of-shoptet
+        updated_at: 2026-12-05
+      - url: https://cc.cz/obri-deal-ceske-e-commerce-ondrej-tomek-prodava-shoptet-za-miliardy-korun-novemu-majiteli/
+        updated_at: 2026-12-01
+website: https://www.shoptet.cz
+notes: "Commercial register B 25395, Městský soud v Praze, IČ 28935675 per contact page. Previous majority owner sold to team.blue, announced 8 Sep 2025; team.blue lists it among the acquisitions it completed in 2025."
+sources:
+  - url: https://www.shoptet.cz/kontakt/
+    updated_at: 2026-12-01
+  - url: https://press.team.blue/253885-team-blue-strengthens-its-e-commerce-position-with-the-acquisition-of-shoptet
+    updated_at: 2026-12-01
+  - url: https://cc.cz/obri-deal-ceske-e-commerce-ondrej-tomek-prodava-shoptet-za-miliardy-korun-novemu-majiteli/
+    updated_at: 2026-12-01

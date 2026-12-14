@@ -1,0 +1,36 @@
+id: diligent
+name: Diligent Corporation
+country: US
+kind: company
+owners:
+  - org: insight-partners
+    share: "presumed controlling (Insight took Diligent private in February 2016; called largest investor in August 2020; current stake not confirmed)"
+    certainty: presumed
+    sources:
+      - url: https://www.insightpartners.com/ideas/diligent-corporation-receives-new-investment-from-clearlake-capital-and-blackstone/
+        updated_at: 2026-11-26
+      - url: https://pehub.com/new-investments-from-blackstone-clearlake-value-diligent-at-4bn
+        updated_at: 2026-11-26
+  - org: clearlake-capital
+    share: "minority (nearly equal to Insight per PE Hub; stake not stated)"
+    sources:
+      - url: https://www.insightpartners.com/ideas/diligent-corporation-receives-new-investment-from-clearlake-capital-and-blackstone/
+        updated_at: 2026-11-26
+      - url: https://pehub.com/new-investments-from-blackstone-clearlake-value-diligent-at-4bn
+        updated_at: 2026-11-26
+  - org: blackstone
+    share: "minority (invested 2020 via Tactical Opportunities; stake not stated)"
+    sources:
+      - url: https://www.insightpartners.com/ideas/diligent-corporation-receives-new-investment-from-clearlake-capital-and-blackstone/
+        updated_at: 2026-11-26
+website: https://www.diligent.com
+notes: "Headquartered in New York, incorporated in Delaware (Wikipedia). Taken private by Insight Partners in 2016 (about USD 624 million); Clearlake joined as minority in 2018 and expanded in 2020; Blackstone invested in August 2020 (valuation about USD 4 billion). Control position of Insight vs Clearlake is not documented, so Insight is presumed."
+sources:
+  - url: https://en.wikipedia.org/wiki/Diligent_Corporation
+    updated_at: 2026-11-25
+  - url: https://www.diligent.com/privacy
+    updated_at: 2026-11-25
+  - url: https://www.insightpartners.com/ideas/diligent-corporation-receives-new-investment-from-clearlake-capital-and-blackstone/
+    updated_at: 2026-11-26
+  - url: https://pehub.com/new-investments-from-blackstone-clearlake-value-diligent-at-4bn
+    updated_at: 2026-11-26

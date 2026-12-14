@@ -1,0 +1,16 @@
+id: dailymotion
+name: Dailymotion
+country: FR
+kind: company
+owners:
+  - org: canal-plus
+    share: "presumed majority (Wikipedia infobox: parent Canal+; no Canal+ statement)"
+    certainty: presumed
+    sources:
+      - url: https://en.wikipedia.org/wiki/Dailymotion
+        updated_at: 2026-12-01
+website: https://www.dailymotion.com
+notes: "French video-sharing platform with head office in Paris. The Wikipedia text does not name the legal entity, so the name is the brand name."
+sources:
+  - url: https://en.wikipedia.org/wiki/Dailymotion
+    updated_at: 2026-12-01

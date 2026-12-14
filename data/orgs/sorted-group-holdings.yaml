@@ -1,0 +1,11 @@
+id: sorted-group-holdings
+name: "Sorted Group Holdings PLC"
+country: GB
+kind: company
+website: https://sorted.com
+notes: "AIM-listed parent of the Sorted companies, which are registered in England and Wales."
+sources:
+  - url: https://sorted.com/about
+    updated_at: 2026-12-14
+  - url: https://sorted.com/tcs
+    updated_at: 2026-12-14

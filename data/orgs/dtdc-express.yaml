@@ -1,0 +1,18 @@
+id: dtdc-express
+name: "DTDC Express Limited"
+country: IN
+kind: company
+owners:
+  - org: geopost
+    share: "42% (per Wikipedia; the same article also says co-founder Subhasish Chakraborty retained a 56% stake, so figures conflict)"
+    control: false
+    sources:
+      - url: https://en.wikipedia.org/wiki/DTDC
+        updated_at: 2026-12-01
+website: https://www.dtdc.com
+notes: "Headquartered in Bengaluru. Official name confirmed on dtdc.com. Owner split is unresolved: no controlling owner confirmed, Geopost shown as notable minority only."
+sources:
+  - url: https://www.dtdc.com/
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/DTDC
+    updated_at: 2026-12-01

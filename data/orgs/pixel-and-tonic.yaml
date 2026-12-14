@@ -1,0 +1,11 @@
+id: pixel-and-tonic
+name: Pixel & Tonic, Inc.
+country: US
+kind: company
+website: https://craftcms.com
+notes: "Operator of Craft CMS and Craft Cloud. Copyright line in the Craft licence and privacy policy names Pixel & Tonic, Inc. and says personal data is stored in the United States. Ownership not confirmed; no owner recorded."
+sources:
+  - url: https://craftcms.com/privacy
+    updated_at: 2026-12-01
+  - url: https://github.com/craftcms/cms/blob/5.x/LICENSE.md
+    updated_at: 2026-12-01

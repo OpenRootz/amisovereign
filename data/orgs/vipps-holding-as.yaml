@@ -1,0 +1,10 @@
+id: vipps-holding-as
+name: Vipps Holding AS
+country: "NO"
+kind: company
+notes: "Holding company of Vipps MobilePay AS. Its own shareholders are the owner banks (DNB and others, per DNB and European Commission merger documents); no single controlling owner was identified, so no owners are recorded. Registry data (Proff) not confirmed on Brreg."
+sources:
+  - url: https://www.proff.no/aksjon%C3%A6rer/-/vipps-holding-as/920853013
+    updated_at: 2026-12-01
+  - url: https://www.dnb.no/dnbnyheter/no/samfunn/vipps-i-norden
+    updated_at: 2026-12-01

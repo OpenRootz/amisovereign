@@ -1,0 +1,16 @@
+id: celonis-inc
+name: Celonis, Inc.
+country: US
+kind: company
+owners:
+  - org: celonis
+    share: "presumed 100% (Make privacy notice names Celonis Inc.; direct holding not confirmed)"
+    certainty: presumed
+    sources:
+      - url: https://www.make.com/en/privacy-notice
+        updated_at: 2026-11-26
+website: https://www.celonis.com
+notes: US (New York) subsidiary of Celonis SE; named as the contracting entity in the Make privacy notice. Parent relationship is presumed from the notice (Make is owned by Celonis).
+sources:
+  - url: https://www.make.com/en/privacy-notice
+    updated_at: 2026-11-26

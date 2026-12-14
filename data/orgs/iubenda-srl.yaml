@@ -1,0 +1,15 @@
+id: iubenda-srl
+name: iubenda S.r.l.
+country: "IT"
+kind: company
+website: https://www.iubenda.com
+owners:
+  - org: team-blue
+    share: "majority (controlled by team.blue group per imprint; stake not stated)"
+    sources:
+      - url: https://www.iubenda.com/it/help/155
+        updated_at: 2026-12-05
+notes: "Imprint lists REA 1952415 (Milano). No controlling majority is confirmed for team.blue; the basis here is the imprint's own control statement. Registered address differs between iubenda pages (Via Aosta vs Via San Raffaele)."
+sources:
+  - url: https://www.iubenda.com/it/help/155
+    updated_at: 2026-12-01

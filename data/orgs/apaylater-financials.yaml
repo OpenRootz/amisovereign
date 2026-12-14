@@ -1,0 +1,15 @@
+id: apaylater-financials
+name: Apaylater Financials Pte. Ltd.
+country: SG
+kind: company
+owners:
+  - org: advance-intelligence-group
+    share: "presumed majority (Atome site: Atome Financial is part of Advance Intelligence Group; link of Apaylater to Atome Financial not stated)"
+    certainty: presumed
+    sources:
+      - url: https://www.atome.sg/our-story
+        updated_at: 2026-12-02
+notes: "Registration 201936265H; payment institution licence PS20200511, named on the Atome site. Parent chain inferred from secondary sources and not confirmed in ACRA records."
+sources:
+  - url: https://www.atome.sg/
+    updated_at: 2026-12-02

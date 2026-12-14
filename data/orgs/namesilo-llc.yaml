@@ -1,0 +1,16 @@
+id: namesilo-llc
+name: NameSilo LLC
+country: US
+kind: company
+owners:
+  - org: namesilo-technologies-corp
+    share: "presumed majority (81.5% per Wikipedia, 2018 acquisition; current stake not confirmed)"
+    certainty: presumed
+    sources:
+      - url: https://en.wikipedia.org/wiki/NameSilo
+        updated_at: 2026-12-01
+website: https://www.namesilo.com
+notes: "Headquartered in Phoenix, Arizona (Wikipedia)."
+sources:
+  - url: https://en.wikipedia.org/wiki/NameSilo
+    updated_at: 2026-12-01

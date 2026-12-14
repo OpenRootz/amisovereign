@@ -1,0 +1,11 @@
+id: forcepoint
+name: Forcepoint LLC
+country: US
+kind: company
+owners:
+  - { org: francisco-partners, share: "majority" }
+website: https://www.forcepoint.com
+notes: "HQ Austin, Texas. Francisco Partners acquired the company from RTX (Raytheon successor) in January 2021 (Wikipedia). Legal entity name (LLC) and share percentage not confirmed against a primary source."
+sources:
+  - url: https://en.wikipedia.org/wiki/Forcepoint
+    updated_at: 2026-12-01

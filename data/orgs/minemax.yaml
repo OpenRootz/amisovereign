@@ -1,0 +1,19 @@
+id: minemax
+name: Minemax Pty Ltd
+country: AU
+kind: company
+owners:
+  - org: constellation-software
+    share: "presumed majority (Datamine states Minemax was acquired by Vela / Datamine in 2020; Vela-to-Constellation link not confirmed from a primary source)"
+    certainty: presumed
+    sources:
+      - url: https://docs.dataminesoftware.com/Minemax/MSM/Latest/B-Introduction-Topics/About-Minemax.htm
+        updated_at: 2026-11-25
+      - url: https://en.wikipedia.org/wiki/Constellation_Software
+        updated_at: 2026-11-25
+notes: "Offices in Perth (Australia) and Denver (USA) per vendor and reseller pages. Country taken from the Pty Ltd form and Perth office; not confirmed against a registry."
+sources:
+  - url: https://docs.dataminesoftware.com/Minemax/MSM/Latest/B-Introduction-Topics/About-Minemax.htm
+    updated_at: 2026-11-25
+  - url: https://www.miningmagazine.com/company/minemax
+    updated_at: 2026-11-25

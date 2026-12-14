@@ -1,0 +1,11 @@
+id: heroku
+name: Heroku, Inc.
+country: US
+kind: company
+owners:
+  - { org: salesforce, share: "100%" }
+website: https://www.heroku.com
+notes: "Wholly owned Salesforce subsidiary since 2010 acquisition."
+sources:
+  - url: https://en.wikipedia.org/wiki/Heroku
+    updated_at: 2026-11-25

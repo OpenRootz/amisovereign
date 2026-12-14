@@ -1,0 +1,12 @@
+id: just-eat-takeaway
+name: Just Eat Takeaway.com
+country: NL
+kind: company
+owners:
+  - { org: prosus, share: "100%" }
+notes: Dutch online food ordering company; SkipTheDishes (Canada) is its division. Taken over by Prosus; completed October 2025 per Wikipedia.
+sources:
+  - url: https://en.wikipedia.org/wiki/Just_Eat_Takeaway
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/SkipTheDishes
+    updated_at: 2026-11-25

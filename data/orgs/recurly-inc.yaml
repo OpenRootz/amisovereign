@@ -1,0 +1,9 @@
+id: recurly-inc
+name: Recurly, Inc.
+country: US
+kind: company
+website: https://recurly.com
+notes: "San Francisco headquarters per investor data. Sources conflict on ownership: Accel-KKR is listed as an investor (2020 equity investment per its portfolio page), and a secondary source calls Recurly a subsidiary without naming a parent. Controlling owner not confirmed, so no owners listed."
+sources:
+  - url: https://www.accel-kkr.com/portfolio-company/recurly/
+    updated_at: 2026-12-01

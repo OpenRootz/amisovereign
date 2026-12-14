@@ -1,0 +1,15 @@
+id: atoria
+name: Atoria – the people software GmbH
+country: DE
+kind: company
+owners:
+  - org: proalpha-gmbh
+    share: "stake not stated (imprint says it is a company of the Proalpha Group)"
+    sources:
+      - url: https://www.quiply.com/impressum
+        updated_at: 2026-12-05
+website: https://www.quiply.com
+notes: "Reutlingen, HRB 351776 (Amtsgericht Stuttgart) per imprint. Operates the Quiply product."
+sources:
+  - url: https://www.quiply.com/impressum
+    updated_at: 2026-11-30

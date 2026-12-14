@@ -1,0 +1,15 @@
+id: embedly-llc
+name: Embedly LLC
+country: US
+kind: company
+owners:
+  - org: a-medium-corporation
+    share: "majority (acquired by Medium, August 2016; stake not stated)"
+    sources:
+      - url: https://techcrunch.com/2016/08/02/medium-naps-embedly-to-add-to-its-list-of-publisher-tools
+        updated_at: 2026-12-05
+website: https://embed.ly
+notes: "Terms name 'Embedly LLC' and apply the laws of California with JAMS arbitration in San Francisco. State of organisation not stated in the cited sources; country inferred from California law and US courts."
+sources:
+  - url: https://embed.ly/terms
+    updated_at: 2026-12-02

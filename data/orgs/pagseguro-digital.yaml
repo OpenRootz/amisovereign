@@ -1,0 +1,16 @@
+id: pagseguro-digital
+name: PagSeguro Digital Ltd.
+country: "KY"
+kind: company
+website: https://investors.pagbank.com
+owners:
+  - org: universo-online
+    sources:
+      - url: https://investors.pagbank.com/
+        updated_at: 2026-12-02
+notes: "Listed holding company of PagBank (NYSE: PAGS); legal domicile Cayman Islands, operations in Sao Paulo. Controlled by UOL per the investor site."
+sources:
+  - url: https://investors.pagbank.com/
+    updated_at: 2026-12-02
+  - url: https://en.wikipedia.org/wiki/PagSeguro
+    updated_at: 2026-12-02

@@ -1,0 +1,13 @@
+id: dext-software
+name: Dext Software Ltd
+country: GB
+kind: company
+owners:
+  - { org: iris-software-group, share: "100%" }
+website: https://dext.com
+notes: Formerly Receipt Bank; London HQ. IRIS completed the acquisition on 23 Dec 2024.
+sources:
+  - url: https://www.iris.co.uk/news/iris-completes-dext-acquisition/
+    updated_at: 2026-11-25
+  - url: https://dext.com/uk/ai-instructions
+    updated_at: 2026-11-25

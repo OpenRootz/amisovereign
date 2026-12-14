@@ -1,0 +1,11 @@
+id: short-cm-inc
+name: Short.cm Inc.
+country: US
+kind: company
+website: https://short.io
+notes: "Delaware, USA per the Short.io About page; Wilmington address per a secondary source. Trademark record places a Ukrainian entity (Dnipro) as owner of the SHORT.IO mark; not resolved. Corporate registry not confirmed."
+sources:
+  - url: https://mta-sts.short.io/about-us
+    updated_at: 2026-12-01
+  - url: https://short.io/privacy
+    updated_at: 2026-12-01

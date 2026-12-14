@@ -1,0 +1,13 @@
+id: opencloud-gmbh
+name: OpenCloud GmbH
+country: DE
+kind: company
+website: https://opencloud.eu
+notes: "Forked from ownCloud Infinite Scale in early 2025. Reported by heise as a new subsidiary of the Heinlein Group; the Heinlein Group entity and its stake were not confirmed, so no owner is stated."
+sources:
+  - url: https://opencloud.eu/en/opencloud-community
+    updated_at: 2026-11-30
+  - url: https://github.com/opencloud-eu/opencloud
+    updated_at: 2026-11-30
+  - url: https://heise.de/-10254438
+    updated_at: 2026-11-30

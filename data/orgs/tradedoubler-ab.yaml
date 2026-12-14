@@ -1,0 +1,16 @@
+id: tradedoubler-ab
+name: TradeDoubler AB
+country: SE
+kind: company
+owners:
+  - org: reworld-media
+    share: "presumed majority (Wikipedia and a 2026 broker note say majority, about 52-54%; percentages and dates conflict, no company filing)"
+    certainty: presumed
+    sources:
+      - url: https://en.wikipedia.org/wiki/Tradedoubler
+        updated_at: 2026-12-01
+website: https://www.tradedoubler.com
+notes: "Founded in Stockholm in 1999, listed on Nasdaq Stockholm since 2005 (Wikipedia). Current ownership is not stated in the cited sources."
+sources:
+  - url: https://en.wikipedia.org/wiki/Tradedoubler
+    updated_at: 2026-12-01

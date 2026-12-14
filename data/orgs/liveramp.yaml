@@ -1,0 +1,17 @@
+id: liveramp
+name: LiveRamp Holdings, Inc.
+country: US
+kind: company
+owners:
+  - org: publicis-groupe
+    share: "majority (acquisition closed per Adweek; stake not stated)"
+    sources:
+      - url: https://www.adweek.com/agencies/publicis-closes-22-billion-liveramp-deal-we-arent-worried-about-competitors-leaving/
+        updated_at: 2026-12-05
+website: https://liveramp.com
+notes: "Headquartered in San Francisco (Wikipedia). Formerly listed as RAMP. Publicis Groupe closed its USD 2.2 billion acquisition of LiveRamp in 2026, per Adweek."
+sources:
+  - url: https://en.wikipedia.org/wiki/LiveRamp
+    updated_at: 2026-12-01
+  - url: https://liveramp.com/privacy/
+    updated_at: 2026-12-01

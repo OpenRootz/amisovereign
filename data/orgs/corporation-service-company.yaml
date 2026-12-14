@@ -1,0 +1,11 @@
+id: corporation-service-company
+name: Corporation Service Company
+country: US
+kind: company
+website: https://www.cscglobal.com
+notes: "Headquartered in Wilmington, Delaware, with offices in several regions (Wikipedia). The CSC site describes its corporate domain management business. Controlling owner not confirmed, so none is recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/Corporation_Service_Company
+    updated_at: 2026-12-01
+  - url: https://www.cscglobal.com/
+    updated_at: 2026-12-01

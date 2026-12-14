@@ -1,0 +1,15 @@
+id: snipcart-inc
+name: Snipcart inc.
+country: "CA"
+kind: company
+website: https://snipcart.com
+owners:
+  - org: duda
+    share: "majority (acquired by Duda in September 2021 per BetaKit; stake not stated)"
+    sources:
+      - url: https://betakit.com/duda-acquires-quebec-based-e-commerce-startup-snipcart/
+        updated_at: 2026-12-05
+notes: "Footer: Snipcart inc. 2023, built in Canada. Quebec City per BetaKit. Acquisition by Duda reported by BetaKit and a secondary source."
+sources:
+  - url: https://snipcart.com
+    updated_at: 2026-12-01

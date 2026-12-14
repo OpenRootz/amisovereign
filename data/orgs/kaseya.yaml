@@ -1,0 +1,11 @@
+id: kaseya
+name: Kaseya Limited
+country: US
+kind: company
+owners:
+  - { org: insight-partners, share: "majority" }
+website: https://www.kaseya.com
+notes: "Headquarters Miami, Florida. Insight Partners majority owner since 2013 per Wikipedia; Datto acquired 2022. Legal jurisdiction of Kaseya Limited not confirmed."
+sources:
+  - url: https://en.wikipedia.org/wiki/Kaseya
+    updated_at: 2026-11-25

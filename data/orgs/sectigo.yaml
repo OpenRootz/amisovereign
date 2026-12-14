@@ -1,0 +1,15 @@
+id: sectigo
+name: Sectigo Limited
+country: GB
+kind: company
+owners:
+  - { org: gi-partners, share: "majority (acquired 2020; stake percentage not stated)" }
+website: https://www.sectigo.com
+notes: "Group headquartered in Scottsdale, Arizona since 2023. The Sectigo privacy policy names Sectigo Limited (UK) as data controller, so the UK entity is used as operator; the US entity was not identified. Bought Entrust's public certificate business in Jan 2025 (migration completed Sept 2025). GI Partners is still listed as a current holding (portfolio page, 2024)."
+sources:
+  - url: https://www.sectigo.com/privacy-policy
+    updated_at: 2026-12-01
+  - url: https://gipartners.com/news/sectigo-to-be-acquired-by-gi-partners
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Sectigo
+    updated_at: 2026-12-01

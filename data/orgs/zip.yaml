@@ -1,0 +1,12 @@
+id: zip
+name: Zip
+country: US
+kind: company
+website: https://www.zip.com
+notes: "Headquartered in San Francisco per company site; legal entity name not stated; VC-backed, no controlling owner identified."
+sources:
+  - url: https://www.zip.com/about
+    updated_at: 2026-11-25
+screening_cleared:
+  - { regime: ua, reference: "NK-EQiX8EMdcxHGJXcmzE4Mpb", note: "Russian plant matched on the alias ZIP; unrelated" }
+  - { regime: ua, reference: "NK-NKVAJttvw7FJp9bJGzQA6t", note: "Russian plant matched on the alias ZIP; unrelated" }

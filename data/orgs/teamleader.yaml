@@ -1,0 +1,15 @@
+id: teamleader
+name: Teamleader NV
+country: BE
+kind: company
+owners:
+  - org: visma
+    share: "majority (acquired by Visma, June 2022; stake not stated)"
+    sources:
+      - url: https://tech.eu/2022/06/23/visma-acquires-belgiums-teamleader-as-it-further-strengthens-its-market-position/
+        updated_at: 2026-12-05
+website: https://www.teamleader.eu
+notes: "Legal page names Teamleader NV, Atlantastraat 2/101, Gent, BE 0899.623.035."
+sources:
+  - url: https://www.teamleader.eu/legal
+    updated_at: 2026-11-30

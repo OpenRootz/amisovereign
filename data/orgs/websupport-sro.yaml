@@ -1,0 +1,15 @@
+id: websupport-sro
+name: Websupport s.r.o.
+country: SK
+kind: company
+owners:
+  - org: team-blue
+    share: "majority (stake not stated; Websupport's privacy policy describes data sharing within the team.blue group)"
+    sources:
+      - url: https://www.websupport.sk/ochrana-osobnych-udajov
+        updated_at: 2026-12-05
+website: https://www.websupport.sk
+notes: "Bratislava-based hosting and domain company, with Czech and Hungarian operations. Its privacy policy places it in the team.blue group of brands and subsidiaries. Legal ID not stated."
+sources:
+  - url: https://www.websupport.sk/en/terms
+    updated_at: 2026-12-01

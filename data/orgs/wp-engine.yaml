@@ -1,0 +1,20 @@
+id: wp-engine
+name: WP Engine
+country: US
+kind: company
+owners:
+  - org: silver-lake
+    share: "presumed majority (Silver Lake portfolio page lists current investment with Alpine; control not stated; sources conflict)"
+    certainty: presumed
+    sources:
+      - url: https://www.silverlake.com/portfolio/wp-engine
+        updated_at: 2026-11-25
+      - url: https://en.wikipedia.org/wiki/WP_Engine
+        updated_at: 2026-11-25
+website: https://wpengine.com
+notes: "Headquartered in Austin, Texas. Silver Lake took a majority stake in 2018 (Bloomberg); one directory source describes it as minority and another gives a 2023 date, both unconfirmed. No later sale documented in the cited sources. Legal entity name and country of incorporation not confirmed."
+sources:
+  - url: https://en.wikipedia.org/wiki/WP_Engine
+    updated_at: 2026-11-25
+  - url: https://www.silverlake.com/portfolio/wp-engine
+    updated_at: 2026-11-25

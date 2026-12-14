@@ -1,0 +1,17 @@
+id: cloudone-digital
+name: CloudOne Digital
+country: US
+kind: company
+owners:
+  - org: one-equity-partners
+    share: "majority (One Equity Partners acquired Liquid Web and formed CloudOne Digital, April 2023; stake not stated)"
+    sources:
+      - url: https://www.oneequity.com/news/newsarticle/5267
+        updated_at: 2026-12-05
+      - url: https://www.oneequity.com/portfolio/cloudone-digital/
+        updated_at: 2026-12-01
+website: https://www.oneequity.com/portfolio/cloudone-digital/
+notes: "Holding company for Liquid Web, Nexcess, Servers.com and StellarWP. Legal seat not confirmed; country set to US from the US portfolio brands."
+sources:
+  - url: https://www.businesswire.com/news/home/20250407483228/en
+    updated_at: 2026-12-01

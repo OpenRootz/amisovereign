@@ -1,0 +1,19 @@
+id: rambler-internet-holding
+name: "ООО «Рамблер Интернет Холдинг» (Rambler Internet Holding)"
+aliases: [ООО «Рамблер Интернет Холдинг», Rambler Internet Holding, Rambler]
+country: RU
+kind: company
+sanctions:
+  - regime: ua
+    since: 2023-04-15
+    program: "Ukraine NSDC decision enacted by presidential decree 227/2023; until 2033-04-15. INN 7725243282, Moscow"
+    sources:
+      - url: https://www.opensanctions.org/entities/NK-fCjvbH5CDqVikd5C8A6izb/
+        updated_at: 2026-12-14
+website: https://top100.rambler.ru
+notes: "Moscow, ОГРН 1037725059800. Owner not stated in the source."
+sources:
+  - url: https://top100.rambler.ru/
+    updated_at: 2026-12-14
+  - url: https://help.rambler.ru/legal/1430/
+    updated_at: 2026-12-14

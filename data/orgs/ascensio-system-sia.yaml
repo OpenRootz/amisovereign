@@ -1,0 +1,17 @@
+id: ascensio-system-sia
+name: Ascensio System SIA
+country: LV
+kind: company
+owners:
+  - org: onlyoffice-capital-group
+    share: "100% (Ascensio System SIA is a subsidiary of the Singapore holding)"
+    sources:
+      - url: https://onlyoffice.com/blog/2026/04/onlyfacts-about-onlyoffice
+        updated_at: 2026-11-26
+website: https://www.onlyoffice.com
+notes: "Riga-based developer of ONLYOFFICE; holds the core IP, which the company says has always stayed in Latvia. Parent is ONLYOFFICE Capital Group Pte. Ltd. (Singapore, 2023). Third-party claims of Russian-linked beneficial ownership are unconfirmed; ultimate owners not established."
+sources:
+  - url: https://onlyoffice.com/blog/2026/04/onlyfacts-about-onlyoffice
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/OnlyOffice
+    updated_at: 2026-11-25

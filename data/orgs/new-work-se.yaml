@@ -1,0 +1,15 @@
+id: new-work-se
+name: New Work SE
+country: DE
+kind: company
+owners:
+  - org: hubert-burda-media-holding
+    share: "majority (through Burda Digital SE, its main shareholder)"
+    sources:
+      - url: https://www.freshfields.com/de/unser-denken/media-center/nachrichtensuche/2025/06/freshfields-berat-new-work-zum-squeeze-out-durch-burda-digital
+        updated_at: 2026-12-05
+website: https://www.xing.com
+notes: "Operator of XING; formerly XING SE (renamed 2019). Hamburg-based. Burda Digital SE, part of Hubert Burda Media, is its main shareholder and carried out a squeeze-out of the minority shareholders in 2025."
+sources:
+  - url: https://en.wikipedia.org/wiki/XING
+    updated_at: 2026-12-01

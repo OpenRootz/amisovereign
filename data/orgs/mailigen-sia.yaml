@@ -1,0 +1,13 @@
+id: mailigen-sia
+name: Mailigen SIA
+country: "LV"
+kind: company
+owners:
+  - { org: pipedrive, share: "majority" }
+website: https://mailigen.com
+notes: "Sold to Pipedrive per a Latvian legal adviser's deal report (buyer named as Pipedrive Ireland Limited, the group entity). Pipedrive's Riga office is now the Mailigen team base. Founding year differs across sources."
+sources:
+  - url: https://ceelegalmatters.com/latvia/16027-tgs-baltic-advises-on-sale-of-mailigen-sia-to-pipedrive-ireland-limited
+    updated_at: 2026-12-01
+  - url: https://www.pipedrive.com/en/jobs/latvia
+    updated_at: 2026-12-01

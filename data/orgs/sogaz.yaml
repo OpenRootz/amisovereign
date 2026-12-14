@@ -1,0 +1,65 @@
+id: sogaz
+name: Sogaz Group
+aliases:
+  - SOGAZ
+  - СОГАЗ
+  - Gas Industry Insurance Company SOGAZ
+  - АО «СОГАЗ»
+country: RU
+kind: company
+sanctions:
+  - regime: us-ofac
+    program: "RUSSIA-EO14024; UKRAINE-EO13662"
+    reference: "49161"
+    sources:
+      - url: https://sanctionssearch.ofac.treas.gov/Details.aspx?id=49161
+        updated_at: 2026-12-02
+  - regime: eu
+    since: 2023-03-14
+    program: "UKR, Council Implementing Regulation (EU) 2023/571"
+    reference: "EU.7541.19"
+    sources:
+      - url: https://data.europa.eu/data/datasets/consolidated-list-of-persons-groups-and-entities-subject-to-eu-financial-sanctions
+        updated_at: 2026-12-02
+  - regime: gb
+    since: 2022-03-15
+    program: "The Russia (Sanctions) (EU Exit) Regulations 2019"
+    reference: "RUS0771"
+    sources:
+      - url: https://www.gov.uk/government/publications/the-uk-sanctions-list
+        updated_at: 2026-12-02
+  - regime: ch
+    since: 2022-03-04
+    program: "Ordinance on Measures connected with the Situation in Ukraine, annex 8"
+    reference: "51018"
+    sources:
+      - url: https://www.sesam.search.admin.ch/sesam-search-web/pages/search.xhtml
+        updated_at: 2026-12-02
+  - regime: ua
+    since: 2022-10-19
+    program: "Ukraine NSDC decision enacted by presidential decree 726/2022; until 2032-10-19 (some measures lifted). Listed entity: JSC SOGAZ, INN 7736035485"
+    sources:
+      - url: https://www.opensanctions.org/entities/NK-6VbLUDHV38j7XMRGYbNTfn/
+        updated_at: 2026-12-02
+  - regime: ca
+    since: 2022-10-28
+    program: "Special Economic Measures (Russia) Regulations, Schedule 1 Part 2"
+    sources:
+      - url: https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng
+        updated_at: 2026-12-02
+  - regime: au
+    since: 2022-04-14
+    program: "Autonomous Sanctions (Russia)"
+    sources:
+      - url: https://www.dfat.gov.au/international-relations/security/sanctions/Pages/sanctions
+        updated_at: 2026-12-02
+  - regime: nz
+    program: "Russia Sanctions Act 2022"
+    sources:
+      - url: https://www.mfat.govt.nz/en/countries-and-regions/europe/ukraine/russian-invasion-of-ukraine/sanctions/
+        updated_at: 2026-12-02
+website: https://www.sogaz.ru
+notes: "State-run Russian insurance group. Partly owned by an individual close to the Russian government; ownership above Sogaz is not recorded (it ends in individuals)."
+sources:
+  - url: https://en.wikipedia.org/wiki/VK_(company)
+    updated_at: 2026-12-02

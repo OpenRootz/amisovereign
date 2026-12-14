@@ -1,0 +1,13 @@
+id: bluebeam
+name: Bluebeam LLC
+country: US
+kind: company
+owners:
+  - { org: nemetschek, share: "majority" }
+website: https://www.bluebeam.com
+notes: "Delaware LLC headquartered in Pasadena, California. Nemetschek acquired Bluebeam Software in Oct 2014; the privacy policy says Bluebeam is part of the Nemetschek Group. Stake percentage not stated."
+sources:
+  - url: https://www.bluebeam.com/legal/privacy-policy/
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Bluebeam_Software
+    updated_at: 2026-11-25

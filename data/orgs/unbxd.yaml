@@ -1,0 +1,17 @@
+id: unbxd
+name: Unbxd Inc.
+country: US
+kind: company
+owners:
+  - org: netcore-cloud
+    share: "presumed majority (news reports ~90% stake; Netcore did not confirm the figure)"
+    certainty: presumed
+    sources:
+      - url: https://inc42.com/buzz/ipo-bound-netcore-cloud-acquires-majority-stake-in-unbxd-inc-for-100-mn
+        updated_at: 2026-12-01
+      - url: https://yourstory.com/2022/03/saas-startup-ipo-bound-netcore-cloud-invests-100-million-unbxd-search-personalisation-company
+        updated_at: 2026-12-01
+notes: "US e-commerce search company. Netcore Cloud bought a majority stake in March 2022 for about USD 100 million; founders kept management roles."
+sources:
+  - url: https://inc42.com/buzz/ipo-bound-netcore-cloud-acquires-majority-stake-in-unbxd-inc-for-100-mn
+    updated_at: 2026-12-01

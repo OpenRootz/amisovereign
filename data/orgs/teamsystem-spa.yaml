@@ -1,0 +1,15 @@
+id: teamsystem-spa
+name: TeamSystem S.p.A.
+country: IT
+kind: company
+owners:
+  - { org: hellman-and-friedman, share: "majority" }
+website: https://www.teamsystem.com
+notes: "Italian software group (Pesaro). Hellman & Friedman funds acquired a controlling interest in 2015 and remain majority investor; minority stakes were sold to Silver Lake (2023) and to Francisco Partners and other investors (2026, secondary press report, percentages unconfirmed). MailUp's own privacy footer names TeamSystem S.p.A. as the operating company."
+sources:
+  - url: https://hgcapital.com/insights/hellman-and-friedman-acquires-controlling-interest-in-teamsystem
+    updated_at: 2026-11-30
+  - url: https://www.freshfields.com/en/our-thinking/news/news-search/2026/11/freshfields-advises-hellman--friedman-on-its-extended-partnership-with-teamsystem
+    updated_at: 2026-11-30
+  - url: https://mailup.com/gdpr-infrastructure/
+    updated_at: 2026-11-30

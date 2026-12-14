@@ -1,0 +1,17 @@
+id: mf-tekhnologii
+name: MF Tekhnologii
+aliases:
+  - МФ Технологии
+country: RU
+kind: company
+notes: "Holding company controlling VK. Sogaz Group bought USM's indirect stake in December 2021; Gazprombank agreed to buy Sberbank's 36 percent (Nov 2021, completion not confirmed in the source). Exact current split not sourced, so Sogaz is recorded as presumed owner."
+owners:
+  - org: sogaz
+    share: "presumed (Sogaz bought USM's indirect stake in Dec 2021; other sources report Gazprombank/Gazprom Media holdings; current split not confirmed)"
+    certainty: presumed
+    sources:
+      - url: https://en.wikipedia.org/wiki/VK_(company)
+        updated_at: 2026-12-02
+sources:
+  - url: https://en.wikipedia.org/wiki/VK_(company)
+    updated_at: 2026-12-02

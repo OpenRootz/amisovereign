@@ -1,0 +1,20 @@
+id: china-telecommunications-corporation
+name: China Telecommunications Corporation
+country: "CN"
+kind: company
+restrictions:
+  - regime: us-ofac-cons
+    program: "Non-SDN Chinese Military-Industrial Complex Companies List (EO 14032): ban on buying its securities"
+    sources:
+      - url: https://ofac.treasury.gov/consolidated-sanctions-list-non-sdn-lists
+        updated_at: 2026-12-02
+  - regime: us-dod-1260h
+    since: 2024-01-31
+    program: "Section 1260H list: Pentagon procurement ban. Listed as China Telecom Group Co., Ltd."
+    sources:
+      - url: https://www.war.gov/News/Releases/Release/Article/4511232/dow-releases-list-of-chinese-military-companies-in-accordance-with-section-1260/
+        updated_at: 2026-12-02
+notes: "Central government-owned state-owned enterprise, per the Wikipedia shareholder table for China Telecom. The page does not name the state body that controls it, so no owner is recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/China_Telecom
+    updated_at: 2026-12-01

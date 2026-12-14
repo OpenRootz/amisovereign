@@ -1,0 +1,18 @@
+id: finalsite
+name: Finalsite, Inc.
+country: US
+kind: company
+owners:
+  - org: veritas-capital
+    share: "presumed majority (Veritas Capital agreed to acquire Finalsite from Bridge Growth Partners, Dec 2021; closing not confirmed by the owner or company)"
+    certainty: presumed
+    sources:
+      - url: https://www.citybiz.co/article/182818/veritas-capital-to-acquire-finalsite-from-bridge-growth-partners/
+        updated_at: 2026-12-01
+      - url: https://www.macquarie.com/it/en/insights/enhancing-connectivity-opportunities-in-education-globally.html
+        updated_at: 2026-12-05
+website: https://www.finalsite.com
+notes: "Glastonbury, Connecticut. Acquired by Veritas Capital from Bridge Growth Partners (HarbourVest minority since 2020). Acquired Blackboard K-12 from Anthology in 2022, SchoolPointe in 2021 and RevTrak. Privacy policy and hosting details not confirmed."
+sources:
+  - url: https://mergr.com/company/finalsite
+    updated_at: 2026-12-01

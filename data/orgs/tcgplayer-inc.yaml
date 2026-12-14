@@ -1,0 +1,19 @@
+id: tcgplayer-inc
+name: TCGplayer, Inc.
+country: US
+kind: company
+owners:
+  - org: ebay-inc
+    share: "100% (acquisition completed Oct 2022; total value up to about USD 295 million)"
+    sources:
+      - url: https://www.ebayinc.com/stories/news/ebay-acquires-tcgplayer/
+        updated_at: 2026-12-05
+      - url: https://en.wikipedia.com/wiki/TCGPlayer
+        updated_at: 2026-12-02
+      - url: https://mergr.com/company/tcgplayer
+        updated_at: 2026-12-02
+website: https://seller.tcgplayer.com
+notes: "Footer copyright name on the BinderPOS page. Headquarters in Syracuse, New York per secondary sources (street address conflicts between sources)."
+sources:
+  - url: https://seller.tcgplayer.com/point-of-sale
+    updated_at: 2026-12-02

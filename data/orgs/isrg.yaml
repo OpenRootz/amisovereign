@@ -1,0 +1,11 @@
+id: isrg
+name: Internet Security Research Group
+country: US
+kind: nonprofit
+website: https://www.abetterinternet.org
+notes: "California nonprofit public benefit corporation that runs Let's Encrypt. No owners; sponsors and funders are not owners."
+sources:
+  - url: https://letsencrypt.org/privacy/
+    updated_at: 2026-12-01
+  - url: https://www.abetterinternet.org/about/
+    updated_at: 2026-12-01

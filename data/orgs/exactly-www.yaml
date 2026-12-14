@@ -1,0 +1,13 @@
+id: exactly-www
+name: "Exactly WWW LLC"
+country: US
+kind: company
+website: https://ewww.io
+notes: "Registered in Montana. Owner not stated."
+sources:
+  - url: https://ewww.io/imprint/
+    updated_at: 2026-12-14
+  - url: https://ewww.io/privacy-policy/
+    updated_at: 2026-12-14
+  - url: https://wordpress.org/plugins/ewww-image-optimizer/
+    updated_at: 2026-12-14

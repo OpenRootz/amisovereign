@@ -1,0 +1,16 @@
+id: avalara-inc
+name: "Avalara, Inc."
+country: US
+kind: company
+website: https://www.avalara.com
+owners:
+  - org: vista-equity-partners
+    share: "100% (acquisition by Vista completed 2022-10-19)"
+    sources:
+      - url: https://www.vistaequitypartners.com/news/vista-equity-partners-completes-acquisition-of-avalara/
+        updated_at: 2026-12-05
+      - url: https://www.avalara.com/us/en/legal/privacy-policy.html
+        updated_at: 2026-12-01
+sources:
+  - url: https://www.avalara.com/us/en/legal/privacy-policy.html
+    updated_at: 2026-12-01

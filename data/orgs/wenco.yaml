@@ -1,0 +1,11 @@
+id: wenco
+name: Wenco International Mining Systems Ltd.
+country: CA
+kind: company
+owners:
+  - { org: hitachi-construction-machinery, share: "100%" }
+website: https://wencomine.com
+notes: Vancouver-based mining systems company; its own site says it is a wholly owned subsidiary of Hitachi Construction Machinery. Acquisition date not stated.
+sources:
+  - url: https://wencomine.com/about
+    updated_at: 2026-11-25

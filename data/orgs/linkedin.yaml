@@ -1,0 +1,11 @@
+id: linkedin
+name: "LinkedIn Corporation"
+country: US
+kind: company
+owners:
+  - { org: microsoft, share: "100%" }
+website: https://www.linkedin.com
+notes: "Microsoft subsidiary since December 2016 acquisition. The 100% share is not stated in the cited sources; Wikipedia only says subsidiary."
+sources:
+  - url: https://en.wikipedia.org/wiki/LinkedIn
+    updated_at: 2026-11-25

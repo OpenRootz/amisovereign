@@ -1,0 +1,11 @@
+id: showingtime-com
+name: ShowingTime.com, Inc.
+country: US
+kind: company
+owners:
+  - { org: zillow-group, share: "100%" }
+website: https://showingtime.com
+notes: "Chicago-based. Owned by Zillow Group since 2021 (a secondary source dates the acquisition 10 Feb 2021)."
+sources:
+  - url: https://showingtime.com/our-story
+    updated_at: 2026-11-25

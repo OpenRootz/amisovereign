@@ -1,0 +1,19 @@
+id: paycor-inc
+name: Paycor, Inc.
+country: US
+kind: company
+owners:
+  - org: paychex
+    share: "100%"
+    sources:
+      - url: https://www.paychex.com/newsroom/news-releases/paycor-acquisition-complete
+        updated_at: 2026-11-26
+      - url: https://nasdaq.com/press-release/paychex-completes-acquisition-paycor-2025-04-14
+        updated_at: 2026-11-26
+website: https://www.paycor.com
+notes: 'Paychex completed the all-cash acquisition of 100% of Paycor on 14 April 2025 (USD 22.50 per share, about USD 4.1 billion enterprise value). Privacy policy describes it as "a Paychex company".'
+sources:
+  - url: https://www.paycor.com/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://www.paychex.com/newsroom/news-releases/paycor-acquisition-complete
+    updated_at: 2026-11-26

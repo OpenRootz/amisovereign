@@ -1,0 +1,14 @@
+id: ssl-inc
+name: SSL, Inc.
+country: US
+kind: company
+website: https://www.ssl.com
+notes: "Nevada corporation operating in Texas per the SSL.com privacy policy. Headquartered in Houston. No parent documented; a LinkedIn profile lists it as privately held. Acquired VikingCloud's certificate customer portfolio in Nov 2025."
+sources:
+  - url: https://www.ssl.com/privacy-policy
+    updated_at: 2026-12-01
+  - url: https://www.ssl.com/about/
+    updated_at: 2026-12-01
+screening_cleared:
+  - { regime: eu, reference: "EU.13655.86", note: "South Shipping Line Iran; unrelated" }
+  - { regime: jp, reference: "NK-mUmAYmLaTkLLNp79SDKDk7", note: "South Shipping Line Iran; unrelated" }

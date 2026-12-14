@@ -1,0 +1,8 @@
+id: trustpay
+name: "TrustPay, a.s."
+kind: company
+website: https://www.finby.com
+notes: "The sources name the company but not its country of incorporation."
+sources:
+  - url: https://www.finby.com/legal/
+    updated_at: 2026-12-14

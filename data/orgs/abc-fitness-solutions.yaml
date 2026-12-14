@@ -1,0 +1,15 @@
+id: abc-fitness-solutions
+name: ABC Fitness Solutions, LLC
+country: US
+kind: company
+owners:
+  - org: thoma-bravo
+    share: "controlling (Thoma Bravo portfolio company; stake not stated)"
+    sources:
+      - url: https://www.thomabravo.com/press-releases/abc-financial-acquires-trainerize-accelerating-a-mobile-first-total-fitness-experience-for-workouts-personal-training-nutrition-and-lifestyle-coaching
+        updated_at: 2026-11-26
+website: https://abcfitness.com
+notes: "Formerly ABC Financial. Legal form and name (LLC) not confirmed; operator of ABC Trainerize."
+sources:
+  - url: https://betakit.com/fitness-tech-startup-trainerize-acquired-by-abc-financial/
+    updated_at: 2026-11-25

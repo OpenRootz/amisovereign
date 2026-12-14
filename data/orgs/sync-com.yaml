@@ -1,0 +1,9 @@
+id: sync-com
+name: Sync.com Inc.
+country: CA
+kind: company
+website: https://www.sync.com
+notes: "Canadian company operating data centers in Toronto area. Controlling owner not established."
+sources:
+  - url: https://www.sync.com/blog/sync-com-truly-canadian-cloud-storage
+    updated_at: 2026-11-25

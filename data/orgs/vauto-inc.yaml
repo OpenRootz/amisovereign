@@ -1,0 +1,15 @@
+id: vauto-inc
+name: vAuto, Inc.
+country: "US"
+kind: company
+owners:
+  - org: cox-automotive
+    share: "majority (stake not stated; privacy notice describes vAuto as 'a Cox Automotive, Inc. company')"
+    sources:
+      - url: https://www.vauto.com/privacy-policy
+        updated_at: 2026-12-05
+website: https://www.vauto.com
+notes: "Privacy policy gives an Atlanta, GA address and Georgia governing law. Country taken from the US address; the legal entity was not confirmed in a corporate registry."
+sources:
+  - url: https://www.vauto.com/privacy-policy
+    updated_at: 2026-12-01

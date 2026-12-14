@@ -1,0 +1,21 @@
+id: inside-real-estate
+name: Inside Real Estate
+country: US
+kind: company
+owners:
+  - org: lovell-minnick-partners
+    share: "majority"
+    sources:
+      - url: https://citybizlist.com/article/567473/lovell-minnick-to-acquire-majority-stake-in-inside-real-estate/
+        updated_at: 2026-11-26
+      - url: https://prnewswire.com/news-releases/nexphase-capital-announces-sale-of-inside-real-estate-300906318.html
+        updated_at: 2026-11-26
+website: https://www.insiderealestate.com
+notes: "Operator of kvCORE. Headquartered in Murray, Utah per company site. Lovell Minnick Partners bought a majority stake from NexPhase Capital in August 2019. A later Genstar Capital investment is reported (privsource lists Inside Real Estate as a Genstar and Lovell Minnick portfolio company); stakes not stated."
+sources:
+  - url: https://www.insiderealestate.com/about
+    updated_at: 2026-11-25
+  - url: https://citybizlist.com/article/567473/lovell-minnick-to-acquire-majority-stake-in-inside-real-estate/
+    updated_at: 2026-11-26
+  - url: https://prnewswire.com/news-releases/nexphase-capital-announces-sale-of-inside-real-estate-300906318.html
+    updated_at: 2026-11-26

@@ -1,0 +1,19 @@
+id: ortto
+name: Ortto Pty Ltd
+country: AU
+kind: company
+owners:
+  - org: canva
+    share: "100% (acquired by Canva, announced April 2026)"
+    sources:
+      - url: https://ortto.com/blog/ortto-is-joining-canva
+        updated_at: 2026-12-05
+      - url: https://www.bandt.com.au/canva-buys-simtheory-ortto-in-move-to-become-all-in-one-platform/
+        updated_at: 2026-12-01
+website: https://ortto.com
+notes: "Sydney-based; formerly AutopilotHQ. Legal entity name taken from the brand; secondary sources also use Ortto, Inc. Ortto's blog says it has been acquired by Canva (2026)."
+sources:
+  - url: https://www.bandt.com.au/canva-buys-simtheory-ortto-in-move-to-become-all-in-one-platform/
+    updated_at: 2026-12-01
+  - url: https://www.preqin.com/data/profile/asset/ortto--inc-/107585
+    updated_at: 2026-12-01

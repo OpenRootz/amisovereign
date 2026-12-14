@@ -1,0 +1,15 @@
+id: rpmglobal
+name: RPMGlobal Holdings Pty Ltd
+aliases: [RPMGlobal Holdings Limited]
+country: AU
+kind: company
+owners:
+  - { org: caterpillar, share: "100%" }
+notes: Brisbane-based mining software company; acquisition by Caterpillar completed (announced October 2025, completion reported February 2026).
+sources:
+  - url: https://www.rpmglobal.com/
+    updated_at: 2026-11-25
+  - url: https://finance.yahoo.com/news/caterpillar-acquires-mining-software-company-132911009.html
+    updated_at: 2026-11-25
+  - url: https://www.miningweekly.com/article/caterpillar-to-acquire-australias-rpmglobal-for-a112bn-2025-10-13
+    updated_at: 2026-11-25

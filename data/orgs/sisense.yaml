@@ -1,0 +1,11 @@
+id: sisense
+name: Sisense Ltd.
+country: IL
+kind: company
+website: https://www.sisense.com
+notes: "Website terms are between the user and Sisense Ltd., governed by the laws of the State of Israel with courts in Tel Aviv (no address stated). Country set to IL from the Ltd. entity and Israeli governing law; incorporation register not confirmed. Headquarters New York (per Wikipedia); founded in Tel Aviv. Privately held; no controlling owner identified."
+sources:
+  - url: https://www.sisense.com/terms-of-use/
+    updated_at: 2026-11-26
+  - url: https://en.wikipedia.org/wiki/Sisense
+    updated_at: 2026-11-25

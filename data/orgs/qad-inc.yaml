@@ -1,0 +1,11 @@
+id: qad-inc
+name: QAD Inc.
+country: US
+kind: company
+owners:
+  - { org: thoma-bravo, share: "majority" }
+website: https://www.qad.com
+notes: "Taken private by Thoma Bravo, completed November 2021. No 2025 ownership change documented in the cited sources."
+sources:
+  - url: https://www.thomabravo.com/press-releases/thoma-bravo-completes-acquisition-of-qad
+    updated_at: 2026-11-25

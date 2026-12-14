@@ -1,0 +1,17 @@
+id: drip-global
+name: Drip Global, Inc.
+country: US
+kind: company
+owners:
+  - org: wpbeginner-growth-fund
+    share: "majority (acquisition reported complete, 2026-11; stake not stated)"
+    sources:
+      - url: https://martechedge.com/news/wpbeginner-growth-fund-acquires-drip-and-sleeknote-to-expand-smb-marketing
+        updated_at: 2026-12-05
+      - url: https://www.mediapost.com/publications/article/419258/team-drip-growth-fund-acquires-emailsms-service.html
+        updated_at: 2026-11-26
+website: https://www.drip.com
+notes: "Named data controller in Drip's privacy policy; a company profile places Drip in Minneapolis, Minnesota. Country US is taken from that. Drip and Sleeknote continue as one independent unit led by CEO Mogens Moller."
+sources:
+  - url: https://www.drip.com/privacy
+    updated_at: 2026-11-26

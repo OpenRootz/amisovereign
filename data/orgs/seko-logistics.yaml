@@ -1,0 +1,22 @@
+id: seko-logistics
+name: "SEKO Logistics"
+country: US
+kind: company
+owners:
+  - org: ridgemont-equity-partners
+    share: "majority (Jan 2021 purchase of Greenbriar stake; current split not stated)"
+    sources:
+      - url: https://www.freightwaves.com/news/seko-logistics-under-new-ownership
+        updated_at: 2026-12-05
+      - url: https://www.businesswire.com/news/home/20210107005204/en/Ridgemont-Equity-Partners-Leads-Recapitalization-of-SEKO-Logistics
+        updated_at: 2026-12-01
+  - org: greenbriar-equity-group
+    share: "minority investor (per FreightWaves / Greenbriar)"
+    sources:
+      - url: https://www.freightwaves.com/news/seko-logistics-under-new-ownership
+        updated_at: 2026-12-01
+website: https://www.sekologistics.com
+notes: "Schaumburg, Illinois per press reports; Fort Worth office listed. In January 2021 Ridgemont Equity bought Greenbriar's stake and became SEKO's majority investor."
+sources:
+  - url: https://www.sekologistics.com/uk/news/posts/2021/january/seko-logistics-embarks-on-next-phase-of-global-growth-with-new-investment-from-ridgemont-equity-partners
+    updated_at: 2026-12-01

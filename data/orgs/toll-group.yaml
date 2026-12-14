@@ -1,0 +1,15 @@
+id: toll-group
+name: "Toll Group"
+country: AU
+kind: company
+owners:
+  - org: japan-post-holdings
+    share: "presumed majority (Japan Post acquired Toll in May 2015 per press reports; no Japan Post or Toll statement of the current holding)"
+    certainty: presumed
+    sources:
+      - url: https://en.wikipedia.org/wiki/Toll_Group
+        updated_at: 2026-12-01
+notes: "Melbourne-headquartered (dual HQ with Singapore per Wikipedia). Legal entity of operation not confirmed. toll.com.au is not covered by the cited sources."
+sources:
+  - url: https://en.wikipedia.org/wiki/Toll_Group
+    updated_at: 2026-12-01

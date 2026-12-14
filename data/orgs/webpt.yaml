@@ -1,0 +1,21 @@
+id: webpt
+name: WebPT, Inc.
+country: US
+kind: company
+owners:
+  - org: warburg-pincus
+    share: "majority"
+    sources:
+      - url: https://www.webpt.com/about
+        updated_at: 2026-11-26
+      - url: https://en.wikipedia.org/wiki/WebPT
+        updated_at: 2026-11-26
+website: https://www.webpt.com
+notes: "Warburg Pincus bought a majority stake from Battery Ventures in 2019; the WebPT about page lists it as joining the Warburg Pincus family of brands in 2019."
+sources:
+  - url: https://en.wikipedia.org/wiki/WebPT
+    updated_at: 2026-11-25
+  - url: https://www.webpt.com/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://www.webpt.com/about
+    updated_at: 2026-11-26

@@ -1,0 +1,11 @@
+id: trusted-shops-se
+name: Trusted Shops SE
+country: DE
+kind: company
+website: https://www.trustedshops.de
+notes: "Registered seat Köln (Amtsgericht Köln, HRB 120336) per its legal notice. Available shareholder data (2017 Bisnode data via Wikipedia: Entract 38%, Sohano 23%, Global Founders Capital 25%, Crédit Agricole funds 10%, Omnes funds 4%) is not current and no controlling owner is confirmed, so no owner recorded."
+sources:
+  - url: https://www.trustedshops.de/impressum/
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Trusted_Shops
+    updated_at: 2026-12-01

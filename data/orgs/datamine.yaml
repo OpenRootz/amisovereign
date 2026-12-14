@@ -1,0 +1,20 @@
+id: datamine
+name: Datamine International Limited
+country: GB
+kind: company
+owners:
+  - org: constellation-software
+    share: "presumed majority (Vela / Datamine naming on Datamine's docs; Constellation parent link not stated by a primary source)"
+    certainty: presumed
+    sources:
+      - url: https://docs.dataminesoftware.com/Minemax/MSM/Latest/B-Introduction-Topics/About-Minemax.htm
+        updated_at: 2026-11-25
+      - url: https://en.wikipedia.org/wiki/Constellation_Software
+        updated_at: 2026-11-25
+website: https://www.dataminesoftware.com
+notes: Registered with UK Companies House (no. 03144529, registered office Bristol); operations headquartered in Brisbane according to a business profile. Reported to belong to Constellation Software (via Vela Software) not confirmed on a primary source, hence presumed.
+sources:
+  - url: https://find-and-update.company-information.service.gov.uk/company/03144529
+    updated_at: 2026-11-25
+  - url: https://www.dataminesoftware.com/
+    updated_at: 2026-11-25

@@ -1,0 +1,14 @@
+id: comenity-capital-bank
+name: Comenity Capital Bank
+country: US
+kind: company
+owners:
+  - org: bread-financial-holdings
+    share: "100%"
+    sources:
+      - url: https://www.breadfinancial.com/
+        updated_at: 2026-12-02
+notes: "Utah state-chartered bank. The Bread Pay page says it is 'a Bread Financial company'. Utah state charter is named on the page."
+sources:
+  - url: https://www.breadfinancial.com/en/legal/terms-of-service.html
+    updated_at: 2026-12-02

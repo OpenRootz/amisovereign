@@ -1,0 +1,17 @@
+id: ttt-moneycorp
+name: TTT Moneycorp Limited
+country: GB
+kind: company
+owners:
+  - org: bridgepoint
+    share: "presumed majority (Bridgepoint bought Moneycorp in 2014 per press; no 2025-26 sale or completion documented; no primary Moneycorp statement of current ownership is documented)"
+    certainty: presumed
+    sources:
+      - url: https://en.wikipedia.org/wiki/Moneycorp
+        updated_at: 2026-12-02
+notes: "Operator named on the Moneycorp legal page (T&Cs for TTT Moneycorp Ltd), FCA-authorised payments business. Company number 00738837 per a secondary register source, not stated on the site. Moneycorp Financial Risk Management Limited is a separate FCA firm."
+sources:
+  - url: https://www.moneycorp.com/en-gb/legal
+    updated_at: 2026-12-02
+  - url: https://www.moneycorp.com/en-gb/about-us/help-and-support
+    updated_at: 2026-12-02

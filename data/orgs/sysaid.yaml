@@ -1,0 +1,22 @@
+id: sysaid
+name: SysAid Technologies Ltd
+country: IL
+kind: company
+owners:
+  - org: israel-growth-partners
+    share: "presumed (2018 USD 30M IGP investment; company calls it an investment, a law firm describes a controlling-interest sale; no current percentage)"
+    certainty: presumed
+    sources:
+      - url: https://www.ebnlaw.co.il/sysaid-technologies-ltd/
+        updated_at: 2026-11-26
+      - url: https://en.globes.co.il/en/article-1001261475
+        updated_at: 2026-11-26
+      - url: https://www.sysaid.com/company/press/thirty-million-investment-to-deepen-its-commitment-to-improving-productivity-of-it-and-operations-in-mid-market-organizations
+        updated_at: 2026-11-26
+website: https://www.sysaid.com
+notes: "Legal name SysAid Technologies Ltd. confirmed as data controller in the privacy policy; Israeli legal form, country IL. Israel Growth Partners (IGP) invested USD 30M in November 2018, described by a law firm as a primary investment together with the sale of the controlling interest to IGP. No percentage and no post-2018 ownership data documented, so the link is presumed. IGP is a PE/growth fund, not a company with a registry record in these sources."
+sources:
+  - url: https://www.sysaid.com/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://privateequityinfo.com/directory/private-equity-portfolio-company/1/sysaid
+    updated_at: 2026-11-25

@@ -1,0 +1,19 @@
+id: vipps-mobilepay-as
+name: Vipps MobilePay AS
+country: "NO"
+kind: company
+website: https://vippsmobilepay.com
+owners:
+  - org: vipps-holding-as
+    share: "majority (European Commission decision M.10935 says wholly owned by Vipps Holding; registry listings list 72.22%, not reconciled)"
+    sources:
+      - url: https://ec.europa.eu/competition/mergers/cases1/202307/M_10935_8944983_888_3.pdf
+        updated_at: 2026-12-05
+      - url: https://www.1881.no/data-programvare-og-utvikling/data-programvare-og-utvikling-oslo/data-programvare-og-utvikling-oslo-sentrum/vipps-mobilepay-as_106062695S2/
+        updated_at: 2026-12-01
+notes: "Organisation number 918 713 867 per vippsmobilepay.com footer. Registry listings list Vipps Holding AS at 72.22% and Danske Bank at 27.77%; the European Commission's 2023 merger decision describes Vipps as wholly owned by Vipps Holding before the MobilePay combination. Offices in Norway, Denmark and Finland."
+sources:
+  - url: https://vippsmobilepay.com/about
+    updated_at: 2026-12-01
+  - url: https://vipps.no/om-oss/
+    updated_at: 2026-12-01

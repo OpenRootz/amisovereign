@@ -1,0 +1,16 @@
+id: deutsche-telekom-security
+name: "Deutsche Telekom Security GmbH"
+country: DE
+kind: company
+owners:
+  - org: deutsche-telekom
+    share: "presumed majority (group name and branding)"
+    certainty: presumed
+    sources:
+      - url: https://www.telesec.de/de/impressum
+        updated_at: 2026-12-14
+website: https://www.telesec.de
+notes: "Bonn, HRB 15241. Part of Deutsche Telekom per its name and site."
+sources:
+  - url: https://www.telesec.de/de/impressum
+    updated_at: 2026-12-14

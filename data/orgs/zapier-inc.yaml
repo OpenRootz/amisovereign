@@ -1,0 +1,11 @@
+id: zapier-inc
+name: Zapier, Inc.
+country: US
+kind: company
+website: https://zapier.com
+notes: "Headquartered in San Francisco and fully remote. Legal entity not named in its sub-processor page, which lists affiliates in AU, CA, IE, IN and UK. Country taken from HQ. No controlling owner: 2021 secondary sale by investors, founders did not sell."
+sources:
+  - url: https://zapier.com/legal/subprocessors
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Zapier
+    updated_at: 2026-11-25

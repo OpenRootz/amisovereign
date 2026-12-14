@@ -1,0 +1,15 @@
+id: lotame-solutions-inc
+name: Lotame Solutions, Inc.
+country: US
+kind: company
+owners:
+  - org: epsilon-data-management
+    share: "presumed majority (Publicis agreed March 2025 to buy Lotame for Epsilon; completion not confirmed)"
+    certainty: presumed
+    sources:
+      - url: https://www.epsilon.com/us/about-us/pressroom/lotame-acquisition
+        updated_at: 2026-12-01
+notes: "Legal name as used by the company; not confirmed against a register. Country from the US company identity. Lotame brand may persist in some regions (per the Epsilon announcement)."
+sources:
+  - url: https://www.epsilon.com/us/about-us/pressroom/lotame-acquisition
+    updated_at: 2026-12-01

@@ -1,0 +1,13 @@
+id: namecheap
+name: Namecheap, Inc.
+country: US
+kind: company
+owners:
+  - { org: cvc-capital-partners, share: "majority" }
+website: https://www.namecheap.com
+notes: "Headquartered in Phoenix, Arizona. CVC acquired a majority stake (Sept 2025, undisclosed amount, USD 1.5bn valuation); percentage not disclosed; founder Richard Kirkendall retains a stake. Kirkendall stepped down as CEO 16 Dec 2025."
+sources:
+  - url: https://en.wikipedia.org/wiki/Namecheap
+    updated_at: 2026-11-25
+  - url: https://domainnamewire.com/2025/09/12/private-equity-firm-is-buying-namecheap-in-deal-that-values-company-at-1-5-billion/
+    updated_at: 2026-11-25

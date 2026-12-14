@@ -1,0 +1,11 @@
+id: mimecast
+name: Mimecast Limited
+country: GB
+kind: company
+owners:
+  - { org: permira, share: "100%" }
+website: https://www.mimecast.com
+notes: "Wikipedia: global HQ London, North American HQ Lexington, Massachusetts. Acquired May 2022 by Magnesium Bidco Limited, an affiliate of Permira Holdings Ltd, and became a wholly-owned subsidiary. Country GB follows the Wikipedia description (British company); registered seat not confirmed."
+sources:
+  - url: https://en.wikipedia.org/wiki/Mimecast
+    updated_at: 2026-12-01

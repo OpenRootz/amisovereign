@@ -1,0 +1,13 @@
+id: lexisnexis-risk-solutions
+name: LexisNexis Risk Solutions
+country: US
+kind: company
+owners:
+  - { org: relx, share: "majority" }
+website: https://risk.lexisnexis.com
+notes: "Part of RELX per Wikipedia. Legal seat and exact stake not confirmed."
+sources:
+  - url: https://en.wikipedia.org/wiki/ThreatMetrix
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/RELX
+    updated_at: 2026-12-01

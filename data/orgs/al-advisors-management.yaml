@@ -1,0 +1,20 @@
+id: al-advisors-management
+name: AL Advisors Management, Inc.
+country: US
+kind: company
+owners:
+  - org: venture-hacks
+    share: "presumed majority (Wikipedia infobox only; no primary source documented; AngelList site footer names only AL Advisors Management Inc.)"
+    certainty: presumed
+    sources:
+      - url: https://en.wikipedia.org/wiki/AngelList
+        updated_at: 2026-11-26
+      - url: https://www.angellist.com
+        updated_at: 2026-12-05
+website: https://www.angellist.com
+notes: "Contracting party in AngelList's terms and master services agreement; the legal name 'AL Advisors Management, Inc.' (with comma) appears in those documents and the site footer. State of incorporation not stated in the cited sources (Delaware unconfirmed). Country US remains assumed from AngelList being a San Francisco company."
+sources:
+  - url: https://venture.angellist.com/terms
+    updated_at: 2026-11-26
+  - url: https://trust-portal.angellist.com/
+    updated_at: 2026-11-26

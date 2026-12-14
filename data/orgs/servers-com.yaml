@@ -1,0 +1,21 @@
+id: servers-com
+name: Servers.com, Inc.
+country: US
+kind: company
+owners:
+  - org: cloudone-digital
+    share: "majority (CloudOne Digital acquired Servers.com in July 2023; stake not stated)"
+    sources:
+      - url: https://www.whtop.com/news/31265-servers.com-joins-liquid-web-family-of-brands-within-cloudone-digital
+        updated_at: 2026-12-05
+      - url: https://datacenterdynamics.com/en/news/cloudone-digital-acquires-bare-metal-provider-serverscom
+        updated_at: 2026-12-01
+      - url: https://www.oneequity.com/portfolio/cloudone-digital/
+        updated_at: 2026-12-01
+website: https://www.servers.com
+notes: "Site footer says Servers.com by Nexcess. The privacy policy names Servers.com B.V. or Servers.com Inc as the operating entity; Inc. is taken as the main operator; the B.V. is not confirmed."
+sources:
+  - url: https://www.servers.com/legal
+    updated_at: 2026-12-01
+  - url: https://www.servers.com/privacy-policy
+    updated_at: 2026-12-01

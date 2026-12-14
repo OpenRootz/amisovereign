@@ -1,0 +1,13 @@
+id: symplicity
+name: Symplicity Corporation
+country: US
+kind: company
+owners:
+  - { org: volaris-group, share: "100%" }
+website: https://www.symplicity.com
+notes: Arlington, VA per privacy policy. Acquired by Volaris Group in 2026 from H.I.G. Capital (which had bought it in 2016).
+sources:
+  - url: https://www.symplicity.com/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://www.pehub.com/volaris-group-acquires-hig-backed-edtech-firm-symplicity-corp/
+    updated_at: 2026-11-25

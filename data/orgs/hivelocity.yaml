@@ -1,0 +1,17 @@
+id: hivelocity
+name: Hivelocity, LLC
+country: US
+kind: company
+owners:
+  - org: colohouse
+    share: "majority (acquisition by Colohouse announced complete 2024-04-02; stake not stated)"
+    sources:
+      - url: https://www.hivelocity.net/blog/hivelocity-acquired-by-colohouse-to-create-next-generation-service-provider/
+        updated_at: 2026-12-05
+      - url: https://hl.com/about-us/transactions/colohouse-valterra-hivelocity/
+        updated_at: 2026-12-01
+website: https://www.hivelocity.net
+notes: "Florida corporation per the Hivelocity privacy notice. Digital Realty bought its Chicago and Miami colocation business (reported 2025)."
+sources:
+  - url: https://www.hivelocity.net/legal/
+    updated_at: 2026-12-01

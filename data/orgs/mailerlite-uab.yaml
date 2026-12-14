@@ -1,0 +1,13 @@
+id: mailerlite-uab
+name: UAB MailerLite
+country: LT
+kind: company
+owners:
+  - { org: vercom-sa, share: "majority" }
+website: https://www.mailerlite.com
+notes: Vilnius, Lithuania. Acquired by Vercom S.A. in 2022; reports conflict on stake size (65% vs 100%). A secondary source gives a Dublin address; unresolved.
+sources:
+  - url: https://techcrunch.com/2022/04/28/vercom-acquires-marketing-automation-startup-mailerlite-for-90m
+    updated_at: 2026-11-25
+  - url: https://motieka.com/news/represented-a-lithuanian-startup-mailerlite-in-selling-100%E2%80%AF-of-shares-to-the-polish-company/
+    updated_at: 2026-11-25

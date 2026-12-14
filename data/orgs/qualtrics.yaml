@@ -1,0 +1,13 @@
+id: qualtrics
+name: Qualtrics, LLC
+country: US
+kind: company
+owners:
+  - { org: silver-lake, share: "not disclosed", control: true }
+website: https://www.qualtrics.com
+notes: Co-headquartered in Seattle, Washington and Provo, Utah. Taken private from SAP in June 2023 by a group led by Silver Lake (with CPP Investment Board, Accel, and co-founder Ryan Smith). Stakes not disclosed in the source.
+sources:
+  - url: https://www.qualtrics.com/privacy-statement/
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Qualtrics
+    updated_at: 2026-11-25

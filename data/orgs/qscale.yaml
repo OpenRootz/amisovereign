@@ -1,0 +1,21 @@
+id: qscale
+name: Fonds QScale S.E.C.
+country: CA
+kind: company
+owners:
+  - org: goldman-sachs
+    share: "controlling"
+    sources:
+      - url: https://am.gs.com/en-us/institutions/news/press-release/2026/goldman-sachs-alternatives-acquire-qscale
+        updated_at: 2026-11-26
+      - url: https://www.mccarthy.ca/en/experience/goldman-sachs-alternatives-acquires-qscale-s-e-c
+        updated_at: 2026-11-26
+website: https://www.qscale.com
+notes: "Quebec data centre operator, headquartered in Levis, Quebec. Infrastructure at Goldman Sachs Alternatives (Goldman Sachs Asset Management) closed the acquisition of QScale on 13 May 2026; founders and management reinvested and remain shareholders. Stake size not stated."
+sources:
+  - url: https://www.qscale.com
+    updated_at: 2026-11-25
+  - url: https://am.gs.com/en-us/institutions/news/press-release/2026/goldman-sachs-alternatives-acquire-qscale
+    updated_at: 2026-11-26
+  - url: https://www.mccarthy.ca/en/experience/goldman-sachs-alternatives-acquires-qscale-s-e-c
+    updated_at: 2026-11-26

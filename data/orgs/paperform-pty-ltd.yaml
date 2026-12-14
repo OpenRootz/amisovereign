@@ -1,0 +1,13 @@
+id: paperform-pty-ltd
+name: Paperform Pty. Ltd.
+country: AU
+kind: company
+website: https://paperform.com
+notes: "Legal name Paperform Pty. Ltd. confirmed by the privacy policy (GDPR representative 'c/o Paperform Pty. Ltd.'). Contact address is Summer Hill, NSW, Australia. The same policy says 'Paperform is domiciled in the United States', which conflicts with the Australian address. Country is AU because the entity name is an Australian Pty. Ltd. and the postal address is in Australia; the domicile conflict is unresolved. Founder-controlled per a secondary profile (founders Dean and Diony McPherson; described as bootstrapped, no outside investors listed); not confirmed by a registry, so no owner is recorded. Trademark records list a separate PAPERFORM IP PTY LTD, relationship not stated."
+sources:
+  - url: https://privacy.paperform.co/
+    updated_at: 2026-11-25
+  - url: https://paperform.com/privacy/
+    updated_at: 2026-11-26
+  - url: https://dynamicbusiness.com.au/featured/founder-friday/this-husband-and-wife-duo-is-building-the-next-canva-of-the-world.html
+    updated_at: 2026-11-26

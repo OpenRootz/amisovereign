@@ -1,0 +1,13 @@
+id: ly-corporation
+name: LY Corporation
+country: JP
+kind: company
+owners:
+  - { org: a-holdings, share: "majority" }
+website: https://www.lycorp.co.jp
+notes: "Formed 1 October 2023 from the merger of Z Holdings and subsidiaries including LINE and Yahoo! JAPAN. Wikipedia describes it as majority-owned by A Holdings, a joint venture of SoftBank Group and Naver."
+sources:
+  - url: https://en.wikipedia.org/wiki/LY_Corporation
+    updated_at: 2026-12-01
+  - url: https://www.lycorp.co.jp/en/company/overview/
+    updated_at: 2026-12-01

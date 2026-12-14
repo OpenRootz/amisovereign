@@ -1,0 +1,11 @@
+id: shopauskunft-gmbh
+name: ShopAuskunft GmbH
+country: "DE"
+kind: company
+website: https://www.shopauskunft.de
+notes: "Kohlgartenstraße 11-13, 04315 Leipzig; HRB 40974 Leipzig (per imprint). Händlerbund's team page lists it as a group company and names HB Capital GmbH as parent ('übergeordnete Gesellschaft'), but the page gives no shareholding, so no owner is recorded."
+sources:
+  - url: https://www.shopauskunft.de/impressum
+    updated_at: 2026-12-01
+  - url: https://www.haendlerbund.de/de/haendlerbund/ueber-uns/unser-team
+    updated_at: 2026-12-01

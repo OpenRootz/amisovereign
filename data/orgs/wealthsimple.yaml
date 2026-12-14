@@ -1,0 +1,13 @@
+id: wealthsimple
+name: "Wealthsimple Inc."
+country: CA
+kind: company
+owners:
+  - { org: power-corporation-of-canada, share: "52.4%" }
+website: https://www.wealthsimple.com
+notes: "Toronto-based. Wikipedia gives 52.4% (via three entities) in the lead and 77.4% indirectly in the funding section; the two figures are unreconciled. Ownership is a minority-to-majority stake, so the share is marked as the lower figure."
+sources:
+  - url: https://en.wikipedia.org/wiki/Wealthsimple
+    updated_at: 2026-11-25
+  - url: https://www.wealthsimple.com/en-ca/legal/privacy
+    updated_at: 2026-11-25

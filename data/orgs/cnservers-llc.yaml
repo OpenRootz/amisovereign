@@ -1,0 +1,11 @@
+id: cnservers-llc
+name: "CNSERVERS LLC"
+country: US
+kind: company
+website: https://www.cnservers.com
+notes: "Mailing address in Clackamas, Oregon; terms under Oregon law. Owner not stated."
+sources:
+  - url: https://billing.cnservers.com/aboutus.html
+    updated_at: 2026-12-14
+  - url: https://billing.cnservers.com/tos.html
+    updated_at: 2026-12-14

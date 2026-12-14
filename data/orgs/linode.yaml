@@ -1,0 +1,11 @@
+id: linode
+name: Linode, LLC
+country: US
+kind: company
+owners:
+  - { org: akamai, share: "100%" }
+website: https://www.linode.com
+notes: "Cloud hosting provider named as server operator in the UpGates privacy policy. Acquired by Akamai Technologies in February 2022, per the Akamai entry."
+sources:
+  - url: https://en.wikipedia.org/wiki/Linode
+    updated_at: 2026-12-05

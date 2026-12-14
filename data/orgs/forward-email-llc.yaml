@@ -1,0 +1,11 @@
+id: forward-email-llc
+name: "Forward Email LLC"
+country: US
+kind: company
+website: https://forwardemail.net
+notes: "Terms of service and site footer name Forward Email LLC (footer copyright 2026); governing law is the State of Delaware. Country taken from the Delaware choice of law and LLC form; no registered-office address documented in the cited sources. The About page says the service is owned by its founding team; no controlling owner was named, so no owners are recorded."
+sources:
+  - url: https://www.forwardemail.net/en/terms
+    updated_at: 2026-12-02
+  - url: https://forwardemail.net/en/about
+    updated_at: 2026-12-02

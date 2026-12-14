@@ -1,0 +1,17 @@
+id: whatsapp-llc
+name: WhatsApp LLC
+country: US
+kind: company
+owners:
+  - org: meta-platforms
+    share: "100% (acquisition of WhatsApp Inc. completed 2014-10-06)"
+    sources:
+      - url: https://siliconangle.com/2014/10/07/facebook-completes-whatsapp-acquisition/
+        updated_at: 2026-12-05
+      - url: https://whatsapp.com/legal/privacy-policy
+        updated_at: 2026-12-01
+website: https://www.whatsapp.com
+notes: "Operator outside the EEA and UK per the privacy policy, with a Menlo Park address. For EEA users the operator is WhatsApp Ireland Limited (not separately recorded). Wikipedia names the original company WhatsApp Inc. of Mountain View."
+sources:
+  - url: https://whatsapp.com/legal/privacy-policy
+    updated_at: 2026-12-01

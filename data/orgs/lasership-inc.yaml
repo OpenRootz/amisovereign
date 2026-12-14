@@ -1,0 +1,18 @@
+id: lasership-inc
+name: "LaserShip, Inc."
+country: US
+kind: company
+owners:
+  - org: greenbriar-equity-group
+    share: "presumed majority (Wikipedia: purchased by Greenbriar Equity Group in early 2018; current ownership not stated on OnTrac pages)"
+    certainty: presumed
+    sources:
+      - url: https://en.wikipedia.org/wiki/OnTrac
+        updated_at: 2026-12-01
+website: https://www.ontrac.com
+notes: "Registered as LaserShip, Inc.; trades as OnTrac. Based in Vienna, Virginia. Acquired West Coast OnTrac Logistics in October 2021. Owner linked only via the 2018 Greenbriar purchase; ownership today not confirmed on the ontrac.com page."
+sources:
+  - url: https://en.wikipedia.org/wiki/OnTrac
+    updated_at: 2026-12-01
+  - url: https://www.ontrac.com/
+    updated_at: 2026-12-01

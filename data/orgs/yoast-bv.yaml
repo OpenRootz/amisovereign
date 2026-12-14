@@ -1,0 +1,13 @@
+id: yoast-bv
+name: Yoast BV
+country: NL
+kind: company
+owners:
+  - { org: newfold-digital, share: "majority (acquired August 2021)" }
+website: https://yoast.com
+notes: "Registered office in Wijchen, Gelderland per company site and secondary sources; KvK number not confirmed. Acquired by Newfold Digital in August 2021."
+sources:
+  - url: https://yoast.com/exciting-news-yoast-joins-newfold-digital
+    updated_at: 2026-12-01
+  - url: https://siris.com/news/clearlake-and-siris-backed-newfold-digital-acquires-yoast-to-help-customers-get-found-online
+    updated_at: 2026-12-01

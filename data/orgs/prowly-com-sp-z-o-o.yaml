@@ -1,0 +1,17 @@
+id: prowly-com-sp-z-o-o
+name: "Prowly.com Sp. z o.o."
+country: "PL"
+kind: company
+owners:
+  - org: semrush
+    share: "100%"
+    sources:
+      - url: https://www.prnewswire.com/news-releases/semrush-acquires-fast-growing-saas-pr-tech-company-prowly-301132366.html
+        updated_at: 2026-12-01
+website: https://prowly.com
+notes: "Polish company per its privacy policy (Warsaw address). Semrush acquired Prowly in 2020 from its earlier investors; Semrush was acquired by Adobe in 2026."
+sources:
+  - url: https://prowly.com/privacy-policy
+    updated_at: 2026-12-01
+  - url: https://www.prnewswire.com/news-releases/semrush-acquires-fast-growing-saas-pr-tech-company-prowly-301132366.html
+    updated_at: 2026-12-01

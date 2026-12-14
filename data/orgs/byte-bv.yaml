@@ -1,0 +1,18 @@
+id: byte-bv
+name: Byte B.V.
+country: NL
+kind: company
+owners:
+  - org: team-blue
+    share: "presumed majority (team.blue's newsroom carries the Hypernode/Hipex release and says Hipex joins the team.blue family; Hypernode's own ownership statement not stated)"
+    certainty: presumed
+    sources:
+      - url: https://www.hypernode.com/en/e-commerce-leaders-hipex-and-hypernode-join-forces/
+        updated_at: 2026-12-01
+      - url: https://press.team.blue/199729-e-commerce-leaders-hipex-and-hypernode-join-forces
+        updated_at: 2026-12-01
+website: https://www.hypernode.com
+notes: "Legal entity of Hypernode (formerly Byte). Registered at Watertorenplein 4A, Amsterdam, KvK 06090748 per the Hypernode privacy policy. Hipex was merged into the same e-commerce hosting arm."
+sources:
+  - url: https://hypernode.com/en/privacy/
+    updated_at: 2026-12-01

@@ -1,0 +1,9 @@
+id: fivetran
+name: Fivetran Inc.
+country: US
+kind: company
+website: https://www.fivetran.com
+notes: Merged with dbt Labs in an all-stock deal, closed 1 June 2026, operating as Fivetran + dbt Labs. Legal entity name and HQ country taken from press release dateline (Oakland, Calif.), not from a legal notice. No controlling owner documented in the cited sources.
+sources:
+  - url: https://www.fivetran.com/press/fivetran-dbt-labs-complete-merger-to-create-the-data-infrastructure-for-trusted-ai-agents
+    updated_at: 2026-11-25

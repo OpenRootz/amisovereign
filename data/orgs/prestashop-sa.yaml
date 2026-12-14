@@ -1,0 +1,15 @@
+id: prestashop-sa
+name: PrestaShop SA
+country: FR
+kind: company
+owners:
+  - { org: cyber-folks, share: "100% via Cyber_Pixel (cyber_Folks 79%, Sylius and BitBag the rest)" }
+website: https://www.prestashop-project.org
+notes: "Sold by Fortidia (formerly MBE Worldwide, owner since 2021) to cyber_Folks, announced 11 Dec 2025 and completed as a 100% acquisition through Cyber_Pixel. Legal seat FR not confirmed against the registry."
+sources:
+  - url: https://investors.cyberfolks.pl/en/?p=3794
+    updated_at: 2026-11-25
+  - url: https://www.frenchweb.fr/prestashop-passe-sous-pavillon-polonais-une-recomposition-du-commerce-numerique-mondial-en-vue/459165
+    updated_at: 2026-11-25
+  - url: https://mergr.com/transaction/mbe-worldwide-acquires-prestashop-sa
+    updated_at: 2026-11-25

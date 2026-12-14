@@ -1,0 +1,13 @@
+id: syspro-software
+name: SYSPRO (Pty) Ltd
+country: ZA
+kind: company
+owners:
+  - { org: advent-international, share: "majority" }
+website: https://www.syspro.com
+notes: "Advent International majority via Safari (controlled by Advent). Minority holders not publicly identified."
+sources:
+  - url: https://www.engineerit.co.za/article/syspro-gets-new-owner
+    updated_at: 2026-11-25
+  - url: https://itweb.africa/office/syspro/about
+    updated_at: 2026-11-25

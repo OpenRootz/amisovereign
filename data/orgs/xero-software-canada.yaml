@@ -1,0 +1,13 @@
+id: xero-software-canada
+name: Xero Software (Canada) Ltd.
+country: CA
+kind: company
+owners:
+  - { org: xero, share: "100%" }
+website: https://www.taxcycle.com
+notes: "Canadian subsidiary of Xero, acquired in 2021 (CA$75 million). Ownership percentage inferred from the acquisition; not stated on the subsidiary page. Address in Calgary, Alberta."
+sources:
+  - url: https://www.taxcycle.com/
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Xero_(company)
+    updated_at: 2026-11-25

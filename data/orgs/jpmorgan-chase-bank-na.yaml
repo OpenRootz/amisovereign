@@ -1,0 +1,13 @@
+id: jpmorgan-chase-bank-na
+name: JPMorgan Chase Bank, National Association
+country: US
+kind: company
+owners:
+  - { org: jpmorgan-chase-and-co, share: "100%" }
+website: https://www.jpmorganchase.com
+notes: "National bank, Member FDIC; named in the J.P. Morgan Payments page footer as the providing entity. Wholly owned subsidiary per the bank's audited statements."
+sources:
+  - url: https://www.jpmorgan.com/payments
+    updated_at: 2026-12-02
+  - url: https://vpr.hkma.gov.hk/statics/assets/doc/100089/ar_24/ar_24_pt02_eng.pdf
+    updated_at: 2026-12-02

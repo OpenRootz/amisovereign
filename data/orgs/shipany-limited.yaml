@@ -1,0 +1,9 @@
+id: shipany-limited
+name: ShipAny Limited
+country: "HK"
+kind: company
+website: https://www.shipany.io
+notes: "Legal name from the site footer. Hong Kong is inferred from the HK phone number and the markets served; incorporation not confirmed in a registry. No parent stated."
+sources:
+  - url: https://www.shipany.io/
+    updated_at: 2026-12-01

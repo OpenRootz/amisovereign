@@ -1,0 +1,11 @@
+id: permira
+name: "Permira"
+country: GB
+kind: company
+website: https://www.permira.com
+notes: "Display name of the Permira private equity firm. The legal entity recorded here is its London adviser, Permira Advisers LLP (registered at 80 Pall Mall; Companies House OC300172); the funds it advises own portfolio companies and the group holding company is Permira Holdings Limited (Guernsey). No single controlling owner identified."
+sources:
+  - url: https://www.permira.com/legal
+    updated_at: 2026-11-25
+  - url: https://find-and-update.company-information.service.gov.uk/company/OC300172
+    updated_at: 2026-11-25

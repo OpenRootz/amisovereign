@@ -1,0 +1,9 @@
+id: ispconfig-ug
+name: ISPConfig UG (haftungsbeschränkt)
+country: DE
+kind: company
+website: https://www.ispconfig.org
+notes: "Developer of ISPConfig per Wikipedia. Country inferred from the German UG legal form; seat, register entry and owners not confirmed. Project began 2005 with Till Brehm."
+sources:
+  - url: https://en.wikipedia.org/wiki/ISPConfig
+    updated_at: 2026-12-01

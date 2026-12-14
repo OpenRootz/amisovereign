@@ -1,0 +1,24 @@
+id: veracross
+name: Veracross LLC
+country: US
+kind: company
+owners:
+  - org: bv-investment-partners
+    share: "presumed majority (2019 recapitalization; stake not stated)"
+    certainty: presumed
+    sources:
+      - url: https://www.lincolninternational.com/transactions/bv-investment-partners-has-recapitalized-veracross/
+        updated_at: 2026-11-26
+      - url: https://privateequityinfo.com/directory/private-equity-portfolio-company/1/veracross
+        updated_at: 2026-11-26
+website: https://www.veracross.com
+notes: "Privacy policy names Veracross LLC, a Massachusetts limited liability company, 701 Edgewater Drive, Suite 330, Wakefield, MA 01880 (controller; US subsidiaries Magnus Health, LLC and Digistorm LLC). Private equity owned; Lincoln International lists BV Investment Partners as the 2019 recapitalization buyer. Stake size not confirmed."
+sources:
+  - url: https://www.veracross.com/privacy-policy
+    updated_at: 2026-11-26
+  - url: https://www.veracross.com/about
+    updated_at: 2026-11-25
+  - url: https://mergr.com/transaction/bv-investment-partners-acquires-veracross
+    updated_at: 2026-11-25
+  - url: https://www.lincolninternational.com/transactions/bv-investment-partners-has-recapitalized-veracross/
+    updated_at: 2026-11-26

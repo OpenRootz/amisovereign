@@ -1,0 +1,11 @@
+id: paystack
+name: Paystack Payments Limited
+country: NG
+kind: company
+owners:
+  - { org: stripe, share: "100%", sources: [{ url: https://en.wikipedia.org/wiki/Paystack, updated_at: 2026-12-01 }] }
+website: https://paystack.com
+notes: "Lagos headquarters. Legal name is not confirmed (Paystack Payments Limited is the name used here; not confirmed against a registry). Stripe acquired Paystack in 2020 per Wikipedia."
+sources:
+  - url: https://en.wikipedia.org/wiki/Paystack
+    updated_at: 2026-12-01

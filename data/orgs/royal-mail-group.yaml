@@ -1,0 +1,15 @@
+id: royal-mail-group
+name: Royal Mail Group Limited
+country: GB
+kind: company
+website: https://www.royalmail.com
+owners:
+  - org: international-distribution-services
+    share: "stake not stated (IDS is the group parent that reports Royal Mail; IDS itself was acquired by EP Group, completed 2025)"
+    sources:
+      - url: https://www.ipc.be/news-portal/general-news/2025/09/08/13/50/international-distribution-services-plc-2024-25-results
+        updated_at: 2026-12-05
+notes: "Operates Royal Mail and Parcelforce Worldwide. Taken over by EP Group in 2025; the Czech chairman is a natural person and is not recorded as an owner."
+sources:
+  - url: https://en.wikipedia.org/wiki/Royal_Mail
+    updated_at: 2026-12-01

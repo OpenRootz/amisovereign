@@ -1,0 +1,11 @@
+id: zammad-gmbh
+name: Zammad GmbH
+country: DE
+kind: company
+website: https://zammad.com
+notes: "Commercial company (Commercial Register Charlottenburg HRB 163946 B). Works alongside the Zammad Foundation, which holds the open-source project. No controlling owner stated in sources."
+sources:
+  - url: https://zammad.com/en/company/imprint
+    updated_at: 2026-11-30
+  - url: https://www.zammad.com/en/company/about-us
+    updated_at: 2026-11-30

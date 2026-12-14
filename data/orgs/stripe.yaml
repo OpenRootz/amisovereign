@@ -1,0 +1,17 @@
+id: stripe
+name: "Stripe, LLC"
+country: US
+kind: company
+owners:
+  - org: stripe-global-holdings
+    share: "ultimate parent (per Stripe's own CbCR; stake not stated)"
+    sources:
+      - url: https://stripe.com/es/legal/spain-cbcr
+        updated_at: 2026-11-26
+website: https://stripe.com
+notes: "Privacy center names Stripe, LLC as the US parent company and primary controller, and Stripe Technology Company Limited (Ireland) as main EU establishment. Stripe's own Spanish country-by-country tax report (FY2025) names Stripe Global Holdings Inc. (US) as the ultimate parent of the group; the privacy center's wording 'U.S. parent company' for Stripe, LLC is not reconciled with this. Wikipedia names the group Stripe, Inc. Controlling shareholders of Stripe Global Holdings not confirmed."
+sources:
+  - url: https://stripe.com/legal/privacy-center
+    updated_at: 2026-11-25
+  - url: https://stripe.com/es/legal/spain-cbcr
+    updated_at: 2026-11-26

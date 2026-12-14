@@ -1,0 +1,11 @@
+id: braintree
+name: Braintree
+country: US
+kind: company
+owners:
+  - { org: paypal, share: "100%" }
+website: https://www.braintreepayments.com
+notes: "Chicago-based payment gateway; owned by PayPal since 2013 (legal entity name not confirmed)."
+sources:
+  - url: https://en.wikipedia.org/wiki/Braintree_(company)
+    updated_at: 2026-11-25

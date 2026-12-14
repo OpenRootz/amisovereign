@@ -1,0 +1,22 @@
+id: kustomer
+name: Kustomer, LLC
+country: US
+kind: company
+owners:
+  - org: meta-platforms
+    share: "minority (stake not stated)"
+    control: false
+    sources:
+      - url: https://techcrunch.com/2023/05/16/kustomer-meta-spin-out
+        updated_at: 2026-11-26
+      - url: https://www.cnbc.com/2023/05/16/meta-spins-out-customer-service-startup-kustomer-amid-cost-and-efficiency-push.html
+        updated_at: 2026-11-26
+website: https://www.kustomer.com
+notes: "Formerly Kustomer, Inc. Address in Short Hills, New Jersey. Acquired by Meta (closed Feb 2022), then spun out in May 2023 as an independent company; Meta kept a passive non-controlling minority stake (largest stakeholder reported, no board seat), venture firms invested USD 60 million. No controlling owner."
+sources:
+  - url: https://www.kustomer.com/privacy-policy/
+    updated_at: 2026-11-25
+  - url: https://techcrunch.com/2023/05/16/kustomer-meta-spin-out
+    updated_at: 2026-11-25
+  - url: https://www.cnbc.com/2023/05/16/meta-spins-out-customer-service-startup-kustomer-amid-cost-and-efficiency-push.html
+    updated_at: 2026-11-26

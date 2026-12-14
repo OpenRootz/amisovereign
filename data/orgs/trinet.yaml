@@ -1,0 +1,11 @@
+id: trinet
+name: TriNet Group, Inc.
+country: US
+kind: company
+website: https://www.trinet.com
+notes: "Headquartered in Dublin, California per Wikipedia. Share ownership not confirmed; no owner recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/TriNet
+    updated_at: 2026-11-25
+screening_cleared:
+  - { regime: ua, reference: "NK-eBpu4Ed2PWTGsTWcE8TYKL", note: "Russian LLC «Trinet»; unrelated to the US TriNet Group" }

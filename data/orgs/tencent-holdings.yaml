@@ -1,0 +1,15 @@
+id: tencent-holdings
+name: Tencent Holdings Limited
+country: KY
+kind: company
+restrictions:
+  - regime: us-dod-1260h
+    since: 2025-01-07
+    program: "Section 1260H list: Pentagon procurement ban"
+    sources:
+      - url: https://www.war.gov/News/Releases/Release/Article/4511232/dow-releases-list-of-chinese-military-companies-in-accordance-with-section-1260/
+        updated_at: 2026-12-02
+notes: "Cayman-incorporated, headquartered in Shenzhen, listed in Hong Kong. No controlling shareholder is identified in the cited sources, so no owner is recorded."
+sources:
+  - url: https://intl.cloud.tencent.com/global-infrastructure
+    updated_at: 2026-12-01

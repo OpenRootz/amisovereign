@@ -1,0 +1,13 @@
+id: contentsquare
+name: Content Square SAS
+country: FR
+kind: company
+website: https://contentsquare.com
+notes: "Legal entity Content Square SAS (marketed as Contentsquare), a French société par actions simplifiée registered at the RCS Paris under 503 916 033, registered office 7 rue de Madrid, 75008 Paris (per the master service agreement and INSEE/LEI records). Acquired Hotjar (2021) and Heap (2023) per its about page. Investors listed (Sixth Street Growth, Highland Europe, BlackRock, Eurazeo, Canaan, SoftBank) with no controlling owner identified."
+sources:
+  - url: https://contentsquare.com/fr-fr/legal/terms-conditions/content-square-master-service-agreement-v2022-1/
+    updated_at: 2026-11-26
+  - url: https://api-avis-situation-sirene.insee.fr/identification/pdf/50391603300031
+    updated_at: 2026-11-26
+  - url: https://contentsquare.com/about-us/
+    updated_at: 2026-11-25

@@ -1,0 +1,16 @@
+id: vade
+name: "VADE"
+country: FR
+kind: company
+owners:
+  - org: hornetsecurity
+    share: "majority (stake not stated)"
+website: https://www.vadesecure.com/en/
+notes: "Registered office in Hem, France. Hornetsecurity states that Vade now forms part of it."
+sources:
+  - url: https://www.vadesecure.com/en/privacy
+    updated_at: 2026-12-14
+  - url: https://www.vadesecure.com/en/
+    updated_at: 2026-12-14
+  - url: https://www.hornetsecurity.com/en/company/
+    updated_at: 2026-12-14

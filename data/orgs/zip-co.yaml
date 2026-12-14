@@ -1,0 +1,14 @@
+id: zip-co
+name: Zip Co Limited
+country: AU
+kind: company
+website: https://zip.co
+notes: "ASX-listed (ticker ZIP; formerly zipMoney Limited). Not the same company as Zip, the procurement software company. No controlling shareholder identified. Hosting not stated."
+sources:
+  - url: https://en.wikipedia.org/wiki/Zip_Co
+    updated_at: 2026-12-01
+  - url: https://zip.co/investors/newsroom
+    updated_at: 2026-12-01
+screening_cleared:
+  - { regime: ua, reference: "NK-EQiX8EMdcxHGJXcmzE4Mpb", note: "Russian plant matched on the alias ZIP; unrelated" }
+  - { regime: ua, reference: "NK-NKVAJttvw7FJp9bJGzQA6t", note: "Russian plant matched on the alias ZIP; unrelated" }

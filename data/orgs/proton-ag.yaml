@@ -1,0 +1,14 @@
+id: proton-ag
+name: Proton AG
+country: CH
+kind: company
+owners:
+  - { org: proton-foundation, share: majority }
+website: https://proton.me
+screening_cleared:
+  - { regime: us-ofac, reference: "41976", note: "Russian JSC Proton (Perm); unrelated to the Swiss Proton AG" }
+  - { regime: gb, reference: RUS2944, note: "Russian JSC Proton; unrelated to the Swiss Proton AG" }
+  - { regime: ch, reference: "64262", note: "Russian Proton JSC; unrelated to the Swiss Proton AG" }
+  - { regime: ua, reference: "NK-dm2sf34Qe6YQJUpfwfKtxj", note: "Russian JSC Proton; unrelated to the Swiss Proton AG" }
+sources:
+  - url: https://en.wikipedia.org/wiki/Proton_AG

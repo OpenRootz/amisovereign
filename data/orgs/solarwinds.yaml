@@ -1,0 +1,11 @@
+id: solarwinds
+name: SolarWinds Corporation
+country: US
+kind: company
+owners:
+  - { org: turn-river-capital, share: "100%" }
+website: https://www.solarwinds.com
+notes: "Taken private by Turn/River Capital, closed 2025-04-16. Delisted from NYSE."
+sources:
+  - url: https://www.sec.gov/Archives/edgar/data/1739942/000119312525082231/d938698dex991.htm
+    updated_at: 2026-11-25

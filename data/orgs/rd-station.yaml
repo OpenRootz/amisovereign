@@ -1,0 +1,13 @@
+id: rd-station
+name: RD Station (Resultados Digitais)
+country: BR
+kind: company
+owners:
+  - { org: totvs, share: "100%" }
+website: https://www.rdstation.com
+notes: "Legal entity name not confirmed. TOTVS agreed to buy 92% in 2021 and exercised the option for the remaining shares in May 2024, per Brazilian business press."
+sources:
+  - url: https://www.suno.com.br/noticias/?p=551936
+    updated_at: 2026-12-01
+  - url: https://www.totvs.com/rd-station/
+    updated_at: 2026-12-01

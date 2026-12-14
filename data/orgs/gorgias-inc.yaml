@@ -1,0 +1,13 @@
+id: gorgias-inc
+name: Gorgias Inc
+country: US
+kind: company
+website: https://www.gorgias.com
+notes: "Master Subscription Agreement is with Gorgias Inc. under Delaware law; US country presumed from that and the San Francisco listing. Group entities in FR, CA, NL, RS (sub-processor list)."
+sources:
+  - url: https://www.gorgias.com/legal/data-processing-agreement
+    updated_at: 2026-11-25
+  - url: https://www.gorgias.com/legal/list-of-data-subprocessors
+    updated_at: 2026-11-25
+  - url: https://www.gorgias.com/legal/terms-of-service
+    updated_at: 2026-11-26

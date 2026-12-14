@@ -1,0 +1,17 @@
+id: shopflo-technologies
+name: Shopflo Technologies Private Limited
+country: IN
+kind: company
+owners:
+  - org: pine-labs
+    share: "100% (acquisition completed 10 June 2026 per Pine Labs filing, as reported)"
+    sources:
+      - url: https://mnacritique.mergersindia.com/news/pine-labs-concludes-acquisition-of-100-stake-in-shopflo-technologies/
+        updated_at: 2026-12-05
+      - url: https://www.pinelabs.com/media-analyst/pine-labs-acquires-shopflo-to-build-indias-leading-unified-commerce-and-payments-platform
+        updated_at: 2026-12-02
+website: https://shopflo.com
+notes: "Named as the India entity for Shopflo in the Pine Labs privacy policy list on shopflo.com; Bengaluru per press coverage. Pine Labs had raised pre-acquisition investors Tiger Global, TQ Ventures and Better Capital (secondary coverage)."
+sources:
+  - url: https://shopflo.com/privacy-policy
+    updated_at: 2026-12-02

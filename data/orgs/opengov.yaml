@@ -1,0 +1,19 @@
+id: opengov
+name: OpenGov, Inc.
+country: US
+kind: company
+owners:
+  - org: cox-enterprises
+    share: "majority"
+    sources:
+      - url: https://www.coxenterprises.com/news/cox-enterprises-acquires-majority-ownership-of-opengov
+        updated_at: 2026-11-26
+website: https://opengov.com
+notes: "Headquartered in San Francisco. Cox Enterprises acquired majority ownership in February 2024 (USD 1.8 billion valuation); management and employees keep equity. Acquired Cartegraph (2022) and ViewPoint Cloud (2019) among others."
+sources:
+  - url: https://opengov.com/privacy-policy/
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/OpenGov
+    updated_at: 2026-11-25
+  - url: https://www.coxenterprises.com/news/cox-enterprises-acquires-majority-ownership-of-opengov
+    updated_at: 2026-11-26

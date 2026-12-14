@@ -1,0 +1,17 @@
+id: trustarc
+name: TrustArc Inc.
+country: US
+kind: company
+owners:
+  - org: main-capital-partners
+    share: "majority (acquired by Main Capital Partners, October 2025; stake not stated)"
+    sources:
+      - url: https://main.nl/press-release/main-capital-partners-acquires-trustarc/
+        updated_at: 2026-12-05
+      - url: https://www.businesswire.com/news/home/20251020319978/en
+        updated_at: 2026-11-25
+website: https://www.trustarc.com
+notes: "Walnut Creek, California. Acquired October 2025 by Main Capital Partners, per Main's release. Stake size not stated."
+sources:
+  - url: https://www.businesswire.com/news/home/20251020319978/en
+    updated_at: 2026-11-25

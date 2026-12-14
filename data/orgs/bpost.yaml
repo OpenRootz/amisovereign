@@ -1,0 +1,16 @@
+id: bpost
+name: bpost (Belgian Post Group member)
+country: BE
+kind: company
+owners:
+  - org: government-of-belgium
+    share: "presumed majority (Belgian State 50.01%, held via SFPI, 100% state-owned; latest filing is from 2013)"
+    certainty: presumed
+    sources:
+      - url: https://en.wikipedia.org/wiki/Bpost
+        updated_at: 2026-12-01
+website: https://www.bpost.be
+notes: "Listed on Euronext Brussels. Wikipedia infobox gives the Belgian State 50.01% via bnode group; the same article mentions a 2006 plan with Post Danmark and CVC that is not reconciled. Legal form and exact legal name not confirmed."
+sources:
+  - url: https://en.wikipedia.org/wiki/Bpost
+    updated_at: 2026-12-01

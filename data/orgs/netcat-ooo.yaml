@@ -1,0 +1,12 @@
+id: netcat-ooo
+name: "ООО «НетКэт» (NetCat)"
+aliases: [ООО «НетКэт», NetCat]
+country: RU
+kind: company
+website: https://netcat.ru
+notes: "Moscow, ОГРН 1097746781637. Owner not stated."
+sources:
+  - url: https://netcat.ru/
+    updated_at: 2026-12-14
+  - url: https://netcat.ru/about/soglashenie-ob-obrabotke-personalnyh-dannyh/
+    updated_at: 2026-12-14

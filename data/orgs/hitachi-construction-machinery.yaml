@@ -1,0 +1,18 @@
+id: hitachi-construction-machinery
+name: Hitachi Construction Machinery Co., Ltd.
+country: JP
+kind: company
+owners:
+  - org: itochu
+    share: "33.4% (direct plus indirect via HCJI Holdings, a 50:50 JV with Japan Industrial Partners)"
+    control: false
+    sources:
+      - url: https://www.itochu.co.jp/en/news/press/2026/260219.html
+        updated_at: 2026-11-26
+website: https://www.hitachicm.com
+notes: "Listed on the Tokyo Stock Exchange; rebranding as LANDCROS Corporation announced Feb 2026. Hitachi held about 51% until 2022 and sold its remaining stake in August 2026. ITOCHU's stake including indirect holdings is expected to reach 33.4% (largest shareholder, not a majority; HCJI Holdings is HCM's equity-method parent), so recorded as a minority stake without control."
+sources:
+  - url: https://en.wikipedia.org/wiki/Hitachi_Construction_Machinery
+    updated_at: 2026-11-25
+  - url: https://www.itochu.co.jp/en/news/press/2026/260219.html
+    updated_at: 2026-11-26

@@ -1,0 +1,12 @@
+id: postnord
+name: PostNord AB
+country: SE
+kind: company
+website: https://www.postnord.com
+owners:
+  - { org: government-of-sweden, share: "60% economic; votes split 50/50 with Denmark", control: true }
+  - { org: government-of-denmark, share: "40% economic; votes split 50/50 with Sweden", control: true }
+notes: "Joint control by two states (Wikipedia: voting rights split equally, equal board seats). Ownership is per Wikipedia only, not confirmed by a primary source."
+sources:
+  - url: https://en.wikipedia.org/wiki/PostNord
+    updated_at: 2026-12-01

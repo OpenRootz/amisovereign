@@ -1,0 +1,35 @@
+id: bullhorn
+name: Bullhorn, Inc.
+country: US
+kind: company
+owners:
+  - org: stone-point-capital
+    share: "majority"
+    sources:
+      - url: https://www.bullhorn.com/news-and-press/press-releases/bullhorn-stone-point-capital-partnership/
+        updated_at: 2026-11-26
+      - url: https://huntscanlon.com/private-equity-firm-takes-majority-stake-in-bullhorn/
+        updated_at: 2026-11-26
+  - org: insight-partners
+    share: "minority (retained after the 2020 Stone Point deal; stake not stated)"
+    control: false
+    sources:
+      - url: https://www.bullhorn.com/news-and-press/press-releases/bullhorn-stone-point-capital-partnership/
+        updated_at: 2026-11-26
+      - url: https://www.insightpartners.com/ideas/scaleup-milestone-series-bullhorns-acquisition/
+        updated_at: 2026-11-26
+website: https://www.bullhorn.com
+notes: "Boston-headquartered. Vista Equity Partners owned it from 2012; Insight bought Vista's shares in 2017; Stone Point Capital took a majority stake in a deal announced 8 September 2020, with Insight Partners and Genstar staying on as investors. The current privacy page calls it founder-led and names no PE owner."
+sources:
+  - url: https://www.bullhorn.com/news-and-press/press-releases/bullhorn-partners-insight-ventures-power-next-phase-growth/
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Bullhorn,_Inc.
+    updated_at: 2026-11-25
+  - url: https://www.bullhorn.com/privacy-policy/
+    updated_at: 2026-11-25
+  - url: https://www.bullhorn.com/news-and-press/press-releases/bullhorn-stone-point-capital-partnership/
+    updated_at: 2026-11-26
+  - url: https://huntscanlon.com/private-equity-firm-takes-majority-stake-in-bullhorn/
+    updated_at: 2026-11-26
+  - url: https://www.insightpartners.com/ideas/scaleup-milestone-series-bullhorns-acquisition/
+    updated_at: 2026-11-26

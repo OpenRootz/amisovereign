@@ -1,0 +1,17 @@
+id: monotype
+name: Monotype Imaging Holdings Inc.
+country: US
+kind: company
+owners:
+  - org: hggc
+    share: "100% (acquisition of all outstanding shares completed Oct 2019, per Monotype)"
+    sources:
+      - url: https://cms-prod.monotype.com/press-releases/hggc-completes-acquisition-of-monotype-imaging-holdings-inc
+        updated_at: 2026-12-05
+      - url: https://www.goodwinlaw.com/en/news-and-events/news/2019/07/07_26-monotype-to-be-acquired-by-hggc
+        updated_at: 2026-12-01
+website: https://www.monotype.com
+notes: "Delaware corporation, Woburn, Massachusetts. Taken private by HGGC in October 2019 (about USD 825 million); Monotype announced completion of the transaction. The monotype terms page names no parent."
+sources:
+  - url: https://www.monotype.com/legal/terms-of-use
+    updated_at: 2026-12-01

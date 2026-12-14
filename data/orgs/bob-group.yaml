@@ -1,0 +1,9 @@
+id: bob-group
+name: "Bob Group (Pty) Ltd"
+country: ZA
+kind: company
+website: https://www.bobgo.co.za
+notes: "South African proprietary company per its name and site. Owner not stated."
+sources:
+  - url: https://www.bobgo.co.za/
+    updated_at: 2026-12-14

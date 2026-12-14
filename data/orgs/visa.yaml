@@ -1,0 +1,11 @@
+id: visa
+name: Visa Inc.
+country: US
+kind: company
+website: https://www.visa.com
+notes: "Publicly traded on the NYSE (V); Wikipedia names no controlling shareholder. Site www.visa.com is maintained by the Visa International Service Association per visa.de legal page."
+sources:
+  - url: https://en.wikipedia.org/wiki/Visa_Inc.
+    updated_at: 2026-12-01
+  - url: https://www.visa.de/legal.html
+    updated_at: 2026-12-01

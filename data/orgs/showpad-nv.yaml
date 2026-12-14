@@ -1,0 +1,13 @@
+id: showpad-nv
+name: Showpad NV
+country: BE
+kind: company
+owners:
+  - { org: vector-capital, share: "majority" }
+website: https://www.showpad.com
+notes: "Registered in Ghent (company ID 836.159.992). Showpad, Inc. (Delaware, Chicago) serves the Americas, Australia and New Zealand. Insight Partners retained its stake after the Vector Capital acquisition; share not confirmed."
+sources:
+  - url: https://www.showpad.com/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://www.businesswire.com/news/home/20251030544013/en/Vector-Capital-Completes-Acquisition-of-Showpad
+    updated_at: 2026-11-25

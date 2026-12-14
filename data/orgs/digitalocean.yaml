@@ -1,0 +1,9 @@
+id: digitalocean
+name: DigitalOcean, LLC
+country: US
+kind: company
+website: https://www.digitalocean.com
+notes: "Named as data controller in the privacy policy. Parent holding company not confirmed."
+sources:
+  - url: https://www.digitalocean.com/legal/privacy-policy
+    updated_at: 2026-11-25

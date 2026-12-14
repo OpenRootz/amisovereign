@@ -1,0 +1,11 @@
+id: australia-post
+name: Australian Postal Corporation
+country: AU
+kind: public-body
+owners:
+  - { org: government-of-australia, share: "100%" }
+website: https://auspost.com.au
+notes: "Trades as Australia Post; owns the StarTrack courier brand per Wikipedia."
+sources:
+  - url: https://en.wikipedia.org/wiki/Australia_Post
+    updated_at: 2026-12-01

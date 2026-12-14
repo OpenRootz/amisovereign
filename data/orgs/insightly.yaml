@@ -1,0 +1,17 @@
+id: insightly
+name: Insightly
+country: US
+kind: company
+owners:
+  - org: unbounce
+    share: "100% (acquisition completed July 2024, per Unbounce statement to BetaKit)"
+    sources:
+      - url: https://betakit.com/unbounce-to-merge-with-california-based-insightly-following-ceo-change/
+        updated_at: 2026-12-05
+website: https://www.insightly.com
+notes: "California-based CRM. Unbounce told BetaKit it acquired Insightly on 10 July 2024; both were Crest Rock Partners portfolio companies. Legal entity name not stated."
+sources:
+  - url: https://insightly.com/about/
+    updated_at: 2026-11-25
+  - url: https://betakit.com/unbounce-to-merge-with-california-based-insightly-following-ceo-change/
+    updated_at: 2026-11-25

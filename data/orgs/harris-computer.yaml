@@ -1,0 +1,10 @@
+id: harris-computer
+name: Harris Computer
+country: CA
+kind: company
+owners:
+  - { org: constellation-software, share: "100%" }
+notes: Ottawa-based. Acquired TouchBistro in July 2026 per BetaKit (article dated 13 July 2026). Subsidiary of Constellation Software per the same article.
+sources:
+  - url: https://betakit.com/touchbistro-acquired-by-subsidiary-of-constellation-software/
+    updated_at: 2026-11-25

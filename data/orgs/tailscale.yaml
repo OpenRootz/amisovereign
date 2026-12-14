@@ -1,0 +1,11 @@
+id: tailscale
+name: Tailscale Inc.
+country: CA
+kind: company
+website: https://tailscale.com
+notes: "Headquartered in Toronto, Ontario; place of incorporation not confirmed. Privately held, venture-backed (Accel, CRV, Insight Partners, Heavybit, Uncork). Acquired Border0 (Vancouver) in March 2026 per Bloomberg."
+sources:
+  - url: https://en.wikipedia.org/wiki/Tailscale
+    updated_at: 2026-11-25
+  - url: https://www.bloomberg.com/news/articles/2026-03-17/canada-cyber-startup-tailscale-buys-border0-as-ai-agents-spill-onto-servers
+    updated_at: 2026-11-25

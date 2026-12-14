@@ -1,0 +1,11 @@
+id: purelymail-llc
+name: Purelymail, LLC
+country: "US"
+kind: company
+website: https://purelymail.com
+notes: "Delaware LLC with a Newark, DE address per the company policy page. Run by individuals, so no company owner is recorded. Operator changed in 2025 per a company post."
+sources:
+  - url: https://purelymail.com/docs/companyPolicy
+    updated_at: 2026-12-01
+  - url: https://news.purelymail.com/posts/updates/2025-03-06-a-new-chapter.html
+    updated_at: 2026-12-01

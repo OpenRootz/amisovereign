@@ -1,0 +1,11 @@
+id: doctolib-gmbh
+name: Doctolib GmbH
+country: DE
+kind: company
+website: https://www.doctolib.de
+notes: "Footer of doctolib.de Impressum names Doctolib GmbH, Friedrichstrasse 111, 10117 Berlin (Berlin seat). The French footer names Doctolib at Levallois-Perret; its legal entity was not confirmed. Parent company not confirmed, so no owner is stated."
+sources:
+  - url: https://www.doctolib.de/impressum
+    updated_at: 2026-11-30
+  - url: https://www.doctolib.fr/mentions-legales
+    updated_at: 2026-11-30

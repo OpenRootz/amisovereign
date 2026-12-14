@@ -1,0 +1,17 @@
+id: liana-technologies-oy
+name: Liana Technologies Oy
+country: FI
+kind: company
+owners:
+  - org: ilkka-oyj
+    share: "majority (67% acquired by Ilkka Media Group in 2020 per company history; company says it is part of Ilkka)"
+    sources:
+      - url: https://www.lianatech.com/resources/about-us/history.html
+        updated_at: 2026-12-05
+      - url: https://www.lianatech.com/resources/about-us/facts-and-figures.html
+        updated_at: 2026-12-05
+website: https://www.lianatech.com
+notes: "Oulu and Helsinki offices. Acquisition date conflicts: company history says Ilkka Media Group took 67% in 2009, a secondary source says January 2020."
+sources:
+  - url: https://www.lianatech.com/resources/about-us/history.html
+    updated_at: 2026-12-01

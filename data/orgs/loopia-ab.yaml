@@ -1,0 +1,15 @@
+id: loopia-ab
+name: Loopia AB
+country: SE
+kind: company
+owners:
+  - org: team-blue
+    share: "majority (site says Loopia is part of team.blue; stake not stated)"
+    sources:
+      - url: https://www.loopia.se/
+        updated_at: 2026-12-05
+website: https://www.loopia.se
+notes: "Registered at Kopparbergsvagen 8, Vasteras; org. no. 556633-9304 per site footer."
+sources:
+  - url: https://www.loopia.se/
+    updated_at: 2026-12-01

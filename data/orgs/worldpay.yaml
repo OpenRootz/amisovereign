@@ -1,0 +1,13 @@
+id: worldpay
+name: Worldpay, Inc.
+country: US
+kind: company
+website: https://www.worldpay.com
+owners:
+  - { org: global-payments, share: "100%" }
+notes: "Acquired by Global Payments from GTCR and FIS; closed 12 January 2026. GTCR holds about 15% of Global Payments after the deal. Legal seat not confirmed on a primary page; US listed as the company's home country from the Wikipedia disambiguation description."
+sources:
+  - url: https://www.ffnews.com/news/gtcr-completes-sale-of-worldpay-to-global-payments
+    updated_at: 2026-12-01
+  - url: https://www.openbankingexpo.com/news/global-payments-completes-acquisition-of-worldpay/
+    updated_at: 2026-12-01

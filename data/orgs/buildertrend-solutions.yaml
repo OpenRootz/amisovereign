@@ -1,0 +1,33 @@
+id: buildertrend-solutions
+name: Buildertrend Solutions, Inc.
+country: US
+kind: company
+owners:
+  - org: bain-capital
+    share: "presumed major stake (Bain Capital Tech Opportunities led the Dec 2020 growth investment alongside HGGC; control not stated)"
+    certainty: presumed
+    sources:
+      - url: https://www.baincapital.com/news/buildertrend-leader-construction-management-software-secures-significant-investment-led-bain
+        updated_at: 2026-11-26
+      - url: https://buildertrend.com/press-releases/bain-capital-tech-opportunities/
+        updated_at: 2026-11-26
+  - org: hggc
+    share: "presumed major stake (co-investor in the Dec 2020 growth investment; split not disclosed)"
+    certainty: presumed
+    sources:
+      - url: https://buildertrend.com/press-releases/bain-capital-tech-opportunities/
+        updated_at: 2026-11-26
+  - org: serent-capital
+    share: "existing investor, reinvested in 2020/2021"
+    sources:
+      - url: https://buildertrend.com/press-releases/bain-capital-tech-opportunities/
+        updated_at: 2026-11-26
+website: https://buildertrend.com
+notes: "HQ Omaha, Nebraska. First institutional financing: Bain Capital Tech Opportunities and HGGC made a growth investment in Dec 2020 (terms undisclosed, used partly to buy CoConstruct); Serent Capital reinvested as an existing investor. Bain and HGGC are recorded as presumed owners because no source states a majority. An asset-manager profile claiming Clearlake Capital majority ownership is not confirmed by any primary source."
+sources:
+  - url: https://buildertrend.com/about/
+    updated_at: 2026-11-25
+  - url: https://buildertrend.com/press-releases/bain-capital-tech-opportunities/
+    updated_at: 2026-11-25
+  - url: https://www.baincapital.com/news/buildertrend-leader-construction-management-software-secures-significant-investment-led-bain
+    updated_at: 2026-11-26

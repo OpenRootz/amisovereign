@@ -1,0 +1,13 @@
+id: yahoo-inc
+name: Yahoo Inc.
+country: US
+kind: company
+owners:
+  - { org: apollo-global-management, share: "majority" }
+website: https://www.yahooinc.com
+notes: "Former Verizon Media (Yahoo and AOL assets) bought by Apollo funds in 2021 and renamed Yahoo. No post-2021 ownership change documented in the cited sources."
+sources:
+  - url: https://techcrunch.com/2021/09/01/apollo-completes-its-5b-acquisition-of-verizon-media-now-known-as-yahoo
+    updated_at: 2026-11-25
+  - url: https://www.yahooinc.com/
+    updated_at: 2026-11-25

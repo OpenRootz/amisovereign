@@ -1,0 +1,22 @@
+id: fiserv
+name: Fiserv, Inc.
+country: US
+kind: company
+owners:
+  - org: kkr
+    share: "about 11.7% (notable minority, not a controller)"
+    control: false
+    sources:
+      - url: https://www.wallstreetzen.com/stocks/us/nasdaq/fisv/ownership
+        updated_at: 2026-11-26
+      - url: https://www.revenuememo.com/p/who-owns-fiserv
+        updated_at: 2026-11-26
+website: https://www.fiserv.com
+notes: "Headquartered in Milwaukee, Wisconsin; public company (Nasdaq FISV). No controlling shareholder. KKR is a large holder at about 11.7% (since the 2019 First Data merger); an early-2026 filing reports Vanguard at about 11.8%, so the largest-holder ranking is contested. Owner of the Clover brand."
+sources:
+  - url: https://en.wikipedia.org/wiki/Fiserv
+    updated_at: 2026-11-25
+  - url: https://www.wallstreetzen.com/stocks/us/nasdaq/fisv/ownership
+    updated_at: 2026-11-26
+  - url: https://www.revenuememo.com/p/who-owns-fiserv
+    updated_at: 2026-11-26

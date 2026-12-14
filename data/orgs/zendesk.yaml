@@ -1,0 +1,14 @@
+id: zendesk
+name: Zendesk, Inc.
+country: US
+kind: company
+owners:
+  - { org: permira, share: "joint control (with Hellman & Friedman)" }
+  - { org: hellman-and-friedman, share: "joint control (with Permira)" }
+website: https://www.zendesk.com
+notes: "Taken private in 2022 by Hellman & Friedman and Permira (joint control per Wikipedia infobox). Address per the Zendesk privacy page structured data: 181 Fremont St, San Francisco."
+sources:
+  - url: https://en.wikipedia.org/wiki/Zendesk
+    updated_at: 2026-11-25
+  - url: https://www.zendesk.de/company/privacy-and-data-protection/
+    updated_at: 2026-11-25

@@ -1,0 +1,11 @@
+id: posthog-inc
+name: PostHog Inc.
+country: US
+kind: company
+website: https://posthog.com
+notes: "Data controller per privacy policy: PostHog Inc., 2261 Market Street #4008, San Francisco, CA; terms governed by California law; UK affiliate Hiberly Ltd and German PostHog GmbH. State of incorporation not stated in the cited sources."
+sources:
+  - url: https://posthog.com/privacy
+    updated_at: 2026-11-25
+  - url: https://posthog.com/terms
+    updated_at: 2026-11-26

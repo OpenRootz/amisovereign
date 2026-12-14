@@ -1,0 +1,12 @@
+id: deswik
+name: Deswik Pty Ltd
+country: AU
+kind: company
+owners:
+  - { org: sandvik, share: "100%" }
+notes: Brisbane-based mine planning software company acquired by Sandvik (announced December 2021, completed 4 April 2022).
+sources:
+  - url: https://www.itpro.com/business-strategy/acquisition/367299/sandvik-completes-deswik-acquisition
+    updated_at: 2026-11-25
+  - url: https://lawyersweekly.com.au/biglaw/33272-sandvik-acquires-brisbane-based-deswik
+    updated_at: 2026-11-25

@@ -1,0 +1,11 @@
+id: agility-inc
+name: Agility Inc.
+country: CA
+kind: company
+website: https://agilitycms.com
+notes: "Country taken from the footer claim '100% Canadian' on the vendor site; Toronto per CB Insights. Privacy policy names Agility Inc. as the company. CB Insights lists one seed round (Dec 2019, Venbridge), while Agility's blog calls it bootstrapped. No controlling owner or acquisition documented, so no owner is recorded."
+sources:
+  - url: https://agilitycms.com/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://www.cbinsights.com/company/agility-cms
+    updated_at: 2026-11-26

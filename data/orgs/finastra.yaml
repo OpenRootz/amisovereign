@@ -1,0 +1,17 @@
+id: finastra
+name: Finastra Limited
+country: GB
+kind: company
+owners:
+  - org: vista-equity-partners
+    share: "controlling (Vista is the owner; Reuters Sept 2026 reports it exploring a sale)"
+    sources:
+      - url: https://en.wikipedia.org/wiki/Finastra
+        updated_at: 2026-11-26
+      - url: https://www.thestar.com.my/tech/tech-news/2026/09/15/exclusive-vista-equity-exploring-strategic-options-for-financial-software-provider-finastra-sources-say
+        updated_at: 2026-11-26
+website: https://www.finastra.com
+notes: London HQ. Reuters (Sept 2026) reports Vista exploring strategic options incl. sale; units sold to Apax (treasury/capital markets), Pollen Street (universal banking).
+sources:
+  - url: https://en.wikipedia.org/wiki/Finastra
+    updated_at: 2026-11-25

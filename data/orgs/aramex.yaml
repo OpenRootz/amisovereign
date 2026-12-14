@@ -1,0 +1,15 @@
+id: aramex
+name: Aramex PJSC
+country: AE
+kind: company
+owners:
+  - org: adq
+    share: "majority (completed July 2025; 63.16% held with AD Ports Group)"
+    sources:
+      - url: https://www.thenationalnews.com/business/markets/2025/07/22/abu-dhabis-adq-completes-acquisition-of-majority-stake-in-aramex
+        updated_at: 2026-12-05
+website: https://www.aramex.com
+notes: "Listed on the Dubai Financial Market (ARMX). Geopost holds a minority stake (20.15% per Wikipedia text, 28% per infobox; conflicting). AD Ports Group holds 22.69% per infobox. Legal seat not stated on the page; Fastway operations in Australia and New Zealand were acquired in 2016 and rebranded in 2019."
+sources:
+  - url: https://en.wikipedia.org/wiki/Aramex
+    updated_at: 2026-12-01

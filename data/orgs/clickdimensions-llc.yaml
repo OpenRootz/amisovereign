@@ -1,0 +1,15 @@
+id: clickdimensions-llc
+name: ClickDimensions, LLC
+country: US
+kind: company
+owners:
+  - { org: volaris-group, share: "majority (acquired from Accel-KKR, Jan 2023; stake % not stated)" }
+website: https://www.clickdimensions.com
+notes: "Website terms name ClickDimensions, LLC as operator. US from the LLC form and Atlanta base per Volaris press; state of formation not confirmed."
+sources:
+  - url: https://clickdimensions.com/legal/
+    updated_at: 2026-12-01
+  - url: https://www.accel-kkr.com/volaris-group-strengthens-presence-in-marketing-and-sales-tech-industry-with-acquisition-of-clickdimensions-an-accel-kkr-portfolio-company/
+    updated_at: 2026-12-01
+  - url: https://www.volarisgroup.com/?p=11370
+    updated_at: 2026-12-01

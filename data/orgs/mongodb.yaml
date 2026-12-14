@@ -1,0 +1,10 @@
+id: mongodb
+name: MongoDB, Inc.
+aliases: [MongoDB Atlas]
+country: US
+kind: company
+website: https://www.mongodb.com
+notes: Publicly listed (NASDAQ MDB), headquartered in New York, incorporated in Delaware; no controlling owner. Operates the Atlas database-as-a-service.
+sources:
+  - url: https://en.wikipedia.org/wiki/MongoDB_Inc.
+    updated_at: 2026-11-30

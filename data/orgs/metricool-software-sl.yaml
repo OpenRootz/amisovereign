@@ -1,0 +1,15 @@
+id: metricool-software-sl
+name: METRICOOL SOFTWARE, S.L.
+country: ES
+kind: company
+owners:
+  - org: team-blue
+    share: "stake not stated (privacy policy: part of the team.blue Group)"
+    sources:
+      - url: https://metricool.com/privacy-policy/
+        updated_at: 2026-12-05
+website: https://metricool.com
+notes: "Registered office in Madrid (Madrid Mercantile Registry). Privacy policy says it stores all data on servers within the European Union without naming the country."
+sources:
+  - url: https://metricool.com/privacy-policy/
+    updated_at: 2026-12-01

@@ -1,0 +1,16 @@
+id: poste-italiane
+name: Poste Italiane S.p.A.
+country: IT
+kind: company
+owners:
+  - org: government-of-italy
+    share: "presumed majority (29.26% direct via Ministry of Economy and Finance plus about 35% via Cassa Depositi e Prestiti)"
+    certainty: presumed
+    sources:
+      - url: https://en.wikipedia.org/wiki/Poste_Italiane
+        updated_at: 2026-12-01
+website: https://www.posteitaliane.it
+notes: "Wikipedia infobox and body text give different state percentages (body: 64.696% held by the ministry before a 35% sale). The CDP control chain was not confirmed on a primary page, so the presumed share is kept unconfirmed."
+sources:
+  - url: https://en.wikipedia.org/wiki/Poste_Italiane
+    updated_at: 2026-12-01

@@ -1,0 +1,17 @@
+id: jaggaer-llc
+name: "JAGGAER, LLC"
+country: US
+kind: company
+website: https://www.jaggaer.com
+notes: "Trademark notice on jaggaer.com names JAGGAER, LLC as the owner of the JAGGAER marks. US country from the LLC form and the US headquarters given in secondary sources (Research Triangle Park, NC; not confirmed on a registry). Cinven was the previous owner."
+owners:
+  - org: vista-equity-partners
+    share: "majority (acquisition from Cinven per Vista press release, August 2024; stake not stated)"
+    sources:
+      - url: https://www.vistaequitypartners.com/news/vista-equity-partners-acquires-jaggaer/
+        updated_at: 2026-12-05
+      - url: https://www.businesswire.com/news/home/20240813663143/en
+        updated_at: 2026-12-02
+sources:
+  - url: https://www.jaggaer.com/privacy-policy
+    updated_at: 2026-12-02

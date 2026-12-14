@@ -1,0 +1,11 @@
+id: wire-swiss
+name: Wire Swiss GmbH
+country: CH
+kind: company
+website: https://wire.com
+notes: "Swiss GmbH per its legal page. Seat in Zug per a secondary source (local.ch); not confirmed in the Zug commercial register. Financial backing from investor Iconical (not a controlling owner). No owner stated."
+sources:
+  - url: https://wire.com/en/legal/
+    updated_at: 2026-11-30
+  - url: https://github.com/wireapp/wire-desktop
+    updated_at: 2026-11-30

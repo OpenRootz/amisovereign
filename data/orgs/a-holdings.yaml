@@ -1,0 +1,24 @@
+id: a-holdings
+name: A Holdings Corporation
+country: JP
+kind: company
+owners:
+  - org: softbank-group
+    share: "presumed 50% (joint venture per Wikipedia; equal split and LY-side ownership statement not stated)"
+    certainty: presumed
+    sources:
+      - url: https://en.wikipedia.org/wiki/LY_Corporation
+        updated_at: 2026-12-01
+  - org: naver-corp
+    share: "presumed 50% (joint venture per Wikipedia; equal split and LY-side ownership statement not stated)"
+    certainty: presumed
+    sources:
+      - url: https://en.wikipedia.org/wiki/LY_Corporation
+        updated_at: 2026-12-01
+notes: "Name not confirmed. Described as a joint venture of SoftBank Group and Naver Corporation that holds the majority of LY Corporation. Legal name and registry not confirmed."
+sources:
+  - url: https://en.wikipedia.org/wiki/LY_Corporation
+    updated_at: 2026-12-01
+screening_cleared:
+  - { regime: us-bis-entity, reference: "NK-eJK4qfhdPtXN5mx4Pemas8", note: "KGB Alpha entry; unrelated to the Japanese A Holdings" }
+  - { regime: ua, reference: "NK-fzvnneUUohipMFp2ETCxet", note: "Russian LLC «A-Group»; unrelated" }

@@ -1,0 +1,18 @@
+id: commercetools-gmbh
+name: commercetools GmbH
+country: DE
+kind: company
+owners:
+  - { org: insight-partners, share: "majority since 2019 (ESM Magazine); current split not published" }
+  - { org: rewe-group, share: "major shareholder (REWE, 2025)", control: false }
+website: https://commercetools.com
+notes: "Headquartered in Munich. Insight Partners has been reported as majority stakeholder since 2019; REWE Digital calls itself a major shareholder after the EUR 130 million Insight deal in 2025. CB Insights calls it a REWE subsidiary, which the primary sources do not support. Control is not confirmed by filings."
+sources:
+  - url: https://www.rewe-group.com/en/press-and-media/newsroom/press-releases/commercetools-signs-130-million-euro-deal-with-insight-partners/
+    updated_at: 2026-11-25
+  - url: https://www.esmmagazine.com/index.php/technology/rewe-group-continue-invest-expansion-132416
+    updated_at: 2026-11-25
+  - url: https://commercetools.com/company/about
+    updated_at: 2026-11-25
+  - url: https://www.cbinsights.com/company/commercetools
+    updated_at: 2026-11-25

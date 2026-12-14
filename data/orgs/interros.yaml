@@ -1,0 +1,28 @@
+id: interros
+name: Interros
+aliases: ["Holding Company Interros", "Kholdingovaya Kompaniya Interros OOO", "ООО «Холдинговая компания Интеррос»"]
+country: RU
+kind: company
+sanctions:
+  - regime: us-ofac
+    program: "RUSSIA-EO14024. Listed with INN 7706419639"
+    reference: "38240"
+    sources:
+      - url: https://sanctionssearch.ofac.treas.gov/Details.aspx?id=38240
+        updated_at: 2026-12-02
+  - regime: ua
+    since: 2023-04-22
+    program: "Ukraine NSDC decision enacted by presidential decree 235/2023; until 2033-04-22. Same INN 7706419639"
+    sources:
+      - url: https://www.opensanctions.org/entities/NK-KhrwZRNoqqDMSvF9uQeRVF/
+        updated_at: 2026-12-02
+  - regime: ca
+    since: 2023-08-22
+    program: "Special Economic Measures (Russia) Regulations, Schedule 1 Part 2. Listed as Holding Company Interros LLC"
+    sources:
+      - url: https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng
+        updated_at: 2026-12-02
+notes: "Russian holding company that controls T-Bank according to Wikipedia. The controlling person is Vladimir Potanin (an individual), so no owner is recorded. Legal entity and registry data not confirmed. INN 7706419639 and OGRN 1157746314274 as given on the US OFAC and Ukraine NSDC lists."
+sources:
+  - url: https://en.wikipedia.org/wiki/T-Bank
+    updated_at: 2026-12-02

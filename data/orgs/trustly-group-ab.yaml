@@ -1,0 +1,19 @@
+id: trustly-group-ab
+name: Trustly Group AB (publ)
+country: SE
+kind: company
+website: https://www.trustly.com
+owners:
+  - org: nordic-capital
+    share: "majority (acquisition of Trustly AB announced March 2018 by Nordic Capital Fund IX; news reports describe a majority acquisition)"
+    sources:
+      - url: https://www.nordiccapital.com/insights/press-releases/nordic-capital-acquires-trustly-the-leading-next-generation-direct-payment-provider/
+        updated_at: 2026-12-05
+      - url: https://thepaypers.com/online-payments/nordic-capital-to-acquire-majority-of-trustly--772322
+        updated_at: 2026-12-01
+      - url: https://www.nordiccapital.com/insights/press-releases/trustly-backed-by-nordic-capital-acquires-ecospend-further-strengthening-position-in-the-uk/
+        updated_at: 2026-12-01
+notes: "Swedish open-banking payments company, listed as Trustly AB (publ) on Wikipedia. Nordic Capital Fund IX acquired Trustly in 2018 from Bridgepoint and others, with management and founders remaining shareholders. Stake not stated."
+sources:
+  - url: https://en.wikipedia.org/wiki/Trustly
+    updated_at: 2026-12-01

@@ -1,0 +1,11 @@
+id: hilti
+name: Hilti Corporation
+country: LI
+kind: company
+owners:
+  - { org: martin-hilti-family-trust, share: "100%" }
+website: https://www.hilti.group
+notes: "Registered seat and HQ in Schaan, Liechtenstein. Privately held; the Martin Hilti Family Trust holds all shares."
+sources:
+  - url: https://reports.hilti.group/2021/get-to-know-hilti/company-profile
+    updated_at: 2026-11-25

@@ -1,0 +1,11 @@
+id: growthbook
+name: GrowthBook, Inc.
+country: US
+kind: company
+website: https://www.growthbook.io
+notes: "Operator address in Anaheim, California per its privacy policy. US inferred from the address and US state-law references. No owner stated."
+sources:
+  - url: https://growthbook.io/privacy
+    updated_at: 2026-12-01
+  - url: https://github.com/growthbook/growthbook
+    updated_at: 2026-12-01

@@ -1,0 +1,13 @@
+id: proofpoint
+name: Proofpoint, Inc.
+country: US
+kind: company
+owners:
+  - { org: thoma-bravo, share: "100%" }
+website: https://www.proofpoint.com
+notes: "Acquired by Thoma Bravo in 2021 (completed 31 Aug 2021 per Wikipedia). Headquarters Sunnyvale, California. Legal seat not stated in the cited sources; assumed US from HQ."
+sources:
+  - url: https://en.wikipedia.org/wiki/Proofpoint,_Inc.
+    updated_at: 2026-11-25
+  - url: https://www.proofpoint.com/us/legal/trust/subprocessors
+    updated_at: 2026-11-25

@@ -1,0 +1,11 @@
+id: cloud-native-computing-foundation
+name: Cloud Native Computing Foundation
+country: "US"
+kind: nonprofit
+website: https://www.cncf.io
+notes: "US nonprofit (501(c)(6) per Wikipedia), part of the Linux Foundation ecosystem; the Wikipedia article does not state a controlling parent, so no owner is recorded. Hosts and governs OpenTelemetry (per opentelemetry.io)."
+sources:
+  - url: https://en.wikipedia.org/wiki/Cloud_Native_Computing_Foundation
+    updated_at: 2026-12-01
+  - url: https://opentelemetry.io/
+    updated_at: 2026-12-01

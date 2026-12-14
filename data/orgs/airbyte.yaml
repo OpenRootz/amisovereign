@@ -1,0 +1,11 @@
+id: airbyte
+name: Airbyte, Inc.
+country: US
+kind: company
+website: https://airbyte.com
+notes: Founded January 2020 in San Francisco. Legal entity name and seat not stated in the sources; country taken from the founding location.
+sources:
+  - url: https://airbyte.com/security
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Airbyte
+    updated_at: 2026-11-25

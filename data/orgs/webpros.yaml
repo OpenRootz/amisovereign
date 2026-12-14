@@ -1,0 +1,19 @@
+id: webpros
+name: WebPros International GmbH
+country: CH
+kind: company
+owners:
+  - org: cvc-capital-partners
+    share: "majority (CVC Fund VII acquired Dec 2019; Oakley kept a minority; stake not stated)"
+    sources:
+      - url: https://www.unquote.com/dach/official-record/3017618/oakley-partially-exits-webpros-to-cvc-and-re-invests
+        updated_at: 2026-12-05
+      - url: https://cvc.com/media/news/2019/2019-12-12-oakley-capital-agrees-sale-of-webpros-to-cvc-fund-vii
+        updated_at: 2026-12-01
+website: https://www.webpros.com
+notes: "Operating entity of Plesk (formerly Plesk International GmbH); address in Schaffhausen, Switzerland per Plesk EULA. Parent group of cPanel, Plesk, SolusVM, WHMCS and XOVI. Oakley Capital owned it from 2017 and sold to CVC Fund VII in Dec 2019 (Oakley kept a minority via Oakley IV). Bloomberg reported Oct 2025 that CVC was seeking a refinancing; ownership not reported as changed. Registered seat from the EULA address only."
+sources:
+  - url: https://www.plesk.com/legal/
+    updated_at: 2026-12-01
+  - url: https://oakleycapital.com/insights/building-a-business-the-webpros-story/
+    updated_at: 2026-12-01

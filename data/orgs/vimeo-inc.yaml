@@ -1,0 +1,13 @@
+id: vimeo-inc
+name: Vimeo.com, Inc.
+country: US
+kind: company
+owners:
+  - { org: bending-spoons, share: "100%" }
+website: https://vimeo.com
+notes: Acquired by Bending Spoons (closed 24 November 2025 per Bending Spoons 6-K). Headquarters New York. Legal seat assumed US from HQ.
+sources:
+  - url: https://vimeo.com/about
+    updated_at: 2026-11-25
+  - url: https://www.sec.gov/Archives/edgar/data/0002004711/000200471126000027/bsp_ex99-2.htm
+    updated_at: 2026-11-25

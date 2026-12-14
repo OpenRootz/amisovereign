@@ -1,0 +1,22 @@
+id: china-telecom
+name: China Telecom Corporation Limited
+country: "CN"
+kind: company
+restrictions:
+  - regime: us-ofac-cons
+    program: "Non-SDN Chinese Military-Industrial Complex Companies List (EO 14032): ban on buying its securities"
+    sources:
+      - url: https://ofac.treasury.gov/consolidated-sanctions-list-non-sdn-lists
+        updated_at: 2026-12-02
+  - regime: us-dod-1260h
+    program: "Section 1260H list: Pentagon procurement ban"
+    sources:
+      - url: https://www.war.gov/News/Releases/Release/Article/4511232/dow-releases-list-of-chinese-military-companies-in-accordance-with-section-1260/
+        updated_at: 2026-12-02
+owners:
+  - { org: china-telecommunications-corporation, share: "70.89%" }
+website: https://www.ctamericas.com
+notes: "Listed on the Shanghai Stock Exchange (601728) and Hong Kong Stock Exchange (728). Operates China Telecom Cloud."
+sources:
+  - url: https://en.wikipedia.org/wiki/China_Telecom
+    updated_at: 2026-12-01

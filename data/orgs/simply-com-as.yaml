@@ -1,0 +1,15 @@
+id: simply-com-as
+name: Simply.com A/S
+country: DK
+kind: company
+owners:
+  - org: team-blue
+    share: "majority (part of team.blue; stake not stated)"
+    sources:
+      - url: https://www.simply.com/en/about/
+        updated_at: 2026-12-05
+website: https://www.simply.com
+notes: "Operating company of Simply.com, based in Skanderborg, Denmark. Former brand name UnoEuro."
+sources:
+  - url: https://www.simply.com/en/privacy-policy/
+    updated_at: 2026-12-01

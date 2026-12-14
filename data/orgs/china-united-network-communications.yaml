@@ -1,0 +1,19 @@
+id: china-united-network-communications
+name: China United Network Communications Group Co., Ltd.
+country: CN
+kind: company
+restrictions:
+  - regime: us-ofac-cons
+    program: "Non-SDN Chinese Military-Industrial Complex Companies List (EO 14032): ban on buying its securities"
+    sources:
+      - url: https://ofac.treasury.gov/consolidated-sanctions-list-non-sdn-lists
+        updated_at: 2026-12-02
+  - regime: us-dod-1260h
+    program: "Section 1260H list: Pentagon procurement ban"
+    sources:
+      - url: https://www.war.gov/News/Releases/Release/Article/4511232/dow-releases-list-of-chinese-military-companies-in-accordance-with-section-1260/
+        updated_at: 2026-12-02
+notes: "Parent of China Unicom (Hong Kong listed 762, Shanghai listed 600050). Chinese name 中国联合网络通信集团有限公司. Central government-owned state-owned enterprise (Wikipedia infobox: owner Central People's Government, 100%); the state body is not recorded as an owner."
+sources:
+  - url: https://en.wikipedia.org/wiki/China_Unicom
+    updated_at: 2026-12-02

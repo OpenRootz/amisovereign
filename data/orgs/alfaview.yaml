@@ -1,0 +1,15 @@
+id: alfaview
+name: alfaview gmbh
+country: DE
+kind: company
+owners:
+  - org: alfatraining
+    share: "parent company (stake not stated; alfaview's own data processing annex calls it the Muttergesellschaft)"
+    sources:
+      - url: https://www.alfaview.com/de/dpa-tom
+        updated_at: 2026-12-05
+website: https://www.alfaview.com
+notes: "Seat Karlsruhe per legal notice (Amtsgericht Mannheim HRB 730903)."
+sources:
+  - url: https://www.alfaview.com/legal-notice
+    updated_at: 2026-11-30

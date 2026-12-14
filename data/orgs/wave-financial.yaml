@@ -1,0 +1,13 @@
+id: wave-financial
+name: Wave Financial Inc.
+country: CA
+kind: company
+owners:
+  - { org: h-and-r-block, share: "100%" }
+website: https://www.waveapps.com
+notes: Headquartered in Toronto. Acquired by H&R Block in 2019 (per Wikipedia; wording on the price differs between sections of the article).
+sources:
+  - url: https://en.wikipedia.org/wiki/Wave_Financial
+    updated_at: 2026-11-25
+  - url: https://www.waveapps.com/privacy
+    updated_at: 2026-11-25

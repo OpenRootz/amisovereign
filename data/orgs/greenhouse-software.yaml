@@ -1,0 +1,12 @@
+id: greenhouse-software
+name: Greenhouse Software, Inc.
+country: US
+kind: company
+owners:
+  - { org: tpg, share: "majority" }
+website: https://www.greenhouse.com
+sources:
+  - url: https://en.wikipedia.org/wiki/Greenhouse_Software
+    updated_at: 2026-11-25
+  - url: https://www.greenhouse.com/privacy
+    updated_at: 2026-11-25

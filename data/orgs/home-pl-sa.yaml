@@ -1,0 +1,15 @@
+id: home-pl-sa
+name: home.pl S.A.
+country: PL
+kind: company
+owners:
+  - org: united-internet
+    share: "majority (listed as a United Internet brand; stake not stated)"
+    sources:
+      - url: https://www.united-internet.de/en/brands/homepl/
+        updated_at: 2026-12-05
+website: https://home.pl
+notes: "Szczecin-based hosting company. 1&1 Internet SE was cleared to take control in 2015; United Internet lists home.pl among its brands, and its 2022 annual report names home.pl S.A. among the IONOS subsidiaries."
+sources:
+  - url: https://www.home.pl/regulamin
+    updated_at: 2026-12-01

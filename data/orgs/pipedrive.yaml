@@ -1,0 +1,13 @@
+id: pipedrive
+name: Pipedrive OÜ
+country: EE
+kind: company
+owners:
+  - { org: vista-equity-partners, share: "majority" }
+website: https://www.pipedrive.com
+notes: "Estonian operating entity; the subprocessor page also lists Pipedrive Inc. (USA) as an affiliate. Vista Equity Partners is described as majority holder in press materials, alongside Bessemer, Insight, Atomico and DTCP."
+sources:
+  - url: https://www.pipedrive.com/en/subprocessors
+    updated_at: 2026-11-25
+  - url: https://www.pipedrive.com/en/newsroom/pipedrive-launches-montreal-data-centre-to-support-canadian-data-residency-requirements
+    updated_at: 2026-11-25

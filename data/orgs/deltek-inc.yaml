@@ -1,0 +1,13 @@
+id: deltek-inc
+name: Deltek, Inc.
+country: US
+kind: company
+owners:
+  - { org: roper-technologies, share: "majority" }
+website: https://www.deltek.com
+notes: "Acquired by Roper Technologies from Thoma Bravo (2016-2017). Roper ownership not confirmed for 2025-2026."
+sources:
+  - url: https://www.deltek.com/en/about/roper-technologies
+    updated_at: 2026-11-25
+  - url: https://thomabravo.com/media/thoma-bravo-completes-sale-of-portfolio-company-deltek-to-roper-technologies
+    updated_at: 2026-11-25

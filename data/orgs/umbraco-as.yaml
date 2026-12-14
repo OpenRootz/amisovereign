@@ -1,0 +1,23 @@
+id: umbraco-as
+name: Umbraco A/S
+country: DK
+kind: company
+owners:
+  - org: monterro
+    share: "majority"
+    sources:
+      - url: https://umbraco.com/blog/swedish-software-growth-investor-monterro-acquires-a-majority-stake-in-umbraco/
+        updated_at: 2026-11-26
+      - url: https://www.monterro.com/news/monterro-welcomes-minority-investors-in-umbraco/
+        updated_at: 2026-11-26
+website: https://umbraco.com
+notes: "Headquartered in Odense, Denmark (per company About page). Monterro acquired a majority stake in 2021; in September 2025 Bonnier Capital and others took minority stakes with Monterro remaining majority owner."
+sources:
+  - url: https://umbraco.com/about-us/
+    updated_at: 2026-11-25
+  - url: https://umbraco.com/trust-center/privacy-and-umbraco/gdpr-and-umbraco/third-party-suppliers/
+    updated_at: 2026-11-25
+  - url: https://umbraco.com/blog/swedish-software-growth-investor-monterro-acquires-a-majority-stake-in-umbraco/
+    updated_at: 2026-11-26
+  - url: https://www.monterro.com/news/monterro-welcomes-minority-investors-in-umbraco/
+    updated_at: 2026-11-26

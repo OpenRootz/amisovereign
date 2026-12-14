@@ -1,0 +1,11 @@
+id: scaleway
+name: Scaleway SAS
+country: FR
+kind: company
+owners:
+  - { org: iliad, share: "majority" }
+website: https://www.scaleway.com
+notes: "Legal name suffix not confirmed. Former names Online SAS and Online.net. Majority-owned subsidiary of the iliad group."
+sources:
+  - url: https://en.wikipedia.org/wiki/Scaleway
+    updated_at: 2026-11-25

@@ -1,0 +1,11 @@
+id: getbusy-plc
+name: GetBusy plc
+country: GB
+kind: company
+website: https://www.getbusy.com
+notes: "Parent of GetBusy USA Corporation (assumed name SmartVault) and GetBusy UK Limited per SmartVault privacy policy. Still listed on AIM/LSE (GETB) in 2026 with no takeover offer documented; largest holder about 24% per a data provider, so no controlling owner."
+sources:
+  - url: https://www.smartvault.com/privacy-policy/
+    updated_at: 2026-11-25
+  - url: https://www.londonstockexchange.com/news-article/GETB/2026-half-year-results/17772963
+    updated_at: 2026-11-26

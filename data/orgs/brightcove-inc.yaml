@@ -1,0 +1,15 @@
+id: brightcove-inc
+name: Brightcove Inc.
+country: US
+kind: company
+owners:
+  - org: bending-spoons
+    share: "majority (acquired February 2025 per Bending Spoons portfolio; stake not stated)"
+    sources:
+      - url: https://bendingspoons.com/
+        updated_at: 2026-12-05
+website: https://www.brightcove.com
+notes: "Headquartered in Boston, Massachusetts (Wikipedia). Sale price USD 233 million per Wikipedia."
+sources:
+  - url: https://en.wikipedia.org/wiki/Brightcove
+    updated_at: 2026-12-01

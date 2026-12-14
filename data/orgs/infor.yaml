@@ -1,0 +1,12 @@
+id: infor
+name: Infor, Inc.
+country: US
+kind: company
+owners:
+  - { org: koch-industries, share: "100%" }
+website: https://www.infor.com
+sources:
+  - url: https://www.infor.com/news/koch-industries-completes-infor-acquisition
+    updated_at: 2026-11-25
+  - url: https://techcrunch.com/2020/04/06/koch-industries-closes-nearly-13b-infor-acquisition
+    updated_at: 2026-11-25

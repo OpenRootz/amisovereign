@@ -1,0 +1,9 @@
+id: softbank-corp
+name: SoftBank Corp.
+country: "JP"
+kind: company
+website: https://www.softbank.jp/en/sbnews/entry/20250501_01
+notes: "Telecom subsidiary of SoftBank Group. Ownership stake not confirmed, so no owner is recorded. Took over the data center business of IDC Frontier from 1 April 2026, per IDC Frontier's company history page."
+sources:
+  - url: https://www.idcf.jp/en/company/about/history/
+    updated_at: 2026-12-01

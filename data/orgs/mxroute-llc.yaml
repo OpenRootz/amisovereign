@@ -1,0 +1,11 @@
+id: mxroute-llc
+name: MXroute LLC
+country: "US"
+kind: company
+website: https://mxroute.com
+notes: "Texas LLC per the site footer (Harleton, TX per BBB profile). Owned by individuals per the BBB profile, so no company owner is recorded."
+sources:
+  - url: https://mxroute.com/
+    updated_at: 2026-12-01
+  - url: https://www.bbb.org/us/tx/harleton/profile/web-hosting/mxroute-llc-1075-28151615
+    updated_at: 2026-12-01

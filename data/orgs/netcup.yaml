@@ -1,0 +1,15 @@
+id: netcup
+name: netcup GmbH
+country: DE
+kind: company
+owners:
+  - org: anexia
+    share: "majority (site: netcup 'is part of the Anexia group'; stake not stated)"
+    sources:
+      - url: https://netcup.com/en/about-netcup
+        updated_at: 2026-12-05
+website: https://www.netcup.eu
+notes: "Operating entity is netcup GmbH in Karlsruhe. Sales platform netcup.com."
+sources:
+  - url: https://netcup.com/en/about-netcup
+    updated_at: 2026-12-01

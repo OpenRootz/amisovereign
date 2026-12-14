@@ -1,0 +1,13 @@
+id: strapi-inc
+name: Strapi, Inc.
+country: US
+kind: company
+website: https://strapi.io
+notes: "Delaware corporation. Strapi's Terms of Use name Strapi, Inc as a US company with its registered office at 3500 S Dupont Hwy, Dover, DE, governed by US, California law. The Strapi Cloud Terms of Service and the Data Processing Agreement name Strapi, Inc. as the provider and data processor, with a principal place of business in San Francisco, California. The privacy policy says Strapi is a United States Delaware corporation and gives Strapi Solutions in Paris as its EU GDPR representative address. Its relationship to Strapi Solutions SAS (the copyright holder of the open-source code) is not stated in the cited sources, so no ownership link is recorded."
+sources:
+  - url: https://strapi.io/cloud-legal
+    updated_at: 2026-12-01
+  - url: https://strapi.io/terms
+    updated_at: 2026-12-01
+  - url: https://strapi.io/privacy
+    updated_at: 2026-12-01

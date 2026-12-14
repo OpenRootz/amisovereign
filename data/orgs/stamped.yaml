@@ -1,0 +1,19 @@
+id: stamped
+name: Stamped.io
+country: SG
+kind: company
+owners:
+  - org: wecommerce
+    share: "majority (acquired by WeCommerce per company blog; stake not stated)"
+    sources:
+      - url: https://blog.stamped.io/stamped-blog/blog/wecommerce-acquisition-of-stamped-io
+        updated_at: 2026-12-05
+      - url: https://techcouver.com/2021/03/05/wecommerce-acquires-stamped/
+        updated_at: 2026-11-25
+website: https://stamped.io
+notes: "Singapore-based (per press report). Stamped's blog says it joined the WeCommerce family in 2021; stake not stated."
+sources:
+  - url: https://blog.stamped.io/stamped-blog/blog/wecommerce-acquisition-of-stamped-io
+    updated_at: 2026-11-25
+  - url: https://techcouver.com/2021/03/05/wecommerce-acquires-stamped/
+    updated_at: 2026-11-25

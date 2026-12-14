@@ -1,0 +1,11 @@
+id: nextgen-healthcare
+name: NextGen Healthcare, Inc.
+country: US
+kind: company
+owners:
+  - { org: thoma-bravo, share: "100%" }
+website: https://www.nextgen.com
+notes: Headquartered in Irvine, California. Taken private by Thoma Bravo in 2023 (USD 1.8 billion).
+sources:
+  - url: https://en.wikipedia.org/wiki/NextGen_Healthcare
+    updated_at: 2026-11-25

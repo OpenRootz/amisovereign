@@ -1,0 +1,14 @@
+id: dbt-labs
+name: "dbt Labs, LLC"
+country: US
+kind: company
+owners:
+  - org: fivetran
+    share: "merged 2026 (stake not stated)"
+website: https://www.getdbt.com
+notes: "Delaware company per its terms of use. Merged with Fivetran (completed 1 June 2026); its privacy link leads to the Fivetran privacy policy."
+sources:
+  - url: https://www.getdbt.com/terms-of-use
+    updated_at: 2026-12-14
+  - url: https://www.fivetran.com/press/fivetran-dbt-labs-complete-merger-to-create-the-data-infrastructure-for-trusted-ai-agents
+    updated_at: 2026-12-14

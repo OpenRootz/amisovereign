@@ -1,0 +1,33 @@
+id: xplor-technologies
+name: Xplor Technologies, LLC
+country: US
+kind: company
+owners:
+  - org: advent-international
+    share: "majority (Advent remains majority backer after the 2025 Clubessential merger)"
+    sources:
+      - url: https://www.adventinternational.com/news/xplor-technologies-and-clubessential-holdings-to-merge-creating-a-scaled-global-platform-for-software-and-payments/
+        updated_at: 2026-11-26
+  - org: battery-ventures
+    share: "significant minority"
+    control: false
+    sources:
+      - url: https://www.adventinternational.com/news/xplor-technologies-and-clubessential-holdings-to-merge-creating-a-scaled-global-platform-for-software-and-payments/
+        updated_at: 2026-11-26
+  - org: silver-lake
+    share: "significant minority (via Clubessential, merged 2025)"
+    control: false
+    sources:
+      - url: https://www.silverlake.com/portfolio/clubessential-holdings/
+        updated_at: 2026-11-26
+website: https://www.xplortech.com
+notes: "Private; formed 2021 by Advent merging Clearent and Transaction Services Group; merged with Clubessential Holdings in 2025. Owns Clearent / Xplor Pay. Legal name from Preqin listing."
+sources:
+  - url: https://www.preqin.com/data/profile/asset/xplor-technologies-llc/421009
+    updated_at: 2026-11-25
+  - url: https://pitchbook.com/profiles/company/128396-17
+    updated_at: 2026-11-25
+  - url: https://www.adventinternational.com/news/xplor-technologies-and-clubessential-holdings-to-merge-creating-a-scaled-global-platform-for-software-and-payments/
+    updated_at: 2026-11-26
+  - url: https://www.silverlake.com/portfolio/clubessential-holdings/
+    updated_at: 2026-11-26

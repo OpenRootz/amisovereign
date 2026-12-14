@@ -1,0 +1,8 @@
+id: telia-company-ab
+name: Telia Company AB
+country: "SE"
+kind: company
+notes: "Parent group of Telia Finland Oyj (which runs the Telia root CAs per a CCADB/Mozilla discussion). Largest shareholders were not confirmed, so no controlling owner is entered."
+sources:
+  - url: https://groups.google.com/a/mozilla.org/g/dev-security-policy/c/52Gfr4dnJD8
+    updated_at: 2026-12-01

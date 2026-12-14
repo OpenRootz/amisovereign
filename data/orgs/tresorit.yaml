@@ -1,0 +1,11 @@
+id: tresorit
+name: Tresorit
+country: CH
+kind: company
+owners:
+  - { org: swiss-post, share: "majority", control: true }
+website: https://tresorit.com
+notes: "Headquartered in Zurich; founded in Budapest. Swiss Post took a majority stake in July 2021 (share exact figure not confirmed)."
+sources:
+  - url: https://en.wikipedia.org/wiki/Tresorit
+    updated_at: 2026-11-25

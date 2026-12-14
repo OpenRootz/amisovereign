@@ -1,0 +1,19 @@
+id: xeltox-enterprises
+name: Xeltox Enterprises Ltd.
+country: CA
+kind: company
+sanctions:
+  - regime: gb
+    since: 2026-10-08
+    program: "The Russia (Sanctions) (EU Exit) Regulations 2019, incl. internet services sanctions. Aliases on the list: Cryptomus, Heleket, Certa Payments Ltd"
+    reference: "RUS3755"
+    sources:
+      - url: https://www.gov.uk/government/publications/the-uk-sanctions-list
+        updated_at: 2026-12-02
+website: https://cryptomus.com
+notes: "British Columbia company (formerly Certa Payments Ltd., renamed April 2024 per government records). FINTRAC named Xeltox in its October 2025 penalty release as a money services business; the Cryptomus terms do not name the entity. Owner not stated in the cited sources."
+sources:
+  - url: https://fintrac-canafe.canada.ca/new-neuf/nr/2025-10-22-eng?hl=en-GB
+    updated_at: 2026-12-02
+  - url: https://cryptomus.com/tos
+    updated_at: 2026-12-02

@@ -1,0 +1,15 @@
+id: cox-automotive
+name: Cox Automotive, Inc.
+country: "US"
+kind: company
+owners:
+  - org: cox-enterprises
+    share: "majority (described as a subsidiary of Cox Enterprises; stake not stated)"
+    sources:
+      - url: https://www.coxautoinc.com/about-us/
+        updated_at: 2026-12-05
+website: https://www.coxautoinc.com
+notes: "Brands include Autotrader, Kelley Blue Book, Manheim and vAuto. Headquarters not stated on the about page; the parent is Atlanta-based."
+sources:
+  - url: https://www.coxautoinc.com/about-us/
+    updated_at: 2026-12-01

@@ -1,0 +1,13 @@
+id: clever
+name: Clever Inc.
+country: US
+kind: company
+owners:
+  - { org: kahoot, share: "100%" }
+website: https://www.clever.com
+notes: Acquired by Kahoot! in May 2021 for about USD 500 million (per Wikipedia). Headquarters San Francisco.
+sources:
+  - url: https://en.wikipedia.org/wiki/Clever_(company)
+    updated_at: 2026-11-25
+  - url: https://www.clever.com/privacy-policy-2
+    updated_at: 2026-11-25

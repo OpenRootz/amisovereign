@@ -1,0 +1,15 @@
+id: hornetsecurity
+name: Hornetsecurity GmbH
+country: DE
+kind: company
+owners:
+  - { org: proofpoint, share: "100%" }
+website: https://www.hornetsecurity.com
+notes: "Copyright line on the privacy page names Hornetsecurity GmbH. The same privacy page names Hornetsecurity Ltd. (Mildenhall, UK) as responsible entity for its website, so the UK entity exists; GmbH taken as the operating company. Proofpoint completed the acquisition on 8 Dec 2025 (USD 1.8 bn); Hornetsecurity runs as a Proofpoint business unit."
+sources:
+  - url: https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-hornetsecurity
+    updated_at: 2026-12-01
+  - url: https://www.hornetsecurity.com/en/privacy-policy/
+    updated_at: 2026-12-01
+  - url: https://www.hornetsecurity.com/en/company/
+    updated_at: 2026-12-01

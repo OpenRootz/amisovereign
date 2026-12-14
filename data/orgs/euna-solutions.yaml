@@ -1,0 +1,21 @@
+id: euna-solutions
+name: Euna Solutions
+country: US
+kind: company
+owners:
+  - org: gi-partners
+    share: "100%"
+    sources:
+      - url: https://eunasolutions.com/resources/gty-technology-holdings-inc-announces-completion-of-merger-with-gi-partners
+        updated_at: 2026-11-26
+      - url: https://www.mccarthy.ca/en/experience/gty-technology-holdings-inc-completes-acquisition-by-gi-partners
+        updated_at: 2026-11-26
+website: https://www.eunasolutions.com
+notes: "Legal entity name not shown in the cited sources; offices in Sandy Springs, GA and Oakville, ON. Formerly GTY Technology Holdings (public until GI Partners completed the cash take-private on 7 July 2022 at USD 6.30 per share); rebranded Euna. Questica is a Euna product line."
+sources:
+  - url: https://eunasolutions.com/solutions/budget/
+    updated_at: 2026-11-25
+  - url: https://eunasolutions.com/resources/gty-technology-holdings-inc-announces-completion-of-merger-with-gi-partners
+    updated_at: 2026-11-26
+  - url: https://www.mccarthy.ca/en/experience/gty-technology-holdings-inc-completes-acquisition-by-gi-partners
+    updated_at: 2026-11-26

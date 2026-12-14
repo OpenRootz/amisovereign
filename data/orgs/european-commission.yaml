@@ -1,0 +1,11 @@
+id: european-commission
+name: "European Commission"
+country: "BE"
+kind: public-body
+website: https://commission.europa.eu
+notes: "Executive body of the European Union, seated in Brussels; country set to BE for the Brussels seat, though it is an EU institution, not a Belgian body."
+sources:
+  - url: https://commission.europa.eu/resources-partners/machine-translation-public-administrations-etranslation_en
+    updated_at: 2026-12-02
+  - url: https://commission.europa.eu/legal-notice_en
+    updated_at: 2026-12-02

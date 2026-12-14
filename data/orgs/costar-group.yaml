@@ -1,0 +1,12 @@
+id: costar-group
+name: CoStar Group, Inc.
+country: US
+kind: company
+website: https://www.costar.com
+notes: "Headquartered in Arlington, Virginia (moved 2025). Publicly listed (Nasdaq). No controlling shareholder named; shareholder activism reported in 2025-2026."
+sources:
+  - url: https://en.wikipedia.org/wiki/CoStar_Group
+    updated_at: 2026-11-25
+screening_cleared:
+  - { regime: us-ofac-cons, reference: "NK-AwEHg6YRPPzsBEXEBwXx9x", note: "Chinese Costar Group Co., Ltd.; unrelated to the US CoStar Group" }
+  - { regime: us-dod-1260h, reference: "NK-AwEHg6YRPPzsBEXEBwXx9x", note: "Chinese Costar Group Co., Ltd.; unrelated to the US CoStar Group" }

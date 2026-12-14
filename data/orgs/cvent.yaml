@@ -1,0 +1,15 @@
+id: cvent
+name: Cvent, Inc.
+country: US
+kind: company
+owners:
+  - { org: blackstone, share: "majority" }
+website: https://www.cvent.com
+notes: Taken private by Blackstone in 2023 (Vista Equity Partners held a minority roll-over stake until its 2025 exit to Blackstone).
+sources:
+  - url: https://techcrunch.com/2023/03/14/cvent-to-go-private-again-in-4-6b-blackstone-deal
+    updated_at: 2026-11-25
+  - url: https://www.hoteldive.com/news/Blackstone-acquires-Cvent/645504/
+    updated_at: 2026-11-25
+  - url: https://www.cvent.com/en/trust
+    updated_at: 2026-11-25

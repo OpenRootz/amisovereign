@@ -1,0 +1,15 @@
+id: verifone
+name: Verifone, Inc.
+country: US
+kind: company
+owners:
+  - org: francisco-partners
+    share: "majority (Francisco Partners-led investor group completed take-private 2018-08; stake not stated)"
+    sources:
+      - url: https://thepaypers.com/mergers-aquisitions-and-investments/news/investor-group-led-by-francisco-partners-completes-acquisition-of-verifone
+        updated_at: 2026-12-05
+website: https://www.verifone.com
+notes: "Headquarters New York per Wikipedia. An investor group led by Francisco Partners completed the take-private of Verifone in August 2018."
+sources:
+  - url: https://en.wikipedia.org/wiki/Verifone
+    updated_at: 2026-12-01

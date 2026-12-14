@@ -1,0 +1,13 @@
+id: n8n-gmbh
+name: n8n GmbH
+country: DE
+kind: company
+owners:
+  - { org: sap, share: "~1.3%", control: false }
+website: https://n8n.io
+notes: Registered in Berlin (HRB 212509 B), founded by Jan Oberhauser. No controlling owner identified; SAP made a strategic investment in May 2026 (about 1.3% per Wikipedia).
+sources:
+  - url: https://n8n.io/privacy/
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/N8n
+    updated_at: 2026-11-25

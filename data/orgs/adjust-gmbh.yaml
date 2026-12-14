@@ -1,0 +1,13 @@
+id: adjust-gmbh
+name: adjust GmbH
+country: DE
+kind: company
+owners:
+  - { org: applovin, share: "majority" }
+website: https://www.adjust.com
+notes: "Berlin-based mobile measurement company. AppLovin's acquisition was announced February 2021 and completed April 2021; the percentage stake is not stated in the cited sources."
+sources:
+  - url: https://www.businesswire.com/news/home/20210203005880/en/
+    updated_at: 2026-12-01
+  - url: https://www.adjust.com/blog/a-look-at-the-gdpr
+    updated_at: 2026-12-01

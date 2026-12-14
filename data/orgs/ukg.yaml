@@ -1,0 +1,33 @@
+id: ukg
+name: UKG Inc.
+country: US
+kind: company
+owners:
+  - org: hellman-and-friedman
+    share: "controlling (led the investor group that completed the Ultimate Software take-private in May 2019; exact stake not published)"
+    sources:
+      - url: https://www.gic.com.sg/newsroom/news/ultimate-software-acquired-by-investor-group-led-hellman-friedman-in-partnership-with-gic/
+        updated_at: 2026-12-05
+      - url: https://www.revenuememo.com/p/who-owns-ukg
+        updated_at: 2026-11-26
+      - url: https://www.goodwinlaw.com/news/2019/02/02_04_19-ultimate-software-to-be-acquired
+        updated_at: 2026-11-26
+  - org: blackstone
+    share: "presumed ~20-25% (participant in the 2019 H&F-led investor group confirmed by GIC; 20-25% figure is secondary-only)"
+    certainty: presumed
+    sources:
+      - url: https://en.wikipedia.org/wiki/UKG
+        updated_at: 2026-11-25
+      - url: https://www.revenuememo.com/p/who-owns-ukg
+        updated_at: 2026-11-26
+      - url: https://www.goodwinlaw.com/news/2019/02/02_04_19-ultimate-software-to-be-acquired
+        updated_at: 2026-11-26
+      - url: https://www.gic.com.sg/newsroom/news/ultimate-software-acquired-by-investor-group-led-hellman-friedman-in-partnership-with-gic/
+        updated_at: 2026-12-05
+website: https://www.ukg.com
+notes: "Formed April 2020 by merger of Ultimate Software and Kronos. The February 2019 take-private of Ultimate was an investor group led by Hellman & Friedman in partnership with Blackstone, GIC and CPPIB, with JMI Equity among other investors (joint press release, Goodwin; primary confirmation of Blackstone's participation only). Hellman & Friedman is described as controlling shareholder and Blackstone as largest minority holder at 20-25% (secondary sources). Exact stakes are not published; no primary source for the percentages is documented in the cited sources."
+sources:
+  - url: https://en.wikipedia.org/wiki/UKG
+    updated_at: 2026-11-25
+  - url: https://www.goodwinlaw.com/news/2019/02/02_04_19-ultimate-software-to-be-acquired
+    updated_at: 2026-11-26

@@ -1,0 +1,15 @@
+id: nuvei
+name: "Nuvei Corporation"
+country: CA
+kind: company
+owners:
+  - org: advent-international
+    share: "controlling"
+    sources:
+      - url: https://en.wikipedia.org/wiki/Nuvei
+        updated_at: 2026-11-26
+website: https://www.nuvei.com
+notes: "Montreal HQ. Advent take-private agreed April 2024, completed November 2024; founder Philip Fayer about 24%, Novacap about 18%, CDPQ about 12% retained (per Wikipedia). Advent leads the buyer group and controls the company; its exact stake is not stated."
+sources:
+  - url: https://en.wikipedia.org/wiki/Nuvei
+    updated_at: 2026-11-25

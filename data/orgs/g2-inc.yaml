@@ -1,0 +1,9 @@
+id: g2-inc
+name: G2, Inc.
+country: US
+kind: company
+website: https://www.g2.com
+notes: "Chicago-based software review platform (per Wikipedia). Bought Capterra, Software Advice and GetApp from Gartner (closed 5 Feb 2026 per Wikipedia). Its own ownership is not covered here."
+sources:
+  - url: https://en.wikipedia.org/wiki/Capterra
+    updated_at: 2026-12-01

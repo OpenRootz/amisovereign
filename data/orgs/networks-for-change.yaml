@@ -1,0 +1,21 @@
+id: networks-for-change
+name: Networks for Change Inc.
+country: CA
+kind: company
+owners:
+  - org: aplos-software
+    share: "controlling"
+    sources:
+      - url: https://www.aplos.com/academy/nonprofit/nonprofit-management/keela-joins-aplos-to-serve-nonprofits-with-a-fully-integrated-technology-platform/
+        updated_at: 2026-11-26
+      - url: https://www.nonprofittimes.com/?p=211963
+        updated_at: 2026-11-26
+website: https://www.keela.co
+notes: "Legal name taken from the copyright line on the Keela/Velora site (Proudly Made in Canada). Keela was acquired by Aplos, announced 4 June 2024; Aplos also owns Raisely, and the three products are combined under the Velora brand."
+sources:
+  - url: https://www.keela.co/
+    updated_at: 2026-11-25
+  - url: https://www.aplos.com/academy/nonprofit/nonprofit-management/keela-joins-aplos-to-serve-nonprofits-with-a-fully-integrated-technology-platform/
+    updated_at: 2026-11-26
+  - url: https://thenonprofittimes.com/?p=211963
+    updated_at: 2026-11-26

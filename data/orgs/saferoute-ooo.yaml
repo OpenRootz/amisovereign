@@ -1,0 +1,12 @@
+id: saferoute-ooo
+name: "ООО «СэйфРоут» (SafeRoute)"
+aliases: [ООО «СэйфРоут», SafeRoute]
+country: RU
+kind: company
+website: https://saferoute.ru
+notes: "Russian limited liability company (ООО). Owner not stated."
+sources:
+  - url: https://saferoute.ru/
+    updated_at: 2026-12-14
+  - url: https://saferoute.ru/privacy/
+    updated_at: 2026-12-14

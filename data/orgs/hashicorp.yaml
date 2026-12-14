@@ -1,0 +1,13 @@
+id: hashicorp
+name: HashiCorp, Inc.
+country: US
+kind: company
+owners:
+  - { org: ibm, share: "100%" }
+website: https://www.hashicorp.com
+notes: Headquartered in San Francisco. IBM completed its acquisition on 2025-02-27 and HashiCorp operates as part of IBM Software.
+sources:
+  - url: https://en.wikipedia.org/wiki/HashiCorp
+    updated_at: 2026-11-25
+  - url: https://newsroom.ibm.com/2025-02-27-ibm-completes-acquisition-of-hashicorp,-creates-comprehensive,-end-to-end-hybrid-cloud-platform
+    updated_at: 2026-11-25

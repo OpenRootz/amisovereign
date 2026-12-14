@@ -1,0 +1,17 @@
+id: alibaba-group
+name: Alibaba Group Holding Limited
+country: KY
+kind: company
+restrictions:
+  - regime: us-dod-1260h
+    program: "Section 1260H list: Pentagon procurement ban"
+    sources:
+      - url: https://www.war.gov/News/Releases/Release/Article/4511232/dow-releases-list-of-chinese-military-companies-in-accordance-with-section-1260/
+        updated_at: 2026-12-02
+website: https://www.alibabagroup.com
+notes: "Cayman Islands incorporated, listed on NYSE and HKEX. Operating businesses are largely in mainland China. No controlling shareholder identified in the cited sources."
+sources:
+  - url: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0520/2026052001340.pdf
+    updated_at: 2026-11-25
+  - url: https://home.alibabagroup.com/about-alibaba-businesses-1747835448811585536
+    updated_at: 2026-11-25

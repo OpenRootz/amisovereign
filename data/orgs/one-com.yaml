@@ -1,0 +1,11 @@
+id: one-com
+name: One.com A/S
+country: DK
+kind: company
+owners:
+  - { org: group-one }
+website: https://www.one.com
+notes: "Danish operating company of one.com, Copenhagen. Registered office Kalvebod Brygge 24, DK-1560 Copenhagen V (per RIPE NCC listing). Parent group.ONE."
+sources:
+  - url: https://www.ripe.net/membership/member-support/list-of-members/dk/onecom/
+    updated_at: 2026-11-25

@@ -1,0 +1,18 @@
+id: world-host-group
+name: World Host Group Holding GmbH
+country: DE
+kind: company
+owners:
+  - org: oakley-capital
+    share: "majority (Oakley portfolio company hosting.com; stake not stated)"
+    sources:
+      - url: https://www.oakleycapital.com/our-companies/hostingcom
+        updated_at: 2026-12-05
+      - url: https://mergr.com/company/world-host-group
+        updated_at: 2026-12-01
+notes: "Cologne-based hosting group. Owns hosting.com (former A2 Hosting) since January 2025 and FastComet since April 2025."
+sources:
+  - url: https://www.northdata.com/World%20Host%20Group%20Holding%20GmbH,%20K%C3%B6ln/HRB%20112724
+    updated_at: 2026-12-01
+  - url: https://bebeez.eu/2025/04/24/world-host-group-acquires-fastcomet-furthering-mission-to-build-the-worlds-most-trusted-hosting-platform/
+    updated_at: 2026-12-01

@@ -1,0 +1,9 @@
+id: snowplow-analytics-ltd
+name: Snowplow Analytics Ltd
+country: GB
+kind: company
+website: https://snowplow.io
+notes: "UK entity named in the Snowplow sub-processor list alongside Snowplow Analytics Inc (US) and Snowplow Australia Pty Ltd. Snowplow's legal structure is not fully confirmed. No owner identified."
+sources:
+  - url: https://snowplow.io/subprocessors
+    updated_at: 2026-12-01

@@ -1,0 +1,13 @@
+id: powerschool
+name: PowerSchool Holdings, Inc.
+country: US
+kind: company
+owners:
+  - { org: bain-capital, share: "majority (take-private completed October 2024)" }
+website: https://www.powerschool.com
+notes: "Owner of Schoology (acquired 2019). Taken private by Bain Capital, completed 1 October 2024 (Wikipedia); exact stake not confirmed."
+sources:
+  - url: https://en.wikipedia.org/wiki/Schoology
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/PowerSchool
+    updated_at: 2026-11-25

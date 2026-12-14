@@ -1,0 +1,14 @@
+id: porkbun-llc
+name: Porkbun LLC
+country: US
+kind: company
+owners:
+  - org: top-level-design
+    share: "parent company (stake not stated)"
+    sources:
+      - url: https://en.wikipedia.org/wiki/Top_Level_Design
+        updated_at: 2026-12-01
+website: https://porkbun.com
+sources:
+  - url: https://en.wikipedia.org/wiki/Top_Level_Design
+    updated_at: 2026-12-01

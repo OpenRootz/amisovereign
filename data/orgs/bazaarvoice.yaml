@@ -1,0 +1,11 @@
+id: bazaarvoice
+name: "Bazaarvoice, Inc."
+country: US
+kind: company
+owners:
+  - { org: thomas-h-lee-partners, share: "majority" }
+website: https://www.bazaarvoice.com
+notes: "Thomas H. Lee Partners majority investment announced March 2021; Marlin Equity Partners remained a material shareholder. No later ownership change documented in the cited sources. Thoma Bravo not confirmed as owner."
+sources:
+  - url: https://bazaarvoice.com/press/bazaarvoice-announces-majority-investment-from-thomas-h-lee-partners
+    updated_at: 2026-11-25

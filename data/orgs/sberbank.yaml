@@ -1,0 +1,71 @@
+id: sberbank
+name: The Public JSC Sberbank
+aliases: ["Sberbank of Russia", "Sberbank"]
+country: RU
+kind: company
+sanctions:
+  - regime: us-ofac
+    program: "RUSSIA-EO14024; UKRAINE-EO13662"
+    reference: "17018"
+    sources:
+      - url: https://sanctionssearch.ofac.treas.gov/Details.aspx?id=17018
+        updated_at: 2026-12-02
+  - regime: eu
+    since: 2022-07-21
+    program: "UKR, Council Regulation (EU) 2022/1270"
+    reference: "EU.8537.32"
+    sources:
+      - url: https://data.europa.eu/data/datasets/consolidated-list-of-persons-groups-and-entities-subject-to-eu-financial-sanctions
+        updated_at: 2026-12-02
+  - regime: gb
+    since: 2022-03-01
+    program: "The Russia (Sanctions) (EU Exit) Regulations 2019"
+    reference: "RUS0256"
+    sources:
+      - url: https://www.gov.uk/government/publications/the-uk-sanctions-list
+        updated_at: 2026-12-02
+  - regime: ch
+    since: 2022-08-03
+    program: "Ordinance on Measures connected with the Situation in Ukraine, annex 8"
+    reference: "56580"
+    sources:
+      - url: https://www.sesam.search.admin.ch/sesam-search-web/pages/search.xhtml
+        updated_at: 2026-12-02
+  - regime: ca
+    since: 2022-02-24
+    program: "Special Economic Measures (Russia) Regulations, Schedule 1 Part 2"
+    sources:
+      - url: https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng
+        updated_at: 2026-12-02
+  - regime: au
+    since: 2022-03-18
+    program: "Autonomous Sanctions (Russia)"
+    sources:
+      - url: https://www.dfat.gov.au/international-relations/security/sanctions/Pages/sanctions
+        updated_at: 2026-12-02
+  - regime: jp
+    program: "Asset freeze, specified Russian banks"
+    sources:
+      - url: https://www.mof.go.jp/policy/international_policy/gaitame_kawase/gaitame/economic_sanctions/list.html
+        updated_at: 2026-12-02
+  - regime: nz
+    since: 2022-04-20
+    program: "Russia Sanctions Act 2022; financial entity of significance"
+    sources:
+      - url: https://www.mfat.govt.nz/en/countries-and-regions/europe/ukraine/russian-invasion-of-ukraine/sanctions/
+        updated_at: 2026-12-02
+restrictions:
+  - regime: us-ofac-cons
+    program: "Non-SDN menu-based sanctions and directives (EO 14024 / EO 13662) on PJSC Sberbank of Russia"
+    sources:
+      - url: https://ofac.treasury.gov/consolidated-sanctions-list-non-sdn-lists
+        updated_at: 2026-12-02
+owners:
+  - { org: government-of-russia, share: "50%+1 voting shares, held via the Russian National Wealth Fund" }
+website: https://www.sberbank.com
+notes: "Headquartered in Moscow. Majority held by the Russian National Wealth Fund, managed by the Government of Russia, per Wikipedia (Central Bank held the stake until 2020). Ukraine lists several Sberbank subsidiaries but not PJSC Sberbank itself."
+sources:
+  - url: https://en.wikipedia.org/wiki/Sberbank
+    updated_at: 2026-12-01
+screening_cleared:
+  - { regime: us-ofac-cons, reference: "NK-aaC24ZNjyjpsbJCy3UySv6", note: "JSC Sberbank, the former Ukrainian subsidiary; not PJSC Sberbank" }

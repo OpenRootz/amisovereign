@@ -1,0 +1,18 @@
+id: access-alto
+name: Access Alto
+country: GB
+kind: company
+owners:
+  - org: the-access-group
+    share: "presumed parent (accessalto.com redirects to The Access Group managed IT page; that page does not name Access Alto; stake not stated)"
+    certainty: presumed
+    sources:
+      - url: https://www.accessalto.com/
+        updated_at: 2026-11-26
+website: https://www.accessalto.com
+notes: "Hosting and colocation provider listed in Kaseya's sub-processor table for VSA (London, New Jersey, Ireland, Frankfurt). Its domain redirects to The Access Group's managed hosting page, which does not mention Access Alto by name; legal entity not confirmed."
+sources:
+  - url: https://www.kaseya.com/legal/subprocessors/
+    updated_at: 2026-11-26
+  - url: https://www.accessalto.com/
+    updated_at: 2026-11-26

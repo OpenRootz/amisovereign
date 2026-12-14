@@ -1,0 +1,11 @@
+id: plone-foundation
+name: Plone Foundation
+country: US
+kind: nonprofit
+website: https://plone.org
+notes: "501(c)(3) non-profit that holds the Plone codebase, trademarks and domain names (plone.org and Wikipedia). Legal seat assumed US from the 501(c)(3) status; not confirmed against a registry."
+sources:
+  - url: https://plone.org/foundation
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Plone_(software)
+    updated_at: 2026-12-01

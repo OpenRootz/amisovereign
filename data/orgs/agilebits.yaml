@@ -1,0 +1,13 @@
+id: agilebits
+name: AgileBits Inc.
+country: CA
+kind: company
+website: https://1password.com
+notes: "Legal entity AgileBits Inc., doing business as 1Password: the terms of use say the Service is operated by AgileBits Inc.; the privacy notice says 'AgileBits Inc., doing business as 1Password'. Accessibility statement cites Ontario law (Canada). Wikipedia infobox names 1Password Inc. instead. Investors include Accel (minority, 2019) and Iconiq Growth-led Series C (2022). No controlling owner identified."
+sources:
+  - url: https://en.wikipedia.org/wiki/1Password
+    updated_at: 2026-11-25
+  - url: https://1password.com/legal/terms-of-service/
+    updated_at: 2026-11-26
+  - url: https://1password.com/legal/privacy/
+    updated_at: 2026-11-26

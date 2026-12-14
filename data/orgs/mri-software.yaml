@@ -1,0 +1,28 @@
+id: mri-software
+name: MRI Software LLC
+country: US
+kind: company
+owners:
+  - org: ta-associates
+    share: "presumed (2017 strategic investment; listed as a current TA portfolio company; control and stake not stated)"
+    certainty: presumed
+    sources:
+      - url: https://en.wikipedia.org/wiki/MRI_Software
+        updated_at: 2026-11-26
+      - url: https://www.ta.com/portfolio
+        updated_at: 2026-12-05
+  - org: harvest-partners
+    share: "minority (co-investor since 2020; stake not stated)"
+    sources:
+      - url: https://en.wikipedia.org/wiki/MRI_Software
+        updated_at: 2026-11-26
+  - org: gi-partners
+    share: "minority (acquired MRI in 2015; stake not stated)"
+    sources:
+      - url: https://en.wikipedia.org/wiki/MRI_Software
+        updated_at: 2026-11-26
+website: https://www.mrisoftware.com
+notes: "GI Partners acquired MRI Software in 2015, TA Associates made an additional strategic investment in 2017 and Harvest Partners joined in 2020 (per Wikipedia). Stakes not disclosed. Sale/IPO explored at around USD 10B in 2025 without an exit."
+sources:
+  - url: https://en.wikipedia.org/wiki/MRI_Software
+    updated_at: 2026-11-26

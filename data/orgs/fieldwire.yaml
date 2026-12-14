@@ -1,0 +1,13 @@
+id: fieldwire
+name: Fieldwire, Inc.
+country: US
+kind: company
+owners:
+  - { org: hilti, share: "100%" }
+website: https://www.fieldwire.com
+notes: "San Francisco jobsite management software company. Hilti agreed to acquire all shares in late 2021 for about USD 300 million."
+sources:
+  - url: https://www.fieldwire.com/blog/fieldwire-hilti-one-year-acquisition-anniversary/
+    updated_at: 2026-11-25
+  - url: https://hilti.com/content/hilti/W1/US/en/company/news/press-releases/2021-fieldwire-joins-hilti.html
+    updated_at: 2026-11-25

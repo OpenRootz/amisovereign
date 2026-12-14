@@ -1,0 +1,18 @@
+id: marigold
+name: Marigold
+country: US
+kind: company
+owners:
+  - org: vector-capital
+    share: "presumed minority (Vector was majority owner of Cheetah Digital before the Oct 2021 merger into Marigold; later stake reported as substantial minority; not confirmed by a primary source)"
+    certainty: presumed
+    sources:
+      - url: https://mergr.com/transaction/vector-capital-invests-in-marigold
+        updated_at: 2026-12-01
+website: https://www.marigold.com
+notes: "Parent of Campaign Monitor, Emma and Vuture (SMB brands) and Cheetah Digital. Enterprise business sold to Zeta Global (announced Sep 2025). HQ country not confirmed: sources give Nashville (Campaign Monitor address) and Boise, Idaho (a secondary source)."
+sources:
+  - url: https://martech.org/zeta-global-acquires-enterprise-software-business-from-marigold/
+    updated_at: 2026-12-01
+  - url: https://mergr.com/transaction/vector-capital-invests-in-marigold
+    updated_at: 2026-12-01

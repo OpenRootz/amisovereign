@@ -1,0 +1,13 @@
+id: rea-group
+name: REA Group Limited
+country: AU
+kind: company
+owners:
+  - { org: news-corp, share: "majority (about 61.6%)", sources: [{ url: "https://en.wikipedia.org/wiki/REA_Group", updated_at: 2026-11-26 }] }
+website: https://www.rea-group.com
+notes: "ASX-listed (REA) operator of realtor.com.au; majority-owned by News Corp. Holds 20% of Move, Inc. (equity-accounted per a 2026 ASX filing)."
+sources:
+  - url: https://en.wikipedia.org/wiki/REA_Group
+    updated_at: 2026-11-26
+  - url: https://announcements.asx.com.au/asxpdf/20260806/pdf/072gll4f7pt49b.pdf
+    updated_at: 2026-11-26

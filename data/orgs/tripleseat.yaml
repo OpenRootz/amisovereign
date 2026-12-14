@@ -1,0 +1,15 @@
+id: tripleseat
+name: Tripleseat Software, LLC
+country: US
+kind: company
+owners:
+  - org: vista-equity-partners
+    share: "majority (acquired by Vista Equity Partners, March 2020; stake size not stated)"
+    sources:
+      - url: https://tripleseat.com/blog/tripleseat-acquired-by-vista-equity-partners
+        updated_at: 2026-12-05
+website: https://www.tripleseat.com
+notes: "Address per privacy policy: 300 Baker Ave., Suite 160, Concord, MA 01742. Acquired by Vista Equity Partners in March 2020 (merged with Gather); a third-party tracker also lists General Atlantic and Level Equity, unconfirmed."
+sources:
+  - url: https://www.tripleseat.com/privacy-policy/
+    updated_at: 2026-11-25

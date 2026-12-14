@@ -1,0 +1,24 @@
+id: doublegis-llc
+name: DoubleGIS LLC
+aliases: ["2GIS", "ДубльГИС", "ООО «ДубльГИС»", "DoubleGIS"]
+country: RU
+kind: company
+sanctions:
+  - regime: ua
+    since: 2023-05-27
+    program: "Ukraine NSDC decision enacted by presidential decree 307/2023; until 2033-05-27. INN 5405276278, Novosibirsk. Cyprus affiliates 2GIS Local Search Limited and Search Location Limited are listed too"
+    sources:
+      - url: https://www.opensanctions.org/entities/NK-KUL5VAEiFoSP95q3Le8BPN/
+        updated_at: 2026-12-02
+owners:
+  - org: sberbank
+    share: "presumed majority (Sberbank named as owner on Wikipedia; an Aug 2025 ownership change is unresolved)"
+    certainty: presumed
+    sources:
+      - url: https://en.wikipedia.org/wiki/2GIS
+        updated_at: 2026-12-01
+website: https://2gis.com
+notes: "Operator of the 2GIS map service, headquartered in Novosibirsk (Wikipedia). The founder sold his stake in July 2025 and the company was reported as having a single owner from August 2025. Current owner not confirmed. INN 5405276278 and OGRN 1045401929847 as given on the Ukraine NSDC list."
+sources:
+  - url: https://en.wikipedia.org/wiki/2GIS
+    updated_at: 2026-12-01

@@ -1,0 +1,26 @@
+id: nshift
+name: "nShift Group AS"
+country: "NO"
+kind: company
+owners:
+  - org: marlin-equity-partners
+    share: "50% (equal shareholders with Francisco Partners, per the 2021 merger release; no later change documented)"
+    sources:
+      - url: https://www.franciscopartners.com/media/francisco-partners-and-marlin-equity-partners-complete-merger-of-consignor-and-unifaun
+        updated_at: 2026-12-05
+      - url: https://www.marlinequity.com/?p=4401
+        updated_at: 2026-12-01
+  - org: francisco-partners
+    share: "50% (equal shareholders with Marlin Equity Partners, per the 2021 merger release; no later change documented)"
+    sources:
+      - url: https://www.franciscopartners.com/media/francisco-partners-and-marlin-equity-partners-complete-merger-of-consignor-and-unifaun
+        updated_at: 2026-12-05
+      - url: https://www.franciscopartners.com/investments/nshift
+        updated_at: 2026-12-01
+website: https://www.nshift.com
+notes: "Legal entity 'nShift Group AS' with org no. 979 306 725 per privacy policy. Oslo and London offices per about page. Formed 2021 from Unifaun and Consignor, rebranded from Unifaun. Ownership from 2021 press releases; no 2025-2026 confirmation of current stakes documented in the cited sources."
+sources:
+  - url: https://www.nshift.com/privacy-policy
+    updated_at: 2026-12-01
+  - url: https://www.nshift.com/about-us
+    updated_at: 2026-12-01

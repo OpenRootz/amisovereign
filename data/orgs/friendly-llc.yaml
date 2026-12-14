@@ -1,0 +1,11 @@
+id: friendly-llc
+name: Friendly LLC
+country: CH
+kind: company
+website: https://friendly.ch
+notes: "Country inferred from Swiss VAT ID CHE-145.851.644 on the imprint and Swiss hosting and made-in-Switzerland claims; not confirmed by the commercial register. Owner not stated."
+sources:
+  - url: https://friendly.ch/en/imprint
+    updated_at: 2026-11-30
+  - url: https://friendly.ch/en/privacy/automate
+    updated_at: 2026-11-30

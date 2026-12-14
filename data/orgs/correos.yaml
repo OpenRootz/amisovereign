@@ -1,0 +1,11 @@
+id: correos
+name: Sociedad Estatal de Correos y Telegrafos, S.A., S.M.E. (Correos)
+country: ES
+kind: company
+owners:
+  - { org: sepi, share: "100%" }
+website: https://www.correos.es
+notes: "Wholly state-owned through SEPI. Subsidiary Correos Express operates in express parcels."
+sources:
+  - url: https://en.wikipedia.org/wiki/Correos
+    updated_at: 2026-12-01

@@ -1,0 +1,9 @@
+id: typo3-association
+name: TYPO3 Association
+country: CH
+kind: nonprofit
+website: https://typo3.org
+notes: Swiss association (Verein) that steers the TYPO3 project. Sources disagree on the seat (Baar vs Sissach, both Switzerland); the commercial register is in canton Zug.
+sources:
+  - url: https://typo3.org/legal-notice
+    updated_at: 2026-11-25

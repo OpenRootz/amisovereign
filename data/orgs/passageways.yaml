@@ -1,0 +1,30 @@
+id: passageways
+name: Passageways, Inc.
+country: US
+kind: company
+owners:
+  - org: jmi-equity
+    share: "presumed (USD 100 million growth investment in 2021; control not stated)"
+    certainty: presumed
+    sources:
+      - url: https://www.jmi.com/?p=3092
+        updated_at: 2026-11-26
+      - url: https://www.ibj.com/articles/software-firm-onboard-lands-100m-investment-from-california-vc-firm
+        updated_at: 2026-11-26
+  - org: five-elms-capital
+    share: "presumed (earlier backer, 2018 investment; control not stated)"
+    certainty: presumed
+    sources:
+      - url: https://mergr.com/transaction/five-elms-capital-invests-in-passageways
+        updated_at: 2026-11-26
+website: https://www.onboardmeetings.com
+notes: "Parent company of OnBoard (board portal; also OnSemble). JMI Equity made a USD 100 million growth investment in July 2021 and Five Elms Capital invested in 2018; neither source states a majority, so both are listed as presumed owners."
+sources:
+  - url: https://www.onboardmeetings.com/onboard-acquires-govenda/
+    updated_at: 2026-11-25
+  - url: https://www.jmi.com/?p=3092
+    updated_at: 2026-11-26
+  - url: https://www.ibj.com/articles/software-firm-onboard-lands-100m-investment-from-california-vc-firm
+    updated_at: 2026-11-26
+  - url: https://mergr.com/transaction/five-elms-capital-invests-in-passageways
+    updated_at: 2026-11-26

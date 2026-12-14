@@ -1,0 +1,11 @@
+id: karbon
+name: Karbon, Inc.
+country: US
+kind: company
+website: https://karbonhq.com
+notes: "San Francisco address per privacy policy; investors and owners not disclosed in the cited sources."
+sources:
+  - url: https://karbonhq.com/privacy-policy/
+    updated_at: 2026-11-25
+screening_cleared:
+  - { regime: us-ofac, reference: "44988", note: "Russian LLC Carbon; unrelated to the US Karbon, Inc." }

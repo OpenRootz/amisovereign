@@ -1,0 +1,11 @@
+id: zivver
+name: Zivver B.V.
+country: NL
+kind: company
+owners:
+  - { org: kiteworks, share: "100%" }
+website: https://www.zivver.com
+notes: "Zivver joined Kiteworks (announced on the Zivver privacy page). Dutch company (B.V.) per the Zivver site; legal seat and registration not confirmed (the privacy statement PDF is not covered by the cited sources). Hosting not stated in the cited sources."
+sources:
+  - url: https://www.zivver.com/privacy-statement
+    updated_at: 2026-12-01

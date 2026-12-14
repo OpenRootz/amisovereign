@@ -1,0 +1,13 @@
+id: resolver-inc
+name: Resolver Inc.
+country: CA
+kind: company
+owners:
+  - { org: kroll, share: "100%" }
+website: https://www.resolver.com
+notes: "Head office Toronto. Acquired by Kroll in March 2022 (terms undisclosed). Earlier owned by Klass Capital (2015). Canada assumed from Toronto HQ."
+sources:
+  - url: https://www.kroll.com/en/newsroom/kroll-acquires-resolver-leader-risk-intelligence-technology
+    updated_at: 2026-11-25
+  - url: https://www.resolver.com/about-us/news/klass-capital-acquires-resolver/
+    updated_at: 2026-11-25

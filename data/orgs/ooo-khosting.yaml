@@ -1,0 +1,9 @@
+id: ooo-khosting
+name: "ООО «Хостинг» (OOO Khosting)"
+country: RU
+kind: company
+website: https://majordomo.ru
+notes: "Operating entity named in the Majordomo site legal notice (INN 7814522538, St Petersburg). The site states no owner. A RIPE record lists 'Hosting Ltd' (St Petersburg). Sources conflict on ownership (one says IHC, another says Timeweb); no owner recorded."
+sources:
+  - url: https://majordomo.ru/
+    updated_at: 2026-12-02

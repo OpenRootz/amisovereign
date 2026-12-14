@@ -1,0 +1,11 @@
+id: redis-ltd
+name: Redis Ltd.
+country: IL
+kind: company
+website: https://redis.io
+notes: "Privacy policy names 'Redis Ltd. and/or their applicable affiliates' with a San Francisco contact address. Israeli origin (formerly Garantia Data, Globes/Calcalist reporting); incorporation not confirmed on a registry. Many VC/PE investors; the CEO said in 2020 that no single investor held control; no owner recorded."
+sources:
+  - url: https://redis.io/legal/privacy-policy/
+    updated_at: 2026-12-01
+  - url: https://en.globes.co.il/en/article-israeli-co-redis-labs-raises-310m-at-over-2b-valuation-1001366643
+    updated_at: 2026-12-01

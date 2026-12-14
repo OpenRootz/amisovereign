@@ -1,0 +1,15 @@
+id: twitch-interactive
+name: Twitch Interactive
+country: US
+kind: company
+owners:
+  - org: amazon
+    share: "100% (acquisition completed 2014-09-25)"
+    sources:
+      - url: https://gameinformer.com/b/news/archive/2014/09/26/amazon-completes-acquisition-of-twitch-streaming-service-
+        updated_at: 2026-12-05
+website: https://www.twitch.tv
+notes: "Headquartered in San Francisco per Wikipedia. Amazon completed its acquisition of Twitch Interactive in September 2014. Legal suffix and country of incorporation not stated; US assumed from the headquarters."
+sources:
+  - url: https://en.wikipedia.org/wiki/Twitch_(service)
+    updated_at: 2026-12-01

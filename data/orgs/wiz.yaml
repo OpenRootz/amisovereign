@@ -1,0 +1,11 @@
+id: wiz
+name: Wiz, Inc.
+country: US
+kind: company
+owners:
+  - { org: google, share: "100%" }
+website: https://www.wiz.io
+notes: "Acquired by Google (Alphabet) for about USD 32 billion; Wikipedia gives completion on 11 March 2026. Headquarters New York City; legal seat not confirmed."
+sources:
+  - url: https://en.wikipedia.org/wiki/Wiz_(company)
+    updated_at: 2026-11-25

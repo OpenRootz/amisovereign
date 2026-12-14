@@ -1,0 +1,10 @@
+id: anubisnetworks
+name: "AnubisNetworks"
+kind: company
+website: https://mailspike.io
+notes: "The sources name the company but not its country of incorporation."
+sources:
+  - url: https://mailspike.io/ip_verify
+    updated_at: 2026-12-14
+  - url: https://www.anubisnetworks.com/
+    updated_at: 2026-12-14

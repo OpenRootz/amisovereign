@@ -1,0 +1,16 @@
+id: united-domains-gmbh
+name: united-domains GmbH
+country: DE
+kind: company
+owners:
+  - org: united-internet
+    share: "presumed group company (2019 annual report lists united-domains AG; current GmbH parent not stated)"
+    certainty: presumed
+    sources:
+      - url: https://report.united-internet.de/annual-report/2019/management-report/group-and-company-profile.html
+        updated_at: 2026-12-01
+website: https://www.united-domains.de
+notes: "Responsible entity at Gautinger Strasse 10, 82319 Starnberg (privacy statement). The privacy statement says data may be shared with affiliates of IONOS Group SE or United Internet AG; the direct parent (IONOS or United Internet) is not established, so the owner is presumed at group level."
+sources:
+  - url: https://www.united-domains.de/unternehmen/datenschutz/
+    updated_at: 2026-12-01

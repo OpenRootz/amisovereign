@@ -1,0 +1,18 @@
+id: mailinblack
+name: MAILINBLACK SAS
+country: FR
+kind: company
+owners:
+  - org: apax-partners
+    share: "presumed majority (Apax Development acquired a majority stake, September 2022, per Apax release; a later LBO-bis reported by CFNEWS with its Apax role not stated)"
+    certainty: presumed
+    sources:
+      - url: https://www.seven2.eu/en/2022/09/12/apax-partners-acquires-a-stake-in-mailinblack-to-accelerate-its-growth-and-consolidate-the-cyber-security-software-market-in-europe/
+        updated_at: 2026-12-01
+      - url: https://www.lemondedudroit.fr/deals/83855-scotto-partners-accompagne-mailinblack-prise-participation-majoritaire-apax-partners-appui-newalpha-verto.html
+        updated_at: 2026-12-01
+website: https://www.mailinblack.com
+notes: "Legal entity per the legal notice: MAILINBLACK SAS, share capital EUR 200,000, registered in Marseille (RCS 449 002 104). The legal notice names BLACK ANGEL as legal representative, which is not the same as an owner."
+sources:
+  - url: https://www.mailinblack.com/mentions-legales/
+    updated_at: 2026-12-01

@@ -1,0 +1,11 @@
+id: openai
+name: OpenAI Group PBC
+country: US
+kind: company
+website: https://openai.com
+owners:
+  - { org: openai-foundation, share: "about 26% (source figures inconsistent)", control: true }
+notes: "Public benefit corporation, San Francisco. OpenAI Foundation appoints all PBC board members. Microsoft holds a stake of roughly 23 to 27% per Wikipedia."
+sources:
+  - url: https://en.wikipedia.org/wiki/OpenAI
+    updated_at: 2026-11-25

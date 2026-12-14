@@ -1,0 +1,15 @@
+id: nhn-commerce
+name: 엔에이치엔커머스 주식회사 (NHN Commerce Corp.)
+country: "KR"
+kind: company
+website: https://www.nhn-commerce.com
+owners:
+  - org: nhn
+    share: "majority (NHN describes NHN Commerce as its subsidiary, June 2023; stake not stated)"
+    sources:
+      - url: https://www.asiae.co.kr/en/article/2023060917212836171
+        updated_at: 2026-12-05
+notes: "Shopby e-commerce platform operator. Headquarters Guro-gu, Seoul. Acquired Italian firm Iconic (77.8 percent, 2023) per press."
+sources:
+  - url: https://www.asiae.co.kr/en/article/2023060917212836171
+    updated_at: 2026-12-01

@@ -1,0 +1,14 @@
+id: 1c-bitrix
+name: 1C-Bitrix LLC
+aliases: [OOO 1C-Bitrix, ООО 1С-Битрикс, 1С-Битрикс, 1C-Bitriks, Bitrix24]
+country: RU
+kind: company
+website: https://www.1c-bitrix.ru
+notes: Russian LLC (INN 7717586110) behind the 1C-Bitrix CMS. A Habr article says 1C Company bought a controlling stake in 2007, but other sources describe separate companies. Ownership unresolved. Not on any screened sanctions list as of 2026-12-02. Ukraine's NSDC decision 227/2023 (2023-04-15, 10 years) lists LLC «Bitrix24» (Kaliningrad, INN 3906407802, OGRN 1213900013480), a separate legal entity, not this LLC; reported as covering Bitrix24 and its developer, but 1C-Bitrix LLC itself is not on the register.
+sources:
+  - url: https://www.1c-bitrix.ru/download/law/eula_bus.pdf
+    updated_at: 2026-11-25
+  - url: https://habr.com/ru/companies/trinion/articles/315538
+    updated_at: 2026-11-25
+screening_cleared:
+  - { regime: ua, reference: "NK-cXgPYeNACxkBeHzxptmphf", note: "LLC «Bitrix24», INN 3906407802; a separate legal entity (see notes)" }

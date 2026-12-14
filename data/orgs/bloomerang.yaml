@@ -1,0 +1,24 @@
+id: bloomerang
+name: Bloomerang LLC
+country: US
+kind: company
+owners:
+  - org: jmi-equity
+    share: "majority jointly with Warburg Pincus (equal owners; stake not stated)"
+    sources:
+      - url: https://thenonprofittimes.com/npt_articles/bloomerang-adds-warburg-pincus-as-second-equity-investor/
+        updated_at: 2026-12-05
+  - org: warburg-pincus
+    share: "majority jointly with JMI Equity (equal owners; stake not stated)"
+    sources:
+      - url: https://thenonprofittimes.com/npt_articles/bloomerang-adds-warburg-pincus-as-second-equity-investor/
+        updated_at: 2026-12-05
+      - url: https://bloomerang.com/news/bloomerang-secures-strategic-investment-from-warburg-pincus
+        updated_at: 2026-11-25
+website: https://bloomerang.com
+notes: "Nonprofit donor CRM. JMI Equity invested 2020; Warburg Pincus joined as second investor in February 2024. Acquired Kindful, Qgiv and InitLive. Contracting entity is Bloomerang LLC per its Terms of Service (no state or country of formation stated there). Headquarters country not confirmed from the cited sources."
+sources:
+  - url: https://bloomerang.com/terms
+    updated_at: 2026-11-26
+  - url: https://bloomerang.com/privacy-policy/
+    updated_at: 2026-11-25

@@ -1,0 +1,11 @@
+id: d-trust-gmbh
+name: D-Trust GmbH
+country: DE
+kind: company
+owners:
+  - { org: bundesdruckerei, share: "subsidiary of the Bundesdruckerei group (stake not restated)" }
+website: https://www.d-trust.net
+notes: "Seat in Berlin per its own site; described as a company of the Bundesdruckerei group."
+sources:
+  - url: https://www.d-trust.net/de
+    updated_at: 2026-12-01

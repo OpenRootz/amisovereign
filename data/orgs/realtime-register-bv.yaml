@@ -1,0 +1,9 @@
+id: realtime-register-bv
+name: Realtime Register B.V.
+country: NL
+kind: company
+website: https://www.realtimeregister.com
+notes: "Dutch B.V. per its privacy statement; country taken from the Dutch legal form. Registered address and owner not confirmed."
+sources:
+  - url: https://www.realtimeregister.com/legal-trust/privacy-statement
+    updated_at: 2026-12-01

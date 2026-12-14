@@ -1,0 +1,23 @@
+id: owncloud-gmbh
+name: ownCloud GmbH
+country: DE
+kind: company
+owners:
+  - org: kiteworks
+    share: "majority (acquired by Kiteworks, announced Nov 2023 and presented as completed; stake not stated)"
+    sources:
+      - url: https://owncloud.com/imprint/
+        updated_at: 2026-12-05
+      - url: https://owncloud.com/news/owncloud-becomes-part-of-kiteworks/
+        updated_at: 2026-11-30
+      - url: https://www.kiteworks.com/company/press-releases/kiteworks-makes-bold-moves-joining-forces-with-two-german-leaders-in-its-space/
+        updated_at: 2026-11-30
+website: https://owncloud.com
+notes: "Acquired by Kiteworks (US) in November 2023 alongside DRACOON; ownCloud's news page says it becomes part of Kiteworks. Exact percentage not stated. Imprint: HRB 21960, Amtsgericht Regensburg."
+sources:
+  - url: https://owncloud.com/imprint/
+    updated_at: 2026-11-30
+  - url: https://en.wikipedia.org/wiki/OwnCloud
+    updated_at: 2026-11-30
+  - url: https://owncloud.com/news/owncloud-becomes-part-of-kiteworks/
+    updated_at: 2026-11-30
