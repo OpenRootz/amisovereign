@@ -1,0 +1,25 @@
+id: donorperfect
+name: DonorPerfect
+categories: [nonprofit]
+types: [donor-management]
+kind: service
+operator: softerware
+website: https://www.donorperfect.com
+description: Fundraising and donor management software for nonprofits, made by SofterWare.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "A 2016 DonorPerfect fact sheet says it relies on Amazon Web Services. This is the only source and is not confirmed for current infrastructure."
+    sources: [{ url: "https://uploads.donorperfect.com/PDF/AmazonWS-DP-2016.pdf", updated_at: 2026-11-26 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The security page says data is encrypted and backed up nightly, but names no data-centre location. The 2016 AWS reference is the only hosting provider named, and it is weak evidence for current infrastructure. In January 2026 SofterWare acquired Givecloud, a donation-forms platform. A third-party review summary says Canadian customers are hosted in AWS Quebec, but this is a reseller-type claim and is not recorded. No sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://www.donorperfect.com/security/
+    updated_at: 2026-11-25
+  - url: https://www.donorperfect.com/nonprofit-software-press-release/softerware-announces-acquisition-of-givecloud/
+    updated_at: 2026-11-25

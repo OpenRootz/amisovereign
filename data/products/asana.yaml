@@ -1,0 +1,30 @@
+id: asana
+name: Asana
+categories: [project-management]
+types: [project-management]
+kind: service
+operator: asana
+website: https://asana.com
+description: Work management platform for planning, tracking and reporting on team projects.
+hosting: [US, DE, IE]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://asana.com/terms/subprocessors, updated_at: 2026-11-25 }]
+  - org: google
+    role: hosting
+    data: content
+    notes: Google Cloud listed as cloud service provider with several European locations; the page changed data center locations for Google Cloud in its September 2026 update.
+    sources: [{ url: https://asana.com/terms/subprocessors, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: EU data center (primary Germany, backup Ireland) is an Enterprise add-on per the help center. Hosting list covers the US default plus EU residency; AWS is also listed for Australia and Japan on the sub-processor page without a stated residency option.
+sources:
+  - url: https://asana.com/terms/subprocessors
+    updated_at: 2026-11-25
+  - url: https://help.asana.com/s/article/asana-eu-data-centre
+    updated_at: 2026-11-25

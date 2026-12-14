@@ -1,0 +1,18 @@
+id: tidio
+name: Tidio
+categories: [support]
+types: [live-chat]
+kind: service
+operator: tidio
+website: https://www.tidio.com
+description: Live chat and AI chatbot platform for customer support.
+hosting: [EEA]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says submitted data is mainly processed in the EEA 'and the servers located there', without naming countries; some data may go to the US, since the contracting entity TIDIO LLC is US-based and a joint controller. Hosting providers are not named, so hosting is not recorded."
+sources:
+  - url: https://www.tidio.com/privacy-policy/
+    updated_at: 2026-11-25

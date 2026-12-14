@@ -1,0 +1,20 @@
+id: oderland
+name: Oderland
+categories: [hosting]
+types: [web-hosting, managed-cloud]
+kind: service
+operator: oderland-webbhotell-ab
+website: https://www.oderland.com
+description: Swedish web hosting, managed server and cloud provider based in Gothenburg.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The about and data-centre pages name no data-centre country (the Postal SMTP feature is said to run from Swedish servers, a single feature). No sub-processor list is published. Hosting is not recorded. Ownership: founder and partners run the company, no controlling holding stated."
+sources:
+  - url: https://www.oderland.com/data-centers/
+    updated_at: 2026-12-02
+  - url: https://www.oderland.com/about-us/
+    updated_at: 2026-12-01

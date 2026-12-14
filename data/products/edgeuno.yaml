@@ -1,0 +1,22 @@
+id: edgeuno
+name: EdgeUno
+categories: [hosting]
+types: [colocation]
+kind: service
+operator: edgeuno-inc
+website: https://edgeuno.com
+description: Network, cloud on-ramp, colocation and DDoS provider focused on Latin America.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The homepage lists points of presence in Latin America and Tier III colocation, but no statement says customer data is stored in named countries. The English and Spanish privacy pages and legal resources show only PoP and data centre site codes, and no sub-processor list is published. The 'workloads stay in-country' wording is not a stated storage location. Hosting is not recorded. Headquarters conflict across sources: the terms give Miami courts and a Coral Gables address for the portal; Wikipedia and a secondary source differ."
+sources:
+  - url: https://edgeuno.com/
+    updated_at: 2026-12-02
+  - url: https://edgeuno.com/es/legal/terms-and-conditions
+    updated_at: 2026-12-02
+  - url: https://edgeuno.com/legal-resources/
+    updated_at: 2026-12-02

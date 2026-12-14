@@ -1,0 +1,18 @@
+id: ahosting
+name: Ahosting
+categories: [hosting]
+types: [web-hosting, servers]
+kind: service
+operator: ahosting-inc
+website: https://ahosting.net
+description: US web hosting provider offering WordPress, VPS, reseller and dedicated server hosting.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The About page says the servers are in a carrier-dense facility in Detroit, Michigan. Other directory listings give other locations (Stockholm, London, Newark, Southfield) that the operator does not confirm, so they are not recorded. Legal name from the BBB seal on the operator's own site."
+sources:
+  - url: https://ahosting.net/about-us.html
+    updated_at: 2026-12-02

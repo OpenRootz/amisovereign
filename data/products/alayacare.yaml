@@ -1,0 +1,29 @@
+id: alayacare
+name: AlayaCare
+categories: [healthcare]
+types: [care-homes]
+kind: service
+operator: alayacare
+website: https://www.alayacare.com
+description: Home care and community health software for agencies and care providers.
+hosting: [AU, CA, US]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says each customer's production database is hosted in that customer's country of residence, so the country list depends on the customer (not enumerated in sources). No data centre or cloud provider is named. AlayaCare may provide some support from its Canadian headquarters. The trust centre subprocessor list says each subprocessor is in 'Same region as customer region (USA, Canada, Australia)', so hosting follows the customer's region. The security page says client records are AES-256 at rest and 'hosted in your region'."
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Trust centre subprocessor list names AWS as cloud provider for cloud services."
+    sources: [{ url: "https://trustcenter.alayacare.com/", updated_at: 2026-11-26 }]
+sources:
+  - url: https://www.alayacare.com/
+    updated_at: 2026-11-25
+  - url: https://www.alayacare.com/privacy-policy/
+    updated_at: 2026-11-26
+  - url: https://www.alayacare.com/security/
+    updated_at: 2026-11-26
+  - url: https://trustcenter.alayacare.com/
+    updated_at: 2026-11-26

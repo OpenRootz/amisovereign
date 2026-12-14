@@ -1,0 +1,20 @@
+id: enom
+name: "Enom"
+categories: [dns]
+types: [domain-reseller, domain-registrar]
+kind: service
+operator: enom-llc
+website: https://www.enom.com
+description: "Domain registrar and reseller platform."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://www.enom.com/
+    updated_at: 2026-12-14
+  - url: https://www.enom.com/reseller/legal-policy-agreements/certified-reseller-terms-and-conditions/
+    updated_at: 2026-12-14

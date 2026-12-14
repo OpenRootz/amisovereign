@@ -1,0 +1,18 @@
+id: webnames-ca
+name: Webnames.ca
+categories: [dns, hosting]
+types: [domain-registrar, web-hosting]
+kind: service
+operator: webnames-ca-inc
+website: https://www.webnames.ca
+description: "Canadian domain registrar and WordPress hosting provider."
+hosting: [CA]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site states servers in Canada for WordPress hosting and Canadian-located servers in its banner. No general statement about all customer data."
+sources:
+  - url: https://www.webnames.ca/
+    updated_at: 2026-12-01

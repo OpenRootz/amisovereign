@@ -1,0 +1,21 @@
+id: ginlo-business
+name: ginlo Business
+brands: [ginlo]
+categories: [messaging]
+types: [team-chat]
+kind: service
+operator: ginlo-net-gmbh
+website: https://www.ginlo.net/en/ginlo-business/
+description: Business messenger for companies, practices and public bodies, from Germany.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The homepage states the product is made and hosted in Germany; the privacy policy names German processors only. The operator is confirmed by the imprint."
+sources:
+  - url: https://www.ginlo.net/imprint
+    updated_at: 2026-11-30
+  - url: https://www.ginlo.net/
+    updated_at: 2026-11-30

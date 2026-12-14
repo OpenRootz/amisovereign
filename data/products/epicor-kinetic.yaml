@@ -1,0 +1,29 @@
+id: epicor-kinetic
+name: Epicor Kinetic
+categories: [erp]
+types: [erp]
+kind: service
+operator: epicor-software
+website: https://www.epicor.com/en/products/enterprise-resource-planning-erp/kinetic/
+description: Cloud ERP for manufacturers and distributors, built on Microsoft Azure; on-premise releases continue until 2028.
+hosting: []
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: "Epicor's Kinetic page says its cloud portfolio is hosted on Microsoft Azure. Tenant regions are not documented."
+    sources:
+      - { url: "https://www.epicor.com/en/products/enterprise-resource-planning-erp/kinetic/", updated_at: 2026-11-25 }
+      - { url: "https://www.techtarget.com/enterprise-software/feature/Epicor-ERP-sheds-stodgy-image-in-cloud-makeover?amp=1", updated_at: 2026-11-25 }
+encryption: at-rest
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Epicor announced Kinetic 2028.1 as the last on-premise release with new features; cloud-only innovation afterwards. Customer-managed on-premise deployment still exists. Epicor's cloud ERP page lists datacenters in Australia, Canada, Germany, India, Singapore, the UAE, the UK, the US and more, but does not map them to tenants. A partner FAQ (2W Technologies) says standard Epicor SaaS is US-only for residency; this is the partner's claim, not confirmed by Epicor. The same FAQ says US-only residency is not guaranteed for standard Kinetic SaaS and that Azure Government (GCC High) offers US-only residency for the custom cloud, which contradicts the claim above; the conflict is unresolved. Epicor's India data centre press release names no tenant mapping. Epicor's pages confirm Azure hosting and a regional list without tenant mapping, and its sub-processor page has a table with no Kinetic-specific hosting statement. Hosting is not recorded."
+sources:
+  - url: https://www.cio.com/article/4114170/epicor-sets-timeline-to-sunset-on-prem-erp-as-cloud-becomes-the-only-path-forward.html
+    updated_at: 2026-11-25
+  - url: https://www.epicor.com/en/products/enterprise-resource-planning-erp/kinetic/
+    updated_at: 2026-11-25
+  - url: https://2wtech.com/resource/epicor-kinetic-custom-cloud-faqs/2w-tech-custom-cloud-faq
+    updated_at: 2026-11-26

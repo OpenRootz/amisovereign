@@ -1,0 +1,23 @@
+id: here
+name: HERE
+brands: [HERE Platform, HERE WeGo]
+categories: [maps]
+types: [maps-api]
+kind: service
+operator: here-global-bv
+website: https://www.here.com
+description: Map data, geocoding, routing and location platform for businesses and car makers.
+hosting: [DE, IE, SG, US]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "The privacy policy says services 'may be provided using resources and servers located in various countries' and names the US as a transfer destination, which is not a storage statement. The HERE 'details of data processing' page (www.here.com/en-gb/privacy/details-of-data-processing) gives 'Storage/Server Location Singapore, Ireland, USA, Germany' for HERE Location Services (the processing description for the location APIs; logs kept 30 days). For the HERE SDK, WeGo Pro and HERE Account it gives only 'Storage Location US, Ireland, Singapore, Germany (logs)'. Hosting is set to DE, IE, SG, US from the Location Services row. This is uncertain: the other rows name only log storage, and the list is per service. The sub-processor tables are said to list AWS Frankfurt and Azure Netherlands regions, and Splunk in Frankfurt for logging only, but these are not confirmed as customer-data storage. An older legal.here.com page names AWS without a storage region. Sources conflict on ownership."
+sources:
+  - url: https://legal.here.com/privacy
+    updated_at: 2026-12-02
+  - url: https://en.wikipedia.org/wiki/HERE_Technologies
+    updated_at: 2026-12-01
+  - url: https://www.here.com/en-gb/privacy/details-of-data-processing
+    updated_at: 2026-12-05

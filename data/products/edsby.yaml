@@ -1,0 +1,27 @@
+id: edsby
+name: Edsby
+categories: [education]
+types: [learning-management, student-information]
+kind: service
+operator: edsby
+website: https://www.edsby.com
+description: K-12 learning management and student information platform used by Ontario school districts.
+hosting: [CA]
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: Privacy notice names Microsoft Azure as Edsby's hosting provider and says Azure may not use the data for other purposes. Edsby's commentary says it hosts on Azure's Canadian regions.
+    sources:
+      - { url: "https://www.edsby.com/privacy-policies-updated/company-news/", updated_at: 2026-11-25 }
+      - { url: "https://www.edsby.com/importance-of-student-data-sovereignty-and-azure-hosting-for-k12-schools/commentary/", updated_at: 2026-11-26 }
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting in Canada: Edsby's commentary says it leverages Azure's Canadian data centres (Canada Central and Canada East) so that Canadian student data stays in Canada. The privacy notice says the company will add a public sub-processor list; that list is not covered by the cited sources. Whether US customers are hosted in the US is not stated in current sources. Encryption not documented."
+sources:
+  - url: https://www.edsby.com/privacy-policies-updated/company-news/
+    updated_at: 2026-11-25
+  - url: https://www.edsby.com/importance-of-student-data-sovereignty-and-azure-hosting-for-k12-schools/commentary/
+    updated_at: 2026-11-26

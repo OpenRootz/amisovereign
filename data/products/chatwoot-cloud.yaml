@@ -1,0 +1,20 @@
+id: chatwoot-cloud
+name: Chatwoot Cloud
+brands: [Chatwoot]
+categories: [support]
+types: [live-chat, help-desk]
+kind: service
+operator: chatwoot-inc
+website: https://www.chatwoot.com
+description: Hosted version of the Chatwoot customer engagement platform.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [chatwoot]
+notes: "Privacy policy: information collected is stored and processed on servers in the United States. Sub-processors are listed on a separate trust page that is not covered by the cited sources."
+sources:
+  - url: https://www.chatwoot.com/privacy-policy
+    updated_at: 2026-11-30

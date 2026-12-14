@@ -1,0 +1,20 @@
+id: taobao
+name: Taobao
+categories: [ecommerce]
+types: [marketplace]
+kind: service
+operator: zhejiang-taobao-network
+website: https://www.taobao.com
+description: Chinese consumer marketplace run by Alibaba, selling goods from shops and individuals.
+hosting: [CN]
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says personal information collected in mainland China is stored there in principle; order and delivery data for cross-border transactions may be transferred abroad when needed for the contract. Overseas storage countries not named. Wikipedia lists Alibaba Cloud Computing (Beijing) as the entity that registered taobao.com in 2003."
+sources:
+  - url: https://terms.alicdn.com/legal-agreement/terms/suit_bu1_taobao/suit_bu1_taobao201703241622_61002.html
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Taobao
+    updated_at: 2026-12-01

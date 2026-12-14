@@ -1,0 +1,22 @@
+id: instra
+name: Instra
+categories: [dns]
+types: [domain-registrar]
+kind: service
+operator: instra-corporation-pty-ltd
+website: https://instra.com
+description: "Australian domain registrar and DNS service, ICANN accredited."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The .au names are handled through Domain Directors Pty Ltd (trading as Instra); the entity name varies across sources. The privacy policy names no storage country. Its 'hosting provider' sentence concerns the vendor's own website user data, and no storage location for registrar or DNS customer data is stated. The homepage names no processor and no sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://instra.com/en/about-us
+    updated_at: 2026-12-01
+  - url: https://domaindetails.com/registrars/instra-corporation-pty-ltd
+    updated_at: 2026-12-01
+  - url: https://www.instra.com/en/about-us/privacy-policy
+    updated_at: 2026-12-05

@@ -1,0 +1,21 @@
+id: dayforce
+name: Dayforce
+brands: [Ceridian Dayforce]
+categories: [hr]
+types: [hr-suite]
+kind: service
+operator: dayforce
+website: https://www.dayforce.com
+description: Cloud HCM platform for payroll, HR, time and workforce management.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy statement mentions unnamed cloud hosting providers only. It says 'cloud hosting providers log IP addresses in server records' with no place, and that 'call and chat data may be stored with those providers', with no country. It names no sub-processor or storage country (only Quebec and EU transfer wording). The Dayforce Canada Wallet privacy statement says personal information may be stored and processed in Canada and the United States; 'may be stored' is not recorded as hosting. Data-centre locations are not documented. Ownership change is not confirmed."
+sources:
+  - url: https://www.dayforce.com/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://www.dayforce.com/privacy
+    updated_at: 2026-12-05

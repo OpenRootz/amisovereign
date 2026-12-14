@@ -1,0 +1,30 @@
+id: alma-sis
+name: Alma
+brands: [Alma SIS]
+categories: [education]
+types: [student-information, learning-management]
+kind: service
+operator: alma
+website: https://www.getalma.com
+description: Student information system and learning platform for K-12 districts and state education agencies.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "A 2018 vendor technology-platform PDF says Alma runs on AWS. No region is named and the document is older than 2023, so current hosting is not confirmed. It is the only source."
+    sources:
+      - url: https://images.g2crowd.com/uploads/attachment/file/85640/Technology-Platform2018.pdf
+        updated_at: 2026-11-26
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is Alma Technologies, Inc. per its Terms of Use; ownership is unknown. The product is K-12 focused. AWS hosting comes from a 2018 document, the only source; no hosting country is named. The privacy policy, help, security and trust pages state no storage location, and no sub-processor list is published. Not to be confused with Ex Libris Alma or Alma Connect, which are different products. Hosting is not recorded."
+sources:
+  - url: https://www.getalma.com/alma-acquires-esp-solutions-group/
+    updated_at: 2026-11-25
+  - url: https://www.getalma.com/terms/
+    updated_at: 2026-11-26
+  - url: https://www.getalma.com/privacy-policy/
+    updated_at: 2026-11-26

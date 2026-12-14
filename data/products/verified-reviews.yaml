@@ -1,0 +1,19 @@
+id: verified-reviews
+name: Verified Reviews
+brands: [Avis Vérifiés, Skeepers]
+categories: [marketing]
+types: [customer-reviews]
+kind: service
+operator: skeepers
+website: https://en.verified-reviews.com
+description: Customer review collection service for online shops, sold through the Skeepers group.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting locations and sub-processors are not documented in public sources. Operator is the Skeepers group (Marseille); legal form is not confirmed."
+sources:
+  - url: https://en.verified-reviews.com/who-are-we/
+    updated_at: 2026-12-01

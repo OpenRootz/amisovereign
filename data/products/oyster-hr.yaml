@@ -1,0 +1,67 @@
+id: oyster-hr
+name: Oyster HR
+brands: [Oyster]
+categories: [hr]
+types: [employer-of-record]
+kind: service
+operator: oyster-hr
+website: https://www.oysterhr.com
+description: Global employment platform for hiring, paying and managing employees and contractors in many countries.
+hosting: [IE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Current sub-processor list: Amazon Web Services, Inc. for virtual data center services, 'Oyster's data is stored in Ireland'."
+    sources:
+      - url: https://legal.oysterhr.com/legal/subprocessors
+        updated_at: 2026-11-30
+      - url: https://www.oysterhr.com/es/security
+        updated_at: 2026-11-26
+  - org: google
+    role: other
+    data: content
+    notes: "Current sub-processor list: Google, LLC (G-Suite) for data collection, file storage and communication. No location given."
+    sources:
+      - url: https://legal.oysterhr.com/legal/subprocessors
+        updated_at: 2026-11-30
+  - org: box
+    role: other
+    data: content
+    notes: "Current sub-processor list: Box, Inc. for bulk uploading of payroll team member data for onboarding. No location given."
+    sources:
+      - url: https://legal.oysterhr.com/legal/subprocessors
+        updated_at: 2026-11-30
+  - org: snowflake
+    role: analytics
+    data: content
+    notes: "Current sub-processor list: Snowflake, Inc. for data analysis, including analysing messaging data with Snowflake Cortex AI. No location given."
+    sources:
+      - url: https://legal.oysterhr.com/legal/subprocessors
+        updated_at: 2026-11-30
+  - org: merge-api
+    role: other
+    data: content
+    notes: "Current sub-processor list: Merge API, Inc. for API-based data transfers between the Oyster platform and customer HRIS and payroll systems."
+    sources:
+      - url: https://legal.oysterhr.com/legal/subprocessors
+        updated_at: 2026-11-30
+  - org: zendesk
+    role: support
+    data: content
+    notes: "Current sub-processor list: Zendesk, Inc. for helpdesk ticketing and people partner communications."
+    sources:
+      - url: https://legal.oysterhr.com/legal/subprocessors
+        updated_at: 2026-11-30
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosted by AWS per Oyster's security page, but no AWS region or country is stated there. The trust and security pages and the Oyster AI information page name no location. Backups are made regularly with no location given. The current sub-processor list on the legal hub lists AWS with the remark 'Oyster's data is stored in Ireland'; it supersedes the DPA sub-processor list dated 2023-11-30, which carried the same remark. The list also names Google Workspace, Box, Snowflake, Merge, Slack, Zendesk, Courier and local payroll providers per country. Headquarters city conflicts across sources and is not recorded here. Data export is not stated."
+sources:
+  - url: https://legal.oysterhr.com/legal/subprocessors
+    updated_at: 2026-11-30
+  - url: https://www.oysterhr.com/ai-info-page
+    updated_at: 2026-11-25
+  - url: https://www.oysterhr.com/es/security
+    updated_at: 2026-11-26

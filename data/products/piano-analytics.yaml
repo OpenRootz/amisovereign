@@ -1,0 +1,26 @@
+id: piano-analytics
+name: Piano Analytics
+brands: [AT Internet]
+categories: [analytics]
+types: [web-analytics]
+kind: service
+operator: piano-software
+website: https://piano.io
+description: Analytics platform for digital audience and customer journey measurement, built from the former AT Internet product line.
+hosting: [US, JP]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Piano sub-processor table lists AWS for Piano Analytics with hosting in EU, USA and Japan. EU region country not named, so hosting records US and JP only."
+    sources: [{ url: https://www.piano.io/privacy-policy/, updated_at: 2026-12-01 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Piano acquired AT Internet in 2021 (Piano and AT Internet names used together). Piano privacy page lists AWS for Piano Analytics in EU, USA and Japan. The EU region is not given as a country, so it is not recorded."
+sources:
+  - url: https://www.piano.io/privacy-policy/
+    updated_at: 2026-12-01
+  - url: https://www.piano.io/about/
+    updated_at: 2026-12-01

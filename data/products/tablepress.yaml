@@ -1,0 +1,19 @@
+id: tablepress
+name: "TablePress"
+categories: [cms]
+kind: software
+operator: tablepress-software
+website: https://tablepress.org
+description: "WordPress table plugin."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: GPL-2.0
+self_hostable: true
+data_export: unknown
+sources:
+  - url: https://tablepress.org/impressum/
+    updated_at: 2026-12-14
+  - url: https://plugins.svn.wordpress.org/tablepress/trunk/readme.txt
+    updated_at: 2026-12-14

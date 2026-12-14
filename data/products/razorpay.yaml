@@ -1,0 +1,20 @@
+id: razorpay
+name: Razorpay
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: razorpay-software
+website: https://razorpay.com
+description: Indian payment gateway and payment services for merchants.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says data is stored in Razorpay's database but names no country or data centre. Payment aggregation is operated by Razorpay Payments Private Limited. No owners are stated in the cited sources. The buyer privacy notice gives no storage country (Bengaluru is only the registered office; affiliates are listed without locations). The security documents for customers give no location. Reseller and compliance-site claims of AWS Mumbai are not confirmed by Razorpay. No Razorpay sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://razorpay.com/buyer-privacy-notice/
+    updated_at: 2026-12-02
+  - url: https://razorpay.com/privacy/
+    updated_at: 2026-12-01

@@ -1,0 +1,25 @@
+id: airtable
+name: Airtable
+categories: [project-management]
+types: [nocode-database]
+kind: service
+operator: formagrid
+website: https://www.airtable.com
+description: Spreadsheet-database hybrid used to build and run work apps and workflows.
+hosting: [US, DE, IE, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.airtable.com/company/subprocessors, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: US or EU hosting chosen per organization (EU residency on Enterprise Scale plan, Frankfurt with backups in Dublin). Australia residency is referenced in the subprocessor list. Airtable was acquired by Bending Spoons (completion reported September 2026). AI providers listed by Airtable may process data when AI features are used.
+sources:
+  - url: https://www.airtable.com/company/subprocessors
+    updated_at: 2026-11-25
+  - url: https://www.airtable.com/company/data-residency-faqs
+    updated_at: 2026-11-25

@@ -1,0 +1,28 @@
+id: supabase
+name: Supabase
+categories: [hosting]
+types: [app-database]
+kind: service
+operator: supabase
+website: https://supabase.com
+description: Hosted Postgres database with auth, storage and APIs, built on open-source components.
+hosting: [US, CA, IE, GB, FR, DE, CH, SE, IN, SG, JP, KR, AU, BR]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://supabase.com/docs/guides/platform/regions, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: open-core
+license: Apache-2.0
+self_hostable: true
+data_export: open-format
+notes: "Each project has one primary region chosen by the customer among AWS regions; countries from the platform regions docs. Licence and self-hosting are not confirmed."
+sources:
+  - url: https://supabase.com/legal/subprocessors
+    updated_at: 2026-11-25
+  - url: https://supabase.com/regions
+    updated_at: 2026-11-25
+  - url: https://supabase.com/docs/guides/platform/regions
+    updated_at: 2026-11-26

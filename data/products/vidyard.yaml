@@ -1,0 +1,24 @@
+id: vidyard
+name: Vidyard
+categories: [video]
+types: [video-hosting, async-video]
+kind: service
+operator: buildscale
+website: https://www.vidyard.com
+description: Video hosting and sales-video platform based in Kitchener, Ontario.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://trust.vidyard.com, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The trust centre lists Amazon Web Services as infrastructure (role taken to be hosting). Hosting regions are not documented, and the sub-processor list is not public. Privacy policy: the services are hosted in the United States; some personal information may also be stored on servers in Canada."
+sources:
+  - url: "https://www.vidyard.com/legal/"
+    updated_at: 2026-11-25
+  - url: "https://www.vidyard.com/privacy/"
+    updated_at: 2026-11-26

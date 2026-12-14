@@ -1,0 +1,20 @@
+id: locaweb
+name: Locaweb
+categories: [hosting, mailbox]
+types: [web-hosting, servers, email-provider]
+kind: service
+operator: locaweb-servicos-de-internet
+website: https://www.locaweb.com.br
+description: Brazilian web hosting, cloud, VPS and business email provider.
+hosting: [BR]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The locaweb.com.br home page states that its servers are hosted with infrastructure in Brazil (VPS and dedicated-server offers). Exact facility locations are not documented. Sub-processors are not documented."
+sources:
+  - url: https://www.locaweb.com.br/
+    updated_at: 2026-12-02
+  - url: https://ri.lwsa.tech/composicao-acionaria
+    updated_at: 2026-12-02

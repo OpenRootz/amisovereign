@@ -1,0 +1,21 @@
+id: micromine
+name: Micromine
+brands: [Geobank, Origin, Beyond, Pitram]
+categories: [mining]
+types: [mine-planning, geological-modelling]
+kind: software
+operator: micromine
+website: https://www.micromine.com/
+description: Mining software suite for geology, resource modelling, mine planning and mining operations.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Acquired by Weir Group (completed April 2025). Product names are as listed on the vendor site; the deployment model is not recorded."
+sources:
+  - url: https://www.micromine.com/
+    updated_at: 2026-11-25
+  - url: https://www.mining.com/?p=1177786
+    updated_at: 2026-11-25

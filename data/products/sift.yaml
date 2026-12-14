@@ -1,0 +1,21 @@
+id: sift
+name: Sift
+brands: [Sift Science]
+categories: [payments]
+types: [fraud-prevention]
+kind: service
+operator: sift-science
+website: https://sift.com
+description: Fraud prevention and risk scoring service for online businesses, sold to e-commerce and payment companies.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Sift's pages describe a global data network but name no storage locations, so hosting is not recorded. No sub-processor list is published; the trust page is a hub without a sub-processor list or storage location. Not to be confused with Red Sift (OnDMARC), which is a different company."
+sources:
+  - url: https://sift.com/about
+    updated_at: 2026-12-01
+  - url: https://sift.com/service-privacy
+    updated_at: 2026-12-01

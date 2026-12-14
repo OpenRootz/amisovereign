@@ -1,0 +1,23 @@
+id: rival-tbw
+name: TBW (The Broker's Workstation)
+brands: [Rival BMS, The Broker's Workstation]
+categories: [insurance]
+types: [insurance-broker]
+kind: service
+operator: rival-insurance-technology
+website: https://insurance-canada.ca/insurtech-spotlight/rival-it/
+description: Broker management system for property and casualty brokers from Rival Insurance Technology, Toronto.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The vendor describes its platform as cloud-native. The Rival privacy policy is a Canadian privacy code with a SOC 2 badge and no data-location or hosting provider statement. The IT profile says only 'built on a modern, cloud-native architecture', with no region or provider. A claim that it 'runs on AWS in Canada' comes from the PolicyStream insurtech profile, a different product. A Broker Plus trust-centre page exists but is not confirmed to relate to this product. Hosting is not recorded."
+sources:
+  - url: "https://rivalit.com/privacy-policy/"
+    updated_at: 2026-12-02
+  - url: https://insurance-canada.ca/insurtech-spotlight/rival-it/
+    updated_at: 2026-11-25
+  - url: https://www.insurancebusinessmag.com/ca/news/technology/rival-insurance-technology-rolls-out-new-platform-495649.aspx
+    updated_at: 2026-11-25

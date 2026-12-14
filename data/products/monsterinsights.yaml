@@ -1,0 +1,20 @@
+id: monsterinsights
+name: MonsterInsights
+categories: [analytics]
+types: [wp-analytics]
+kind: software
+operator: awesome-motive
+website: https://www.monsterinsights.com
+description: WordPress analytics plugin that shows Google Analytics reports in the WordPress dashboard; free version on WordPress.org.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+self_hostable: true
+data_export: unknown
+notes: "The site terms name MonsterInsights, LLC as the operator; its parent Awesome Motive is named in company sources, which is used as operator here. The free version is listed on WordPress.org; the licence is not documented."
+sources:
+  - url: https://www.monsterinsights.com/terms-of-service/
+    updated_at: 2026-12-01
+  - url: https://wordpress.org/plugins/google-analytics-for-wordpress/
+    updated_at: 2026-12-01

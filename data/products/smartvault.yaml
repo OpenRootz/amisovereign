@@ -1,0 +1,23 @@
+id: smartvault
+name: SmartVault
+categories: [accounting, cloud-storage]
+kind: service
+operator: getbusy-plc
+website: https://www.smartvault.com
+description: "Document management and client portal for accounting firms, operated by GetBusy USA Corporation."
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.smartvault.com/security-and-compliance/security-faqs/", updated_at: 2026-11-26 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Policy names no storage location or hosting provider; service providers are 'based in the US'. Security FAQ: data is hosted on AWS across availability zones and stored in multiple geographic regions; regions are not named. The CCPA page and help-centre articles name no storage location. Hosting is not recorded."
+sources:
+  - url: "https://www.smartvault.com/privacy-policy/"
+    updated_at: 2026-11-25
+  - url: "https://www.smartvault.com/security-and-compliance/security-faqs/"
+    updated_at: 2026-11-26

@@ -1,0 +1,24 @@
+id: freshsales
+name: Freshsales
+categories: [crm]
+types: [crm]
+kind: service
+operator: freshworks
+website: https://www.freshworks.com
+description: Sales CRM from Freshworks.
+hosting: [US, AE, IN, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Freshworks' sub-processor list names AWS as primary cloud hosting for SaaS applications, in US, EU, Australia, India and Middle East regions (platform-wide, not Freshsales-specific).
+    sources: [{ url: "https://www.freshworks.com/privacy/sub-processor/", updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Data location is chosen at sign-up from the Freshworks data centres (US, EEA, UAE, India, Australia); the EEA country is not named, so it is not listed in hosting. Call recording audio is generated in the US before moving to the EEA; some account and billing data stays in the US. Sub-processor list is platform-wide."
+sources:
+  - url: https://www.freshworks.com/privacy/sub-processor/
+    updated_at: 2026-11-25

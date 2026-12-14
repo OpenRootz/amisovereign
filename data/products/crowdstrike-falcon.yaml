@@ -1,0 +1,38 @@
+id: crowdstrike-falcon
+name: CrowdStrike Falcon
+categories: [security]
+types: [endpoint-security]
+kind: service
+operator: crowdstrike
+website: https://www.crowdstrike.com
+description: Cloud-delivered endpoint protection and security platform (Falcon).
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "DNS check: api.crowdstrike.com resolves to AWS IP ranges (us-west-1). This shows where the web app is served from, not where data is stored."
+    sources:
+      - url: https://ip-ranges.amazonaws.com/ip-ranges.json
+        updated_at: 2026-11-26
+  - org: google
+    role: hosting
+    data: content
+    notes: "CrowdStrike announced Falcon running on Google Cloud, with US regional Google Cloud infrastructure offered for data-sovereignty needs. The scope per customer is not confirmed."
+    sources:
+      - url: https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-and-google-announce-falcon-platform-google-cloud
+        updated_at: 2026-11-25
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Regional clouds: a Saudi Arabia sovereign cloud is reported live; Saudi Arabia, India and the UAE were announced as planned in January 2026 (the press release names no cloud provider). A ServiceNow integration page lists CrowdStrike cloud identifiers US-1, US-2, EU-1, US-GOV-1 and US-GOV-2 but does not say where data is stored. A 2026 Schwarz Digits/STACKIT partnership runs Falcon on an EU-operated cloud, but no city or country is given. CrowdStrike's privacy notice excludes customer data and points to a Global Data Protection Agreement and the Trust Center. The sub-processor notification page is a subscription form and names no sub-processors or storage locations. Hosting is not recorded until per-region storage is documented."
+sources:
+  - url: https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-announces-new-regional-clouds-expand-secure-data-sovereignty
+    updated_at: 2026-11-25
+  - url: https://www.crowdstrike.com/en-us/press-releases/crowdstrike-announces-new-regional-clouds-to-expand-secure-data-sovereignty/
+    updated_at: 2026-11-26
+  - url: https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-and-schwarz-digits-partner-deliver-ai-native-and
+    updated_at: 2026-11-26
+  - url: https://www.crowdstrike.com/en-us/privacy-notice/
+    updated_at: 2026-11-26

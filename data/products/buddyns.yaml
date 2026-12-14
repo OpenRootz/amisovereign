@@ -1,0 +1,20 @@
+id: buddyns
+name: BuddyNS
+categories: [dns]
+types: [dns-hosting]
+kind: service
+operator: frontdam-gmbh
+website: https://www.buddyns.com
+description: Free and paid secondary DNS service that replicates a domain's existing DNS setup.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The About page does not say where DNS data or servers are located. The FAQ says servers run in a global cluster across Asia, Europe, the Middle East, North America and Oceania without naming countries, so hosting is not recorded. Secondary sources say the service is not a public resolver or a web host. BuddyNS publishes no sub-processor list."
+sources:
+  - url: https://www.buddyns.com/about
+    updated_at: 2026-12-01
+  - url: https://www.buddyns.com/faq
+    updated_at: 2026-12-02

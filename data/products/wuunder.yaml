@@ -1,0 +1,21 @@
+id: wuunder
+name: "Wuunder"
+brands: ["Paazl"]
+categories: [shipping]
+types: [shipping-platform, delivery-checkout, parcel-tracking, returns]
+kind: service
+operator: wuunder-nederland
+website: https://wuunder.com/en
+description: "Checkout, shipping, tracking and returns platform, formerly Paazl."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://wuunder.com/en/terms-and-conditions
+    updated_at: 2026-12-14
+  - url: https://wuunder.com/en/impressum
+    updated_at: 2026-12-14

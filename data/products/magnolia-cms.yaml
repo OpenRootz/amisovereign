@@ -1,0 +1,20 @@
+id: magnolia-cms
+name: Magnolia CMS
+categories: [cms]
+types: [enterprise-cms]
+kind: software
+operator: magnolia-international
+website: https://www.magnolia-cms.com
+description: Content management and digital experience platform from Magnolia, headquartered in Basel, Switzerland.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+self_hostable: true
+data_export: unknown
+notes: "Magnolia's About page calls it an open source pioneer; which parts are open source and under what licence is not stated there. Cloud hosting locations are not stated on its pages. Operator name is taken from the contact page."
+sources:
+  - url: https://www.magnolia-cms.com/about.html
+    updated_at: 2026-12-02
+  - url: https://www.magnolia-cms.com/about/contact.html
+    updated_at: 2026-12-02

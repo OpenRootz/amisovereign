@@ -1,0 +1,38 @@
+id: awork
+name: awork
+categories: [project-management]
+types: [project-management]
+kind: service
+operator: awork
+website: https://www.awork.com
+description: Project planning and team collaboration with timelines and task boards.
+hosting: [DE]
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://support.awork.com/de/articles/sub-prozessoren-and-datenflusse-3x9SMpdWaCX6", updated_at: 2026-11-30 }]
+  - org: intercom
+    role: support
+    data: content
+    sources: [{ url: "https://support.awork.com/de/articles/sub-prozessoren-and-datenflusse-3x9SMpdWaCX6", updated_at: 2026-11-30 }]
+  - org: google
+    role: ai
+    data: content
+    sources: [{ url: "https://support.awork.com/de/articles/sub-prozessoren-and-datenflusse-3x9SMpdWaCX6", updated_at: 2026-11-30 }]
+  - org: aws
+    role: ai
+    data: content
+    sources: [{ url: "https://support.awork.com/de/articles/sub-prozessoren-and-datenflusse-3x9SMpdWaCX6", updated_at: 2026-11-30 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The vendor says hosting is on ISO 27001 certified server locations in Europe, without naming a country. The sub-processor article names Microsoft Azure in Frankfurt (Germany West Central) and Berlin (Germany North) as primary hosting; Intercom (USA) for support; optional AI via Azure, Google Vertex AI (Belgium), Amazon Bedrock (EU) and TensorX (Ireland, Finland)."
+sources:
+  - url: https://www.awork.com/legal-and-privacy
+    updated_at: 2026-11-30
+  - url: https://www.awork.com/legal-and-privacy/imprint
+    updated_at: 2026-11-30
+  - url: "https://support.awork.com/de/articles/sub-prozessoren-and-datenflusse-3x9SMpdWaCX6"
+    updated_at: 2026-11-30

@@ -1,0 +1,21 @@
+id: telegram
+name: Telegram
+brands: [Telegram Messenger]
+categories: [messaging]
+types: [messenger]
+kind: service
+operator: telegram-messenger-inc
+website: https://telegram.org
+description: Cloud-based messaging app with groups, channels and optional end-to-end encrypted secret chats.
+hosting: [NL]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says data of users who signed up from the EEA or UK is stored only on servers in the Netherlands. For other users it says servers are distributed worldwide and does not list the countries, so hosting is incomplete. Client source openness is not documented."
+sources:
+  - url: https://telegram.org/privacy
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Telegram_(software)
+    updated_at: 2026-12-01

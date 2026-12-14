@@ -1,0 +1,20 @@
+id: deepinfra
+name: DeepInfra
+categories: [ai]
+types: [ai-models]
+kind: service
+operator: deepinfra
+website: https://deepinfra.com
+description: Hosted inference API for open and custom AI models, run on its own GPUs.
+hosting: [US]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says data may be stored and processed in the United States (no other countries named). Advertises a zero-retention policy and SOC 2 / ISO 27001 certification. Cloud providers not named; Stripe processes payments only."
+dependencies: []
+sources:
+  - url: https://deepinfra.com/privacy
+    updated_at: 2026-11-25
+  - url: https://deepinfra.com
+    updated_at: 2026-11-25

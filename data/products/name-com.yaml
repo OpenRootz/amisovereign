@@ -1,0 +1,22 @@
+id: name-com
+name: Name.com
+categories: [dns]
+types: [domain-registrar]
+kind: service
+operator: identity-digital
+website: https://www.name.com
+description: "ICANN-accredited domain registrar and DNS service, part of Identity Digital."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Ownership chain: Demand Media (2013), Rightside (2014), Donuts, now Identity Digital. Wikipedia and a secondary source disagree on the acquisition date. The Name.com privacy policy names no storage country, data centre or provider and only points to Identity Digital. The DigitalOcean data-centre list is on the cloud-hosting page, which sells website hosting, not the domain or DNS service. No sub-processor list is documented. Hosting is not recorded."
+sources:
+  - url: https://www.identity.digital/company
+    updated_at: 2026-12-01
+  - url: https://www.name.com/management/
+    updated_at: 2026-12-01
+  - url: https://www.name.com/privacy-policy
+    updated_at: 2026-12-02

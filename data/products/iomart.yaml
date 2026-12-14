@@ -1,0 +1,20 @@
+id: iomart
+name: iomart
+categories: [hosting]
+types: [colocation, managed-cloud]
+kind: service
+operator: iomart-group-plc
+website: https://www.iomart.com
+description: UK cloud, managed hosting and data centre services provider, listed on AIM.
+hosting: [GB]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site offers secure UK hosting and colocation services from its Data Centres section; GB is recorded from that. Locations of cloud products beyond the UK are not documented."
+sources:
+  - url: https://www.iomart.com/legal/
+    updated_at: 2026-12-01
+  - url: https://www.iomart.com/privacy-policy/
+    updated_at: 2026-12-01

@@ -1,0 +1,18 @@
+id: ebay
+name: eBay
+categories: [ecommerce]
+types: [marketplace]
+kind: service
+operator: ebay-inc
+website: https://www.ebay.com
+description: Online marketplace where private and business sellers list and sell goods to buyers.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator depends on region: the privacy notice names eBay Inc. (US) for most services, eBay GmbH (EU), eBay (UK) Limited, eBay Canada Limited, eBay Singapore Services and eBay Marketplaces GmbH (Switzerland, other countries). The notice says personal data may be transferred anywhere and names no data storage countries. It mentions data centres only as physical security. The GDPR page lists device-storage (cookie) vendors, not hosting, and the payments terms are about the Payments service. No customer-facing sub-processor list is published; a supplier data processing addendum has an authorized subprocessor appendix whose content is not public. Hosting is not recorded."
+sources:
+  - url: https://www.ebay.com/help/policies/member-behaviour-policies/user-privacy-notice-privacy-policy?id=4260
+    updated_at: 2026-12-01

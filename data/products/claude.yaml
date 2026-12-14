@@ -1,0 +1,45 @@
+id: claude
+name: Claude
+brands: [Claude.ai, Claude API]
+categories: [ai]
+types: [ai-assistant, ai-models]
+kind: service
+operator: anthropic
+website: https://claude.ai
+description: Anthropic's AI assistant and model API.
+hosting: [US]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://trust.anthropic.com/
+        updated_at: 2026-11-25
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://trust.anthropic.com/
+        updated_at: 2026-11-25
+  - org: microsoft
+    role: hosting
+    data: content
+    sources:
+      - url: https://trust.anthropic.com/
+        updated_at: 2026-11-25
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    sources:
+      - url: https://trust.anthropic.com/
+        updated_at: 2026-11-25
+notes: 'Anthropic docs: workspace geo (where data is stored at rest) is currently only "us" for the Claude API; inference_geo can be "us" or "global" (global may run anywhere). No non-US storage option is documented, and the claude.ai consumer storage location is not stated. Trust centre sub-processors: Google Cloud Platform, AWS, Microsoft Azure and Cloudflare, each listed as worldwide with no country list; Parallel Web Systems and hCaptcha were added in October 2026. Data export is not documented.'
+sources:
+  - url: https://trust.anthropic.com/
+    updated_at: 2026-11-25
+  - url: https://platform.claude.com/docs/en/build-with-claude/data-residency
+    updated_at: 2026-11-26

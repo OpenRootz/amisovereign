@@ -1,0 +1,18 @@
+id: fieldguide
+name: Fieldguide
+categories: [accounting]
+types: [audit]
+kind: service
+operator: fieldguide
+website: https://www.fieldguide.com
+description: Audit and accounting software platform for audit firms, run by Fieldguide, Inc.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says personal data is transferred to and processed in the United States. The cloud host is not named in the policy, and no sub-processor list is available."
+sources:
+  - url: https://www.fieldguide.com/privacy-policy
+    updated_at: 2026-11-25

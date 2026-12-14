@@ -1,0 +1,21 @@
+id: okta
+name: Okta
+categories: [identity]
+types: [login-sso]
+kind: service
+operator: okta
+website: https://www.okta.com
+description: Cloud identity service for single sign-on, multi-factor authentication and user lifecycle management.
+hosting: [US, CA, IN, JP, AU]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Okta lists cells in the US, Canada, India, Japan and Australia, plus an EMEA cell whose countries are not named on the page; a UK cell was announced. Customers choose the cell. Disaster recovery can fail over across regions, so backups may sit outside the primary cell's country. Auth0 is a separate product."
+sources:
+  - url: https://okta.com/okta-data-residency
+    updated_at: 2026-11-25
+  - url: https://www.okta.com/en-gb/newsroom/press-releases/okta-expands-regional-identity-infrastructure-in-uk/
+    updated_at: 2026-11-25

@@ -1,0 +1,18 @@
+id: fourthwall
+name: Fourthwall
+categories: [ecommerce]
+types: [merch, digital-products]
+kind: service
+operator: fourthwall-inc
+website: https://fourthwall.com
+description: Hosted store and creator-commerce platform for merchandise and digital products.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says the services are hosted in the United States and data may be transferred to other countries; named sub-processors not listed. Payment providers named: Stripe and PayPal."
+sources:
+  - url: https://fourthwall.com/privacy-policy
+    updated_at: 2026-12-01

@@ -1,0 +1,33 @@
+id: synthesia
+name: Synthesia
+categories: [ai]
+types: [ai-media]
+kind: service
+operator: synthesia
+website: https://www.synthesia.io
+description: AI video generation platform that creates talking-avatar videos from text.
+hosting: [IE, DE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Security page says storage and processing run on AWS; customer data in Ireland, secondary backups in Frankfurt. Also named in the privacy policy as a verification vendor for avatar submissions.
+    sources:
+      - url: https://www.synthesia.io/legal/security-practices
+        updated_at: 2026-11-26
+      - url: https://www.synthesia.io/legal/subprocessors
+        updated_at: 2026-11-26
+      - url: https://www.synthesia.io/privacy-policy
+        updated_at: 2026-11-25
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Security practices page: customer data stored in the EU in AWS data centers in Ireland; operational backups in Ireland, secondary backups in AWS Frankfurt. Other sub-processors (MongoDB Ireland, Mux US, Modal US, Baseten US, ClickHouse US, Google, Microsoft, OpenAI for script processing) are on the list but not recorded as dependencies. Data export not confirmed."
+sources:
+  - url: https://www.synthesia.io/legal/security-practices
+    updated_at: 2026-11-26
+  - url: https://www.synthesia.io/legal/subprocessors
+    updated_at: 2026-11-26
+  - url: https://www.synthesia.io/privacy-policy
+    updated_at: 2026-11-25

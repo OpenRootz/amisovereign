@@ -1,0 +1,23 @@
+id: teamviewer-meeting
+name: TeamViewer Meeting
+brands: [TeamViewer]
+categories: [video]
+types: [video-meetings]
+kind: service
+operator: teamviewer-germany
+website: https://www.teamviewer.com/en/meeting/
+description: Online meeting and video conferencing product from TeamViewer.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is TeamViewer Germany GmbH per the imprint. The parent TeamViewer SE is not linked as owner because the imprint does not state it. The trust centre and meeting pages give no hosting location. DPA Annex 3 (version of 27 July 2026) lists third-party sub-processors Anexia, Microsoft, IBM, PlusServer, Alibaba, Genie9 and AWS, and hosting providers such as Microsoft Ireland, Google Ireland, Hetzner and Amazon Web Services EMEA. Its Location column is the company address, with no purpose or storage location. The EU hosting tag appears only on the MongoDB and Workato rows, and DEX services say 'hosting locations as agreed'. No storage statement covers TeamViewer Meeting, so hosting and dependencies are not recorded."
+sources:
+  - url: https://www.teamviewer.com/impressum
+    updated_at: 2026-11-30
+  - url: https://www.teamviewer.com/en/trust-center/
+    updated_at: 2026-11-30
+  - url: "https://media.teamviewer.com/is/content/teamviewergmbh/teamviewer/central-image-hub/pdf/en/teamviewer-dpa-annex-3-subprocessor-list-en.pdf"
+    updated_at: 2026-11-30

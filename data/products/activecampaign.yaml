@@ -1,0 +1,28 @@
+id: activecampaign
+name: ActiveCampaign
+categories: [email-sending, marketing, crm]
+types: [newsletter, marketing-automation, crm]
+kind: service
+operator: activecampaign
+website: https://www.activecampaign.com
+description: Email marketing, automation and CRM platform from Chicago.
+hosting: [US, AU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.activecampaign.com/legal/subprocessors
+        updated_at: 2026-11-25
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "AWS stores data in US, EU and Australia (sub-processor page, updated 2026-04-02). Customers are assigned to a regional data center from their account GEO IP and cannot choose it. The EU data center country is not named in the sources, so EU is not listed in hosting. Affiliates in Ireland, Australia, Brazil, Costa Rica, Poland, Mexico and the US may access data for sales and support. Snowflake (data warehouse) is also a sub-processor and is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/ActiveCampaign
+    updated_at: 2026-11-25
+  - url: https://www.activecampaign.com/legal/subprocessors
+    updated_at: 2026-11-25
+  - url: https://www.activecampaign.com/data-centers
+    updated_at: 2026-11-25

@@ -1,0 +1,22 @@
+id: marfeel
+name: Marfeel
+categories: [analytics]
+types: [publisher-analytics]
+kind: service
+operator: marfeel-solutions
+website: https://www.marfeel.com
+description: Mobile optimization and monetization platform for publishers, including audience analytics.
+hosting: [EU]
+dependencies:
+  - org: scaleway
+    role: hosting
+    data: content
+    sources: [{ url: https://www.marfeel.com/privacy/marfeel-saas-privacy-policy, updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says the servers that host the database are located within the EU and are run by Scaleway SAS, so hosting is EU. The policy covers Compass end-user data and names no country. Data may occasionally be processed outside the EU by approved sub-processors."
+sources:
+  - url: https://www.marfeel.com/privacy/marfeel-saas-privacy-policy
+    updated_at: 2026-12-02

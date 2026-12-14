@@ -1,0 +1,18 @@
+id: return-prime
+name: "Return Prime"
+categories: [shipping]
+types: [returns]
+kind: service
+operator: appsdart-solutions
+website: https://www.returnprime.com
+description: "Returns management app for Shopify."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://www.returnprime.com/terms-of-service
+    updated_at: 2026-12-14

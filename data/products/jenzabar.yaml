@@ -1,0 +1,32 @@
+id: jenzabar
+name: Jenzabar
+brands: [Jenzabar One]
+categories: [education]
+types: [university-administration]
+kind: service
+operator: jenzabar
+website: https://www.jenzabar.com
+description: ERP and student information systems for higher education institutions.
+hosting: []
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    notes: "Jenzabar Cloud Services product sheet: Jenzabar 'migrate and manage your critical IT systems at top-tier Google Cloud commercial data centers'; Jenzabar Cloud Hosting uses Google Cloud data centers. No region named."
+    sources:
+      - url: https://www.jenzabar.com/product-sheet/jenzabar-cloud-services
+        updated_at: 2026-11-30
+  - org: google
+    role: analytics
+    data: metadata
+    sources: [{ url: https://www.jenzabar.com/privacy-policy, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says personal information may be transferred to the US and other countries and that Jenzabar provides hosting services, without naming locations or a hosting provider. Google Analytics on the website receives usage data (cookies, IP address). It names AI providers (OpenAI, Databricks, Google) as possible sub-processors for AI features and says data is on secure cloud servers with no provider or country. Jenzabar's live Cloud Services product sheet says hosted systems run in Google Cloud data centers; earlier sources named IBM Cloud (an IBM case study archived December 2021 and an IBM blog of 5 August 2020) and are outdated. No region is named, so hosting is not recorded. A secondary source claims a move to Google Cloud, which matches the product sheet. No public sub-processor list is published."
+sources:
+  - url: https://www.jenzabar.com/privacy-policy
+    updated_at: 2026-12-02
+  - url: https://www.jenzabar.com/product-sheet/jenzabar-cloud-services
+    updated_at: 2026-11-30

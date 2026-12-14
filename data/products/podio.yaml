@@ -1,0 +1,26 @@
+id: podio
+name: Podio
+categories: [project-management, developer]
+types: [project-management, low-code]
+kind: service
+operator: progress-software
+website: https://podio.com
+description: Low-code work management and collaboration platform for custom workspaces.
+hosting: [IE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.progress.com/podio/documentation/using-podio/faqs/where-is-data-hosted", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Progress Software completed the purchase of ShareFile and Podio on 31 October 2024 (per Wikipedia) and runs Podio as an independent product line; Podio site footer shows Progress Software Corporation copyright. Podio was founded in Denmark and acquired by Citrix in 2012. Hosting not documented. Progress documentation: all customer-uploaded data and Workflow Automations are hosted on AWS in Dublin, Ireland; backups go to a separate AWS data centre."
+sources:
+  - url: "https://en.wikipedia.org/wiki/Podio"
+    updated_at: 2026-11-25
+  - url: "https://podio.com/site/privacy"
+    updated_at: 2026-11-25
+  - url: "https://www.progress.com/podio/documentation/using-podio/faqs/where-is-data-hosted"
+    updated_at: 2026-11-26

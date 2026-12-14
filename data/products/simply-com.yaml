@@ -1,0 +1,21 @@
+id: simply-com
+name: Simply.com
+brands: [UnoEuro]
+categories: [hosting, dns, mailbox]
+types: [web-hosting, domain-registrar, email-provider]
+kind: service
+operator: simply-com-as
+website: https://www.simply.com
+description: Danish domain, website hosting and email provider, part of team.blue.
+hosting: [DK]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says personal data is stored on its own servers in physical data centres in Denmark. Former name UnoEuro (Simply's about page)."
+sources:
+  - url: https://www.simply.com/en/privacy-policy/
+    updated_at: 2026-12-01
+  - url: https://www.simply.com/en/about/
+    updated_at: 2026-12-01

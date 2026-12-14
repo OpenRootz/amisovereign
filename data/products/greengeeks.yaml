@@ -1,0 +1,23 @@
+id: greengeeks
+name: GreenGeeks
+categories: [hosting]
+types: [web-hosting]
+kind: service
+operator: greengeeks
+website: https://www.greengeeks.com
+description: Web hosting provider marketing renewable-energy-matched data centres.
+hosting: [US, CA, NL, SG]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The data-centre pages do not list countries. Operator country is not confirmed. The privacy page says information GreenGeeks collects is hosted on servers located in the United States unless otherwise provided, and the data-centre page says customers choose where their hosting is provisioned (Chicago, Montreal, Amsterdam, Singapore), so hosting is customer choice: US, CA, NL, SG."
+sources:
+  - url: https://www.greengeeks.com/legal/privacy/
+    updated_at: 2026-12-02
+  - url: https://www.greengeeks.com/about/data-center/
+    updated_at: 2026-12-02
+  - url: https://www.greengeeks.com/
+    updated_at: 2026-12-01

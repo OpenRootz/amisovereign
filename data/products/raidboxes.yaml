@@ -1,0 +1,20 @@
+id: raidboxes
+name: Raidboxes
+categories: [hosting]
+types: [web-hosting, managed-wordpress]
+kind: service
+operator: raidboxes-gmbh
+website: https://raidboxes.io
+description: Managed WordPress and web hosting for agencies and businesses.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The security page states the server location is Germany ('Serverstandort in Deutschland'); no provider is named."
+sources:
+  - url: https://raidboxes.io/de/sicherheit
+    updated_at: 2026-11-30
+  - url: https://raidboxes.io/de/impressum
+    updated_at: 2026-11-30

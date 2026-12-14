@@ -1,0 +1,31 @@
+id: lottiefiles
+name: LottieFiles
+categories: [design]
+kind: service
+operator: design-barn
+website: https://lottiefiles.com
+description: Platform to create, share and manage Lottie animations.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Primary infrastructure, per the security FAQ. No region named."
+    sources: [{ url: https://lottiefiles.com/security, updated_at: 2026-11-26 }]
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    notes: "Used to serve content. Not stated whether files are cached."
+    sources: [{ url: https://lottiefiles.com/security, updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The security FAQ says LottieFiles primarily uses AWS and uses Cloudflare to serve content; no storage regions are named. The privacy policy's sub-processor table lists AWS and Cloudflare for hosting, storage and security, and Google (Gemini, USA) for Lottie AI features. An archived security page (2026 snapshot) names AWS and Cloudflare with no regions. Operator is Design Barn Inc. per the site footer. The Lottie AI privacy page says 'Lottie AI is hosted on Amazon Web Services. Your data is processed in the United States, including by our AI providers.' That covers the Lottie AI feature only, not the platform, so hosting is not recorded."
+sources:
+  - url: https://lottiefiles.com/page/terms-and-conditions
+    updated_at: 2026-11-26
+  - url: https://lottiefiles.com/page/privacy-policy
+    updated_at: 2026-11-26
+  - url: https://lottiefiles.com/security
+    updated_at: 2026-11-26

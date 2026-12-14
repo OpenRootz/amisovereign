@@ -1,0 +1,20 @@
+id: thunderbird
+name: Mozilla Thunderbird
+categories: [email-client]
+types: [email-client]
+kind: software
+operator: mzla-technologies
+website: https://www.thunderbird.net
+description: Free, open-source desktop email client developed by MZLA Technologies, a subsidiary of the Mozilla Foundation.
+hosting: []
+dependencies: []
+encryption: transport
+open_source: full
+license: MPL-2.0
+self_hostable: false
+data_export: open-format
+sources:
+  - url: https://www.mozilla.org/en-US/about/leadership/mzla-technologies-corp/
+    updated_at: 2026-11-25
+  - url: https://blog.thunderbird.net/2020/01/thunderbirds-new-home/
+    updated_at: 2026-11-25

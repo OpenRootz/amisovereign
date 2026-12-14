@@ -1,0 +1,22 @@
+id: scaleway
+name: Scaleway
+brands: [Online.net]
+categories: [hosting]
+types: [cloud-platform]
+kind: service
+operator: scaleway
+website: https://www.scaleway.com
+description: French cloud provider offering compute, storage and managed services from its own data centres.
+hosting: [FR, NL, PL, IT]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Paris-area sites are documented on Wikipedia. Amsterdam and Warsaw regions come from a third-party cloud directory; Italy from a Scaleway news item. Dependencies are not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/Scaleway
+    updated_at: 2026-11-25
+  - url: https://www.scaleway.com/news/scaleway-part-of-the-iliad-group-launches-a-new-cloud-region-in-italy/
+    updated_at: 2026-11-25

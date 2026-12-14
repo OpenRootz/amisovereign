@@ -1,0 +1,18 @@
+id: alipay
+name: Alipay
+categories: [payments]
+types: [payment-method]
+kind: service
+operator: ant-group
+website: https://www.alipay.com
+description: Chinese mobile and online payment platform run by Ant Group.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Parent Ant Group is headquartered in Hangzhou; Alipay's headquarters moved to Pudong, Shanghai in 2015 per Wikipedia. No owner is recorded because Ant's 2023 restructuring left no controlling shareholder. global.alipay.com names no legal entity or data location, and no sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/Alipay
+    updated_at: 2026-12-01

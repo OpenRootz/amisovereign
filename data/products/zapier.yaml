@@ -1,0 +1,31 @@
+id: zapier
+name: Zapier
+categories: [automation]
+types: [workflow-automation]
+kind: service
+operator: zapier-inc
+website: https://zapier.com
+description: No-code automation platform that connects web apps through triggers and actions.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://zapier.com/legal/subprocessors
+        updated_at: 2026-11-25
+  - org: openai
+    role: ai
+    data: content
+    notes: Used by AI features; Zapier notes OpenAI zero-day retention applies.
+    sources:
+      - url: https://zapier.com/legal/subprocessors
+        updated_at: 2026-11-25
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Sub-processor list places nearly all processing in the USA (Meta also lists other countries). Hosting list is based on processing locations, not a stated storage region. Affiliates in AU, CA, IE, IN and UK are listed.
+sources:
+  - url: https://zapier.com/legal/subprocessors
+    updated_at: 2026-11-25

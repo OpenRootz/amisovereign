@@ -1,0 +1,21 @@
+id: bloomberg-terminal
+name: Bloomberg Terminal
+brands: [Bloomberg Professional Service]
+categories: [banking]
+types: [market-data]
+kind: service
+operator: bloomberg
+website: https://www.bloomberg.com
+description: Financial data, analytics and trading software subscription sold by Bloomberg L.P.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Bloomberg's operational-resilience page (archived copy, 2025, DORA data-location section) says data centres dedicated solely to Bloomberg products, services and operations are located in the northeastern United States. A Terminal-specific region is not confirmed; other facilities and cloud-delivered enterprise data services (not the Terminal) may use third-party regions."
+sources:
+  - url: https://en.wikipedia.org/wiki/Bloomberg_L.P.
+    updated_at: 2026-11-25
+  - url: https://web.archive.org/web/20251013221742/https://www.bloomberg.com/professional/support/operational-resilience
+    updated_at: 2025-10-13

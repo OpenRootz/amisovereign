@@ -1,0 +1,20 @@
+id: shopline
+name: SHOPLINE
+categories: [ecommerce]
+types: [online-shop]
+kind: service
+operator: shopline
+website: https://shopline.com
+description: "Hosted e-commerce and omnichannel retail platform, strong in Asia."
+hosting: [SG]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Owner per PitchBook (JOYY consolidates SHOPLINE). The contracting entity varies by country and is not confirmed. The DPA allows sub-processors without naming them. The SHOPLINE privacy statement on shopline.my says 'Where we store personal information: in principle we will store your personal information in Singapore', with transfers to other regions for statistical purposes. It concerns personal information and comes from a regional domain, but the wording appears platform-wide, so Singapore is recorded with that uncertainty. AWS Virginia is named only for a third-party migration plugin."
+sources:
+  - url: https://pitchbook.com/profiles/company/94835-44
+    updated_at: 2026-12-02
+  - url: https://www.shopline.my/privacy
+    updated_at: 2026-12-05

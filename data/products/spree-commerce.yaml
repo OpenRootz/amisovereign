@@ -1,0 +1,20 @@
+id: spree-commerce
+name: Spree Commerce
+categories: [ecommerce]
+types: [online-shop, enterprise-shop]
+kind: software
+operator: vendo-connect
+website: https://spreecommerce.org
+description: Open-source headless e-commerce platform with REST APIs for storefronts and back-office systems, built on Ruby on Rails.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+notes: "Operator is the entity named in the Spree Commerce privacy policy (Vendo Connect Inc.). The hosted offering is not recorded as a separate product. Licence not confirmed."
+sources:
+  - url: https://spreecommerce.org/privacy-policy/
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Spree_Commerce
+    updated_at: 2026-12-01

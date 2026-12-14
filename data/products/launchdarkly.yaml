@@ -1,0 +1,25 @@
+id: launchdarkly
+name: LaunchDarkly
+categories: [developer, analytics]
+types: [feature-flags, ab-testing]
+kind: service
+operator: catamorphic
+website: https://launchdarkly.com
+description: "Feature management and experimentation platform."
+hosting: [US, DE]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://launchdarkly.com/docs/home/infrastructure/eu, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "EU instance in AWS Frankfurt (eu-central-1); monitoring (Datadog) and CDN (Fastly) still operate from the US."
+sources:
+  - url: https://launchdarkly.com/docs/home/infrastructure/eu
+    updated_at: 2026-11-25
+  - url: https://launchdarkly.com/policies/privacy/
+    updated_at: 2026-11-25

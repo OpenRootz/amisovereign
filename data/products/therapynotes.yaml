@@ -1,0 +1,18 @@
+id: therapynotes
+name: TherapyNotes
+categories: [healthcare]
+types: [therapy-practice]
+kind: service
+operator: therapynotes
+website: https://www.therapynotes.com
+description: Cloud behavioral health EHR, scheduling and billing software for therapy practices.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting location, cloud provider and sub-processors are not documented in public sources. The 2018 data-centre blog post gives no location. A secondary mention of Microsoft Azure is not confirmed by a primary page. The user terms say 'TherapyNotes' Services are based in the United States', which is not a statement of where customer data is stored. Hosting is not recorded."
+sources:
+  - url: https://www.therapynotes.com/
+    updated_at: 2026-11-25

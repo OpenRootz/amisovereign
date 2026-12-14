@@ -1,0 +1,28 @@
+id: salesforce-marketing-cloud
+name: Salesforce Marketing Cloud Account Engagement
+brands: [Pardot, Marketing Cloud Account Engagement]
+categories: [marketing, email-sending]
+types: [marketing-automation, newsletter]
+kind: service
+operator: salesforce
+website: https://www.salesforce.com
+description: B2B marketing automation and email (formerly Pardot), part of Salesforce.
+hosting: [US, IE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Hosting provider for all functionality (United States); Einstein Send Time Optimization and Engagement Frequency are also hosted in Ireland; CloudFront is the CDN.
+    sources:
+      - { url: https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/misc/salesforce-infrastructure-and-subprocessors.pdf, updated_at: 2026-11-26 }
+      - { url: https://compliance.salesforce.com/services/marketing-cloud-account-engagement, updated_at: 2026-11-25 }
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: "Salesforce's infrastructure and sub-processors document (Nov 2026 version) lists Amazon Web Services, Inc. as hosting provider for all Account Engagement functionality in the United States, with Ireland added for the Einstein Send Time Optimization and Engagement Frequency features, and CloudFront as global CDN. Optional generative AI features use OpenAI (US) with failover to Microsoft Azure and AWS hosting in several countries (not recorded as dependencies). No customer region choice is documented for this product."
+sources:
+  - url: https://compliance.salesforce.com/services/marketing-cloud-account-engagement
+    updated_at: 2026-11-25
+  - url: https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/misc/salesforce-infrastructure-and-subprocessors.pdf
+    updated_at: 2026-11-26

@@ -1,0 +1,18 @@
+id: kubra
+name: KUBRA
+categories: [payments]
+types: [bill-presentment]
+kind: service
+operator: kubra
+website: https://www.kubra.com
+description: Bill presentment, payment, notification and outage-communication services for utilities and other billers.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy notice says services are intended for US users and data is transferred to the United States and other countries. The EU supplemental section says KUBRA operates its Services from the United States and Canada, and that personal information 'will be transferred to the United States and other countries'. These are operating-location and transfer statements, not storage statements. No storage location or sub-processor is named, so hosting is not recorded."
+sources:
+  - url: https://www.kubra.com/privacy-policy
+    updated_at: 2026-11-25

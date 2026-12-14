@@ -1,0 +1,20 @@
+id: afterpay
+name: Afterpay
+categories: [payments]
+types: [buy-now-pay-later]
+kind: service
+operator: afterpay
+website: https://www.afterpay.com
+description: Buy-now-pay-later service that integrates with merchant checkouts.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Owned by Block since January 2022. The US privacy policy and the merchant privacy notice name no storage or hosting location for customer data and no sub-processors. The merchant notice says data 'may be transferred to or stored in' several countries, which is not a hosting statement. The help-centre page names only operating countries, not data locations. Hosting is not recorded."
+sources:
+  - url: https://www.afterpay.com/en-US/privacy-policy
+    updated_at: 2026-12-05
+  - url: https://en.wikipedia.org/wiki/Afterpay
+    updated_at: 2026-11-25

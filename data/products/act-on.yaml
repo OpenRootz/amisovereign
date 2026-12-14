@@ -1,0 +1,20 @@
+id: act-on
+name: Act-On
+categories: [marketing, email-sending]
+types: [marketing-automation, newsletter]
+kind: service
+operator: banzai-international
+website: https://www.act-on.com
+description: Marketing automation and email marketing platform, acquired by Banzai in 2025.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Wikipedia says Boston Capital Ventures acquired Act-On in February 2024. No other source confirms this, so the claim is treated as unconfirmed; the 2025 Banzai deal is documented. The privacy policy (act-on.com/privacy-policy/) says 'All information processed by us may be transferred, processed, and stored anywhere in the world', which names no location. An Act-On GDPR FAQ says it keeps a sub-processor list and a Data Processing Addendum, neither stating a hosting location. An older 2014 security PDF is reported to name the US, Germany and Ireland, but this is not confirmed. Hosting is not recorded."
+sources:
+  - url: https://www.geekwire.com/2025/banzai-to-buy-act-on-software-for-53-2m-in-latest-acquisition-for-seattle-marketing-tech-company/
+    updated_at: 2026-12-01
+  - url: https://www.demandgenreport.com/industry-news/news-brief/banzai-international-acquires-act-on-software/48816/
+    updated_at: 2026-12-01

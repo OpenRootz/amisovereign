@@ -1,0 +1,24 @@
+id: sendcloud
+name: Sendcloud
+categories: [shipping]
+types: [shipping-platform, parcel-tracking, returns]
+kind: service
+operator: sendcloud
+website: https://www.sendcloud.com
+description: Shipping platform for e-commerce merchants offering multi-carrier labels, tracking and returns, run from the Netherlands.
+hosting: [DE, SE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.sendcloud.com/security/, updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says some processors are outside the EU/EEA, unnamed. The security page says the data is hosted across multiple availability zones in Frankfurt, Germany, on Amazon Web Services EU Central and EU North regions (AWS EU North is the Stockholm region), so DE and SE are recorded."
+sources:
+  - url: https://www.sendcloud.com/privacy-policy/
+    updated_at: 2026-12-01
+  - url: https://www.sendcloud.com/security/
+    updated_at: 2026-12-02

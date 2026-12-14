@@ -1,0 +1,28 @@
+id: snyk
+name: Snyk
+categories: [security, developer]
+kind: service
+operator: snyk
+website: https://snyk.io
+description: "Developer security platform (code, dependency, container and IaC scanning)."
+hosting: [US, DE, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://snyk.io/policies/subprocessors/, updated_at: 2026-11-25 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://snyk.io/policies/subprocessors/, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "US, EU (Frankfurt) and AU regions; non-US residency reportedly requires an Enterprise plan. Default US tenant appears to run on Google Cloud."
+sources:
+  - url: https://snyk.io/policies/subprocessors/
+    updated_at: 2026-11-25
+  - url: https://docs.snyk.io/snyk-data-and-governance/regional-hosting-and-data-residency
+    updated_at: 2026-11-25

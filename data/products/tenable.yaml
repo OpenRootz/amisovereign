@@ -1,0 +1,45 @@
+id: tenable
+name: Tenable
+brands: [Tenable One, Nessus, Tenable.io, Tenable.sc]
+categories: [security]
+types: [vulnerability-management]
+kind: service
+operator: tenable
+website: https://www.tenable.com
+description: Vulnerability management and exposure management platform, including the Nessus scanner and Tenable One cloud service.
+hosting: [US, DE, GB, SG, CA, AU, JP, BR, IN, AE]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.tenable.com/gdpr-alignment/third-party-data-sub-processors
+        updated_at: 2026-11-26
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: Hosts Tenable Identity Exposure (Azure) and individual customer instances; locations listed include France, Ireland, Netherlands, Hong Kong, England, Australia, Singapore, United States, UAE and India.
+    sources:
+      - url: https://www.tenable.com/gdpr-alignment/third-party-data-sub-processors
+        updated_at: 2026-11-26
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    sources:
+      - url: https://www.tenable.com/gdpr-alignment/third-party-data-sub-processors
+        updated_at: 2026-11-26
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy notice says personal data is processed in the US and other countries where affiliates operate. The sub-processor page lists AWS hosting for Tenable Vulnerability Management and customer data containers at the locations above; it presents them as alternatives and does not say which applies to a given customer. Region choice is fixed at purchase (service guide). Cloud Exposure is multi-tenant on AWS; Identity Exposure runs on Azure. Hosting list comes from the sub-processor page, so it may include regions not offered for every product. Nessus is a separate self-hosted product not covered here."
+sources:
+  - url: https://www.tenable.com/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Tenable_Holdings
+    updated_at: 2026-11-25
+  - url: https://www.tenable.com/gdpr-alignment/third-party-data-sub-processors
+    updated_at: 2026-11-26
+  - url: https://docs.tenable.com/other/service-description-guide/Content/cloudplatform/cloud-region-availability.htm
+    updated_at: 2026-11-26

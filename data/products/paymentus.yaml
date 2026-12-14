@@ -1,0 +1,20 @@
+id: paymentus
+name: Paymentus
+categories: [payments]
+types: [bill-presentment]
+kind: service
+operator: paymentus-holdings
+website: https://www.paymentus.com
+description: Online bill payment and electronic payment platform offered by Paymentus Holdings, Inc. to billers.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator and headquarters from SEC filings. The privacy notice says data is 'transferred to, and stored at, a location outside of your jurisdiction' with no country named. Data centre locations and sub-processors are not documented in public sources, so hosting is not recorded."
+sources:
+  - url: https://www.sec.gov/Archives/edgar/data/1841156/000095017025036566/0000950170-25-036566-index.html
+    updated_at: 2026-12-01
+  - url: https://www.paymentus.com/privacy-policy/
+    updated_at: 2026-12-02

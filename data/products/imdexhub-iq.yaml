@@ -1,0 +1,18 @@
+id: imdexhub-iq
+name: IMDEXHUB-IQ
+brands: [REFLEX, REFLEXHUB]
+categories: [mining]
+kind: service
+operator: imdex
+website: https://www.imdex.com/software/
+description: IMDEX cloud platform for geological and drilling data (REFLEX instruments feed IMDEXHUB-IQ).
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "REFLEX is IMDEX's brand for drilling and orientation instruments and associated software; the product recorded here is the cloud data platform. The privacy policy says personal information may be stored or transferred outside Australia and the EEA ('may' wording, no destination named). No storage statement for IMDEXHUB-IQ and no sub-processor list are published, so hosting is not recorded."
+sources:
+  - url: https://www.imdex.com/software/
+    updated_at: 2026-11-25

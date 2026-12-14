@@ -1,0 +1,23 @@
+id: network-for-good
+name: Network for Good
+brands: [Bonterra Network for Good, Bonterra Guided Fundraising]
+categories: [nonprofit]
+types: [donations]
+kind: service
+operator: bonterra
+website: https://www.bonterratech.com/blog/network-for-good
+description: Donation and fundraising software for nonprofits, sold since 2022 under Bonterra.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://web.archive.org/web/20250715013819/https://intercom.help/networkforgood/en/articles/4323682-data-security-privacy-faq", updated_at: 2025-07-15 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Network for Good Data Security and Privacy FAQ (Intercom help centre, archived copy from 2025) states that all data, including primary and secondary databases and backups, is stored in US-based AWS availability zones and regions, and that Bonterra uses AWS as its infrastructure provider. The specific region is not stated. The donor-advised fund arm was split off as For Good. The Network for Good domain now redirects to the Bonterra privacy policy."
+sources:
+  - url: https://www.bonterratech.com/blog/network-for-good
+    updated_at: 2026-11-25

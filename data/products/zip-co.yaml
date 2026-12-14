@@ -1,0 +1,23 @@
+id: zip-co
+name: "Zip"
+brands: ["Zip Pay", "Zip Money", "QuadPay"]
+categories: [payments]
+types: [buy-now-pay-later]
+kind: service
+operator: zip-co
+website: https://zip.co
+description: "Australian buy-now-pay-later and consumer finance provider, ASX-listed, also operating in the US (formerly Quadpay)."
+hosting: [AU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Not the same product as Zip (procurement). zip.co/privacy (current as of 24 April 2024) says personal and credit-related information is stored in secure data centres located in Australia, so hosting is AU."
+sources:
+  - url: https://en.wikipedia.org/wiki/Zip_Co
+    updated_at: 2026-12-01
+  - url: https://zip.co/investors/newsroom
+    updated_at: 2026-12-01
+  - url: https://zip.co/privacy
+    updated_at: 2026-12-02

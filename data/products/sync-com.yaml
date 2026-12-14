@@ -1,0 +1,20 @@
+id: sync-com
+name: Sync.com
+categories: [cloud-storage]
+types: [cloud-storage]
+kind: service
+operator: sync-com
+website: https://www.sync.com
+description: Zero-knowledge encrypted cloud storage run from Canada.
+hosting: [CA]
+dependencies: []
+encryption: zero-access
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Company says files are stored on Canadian soil in Toronto-area data centers. Hosting provider for the data centers not identified. Some third-party sites report the company has closed; unconfirmed."
+sources:
+  - url: https://www.sync.com/blog/sync-com-truly-canadian-cloud-storage
+    updated_at: 2026-11-25
+  - url: https://www.sync.com/download/sync_fact_sheet.pdf
+    updated_at: 2026-11-25

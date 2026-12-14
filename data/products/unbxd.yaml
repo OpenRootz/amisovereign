@@ -1,0 +1,22 @@
+id: unbxd
+name: Unbxd
+categories: [ecommerce]
+types: [site-search]
+kind: service
+operator: unbxd
+website: https://www.unbxd.com
+description: Search and product discovery service for e-commerce sites.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy (www.unbxd.com/privacy-policy redirects to netcoreunbxd.com/privacy-policy) lists the United States, Canada, Mexico, Israel, the EU and the UK only as transfer destinations and names no storage location or hosting provider, so hosting is not recorded. Netcore Cloud (India) took a majority stake in March 2022. No Unbxd sub-processor list is published."
+sources:
+  - url: https://inc42.com/buzz/ipo-bound-netcore-cloud-acquires-majority-stake-in-unbxd-inc-for-100-mn
+    updated_at: 2026-12-01
+  - url: https://yourstory.com/2022/03/saas-startup-ipo-bound-netcore-cloud-invests-100-million-unbxd-search-personalisation-company
+    updated_at: 2026-12-01
+  - url: https://netcoreunbxd.com/privacy-policy
+    updated_at: 2026-12-02

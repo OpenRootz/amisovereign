@@ -1,0 +1,28 @@
+id: consentmanager
+name: consentmanager
+categories: [consent]
+types: [consent-management]
+kind: service
+operator: consentmanager-gmbh
+website: https://www.consentmanager.net
+description: Consent management platform (CMP) SaaS with IAB TCF registration.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy page says the service is hosted on EU servers with EU-only data storage, but names no country, data centre or cloud provider and no sub-processors. The TDDDG page also confirms EU-only servers without naming a country, so DE is recorded. The privacy policy names PlusServer GmbH, Cologne, Germany, as infrastructure provider; marketing pages say all consent data stays on EU servers and no US cloud provider is used. Brand contracts through consentmanager GmbH (DE, AT, CH), consentmanager SAS (FR, BE) or consentmanager AB (SE, rest of world) per its terms. consentmanager is a subsidiary of iubenda (group since 2022); iubenda's legal seat and owners are not established, so the ultimate owner is unknown. IAB CMP ID 31."
+sources:
+  - url: "https://www.consentmanager.net/en/"
+    updated_at: 2026-11-25
+  - url: "https://www.consentmanager.net/en/privacy-policy/"
+    updated_at: 2026-11-25
+  - url: "https://www.consentmanager.net/en/about-us/"
+    updated_at: 2026-11-25
+  - url: "https://app.consentmanager.net/tac.php"
+    updated_at: 2026-11-25
+  - url: "https://www.consentmanager.net/en/privacy/"
+    updated_at: 2026-11-26
+  - url: "https://www.consentmanager.net/en/pricing/"
+    updated_at: 2026-11-26

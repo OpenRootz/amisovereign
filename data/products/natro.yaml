@@ -1,0 +1,18 @@
+id: natro
+name: Natro
+categories: [hosting, dns]
+types: [web-hosting, domain-registrar]
+kind: service
+operator: cizgi-telekomunikasyon
+website: https://www.natro.com
+description: Turkish web hosting and domain provider, part of team.blue.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator and owner come from third-party copies and press and are presumed. No hosting statement or sub-processor list is documented in public sources, so hosting is not recorded."
+sources:
+  - url: https://www.dailysabah.com/business/tech/turkish-hosting-provider-natro-acquired-by-teamblue
+    updated_at: 2026-12-02

@@ -1,0 +1,20 @@
+id: vertice
+name: Vertice
+categories: [it-management]
+types: [saas-management]
+kind: service
+operator: vertice
+website: https://www.vertice.one
+description: SaaS spend management platform for finance and IT teams.
+hosting: [EEA]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Legal page says Vertice 'primarily store[s] and process[es]' personal information in the European Economic Area, with transfers to affiliates or sub-processors elsewhere under adequacy and SCC safeguards. Cloud hosting provider is named only as a category; not identified. Sub-processors not named."
+sources:
+  - url: https://www.vertice.one/legal
+    updated_at: 2026-11-26
+  - url: https://dealroom.co/companies/vertice-1/
+    updated_at: 2026-11-25

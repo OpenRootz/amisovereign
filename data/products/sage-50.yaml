@@ -1,0 +1,18 @@
+id: sage-50
+name: Sage 50
+categories: [accounting]
+types: [bookkeeping]
+kind: software
+operator: sage-group
+website: https://www.sage.com
+description: Desktop accounting software with cloud connectivity.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+data_export: unknown
+self_hostable: true
+sources:
+  - url: https://www.sage.com/en-ca/trust-security/privacy/customer-due-diligence/
+    updated_at: 2026-11-25
+notes: "Regional editions; hosting of cloud features varies (UK Sage 50 Accounts: AWS Ireland; Canada: Microsoft Azure Canada). Not listed as stored countries."

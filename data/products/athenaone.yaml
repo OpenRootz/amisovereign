@@ -1,0 +1,19 @@
+id: athenaone
+name: athenaOne
+brands: [athenahealth]
+categories: [healthcare]
+types: [medical-records]
+kind: service
+operator: athenahealth
+website: https://www.athenahealth.com
+description: Cloud-based all-in-one EHR, practice management and billing platform for US ambulatory practices.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting locations and sub-processors are not documented in public sources. athenaOne is described by third parties as a single-instance multi-tenant cloud. Operations staff are also in India (not a hosting claim). The trust FAQ says 'Regular system and data backups are performed and stored in geographically redundant U.S. locations (e.g., Virginia).' That covers backups only, not primary hosting, so hosting is not recorded."
+dependencies: []
+sources:
+  - url: https://en.wikipedia.org/wiki/Athenahealth
+    updated_at: 2026-11-25

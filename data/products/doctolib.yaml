@@ -1,0 +1,20 @@
+id: doctolib
+name: Doctolib
+categories: [healthcare]
+types: [patient-booking, medical-records]
+kind: service
+operator: doctolib-gmbh
+website: https://www.doctolib.de
+description: Online booking and practice management platform for doctors and healthcare providers.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator from the German Impressum. The French operating entity and hosting locations are not confirmed from the French legal notice (mentions legales). No sub-processor list is published. A third-party TOSDR annotation names AWS for health-data hosting, but it is not a Doctolib statement, so hosting is not recorded."
+sources:
+  - url: https://www.doctolib.de/impressum
+    updated_at: 2026-11-30
+  - url: https://www.doctolib.fr/mentions-legales
+    updated_at: 2026-11-30

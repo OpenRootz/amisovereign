@@ -1,0 +1,20 @@
+id: viabill
+name: ViaBill
+categories: [payments]
+types: [buy-now-pay-later]
+kind: service
+operator: viabill-as
+website: https://www.viabill.com
+description: Danish pay-later service for online shoppers and merchants.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting and sub-processors are not documented in public sources. The parent company reported by Proff (The Holding Co. A/S) is not confirmed by a primary source."
+sources:
+  - url: https://estatistik.dk/virksomhed/viabill-as/33245564
+    updated_at: 2026-12-01
+  - url: https://www.viabill.com
+    updated_at: 2026-12-01

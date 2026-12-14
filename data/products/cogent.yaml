@@ -1,0 +1,18 @@
+id: cogent
+name: Cogent Communications
+categories: [hosting]
+types: [colocation]
+kind: service
+operator: cogent-communications-holdings
+website: https://www.cogentco.com
+description: "Internet access and data transport provider that also offers colocation in its data centres."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Primarily a transit network; colocation locations are not confirmed in a primary source, so hosting is not recorded. The privacy policy says Cogent-affiliated companies in the United States store personal data for disaster recovery; this is a partial, recipient-scoped statement, and the data-centre pages describe colocation sold to customers. A TierPoint sub-processor list names Cogent, but it belongs to a different vendor."
+sources:
+  - url: https://en.wikipedia.org/wiki/Cogent_Communications
+    updated_at: 2026-12-01

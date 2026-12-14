@@ -1,0 +1,19 @@
+id: mailplug
+name: Mailplug
+brands: [MAILPLUG, 메일플러그]
+categories: [mailbox]
+types: [email-provider]
+kind: service
+operator: mailplug-inc
+website: https://mailplug.com
+description: "Corporate email and groupware service from Korea."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting locations and owner are not documented in public sources. No Mailplug sub-processor list is published."
+sources:
+  - url: https://apps.apple.com/kr/app/%EB%A9%94%EC%9D%BC%ED%94%8C%EB%9F%AC%EA%B7%B8-%EB%A9%94%EC%9D%BC-%EC%97%B0%EB%9D%BD%EC%B2%98-%EC%9D%BC%EC%A0%95-%EA%B2%8C%EC%8B%9C%ED%8C%90-%EA%B2%B0%EC%9E%AC/id1591330948
+    updated_at: 2026-12-01

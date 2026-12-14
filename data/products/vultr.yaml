@@ -1,0 +1,24 @@
+id: vultr
+name: Vultr
+brands: [Constant Hosting]
+categories: [hosting]
+types: [cloud-platform, servers]
+kind: service
+operator: constant-company
+website: https://www.vultr.com
+description: Cloud compute, storage and bare-metal provider with data centre regions worldwide.
+hosting: [US, CA, MX, BR, CL, ES, FR, DE, GB, NL, SE, PL, IT, IL, ZA, IN, JP, KR, SG, AU]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Region countries from Vultr's published region list (33 regions, including Toronto, Seoul and Singapore). Sub-processor list is not covered by the cited sources."
+sources:
+  - url: https://blogs.vultr.com/milan-cloud-data-center-region
+    updated_at: 2026-11-25
+  - url: https://www.vultr.com/company/about-us/
+    updated_at: 2026-11-25
+  - url: https://api.vultr.com/v2/regions
+    updated_at: 2026-11-26

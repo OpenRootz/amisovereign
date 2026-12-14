@@ -1,0 +1,18 @@
+id: adobe-acrobat
+name: Adobe Acrobat
+categories: [office]
+types: [pdf-tools]
+kind: software
+operator: adobe
+website: https://www.adobe.com/acrobat.html
+description: PDF viewer, editor and converter, with online services for sharing and e-signing.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Desktop app with optional cloud services. Storage locations for cloud features are not specified in the privacy policy.
+sources:
+  - url: https://www.adobe.com/privacy/policy.html
+    updated_at: 2026-11-25

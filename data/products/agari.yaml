@@ -1,0 +1,19 @@
+id: agari
+name: Agari
+brands: [Fortra Email Security, Agari Email Security]
+categories: [security]
+types: [email-security, dmarc]
+kind: service
+operator: fortra
+website: https://www.fortra.com
+description: Email security product line (DMARC protection, phishing defence, impersonation protection) now sold by Fortra.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Fortra (formerly HelpSystems) acquired Agari, announced May 2021. Agari's history page dates the acquisition differently (2016), but the 2021 press release is the better supported date. Fortra owners are not documented. No vendor sub-processor list or storage location is available in public sources, so hosting is not recorded."
+sources:
+  - url: https://www.fortra.com/resources/press-releases/helpsystems-acquires-agari-grow-data-security-portfolio
+    updated_at: 2026-12-01

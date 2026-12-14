@@ -1,0 +1,20 @@
+id: track123
+name: "Track123"
+categories: [shipping]
+types: [parcel-tracking]
+kind: service
+operator: shenzhen-lingxing-network-technology
+website: https://www.track123.com
+description: "Shipment tracking platform and API."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://www.track123.com/privacy
+    updated_at: 2026-12-14
+  - url: https://www.track123.com/termsOfService
+    updated_at: 2026-12-14

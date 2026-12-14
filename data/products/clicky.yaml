@@ -1,0 +1,18 @@
+id: clicky
+name: "Clicky"
+categories: [analytics]
+types: [web-analytics]
+kind: service
+operator: roxr-software
+website: https://clicky.com
+description: "Real-time web analytics."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://clicky.com/terms/
+    updated_at: 2026-12-14

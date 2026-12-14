@@ -1,0 +1,21 @@
+id: bpost
+name: bpost
+brands: [Bpost, Belgian Post Group]
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: bpost
+website: https://www.bpost.be
+description: "Belgian postal and parcel delivery service run by bpost, part of the Belgian Post Group."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Belgian State holds about 50.01% indirectly (Wikipedia). The bpost.be privacy statement names no storage location or cloud provider. The bpost data-transfer page names TCS Belgium and Infosys (India) as IT subprocessors without any storage location. Hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/Bpost
+    updated_at: 2026-12-01
+  - url: https://www.bpost.be/privacy
+    updated_at: 2026-12-02

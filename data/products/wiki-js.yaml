@@ -1,0 +1,20 @@
+id: wiki-js
+name: "Wiki.js"
+categories: [knowledge]
+types: [wiki]
+kind: software
+website: https://js.wiki
+description: "Self-hosted wiki."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: AGPL-3.0
+self_hostable: true
+data_export: unknown
+notes: "No company is named; the site says it is made in Montréal, Canada."
+sources:
+  - url: https://js.wiki/
+    updated_at: 2026-12-14
+  - url: https://github.com/requarks/wiki
+    updated_at: 2026-12-14

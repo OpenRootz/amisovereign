@@ -1,0 +1,22 @@
+id: openproject
+name: OpenProject
+categories: [project-management]
+types: [issue-tracking, project-management]
+kind: software
+operator: openproject-gmbh
+website: https://www.openproject.org
+description: Open-source project management software with work packages, Gantt charts and agile boards that can be self-hosted.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: GPL-3.0
+self_hostable: true
+data_export: open-format
+related: [openproject-cloud]
+notes: "Community edition is GPL-3.0; enterprise edition is commercial. Hosted OpenProject cloud is listed separately as OpenProject Cloud, with its locations taken from the OpenProject enterprise cloud FAQ."
+sources:
+  - url: https://github.com/opf/openproject
+    updated_at: 2026-11-30
+  - url: https://www.openproject.org/legal-notice/
+    updated_at: 2026-11-30

@@ -1,0 +1,33 @@
+id: contentsquare
+name: Contentsquare
+categories: [analytics]
+types: [behaviour-analytics]
+kind: service
+operator: contentsquare
+website: https://contentsquare.com
+description: Digital experience analytics platform with session replay, heatmaps and journey analysis; owns Hotjar and Heap.
+hosting: [IE, US]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://contentsquare.com/privacy-center/subprocessors", updated_at: 2026-12-02 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://contentsquare.com/privacy-center/subprocessors", updated_at: 2026-12-02 }]
+  - org: zendesk
+    role: support
+    data: content
+    sources: [{ url: "https://contentsquare.com/privacy-center/subprocessors", updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is Content Square SAS. Hotjar and Heap are separate products. The Contentsquare sub-processor list (v2026.4, per product) says AWS and Microsoft Azure host Experience Analytics data in Ireland or Virginia, USA, as the customer selects, with EU and Japan visitor data defaulting to Ireland; hosting is IE and US as customer choice. Frankfurt (at-rest) appears only for Data Connect and for Product Analytics (Heap), which is a separate product. The privacy-policy page only points to separate policies with no storage location."
+sources:
+  - url: https://contentsquare.com/about-us/
+    updated_at: 2026-12-01
+  - url: https://contentsquare.com/privacy-center/subprocessors
+    updated_at: 2026-12-02

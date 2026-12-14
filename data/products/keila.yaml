@@ -1,0 +1,19 @@
+id: keila
+name: Keila
+categories: [email-sending]
+types: [newsletter]
+kind: software
+operator: keila-gmbh
+website: https://www.keila.io
+description: Open-source email newsletter and marketing tool, also offered as a hosted service.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: AGPL-3.0
+self_hostable: true
+data_export: unknown
+notes: "The hosted version at keila.io is described as 'Hosted in the EU' with no country named, so hosting is not recorded. Sub-processors are not documented."
+sources:
+  - url: https://www.keila.io/legal
+    updated_at: 2026-11-30

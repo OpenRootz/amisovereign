@@ -1,0 +1,18 @@
+id: gokwik
+name: GoKwik
+categories: [ecommerce]
+types: [shop-checkout]
+kind: service
+operator: gokwik-commerce-solutions
+website: https://www.gokwik.co
+description: Checkout and post-purchase platform for e-commerce brands in India, which the company says is not a payment aggregator.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Legal name taken from the site footer. The privacy policy says the company 'primarily operate[s] within India' and personal data 'will be stored and processed in accordance with applicable Indian laws'. This names the legal framework, not a storage place, though it could be read as India storage, so hosting is not recorded. No sub-processor list is published."
+sources:
+  - url: https://www.gokwik.co
+    updated_at: 2026-12-01

@@ -1,0 +1,27 @@
+id: brightwheel
+name: brightwheel
+categories: [education]
+kind: service
+operator: brightwheel
+website: https://mybrightwheel.com
+description: Childcare and early-education management and parent communication app.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://intercom.help/brightwheel/en/articles/6363539-brightwheel-security-faqs, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The security FAQ says: 'All brightwheel application servers, databases, and backups are hosted within Amazon Web Services (AWS) data centers located in the United States. Program data is not hosted or stored outside the United States.' Hosting is set to US. Operated by DSSV, Inc. (brightwheel) per the Terms of Use. The privacy policy names only Google Analytics and LinkedIn Analytics and says data may be stored anywhere in the world."
+sources:
+  - url: "https://intercom.help/brightwheel/en/articles/6363539-brightwheel-security-faqs"
+    updated_at: 2026-12-05
+  - url: https://mybrightwheel.com/privacy/
+    updated_at: 2026-11-25
+  - url: https://mybrightwheel.com/terms
+    updated_at: 2026-11-26
+  - url: https://mybrightwheel.com/security
+    updated_at: 2026-12-02

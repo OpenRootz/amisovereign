@@ -1,0 +1,18 @@
+id: blibli
+name: Blibli
+categories: [ecommerce]
+types: [marketplace]
+kind: service
+operator: global-digital-niaga
+website: https://www.blibli.com
+description: Indonesian online marketplace and e-commerce platform, part of the Djarum Group.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Data storage countries and sub-processors are not documented in public sources. Ownership details are from Wikipedia and are presumed. Hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/Blibli
+    updated_at: 2026-12-01

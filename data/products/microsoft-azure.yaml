@@ -1,0 +1,22 @@
+id: microsoft-azure
+name: Microsoft Azure
+brands: [Azure]
+categories: [hosting]
+types: [cloud-platform]
+kind: service
+operator: microsoft
+website: https://azure.microsoft.com
+description: Microsoft's cloud platform for compute, storage, databases and managed services, offered in regions worldwide.
+hosting: [US, CA, BR, CL, MX, AU, CN, IN, ID, JP, KR, MY, NZ, TW, AT, BE, DK, FI, FR, DE, GR, IT, NO, PL, ES, SE, CH, GB, IL, QA, AE, SA]
+hosting_mode: customer-choice
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Country list is from the Azure geographies page (32 countries plus Africa, South Africa included in that list). Mainland China regions are operated by 21Vianet and may fall under a separate contract; they are included here as listed on the page.
+sources:
+  - url: https://azure.microsoft.com/en-us/explore/global-infrastructure/geographies/
+    updated_at: 2026-11-25
+  - url: https://learn.microsoft.com/en-us/azure/availability-zones/az-overview
+    updated_at: 2026-11-25

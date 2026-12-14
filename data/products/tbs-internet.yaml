@@ -1,0 +1,22 @@
+id: tbs-internet
+name: TBS Internet
+categories: [certificates]
+types: [tls-certificates]
+kind: service
+operator: tbs-internet-sas
+website: https://www.tbs-internet.com
+description: French digital certificate aggregator that sells SSL/TLS and other digital certificates.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The legal notice gives no registration data; the legal form comes from an old 2012 supplier sheet. The home page, legal and privacy pages and tbs-internet.com/subprocessors name no hosting provider or storage location (office addresses only). The older 'Privacy Notice for Online Purchase' PDF (TBS_Internet_Ltd_Privacy_Notice_20180511.pdf) says 'Your information is stored in our order processing system which is based with the European Union or a country recognised to provide adequate safeguards.' This is a 2018 notice for online purchases and names no specific country, so hosting is not recorded."
+sources:
+  - url: https://www.tbs-internet.com/mentions-legales
+    updated_at: 2026-12-01
+  - url: https://www.tbs-internet.com/politique-de-confidentialite/
+    updated_at: 2026-12-02
+  - url: https://www.tbs-internet.com/TBS_Internet_Ltd_Privacy_Notice_20180511.pdf
+    updated_at: 2026-12-05

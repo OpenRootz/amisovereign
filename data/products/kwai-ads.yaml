@@ -1,0 +1,18 @@
+id: kwai-ads
+name: Kwai Ads
+categories: [marketing]
+types: [ad-platform]
+kind: service
+operator: kuaishou
+website: https://www.kuaishou.com
+description: Advertising platform run by Kuaishou, the operator of the Kwai short-video app.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting and privacy terms of the ad platform are not documented in public sources. Kuaishou is incorporated in the Cayman Islands and headquartered in Beijing. No Kwai Ads sub-processor list is published."
+sources:
+  - url: https://en.wikipedia.org/wiki/Kuaishou
+    updated_at: 2026-12-01

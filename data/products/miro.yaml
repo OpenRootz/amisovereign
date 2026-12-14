@@ -1,0 +1,33 @@
+id: miro
+name: Miro
+brands: [RealtimeBoard]
+categories: [design]
+types: [whiteboard]
+kind: service
+operator: miro
+website: https://miro.com
+description: Online whiteboard for visual collaboration, diagrams and workshops.
+hosting: [IE, DE, US, AU, JP]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Listed as infrastructure sub-processor (United States entity; storage location may be limited by the chosen data residency offering).
+    sources: [{ url: https://miro.com/legal/subprocessors-list/, updated_at: 2026-11-26 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: Data residency options are EU (default), United States, Australia and Japan. The EU help article names Ireland as primary and Germany as backup data centre; the US option is Ohio primary and Virginia backup (US only on Enterprise plans). AI processing may occur outside the selected region. Export is per board (PDF, JPG, SVG, CSV of text; board export API gives a ZIP with PDF and JSON); no one-click export of all boards is documented in the cited sources. The sub-processor list also names Google, Microsoft, OpenAI and Anthropic for AI, Zendesk, Intercom and others for support; these are not recorded as dependencies.
+sources:
+  - url: https://miro.com/legal/privacy-policy/
+    updated_at: 2026-11-25
+  - url: https://miro.com/legal/subprocessors-list/
+    updated_at: 2026-11-26
+  - url: https://miro.com/data-residency/
+    updated_at: 2026-11-26
+  - url: https://help.miro.com/hc/articles/23084283851026
+    updated_at: 2026-11-26
+  - url: https://help.miro.com/hc/en-us/articles/360017572754-Board-export
+    updated_at: 2026-11-26

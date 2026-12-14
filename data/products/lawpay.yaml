@@ -1,0 +1,26 @@
+id: lawpay
+name: LawPay
+categories: [payments]
+kind: service
+operator: affinipay
+website: https://www.lawpay.com
+description: Payment processing for law firms (trust accounting compliant); now branded under 8am.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Advanced security page says data is stored in a secure cloud environment with redundant multi-regional AWS backups. No region named."
+    sources: [{ url: https://www.lawpay.com/features/advanced-security/, updated_at: 2026-11-26 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The advanced security page gives 256-bit AES at rest and in transit and multi-regional AWS backups, without naming countries. The 8am/LawPay privacy policy names no storage country, region or provider. The 8am trust centre gates sub-processor and hosting details behind a request for access. The LawPay security and data redundancy help article gives an overview without naming a storage location. Hosting is not recorded."
+sources:
+  - url: https://affinipay.com/terms/privacy/
+    updated_at: 2026-11-25
+  - url: https://www.lawpay.com/features/advanced-security/
+    updated_at: 2026-11-26
+  - url: https://www.lawpay.com/privacy
+    updated_at: 2026-12-02

@@ -1,0 +1,21 @@
+id: extensiv
+name: Extensiv
+brands: [3PL Central]
+categories: [shipping]
+types: [warehouse]
+kind: service
+operator: descartes
+website: https://www.extensiv.com
+description: Warehouse management and fulfilment software for third-party logistics providers and brands (formerly 3PL Central), acquired by Descartes in September 2026.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names 3PL Central LLC dba Extensiv as operator; it predates Descartes' acquisition and integration, reported in September 2026. The privacy policy names only generic cloud storage and hosting providers with no location. No sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://www.extensiv.com/privacy-policy
+    updated_at: 2026-12-01
+  - url: https://www.globenewswire.com/news-release/2026/09/01/3353996/0/en/Descartes-Acquires-Extensiv.html
+    updated_at: 2026-12-01

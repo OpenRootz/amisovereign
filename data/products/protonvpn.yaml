@@ -1,0 +1,19 @@
+id: protonvpn
+name: Proton VPN
+categories: [security]
+kind: service
+operator: proton-ag
+website: https://protonvpn.com
+description: VPN service from the Proton group.
+hosting: [CH, DE, "NO"]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "VPN servers in 140+ countries are exit servers, not customer-data storage. The privacy policy says account data is stored in encrypted form on servers exclusively located in Switzerland, Germany or Norway, so those countries are listed."
+sources:
+  - url: https://proton.me/legal/terms
+    updated_at: 2026-11-30
+  - url: https://protonvpn.com/privacy-policy
+    updated_at: 2026-11-30

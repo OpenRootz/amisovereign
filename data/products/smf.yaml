@@ -1,0 +1,20 @@
+id: smf
+name: Simple Machines Forum
+brands: [SMF]
+categories: [cms]
+types: [forum]
+kind: software
+operator: simple-machines
+website: https://www.simplemachines.org
+description: Open-source PHP forum software.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: BSD-3-Clause
+self_hostable: true
+data_export: open-format
+notes: "SMF 2.0 and 2.1 are BSD 3-clause. SMF 1.x used a source-available licence. Operated by the Simple Machines nonprofit."
+sources:
+  - url: https://en.wikipedia.org/wiki/Simple_Machines_Forum
+    updated_at: 2026-12-01

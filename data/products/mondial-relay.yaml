@@ -1,0 +1,19 @@
+id: mondial-relay
+name: Mondial Relay
+brands: [Mondial Relay Pickup Points]
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: mondial-relay
+website: https://www.mondialrelay.com
+description: "French parcel-point delivery network owned by InPost since 2021."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Owned by InPost since the 2021 acquisition. No hosting statement is documented in public sources."
+sources:
+  - url: https://en.wikipedia.org/wiki/Mondial_Relay
+    updated_at: 2026-12-01

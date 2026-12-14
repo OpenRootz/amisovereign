@@ -1,0 +1,20 @@
+id: thinkon-cloud
+name: ThinkOn
+categories: [hosting]
+types: [cloud-platform]
+kind: service
+operator: thinkon
+website: https://thinkon.com
+description: Canadian cloud provider offering VMware-based cloud and sovereign cloud services to government and enterprise.
+hosting: [CA]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "Hosting in Canada per CBC (owns Canadian data centres). The company claims Canadian ownership and sovereignty; those are marketing claims, not confirmed independently. Sub-providers are not identified."
+sources:
+  - url: https://www.cbc.ca/lite/story/1.7597092
+    updated_at: 2026-11-25
+  - url: https://thinkon.com
+    updated_at: 2026-11-25

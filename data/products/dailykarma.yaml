@@ -1,0 +1,21 @@
+id: dailykarma
+name: DailyKarma
+brands: [Shop for Good]
+categories: [nonprofit]
+types: [checkout-giving]
+kind: service
+operator: daily-karma-inc
+website: https://dailykarma.com
+description: "Giving-at-checkout and donation service that lets merchants and shoppers add donations to purchases."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting is not recorded. The business terms say only that DailyKarma properties are controlled and offered from facilities in the United States, and that users outside the US consent to transfer and processing of their information inside the United States. The privacy policy says personal information 'may be processed on servers inside or outside the United States', a may-statement. No hosting provider is named and no sub-processor list is published. Donations are received and distributed by The DailyKarma Foundation (a separate 501(c)(3)); GetChange.io is named as the foundation's technology partner for nonprofit log-ins. Neither is listed as a dependency because the terms do not describe them as processors of customer data."
+sources:
+  - url: https://dailykarma.com/privacy-policy/
+    updated_at: 2026-12-02
+  - url: https://dailykarma.com/business-terms-service/
+    updated_at: 2026-12-02

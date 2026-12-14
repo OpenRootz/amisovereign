@@ -1,0 +1,33 @@
+id: grafana-cloud
+name: Grafana Cloud
+categories: [monitoring]
+types: [observability]
+kind: service
+operator: grafana-labs
+website: https://grafana.com
+description: Hosted Grafana dashboards, metrics, logs and traces, built on open-source Grafana, Loki, Mimir and Tempo.
+hosting: [US, CA, BR, BE, SE, CH, IN, SG, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://grafana.com/legal/list-of-subprocessors/, updated_at: 2026-11-25 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://grafana.com/legal/list-of-subprocessors/, updated_at: 2026-11-25 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://grafana.com/legal/list-of-subprocessors/, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: open-core
+self_hostable: false
+data_export: open-format
+notes: "Regions are on AWS and GCP. The countries come from the regional availability doc (US East and West, Canada, Brazil, Belgium, Sweden, Switzerland, India, Singapore, Australia). The UAE region was not yet available at the time of the doc. Grafana does not move existing stacks between regions."
+sources:
+  - url: https://grafana.com/docs/grafana-cloud/account-management/regional-availability/
+    updated_at: 2026-11-25
+  - url: https://grafana.com/legal/list-of-subprocessors/
+    updated_at: 2026-11-25

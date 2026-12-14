@@ -1,0 +1,20 @@
+id: bigblue
+name: Bigblue
+categories: [shipping]
+types: [shipping-platform, fulfilment]
+kind: service
+operator: bigblue-sas
+website: https://www.bigblue.co
+description: French shipping service for online merchants, with terms of service governed by French law.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The terms allow transfers outside the EU but do not name a hosting location. The privacy notice says data may go to subprocessors inside and outside the EU without naming a location. No sub-processor list is published. The product description is limited to what the terms show. Hosting is not recorded."
+sources:
+  - url: https://www.bigblue.co/fr/legal/terms
+    updated_at: 2026-12-01
+  - url: https://bigblue.co/legal/privacy
+    updated_at: 2026-12-02

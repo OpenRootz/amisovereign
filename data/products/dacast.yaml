@@ -1,0 +1,32 @@
+id: dacast
+name: Dacast
+categories: [video]
+types: [video-hosting]
+kind: service
+operator: dacast-llc
+website: https://www.dacast.com
+description: Live and on-demand video streaming platform for businesses and publishers.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.dacast.com/privacy-policy/
+        updated_at: 2026-12-01
+  - org: akamai
+    role: cdn
+    data: content
+    sources:
+      - url: https://www.dacast.com/privacy-policy/
+        updated_at: 2026-12-01
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy lists AWS and Akamai as infrastructure and operations subprocessors but does not say where they store data. It also names Linode, Wasabi and Tencent as operational partners without regions, and says servers are located in various countries including the United States, which is not a complete list. The GDPR sub-processor page (last updated June 2026) lists AWS for operational data with no storage location. The China video hosting page advertises 'CDN infrastructure inside mainland China' for China delivery, a single feature rather than storage of all customer data. Hosting is therefore not recorded."
+sources:
+  - url: https://www.dacast.com/privacy-policy/
+    updated_at: 2026-12-01
+  - url: https://www.dacast.com/gdpr-policy/
+    updated_at: 2026-12-02

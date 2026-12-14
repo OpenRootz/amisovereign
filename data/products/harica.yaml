@@ -1,0 +1,20 @@
+id: harica
+name: HARICA
+categories: [certificates]
+types: [tls-certificates]
+kind: service
+operator: gunet
+website: https://www.harica.gr
+description: Greek academic certificate authority for TLS, email, code signing and eSignatures, funded by the Greek Universities Network.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operated by GUnet (Greek Universities Network), a nonprofit. The homepage, trust page, footer and privacy pages state no storage location or hosting provider, and no sub-processor list is published. The trust page lists Akamai only in a root-certificate distribution list, not as a CDN or hosting provider. Hosting is not recorded."
+sources:
+  - url: https://www.harica.gr/en/trust
+    updated_at: 2026-12-02
+  - url: https://www.harica.gr/
+    updated_at: 2026-12-01

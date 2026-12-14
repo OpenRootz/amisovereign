@@ -1,0 +1,19 @@
+id: sequra
+name: "seQura"
+brands: ["SeQura"]
+categories: [payments]
+types: [buy-now-pay-later]
+kind: service
+operator: sequra-worldwide-sa
+website: https://www.sequra.com
+description: "Spanish buy-now-pay-later and instalment payment provider for online merchants."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator SEQURA WORLDWIDE, S.A. (Barcelona) per legal notice. Shareholders are not documented. Hosting locations are not documented in public sources; the only privacy notice available is for job applicants and gives no storage location. No sub-processor list is published."
+sources:
+  - url: https://documents.sequra.com/aviso_legal
+    updated_at: 2026-12-01

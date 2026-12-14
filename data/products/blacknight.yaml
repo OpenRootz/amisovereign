@@ -1,0 +1,18 @@
+id: blacknight
+name: Blacknight
+categories: [hosting, dns]
+types: [web-hosting, domain-registrar]
+kind: service
+operator: blacknight-solutions
+website: https://www.blacknight.com
+description: Irish hosting, domain and cloud provider with data centres in Carlow and Dublin.
+hosting: [IE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Site states all servers are hosted in Ireland and governed by EU law. Operator is an Irish company (company number 370845)."
+sources:
+  - url: https://www.blacknight.com/
+    updated_at: 2026-12-01

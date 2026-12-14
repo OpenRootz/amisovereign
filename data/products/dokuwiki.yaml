@@ -1,0 +1,18 @@
+id: dokuwiki
+name: "DokuWiki"
+categories: [knowledge]
+types: [wiki]
+kind: software
+website: https://www.dokuwiki.org
+description: "Self-hosted wiki that stores pages as text files."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: GPL-2.0
+self_hostable: true
+data_export: unknown
+notes: "Created by an individual developer; no company is named."
+sources:
+  - url: https://en.wikipedia.org/wiki/DokuWiki
+    updated_at: 2026-12-14

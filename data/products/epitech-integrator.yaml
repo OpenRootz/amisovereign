@@ -1,0 +1,19 @@
+id: epitech-integrator
+name: Epitech Integrator
+categories: [data]
+kind: software
+operator: epitech-software
+website: https://epitechintegrator.com
+description: Data management tool for querying, filtering and sourcing data with SQL.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+dependencies: []
+notes: "Product site describes SQL-based querying and filtering of your data with built-in help topics; sold by card payment. The FAQ refers to a local Help Folder, which suggests an installed application rather than a hosted service; deployment and whether any data leaves the user's machine are not stated explicitly."
+sources:
+  - url: https://epitechintegrator.com
+    updated_at: 2026-11-26
+  - url: https://epitechintegrator.com/about-us/
+    updated_at: 2026-11-26

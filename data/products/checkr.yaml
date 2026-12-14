@@ -1,0 +1,24 @@
+id: checkr
+name: Checkr
+categories: [recruiting]
+types: [background-checks]
+kind: service
+operator: checkr
+website: https://checkr.com
+description: Cloud background-check and candidate screening platform for employers.
+hosting: [US, IE, CA]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://checkr.com/sub-processor-list, updated_at: 2026-11-26 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Sub-processor list gives AWS for cloud hosting and analytics in United States, Ireland and Canada; hosting countries come from that row. The list does not say which data sits in which region, so this is an upper bound. Other sub-processors (Socure, Yoti, Tessera, Checkr Canada, SupportNinja) handle identity checks or data sourcing and are not recorded as dependencies. The privacy policy has a section on transfers outside the US. Trust page says data is hosted in an off-site cloud without naming a provider."
+sources:
+  - url: https://checkr.com/legal/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://checkr.com/sub-processor-list
+    updated_at: 2026-11-26

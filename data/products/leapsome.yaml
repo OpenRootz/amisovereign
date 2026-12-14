@@ -1,0 +1,28 @@
+id: leapsome
+name: Leapsome
+categories: [hr]
+types: [performance-management]
+kind: service
+operator: leapsome-gmbh
+website: https://www.leapsome.com
+description: Berlin-based people-enablement platform for performance reviews, goals, surveys and learning.
+hosting: [DE]
+hosting_mode: fixed
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: AWS EMEA Sàrl is the main infrastructure and data storage provider (EEA, Germany).
+    sources:
+      - url: https://www.leapsome.com/legal/subprocessors
+        updated_at: 2026-11-25
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Servers in Frankfurt, Germany on AWS per the trust FAQ. MongoDB runs as a database service within AWS.
+sources:
+  - url: https://trust.leapsome.com
+    updated_at: 2026-11-25
+  - url: https://www.leapsome.com/legal/subprocessors
+    updated_at: 2026-11-25

@@ -1,0 +1,20 @@
+id: gransy
+name: Gransy
+categories: [hosting, dns]
+types: [web-hosting, domain-registrar]
+kind: service
+operator: gransy-s-r-o
+website: https://www.gransy.com
+description: Czech ICANN-accredited domain registrar that also sells web hosting and DNS services.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The terms page names Gransy s.r.o. in Prague and describes anycast DNS with 40+ nodes, but states no customer data storage countries. The privacy policy and homepage give no statement of where customer data is stored or which hosting provider is used; the us1 regional host is only an indication. No Gransy sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://www.gransy.com/en/privacy-policy/
+    updated_at: 2026-12-05
+  - url: https://www.gransy.com/en/terms-and-conditions/
+    updated_at: 2026-12-01

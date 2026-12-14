@@ -1,0 +1,51 @@
+id: lexis-plus
+name: Lexis+
+brands: [LexisNexis]
+categories: [legal]
+types: [legal-research, legal-ai]
+kind: service
+operator: relx
+website: https://www.lexisnexis.com
+description: Legal research platform from LexisNexis, including AI-assisted research tools.
+hosting: [AU, CA, FR, DE, IE, ZA, GB, US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Host provider and data centre for Lexis+ AI (DMS), locations of processing: Australia, Canada, France, Germany, Ireland, South Africa, UK, USA."
+    sources:
+      - url: https://www.lexisnexis.com/global/privacy/en/subprocessor.page
+        updated_at: 2026-11-26
+  - org: microsoft
+    role: ai
+    data: content
+    notes: "AI functionality and hosting for Lexis+ AI (DMS); locations: Australia, Canada, France, Germany, Sweden, USA."
+    sources:
+      - url: https://www.lexisnexis.com/global/privacy/en/subprocessor.page
+        updated_at: 2026-11-26
+  - org: openai
+    role: ai
+    data: content
+    notes: "AI functionality for Lexis+ AI (DMS); location: EEA, Switzerland, USA."
+    sources:
+      - url: https://www.lexisnexis.com/global/privacy/en/subprocessor.page
+        updated_at: 2026-11-26
+  - org: anthropic
+    role: ai
+    data: content
+    notes: "AI functionality for Lexis+ AI (DMS); location: USA."
+    sources:
+      - url: https://www.lexisnexis.com/global/privacy/en/subprocessor.page
+        updated_at: 2026-11-26
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting countries come from LexisNexis's global sub-processor page for Lexis+ AI (DMS), in its 'location of processing' column. The file-upload and UK lists differ, so the page should be read for each market. Other Lexis+ modules are not covered. The page is dated 17 September 2026. A 2020 move of the database to AWS does not apply to Lexis+ AI."
+sources:
+  - url: https://en.wikipedia.org/wiki/LexisNexis
+    updated_at: 2026-11-25
+  - url: https://www.lexisnexis.com/en-us/terms/privacy-policy/default.page
+    updated_at: 2026-11-25
+  - url: https://www.lexisnexis.com/global/privacy/en/subprocessor.page
+    updated_at: 2026-11-26

@@ -1,0 +1,19 @@
+id: twca
+name: TWCA (Taiwan-CA)
+brands: [Taiwan-CA]
+categories: [certificates]
+types: [tls-certificates]
+kind: service
+operator: twca
+website: https://www.twca.com.tw
+description: Taiwanese certificate authority issuing SSL, identity and electronic signature certificates.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Data location is not stated and hosting is not recorded. The homepage links a shareholders section, so shareholders are not recorded. twca.com.tw/subprocessors has no list or location statement."
+sources:
+  - url: https://www.twca.com.tw/
+    updated_at: 2026-12-01

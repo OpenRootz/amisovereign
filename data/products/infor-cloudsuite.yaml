@@ -1,0 +1,27 @@
+id: infor-cloudsuite
+name: Infor CloudSuite
+brands: [Infor M3, CloudSuite Industrial]
+categories: [erp]
+types: [erp]
+kind: service
+operator: infor
+website: https://www.infor.com
+description: Industry-specific cloud ERP suites (including Infor M3) run by Infor on AWS.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.infor.com/resources/the-infor-cloud-built-on-aws", updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Infor's cloud page says the Infor cloud runs across 10 AWS regions and 27 availability zones worldwide (older material cites higher region counts), without naming them. It does not say which regions host M3 or whether customers can choose a region. Infor CloudSuites run multi-tenant on AWS; Infor Government Solutions use AWS GovCloud. Private-cloud deployment is offered for compliance-heavy customers, operated by Infor. The trust centre (trust.infor.com) names AWS GovCloud for government suites and otherwise only unnamed AWS regions, plus data centres run by IaaS partners and BCP/DR among Infor data centres, without countries. The CloudSuite sub-processor list sits in the Infor Concierge customer portal (login required). Hosting countries are not published, so hosting is not recorded."
+sources:
+  - url: "https://www.infor.com/resources/the-infor-cloud-built-on-aws"
+    updated_at: 2026-11-25
+  - url: "https://www.techtarget.com/enterprise-software/feature/Infor-CloudSuite-offers-a-modular-cloud-ERP-system?amp=1"
+    updated_at: 2026-11-25
+  - url: "https://trust.infor.com"
+    updated_at: 2026-11-26

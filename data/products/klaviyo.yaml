@@ -1,0 +1,26 @@
+id: klaviyo
+name: Klaviyo
+categories: [marketing, email-sending]
+types: [shop-marketing, newsletter]
+kind: service
+operator: klaviyo
+website: https://www.klaviyo.com
+description: Marketing automation and email/SMS platform for e-commerce.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Klaviyo stores customer data in AWS us-east-1 (Virginia) per its privacy FAQ.
+  - org: twilio
+    role: email-delivery
+    data: content
+    notes: SendGrid (Twilio) is listed as an email delivery sub-processor.
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: Klaviyo lists EU affiliates for support and services only; data is hosted in the US. ClickHouse can host in Germany for opt-in EU Residency accounts.
+sources:
+  - url: https://www.klaviyo.com/legal/subprocessors
+    updated_at: 2026-11-25

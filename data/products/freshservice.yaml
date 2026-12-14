@@ -1,0 +1,27 @@
+id: freshservice
+name: Freshservice
+categories: [it-management, support]
+types: [it-service-management, help-desk]
+kind: service
+operator: freshworks
+website: https://www.freshworks.com
+description: Cloud IT service management (ITSM) and help desk software from Freshworks.
+hosting: [US, AU, IN]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.freshworks.com/privacy/sub-processor/, updated_at: 2026-11-25 }]
+  - org: microsoft
+    role: ai
+    data: content
+    sources: [{ url: https://www.freshworks.com/privacy/sub-processor/, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Freshworks lists the same AWS hosting regions for all its SaaS products (US, EU, Australia, India, Middle East); a Freshservice-specific region mapping is not published."
+sources:
+  - url: https://www.freshworks.com/privacy/sub-processor/
+    updated_at: 2026-11-25

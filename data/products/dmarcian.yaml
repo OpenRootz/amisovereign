@@ -1,0 +1,20 @@
+id: dmarcian
+name: dmarcian
+categories: [security]
+types: [dmarc]
+kind: service
+operator: dmarcian-inc
+website: https://dmarcian.com
+description: DMARC reporting and enforcement service from dmarcian, Inc.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy page says servers are located in various regions around the world, with no countries named. The company says it is independent of venture capital. The April 2025 DPA points to a sub-processor list in Appendix 4, whose content is not documented. The homepage says 'dmarcian has regional data centers in the Americas, APAC, Australia, Canada, EU, and Japan that host our DMARC Management Platform and customer data' next to a 'Choose your region' button, and the EMEA page says 'Our platform is EMEA-hosted'. The list names regions rather than countries (Americas and APAC are not countries, and the US is not named), so it is treated as partial and hosting is not recorded. It could also be read as a customer-choice list of CA, AU, JP and EU."
+sources:
+  - url: https://dmarcian.com/privacy-policy/
+    updated_at: 2026-12-01
+  - url: https://dmarcian.com/
+    updated_at: 2026-12-05

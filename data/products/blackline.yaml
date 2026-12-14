@@ -1,0 +1,35 @@
+id: blackline
+name: BlackLine
+categories: [accounting]
+types: [financial-close]
+kind: service
+operator: blackline
+website: https://www.blackline.com
+description: Cloud platform for financial close, reconciliations and accounts receivable automation.
+hosting: [US, NL, DE, BE, IE, AU, SG]
+hosting_mode: customer-choice
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.blackline.com/legal/subprocessors/", updated_at: 2026-11-26 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.blackline.com/legal/subprocessors/", updated_at: 2026-11-26 }]
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.blackline.com/legal/subprocessors/", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "BlackLine's sub-processors are not fully documented in the cited sources. The sub-processor page lists customer hosting regions with primary and secondary sites: US (Iowa, Virginia; GCP, Azure, Equinix), Europe (Frankfurt, Amsterdam, Dublin, St. Ghislain; GCP, Azure, AWS, Verizon) and Australia (Sydney, Melbourne, New South Wales) with Singapore as a secondary site."
+sources:
+  - url: "https://en.wikipedia.org/wiki/BlackLine"
+    updated_at: 2026-11-25
+  - url: "https://www.blackline.com/privacy-policy/"
+    updated_at: 2026-11-25
+  - url: "https://www.blackline.com/legal/subprocessors/"
+    updated_at: 2026-11-26

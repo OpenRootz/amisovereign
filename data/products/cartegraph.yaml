@@ -1,0 +1,24 @@
+id: cartegraph
+name: Cartegraph
+categories: [government]
+types: [public-assets]
+kind: service
+operator: opengov
+website: https://www.cartegraph.com
+description: Asset management and work-order software for public works and infrastructure, sold by OpenGov since 2022.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Acquired by OpenGov in July 2022 (earlier owned by Pamlico Capital). The cartegraph.com privacy page redirects to OpenGov, and OpenGov's privacy policy (US storage for personal data provided to OpenGov) is the website and account policy, which does not cover data processed for customers. OpenGov's trust centre says OpenGov products run on AWS and Azure with customer databases in the US, and lists subprocessors (Confluent, Auth0 by Okta, Cloudflare, Microsoft Azure, AWS) without locations. Cartegraph is not named there, so hosting is not recorded and no dependencies are recorded. cartegraph.com/subprocessors redirects to OpenGov product pages, not a sub-processor list."
+sources:
+  - url: https://www.bloomberg.com/news/articles/2022-07-27/cox-backed-opengov-to-buy-government-software-maker-cartegraph
+    updated_at: 2026-11-25
+  - url: https://opengov.com/products/asset-management/
+    updated_at: 2026-11-25
+  - url: https://opengov.com/privacy-policy
+    updated_at: 2026-11-26
+  - url: https://opengov.com/trust
+    updated_at: 2026-12-02

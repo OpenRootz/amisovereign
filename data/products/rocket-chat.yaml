@@ -1,0 +1,20 @@
+id: rocket-chat
+name: Rocket.Chat
+categories: [messaging]
+types: [team-chat]
+kind: software
+operator: rocket-chat-technologies-corp
+website: https://www.rocket.chat
+description: Team messaging platform that can be self-hosted.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+self_hostable: true
+data_export: open-format
+notes: "The company is Rocket.Chat Technologies Corp. with a Wilmington DE notice address (not DE for Germany). Cloud hosting exists but is not recorded here. The licence is not confirmed in the cited sources."
+sources:
+  - url: https://docs.rocket.chat/docs/customer-terms-of-service
+    updated_at: 2026-11-30
+  - url: https://docs.rocket.chat/legal/privacy
+    updated_at: 2026-11-30

@@ -1,0 +1,18 @@
+id: certsign
+name: certSIGN
+categories: [certificates]
+types: [tls-certificates]
+kind: service
+operator: certsign-sa
+website: https://www.certsign.ro
+description: Romanian qualified trust service provider issuing digital certificates and electronic signatures.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The shareholder group (TIU) appears in code-of-conduct documents and is not confirmed as owner. The Romanian and English privacy policies state no storage location (certificates stored in cloud are not a location). The Trust4Mobile terms say 'The data collected from Clients are not transferred or stored at a location outside Romania', but that covers one service (Trust4Mobile), not certSIGN as a whole, so hosting is not recorded. certSIGN publishes no sub-processor list."
+sources:
+  - url: https://www.certsign.ro/ro/
+    updated_at: 2026-12-01

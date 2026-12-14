@@ -1,0 +1,23 @@
+id: legora
+name: Legora
+brands: [Walter]
+categories: [legal]
+types: [legal-ai]
+kind: service
+operator: legora
+website: https://legora.com
+description: Stockholm-based AI platform for legal teams; acquired Walter AI (Canada) in March 2026 and moved its clients onto Legora.
+hosting: [EEA]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says personal data is transferred to Legora's facilities and servers in the EU/EEA; individual countries are not named, so the bloc EEA is recorded. Legora Academy data may be hosted and processed by a training-platform provider in the US. The security page says technical teams are in Sweden and the US, and names no hosting provider. Walter is not listed as a separate product because it is winding down into Legora."
+sources:
+  - url: https://legora.com/legal/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://legora.com/newsroom/legora-acquires-walter-ai-to-expand-its-agentic-platform-for-legal-teams
+    updated_at: 2026-11-25
+  - url: https://legora.com/security
+    updated_at: 2026-11-26

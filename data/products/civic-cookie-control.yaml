@@ -1,0 +1,20 @@
+id: civic-cookie-control
+name: "Civic Cookie Control"
+categories: [consent]
+types: [consent-management]
+kind: service
+operator: civic-computing
+website: https://cookiecontrol.com
+description: "Cookie consent tool."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://www.civicuk.com/privacy
+    updated_at: 2026-12-14
+  - url: https://cookiecontrol.com/
+    updated_at: 2026-12-14

@@ -1,0 +1,19 @@
+id: looker
+name: Looker
+categories: [data]
+types: [business-intelligence]
+kind: service
+operator: google
+website: https://cloud.google.com/looker
+description: AI-powered business intelligence and embedded analytics platform on Google Cloud.
+hosting: [US, CA, MX, BR, CL, TW, HK, JP, KR, IN, SG, ID, TH, AU, ZA, PL, FI, SE, ES, BE, GB, DE, NL, CH, IT, FR, QA, SA, IL]
+hosting_mode: customer-choice
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Looker (Google Cloud core) instances are created in a chosen region, which should match the region in the subscription contract. Countries listed are from Google's Looker (Google Cloud core) location page. Looker (original) is hosted in locations listed separately, not covered here. Looker Studio is a different product."
+dependencies: []
+sources:
+  - url: https://docs.cloud.google.com/looker/docs/looker-core-locations
+    updated_at: 2026-11-26

@@ -1,0 +1,22 @@
+id: csc-corporate-domains
+name: CSC Corporate Domains
+categories: [dns]
+types: [corporate-domains]
+kind: service
+operator: corporation-service-company
+website: https://www.cscglobal.com
+description: Corporate domain registration and management service of CSC (Corporation Service Company), headquartered in Wilmington, Delaware.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Product name and scope are from the CSC site and Wikipedia's note that CSC is the largest corporate domain registrar. Other CSC brands (e.g. NetNames) are not confirmed. The cscglobal.com privacy notice (transfers section) says data is held on CSC's own computers and systems in the United States and the EEA. This is a general company notice, not a product storage statement, so hosting is not recorded."
+sources:
+  - url: https://www.cscglobal.com/
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Corporation_Service_Company
+    updated_at: 2026-12-01
+  - url: https://cscglobal.com/service/privacy/
+    updated_at: 2026-12-02

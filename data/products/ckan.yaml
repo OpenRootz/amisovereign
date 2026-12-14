@@ -1,0 +1,20 @@
+id: ckan
+name: CKAN
+categories: [data]
+kind: software
+operator: open-knowledge-foundation
+website: https://ckan.org
+description: Open-source data portal software for publishing and finding open datasets.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: AGPL-3.0
+self_hostable: true
+data_export: open-format
+notes: "Copyright held by Open Knowledge Foundation. Wikipedia says stewardship is shared with Link Digital and Datopian; no separate legal entity for the project is documented in the cited sources."
+sources:
+  - url: https://en.wikipedia.org/wiki/CKAN
+    updated_at: 2026-12-01
+  - url: https://github.com/ckan/ckan
+    updated_at: 2026-12-01

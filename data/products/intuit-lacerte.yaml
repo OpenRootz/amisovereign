@@ -1,0 +1,21 @@
+id: intuit-lacerte
+name: Lacerte
+brands: [Intuit Lacerte Tax]
+categories: [accounting]
+types: [tax-preparation]
+kind: service
+operator: intuit
+website: https://accountants.intuit.com/tax-software/lacerte/
+description: "Tax preparation software for accounting firms, run by Intuit and delivered through its Rightworks hosting."
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Intuit's privacy statement says US Tax Return Information shall be processed and stored in the United States unless the customer consents to a transfer; this is applied here to Lacerte tax data (applicability to all Lacerte data not confirmed). Rightworks hosting locations and cloud provider are not named; Rightworks takes nightly backups kept 90 days in an offsite facility."
+sources:
+  - url: https://accountants.intuit.com/tax-software/lacerte/
+    updated_at: 2026-11-25
+  - url: https://www.intuit.com/privacy/statement/
+    updated_at: 2026-11-26

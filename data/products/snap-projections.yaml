@@ -1,0 +1,25 @@
+id: snap-projections
+name: Snap Projections
+categories: [banking]
+types: [financial-planning]
+kind: service
+operator: snap-projections
+website: https://www.snapprojections.com
+description: Financial and retirement planning software for Canadian advisors and planners.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "DNS check: api.snapprojections.com resolves to AWS IP ranges (ca-central-1). This shows where the web app is served from, not where data is stored."
+    sources:
+      - url: https://ip-ranges.amazonaws.com/ip-ranges.json
+        updated_at: 2026-11-26
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "No hosting countries, cloud provider or sub-processors are documented in public sources. The archived 2025 privacy policy has no hosting statement."
+sources:
+  - url: https://www.snapprojections.com/privacy-policy/
+    updated_at: 2026-11-25

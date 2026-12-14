@@ -1,0 +1,18 @@
+id: give-lively
+name: Give Lively
+categories: [nonprofit]
+types: [donations]
+kind: service
+operator: give-lively-llc
+website: https://www.givelively.org
+description: Online donation and fundraising platform for nonprofits.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy states the company and its servers are located in the United States. Hosting provider not named. Payment processors (Stripe, PayPal, Shift4) not listed as dependencies."
+sources:
+  - url: https://www.givelively.org/privacy
+    updated_at: 2026-12-01

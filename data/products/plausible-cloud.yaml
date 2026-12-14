@@ -1,0 +1,28 @@
+id: plausible-cloud
+name: Plausible Analytics (cloud)
+categories: [analytics]
+types: [web-analytics]
+kind: service
+operator: plausible-insights
+website: https://plausible.io
+description: Privacy-friendly website analytics without cookies, offered as a hosted service.
+hosting: [DE, FI]
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    sources: [{ url: https://plausible.io/privacy-focused-web-analytics, updated_at: 2026-11-30 }]
+encryption: at-rest
+open_source: full
+license: AGPL-3.0
+self_hostable: false
+data_export: unknown
+related: [plausible-community-edition]
+notes: "Vendor page says main servers are at Hetzner in Falkenstein (Germany), database and data exports at UpCloud (Finland), and the global CDN and DDoS protection at Bunny (Slovenia). UpCloud and Bunny are not listed as dependencies. Says website data never leaves the EU. Privacy policy says customer account data may be processed outside the EU with safeguards, without a location. No sub-processor list is covered by the cited sources."
+sources:
+  - url: https://plausible.io/privacy-focused-web-analytics
+    updated_at: 2026-11-30
+  - url: https://plausible.io/privacy
+    updated_at: 2026-11-30
+  - url: https://github.com/plausible/analytics
+    updated_at: 2026-11-30

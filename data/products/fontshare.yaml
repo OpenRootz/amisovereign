@@ -1,0 +1,20 @@
+id: fontshare
+name: Fontshare
+categories: [fonts-media]
+types: [web-fonts]
+kind: service
+operator: indian-type-foundry
+website: https://www.fontshare.com
+description: Free commercial font library run by Indian Type Foundry.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: none
+notes: "Fully sponsored by Indian Type Foundry (Ahmedabad, India). The Fontshare terms page gives no operator text, so the operator is taken from the foundry's own announcement. The FAQ says the service, including hosting and servers, is sponsored by the Indian Type Foundry; no storage location is given and no sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://www.indiantypefoundry.com/news/introducing-fontshare
+    updated_at: 2026-12-01
+  - url: https://www.fontshare.com/
+    updated_at: 2026-12-01

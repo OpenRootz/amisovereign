@@ -1,0 +1,18 @@
+id: timr
+name: timr
+categories: [scheduling]
+types: [time-tracking]
+kind: service
+operator: troii-software-gmbh
+website: https://www.timr.com
+description: Time tracking and workforce management software from Germany.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site shows badges 'Serverstandort Deutschland' and 'Software Hosted in Germany'; there is no full sentence and no hosting provider is named, so DE rests on the badge labels only. The imprint does not state the seat."
+sources:
+  - url: https://www.timr.com/
+    updated_at: 2026-11-30

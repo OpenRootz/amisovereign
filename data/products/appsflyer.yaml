@@ -1,0 +1,28 @@
+id: appsflyer
+name: AppsFlyer
+categories: [analytics]
+types: [mobile-attribution]
+kind: service
+operator: appsflyer-ltd
+website: https://www.appsflyer.com
+description: Mobile attribution and marketing analytics platform for app developers.
+hosting: [EU, US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.appsflyer.com/legal/subprocessors/", updated_at: 2026-12-02 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.appsflyer.com/legal/subprocessors/", updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says marketing platform data may be stored on AppsFlyer servers and third-party hosts worldwide, with no named countries. Customer data is covered by a separate page. The sub-processor list (appsflyer.com/legal/subprocessors) says its data hosting providers AWS and Google Cloud are located in the EU and USA, so hosting is EU and US; no country-level region is named."
+sources:
+  - url: https://www.appsflyer.com/legal/privacy-policy/
+    updated_at: 2026-12-01
+  - url: https://www.appsflyer.com/legal/subprocessors/
+    updated_at: 2026-12-02

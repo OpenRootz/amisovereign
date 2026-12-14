@@ -1,0 +1,36 @@
+id: seesaw
+name: Seesaw
+categories: [education]
+kind: service
+operator: seesaw-learning
+website: https://seesaw.com
+description: Digital portfolio and learning journal app for K-12 classrooms and families.
+hosting: [US, AU, GB]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://seesaw.com/?p=662
+        updated_at: 2026-11-26
+  - org: amplitude
+    role: analytics
+    data: metadata
+    sources:
+      - url: https://seesaw.com/?p=662
+        updated_at: 2026-11-26
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Per Seesaw's help-centre article About Data Storage (archived 2025 copy): by default data is stored in the United States, a school or district that buys Seesaw can opt to store school data in Australia or the UK, and Seesaw contracts with AWS for data-centre and server hosting. The legal centre names AWS as the provider of its data centres and servers. Amplitude receives device info and in-app actions. Based in San Francisco. Providence Equity Partners made a growth investment in 2021. Seesaw relies on the EU-US Data Privacy Framework for transfers out of the EU, UK and Switzerland."
+sources:
+  - url: https://seesaw.com/privacy-policy/
+    updated_at: 2026-11-25
+  - url: https://help.seesaw.me/hc/en-us/articles/204472519-About-Data-Storage
+    updated_at: 2026-11-26
+  - url: https://www.businesswire.com/news/home/20211022005052/en
+    updated_at: 2026-11-25
+  - url: https://web.archive.org/web/20250916131355/https://help.seesaw.me/hc/en-us/articles/204472519-About-Data-Storage
+    updated_at: 2025-09-16

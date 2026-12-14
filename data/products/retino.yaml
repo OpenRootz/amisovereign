@@ -1,0 +1,34 @@
+id: retino
+name: Retino
+categories: [shipping]
+types: [parcel-tracking, returns]
+kind: service
+operator: retino-cz
+website: https://www.retino.com
+description: Returns, claims and carrier tracking platform for online shops, based in Prague; the company states over 2,000 e-shops use it.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.retino.com/privacy-policy
+        updated_at: 2026-12-02
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.retino.com/privacy-policy
+        updated_at: 2026-12-02
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The website makes no hosting or sub-processor statement. The footer name 'Retino s.r.o.' differs from the register name 'Retino.cz s.r.o.'. The privacy policy's sub-processor table (appendix C) has a column 'Where does it store data?' that reads only 'EU and outside EU' per provider, with no country. Amazon Web Services and Google Cloud EMEA are listed as web-service providers and are recorded as dependencies. Hosting is not recorded."
+sources:
+  - url: https://www.retino.com/privacy-policy
+    updated_at: 2026-12-02
+  - url: https://www.retino.com/
+    updated_at: 2026-12-01
+  - url: https://www.podnikatel.cz/rejstrik/retino-cz-s-r-o-06222234/
+    updated_at: 2026-12-01

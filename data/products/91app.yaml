@@ -1,0 +1,20 @@
+id: 91app
+name: 91APP
+categories: [ecommerce, payments]
+types: [online-shop, point-of-sale]
+kind: service
+operator: 91app-inc
+website: https://www.91app.com
+description: Taiwanese e-commerce and point-of-sale platform for merchants.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operated by 91APP Inc. (Taiwan, listed as 6741). Related companies listed in the site footer: 91APP Hong Kong, 91APP Malaysia, iCHEF. The privacy policy names no storage location and no sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://ir.91app.com/en
+    updated_at: 2026-12-01
+  - url: https://www.91app.com/privacy-policy
+    updated_at: 2026-12-02

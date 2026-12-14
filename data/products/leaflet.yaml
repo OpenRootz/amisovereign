@@ -1,0 +1,19 @@
+id: leaflet
+name: "Leaflet"
+categories: [maps]
+kind: software
+website: https://leafletjs.com
+description: "JavaScript library for interactive maps."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: BSD-2-Clause
+self_hostable: true
+data_export: unknown
+notes: "Community project started by an individual developer; no company is named. Map tiles come from whichever provider the site configures."
+sources:
+  - url: https://github.com/Leaflet/Leaflet
+    updated_at: 2026-12-14
+  - url: https://leafletjs.com/
+    updated_at: 2026-12-14

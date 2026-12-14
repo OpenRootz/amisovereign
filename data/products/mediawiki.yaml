@@ -1,0 +1,20 @@
+id: mediawiki
+name: MediaWiki
+categories: [knowledge]
+types: [wiki]
+kind: software
+operator: wikimedia-foundation
+website: https://www.mediawiki.org
+description: Open-source wiki software that powers Wikipedia and many other wikis, which you install on your own server.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+notes: "Development is coordinated by the Wikimedia Foundation. Licence is not recorded."
+sources:
+  - url: https://www.mediawiki.org/wiki/MediaWiki
+    updated_at: 2026-12-01
+  - url: https://wikimediafoundation.org/about/
+    updated_at: 2026-12-01

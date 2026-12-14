@@ -1,0 +1,22 @@
+id: alibaba-cloud
+name: Alibaba Cloud
+brands: [Aliyun]
+categories: [hosting]
+types: [cloud-platform]
+kind: service
+operator: alibaba-cloud-singapore
+website: https://www.alibabacloud.com
+description: Alibaba Group's cloud computing platform, with compute, storage and managed services in regions across Asia, Europe and North America.
+hosting: [CN, HK, SG, US, MY, IN, ID, PH, DE]
+hosting_mode: customer-choice
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operating entity for international customers is Alibaba Cloud (Singapore) Private Limited, with the parent chain Alibaba Cloud Computing Co. Ltd. in China and Alibaba Group Holding Limited (Cayman Islands). Mainland China customers contract with a different entity (Alibaba Cloud Computing Co. Ltd.), which is not covered here. The cited region list is not complete; China is included although the cited sources do not state it. Alibaba Group describes Alibaba Cloud as a subsidiary; a spin-off was announced in 2023 and its current status is not confirmed. Governing law for international terms is Singapore."
+sources:
+  - url: https://en.wikipedia.org/wiki/Alibaba_Cloud
+    updated_at: 2026-11-25
+  - url: https://www.alibabacloud.com/help/en/legal/latest/vendorterms
+    updated_at: 2026-11-25

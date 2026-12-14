@@ -1,0 +1,19 @@
+id: c-one
+name: C.One
+brands: [c-one, Cone]
+categories: [erp]
+types: [erp]
+kind: software
+operator: part-business-solution
+website: https://www.part.de/loesungen/erp/c-one
+description: Industry ERP for chemicals, pharma, cosmetics and food, built on SAP Business One.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Offered as on-premise industry solution for SAP Business One; page also mentions cloud data storage without naming a provider."
+sources:
+  - url: https://www.part.de/loesungen/erp/c-one
+    updated_at: 2026-11-26

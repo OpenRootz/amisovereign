@@ -1,0 +1,23 @@
+id: wake-commerce
+name: Wake Commerce
+brands: [Wake, Traycorp]
+categories: [ecommerce]
+types: [online-shop]
+kind: service
+operator: lwsa
+website: https://wake.tech
+description: E-commerce platform for retailers, part of the LWSA group (Brazil).
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Footer reads 'Wake, uma empresa LWSA'. Razao social and CNPJ of the Wake entity are not documented. The LWSA privacy policy (lwsa.tech/politicas/) says data is stored in cloud environments located 'no Brasil e no exterior' with transfers to the United States; the cloud providers are unnamed sub-processors with a list only on request. This is a partial region statement, so hosting is not recorded. The wake.tech /subprocessors page is marketing content, not a sub-processor list; the wakesys.com list is on a different domain."
+sources:
+  - url: https://wake.tech/
+    updated_at: 2026-12-01
+  - url: https://lwsa.tech/
+    updated_at: 2026-12-01
+  - url: https://lwsa.tech/politicas/
+    updated_at: 2026-12-02

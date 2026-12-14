@@ -1,0 +1,20 @@
+id: axeptio
+name: Axeptio
+categories: [consent]
+types: [consent-management]
+kind: service
+operator: axeptio
+website: https://www.axept.io
+description: French consent management platform with immersive consent banners.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names Agilitation (head office Montpellier, France; RCS 821 947 009) as the company behind Axeptio. Hosting countries and hosting provider are not stated in the policy. The only named third party is Contentsquare (session replay/analytics), location not stated. The policy names Contentsquare as processor and says data may be transferred outside the EU to unnamed countries. The data portability right is listed with requests by email to dpo@axeptio.eu; no self-service export or format is documented. No sub-processor list is published. A retention period in the customer area applies to payment and billing records and is not a storage location. Hosting is not recorded."
+sources:
+  - url: https://axept.io/about-us
+    updated_at: 2026-11-25
+  - url: https://axept.io/privacy-policy
+    updated_at: 2026-12-02

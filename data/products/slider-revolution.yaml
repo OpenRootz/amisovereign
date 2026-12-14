@@ -1,0 +1,20 @@
+id: slider-revolution
+name: Slider Revolution
+categories: [cms]
+types: [wp-slider]
+kind: software
+operator: themepunch-ohg
+website: https://www.sliderrevolution.com
+description: Commercial WordPress slider plugin installed on the site, sold through the vendor's own dashboard.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Seller per Slider Revolution terms is ThemePunch OHG. Vendor says it no longer sells through CodeCanyon. No controlling owner documented in the cited sources."
+sources:
+  - url: https://www.sliderrevolution.com/terms/
+    updated_at: 2026-12-01
+  - url: https://www.sliderrevolution.com/about-us/
+    updated_at: 2026-12-01

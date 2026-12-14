@@ -1,0 +1,44 @@
+id: chatgpt
+name: ChatGPT
+categories: [ai]
+types: [ai-assistant]
+kind: service
+operator: openai
+website: https://chatgpt.com
+description: OpenAI's chat assistant for consumers and businesses.
+hosting: [US, CA, AU, IN, JP, SG, KR, AE, GB, CH, AT, BE, BG, HR, CY, CZ, DK, EE, FI, FR, DE, GR, HU, IE, IT, LV, LT, LU, MT, NL, PL, PT, RO, SK, SI, ES, SE, IS, LI, "NO"]
+hosting_mode: customer-choice
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://openai.com/policies/sub-processor-list/, updated_at: 2026-11-26 }]
+  - org: oracle
+    role: hosting
+    data: content
+    sources: [{ url: https://openai.com/policies/sub-processor-list/, updated_at: 2026-11-26 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://openai.com/policies/sub-processor-list/, updated_at: 2026-11-26 }]
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://openai.com/policies/sub-processor-list/, updated_at: 2026-11-26 }]
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    notes: Content delivery network; also web hosting in the US.
+    sources: [{ url: https://openai.com/policies/sub-processor-list/, updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Data residency (storage at rest) is selectable only for new ChatGPT Enterprise/Edu customers (Australia, Canada, Europe (EEA + Switzerland), India, Japan, Singapore, South Korea, UAE, UK, US) and eligible API customers; consumer storage location is not stated. The sub-processor list (updated 14 Oct 2026) also names CoreWeave and Cerebras for cloud infrastructure; Microsoft, Google and Oracle regions span many countries. Data export is not confirmed."
+sources:
+  - url: https://openai.com/policies/sub-processor-list/
+    updated_at: 2026-11-26
+  - url: https://help.openai.com/en/articles/9903489-data-residency-and-compliance-for-chatgpt-enterprise-and-edu
+    updated_at: 2026-11-26
+  - url: https://developers.openai.com/api/docs/guides/data-residency
+    updated_at: 2026-11-25

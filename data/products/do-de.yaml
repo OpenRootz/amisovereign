@@ -1,0 +1,18 @@
+id: do-de
+name: Do.de
+categories: [dns]
+types: [domain-registrar]
+kind: service
+operator: greenmark-it-gmbh
+website: https://www.do.de
+description: "German domain registrar and DNS service."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator from the Impressum. The datenschutz pages contain no storage location or provider, and no sub-processor list is published. The homepage says 'Unsere Rechenzentren befinden sich ausschliesslich in Deutschland' under the Hosting heading, but that statement is about the web-hosting product rather than the domain/DNS service, so hosting is not recorded."
+sources:
+  - url: https://www.do.de/impressum
+    updated_at: 2026-12-01

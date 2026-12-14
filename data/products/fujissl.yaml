@@ -1,0 +1,22 @@
+id: fujissl
+name: FujiSSL
+categories: [certificates]
+types: [tls-certificates]
+kind: service
+operator: nijimo-inc
+website: https://www.fujissl.jp/
+description: Japanese SSL/TLS certificate brand sold by Nijimo, Inc. and issued under Sectigo's root.
+hosting: []
+dependencies:
+  - org: sectigo
+    role: other
+    data: metadata
+    sources: [{ url: "https://www.fujissl.jp/", updated_at: 2026-12-01 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site says certificates are issued under the Sectigo root. The operator address differs by source. No FujiSSL sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://www.fujissl.jp/
+    updated_at: 2026-12-01

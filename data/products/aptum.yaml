@@ -1,0 +1,29 @@
+id: aptum
+name: Aptum
+brands: [Cogeco Peer 1]
+categories: [hosting]
+types: [managed-cloud]
+kind: service
+operator: aptum-technologies
+website: https://www.aptum.com
+description: Hybrid multi-cloud managed service provider; formerly Cogeco Peer 1.
+hosting: [CA, US, GB]
+hosting_mode: customer-choice
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies:
+  - org: estruxture
+    role: hosting
+    data: content
+    notes: "Facility provider for the Canadian sovereign government cloud that Aptum is part of (press release); Aptum's own customer hosting not confirmed. Aptum's Canadian colocation business was sold to eStruxture, so Canadian facilities may now be eStruxture's."
+    sources:
+      - url: https://www.estruxture.com/press-releases/thinkon-hypertec-aptum-and-estruxture-launch-canadas-first-end-to-end-sovereign-ai-ready-government-cloud
+        updated_at: 2026-11-25
+notes: "Hosting countries (Canada, US, UK, customer region choice) come from an Aptum Prizm product page and a sovereignty page saying data is placed in named data centres in Canada, the US or the UK. Canadian colocation was sold to eStruxture in 2021; Aptum's US and UK operations are not covered by that sale. Current owner is not confirmed (2019 Digital Colony acquisition per Wikipedia)."
+sources:
+  - url: https://en.wikipedia.org/wiki/Aptum_Technologies
+    updated_at: 2026-11-25
+  - url: https://aptum.com/fr/hybrid-cloud-management-platform/aptum-prizm/
+    updated_at: 2026-11-26

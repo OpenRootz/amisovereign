@@ -1,0 +1,22 @@
+id: ionos
+name: IONOS
+brands: [1&1, STRATO]
+categories: [hosting, dns]
+types: [web-hosting, cloud-platform, domain-registrar]
+kind: service
+operator: ionos
+website: https://www.ionos.com
+description: Web hosting, domains and cloud infrastructure sold under IONOS, 1&1 and STRATO brands.
+hosting: [DE, GB, ES, US, FR]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Data centre locations come from the IONOS cloud page and third-party guides (Frankfurt, Berlin, London, Worcester, Logrono, Newark, Las Vegas, Lenexa, Paris for VPS); sources disagree on counts. Shared hosting location is auto-assigned. The parent chain United Internet > IONOS is taken from IONOS financial statements."
+sources:
+  - url: https://cloud.ionos.com/data-centers
+    updated_at: 2026-11-25
+  - url: https://www.ionos-group.com/fileadmin/Publications/Berichte/FY_2025/IONOS_Group_SE_Financial_Statements_2025.pdf
+    updated_at: 2026-11-25

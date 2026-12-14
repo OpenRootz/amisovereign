@@ -1,0 +1,26 @@
+id: samsara
+name: Samsara
+categories: [construction]
+types: [fleet-telematics]
+kind: service
+operator: samsara
+website: https://www.samsara.com
+description: Connected operations platform for fleet telematics, video safety and equipment monitoring.
+hosting: [US, CA, IE]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - { url: https://www.samsara.com/support/privacy/subprocessor-list, updated_at: 2026-11-25 }
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Hosting per the sub-processor list (AWS, with Ireland and Canada locations); Canadian data residency on AWS Canada is opt-in for new Canadian customers. Other AWS regions and US region detail not stated.
+sources:
+  - url: https://www.samsara.com/support/privacy/subprocessor-list
+    updated_at: 2026-11-25
+  - url: https://www.samsara.com/ca/blog/canada-data-residency
+    updated_at: 2026-11-25

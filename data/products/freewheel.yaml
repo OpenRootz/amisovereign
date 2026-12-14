@@ -1,0 +1,20 @@
+id: freewheel
+name: FreeWheel
+categories: [marketing]
+types: [ad-tech]
+kind: service
+operator: freewheel
+website: https://www.freewheel.com
+description: Ad management and video ad-serving platform used by publishers and advertisers.
+hosting: [GB, FR, NL, CA, SG, US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Comcast subsidiary. The privacy policy says the primary data centres are in the UK, France and Netherlands, Canada, Singapore and the USA; no provider is named. Sub-processors are not documented."
+sources:
+  - url: https://www.freewheel.com/privacy-policy
+    updated_at: 2026-12-02
+  - url: https://www.freewheel.com/about
+    updated_at: 2026-12-01

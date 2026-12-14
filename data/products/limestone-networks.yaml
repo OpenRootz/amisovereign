@@ -1,0 +1,25 @@
+id: limestone-networks
+name: Limestone Networks
+categories: [hosting]
+types: [servers, colocation, managed-cloud]
+kind: service
+operator: limestone-networks-inc
+website: https://limestonenetworks.com
+description: Dallas-based bare metal, colocation and private cloud provider; in August 2025 it bought the BreezeTech, Silver, Snowside Hosting and NextArray hosting brands.
+hosting: [US, NL, DE, GB, JP]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Dallas data centre location is listed by secondary sources, but the vendor makes no statement that customer data is stored there. The privacy policy names no storage country. The data-centres page lists facilities with addresses in Chicago, Dallas and New York (US), Amsterdam (NL), Frankfurt (DE), London/Slough (GB) and Tokyo (JP), and operational sites in FR and SG/MY; customers pick the location. Los Angeles and Singapore are shown without an address and may be planned, so Singapore is not recorded. The vendor publishes no sub-processor page; the only list is a third-party customer table. No owner is documented."
+sources:
+  - url: https://limestonenetworks.com/terms-of-service
+    updated_at: 2026-12-01
+  - url: https://www.prnewswire.com/news-releases/limestone-networks-acquires-breezetech-hosting-silver-hosting-snowside-hosting-and-nextarray-302533965.html
+    updated_at: 2026-12-01
+  - url: https://limestonenetworks.com/about/data-centers
+    updated_at: 2026-12-02
+  - url: "https://www.limestonenetworks.com/about/data-centers"
+    updated_at: 2026-12-02

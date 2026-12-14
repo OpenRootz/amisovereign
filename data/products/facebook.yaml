@@ -1,0 +1,19 @@
+id: facebook
+name: Facebook
+brands: [Facebook Pages, Facebook Like and Share buttons]
+categories: [social]
+types: [social-network]
+kind: service
+operator: meta-platforms
+website: https://www.facebook.com
+description: Social network whose pages, groups and Like and Share plugins are used by businesses and websites.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is Meta Platforms, Inc. No storage countries are documented for Facebook: no Facebook-specific sub-processor list is published (the WhatsApp, Workplace and Meta for Work lists cover other products), and no storage statement is available from the privacy policy. Hosting is not recorded."
+sources:
+  - url: https://www.facebook.com/privacy/policy/
+    updated_at: 2026-12-05

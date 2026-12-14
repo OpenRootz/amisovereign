@@ -1,0 +1,19 @@
+id: west-cn
+name: West.cn (西部数码)
+brands: [West263, 西部数码]
+categories: [hosting, dns]
+types: [web-hosting, domain-registrar, servers]
+kind: service
+operator: chengdu-xiwei-digital-technology
+website: https://www.west.cn
+description: Chinese web hosting, cloud server and domain provider.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site does not state data centre locations. Product pages hint at location-specific hosts (USA, Taiwan, Shenzhen, mainland rooms) without saying where customer data is stored. No privacy page is linked in the footer, and no sub-processor list is published. Hosting is not recorded. The brand 'West263' is not confirmed on the site. Owner is not documented."
+sources:
+  - url: https://www.west.cn/
+    updated_at: 2026-12-01

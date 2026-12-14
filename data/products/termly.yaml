@@ -1,0 +1,18 @@
+id: termly
+name: Termly
+categories: [consent]
+types: [consent-management]
+kind: service
+operator: termly
+website: https://termly.io
+description: Consent banner and policy generator SaaS for websites.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says servers are in the United States, and information may be transferred to and processed in other countries (listed as Argentina, Australia, Denmark, India, Philippines, Singapore, Taiwan, Tunisia, UAE, UK and others). Cloud provider and named sub-processors are not stated in the policy; its separate sub-processor page was not confirmed. Data export is only a general GDPR portability right, with no product export format documented."
+sources:
+  - url: https://termly.io/our-privacy-policy/
+    updated_at: 2026-11-25

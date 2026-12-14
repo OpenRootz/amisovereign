@@ -1,0 +1,28 @@
+id: acquia-dam
+name: Acquia DAM
+brands: [Widen, Widen Collective]
+categories: [marketing, ecommerce]
+types: [digital-assets, product-information]
+kind: service
+operator: acquia
+website: https://www.acquia.com
+description: Cloud digital asset management (DAM) and PIM product, formerly Widen.
+hosting: [DE, IE, US]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://docs.acquia.com/acquia-dam/if-im-european-customer-where-my-data-stored", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Acquia acquired Widen in 2021; the product is now branded Acquia DAM (Widen Collective). docs.acquia.com (a vendor help-centre article) says European customers' data is stored in and served from AWS Frankfurt and Ireland, and a portion of data may be stored in US data centres. The contract sets the primary AWS location for files, databases and search (usually nearest the customer; countries not named). Usage analytics, auto-tagging, proofs, templates, integrations and Copilot prompts are processed or stored in the US. Share links use Amazon CloudFront."
+sources:
+  - url: "https://www.acquia.com/newsroom/press-releases/acquia-acquires-widen"
+    updated_at: 2026-11-25
+  - url: "https://www.acquia.com/faq/acquia-acquires-widen"
+    updated_at: 2026-11-25
+  - url: "https://docs.acquia.com/acquia-dam/if-im-european-customer-where-my-data-stored"
+    updated_at: 2026-11-26

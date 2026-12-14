@@ -1,0 +1,35 @@
+id: dye-durham-unity
+name: Unity
+brands: [Dye & Durham Unity]
+categories: [legal]
+types: [law-practice]
+kind: service
+operator: dye-durham
+website: https://www.dyedurham.com
+description: Legal practice management software from Dye & Durham.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://dyedurham.com/ca/terms-of-use/subcontractors
+        updated_at: 2026-12-05
+  - org: microsoft
+    role: hosting
+    data: content
+    sources:
+      - url: https://dyedurham.com/ca/terms-of-use/subcontractors
+        updated_at: 2026-12-05
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Product-to-operator link from the company's product naming. Vendor marketing says Unity is hosted on a dedicated private cloud and that all Unity data stays in Canada. The provider is not named and the claim is not confirmed on the product pages, so hosting is not recorded. The scope of the claim is unclear (the UK Unity Global Platform is a separate offering), and the only residency statement on the vendor's pages concerns Treefort, a third-party identity add-on, not the core Unity platform. The 2026 Unity BC launch press release (dyedurham.com, 2026-11-26) confirms Unity is a Canadian conveyancing platform but does not state the residency. The Canadian subcontractor list says AWS and Microsoft provide 'cloud infrastructure hosting and related services' and ties Athennian to 'To support the provision of Unity'; both are recorded as hosting dependencies. The page states no storage location. Not to be confused with Unity Technologies, a different company."
+sources:
+  - url: https://thelogic.co/briefing/dye-durham-receives-1-3b-takeover-bid/
+    updated_at: 2026-11-25
+  - url: https://dyedurham.com/dye-durham-announces-launch-of-unity-canadas-premier-conveyancing-platform-in-british-columbia/
+    updated_at: 2026-11-26
+  - url: https://dyedurham.com/ca/terms-of-use/subcontractors
+    updated_at: 2026-12-05

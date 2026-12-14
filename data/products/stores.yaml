@@ -1,0 +1,21 @@
+id: stores
+name: STORES
+brands: [STORES.jp, stores.jp]
+categories: [ecommerce]
+types: [online-shop]
+kind: service
+operator: stores-inc
+website: https://www.stores.jp
+description: Japanese online shop builder and ecommerce service for small shops.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator per the STORES corporate company page (st.inc/company): STORES 株式会社, formerly hey Inc., which absorbed Stores.jp Inc. (the original STORES.jp operator, founded as 株式会社ブラケット). No STORES storage statement or sub-processor list is published (STORIS is a different company), so hosting is not recorded."
+sources:
+  - url: https://st.inc/company
+    updated_at: 2026-12-02
+  - url: https://netshop.impress.co.jp/index%2ephp/r/prtimes/items/000000045.000023357
+    updated_at: 2026-12-02

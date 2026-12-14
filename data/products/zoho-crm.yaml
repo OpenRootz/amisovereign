@@ -1,0 +1,23 @@
+id: zoho-crm
+name: Zoho CRM
+categories: [crm]
+types: [crm]
+kind: service
+operator: zoho-corporation
+website: https://www.zoho.com/crm/
+description: Sales CRM from Zoho, run in Zoho-operated regional data centers.
+hosting: [US, IN, AU, CA, SA, IE, NL, JP, GB]
+hosting_mode: customer-choice
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Data centers listed in Zoho's privacy FAQ: US, EU, India, Australia, Canada, Saudi Arabia. Zoho's company-wide data-center page also lists Ireland, Netherlands, Japan and the UK (plus Singapore, China, UAE, not recorded); per-product availability is not confirmed for CRM, so those countries are presumed. Region is set from the sign-up IP address and can be migrated. EU-hosted data may be accessed from India for technical support. Zoho operates its own data centers."
+sources:
+  - url: https://www.zoho.com/privacy/privacy-faq.html
+    updated_at: 2026-11-25
+  - url: https://prezohoweb.zoho.com/know-your-datacenter.html
+    updated_at: 2026-11-26
+  - url: https://help.zoho.com/portal/en/kb/crm/getting-started/articles/zoho-crm-saas-architecture-and-deployment-options
+    updated_at: 2026-11-26

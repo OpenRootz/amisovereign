@@ -1,0 +1,18 @@
+id: lucidworks
+name: "Lucidworks"
+categories: [ecommerce]
+types: [site-search]
+kind: service
+operator: lucidworks
+website: https://lucidworks.com
+description: "Search and product discovery platform for companies."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://en.wikipedia.org/wiki/Lucidworks
+    updated_at: 2026-12-14

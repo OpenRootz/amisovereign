@@ -1,0 +1,17 @@
+id: transact-cashnet
+name: Transact CASHNet
+categories: [payments]
+kind: service
+operator: transact-campus
+website: https://www.transact.com
+description: "Payment platform for colleges and universities (tuition, fees, campus payments)."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Roper ownership and the Elavon processing partnership are confirmed. Hosting is not stated and no Transact CASHNet sub-processor list is published."
+sources:
+  - url: https://www.transact.com/privacy-policy
+    updated_at: 2026-12-02

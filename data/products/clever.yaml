@@ -1,0 +1,21 @@
+id: clever
+name: Clever
+categories: [education]
+kind: service
+operator: clever
+website: https://www.clever.com
+description: Single sign-on and rostering platform connecting school apps with student data.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting locations not stated in the privacy policy. Owned by Kahoot! since 2021. Privacy policy: information from US residents is stored in the United States, on servers located in the United States."
+sources:
+  - url: "https://www.clever.com/privacy-policy-2"
+    updated_at: 2026-11-25
+  - url: "https://en.wikipedia.org/wiki/Clever_(company)"
+    updated_at: 2026-11-25
+  - url: "https://www.clever.com/trust/privacy/policy"
+    updated_at: 2026-11-26

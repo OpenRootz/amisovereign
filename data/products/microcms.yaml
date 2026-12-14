@@ -1,0 +1,18 @@
+id: microcms
+name: microCMS
+categories: [cms]
+types: [headless-cms]
+kind: service
+operator: microcms
+website: https://www.microcms.io
+description: Hosted headless CMS with a content API, from Japan.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Terms say operations may be outsourced to unnamed third parties (general outsourcing, no named provider and no location). No source states where data is stored, so hosting is not recorded. No microCMS sub-processor list is published."
+sources:
+  - url: https://www.microcms.io/terms
+    updated_at: 2026-12-01

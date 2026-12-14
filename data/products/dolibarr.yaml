@@ -1,0 +1,21 @@
+id: dolibarr
+name: "Dolibarr"
+categories: [erp, crm]
+types: [erp, crm]
+kind: software
+operator: association-dolibarr
+website: https://www.dolibarr.org
+description: "Open-source ERP and CRM for small businesses."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: "GPL-3.0"
+self_hostable: true
+data_export: unknown
+notes: "The association website is hosted on OVH Public Cloud; that does not apply to self-hosted installs."
+sources:
+  - url: https://github.com/Dolibarr/dolibarr
+    updated_at: 2026-12-02
+  - url: https://wiki.dolibarr.org/index.php/Office_and_Board_Members
+    updated_at: 2026-12-02

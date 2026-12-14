@@ -1,0 +1,29 @@
+id: gong
+name: Gong
+categories: [crm]
+kind: service
+operator: gong-io
+website: https://www.gong.io
+description: Revenue intelligence platform that records and analyses sales calls and emails.
+hosting: [US, EU]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://gong.io/legal/sub-processors, updated_at: 2026-11-25 }]
+  - org: google
+    role: hosting
+    data: content
+    notes: Google Cloud listed for cloud services, transcription and application AI.
+    sources: [{ url: https://gong.io/legal/sub-processors, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Customers choose US or EU data centres (US default); the EU location country is not stated, so it is recorded as EU; both run on AWS per the help centre. Sub-processor list also names Microsoft Ireland, MongoDB, Snowflake and LiveKit; the page does not state per-customer regions. Operator is Gong.io Ltd. (Israel) per sub-processor list; the DPA names Gong.io Inc.
+sources:
+  - url: https://gong.io/legal/sub-processors
+    updated_at: 2026-11-25
+  - url: https://gong.io/legal/data-processing-addendum
+    updated_at: 2026-11-25

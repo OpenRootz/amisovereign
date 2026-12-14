@@ -1,0 +1,20 @@
+id: nexhealth
+name: NexHealth
+categories: [healthcare]
+types: [patient-booking]
+kind: service
+operator: nexhealth
+website: https://www.nexhealth.com
+description: Patient scheduling, forms and payments platform syncing with practice management systems.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Signs a HIPAA BAA and cites SOC 2. The privacy policy covers website visitors only, not patient or practice data. The compliance help article, the privacy page and the status page name no hosting provider or location, and no sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://nexhealth.com/privacy
+    updated_at: 2026-11-25
+  - url: https://help.nexhealth.com/en/articles/12754290-what-is-nexhealth-s-legal-and-security-compliance-status
+    updated_at: 2026-11-25

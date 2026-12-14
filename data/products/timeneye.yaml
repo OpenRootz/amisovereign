@@ -1,0 +1,23 @@
+id: timeneye
+name: "Timeneye"
+brands: [Lucen Track]
+categories: [scheduling]
+types: [time-tracking]
+kind: service
+operator: office-timeline
+website: https://timeneye.com
+description: "Time-tracking app, now sold by Lucen Software as Lucen Track."
+hosting: []
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://www.lucensoftware.com/legal/timeline/privacy-policy, updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Formerly run by DM Digital S.r.l. (Modena); now Office Timeline, LLC dba Lucen Software. Storage locations are not stated. The Lucen privacy policy says infrastructure is in 'top-tier data centers' and that cloud providers 'such as Microsoft Azure' are used, with no region named, so Microsoft is recorded as a dependency. Its 'Mode and place of processing the Data' section names no storage country; the per-tool places are for trackers and analytics. The cookie policy names Cloudflare, Google and Microsoft Advertising as trackers only. No sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://www.lucensoftware.com/legal/timeline/privacy-policy
+    updated_at: 2026-12-02

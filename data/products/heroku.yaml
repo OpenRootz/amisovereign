@@ -1,0 +1,22 @@
+id: heroku
+name: Heroku
+brands: [Heroku Private Spaces, Heroku Shield]
+categories: [hosting]
+types: [app-platform]
+kind: service
+operator: heroku
+website: https://www.heroku.com
+description: Platform-as-a-service for deploying and running applications, owned by Salesforce.
+hosting: [US, CA, IE, GB, DE, IN, SG, AU, JP]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Countries are those of the Private Spaces regions named in the Dev Center (Virginia/Oregon, Montreal, Dublin, London, Frankfurt, Mumbai, Singapore, Sydney, Tokyo). Heroku states data residency is not guaranteed to stay in the chosen region: control plane, some logs, builds and add-on providers can sit elsewhere. Sub-processor locations are in Salesforce's Infrastructure & Sub-processors document (not covered by the cited sources). Common Runtime 'eu' region country not stated, so not listed."
+sources:
+  - url: https://devcenter.heroku.com/articles/regions
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Heroku
+    updated_at: 2026-11-25

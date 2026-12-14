@@ -1,0 +1,22 @@
+id: filemail
+name: Filemail
+categories: [cloud-storage]
+types: [file-transfer]
+kind: service
+operator: filemail-as
+website: https://www.filemail.com
+description: File transfer service from Norway.
+hosting: [NO]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says other data is stored in core servers in Norway. It says files are generally stored in the user's region and that business accounts can choose regions, but names no file storage countries, so only NO is listed. Operator Filemail AS per company pages (addresses conflict). Parent is not confirmed. A support article says most processing is in the EEA, but payment and support-ticket data may go to US sub-processors under the EU-U.S. Data Privacy Framework."
+sources:
+  - url: https://www.filemail.com/privacy
+    updated_at: 2026-11-30
+  - url: https://www.filemail.com/about-us
+    updated_at: 2026-11-30
+  - url: "https://support.filemail.com/en/articles/9844756-is-personal-data-transferred-outside-of-the-eu-eea"
+    updated_at: 2026-12-01

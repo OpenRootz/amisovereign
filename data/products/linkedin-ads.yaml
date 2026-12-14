@@ -1,0 +1,43 @@
+id: linkedin-ads
+name: "LinkedIn Ads"
+categories: [marketing]
+types: [ad-platform]
+kind: service
+operator: linkedin
+website: https://www.linkedin.com/campaignmanager
+description: "Advertising platform and Campaign Manager for LinkedIn placements, run by LinkedIn Corporation (Microsoft subsidiary)."
+hosting: [US]
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: "Cloud infrastructure (IaaS) and storage; corporate location Redmond, WA (LinkedIn customer sub-processor list)."
+    sources:
+      - url: https://www.linkedin.com/legal/l/customer-subprocessors
+        updated_at: 2026-11-26
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Cloud infrastructure (IaaS) and storage; corporate location Seattle, WA (LinkedIn customer sub-processor list)."
+    sources:
+      - url: https://www.linkedin.com/legal/l/customer-subprocessors
+        updated_at: 2026-11-26
+  - org: akamai
+    role: cdn
+    data: metadata
+    notes: "Content delivery network; corporate location Seattle, WA (LinkedIn customer sub-processor list)."
+    sources:
+      - url: https://www.linkedin.com/legal/l/customer-subprocessors
+        updated_at: 2026-11-26
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "LinkedIn's help page says its data centres that store members' information are currently located in the US. Storage specific to Campaign Manager and Matched Audiences is not confirmed. The sub-processor list names corporate locations, not server locations. EU/EEA, Swiss and UK transfers rely on SCCs and the Data Privacy Framework."
+sources:
+  - url: https://en.wikipedia.org/wiki/LinkedIn
+    updated_at: 2026-11-25
+  - url: https://www.linkedin.com/help/linkedin/answer/62533
+    updated_at: 2026-11-26
+  - url: https://www.linkedin.com/legal/l/customer-subprocessors
+    updated_at: 2026-11-26

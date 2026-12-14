@@ -1,0 +1,26 @@
+id: quasr
+name: Quasr
+categories: [identity]
+types: [login-sso]
+kind: service
+operator: quasr-bv
+website: https://quasr.io
+description: Customer identity and privacy platform for developers.
+hosting: [DE, FR]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://quasr.io/security, updated_at: 2026-11-30 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Security page (trust centre) says data is stored on AWS in Frankfurt with disaster recovery in Paris, so hosting is DE and FR. Privacy policy also says personal data sits in third-party databases in the United States and the European Union; the homepage says 'Built and hosted in the European Union'."
+sources:
+  - url: https://quasr.io/privacy
+    updated_at: 2026-11-30
+  - url: https://quasr.io/
+    updated_at: 2026-11-30
+  - url: https://quasr.io/security
+    updated_at: 2026-11-30

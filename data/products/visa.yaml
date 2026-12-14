@@ -1,0 +1,23 @@
+id: visa
+name: Visa
+brands: [CyberSource, Authorize.net, CardinalCommerce]
+categories: [payments]
+types: [card-network]
+kind: service
+operator: visa
+website: https://www.visa.com
+description: Card payment network and payment services for issuers and merchants.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting is not stated. The Visa privacy page (visa.de legal page) only names the Visa International Service Association as site operator and points to a privacy centre. The Visa US privacy policy (visa.com/en-us/legal/privacy-policy) and the Global Privacy Notice name no storage countries, data centres or providers. CyberSource, Authorize.net and CardinalCommerce are Visa-owned brands recorded here rather than as separate products. No public Visa sub-processor list exists, so no dependency is recorded."
+sources:
+  - url: https://www.visa.de/legal.html
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Visa_Inc.
+    updated_at: 2026-12-01
+  - url: https://www.visa.com/en-us/legal/privacy-policy
+    updated_at: 2026-12-02

@@ -1,0 +1,28 @@
+id: front
+name: Front
+categories: [support]
+types: [help-desk]
+kind: service
+operator: frontapp
+website: https://front.com
+description: Shared inbox and collaboration platform for customer support and team email.
+hosting: [US, EU]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Front says it is hosted on cloud infrastructure from Amazon Web Services.
+    sources:
+      - url: https://front.com/security
+        updated_at: 2026-11-26
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Front's security page says it supports data hosting in the US or the EU and runs on AWS; the EU region's country (or countries) and backup locations are not named, and the sub-processor list and data export options are not stated in the cited sources. The privacy notice says the company is US-headquartered and uses service providers in the US and other countries without naming hosting regions. Customer data is covered by a separate Products and Services privacy notice that is not covered by the cited sources."
+sources:
+  - url: https://front.com/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://front.com/security
+    updated_at: 2026-11-26

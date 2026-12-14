@@ -1,0 +1,27 @@
+id: apptegy-platform
+name: Apptegy Platform
+brands: [Thrillshare, Apptegy]
+categories: [education]
+types: [school-communication]
+kind: service
+operator: apptegy
+website: https://www.apptegy.com
+description: Communications and website platform for school districts, sold under the Thrillshare name previously.
+hosting: [US, CA]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.apptegy.com/trust-and-security/", updated_at: 2026-12-05 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Thrillshare was the earlier product name. The company states more than 5,250 districts use it. The trust-and-security page says 'We store clients’ data in secure AWS servers in the US or Canada (depending on the location of each client).' Hosting is US and CA, with AWS recorded as hosting provider. The trust sub-processor list gives USA or Canada for AWS and Snowflake."
+sources:
+  - url: https://arkansasedc.com/case-studies/detail/aedc-apptegy
+    updated_at: 2026-12-01
+  - url: https://talkbusiness.net/?p=52800
+    updated_at: 2026-12-01
+  - url: https://www.apptegy.com/trust-and-security/
+    updated_at: 2026-12-05

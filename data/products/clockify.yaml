@@ -1,0 +1,31 @@
+id: clockify
+name: Clockify
+categories: [scheduling]
+types: [time-tracking]
+kind: service
+operator: cake-com
+website: https://clockify.me
+description: Free time tracking software, part of the CAKE.com product family with Pumble and Plaky.
+hosting: [US]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://cake.com/privacy, updated_at: 2026-11-25 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://cake.com/privacy, updated_at: 2026-11-25 }]
+  - org: hetzner
+    role: hosting
+    data: content
+    sources: [{ url: https://cake.com/privacy, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "CAKE.com privacy policy covers Clockify. Processing is mostly in the US; some customers can choose storage in the EEA, but the EEA region is not named. Hetzner (Germany) is listed as cloud infrastructure provider."
+sources:
+  - url: https://cake.com/privacy
+    updated_at: 2026-11-25

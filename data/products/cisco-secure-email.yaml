@@ -1,0 +1,18 @@
+id: cisco-secure-email
+name: Cisco Secure Email
+categories: [security]
+types: [email-security]
+kind: service
+operator: cisco
+website: https://www.cisco.com
+description: Email security gateway and cloud service from Cisco, descended from the IronPort product line.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "No public source gives hosting countries for the cloud email gateway, so hosting is not recorded. Cisco Secure Email gateways can also be deployed on-premises (not covered). Cisco's privacy data sheets mention sub-processors but do not list them, and no Secure Email Cloud Gateway data sheet is listed in the Trust Portal. The product's existence is not stated in the cited sources."
+sources:
+  - url: https://www.cisco.com/c/en/us/about/trust-center/data-center-locations.html
+    updated_at: 2026-12-01

@@ -1,0 +1,19 @@
+id: kg-inicis
+name: KG Inicis
+brands: [KG이니시스, INICIS]
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: kg-inicis
+website: https://www.inicis.com
+description: South Korean payment gateway, simple payment and escrow service for online and offline merchants.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is KG Inicis Co., Ltd., per the homepage. The Korean site shows many merchant payment products; only the gateway is covered here. No sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://www.inicis.com/
+    updated_at: 2026-12-02

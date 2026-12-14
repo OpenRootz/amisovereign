@@ -1,0 +1,20 @@
+id: sendpulse
+name: SendPulse
+categories: [email-sending]
+types: [newsletter]
+kind: service
+operator: sendpulse-inc
+website: https://sendpulse.com
+description: Email, SMS and chat marketing platform for small businesses.
+hosting: [US, DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy: servers and offices are in the United States and Germany. It names processors for AI and Google features only; the full sub-processor list is held in the DPA. Main office stated as Ukraine on the company's about page; operator entity taken from the privacy policy."
+sources:
+  - url: https://sendpulse.com/legal/pp
+    updated_at: 2026-12-01
+  - url: https://sendpulse.com/blog/press-statement
+    updated_at: 2026-12-01

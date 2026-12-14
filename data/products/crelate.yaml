@@ -1,0 +1,27 @@
+id: crelate
+name: Crelate
+categories: [recruiting]
+types: [staffing-software]
+kind: service
+operator: crelate
+website: https://www.crelate.com
+description: Recruiting software (applicant tracking and CRM) for staffing and recruiting firms.
+hosting: []
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: Built on Microsoft Azure (storage, SQL Server database, backups geo-redundant); countries not stated.
+    sources: [{ url: https://www.crelate.com/security, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Backups are geo-redundant and encrypted with AES-256. Hosting countries and regions are not stated. Owner not identified. The 'Where is Crelate hosted' FAQ on crelate.com/security names Microsoft Azure with no region or country. The Data Processing Addendum says 'Client hereby authorizes the transfer of Client Personal Data to locations outside Europe (Crelate's primary processing facilities are in the United States of America)', which is a processing statement. Its Schedule 3 sub-processor table has a 'Location' column (Microsoft Azure 'United States | Cloud Hosting') that is not labelled as storage, although Azure's row could be read as the hosting location. Hosting is therefore not recorded."
+sources:
+  - url: https://www.crelate.com/security
+    updated_at: 2026-11-25
+  - url: https://www.crelate.com/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://www.crelate.com/legal/data-processing-addendum
+    updated_at: 2026-12-05

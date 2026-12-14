@@ -1,0 +1,24 @@
+id: payplug
+name: "PayPlug"
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: payplug
+website: https://www.payplug.com
+description: "Payment processing and online payment acceptance for merchants in France and Europe, part of Groupe BPCE."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator name and hosting are not confirmed. Owned by Natixis (majority per PayPlug about page), within BPCE. Merged with Dalenys in 2022 per BPCE. The privacy policy names group entities and public databases but no hosting provider or storage country, and says some recipients may process data outside the EU under SCCs. The legal notice names 'Hosting provider: VINC, SAS' for the vendor's website, which is not a statement about customer-data storage. Hosting is not recorded."
+sources:
+  - url: https://www.payplug.com/about
+    updated_at: 2026-12-01
+  - url: https://newsroom-en.groupebpce.fr/news/natixis-completes-the-acquisition-of-payplug-and-confirms-its-ambitions-on-the-e-commerce-market-4413-53927.html
+    updated_at: 2026-12-01
+  - url: https://www.payplug.com/privacy-policy
+    updated_at: 2026-12-02
+  - url: https://www.payplug.com/legal/
+    updated_at: 2026-12-05

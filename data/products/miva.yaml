@@ -1,0 +1,19 @@
+id: miva
+name: Miva
+brands: [Miva Merchant]
+categories: [ecommerce]
+types: [online-shop]
+kind: service
+operator: miva-inc
+website: https://www.miva.com
+description: "Ecommerce shopping cart software and hosting for online merchants."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is Miva, Inc. (San Diego), per Wikipedia. The name Miva Parent, LLC is not confirmed by any source. Wikipedia mentions a data centre in Tampa, Florida, but does not say customer data is stored there, so hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/Miva_(company)
+    updated_at: 2026-12-02

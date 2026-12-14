@@ -1,0 +1,26 @@
+id: helcim
+name: Helcim
+categories: [payments]
+types: [payment-gateway, point-of-sale]
+kind: service
+operator: helcim
+website: https://www.helcim.com
+description: Payment processing and point-of-sale provider headquartered in Calgary.
+hosting: [CA, US]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://legal.helcim.com/ca/privacy-policy/subprocessors/", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Website says customer data migrated into encrypted vaults and links a trust centre, but does not state storage countries. Hosting is unknown. Privacy policy (Canada): personal data may be stored in Canada and the US, where Helcim's servers, sub-processors and central database are; Google Cloud Canada is listed for email and file storage."
+sources:
+  - url: "https://www.helcim.com/"
+    updated_at: 2026-11-25
+  - url: "https://legal.helcim.com/ca/privacy-policy/"
+    updated_at: 2026-11-26
+  - url: "https://legal.helcim.com/ca/privacy-policy/subprocessors/"
+    updated_at: 2026-11-26

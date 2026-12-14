@@ -1,0 +1,26 @@
+id: parcelpoint
+name: PARCELPOINT
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: hubbed
+website: https://parcelpoint.com.au
+description: Australian parcel collection and sending network of partner locations (shops, petrol stations and others) operated by HUBBED PP Pty Ltd.
+hosting: [AU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://parcelpoint.com.au/privacy-policy/, updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Terms name HUBBED PP Pty Ltd (ABN 83 663 516 952) as operator. Section 6 of the privacy policy says Hubbed generally stores personal information on servers located in Australia, including through AWS Australia Region; some service providers and partners may access or store data overseas. Hosting is AU. Owner of HUBBED is not stated."
+sources:
+  - url: https://parcelpoint.com.au/privacy-policy/
+    updated_at: 2026-12-02
+  - url: https://parcelpoint.com.au/terms-conditions/
+    updated_at: 2026-12-02
+  - url: https://parcelpoint.com.au/about-us/
+    updated_at: 2026-12-02

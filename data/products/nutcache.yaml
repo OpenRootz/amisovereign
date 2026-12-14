@@ -1,0 +1,20 @@
+id: nutcache
+name: Nutcache
+categories: [accounting, project-management, scheduling]
+types: [bookkeeping, project-management, time-tracking]
+kind: service
+operator: nutcache-technologies
+website: https://www.nutcache.com
+description: Invoicing, time tracking and project management software for small businesses.
+hosting: [CA]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names Nutcache Technologies Inc. (Laval, Quebec contact address) but the current version does not state where customer data is stored; only the website is named as hosted on Vercel. An archived copy (Mar 2026) of the privacy policy says content and personal information are stored on servers at Nutcache offices in Laval, Quebec, so hosting is CA. This rests on the archived copy only, as the current policy does not show it."
+sources:
+  - url: https://www.nutcache.com/privacy-policy/
+    updated_at: 2026-11-25
+  - url: "https://web.archive.org/web/20260301004825/https://www.nutcache.com/privacy-policy/"
+    updated_at: 2026-03-01

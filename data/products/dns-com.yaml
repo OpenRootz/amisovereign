@@ -1,0 +1,18 @@
+id: dns-com
+name: DNS.COM
+categories: [dns, hosting]
+types: [dns-hosting, domain-registrar, servers]
+kind: service
+operator: dns-global-technology-limited
+website: https://www.dns.com
+description: Authoritative DNS, domain, DDoS protection, SSL and dedicated server services run by Hong Kong company DNS Global Technology Limited.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The About page lists more than 5,000 dedicated servers in data centres in Hong Kong, the United States and Singapore, but says nothing about where customer data is stored, so hosting is not recorded. The page claims more than 10,000 clients. No privacy page or sub-processor list states a storage location."
+sources:
+  - url: https://www.dns.com/en/about_us
+    updated_at: 2026-12-01

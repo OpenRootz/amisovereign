@@ -1,0 +1,18 @@
+id: flexport
+name: Flexport
+categories: [shipping]
+types: [freight-forwarding]
+kind: service
+operator: flexport-inc
+website: https://www.flexport.com
+description: Freight forwarding and logistics platform for importers and e-commerce brands.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Business is freight and customs logistics rather than a parcel carrier. Shopify holds about 13% (non-controlling). The privacy page names cloud hosting and infrastructure providers only as a category, with no provider or storage location. No Flexport sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/Flexport
+    updated_at: 2026-12-01

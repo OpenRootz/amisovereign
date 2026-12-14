@@ -1,0 +1,20 @@
+id: eclipso
+name: "eclipso"
+categories: [mailbox]
+types: [email-provider]
+kind: service
+operator: eclipso-mail-europe
+website: https://www.eclipso.eu
+description: "German email provider."
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator per the general terms of use. The security page states all data is hosted exclusively in Germany and all mail servers are in German data centres; no hosting provider is named."
+sources:
+  - url: https://www.eclipso.eu
+    updated_at: 2026-12-02
+  - url: https://www.eclipso.eu/email-security-encryption/
+    updated_at: 2026-12-02

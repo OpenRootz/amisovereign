@@ -1,0 +1,19 @@
+id: zitadel
+name: "ZITADEL"
+categories: [identity]
+types: [login-sso]
+kind: software
+operator: caos
+website: https://zitadel.com
+description: "Open-source identity and access management server (OIDC, SAML, passkeys)."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: "AGPL-3.0"
+self_hostable: true
+data_export: unknown
+related: [zitadel-cloud]
+sources:
+  - url: https://github.com/zitadel/zitadel
+    updated_at: 2026-12-02

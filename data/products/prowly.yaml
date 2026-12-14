@@ -1,0 +1,32 @@
+id: prowly
+name: Prowly
+categories: [marketing]
+types: [public-relations]
+kind: service
+operator: prowly-com-sp-z-o-o
+website: https://prowly.com
+description: Public relations software for press releases, media lists and media monitoring, part of Semrush.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://prowly.com/data-processing-addendum/, updated_at: 2026-12-02 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://prowly.com/data-processing-addendum/, updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy names hosting and cloud service providers in general terms only, and transfers to affiliates and service providers in the US, Armenia and Serbia. Those transfers are not hosting statements. Owned by Semrush (acquired 2020), which Adobe acquired in 2026. The security page names no storage location or cloud provider. The DPA sub-processor section (Section 7) lists Amazon Web Services for cloud computing (Ireland) and Google Cloud Platform for cloud storage (Belgium); that table's location column is not a clear storage statement and Annex 2 says production data is stored in secure data centers without a country. Both providers are recorded as dependencies; hosting is not recorded."
+sources:
+  - url: https://prowly.com/data-processing-addendum/
+    updated_at: 2026-12-02
+  - url: https://www.prowly.com/security
+    updated_at: 2026-12-02
+  - url: https://prowly.com/privacy-policy
+    updated_at: 2026-12-01
+  - url: https://www.prnewswire.com/news-releases/semrush-acquires-fast-growing-saas-pr-tech-company-prowly-301132366.html
+    updated_at: 2026-12-01

@@ -1,0 +1,19 @@
+id: advanced-hosting
+name: Advanced Hosting
+brands: [Advanced Hosters]
+categories: [hosting]
+types: [servers, colocation, cdn]
+kind: service
+operator: advanced-hosters-bv
+website: https://advancedhosting.com
+description: Infrastructure provider offering dedicated servers, managed cloud, colocation and CDN delivery.
+hosting: [NL]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "NL comes from the dedicated server product pages (Netherlands, Amsterdam). Other server locations claimed in third-party summaries (US, Asia) were not confirmed on the vendor pages. UK partner Dataweb Global LP is named on the contacts page, not as a documented sub-processor."
+sources:
+  - url: https://advancedhosting.com/contacts
+    updated_at: 2026-12-01

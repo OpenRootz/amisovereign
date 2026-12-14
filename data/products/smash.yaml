@@ -1,0 +1,27 @@
+id: smash
+name: "Smash"
+categories: [cloud-storage]
+types: [file-transfer]
+kind: service
+operator: smash-and-co
+website: https://fromsmash.com
+description: "French file-transfer service for sending large files."
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Amazon Web Services EMEA SARL"
+    sources: [{ url: https://fromsmash.com/essential/legal, updated_at: 2026-12-02 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Legal notice: files are stored in the hosting region closest to the sender, with no copies in another region; AWS EMEA SARL is the listed host. The help article 'Where are my files stored?' says files are stored in the region closest to the sender, in one of 9 regions, and gives examples: Paris (FR), Frankfurt (DE), London (GB), Montreal (CA), US East Coast, Ohio and Virginia (US); files are never duplicated between regions. The 9-region list is only partly named, so hosting is not recorded."
+sources:
+  - url: https://fromsmash.com/essential/legal
+    updated_at: 2026-12-02
+  - url: https://fromsmash.com/essential/file-storage
+    updated_at: 2026-12-02
+  - url: "https://fromsmash.com/help/articles/13179055-where-are-my-files-stored"
+    updated_at: 2026-12-02

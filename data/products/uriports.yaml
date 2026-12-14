@@ -1,0 +1,18 @@
+id: uriports
+name: URIports
+categories: [security]
+types: [dmarc]
+kind: service
+operator: uriports-bv
+website: https://uriports.com
+description: Email authentication and DMARC report monitoring service that runs on its own servers in the Netherlands.
+hosting: [NL]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy page says the company operates servers in the Netherlands within the EU in privately owned, colocated racks. Colocation providers are not named. Payments are handled by Paddle as merchant of record (not listed as a dependency). An optional AI feature sends data to a provider the user chooses."
+sources:
+  - url: https://uriports.com/privacy
+    updated_at: 2026-12-01

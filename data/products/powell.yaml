@@ -1,0 +1,26 @@
+id: powell
+name: Powell
+categories: [knowledge]
+types: [employee-app]
+kind: service
+operator: powell-software
+website: https://powell-software.com
+description: Intranet and digital workplace software from France.
+hosting: []
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://powell-software.com/fr/politique-de-confidentialite/", updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting location and deployment model are not stated in the imprint. Not open source as far as the vendor description shows. The French privacy policy says the infrastructure uses Microsoft Azure and SQL Azure but names no Azure region or country, so Azure is recorded as a dependency. The GDPR article 'How do we store the data?' says 'Our company securely stores the data in the Amsterdam Microsoft Azure Data Center'. This statement covers only data Powell itself stores (admin licence emails, audit logs); intranet content sits in the customer's Microsoft 365. Hosting is therefore not recorded. No sub-processor list is published."
+sources:
+  - url: "https://support.powell-software.com/hc/en-us/articles/7054632673298-GDPR"
+    updated_at: 2026-12-05
+  - url: https://powell-software.com/fr/politique-de-confidentialite/
+    updated_at: 2026-12-02
+  - url: https://powell-software.com/fr/mentions-legales/
+    updated_at: 2026-11-30

@@ -1,0 +1,35 @@
+id: planetscale
+name: PlanetScale
+categories: [hosting]
+types: [app-database]
+kind: service
+operator: planetscale
+website: https://planetscale.com
+description: Managed MySQL and Postgres database service on AWS, Google Cloud and Azure.
+hosting: [US, CA, BR, IE, GB, DE, BE, NL, IN, SG, JP, KR, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://planetscale.com/legal/subprocessors, updated_at: 2026-11-25 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://planetscale.com/legal/subprocessors, updated_at: 2026-11-25 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://planetscale.com/legal/subprocessors, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Database region is chosen by the customer on AWS, GCP or Azure; countries from the PlanetScale regions docs. Sub-processor sheet lists the processing location as the United States."
+sources:
+  - url: https://planetscale.com/legal/subprocessors
+    updated_at: 2026-11-25
+  - url: https://planetscale.com/docs/security
+    updated_at: 2026-11-25
+  - url: https://planetscale.com/docs/vitess/regions
+    updated_at: 2026-11-26

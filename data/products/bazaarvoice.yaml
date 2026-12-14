@@ -1,0 +1,26 @@
+id: bazaarvoice
+name: "Bazaarvoice"
+categories: [marketing]
+types: [customer-reviews]
+kind: service
+operator: bazaarvoice
+website: https://www.bazaarvoice.com
+description: "User-generated content, reviews and ratings platform for brands and retailers."
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.bazaarvoice.com/company/trust/faq", updated_at: 2026-11-26 }]
+hosting: [US, EU]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Confirmed by the Bazaarvoice vendor list: AWS, North America and European Union, cloud hosting for all solutions. Ownership is sourced to a 2021 release; no later change is known. The trust FAQ says SaaS offerings are hosted in AWS data centres in the US and EU (EU country not named) and that all data is stored in AWS."
+sources:
+  - url: "https://bazaarvoice.com/press/bazaarvoice-announces-majority-investment-from-thomas-h-lee-partners"
+    updated_at: 2026-11-25
+  - url: "https://www.bazaarvoice.com/company/trust/faq"
+    updated_at: 2026-11-26
+  - url: "https://knowledge.bazaarvoice.com/wp-content/knowledge/en_US/vendorlist.html"
+    updated_at: 2026-11-26

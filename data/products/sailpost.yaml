@@ -1,0 +1,18 @@
+id: sailpost
+name: "Sailpost"
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: sailpost-spa
+website: https://www.sailpost.it
+description: "Private postal and courier network in Italy."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://www.sailpost.it/privacy-policy/
+    updated_at: 2026-12-14

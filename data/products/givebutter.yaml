@@ -1,0 +1,20 @@
+id: givebutter
+name: Givebutter
+categories: [nonprofit]
+types: [donations]
+kind: service
+operator: givebutter-inc
+website: https://givebutter.com
+description: US fundraising platform for nonprofits with donation pages, event tools and payment processing.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The terms state no hosting or sub-processors. The privacy policy states that Givebutter's servers and operations are located in the United States; hosting is set to US, with no hosting provider named."
+sources:
+  - url: https://givebutter.com/privacy
+    updated_at: 2026-12-02
+  - url: https://givebutter.com/terms
+    updated_at: 2026-12-01

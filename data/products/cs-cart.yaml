@@ -1,0 +1,23 @@
+id: cs-cart
+name: CS-Cart
+categories: [ecommerce]
+types: [marketplace-software, online-shop]
+kind: software
+operator: cs-cart-inc
+website: https://www.cs-cart.com
+description: Multi-vendor and single-store e-commerce software sold as a commercial licence.
+hosting: []
+dependencies:
+  - org: simtech-development
+    role: development
+    data: none
+    notes: Development reported to be done in Ulyanovsk, Russia; can affect the software you install, not your data.
+    sources: [{ url: "https://www.cabinetm.com/company/cs-cart", updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Commercial licence; details are not confirmed. Company HQ and ownership are unclear. Self-hosted on the merchant's server."
+sources:
+  - url: https://www.cs-cart.com/about.html
+    updated_at: 2026-11-25

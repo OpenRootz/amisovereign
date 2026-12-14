@@ -1,0 +1,22 @@
+id: payt
+name: Payt
+brands: [Payt Software]
+categories: [payments]
+kind: service
+operator: payt-b-v
+website: https://paytsoftware.com
+description: Dutch debtor-management and invoice collection platform with online payment links and payment plans.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Payment collection runs through Pay. (a separate company) per the Pay. plugin page. The privacy statement names hosting partners only generically and says some third parties are outside the EEA, without storage countries. No Payt sub-processor list is published. Storage location is not stated; hosting is not recorded."
+sources:
+  - url: https://paytsoftware.com/company-history
+    updated_at: 2026-12-02
+  - url: https://paytsoftware.nl/wp-content/uploads/2024/08/Algemene-leveringsvoorwaarden-maart-2022.pdf
+    updated_at: 2026-12-02
+  - url: https://paytsoftware.com/privacy
+    updated_at: 2026-12-02

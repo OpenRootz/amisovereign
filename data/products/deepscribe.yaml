@@ -1,0 +1,24 @@
+id: deepscribe
+name: DeepScribe
+categories: [healthcare]
+types: [medical-scribe]
+kind: service
+operator: deepscribe
+website: https://www.deepscribe.ai
+description: AI ambient medical scribe for clinical documentation.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://hitconsultant.net/2024/02/26/deepscribe-and-aws-partner-to-advance-ai-powered-medical-documentation/, updated_at: 2026-11-25 }, { url: "https://trust.deepscribe.ai/faq", updated_at: 2026-12-05 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "A 2024 press report describes an AWS HealthScribe integration; current hosting is not confirmed. The privacy page says personal data may be transferred to the company's offices and servers in the United States, which is hedged wording. The trust-centre FAQ says 'All customer data is hosted in the AWS us-east-1 region (Northern Virginia). No data is transferred or processed outside the United States', so hosting is US. A user review mentions Amazon servers, which is not an official disclosure."
+sources:
+  - url: https://hitconsultant.net/2024/02/26/deepscribe-and-aws-partner-to-advance-ai-powered-medical-documentation/
+    updated_at: 2026-11-25
+  - url: https://trust.deepscribe.ai/faq
+    updated_at: 2026-12-05

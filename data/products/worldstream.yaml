@@ -1,0 +1,20 @@
+id: worldstream
+name: Worldstream
+categories: [hosting]
+types: [servers]
+kind: service
+operator: worldstream-bv
+website: https://www.worldstream.com
+description: Dutch cloud infrastructure provider offering dedicated servers and cloud infrastructure from its own data centres.
+hosting: [NL]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Says it runs its own data centres; Naaldwijk is the contact address, not a data location. Majority owned by Freshstream since June 2024. The homepage describes its own data centres, dedicated hardware in the Netherlands and a Dutch cloud infrastructure; hosting is NL, though this rests on headline-level wording with no explicit customer-data sentence."
+sources:
+  - url: https://www.worldstream.nl/en/about-us
+    updated_at: 2026-12-01
+  - url: https://www.worldstream.com/en/freshstream-acquires-majority-stake-in-worldstream-and-strengthens-management-team
+    updated_at: 2026-12-01

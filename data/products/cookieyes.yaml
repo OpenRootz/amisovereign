@@ -1,0 +1,25 @@
+id: cookieyes
+name: CookieYes
+categories: [consent]
+types: [consent-management]
+kind: service
+operator: cookieyes-limited
+website: https://www.cookieyes.com
+description: Cookie consent banner and consent management SaaS.
+hosting: [GB, IE, MT]
+dependencies:
+  - org: aws
+    role: hosting
+    data: metadata
+    notes: Cloud service provider in Ireland per the CookieYes sub-processor list. Consent records are pseudonymous IDs and choices.
+    sources: [{ url: "https://cookieyes.com/sub-processors-list/", updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The sub-processor list also names Cloudways (Malta), DigitalOcean (UK core data storage) and US-based services (Cloudflare, Brevo, Intercom). Operator is registered in the UK; Indian operations per the company's LLM summary page."
+sources:
+  - url: https://cookieyes.com/sub-processors-list/
+    updated_at: 2026-11-25
+  - url: https://www.cookieyes.com/affiliate-partner-terms-and-conditions/
+    updated_at: 2026-11-25

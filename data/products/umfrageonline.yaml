@@ -1,0 +1,22 @@
+id: umfrageonline
+name: UmfrageOnline
+categories: [forms]
+types: [survey, form-builder]
+kind: service
+operator: enuvo-gmbh
+website: https://www.umfrageonline.com
+description: Online survey and form tool.
+hosting: [EU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says enuvo GmbH is a Swiss-based company. The privacy policy (Datenschutz) and legal notice name no server or data location, only that enuvo GmbH is based in Switzerland. No UmfrageOnline sub-processor list is published. The homepage says 'Alle Daten werden sicher und ausschließlich in Rechenzentren innerhalb der Europäischen Union gespeichert', so hosting is EU; the privacy page does not repeat it."
+sources:
+  - url: https://www.umfrageonline.com/datenschutz
+    updated_at: 2026-11-30
+  - url: https://www.umfrageonline.com/impressum
+    updated_at: 2026-11-30
+  - url: https://www.umfrageonline.com
+    updated_at: 2026-12-05

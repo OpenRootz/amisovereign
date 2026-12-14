@@ -1,0 +1,21 @@
+id: linear
+name: Linear
+categories: [project-management]
+types: [issue-tracking]
+kind: service
+operator: linear-orbit
+website: https://linear.app
+description: Issue tracking and product development software for software teams.
+hosting: [US]
+hosting_mode: customer-choice
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Security page says customers choose EU or US storage when creating a workspace (the EU country is not named in sources, so it is not listed). The privacy page says services are hosted in the US through Linear and its service providers. The two statements conflict. The cloud host is not named in sources."
+sources:
+  - url: https://linear.app/security
+    updated_at: 2026-11-25
+  - url: https://linear.app/privacy
+    updated_at: 2026-11-25

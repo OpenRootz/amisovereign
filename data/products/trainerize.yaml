@@ -1,0 +1,26 @@
+id: trainerize
+name: ABC Trainerize
+categories: [hospitality]
+kind: service
+operator: abc-fitness-solutions
+website: https://www.trainerize.com
+description: Client-engagement and online personal-training app and software for fitness professionals and gyms.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://help.trainerize.com/hc/en-us/articles/360041476712-ABC-Trainerize-and-HIPAA", updated_at: 2026-12-05 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+brands: [Trainerize]
+notes: "Acquired by ABC Financial (now ABC Fitness Solutions) in September 2020; originally Vancouver-based. The ABC privacy notice says the group has offices in the US, Europe, Canada, Australia, India and Brazil and that personal information 'may be transferred to and processed in these and other countries'; this is not recorded as hosting. The help article 'ABC Trainerize and HIPAA' says 'We run Trainerize on the leading cloud platform Amazon Web Services'; no region or country is named, so AWS is recorded as a hosting dependency. No data-centre location is documented and no vendor sub-processor list is published (only the ABC affiliate list in the privacy notice). Hosting is not recorded."
+sources:
+  - url: "https://help.trainerize.com/hc/en-us/articles/360041476712-ABC-Trainerize-and-HIPAA"
+    updated_at: 2026-12-05
+  - url: https://www.thomabravo.com/press-releases/abc-financial-acquires-trainerize-accelerating-a-mobile-first-total-fitness-experience-for-workouts-personal-training-nutrition-and-lifestyle-coaching
+    updated_at: 2026-11-25
+  - url: https://www.trainerize.com/privacy
+    updated_at: 2026-11-26

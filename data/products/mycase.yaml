@@ -1,0 +1,25 @@
+id: mycase
+name: MyCase
+brands: [8am MyCase]
+categories: [legal]
+types: [law-practice]
+kind: service
+operator: affinipay
+website: https://www.mycase.com
+description: Cloud legal practice management platform with case management, billing and client communication. Now branded 8am MyCase.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.mycase.com/features/security/", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The MyCase privacy page redirects to 8am's privacy policy. The security page says data is stored in Amazon facilities with nightly backups to Amazon S3; no region is named. Hosting regions are not documented."
+sources:
+  - url: "https://www.businesswire.com/news/home/20220609005267/en/AffiniPay-Parent-Company-of-LawPay-Acquires-MyCase-from-Apax-Funds"
+    updated_at: 2026-11-25
+  - url: "https://www.mycase.com/features/security/"
+    updated_at: 2026-11-26

@@ -1,0 +1,20 @@
+id: ratepay
+name: "RatePAY"
+categories: [payments]
+types: [buy-now-pay-later]
+kind: service
+operator: ratepay-gmbh
+website: https://www.ratepay.com
+description: "German payment and invoice/instalment payment provider for online merchants, based in Berlin."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Owner unresolved: sources conflict (Otto Group earlier; Advent and Bain per a Spryker partner page; a secondary source lists it as acquired). The Datenschutz page says data centres store the website and databases but names no country or provider. The named partners (ThinkingTech, Snowflake, Qualtrics, Personio, Metaview) have no stated storage location. The privacy policy says applicant data 'is processed and stored within the European Union' (career page only), and the Hosted Payment Page is 'developed and hosted in Germany' (one feature). There is no statement for merchant or shopper data, and no sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://www.ratepay.com/datenschutz
+    updated_at: 2026-12-02
+  - url: https://www.ratepay.com/en/imprint/
+    updated_at: 2026-12-01

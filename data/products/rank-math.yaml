@@ -1,0 +1,21 @@
+id: rank-math
+name: Rank Math SEO
+brands: [Rank Math]
+categories: [marketing]
+types: [wp-seo]
+kind: software
+operator: one-com-india-private-limited
+website: https://rankmath.com
+description: WordPress SEO plugin installed on the site; free version listed on WordPress.org.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+notes: "WordPress.org says the plugin is open source; the licence is not stated on the page. The operator per the Rank Math terms is ONE.COM INDIA PRIVATE LIMITED; its parent is not confirmed."
+sources:
+  - url: https://wordpress.org/plugins/seo-by-rank-math/
+    updated_at: 2026-12-01
+  - url: https://rankmath.com/terms-and-conditions/
+    updated_at: 2026-12-01

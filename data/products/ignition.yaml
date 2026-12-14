@@ -1,0 +1,31 @@
+id: ignition
+name: Ignition
+brands: [Practice Ignition]
+categories: [accounting]
+types: [accounting-practice]
+kind: service
+operator: ignition
+website: https://www.ignitionapp.com
+description: Proposal, billing and client-payment software for professional services firms.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Privacy policy says Ignition uses AWS for hosting of the website, services and related data; regions not stated."
+    sources: [{ url: https://ignitionapp.com/privacy, updated_at: 2026-11-25 }]
+  - org: hubspot
+    role: other
+    data: content
+    notes: "CRM and email tooling per privacy policy."
+    sources: [{ url: https://ignitionapp.com/privacy, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names US, Canada and Australia as transfer locations but not storage regions. It says 'The Ignition platform is hosted on Amazon Web Services' with no region (AWS is recorded as a dependency). Stripe handles card data. The sub-processor list (trust.ignitionapp.com/subprocessors) has 24 entries and names AWS for cloud infrastructure with no region; no entry states a storage location. The US storage sentence in the policy concerns Parkes, a separate AI product, and the Bedrock logs cover one AI feature, so neither is used for hosting. Hosting is not recorded."
+sources:
+  - url: https://ignitionapp.com/privacy
+    updated_at: 2026-11-25
+  - url: https://trust.ignitionapp.com/subprocessors
+    updated_at: 2026-12-02

@@ -1,0 +1,20 @@
+id: easydns
+name: easyDNS
+categories: [dns, hosting]
+types: [dns-hosting, domain-registrar, web-hosting]
+kind: service
+operator: easydns-technologies-inc
+website: https://www.easydns.com
+description: Domain registrar, DNS and web hosting provider based in Etobicoke, Ontario, Canada.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "easydns.com/privacy names no sub-processors and no storage location, and no sub-processor list is published. The sentence 'All servers are located in Canada, no data is stored in the United States' is on the cPanel web-hosting sales page (a separate service), not the DNS product. The privacy policy says 'your information may be processed in Canada or by our service providers in other countries', which is not a storage statement. Hosting is not recorded."
+sources:
+  - url: https://www.easydns.com/
+    updated_at: 2026-12-01
+  - url: https://easydns.com/privacy-policy/
+    updated_at: 2026-12-05

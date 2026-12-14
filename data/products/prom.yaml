@@ -1,0 +1,21 @@
+id: prom
+name: Prom.ua
+brands: [Prom]
+categories: [ecommerce]
+types: [marketplace, online-shop]
+kind: service
+operator: uaprom-llc
+website: https://prom.ua
+description: Ukrainian online marketplace and shop builder where sellers run online stores.
+hosting: [UA]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is named on the contact page as ТОВ «УАПРОМ», Kyiv. The privacy policy section 4.11 says user data stored on the Marketplace is located in Ukraine, so hosting is UA. The exception for jurisdictions with data processing agreements and the non-adequate countries of transfer are not named. The EVO ecosystem ownership claim is not confirmed in the cited sources, so no owner is recorded."
+sources:
+  - url: https://prom.ua/privacy-policy
+    updated_at: 2026-12-02
+  - url: https://prom.ua/contact_us
+    updated_at: 2026-12-02

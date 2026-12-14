@@ -1,0 +1,18 @@
+id: pagbank
+name: PagBank
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: pagseguro-digital
+website: https://www.pagbank.com.br
+description: "Brazilian digital bank and payment service (formerly PagSeguro) for consumers and merchants."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator set to the listed group holding; the Brazilian operating entity (PagSeguro Internet) is not confirmed. Hosting is not stated. The help and rules pages name no storage location, and a 2022 SEC exhibit about a single provider does not state one for the product. Hosting is not recorded."
+sources:
+  - url: https://investors.pagbank.com/
+    updated_at: 2026-12-02

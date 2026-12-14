@@ -1,0 +1,18 @@
+id: smile-io
+name: Smile.io
+categories: [marketing]
+types: [loyalty]
+kind: service
+operator: smile-inc
+website: https://smile.io
+description: Loyalty and rewards platform for Shopify and ecommerce brands.
+hosting: [CA, US]
+encryption: unknown
+dependencies: []
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy notice: data may be stored in other countries 'including Canada and in the United States of America'. Hosting provider not named; security documents are on a Drata trust centre not covered by the cited sources."
+sources:
+  - url: https://smile.io/privacy-policy
+    updated_at: 2026-11-25

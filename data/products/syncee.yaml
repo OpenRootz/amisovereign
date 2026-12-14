@@ -1,0 +1,21 @@
+id: syncee
+name: "Syncee"
+brands: [Syncee Premium Dropshipping]
+categories: [ecommerce]
+types: [dropshipping]
+kind: service
+operator: syncee
+website: https://syncee.com
+description: "B2B dropshipping and wholesale marketplace connecting retailers with suppliers, with Shopify apps."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Legal entity not confirmed. Address in Debrecen, Hungary per Shopify listings. The privacy policy and home page name no storage location, and syncee.com/subprocessors carries only a cookie notice with no sub-processor or storage text, so hosting is not recorded."
+sources:
+  - url: https://syncee.com/page/career
+    updated_at: 2026-12-01
+  - url: https://syncee.com/privacy-policy
+    updated_at: 2026-12-02

@@ -1,0 +1,19 @@
+id: poste-italiane
+name: Poste Italiane parcels
+brands: [Poste Italiane, Poste Delivery]
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: poste-italiane
+website: https://www.posteitaliane.it
+description: "Italian postal and parcel delivery service of Poste Italiane S.p.A., majority controlled by the Italian state (presumed)."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Ownership share is uncertain. The privacy pages state no hosting, and no Poste Italiane sub-processor list is published. A DHL partnership and an unnamed data-processor line appear in public material. Hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/Poste_Italiane
+    updated_at: 2026-12-01

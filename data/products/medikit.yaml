@@ -1,0 +1,39 @@
+id: medikit
+name: medikit
+categories: [healthcare]
+kind: service
+operator: hotelkit
+website: https://medikit.net
+description: Digital workflow platform for healthcare and care teams with tasks, checklists, communication and facility management.
+hosting: [DE]
+dependencies:
+  - org: ionos
+    role: hosting
+    data: content
+    sources: [{ url: "https://hotelkit.net/de/legal/auftragsdatenverarbeitung/", updated_at: 2026-12-01 }]
+  - org: hetzner
+    role: hosting
+    data: content
+    sources: [{ url: "https://hotelkit.net/de/legal/auftragsdatenverarbeitung/", updated_at: 2026-12-01 }]
+  - org: openai
+    role: ai
+    data: content
+    sources: [{ url: "https://hotelkit.net/de/legal/auftragsdatenverarbeitung/", updated_at: 2026-12-01 }]
+  - org: google
+    role: ai
+    data: content
+    sources: [{ url: "https://hotelkit.net/de/legal/auftragsdatenverarbeitung/", updated_at: 2026-12-01 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The imprint names hotelkit GmbH (Salzburg, Austria) as operator. The privacy policy names Hetzner for website hosting. The hotelkit DPA, Annex 3, lists IONOS virtual servers in Karlsruhe and firstcolo dedicated servers in Munich and Frankfurt for the live environment, Hetzner in Falkenstein for encrypted backups, and Anexia in Vienna for a reverse proxy; optional OpenAI (Knowledge AI) and Google Translate integrations."
+sources:
+  - url: https://medikit.net/imprint
+    updated_at: 2026-11-30
+  - url: https://medikit.net/
+    updated_at: 2026-11-30
+  - url: https://medikit.net/privacy-policy
+    updated_at: 2026-11-30
+  - url: "https://hotelkit.net/de/legal/auftragsdatenverarbeitung/"
+    updated_at: 2026-12-01

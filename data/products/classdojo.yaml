@@ -1,0 +1,18 @@
+id: classdojo
+name: ClassDojo
+categories: [education]
+types: [school-communication]
+kind: service
+operator: classdojo
+website: https://www.classdojo.com
+description: Classroom behaviour and communication app connecting teachers, students and families.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says ClassDojo is hosted and operated in the United States and its servers are in the US. It also says it uses OpenAI as an LLM sub-processor for customer support and Apple on-device speech recognition for Live Points. The sub-processor list is not covered."
+sources:
+  - url: https://www.classdojo.com/privacy/
+    updated_at: 2026-11-25

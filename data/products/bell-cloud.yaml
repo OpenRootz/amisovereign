@@ -1,0 +1,24 @@
+id: bell-cloud
+name: Bell AI Fabric
+categories: [hosting]
+types: [cloud-platform]
+kind: service
+operator: bell-canada
+website: https://business.bell.ca
+description: Canadian sovereign data centre and AI compute offering run by Bell.
+hosting: [CA]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Bell's own pages name only Bell AI Fabric (no separate Bell Cloud brand); sites in Kamloops and Merritt, B.C., others planned. A planned SAP Sovereign Cloud on Bell AI Fabric is at MoU stage. Residency statements are Bell's own marketing (data and AI compute 'stay in Canada'). No independent audit, contract terms or foreign-law access statement documented."
+dependencies: []
+sources:
+  - url: https://business.bell.ca/shop/medium-large/ai-fabric/sovereign-data-centres
+    updated_at: 2026-11-25
+  - url: https://www.bce.ca/Bell-Canada-Increases-Sovereign-AI-Capacity-with-Bell-AI-Fabric
+    updated_at: 2026-11-25
+  - url: https://businessmarkets.bell.ca/sovereign-AI
+    updated_at: 2026-11-26
+  - url: https://www.ctvnews.ca/business/article/bell-signs-with-sap-canada-to-establish-sovereign-cloud-service/
+    updated_at: 2026-11-26

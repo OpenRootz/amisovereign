@@ -1,0 +1,42 @@
+id: otter
+name: Otter.ai
+categories: [ai]
+types: [ai-notetaker]
+kind: service
+operator: otter-ai
+website: https://otter.ai
+description: AI meeting notetaker that records, transcribes and summarises calls and conversations.
+hosting: [US]
+dependencies:
+  - org: zendesk
+    role: support
+    data: content
+    sources: [{ url: https://otter.ai/subprocessors, updated_at: 2026-12-02 }]
+  - org: anthropic
+    role: ai
+    data: content
+    sources: [{ url: https://otter.ai/subprocessors, updated_at: 2026-12-02 }]
+  - org: aws
+    role: hosting
+    data: content
+    notes: Policy says AWS provides compute and data storage and is based in the United States. No storage region is named.
+    sources: [{ url: https://otter.ai/privacy-policy, updated_at: 2026-11-26 }]
+  - org: google
+    role: analytics
+    data: metadata
+    notes: Google LLC (US) named for analytics and cookies.
+    sources: [{ url: https://otter.ai/privacy-policy, updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy names AWS (compute and data storage), Amplitude (user event data) and Google (analytics), and says Otter may transfer, store and process data with partners outside the country; the countries are not named. Otter has a Data Privacy Framework certification and uses SCCs for EEA/UK transfers. Users can ask for personal data 'in a structured, commonly used and machine-readable format' via privacy@otter.ai or in-app requests; no self-service export tool is described. The policy says Otter may train its AI on de-identified recordings and transcriptions. The sub-processor list (17 entries) names AWS for core cloud storage of customer information, plus Zendesk, Intercom, Anthropic and OpenAI, with only entity countries shown. The help article 'Data security and privacy policies' says 'Otter uses AWS services for its data storage in the AWS region West, United States.', so hosting is US."
+sources:
+  - url: https://otter.ai/subprocessors
+    updated_at: 2026-12-02
+  - url: https://otter.ai/privacy-policy
+    updated_at: 2026-11-26
+  - url: https://otter.ai/terms-of-service
+    updated_at: 2026-11-25
+  - url: "https://help.otter.ai/hc/en-us/articles/360048258953-Data-security-and-privacy-policies"
+    updated_at: 2026-12-05

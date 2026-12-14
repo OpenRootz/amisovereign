@@ -1,0 +1,24 @@
+id: webnic
+name: WebNIC
+categories: [dns]
+types: [domain-reseller, domain-registrar]
+kind: service
+operator: web-commerce-communications-singapore
+website: https://www.webnic.cc
+description: "Domain registrar and ISP serving Asia-Pacific resellers."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator identified from DigiCert's directory and a registry listing; the Malaysian and Hong Kong entity names are unresolved. Data centre locations are not stated on the site. The privacy policy says 'All transactions are processed through a gateway provider and are not stored or processed on our servers' and names no storage location. The locations page lists only office countries (25, without cities). The Alibaba Cloud and Azure names appear on the Device and Software Trust Manager certificate product pages, not the domain service. No sub-processor list or location statement exists at webnic.cc/subprocessors. Hosting is not recorded."
+sources:
+  - url: https://www.digicert.com/partners/partners-directory/webnic.html
+    updated_at: 2026-12-01
+  - url: https://www.webnic.cc/
+    updated_at: 2026-12-01
+  - url: https://webnic.cc/privacy-policy/
+    updated_at: 2026-12-02
+  - url: https://webnic.cc/locations/
+    updated_at: 2026-12-02

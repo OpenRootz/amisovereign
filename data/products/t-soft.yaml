@@ -1,0 +1,23 @@
+id: t-soft
+name: T-Soft
+brands: [T-Soft, Tsoft]
+categories: [ecommerce]
+types: [online-shop]
+kind: service
+operator: tekrom-teknoloji
+website: https://www.tsoft.com.tr
+description: Turkish e-commerce software service for online shops, developed by Tekrom Teknoloji A.Ş.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The company's own About page describes T-Soft as founded under Tekrom Technology. The product site is the Tekrom homepage, not a T-Soft page. The tsoft.com.tr privacy policy names no storage location, and no sub-processor list is published. Hosting locations are not documented in public sources."
+sources:
+  - url: https://tekrom.com/about-us
+    updated_at: 2026-12-01
+  - url: https://www.kariyer.net/firma-profil/t-soft-11004-207486
+    updated_at: 2026-12-01
+  - url: https://www.tsoft.com.tr/gizlilik-politikasi
+    updated_at: 2026-12-02

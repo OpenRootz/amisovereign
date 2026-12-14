@@ -1,0 +1,22 @@
+id: blender-studio
+name: Blender Studio
+brands: [Blender Cloud]
+categories: [design]
+kind: service
+operator: blender-institute
+website: https://studio.blender.org
+description: Paid membership service for Blender training, production assets and cloud content, run by the Blender Institute.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Blender software itself is free and open source; this product is the paid Studio service. The studio.blender.org privacy page (operator Blender Institute B.V.) names no storage location or provider, and no sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://studio.blender.org/terms-and-conditions
+    updated_at: 2026-11-25
+  - url: https://studio.blender.org/teams/
+    updated_at: 2026-11-25
+  - url: https://studio.blender.org/privacy
+    updated_at: 2026-12-02

@@ -1,0 +1,39 @@
+id: quantum-metric
+name: Quantum Metric
+categories: [analytics]
+types: [behaviour-analytics]
+kind: service
+operator: quantum-metric
+website: https://www.quantummetric.com
+description: Digital experience analytics with session replay and behaviour analysis for websites and apps.
+hosting: []
+dependencies:
+  - org: openai
+    role: ai
+    data: content
+    notes: "Listed as a third-party sub-processor for customer data on the Quantum Metric sub-processor page."
+    sources: [{ url: https://www.quantummetric.com/legal/subprocessors/, updated_at: 2026-12-01 }]
+  - org: anthropic
+    role: ai
+    data: content
+    notes: "Listed as a third-party sub-processor for customer data on the Quantum Metric sub-processor page."
+    sources: [{ url: https://www.quantummetric.com/legal/subprocessors/, updated_at: 2026-12-01 }]
+  - org: google
+    role: other
+    data: content
+    notes: "Listed as a third-party sub-processor for customer data; location United States, EU or other locations as agreed by contract."
+    sources: [{ url: https://www.quantummetric.com/legal/subprocessors/, updated_at: 2026-12-01 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy page and security page state no hosting locations or cloud provider. The sub-processor page lists Google, Anthropic and OpenAI as third parties and Quantum Metric affiliates in the UK, Germany and Spain. It lists Google LLC for 'Data hosting and processing' of Customer Data at 'United States; EU; other locations as agreed by contract', and the privacy policy says data 'may be stored and processed in any country where we have facilities'. This is a multi-location list with 'may' wording, so hosting is not recorded. Google may be the hosting sub-processor, but this is not certain."
+sources:
+  - url: https://www.quantummetric.com/security/
+    updated_at: 2026-12-02
+  - url: https://www.quantummetric.com/privacy-policy/
+    updated_at: 2026-12-01
+  - url: https://www.quantummetric.com/legal/subprocessors/
+    updated_at: 2026-12-01
+  - url: https://www.quantummetric.com/legal/subprocessors
+    updated_at: 2026-12-05

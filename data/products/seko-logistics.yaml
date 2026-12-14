@@ -1,0 +1,18 @@
+id: seko-logistics
+name: "SEKO Logistics"
+categories: [shipping]
+types: [freight-forwarding, fulfilment]
+kind: service
+operator: seko-logistics
+website: https://www.sekologistics.com
+description: "US third-party logistics provider for parcel, freight and warehousing."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting locations are not documented in public sources. No storage statement or sub-processor list is published."
+sources:
+  - url: https://www.sekologistics.com/uk/news/posts/2021/january/seko-logistics-embarks-on-next-phase-of-global-growth-with-new-investment-from-ridgemont-equity-partners
+    updated_at: 2026-12-01

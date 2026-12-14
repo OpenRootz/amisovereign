@@ -1,0 +1,21 @@
+id: render
+name: Render
+categories: [hosting]
+types: [app-platform, app-database]
+kind: service
+operator: render
+website: https://render.com
+description: Cloud platform for hosting web services, background workers, databases and static sites.
+hosting: [US, DE, SG]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Regions: Oregon, Ohio and Virginia (US), Frankfurt (DE), Singapore. Region cannot be changed for an existing service or database. The docs do not name the cloud provider; a community forum answer (not official) says newer accounts run on AWS. Sub-processor list not stated in the cited sources."
+sources:
+  - url: https://render.com/docs/regions
+    updated_at: 2026-11-25
+  - url: https://render.com/privacy
+    updated_at: 2026-11-25

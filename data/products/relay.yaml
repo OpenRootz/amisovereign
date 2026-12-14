@@ -1,0 +1,26 @@
+id: relay
+name: Relay
+categories: [banking]
+types: [business-banking]
+kind: service
+operator: relay-financial
+website: https://relayfi.com
+description: Business banking software for small businesses, with deposits held at Thread Bank.
+hosting: [CA, US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://relayfi.com/privacy
+        updated_at: 2026-11-26
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy section 4 says Relay stores personal information on servers in Canada and the United States and names Amazon Web Services for hosting. The trust centre states encryption at rest and in transit. Deposits are held at Thread Bank (US); card issuing and payments go via Thread Bank and Nium/CFSB. The sub-processor list is at trust.relayfi.com/subprocessors; its content is not covered by the cited sources."
+sources:
+  - url: https://relayfi.com/privacy
+    updated_at: 2026-11-26
+  - url: https://trust.relayfi.com/subprocessors
+    updated_at: 2026-11-26

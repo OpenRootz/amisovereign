@@ -1,0 +1,22 @@
+id: metricool
+name: Metricool
+categories: [marketing]
+types: [social-media-management]
+kind: service
+operator: metricool-software-sl
+website: https://metricool.com
+description: Social media analytics and scheduling tool for marketing teams and agencies.
+hosting: [EU]
+dependencies:
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    sources: [{ url: "https://metricool.com/privacy-policy/", updated_at: 2026-12-01 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy (section 6) says all data is stored on servers within the European Union, without naming the country, so hosting is recorded as the EU bloc. Cloudflare routes White Label and custom domain traffic, and visitor IP addresses are transferred to the US under the EU-US Data Privacy Framework. Part of the team.blue group."
+sources:
+  - url: https://metricool.com/privacy-policy/
+    updated_at: 2026-12-01

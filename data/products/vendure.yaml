@@ -1,0 +1,36 @@
+id: vendure
+name: Vendure
+categories: [ecommerce]
+types: [online-shop, enterprise-shop]
+kind: software
+operator: elevantiq-gmbh
+website: https://vendure.io
+description: Open-source headless e-commerce framework built with TypeScript, NestJS and GraphQL, developed in Austria.
+hosting: []
+dependencies:
+  - org: northflank
+    role: other
+    data: metadata
+    notes: "Receives the framework's telemetry: Vendure's privacy policy says Northflank hosts its application infrastructure, APIs and databases in Frankfurt. Telemetry contains no shop data, but includes the server's IP address."
+    sources:
+      - url: https://vendure.io/company/privacy-policy
+        updated_at: 2026-12-05
+encryption: unknown
+open_source: full
+license: GPL-3.0-or-later
+self_hostable: true
+data_export: unknown
+notes: "The repository licence offers Vendure as Community Edition under GPLv3 or later, with an exception allowing plugins under other licences, or under a separate Vendure Commercial License. The legal notice names Elevantiq GmbH (Austria) as the company behind Vendure; the licence file's copyright line reads Vendure GmbH. Michael Bromley started the project in 2018. Since v3.6.0 the framework sends usage telemetry about once a day to telemetry.vendure.io: a random installation ID, versions, system details, database type, plugin names, ranges of entity, order and customer counts, and security-configuration flags, with no personal data from the shop. It is on by default, off in CI environments, and can be turned off with VENDURE_DISABLE_TELEMETRY=true; linking an installation to Vendure Console ties it to the customer account. Opening the Dashboard's Platform page loads a plan catalogue from Vendure, which reveals the Dashboard's web address. Vendure's privacy policy (20 Oct 2026) does not cover shop data in self-hosted installations, which stays with the operator of the installation. Vendure Cloud, a managed hosting service with Frankfurt, Ireland and US East regions shown on its product page, had not launched as of that policy. Vendure's own services (website, Vendure Console, support) run on Northflank and Vercel in Frankfurt, with WorkOS for sign-in, Amazon SES (Frankfurt) for email, Sentry and PostHog in their EU regions, Stripe for payments, and Anthropic and OpenAI for support work."
+sources:
+  - url: https://github.com/vendure-ecommerce/vendure/blob/master/LICENSE.md
+    updated_at: 2026-12-05
+  - url: https://vendure.io/company/legal-notice
+    updated_at: 2026-12-05
+  - url: https://vendure.io/company/about
+    updated_at: 2026-12-05
+  - url: https://vendure.io/cloud
+    updated_at: 2026-12-05
+  - url: https://vendure.io/company/privacy-policy
+    updated_at: 2026-12-05
+  - url: https://docs.vendure.io/guides/developer-guide/telemetry/
+    updated_at: 2026-12-05

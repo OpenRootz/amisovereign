@@ -1,0 +1,20 @@
+id: rentredi
+name: RentRedi
+categories: [real-estate]
+types: [landlord-software, property-management]
+kind: service
+operator: rentredi
+website: https://rentredi.com
+description: Rent collection and property management software for landlords.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy (at /privacypolicy) says 'The Services and data we receive from other sources are hosted in the United States', so hosting is US. No cloud provider is named. Sub-processors are not documented. Headquarters are conflicting across secondary sources."
+sources:
+  - url: https://rentredi.com/privacypolicy
+    updated_at: 2026-12-02
+  - url: https://builtin.com/company/rentredi
+    updated_at: 2026-11-25

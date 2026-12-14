@@ -1,0 +1,25 @@
+id: groove
+name: Groove
+brands: [GrooveHQ]
+categories: [support]
+types: [help-desk]
+kind: service
+operator: groove-networks-holding-inc
+website: https://www.groovehq.com
+description: Shared inbox and help desk for team email, run by Groove.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.groovehq.com/privacy", updated_at: 2026-12-02 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says Groove is hosted on AWS in the United States. A full sub-processor list is linked from the policy."
+sources:
+  - url: https://www.groovehq.com/privacy
+    updated_at: 2026-12-02
+  - url: https://www.groovehq.com/shared-inbox
+    updated_at: 2026-12-02

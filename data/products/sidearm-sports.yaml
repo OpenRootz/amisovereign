@@ -1,0 +1,19 @@
+id: sidearm-sports
+name: SIDEARM Sports
+categories: [cms]
+kind: service
+operator: learfield
+website: https://www.sidearmsports.com
+description: Athletics department website and content platform sold by Learfield.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy names LEARFIELD as the operator. SIDEARM was acquired by Learfield in 2014. The privacy policy says information may be stored in or outside the United States, with no location or provider named. Hosting is not recorded."
+sources:
+  - url: https://www.sidearmsports.com/privacy-policy
+    updated_at: 2026-12-02
+  - url: https://www.learfield.com/
+    updated_at: 2026-12-02

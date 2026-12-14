@@ -1,0 +1,17 @@
+id: intuit-profile
+name: ProFile
+categories: [accounting]
+types: [tax-preparation]
+kind: software
+operator: intuit
+website: https://quickbooks.intuit.com/ca/accountants/tax-software
+description: Canadian professional tax preparation software (Windows desktop) for preparers, CRA-certified.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+data_export: unknown
+self_hostable: true
+sources:
+  - url: https://www.intuit.com/legal/terms/en-ca/accountants/profile-software-ty25/
+    updated_at: 2026-11-25

@@ -1,0 +1,18 @@
+id: accessibe
+name: accessiBe
+categories: [accessibility]
+types: [accessibility-tools]
+kind: service
+operator: accessibe
+website: https://accessibe.com
+description: Accessibility overlay widget and automated site-scanning service.
+hosting: [US, GB, AU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy notice says data is stored and processed in the United States, European Union, United Kingdom and Australia; 'EU' is not a country code, so only the explicit countries are listed. Also says data may be stored at additional sites. Operator legal seat not confirmed on a registry."
+sources:
+  - url: https://accessibe.com/privacy-policy
+    updated_at: 2026-12-01

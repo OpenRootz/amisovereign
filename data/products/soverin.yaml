@@ -1,0 +1,20 @@
+id: soverin
+name: Soverin
+categories: [mailbox]
+types: [email-provider]
+kind: service
+operator: soverin-bv
+website: https://soverin.com
+description: Privacy-focused email and workplace service from the Netherlands.
+hosting: [NL]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator name taken from the site footer only; no sub-processor list is published. The B2B features page says servers are in 3 redundant data centres in the Netherlands, on Soverin's own hardware and software, and no customer data is shared with third-party vendors."
+sources:
+  - url: https://soverin.com/
+    updated_at: 2026-11-30
+  - url: "https://soverin.com/product/b2b-features"
+    updated_at: 2026-12-01

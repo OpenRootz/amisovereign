@@ -1,0 +1,25 @@
+id: foxy
+name: Foxy
+brands: [FoxyCart, Foxy.io]
+categories: [ecommerce]
+types: [shop-cart]
+kind: service
+operator: foxycart-com-llc
+website: https://foxy.io
+description: Hosted ecommerce cart and checkout service that connects to existing store front-ends.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says store and customer transaction data is stored on Foxy.io servers, without naming a country. The about, terms and privacy pages state no data location. Operator per the terms: FoxyCart.com, LLC, Austin TX. The about page gives only the Austin TX office. The privacy policy says personal information from Canadian residents 'is transferred to and stored in the United States' and that EEA/UK users' information 'may be transferred to a data center in the United States'. The Canadian statement covers one group of users and the other uses 'may' wording, while the general statement only says data is stored on Foxy.io servers, so hosting is not recorded. No hosting provider is named."
+sources:
+  - url: https://foxy.io/privacy-policy
+    updated_at: 2026-12-02
+  - url: https://foxy.io/terms-of-service
+    updated_at: 2026-12-02
+  - url: https://foxy.io/about
+    updated_at: 2026-12-02
+  - url: https://www.foxy.io/privacy-policy
+    updated_at: 2026-12-05

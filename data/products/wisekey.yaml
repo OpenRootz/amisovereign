@@ -1,0 +1,18 @@
+id: wisekey
+name: "WISeKey"
+categories: [certificates]
+types: [tls-certificates]
+kind: service
+operator: wisekey-international
+website: https://www.wisekey.com
+description: "Digital certificates and identity services."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://www.wisekey.com/company/legal-information/privacy-notice/
+    updated_at: 2026-12-14

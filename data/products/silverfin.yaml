@@ -1,0 +1,28 @@
+id: silverfin
+name: Silverfin
+categories: [accounting]
+types: [accounting-practice]
+kind: service
+operator: silverfin-nv
+website: https://silverfin.com
+description: "Cloud post-accounting and compliance platform for accounting firms, part of Visma."
+hosting: [EU]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://www.silverfin.com/security, updated_at: 2026-11-26 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Security page: 'The Silverfin cloud infrastructure runs on Google Cloud Platform'; backups are kept 'mirrored to a second, geographically distant Google Cloud region'. GCP regions are not named. The trust-centre page says 'Backups in a second EU region, restore-tested every week', which implies the primary region is also in the EU; the first region is not named, so EU is derived from that wording and weakly supported. The sub-processor list gives support-team countries (UK, NL, LU) and Google Ltd. (EEA, cloud hosting); these are not recorded as hosting. Privacy notice lists Silverfin group entities in the UK (London), the Netherlands and Denmark as recipients for support services. Site footer says Silverfin is part of Visma."
+sources:
+  - url: https://silverfin.com/about
+    updated_at: 2026-11-25
+  - url: https://www.silverfin.com/security
+    updated_at: 2026-11-26
+  - url: https://www.silverfin.com/privacy
+    updated_at: 2026-11-26
+  - url: https://trust.silverfin.com/subprocessors
+    updated_at: 2026-11-26

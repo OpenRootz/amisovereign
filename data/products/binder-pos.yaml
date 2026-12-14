@@ -1,0 +1,18 @@
+id: binder-pos
+name: BinderPOS
+categories: [payments]
+types: [point-of-sale]
+kind: service
+operator: tcgplayer-inc
+website: https://seller.tcgplayer.com/point-of-sale
+description: Point-of-sale and inventory system for brick-and-mortar stores that sell trading cards and collectibles.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Retail point-of-sale software for hobby shops (not a game). The earlier domain binderpos.com redirects to TCGplayer's seller page. Operator TCGplayer, Inc. per the page footer; owned by eBay per secondary sources. The seller.tcgplayer.com point-of-sale page, the GDPR FAQ and the TCGplayer privacy help articles say only that the company stores personal data and name no storage location or provider. No sub-processor list is published; the BinderPOS help-centre articles cover the payment gateway only. Hosting is not recorded."
+sources:
+  - url: https://seller.tcgplayer.com/point-of-sale
+    updated_at: 2026-12-02

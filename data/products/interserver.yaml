@@ -1,0 +1,19 @@
+id: interserver
+name: InterServer
+categories: [hosting]
+types: [web-hosting, servers, colocation]
+kind: service
+operator: interserver-inc
+website: https://www.interserver.net
+description: US web hosting, cloud compute, bare metal and colocation provider with data centres in the New York City metro, Dallas and Los Angeles.
+hosting: [US]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site says deployment is possible in the NYC metro area, Dallas or Los Angeles depending on audience and workload. Operator legal name is not confirmed; no corporate owner is documented."
+sources:
+  - url: https://www.interserver.net/
+    updated_at: 2026-12-01

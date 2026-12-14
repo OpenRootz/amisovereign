@@ -1,0 +1,21 @@
+id: carriersource
+name: CarrierSource
+categories: [shipping]
+kind: service
+operator: carriersource
+website: https://www.carriersource.io
+description: Chicago-based freight carrier review and shipper-intent platform for freight brokers and shippers.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The terms name CarrierSource, Inc., an Illinois corporation at Chicago. The privacy policy (carriersource.io/privacy-policy, section 6) says information is transferred to, stored and processed in the United States where the servers are located, so hosting is set to US. This is a general platform privacy policy with no sub-processor list. Founded 2020."
+sources:
+  - url: https://www.carriersource.io/privacy-policy
+    updated_at: 2026-12-02
+  - url: https://www.carriersource.io/terms-of-service
+    updated_at: 2026-12-02
+  - url: https://company.carriersource.io/about
+    updated_at: 2026-12-02

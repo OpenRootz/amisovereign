@@ -1,0 +1,19 @@
+id: aivie
+name: Aivie
+categories: [marketing]
+kind: service
+operator: idea-2-collective
+website: https://aivie.ch
+description: Course and marketing automation platform for creators and coaches.
+hosting: [CH, EU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says the Aivie system runs on the company's own servers in Switzerland and Europe; the trackers and tools named there are not hosting."
+sources:
+  - url: https://aivie.ch/en/imprint/
+    updated_at: 2026-11-30
+  - url: https://aivie.ch/en/privacy-policy/
+    updated_at: 2026-11-30

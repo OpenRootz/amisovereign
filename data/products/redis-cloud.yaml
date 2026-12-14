@@ -1,0 +1,33 @@
+id: redis-cloud
+name: Redis Cloud
+brands: [Redis, Redis Enterprise Cloud]
+categories: [hosting]
+types: [app-database]
+kind: service
+operator: redis-ltd
+website: https://redis.io
+description: Managed Redis in-memory database service.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://redis.io/legal/subprocessors/, updated_at: 2026-12-02 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://redis.io/legal/subprocessors/, updated_at: 2026-12-02 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://redis.io/legal/subprocessors/, updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: open-core
+self_hostable: true
+data_export: unknown
+notes: "Core Redis is open source; Redis Cloud is the managed service. The privacy policy says 'We store and process information collected ... within the European Union, the United States, and certain Asia locations including Japan, on our cloud-based services' websites'. This is a partial list about data collected on the websites, not customer database data. The sub-processor page lists AWS, Google and Microsoft as cloud providers that 'may process' personal data, with no region stated (the region depends on the customer deployment); the corporate SaaS sub-processors are not recorded. Customer region choice is described in the cloud product documentation. Hosting is not recorded."
+sources:
+  - url: https://redis.io/legal/subprocessors/
+    updated_at: 2026-12-02
+  - url: https://redis.io/legal/privacy-policy/
+    updated_at: 2026-12-01

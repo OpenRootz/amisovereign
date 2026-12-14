@@ -1,0 +1,26 @@
+id: neon
+name: Neon
+brands: [Neon Serverless Postgres]
+categories: [hosting]
+types: [app-database]
+kind: service
+operator: databricks
+website: https://neon.com
+description: Serverless Postgres database service, now owned by Databricks.
+hosting: [US, DE, GB, SG, AU, BR]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://neon.com/docs/introduction/regions, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: open-core
+self_hostable: false
+data_export: open-format
+notes: "All regions run on AWS. Customers choose one region per project, and it cannot be changed later. Databricks announced the acquisition on 2025-05-14. Neon's open-source status and licence are not documented."
+sources:
+  - url: https://neon.com/docs/introduction/regions
+    updated_at: 2026-11-25
+  - url: https://www.databricks.com/blog/databricks-neon
+    updated_at: 2026-11-25

@@ -1,0 +1,18 @@
+id: big-post
+name: "Big Post"
+categories: [shipping]
+types: [shipping-platform]
+kind: service
+operator: big-post-pty-ltd
+website: https://bigpost.com.au
+description: "Freight comparison and shipping platform for bulky goods in Australia."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://bigpost.com.au/privacy-policy/
+    updated_at: 2026-12-14

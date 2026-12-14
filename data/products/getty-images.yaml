@@ -1,0 +1,21 @@
+id: getty-images
+name: Getty Images
+brands: [iStock, Unsplash]
+categories: [fonts-media]
+types: [stock-media]
+kind: service
+operator: getty-images
+website: https://www.gettyimages.com
+description: Stock photo and editorial image licensing platform (Getty Images, with iStock and Unsplash brands).
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: none
+notes: "Press reports say Getty is restructuring (prepackaged Chapter 11, going private with Getty family and Koch Equity Development backing) after the Shutterstock merger collapsed. Hosting locations are not documented in public sources."
+sources:
+  - url: https://www.gettyimages.com/privacy
+    updated_at: 2026-12-02
+  - url: https://en.wikipedia.org/wiki/Getty_Images
+    updated_at: 2026-12-01

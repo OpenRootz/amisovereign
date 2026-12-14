@@ -1,0 +1,20 @@
+id: simplesurvey
+name: SimpleSurvey
+categories: [forms]
+types: [survey]
+kind: service
+operator: outsidesoft-solutions
+website: https://simplesurvey.com
+description: Online survey and data-collection platform operated from Quebec, with survey data stored in Canada.
+hosting: [CA]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says survey and respondent data is hosted exclusively in Canada by an unnamed Canadian infrastructure provider; no sub-processor names given for survey data."
+sources:
+  - url: https://form.simplesurvey.com/oss/external/privacypolicy.aspx?lang=EN
+    updated_at: 2026-11-25
+  - url: https://simplesurvey.com/about
+    updated_at: 2026-11-25

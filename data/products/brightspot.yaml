@@ -1,0 +1,18 @@
+id: brightspot
+name: "Brightspot"
+categories: [cms]
+types: [enterprise-cms]
+kind: service
+operator: perfect-sense
+website: https://www.brightspot.com
+description: "Enterprise content management platform."
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says Brightspot's servers are in the United States unless the contract provides otherwise."
+sources:
+  - url: https://www.brightspot.com/privacy-policy
+    updated_at: 2026-12-14

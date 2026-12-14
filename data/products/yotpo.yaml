@@ -1,0 +1,18 @@
+id: yotpo
+name: "Yotpo"
+categories: [marketing]
+types: [shop-marketing, customer-reviews, loyalty]
+kind: service
+operator: yotpo
+website: https://www.yotpo.com
+description: "E-commerce marketing software for reviews, loyalty and SMS marketing."
+dependencies: []
+hosting: [US, IL, GB, AU, PH]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says personal data is stored and processed in these countries and the EU (EU has no country code here). Specific data centers and sub-processors are not named."
+sources:
+  - url: https://www.yotpo.com/privacy-policy/
+    updated_at: 2026-11-25

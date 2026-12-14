@@ -1,0 +1,18 @@
+id: finalsite-platform
+name: Finalsite
+categories: [education]
+types: [school-communication]
+kind: service
+operator: finalsite
+website: https://www.finalsite.com
+description: Website, communications and enrollment platform for K-12 schools.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Owned by Veritas Capital (presumed majority). The privacy and security pages state no hosting location; a third-party case study names AWS without a region. The Finalsite customer addendum names finalsite.com/subprocessors as the current list. The help-centre legacy redirect servers in Massachusetts are a redirect service, not product data. Hosting is not recorded."
+sources:
+  - url: https://mergr.com/company/finalsite
+    updated_at: 2026-12-01

@@ -1,0 +1,32 @@
+id: aircall
+name: Aircall
+categories: [telephony]
+types: [business-phone]
+kind: service
+operator: aircall
+website: https://aircall.io
+description: Cloud phone system for sales and support teams.
+hosting: [US, DE, AU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Hosts all Aircall product data; primarily US with regional EU and Australian storage for selected data types.
+    sources: [{ url: https://aircall.io/en-gb/subprocessorlist, updated_at: 2026-11-25 }]
+  - org: twilio
+    role: other
+    data: content
+    notes: Voice transmission.
+    sources: [{ url: https://aircall.io/en-gb/subprocessorlist, updated_at: 2026-11-25 }]
+  - org: microsoft
+    role: ai
+    data: content
+    notes: "Covers call summaries and AI Voice Agent inputs."
+    sources: [{ url: https://aircall.io/en-gb/subprocessorlist, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://aircall.io/en-gb/subprocessorlist
+    updated_at: 2026-11-25

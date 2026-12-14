@@ -1,0 +1,29 @@
+id: maxio
+name: Maxio
+brands: [Chargify, SaaSOptics]
+categories: [payments]
+types: [subscription-billing]
+kind: service
+operator: maxio-llc
+website: https://www.maxio.com
+description: Subscription billing, invoicing and revenue operations software for recurring-revenue businesses.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.maxio.com/dpa, updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Chargify is a former brand, named on the company's own pages. Maxio's US legal seat is derived from the LLC form and US offices, not stated as such. The DPA says 'Production servers are provided by Amazon Web Services.' with no region, and the sandbox page offers a US or EU hosting choice for sandbox data only. The current sub-processor list names Amazon Web Services (hosting), Eviden, Heroku and Vercel, but gives only company HQ locations (Seattle WA, Bezons France, San Francisco, Covina CA) and no data-centre or region; EU hostnames are not a storage statement. OpenAI and Google are optional feature scope only. Hosting is not recorded."
+sources:
+  - url: https://www.maxio.com/
+    updated_at: 2026-12-02
+  - url: https://www.maxio.com/dpa
+    updated_at: 2026-12-02
+  - url: https://www.maxio.com/sandbox
+    updated_at: 2026-12-02
+  - url: https://www.maxio.com/subprocessors
+    updated_at: 2026-12-02

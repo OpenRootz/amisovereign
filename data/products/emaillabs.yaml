@@ -1,0 +1,29 @@
+id: emaillabs
+name: EmailLabs
+categories: [email-sending]
+types: [transactional-email, newsletter]
+kind: service
+operator: vercom-sa
+website: https://www.emaillabs.io
+description: Email delivery and newsletter service run by Vercom S.A. in Poznań, Poland.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Named in privacy policy as infrastructure and hosting provider (AWS S3); no region stated."
+    sources: [{ url: "https://www.emaillabs.io/privacy-policy", updated_at: 2026-12-02 }]
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources: [{ url: "https://newpanel.docs.emaillabs.io/en/security-center/personal-data-protection-and-gdpr-compliance/personal-data-processing-in-emaillabs", updated_at: 2026-12-02 }]
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Newsletter consent text names Vercom S.A. as processor. The site mentions TLS encryption and certifications (ISO 27001, SOC 2) but no data location. Transport encryption is by site statement only. The privacy policy names AWS S3, Beyond.pl and NTT Global Data Centers as infrastructure and hosting providers without a region; AWS is recorded as a dependency. The GDPR page names Cloudflare as a web application firewall sub-processor (recorded as a dependency, no storage location). The security trust-centre sub-processor table lists Beyond Solutions, NTT Global Data Centers, Cyber Folks and AWS with a 'Processing Area' of EEA; this is an undifferentiated processing-area column rather than a storage statement. Hosting is not recorded."
+sources:
+  - url: https://www.emaillabs.io/
+    updated_at: 2026-12-01
+  - url: https://newpanel.docs.emaillabs.io/en/security-center/personal-data-protection-and-gdpr-compliance/personal-data-processing-in-emaillabs
+    updated_at: 2026-12-02

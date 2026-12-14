@@ -1,0 +1,21 @@
+id: owl-practice
+name: Owl Practice
+brands: [Owl Practice Suite]
+categories: [healthcare]
+types: [therapy-practice]
+kind: service
+operator: owl-practice
+website: https://owlpractice.ca
+description: Web-based practice management and EHR software for mental health professionals in Canada.
+hosting: [CA]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Privacy policy says personal information is generally stored only in Canada, but service providers may store or process it in the United States or other jurisdictions. No hosting provider named.
+sources:
+  - url: https://owlpracticesuite.com/privacy-policy/
+    updated_at: 2026-11-25
+  - url: https://owlpractice.ca/about-us/
+    updated_at: 2026-11-25

@@ -1,0 +1,32 @@
+id: surveymonkey
+name: SurveyMonkey
+brands: [Momentive]
+categories: [forms]
+types: [survey, form-builder]
+kind: service
+operator: surveymonkey-inc
+website: https://www.surveymonkey.com
+description: Online survey and form platform for research and feedback.
+hosting: [US, CA, EU]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "SurveyMonkey's international data-centre overview says its US data centers are on the Amazon Web Services platform, and that it keeps data within the AWS regions where its data centers reside."
+    sources: [{ url: "https://www.surveymonkey.com/mp/legal/international-data-centre-overview/", updated_at: 2026-11-26 }]
+  - org: twilio
+    role: other
+    data: metadata
+    notes: Named in the privacy notice as SMS provider; SparkPost is named for email delivery.
+    sources: [{ url: "https://www.surveymonkey.com/mp/legal/privacy/", updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Default storage is the US. The data-centre overview also describes a Canadian Data Center (SurveyMonkey and Apply; survey content stored in Canada for customers using it) and a European Union Data Center available only to SurveyMonkey Enterprise customers, with certain data types optional. The overview page does not name the EU data center's country, so it is recorded as EU. Support staff are located in several countries, which is access, not storage. Services are provided by SurveyMonkey Inc. in the US; EU-facing services by SurveyMonkey Europe UC in Dublin. Data export formats not confirmed."
+sources:
+  - url: https://www.surveymonkey.com/mp/legal/international-data-centre-overview/
+    updated_at: 2026-11-26
+  - url: https://www.surveymonkey.com/mp/legal/privacy/
+    updated_at: 2026-11-25

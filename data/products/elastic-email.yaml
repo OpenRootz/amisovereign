@@ -1,0 +1,18 @@
+id: elastic-email
+name: Elastic Email
+categories: [email-sending]
+types: [transactional-email, newsletter]
+kind: service
+operator: elastic-email-inc
+website: https://elasticemail.com
+description: Email delivery and marketing platform (SMTP API and newsletters).
+hosting: []
+dependencies: []
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy (last updated 2018) says personal data may be stored outside Canada, including in the US and the EU, but names no primary hosting location or sub-processors. 'May be stored' is not a storage statement, so hosting is not recorded. No DPA is published. No sub-processor list is published by Elastic Email (Elastic N.V. is a different company). Operator country presumed CA."
+sources:
+  - url: https://elasticemail.com/legal/privacy-policy
+    updated_at: 2026-12-01

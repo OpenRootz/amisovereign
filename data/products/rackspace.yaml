@@ -1,0 +1,19 @@
+id: rackspace
+name: Rackspace Technology
+brands: [Rackspace]
+categories: [hosting]
+types: [managed-cloud]
+kind: service
+operator: rackspace-technology
+website: https://www.rackspace.com
+description: Managed cloud, private cloud and hosting services run from Rackspace data centres and partner sites.
+hosting: [US, NL, DE, GB, HK, CN, SG, AU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Data centres per the company page: Ashburn, Chicago, Dallas, Kansas City, New York metro, San Jose, Amsterdam, Frankfurt, London, Hong Kong, Shanghai, Singapore and Sydney. The Shanghai site is included as listed."
+sources:
+  - url: https://www.rackspace.com/about/data-centers
+    updated_at: 2026-12-01

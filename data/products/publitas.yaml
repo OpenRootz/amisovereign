@@ -1,0 +1,25 @@
+id: publitas
+name: Publitas
+categories: [marketing]
+kind: service
+operator: publitas
+website: https://www.publitas.com
+description: Digital catalogue and flipbook publishing platform.
+hosting: [IE, NL]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://resources.publitas.com/hubfs/08.%20User%20Agreement%20Documents/(EN)%20Consolidated%20Multibrand%20DPA.pdf", updated_at: 2026-12-05 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Publitas Holding privacy and cookie policy (24 October 2025, PDF, section 11) says 'Primary storage locations: Ireland and the Netherlands' and that personal data is stored within the EEA whenever possible; hosting is set to IE and NL. The Consolidated Multibrand DPA names AWS as core infrastructure hosting for Publitas (data processed in Dublin), so AWS is recorded as hosting provider."
+sources:
+  - url: https://publitas.com/customer-stories/jumbo/
+    updated_at: 2026-12-01
+  - url: https://resources.publitas.com/hubfs/09.%20Privacy%20Policy%20and%20Cookie%20Policy/(EN)%20Publitas%20Holding%20Privacy_Cookie%20Policy%20-%2024%20October%202025.docx.pdf
+    updated_at: 2026-12-05
+  - url: https://resources.publitas.com/hubfs/08.%20User%20Agreement%20Documents/(EN)%20Consolidated%20Multibrand%20DPA.pdf
+    updated_at: 2026-12-05

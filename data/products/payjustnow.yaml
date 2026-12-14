@@ -1,0 +1,20 @@
+id: payjustnow
+name: PayJustNow
+categories: [payments]
+types: [buy-now-pay-later]
+kind: service
+operator: payjustnow-proprietary-limited
+website: https://www.payjustnow.com
+description: Buy-now-pay-later instalment service for South African shoppers and retailers.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator named in the PayJustNow terms. Press reports say Weaver Fintech bought an 85% stake in 2022, but the owner chain above the operator is not recorded because Weaver's country and ownership are not confirmed. The PCI DSS policy names Peach Payments and/or Stripe as card processors without any storage location, and no sub-processor list is published. The privacy policy, terms and FAQ state no storage location; the terms contain only a residence clause (South Africa residents). Hosting is not recorded."
+sources:
+  - url: https://www.payjustnow.com/terms
+    updated_at: 2026-12-01
+  - url: https://www.engineeringnews.co.za/article/hil-launches-weaver-fintech-company-takes-85-stake-in-payjustnow-2022-02-21
+    updated_at: 2026-12-01

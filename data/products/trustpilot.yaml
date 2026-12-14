@@ -1,0 +1,23 @@
+id: trustpilot
+name: Trustpilot
+brands: [Trustpilot Reviews, Trustpilot Business]
+categories: [marketing]
+types: [customer-reviews]
+kind: service
+operator: trustpilot-group-plc
+website: https://www.trustpilot.com
+description: Review platform where customers post verified reviews of businesses, which businesses can display on their sites.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Headquartered in Copenhagen; London listed. corporate.trustpilot.com/legal names no storage country, region or hosting provider. The sub-processor list gives entity locations only (AWS and Google Cloud EMEA listed with Dublin, which does not count as storage) and no storage statement. Hosting is not recorded."
+sources:
+  - url: https://www.trustpilot.com/about
+    updated_at: 2026-12-01
+  - url: https://corporate.trustpilot.com/legal
+    updated_at: 2026-12-02
+  - url: https://de.corporate.trustpilot.com/legal/for-businesses/subprocessors
+    updated_at: 2026-12-02

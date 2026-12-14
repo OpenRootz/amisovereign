@@ -1,0 +1,27 @@
+id: exclaimer
+name: Exclaimer
+categories: [mailbox]
+types: [email-signature]
+kind: service
+operator: exclaimer
+website: https://www.exclaimer.com
+description: "Email signature management for Microsoft 365 and Exchange."
+hosting: [GB, US, EU, AU, CA, AE]
+hosting_mode: customer-choice
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://trust.exclaimer.com/faq", updated_at: 2026-12-05 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy section 6 says: 'Electronic versions of your personal information are stored on our servers within the UK. The server which we use to provide our services to you depends on the location that you or your organization chooses. For example, if you or your organization elects for our services to be provided within Europe, then the server used to provide our service to you or your organization will be based within Europe.' The trust FAQ lists Microsoft Azure as cloud hosting provider with 'the locations where data is processed depend on which region you select in the product - UK/US/EU/AU/CA/UAE', so hosting is set to those with customer choice. This is somewhat uncertain: the policy speaks of personal information generally and the FAQ says 'processed'. Google Workspace users in Germany get a German data centre (help article 2025; a segment only). Ownership by Insight Partners is presumed from encyclopedia-derived sources only. The sub-processor list sits in the trust.exclaimer.com trust centre, and is not covered by the cited sources."
+sources:
+  - url: https://exclaimer.com/company/press-releases/exclaimer-acquires-customer-thermometer/
+    updated_at: 2026-12-01
+  - url: https://exclaimer.com/legal/privacy-policy/
+    updated_at: 2026-12-05
+  - url: https://trust.exclaimer.com/faq
+    updated_at: 2026-12-05

@@ -1,0 +1,17 @@
+id: reliant-ai
+name: Reliant AI
+categories: [ai]
+kind: service
+operator: reliant-ai
+website: https://reliant.ai
+description: Canadian AI platform for building conversational and automation agents.
+hosting: [CA]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says data may be stored in Canada, in the cloud or on Reliant's servers. No cloud provider named."
+sources:
+  - url: https://reliant.ai/privacy
+    updated_at: 2026-11-25

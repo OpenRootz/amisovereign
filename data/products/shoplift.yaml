@@ -1,0 +1,22 @@
+id: shoplift
+name: Shoplift
+categories: [analytics]
+types: [ab-testing]
+kind: service
+operator: plurality-digital-inc
+website: https://shoplift.ai
+description: Conversion-rate optimisation and A/B testing app for Shopify stores.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is Plurality Digital Inc. dba Shoplift (press-kit footer). Shopify app listing gives developer address 712 Fifth Avenue, New York, NY. The privacy policy says data is transferred to and processed in the United States but names no storage location or cloud provider, so hosting is not recorded."
+sources:
+  - url: https://shoplift.ai/privacy-policy
+    updated_at: 2026-12-02
+  - url: https://apps.shopify.com/shoplift
+    updated_at: 2026-12-02
+  - url: https://shoplift.ai/press-kit
+    updated_at: 2026-12-02

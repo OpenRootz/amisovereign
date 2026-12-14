@@ -1,0 +1,19 @@
+id: ibm-cloud
+name: IBM Cloud
+categories: [hosting]
+types: [cloud-platform]
+kind: service
+operator: ibm
+website: https://www.ibm.com/cloud
+description: IBM's public and private cloud platform for compute, storage, containers and AI services.
+hosting: [US, CA, DE, NL, GB, AU, IN, JP, SG, ID]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Countries from IBM's data centre page, which lists dedicated hosting in US, DE, NL, IN, ID, SG and VPS hosting in CA, DE, NL, GB, AU, IN, JP, SG. IBM says clients choose where workloads run. Some services and regions differ; sub-processor list is not covered by the cited sources. Federal US facilities are not stated in the cited sources."
+sources:
+  - url: https://www.ibm.com/cloud/data-centers
+    updated_at: 2026-11-25

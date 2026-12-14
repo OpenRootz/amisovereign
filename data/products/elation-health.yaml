@@ -1,0 +1,20 @@
+id: elation-health
+name: Elation Health
+categories: [healthcare]
+types: [medical-records]
+kind: service
+operator: elation-health
+website: https://www.elationhealth.com
+description: Cloud-based electronic health record and practice management software for primary care practices.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Data storage locations and sub-processors are not documented in the privacy policy. Third-party listings disagree on the cloud provider (AWS versus Microsoft Azure). Elation's own material, including its help centre and status page, names no provider or region, and no sub-processor list is published."
+sources:
+  - url: https://www.elationhealth.com/privacy-policy/
+    updated_at: 2026-11-25
+  - url: https://elationhealth.com/about
+    updated_at: 2026-11-25

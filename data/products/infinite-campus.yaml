@@ -1,0 +1,20 @@
+id: infinite-campus
+name: Infinite Campus
+categories: [education]
+types: [student-information]
+kind: service
+operator: infinite-campus
+website: https://www.infinitecampus.com
+description: Student information system used by K-12 school districts for records, attendance, grades and family access.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Security page says all customer data is hosted in secure U.S.-based data centers, with a separate database per SIS site. Cloud provider not named. The privacy policy says a mobile analytics/crash-reporting provider may process data in the US or other countries. Student records fall under FERPA."
+sources:
+  - url: https://www.infinitecampus.com/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://www.infinitecampus.com/security
+    updated_at: 2026-11-26

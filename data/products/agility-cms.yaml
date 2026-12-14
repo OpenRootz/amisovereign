@@ -1,0 +1,25 @@
+id: agility-cms
+name: Agility CMS
+categories: [cms]
+types: [headless-cms]
+kind: service
+operator: agility-inc
+website: https://agilitycms.com
+description: Headless content management SaaS with customer databases hosted on Microsoft Azure, run by Agility Inc.
+hosting: [CA, US]
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: Customer databases on Azure in Canada Central and US North Central.
+    sources: [{ url: https://agilitycms.com/gdpr, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: GDPR page names Azure Canada Central and US North Central regions; does not say which customers go where, and no customer-selectable residency is mentioned.
+sources:
+  - url: https://agilitycms.com/gdpr
+    updated_at: 2026-11-25
+  - url: https://agilitycms.com/privacy-policy
+    updated_at: 2026-11-25

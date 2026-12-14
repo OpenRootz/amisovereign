@@ -1,0 +1,19 @@
+id: palantir-foundry
+name: Palantir Foundry
+categories: [data]
+kind: service
+operator: palantir-technologies
+website: https://www.palantir.com
+description: Data integration and operations platform used by governments and enterprises, offered as managed SaaS or self-hosted.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "A Foundry onboarding deck dated Dec 2021 lists United States, Canada and European Union as selectable residency regions; a later SlideShare copy also lists United Kingdom, Japan, Australia and Brazil. These are not recorded in hosting because the list is dated and not confirmed on a current page. Palantir's sub-processor page shows only a sitemap link. Foundry security overview (Nov 2026), data-protection and governance pages, the administration docs and the palantir.com privacy-and-security page name no storage country or region for the managed SaaS. Sources name Oracle OCI and Rackspace as deployment options for some customers, not as a default host. AWS is named for UK processing in one NHS Federated Data Platform deployment; this covers one customer only and is not recorded. Self-hosted installs exist per Palantir docs, so self-hosting is not recorded until confirmed. Hosting is not recorded."
+dependencies: []
+sources:
+  - url: https://www.palantir.com/docs/foundry/security/overview/
+    updated_at: 2026-11-26
+  - url: https://www.palantir.com/assets/xrfr7uokpv1b/2zAnKGE9fiyJNTZjHoKbDw/50e7b9b68595980c81641614cec89d13/Foundry_Technical_Intro_-_Dec_2021.pdf
+    updated_at: 2026-11-26

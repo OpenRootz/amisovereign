@@ -1,0 +1,21 @@
+id: webasyst-shop-script
+name: Shop-Script
+brands: [Webasyst Shop-Script, WebAsyst Shop-Script]
+categories: [ecommerce]
+types: [online-shop]
+kind: software
+operator: webasyst-llc
+website: https://developers.webasyst.com/apps/shop-script/
+description: Self-hosted PHP online store engine sold by Webasyst.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Operator is Webasyst LLC (Delaware, Newark DE per USPTO filing). Some third-party sites place the product in Moscow; this is unconfirmed. Category is e-commerce."
+sources:
+  - url: https://trademarks.justia.com/788/60/shop-78860137.html
+    updated_at: 2026-12-01
+  - url: https://developers.webasyst.com/apps/shop-script/
+    updated_at: 2026-12-01

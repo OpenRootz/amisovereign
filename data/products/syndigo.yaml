@@ -1,0 +1,36 @@
+id: syndigo
+name: Syndigo
+brands: [1WorldSync]
+categories: [ecommerce]
+types: [product-information]
+kind: service
+operator: syndigo-llc
+website: https://www.syndigo.com
+description: Product experience management and product content syndication platform for brands and retailers.
+hosting: [US]
+hosting_mode: fixed
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://syndigo.com/subscription-clients-subprocessors/", updated_at: 2026-12-02 }]
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://syndigo.com/subscription-clients-subprocessors/", updated_at: 2026-12-02 }]
+  - org: twilio
+    role: email-delivery
+    data: metadata
+    sources: [{ url: "https://syndigo.com/subscription-clients-subprocessors/", updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Product information management tool rather than a storefront. Acquired 1WorldSync in September 2025. The privacy notice says data centres and stored personal data are 'primarily' in the U.S., but affiliates and providers in other countries may also store it, so the list is partial. The consolidated sub-processor list effective 13 April 2026 names Microsoft Azure (USA; 'European MS Azure Cloud' for PIM-MDM, with an Irish address) and AWS (Nutritionix); Microsoft, AWS and Twilio are recorded as dependencies. The subscription-clients sub-processor list names US processing locations for the core platform (Flexential co-location in Charlotte NC, Microsoft Azure, AWS USA), so storage is recorded as US. Exceptions are in notes only: the Riversand product uses European Microsoft Azure (Dublin) with Riversand Technologies Europe AG (Switzerland), and one product line uses AWS in the US, Ireland and the UK."
+sources:
+  - url: https://www.syndigo.com/
+    updated_at: 2026-12-01
+  - url: https://www.syndigo.com/privacy-policy
+    updated_at: 2026-12-02
+  - url: https://syndigo.com/subscription-clients-subprocessors/
+    updated_at: 2026-12-02

@@ -1,0 +1,19 @@
+id: turbosmtp
+name: turboSMTP
+brands: [serversmtp]
+categories: [email-sending]
+types: [transactional-email]
+kind: service
+operator: edisplay-srl
+website: https://www.serversmtp.com
+description: SMTP relay and transactional email service run by Edisplay Srl, Milan.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site says infrastructure is '100% European' but names no facilities or countries, so hosting is not recorded. The about-us page gives the operator as Edisplay Srl per the copyright line. No turboSMTP sub-processor list is published. Encryption is not confirmed."
+sources:
+  - url: https://serversmtp.com/about-us/
+    updated_at: 2026-12-01

@@ -1,0 +1,19 @@
+id: bancontact
+name: Bancontact
+brands: [Payconiq]
+categories: [payments]
+types: [payment-method]
+kind: service
+operator: bancontact-payconiq-company
+website: https://www.bancontact.com
+description: Belgian debit card scheme and mobile payment app.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operated by Bancontact Payconiq Company in Brussels. Owner banks are not confirmed by the source. No sub-processor list is published. Third-party payment pages name Worldline and Adyen as processors with no storage location. Hosting locations are not documented in public sources, so hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/Bancontact
+    updated_at: 2026-12-01

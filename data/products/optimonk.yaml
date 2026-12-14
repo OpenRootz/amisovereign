@@ -1,0 +1,24 @@
+id: optimonk
+name: OptiMonk
+categories: [marketing]
+types: [popups]
+kind: service
+operator: optimonk
+website: https://www.optimonk.com
+description: Popup and onsite marketing tool for website conversion.
+hosting: [DE]
+dependencies:
+  - org: digitalocean
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.optimonk.com/privacy-policy/
+        updated_at: 2026-12-01
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says server hosting uses DigitalOcean EU data centers in Frankfurt. Other processors (HubSpot, Zendesk, Intercom, Mailchimp, Braintree) are in the US, Canada or Hungary."
+sources:
+  - url: https://www.optimonk.com/privacy-policy/
+    updated_at: 2026-12-01

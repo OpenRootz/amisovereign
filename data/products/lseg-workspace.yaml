@@ -1,0 +1,21 @@
+id: lseg-workspace
+name: LSEG Workspace
+brands: [Refinitiv Eikon, Eikon]
+categories: [banking]
+types: [market-data]
+kind: service
+operator: lseg
+website: https://www.lseg.com
+description: Financial markets data and analytics desktop and web platform, formerly Refinitiv Eikon.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The LSEG privacy statement says LSEG uses cloud hosting services located around the world, without naming providers or regions; the March 2025 version says the same. The product documents name no sub-processors. A Brazil-only privacy notice applies to personal data stored on servers located in Brazil; it does not state where Workspace customer data is stored. Eikon was reportedly withdrawn on 30 June 2025 and replaced by Workspace. Hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/London_Stock_Exchange_Group
+    updated_at: 2026-11-25
+  - url: https://www.lseg.com/en/policies/privacy-statement
+    updated_at: 2026-11-26

@@ -1,0 +1,29 @@
+id: drata
+name: Drata
+brands: [Drata Trust Center, SafeBase]
+categories: [security]
+types: [compliance-automation]
+kind: service
+operator: drata
+website: https://drata.com
+description: Automated compliance and continuous control monitoring platform for SOC 2, ISO 27001 and similar frameworks.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://trust.drata.com/
+        updated_at: 2026-11-26
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The trust center lists 'Major Cloud Provider' hosting on Amazon Web Services without regions. Its sub-processor names are Basedash, Apideck, Anthropic, Amplitude and AWS, with no locations. The privacy notice, GDPR page and help centre give no hosting regions, and the trust page names none. Drata says it uses a single-tenant database architecture. A third-party changelog mentions an EU-specific API endpoint, which is not confirmed in Drata's own docs. The status page region names (US, EU, APAC) and the api.eu host do not state a storage location. Hosting is not recorded; the trust center says to contact compliance@drata.com for regions."
+sources:
+  - url: https://drata.com/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://trust.drata.com/
+    updated_at: 2026-11-26
+  - url: https://drata.com/gdprdrata
+    updated_at: 2026-11-26

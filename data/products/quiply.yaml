@@ -1,0 +1,22 @@
+id: quiply
+name: Quiply
+categories: [knowledge]
+types: [employee-app]
+kind: service
+operator: atoria
+website: https://www.quiply.com
+description: Employee app for internal communication, from Germany.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy page names AWS and Cloudflare for website hosting and CDN only. The Datenschutz page's Cloud-Dienste section says personal data may be stored on provider servers. Operator Atoria – the people software GmbH is confirmed by the imprint. The security page says data is stored in Frankfurt am Main in ISO 27001 certified data centres, with no sub-processors outside the EU; no provider is named."
+sources:
+  - url: https://www.quiply.com/impressum
+    updated_at: 2026-11-30
+  - url: https://www.quiply.com/datenschutz
+    updated_at: 2026-11-30
+  - url: "https://www.quiply.com/darum-quiply/sicherheit-dsgvo"
+    updated_at: 2026-12-01

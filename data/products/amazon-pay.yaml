@@ -1,0 +1,21 @@
+id: amazon-pay
+name: Amazon Pay
+brands: [Buy with Prime]
+categories: [payments]
+types: [payment-method]
+kind: service
+operator: amazon
+website: https://pay.amazon.com
+description: Payment service that lets shoppers pay with their Amazon accounts on external merchant sites.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Wikipedia says Amazon Pay is owned by Amazon and launched in 2007. Buy with Prime is not covered by that source, so it is listed only as a brand name and may be a separate service. The Amazon Pay help pages name no storage location or sub-processors, only a Seattle office address and a link to the Amazon privacy notice. The AWS sub-processor list covers AWS, not Amazon Pay, and a third-party FastSpring table is not Amazon's. Hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/Amazon_Pay
+    updated_at: 2026-12-01
+  - url: https://pay.amazon.com/help/201751600
+    updated_at: 2026-12-02

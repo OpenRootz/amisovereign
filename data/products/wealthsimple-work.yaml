@@ -1,0 +1,21 @@
+id: wealthsimple-work
+name: "Wealthsimple Work"
+brands: [Wealthsimple for Business]
+categories: [banking]
+types: [business-banking]
+kind: service
+operator: wealthsimple
+website: https://www.wealthsimple.com/en-ca/work
+description: "Wealthsimple's business offering for small businesses: business chequing, group accounts and group savings."
+hosting: [US]
+dependencies: []
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: 'The product page describes business banking and group savings, so it is categorised as banking. Hosting is inherited from the Wealthsimple privacy policy ("outside of Canada... in the US or other jurisdictions") and is not specific to this product.'
+sources:
+  - url: https://www.wealthsimple.com/en-ca/work
+    updated_at: 2026-11-25
+  - url: https://www.wealthsimple.com/en-ca/legal/privacy
+    updated_at: 2026-11-25

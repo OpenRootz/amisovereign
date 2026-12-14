@@ -1,0 +1,19 @@
+id: opendock
+name: Opendock
+categories: [shipping]
+kind: service
+operator: loadsmart
+website: https://www.opendock.com
+description: Dock scheduling software for warehouses and distribution centres to manage truck appointments and yard operations.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Footer says Opendock is powered by Loadsmart, Inc. (SOC 2 Type II). The Loadsmart privacy policy says data is stored on 'our servers' and may be stored inside or outside the US, with no location named. No Opendock sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://www.opendock.com/about/
+    updated_at: 2026-12-02
+  - url: https://www.loadsmart.com/privacy-policy
+    updated_at: 2026-12-02

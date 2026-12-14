@@ -1,0 +1,23 @@
+id: visualsoft
+name: Visualsoft eCommerce
+brands: [Visualsoft, Visualsoft eCommerce]
+categories: [ecommerce]
+types: [online-shop]
+kind: service
+operator: visualsoft-limited
+website: https://www.visualsoft.co.uk
+description: UK all-in-one hosted eCommerce platform sold by the agency Visualsoft, which also builds Shopify stores.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Marketed as fully hosted, but no data location is documented. Client counts on the site differ (800+ and 1000+). The Companies House record is not confirmed. No sub-processor list is published, so hosting is not recorded. The Amazon Data Protection Policy PDF uses 'storage' only in the generic sense of handling Amazon data and names no storage location."
+sources:
+  - url: https://www.visualsoft.co.uk/ecommerce-platform
+    updated_at: 2026-12-01
+  - url: https://www.visualsoft.co.uk/overview-platform
+    updated_at: 2026-12-01
+  - url: https://www.visualsoft.co.uk/hubfs/Amazon%20Data%20Protection%20Policy.pdf
+    updated_at: 2026-12-05

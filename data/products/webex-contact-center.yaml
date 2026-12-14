@@ -1,0 +1,19 @@
+id: webex-contact-center
+name: Webex Contact Center
+categories: [telephony]
+types: [contact-centre]
+kind: service
+operator: cisco
+website: https://www.webex.com
+description: Cisco cloud contact centre product within the Webex suite.
+hosting: [US, CA, GB, DE, SG, AU, JP, IN]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Tenant is placed in the data centre closest to the country of operation chosen at setup. Storage countries listed are the covered countries per data centre; there is no separate EU region (EU countries fall under Germany, most of them). Chat may reside in a different data centre.
+sources:
+  - url: https://help.webex.com/en-us/article/n0p6xa1/Data-Locality-in-Webex-Contact-Center
+    updated_at: 2026-11-25

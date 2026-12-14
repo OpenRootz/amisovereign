@@ -1,0 +1,32 @@
+id: sitecore
+name: Sitecore
+categories: [cms]
+types: [enterprise-cms]
+kind: service
+operator: sitecore
+website: https://www.sitecore.com
+description: Enterprise content management and digital experience software, offered as SaaS (XM Cloud, SitecoreAI) and as self-installed products.
+hosting: []
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://doc.sitecore.com/xmc/en/developers/xm-cloud/data-privacy.html", updated_at: 2026-12-02 }]
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://support.sitecore.com/kb?id=kb_article_view&sysparm_article=KB0313167", updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Trust page says data resides in the data centers the customer selects, but no region list is published. The XM Cloud data privacy doc says SitecoreAI keeps customer data in Azure SQL and Azure Blob storage and backups in unnamed geo-redundant locations, so Microsoft is listed as a dependency. The Sitecore DPA says customer data is stored only in the selected region but lists no regions. The support sub-processor list names AWS and Microsoft with corporate locations only, so AWS is recorded as a hosting dependency. Sitecore Stream Singapore storage is a side feature. The trust FAQ names no region list. Self-installed Sitecore products also exist; this record describes the company's SaaS offering. Hosting location is not recorded."
+sources:
+  - url: https://doc.sitecore.com/xmc/en/developers/xm-cloud/data-privacy.html
+    updated_at: 2026-12-02
+  - url: https://www.sitecore.com/trust
+    updated_at: 2026-12-01
+  - url: https://www.sitecore.com/legal/privacy-policy
+    updated_at: 2026-12-01
+  - url: "https://support.sitecore.com/kb?id=kb_article_view&sysparm_article=KB0313167"
+    updated_at: 2026-12-02

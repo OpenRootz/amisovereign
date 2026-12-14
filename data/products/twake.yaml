@@ -1,0 +1,21 @@
+id: twake
+name: Twake Workplace
+brands: [Twake, Twake Drive, Twake Chat, Cozy Cloud]
+categories: [messaging, cloud-storage, video]
+types: [team-chat, cloud-storage, video-meetings]
+kind: software
+operator: linagora
+website: https://www.twake.app
+description: Open-source collaboration suite from the French company LINAGORA with chat, file storage and video, installable on own servers.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+self_hostable: true
+data_export: unknown
+notes: "The vendor says key parts are open source; the licence terms are not confirmed on GitHub. The vendor also says its cloud stores data in France; no hosted product is recorded from this statement alone. Chat uses the Matrix protocol per the vendor and third-party sources. cozy.io (Cozy Cloud) now redirects to Twake Workplace."
+sources:
+  - url: https://twake.app/en/policy/
+    updated_at: 2026-12-02
+  - url: https://www.twake.app/
+    updated_at: 2026-11-30

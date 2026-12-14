@@ -1,0 +1,19 @@
+id: kneat
+name: "Kneat"
+categories: [healthcare]
+kind: service
+operator: kneat-solutions
+website: https://kneat.com
+description: "Validation software for life sciences."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says some processors used for the website store data in the USA; it does not cover the validation platform. The cited sources do not say where customer data is stored."
+sources:
+  - url: https://kneat.com/terms-and-conditions/
+    updated_at: 2026-12-14
+  - url: https://kneat.com/privacy-policy/
+    updated_at: 2026-12-14

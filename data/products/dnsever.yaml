@@ -1,0 +1,18 @@
+id: dnsever
+name: "DNSEver"
+categories: [dns]
+types: [dns-hosting]
+kind: service
+operator: dnsever-inc
+website: https://www.dnsever.com
+description: "Managed and dynamic DNS service."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://www.dnsever.com/
+    updated_at: 2026-12-14

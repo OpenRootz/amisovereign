@@ -1,0 +1,31 @@
+id: lucky-orange
+name: Lucky Orange
+categories: [analytics]
+types: [behaviour-analytics]
+kind: service
+operator: lucky-orange
+website: https://www.luckyorange.com
+description: Heatmaps, session replay and conversion tracking for websites.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Listed as a sub-processor on the Lucky Orange sub-processor page. The listed location is US, but that is a vendor location column, so hosting is not recorded."
+    sources: [{ url: https://www.luckyorange.com/legal/subprocessors, updated_at: 2026-12-01 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://help.luckyorange.com/article/218-security-overview, updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The sub-processor list names about 20 vendors, including AWS, Google Cloud, OpenAI and Cloudflare, with locations mostly US and one entry US and Ireland. The help-centre security overview says data is processed and stored in GCP in the United States (us-central1) unless a custom plan states otherwise, so hosting is US. Legal name differs across sources (LLC vs Inc)."
+sources:
+  - url: https://www.luckyorange.com/
+    updated_at: 2026-12-01
+  - url: https://www.luckyorange.com/legal/subprocessors
+    updated_at: 2026-12-01
+  - url: https://help.luckyorange.com/article/218-security-overview
+    updated_at: 2026-12-02

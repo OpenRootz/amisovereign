@@ -1,0 +1,29 @@
+id: customer-io
+name: Customer.io
+categories: [marketing, email-sending]
+types: [customer-engagement, newsletter]
+kind: service
+operator: peaberry-software
+website: https://customer.io
+description: "Messaging automation for email, push, SMS and in-app messages."
+hosting: [US, BE]
+hosting_mode: customer-choice
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://customer.io/legal/sub-processors-V1, updated_at: 2026-11-25 }]
+  - org: twilio
+    role: email-delivery
+    data: content
+    sources: [{ url: https://customer.io/legal/sub-processors-V1, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "US or EU (Belgium) account region chosen at setup. Track API calls to US endpoints may be logged in the US. The sub-processor list is a V1 snapshot; Mailgun (Sinch) is also listed."
+sources:
+  - url: https://docs.customer.io/accounts/settings/data-centers
+    updated_at: 2026-11-25
+  - url: https://customer.io/legal/sub-processors-V1
+    updated_at: 2026-11-25

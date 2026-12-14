@@ -1,0 +1,18 @@
+id: benevity
+name: Benevity
+categories: [nonprofit]
+types: [workplace-giving]
+kind: service
+operator: benevity
+website: https://benevity.com
+description: Corporate giving, volunteering and employee engagement platform.
+hosting: [CA, US]
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy notice says data may be stored and processed in Canada, the United States, the EU or any other country with Benevity facilities, and that US data is hosted by a US hosting provider. No cloud provider is named. The sub-processor list is not covered by the cited sources."
+sources:
+  - url: https://benevity.com/privacy-policy
+    updated_at: 2026-11-25

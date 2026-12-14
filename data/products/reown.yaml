@@ -1,0 +1,22 @@
+id: reown
+name: Reown
+brands: [WalletConnect]
+categories: [developer]
+kind: service
+operator: reown-inc
+website: https://reown.com
+description: Wallet connection infrastructure (WalletConnect protocol relay and SDKs) that links crypto wallets to apps.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: clients
+self_hostable: false
+data_export: unknown
+notes: "The WalletConnect protocol is open source; the hosted relay and SDKs are operated by Reown. The terms refer to a separate privacy policy (reown.com/privacy-policy) and name no storage country. The privacy policy names only categories of providers and says personal information 'is stored and/or processed in Europe or where we or our partners, affiliates, and third-party providers maintain facilities', an open-ended list with no single country. A WalletConnect blog naming US and APAC data centres is undated. No sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://reown.com/terms-of-service
+    updated_at: 2026-12-02
+  - url: https://reown.com/blog/reown-raises-usd13-million-from-shopify-and-kraken-ventures
+    updated_at: 2026-12-02
+  - url: https://reown.com/privacy-policy
+    updated_at: 2026-12-02

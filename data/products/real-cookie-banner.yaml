@@ -1,0 +1,18 @@
+id: real-cookie-banner
+name: Real Cookie Banner
+categories: [consent]
+types: [consent-management]
+kind: software
+operator: devowl-io-gmbh
+website: https://devowl.io/wordpress-real-cookie-banner
+description: WordPress plugin for GDPR/ePrivacy cookie consent, installed on the site; free version on WordPress.org with paid PRO upgrade.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+self_hostable: true
+data_export: unknown
+notes: "WordPress.org says the plugin is open source; the PRO version is sold separately. The licence is not confirmed in the cited sources."
+sources:
+  - url: https://wordpress.org/plugins/real-cookie-banner/
+    updated_at: 2026-11-25

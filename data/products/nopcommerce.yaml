@@ -1,0 +1,21 @@
+id: nopcommerce
+name: nopCommerce
+categories: [ecommerce]
+types: [online-shop]
+kind: software
+operator: mazsoft-llc
+website: https://www.nopcommerce.com
+description: "Open-source ASP.NET Core e-commerce platform, self-hosted."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: nopCommerce Public License v3
+self_hostable: true
+data_export: unknown
+notes: "Self-hosted software; hosting depends on the operator of each shop. License: nopCommerce Public License (based on GPLv3, requires keeping the powered-by link unless a removal fee is paid)."
+sources:
+  - url: https://www.nopcommerce.com/en/contact-us
+    updated_at: 2026-12-02
+  - url: https://github.com/nopSolutions/nopCommerce
+    updated_at: 2026-12-02

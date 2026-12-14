@@ -1,0 +1,21 @@
+id: opencart
+name: OpenCart
+categories: [ecommerce]
+types: [online-shop]
+kind: software
+website: https://github.com/opencart/opencart
+operator: opencart-limited
+description: Open-source PHP e-commerce store management system.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: GPL-3.0
+self_hostable: true
+data_export: unknown
+notes: "Repository README and LICENSE state GPLv3; GitHub's licence label says 'other'. Developer and owner: Daniel Kerr per Wikipedia."
+sources:
+  - url: https://github.com/opencart/opencart
+    updated_at: 2026-11-25
+  - url: https://www.wikipedia.com/wiki/OpenCart
+    updated_at: 2026-11-25

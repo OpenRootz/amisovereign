@@ -1,0 +1,19 @@
+id: chevereto
+name: "Chevereto"
+categories: [fonts-media]
+kind: software
+operator: chevere
+website: https://chevereto.com
+description: "Self-hosted image and video sharing software, also offered hosted."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: AGPL-3.0
+self_hostable: true
+data_export: unknown
+sources:
+  - url: https://chevereto.com/
+    updated_at: 2026-12-14
+  - url: https://github.com/chevereto/chevereto
+    updated_at: 2026-12-14

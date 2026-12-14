@@ -1,0 +1,25 @@
+id: quicksilk-cms
+name: QuickSilk CMS
+categories: [cms]
+types: [cms]
+kind: service
+operator: quicksilk-inc
+website: https://www.quicksilk.com
+description: SaaS content management system with membership, event and team access-control features, run by QuickSilk, Inc. in Ottawa.
+hosting: [CA, US]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The QuickSilk hosting page says 'Our Canadian servers are housed in the PEER 1 Data Centre ... Toronto' and 'Our US colocation facility is in the DataBank Data Center ... Dallas, Texas'. The security-requirements page says 'data centres in Dallas, TX (for our US customers) and Toronto, ON (for our Canadian customers)'. Customer location sets the facility, so hosting is set to CA, US as customer-choice. No provider is added: PEER 1 and DataBank are facility operators, and Cartika is not listed as a dependency. The privacy policy uses unnamed cloud-hosting providers and states no hosting countries or Canadian residency option. No sub-processor list is published."
+sources:
+  - url: https://www.quicksilk.com/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://www.quicksilk.com/
+    updated_at: 2026-11-25
+  - url: https://www.quicksilk.com/hosting-infrastructure
+    updated_at: 2026-12-05
+  - url: https://www.quicksilk.com/secure-content-management-system-security-requirements
+    updated_at: 2026-12-05

@@ -1,0 +1,19 @@
+id: vauto
+name: vAuto
+categories: [automotive]
+kind: service
+operator: vauto-inc
+website: https://www.vauto.com
+description: Vehicle inventory management software for automotive dealers, sold under the Cox Automotive brand per the Cox Automotive about page.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The vAuto privacy policy names only unnamed service providers and the Cox Automotive headquarters address, with no storage location or hosting provider, so hosting is not recorded. The brand's relationship to Cox Automotive is confirmed by the Cox Automotive about page. No Cox Automotive or vAuto sub-processor list is published (a PAVE list naming vAuto as its integration is not a vAuto list)."
+sources:
+  - url: https://www.vauto.com/privacy-policy
+    updated_at: 2026-12-01
+  - url: https://www.coxautoinc.com/about-us/
+    updated_at: 2026-12-01

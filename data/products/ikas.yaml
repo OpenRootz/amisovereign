@@ -1,0 +1,22 @@
+id: ikas
+name: ikas
+categories: [ecommerce]
+types: [online-shop]
+kind: service
+operator: ikas-teknoloji
+website: https://ikas.com/tr
+description: Turkish SaaS e-commerce platform for building online stores.
+hosting: [EU]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://ikas.com/tr, updated_at: 2026-12-01 }]
+notes: "The site FAQ (ikas.com/tr) says sites are hosted on Amazon Web Services servers in Europe; the specific country is not stated, so hosting is set to the EU bloc."
+sources:
+  - url: https://ikas.com/tr
+    updated_at: 2026-12-01

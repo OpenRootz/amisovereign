@@ -1,0 +1,24 @@
+id: uber-eats
+name: Uber Eats
+categories: [hospitality]
+types: [food-delivery]
+kind: service
+operator: uber
+website: https://www.ubereats.com
+description: Food and grocery delivery marketplace and merchant ordering platform run by Uber Technologies, Inc.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Uber's general privacy notice says personal data is processed 'on Uber's servers in the United States' and names no regions, data centres or hosting providers, so US is recorded as a weak statement (general Uber notice, not specific to Uber Eats). No sub-processor list is published. Launched August 2014 as UberFRESH; renamed Uber Eats in 2015. Uber acquired Postmates in 2020 and it operates as a separate brand."
+sources:
+  - url: https://en.wikipedia.org/wiki/Uber_Eats
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Uber
+    updated_at: 2026-11-25
+  - url: https://www.uber.com/legal/en-us/privacy/
+    updated_at: 2026-11-26
+  - url: https://www.uber.com/legal/en/document/?name=privacy-notice
+    updated_at: 2026-12-02

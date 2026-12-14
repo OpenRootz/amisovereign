@@ -1,0 +1,22 @@
+id: scalapay
+name: Scalapay
+categories: [payments]
+types: [buy-now-pay-later]
+kind: service
+operator: scalapay-srl
+website: https://www.scalapay.com
+description: Italian buy-now-pay-later service for online shoppers and merchants.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy is a navigation page linking to PDFs and names no storage location. No sub-processors are named and no Scalapay sub-processor list is published. Investors are listed publicly, but no controlling owner is confirmed. Hosting is not recorded."
+sources:
+  - url: "http://www.scalapay.com/privacy?country=en"
+    updated_at: 2026-12-02
+  - url: https://www.scalapay.com
+    updated_at: 2026-12-01
+  - url: https://www.scalapay.com/cookies
+    updated_at: 2026-12-01

@@ -1,0 +1,36 @@
+id: seel
+name: Seel
+categories: [shipping]
+types: [shipping-protection]
+kind: service
+operator: seel-inc
+website: https://seel.com
+description: Shipping and returns protection (Worry-Free Purchase) offered on merchants' checkouts.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.seel.com/subprocessor-list
+        updated_at: 2026-12-02
+  - org: zendesk
+    role: support
+    data: content
+    sources:
+      - url: https://www.seel.com/subprocessor-list
+        updated_at: 2026-12-02
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is Seel, Inc. per its terms (Delaware corporation). Insurance is provided by Seel Insurance Inc. or Arch Specialty Insurance Company, per the site footer. The privacy page names no storage location, only provider categories such as hosting and analytics. The sub-processor list (www.seel.com/subprocessor-list, updated March 2026) names Amazon Web Services for cloud hosting and Zendesk for customer support. Its 'location' column shows 'United States' for AWS and most other vendors and 'Estonia' for one; this is the sub-processor's seat, not a storage statement for Seel customer data. Hosting is not recorded."
+sources:
+  - url: https://seel.com/terms-of-service
+    updated_at: 2026-12-02
+  - url: https://seel.com/
+    updated_at: 2026-12-02
+  - url: https://seel.com/privacy
+    updated_at: 2026-12-02
+  - url: https://www.seel.com/subprocessor-list
+    updated_at: 2026-12-05

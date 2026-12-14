@@ -1,0 +1,28 @@
+id: mailchimp
+name: Mailchimp
+categories: [email-sending]
+types: [newsletter]
+kind: service
+operator: intuit
+website: https://mailchimp.com
+description: Email marketing and newsletter platform owned by Intuit.
+hosting: [US]
+dependencies:
+  - org: amazon
+    role: hosting
+    data: content
+    notes: Sub-processor list entry for delivery and temporary storage; scope not fully documented.
+  - org: twilio
+    role: other
+    data: content
+    notes: Twilio runs an SMS program for Mailchimp per Intuit's sub-processor list; not the core email path.
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: Mailchimp's FAQ says it runs its own servers in US data centers and third-party vendors process data in the US and elsewhere. Sub-processor list dated Feb 2024.
+sources:
+  - url: https://mailchimp.com/legal/subprocessors/
+    updated_at: 2026-11-25
+  - url: https://mailchimp.com/en/help/mailchimp-intuit-privacy-faq/
+    updated_at: 2026-11-25

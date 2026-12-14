@@ -1,0 +1,18 @@
+id: paycor
+name: Paycor
+categories: [hr]
+types: [hr-suite]
+kind: service
+operator: paycor-inc
+website: https://www.paycor.com
+description: Cloud HR, payroll and talent management software for mid-sized employers, now part of Paychex.
+hosting: [US, CA]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Privacy policy says Paycor Performance (7Geese) operates from Canada and stores data with US providers, and Paycor Gravity data goes to US servers. Hosting list is from that policy; no sub-processor list is cited.
+sources:
+  - url: https://www.paycor.com/privacy-policy
+    updated_at: 2026-11-25

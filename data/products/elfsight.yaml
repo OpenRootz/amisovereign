@@ -1,0 +1,22 @@
+id: elfsight
+name: Elfsight
+categories: [cms]
+kind: service
+operator: elfsight
+website: https://elfsight.com
+description: Builder for third-party website widgets such as reviews, forms and galleries.
+hosting: []
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    notes: "Widget submissions stored on Google Cloud Platform servers per privacy policy; no region named."
+    sources: [{ url: "https://elfsight.com/privacy-policy", updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Company says it is headquartered in Andorra; other listings conflict (Armenia, Russia, Inc./LLC names). The privacy policy says widget data (form, popup, banner, slider, announcement bar) is stored on protected server disks in Google Cloud Platform, with no region named; Google is recorded as a hosting dependency and hosting is not recorded. No Elfsight sub-processor list is published. The privacy page names Google reCAPTCHA Enterprise for form widgets only, which is not a storage location."
+sources:
+  - url: https://elfsight.com/about/
+    updated_at: 2026-12-01

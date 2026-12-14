@@ -1,0 +1,21 @@
+id: broadridge-wealth-infocus
+name: Wealth InFocus
+categories: [banking]
+kind: service
+operator: broadridge
+website: https://www.broadridge.com
+description: Broadridge's communications platform for wealth management firms.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Launched 2022 as a cloud-based platform; the launch material names no hosting provider or region. Broadridge's privacy notice says its service providers and offices are worldwide and personal information may be transferred to other countries. The group privacy statement (broadridge.com/legal/privacy-statement-english) says 'Your Personal Information may be transferred to, stored at or processed in the United States and other countries'. This is a possibility across the whole group, not a product storage location, so hosting is not recorded. No Broadridge sub-processor list for Wealth InFocus is published."
+sources:
+  - url: https://en.wikipedia.org/wiki/Broadridge_Financial_Solutions
+    updated_at: 2026-11-25
+  - url: https://www.broadridge.com/privacy
+    updated_at: 2026-11-26
+  - url: https://www.broadridge.com/legal/privacy-statement-english
+    updated_at: 2026-12-05

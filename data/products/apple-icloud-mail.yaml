@@ -1,0 +1,20 @@
+id: apple-icloud-mail
+name: iCloud Mail
+categories: [mailbox]
+types: [email-provider]
+kind: service
+operator: apple
+website: https://www.icloud.com/mail
+description: Apple's hosted email service for iCloud accounts, including custom domains with iCloud+.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Apple's iCloud data-security document says content may be stored in Apple-operated or third-party data centres but names no countries or providers, and does not say where iCloud Mail is stored. Hosting is not recorded. Mail is not end-to-end encrypted per Apple's document (not restated in the cited sources; encryption is unknown)."
+sources:
+  - url: https://support.apple.com/en-us/102651
+    updated_at: 2026-12-01
+  - url: https://www.apple.com/legal/internet-services/icloud/
+    updated_at: 2026-12-02

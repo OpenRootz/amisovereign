@@ -1,0 +1,22 @@
+id: amazon-web-services
+name: Amazon Web Services (AWS)
+brands: [AWS]
+categories: [hosting]
+types: [cloud-platform]
+kind: service
+operator: aws
+website: https://aws.amazon.com
+description: Amazon's cloud computing platform, offering compute, storage and managed services across regions worldwide.
+hosting: [US, CA, MX, BR, IL, DE, IE, GB, FR, SE, IT, ES, CH, BH, AE, ZA, IN, ID, MY, AU, NZ, JP, KR, SG, TW, TH]
+hosting_mode: customer-choice
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Country list is approximate, taken from the countries with SES regional endpoints (AWS documents about 39 regions). Mainland China regions are operated separately by AWS China (Sinnet/NWCD) and are not included. AWS's sub-processor page names AMCS LLC (USA) as seller and provider of AWS services for all customers except those in Singapore (AMCS SG Private Limited). This may matter for the contracting entity and is not covered here.
+sources:
+  - url: https://aws.amazon.com/compliance/sub-processors/
+    updated_at: 2026-11-25
+  - url: https://aws.amazon.com/about-aws/global-infrastructure/regions_az/
+    updated_at: 2026-11-25

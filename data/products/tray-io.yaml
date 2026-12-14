@@ -1,0 +1,19 @@
+id: tray-io
+name: Tray.ai
+brands: [Tray.io]
+categories: [automation]
+types: [integration-platform, workflow-automation]
+kind: service
+operator: tray-io
+website: https://tray.ai
+description: Enterprise integration and workflow automation platform with a visual builder.
+hosting: [US, GB, AU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says data is stored and processed in the US, EU, UK and Australia (EU member country not named, so omitted from hosting), and that Tray may use additional sites at its discretion. Customer region choice is not stated."
+sources:
+  - url: http://tray.ai/privacy-policy
+    updated_at: 2026-11-25

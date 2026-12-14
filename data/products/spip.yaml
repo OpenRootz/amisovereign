@@ -1,0 +1,20 @@
+id: spip
+name: "SPIP"
+categories: [cms]
+types: [cms]
+kind: software
+website: https://www.spip.net
+description: "Self-hosted publishing system for websites."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: GPL
+self_hostable: true
+data_export: unknown
+notes: "Community project; no legal entity is named."
+sources:
+  - url: https://en.wikipedia.org/wiki/SPIP
+    updated_at: 2026-12-14
+  - url: https://www.spip.net/
+    updated_at: 2026-12-14

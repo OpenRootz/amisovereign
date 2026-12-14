@@ -1,0 +1,22 @@
+id: epsilon
+name: Epsilon
+categories: [marketing]
+types: [audience-data]
+kind: service
+operator: epsilon-data-management
+website: https://www.epsilon.com
+description: Marketing data and campaign platform of Publicis, used by brands for targeting and data activation.
+hosting: [IE, NL, SG, US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Publicis Groupe acquired Epsilon in 2019. Conversant and Dotomi are not confirmed as Epsilon brands. The US privacy policy names no storage location or hosting provider, and no sub-processor list is published. The EU Epsilon services privacy policy says in its international transfers section 'our servers are located in Ireland, Netherlands, Singapore and the United States'; the APAC and LATAM policies list the same or a subset. Hosting is set to these four countries. This is uncertain because the statement sits in regional policies rather than one global page."
+sources:
+  - url: https://www.epsilon.com/us/about-us/pressroom/lotame-acquisition
+    updated_at: 2026-12-01
+  - url: https://www.epsilon.com/us/privacy-policy
+    updated_at: 2026-12-02
+  - url: https://legal.epsilon.com/eu/privacy-policy-services
+    updated_at: 2026-12-05

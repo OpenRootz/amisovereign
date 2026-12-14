@@ -1,0 +1,22 @@
+id: duda
+name: Duda
+categories: [cms]
+types: [site-builder]
+kind: service
+operator: duda
+website: https://www.duda.co
+description: Hosted website builder for agencies and SaaS partners.
+hosting: [US, DE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.duda.co/legal/privacy/subprocessors", updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Hosting via AWS in USA and Germany per the sub-processor list. Logz.io also receives monitoring data with Israel as a location.
+sources:
+  - url: https://www.duda.co/legal/privacy/subprocessors
+    updated_at: 2026-11-25

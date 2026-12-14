@@ -1,0 +1,24 @@
+id: wbuy
+name: wBuy
+categories: [ecommerce]
+types: [online-shop]
+kind: service
+operator: wbuy-lojas-virtuais
+website: https://www.wbuy.com.br
+description: Brazilian hosted online store platform.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.wbuy.com.br/
+        updated_at: 2026-12-02
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator named in the site footer with CNPJ 35.262.333/0001-73. The homepage says the infrastructure runs on AWS (dependency added) without a country or region. The privacy PDF says transfers can occur when cloud services are used for data 'que ficam hospedados em locais fora do Brasil', with no country named and 'poderá' (may) wording. No sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://www.wbuy.com.br/
+    updated_at: 2026-12-01

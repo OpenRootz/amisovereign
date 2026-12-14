@@ -1,0 +1,23 @@
+id: wordpress
+name: WordPress (self-hosted)
+brands: [WordPress.org]
+categories: [cms]
+types: [cms, publishing]
+kind: software
+operator: wordpress-foundation
+website: https://wordpress.org
+description: Open-source PHP content management system that you install and run on your own server.
+hosting: []
+encryption: unknown
+open_source: full
+license: GPL-2.0-or-later
+self_hostable: true
+data_export: unknown
+related: [wordpress-com]
+notes: Trademark held by the WordPress Foundation; the software is community-developed. Hosted WordPress.com is a separate service run by Automattic.
+dependencies: []
+sources:
+  - url: https://wordpress.org
+    updated_at: 2026-11-25
+  - url: https://wordpressfoundation.org/trademark-policy/
+    updated_at: 2026-11-25

@@ -1,0 +1,20 @@
+id: wistia
+name: Wistia
+categories: [video]
+types: [video-hosting]
+kind: service
+operator: wistia-inc
+website: https://wistia.com
+description: Business video hosting, embedding and analytics platform.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy page (wistia.com/privacy) says all electronic personal information Wistia collects is stored and processed in the United States, with EU, UK and Swiss transfers under the DPF and SCCs. Media file storage is not stated separately, cloud providers (including AWS) and regions are not named, and the sub-processor list is not given. Ownership: privately held, no controlling owner recorded."
+sources:
+  - url: https://wistia.com/about
+    updated_at: 2026-12-01
+  - url: https://wistia.com/privacy
+    updated_at: 2026-12-02

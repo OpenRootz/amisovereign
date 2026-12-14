@@ -1,0 +1,23 @@
+id: flockler
+name: Flockler
+categories: [marketing]
+kind: service
+operator: flockler-oy
+website: https://flockler.com
+description: Tool that shows social media posts on websites for marketers.
+hosting: [DE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://flockler.com/gdpr", updated_at: 2026-12-05 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Tampere, Finland per secondary sources. The subcontractor list (flockler.com/subcontractors) is not covered by the cited sources; a secondary source names AWS, UpCloud and Rackspace. The GDPR page says 'We use world-class providers like Amazon Web Services (AWS) and Cloudfront' and 'Our AWS databases are located in Germany.' Hosting is set to DE and AWS is recorded as a hosting dependency."
+sources:
+  - url: https://thehub.io/startups/flockler-1
+    updated_at: 2026-12-01
+  - url: https://flockler.com/gdpr
+    updated_at: 2026-12-05

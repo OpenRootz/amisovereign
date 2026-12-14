@@ -1,0 +1,20 @@
+id: detrack
+name: Detrack
+categories: [shipping]
+types: [last-mile]
+kind: service
+operator: detrack-systems
+website: https://www.detrack.com
+description: Delivery management software for businesses running their own fleets, with proof of delivery, live tracking and route planning.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says 'We use data hosting service providers based in the US to host the information we collect' but names no provider or region. This is a provider location, not a storage statement, so hosting is not recorded. Sub-processors are not named. The footer says Detrack Systems; the Singapore legal entity is from the privacy policy."
+sources:
+  - url: https://www.detrack.com/privacy-policy/
+    updated_at: 2026-12-02
+  - url: https://www.detrack.com/
+    updated_at: 2026-12-02

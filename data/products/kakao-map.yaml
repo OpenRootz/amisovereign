@@ -1,0 +1,21 @@
+id: kakao-map
+name: Kakao Map
+brands: [KakaoMap, Kakao Maps API]
+categories: [maps]
+types: [maps-api]
+kind: service
+operator: kakao-corp
+website: https://map.kakao.com
+description: South Korean map service and Kakao Maps API run by Kakao Corp.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "The Kakao Maps API page names no legal entity and no data location. Daum Postcode is not covered. No sub-processor list is published; the only related item is a developer forum question about Local API processing location, which has no answer. Hosting is not recorded."
+sources:
+  - url: https://apis.map.kakao.com/web/
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Kakao
+    updated_at: 2026-12-01

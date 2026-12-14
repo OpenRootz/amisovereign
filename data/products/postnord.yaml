@@ -1,0 +1,21 @@
+id: postnord
+name: PostNord
+brands: [PostNord Group, PostNord Logistics]
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: postnord
+website: https://www.postnord.com
+description: "Nordic postal and parcel delivery service run by PostNord AB, owned jointly by the Swedish state and the Danish state."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Ownership is from Wikipedia; the PostNord about page does not show ownership. The privacy notice names no hosting providers or storage countries and says transfers may go to companies inside and outside the EEA. No PostNord sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://www.postnord.com/privacy-policy
+    updated_at: 2026-12-02
+  - url: https://en.wikipedia.org/wiki/PostNord
+    updated_at: 2026-12-01

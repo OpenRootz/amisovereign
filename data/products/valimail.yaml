@@ -1,0 +1,32 @@
+id: valimail
+name: Valimail
+categories: [security]
+types: [dmarc]
+kind: service
+operator: digicert
+website: https://www.valimail.com
+description: Email authentication (DMARC enforcement, SPF and DKIM management) service, a DigiCert business unit.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.valimail.com/legal/data-processing-addendum/
+        updated_at: 2026-12-02
+  - org: microsoft
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.valimail.com/legal/data-processing-addendum/
+        updated_at: 2026-12-02
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Valimail data processing addendum says physical and environmental controls for customer data are managed by Amazon Web Services and Microsoft Azure, with no regions named, so both are recorded as dependencies and hosting is not recorded. The addendum also says Valimail uses unnamed cloud infrastructure providers, says the sub-processor list is available upon request, and gives the importer as Valimail Inc., Boulder, Colorado (a company address, not a storage location). Valimail says it operates as a dedicated DigiCert business unit (DigiCert acquired Valimail). Valimail's own legal entity and HQ are not stated."
+sources:
+  - url: https://www.valimail.com/about/
+    updated_at: 2026-12-01
+  - url: https://www.valimail.com/legal/data-processing-addendum/
+    updated_at: 2026-12-02

@@ -1,0 +1,32 @@
+id: timeular
+name: Timeular
+brands: [EARLY]
+categories: [scheduling]
+types: [time-tracking]
+kind: service
+operator: timetac-gmbh
+website: https://timeular.com
+description: Time-tracking app (with a hardware tracker cube) now part of TimeTac; being rebranded as EARLY and migrated to the TimeTac platform.
+hosting: [EU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.timetac.com/en/company/subprocessors/", updated_at: 2026-11-30 }]
+  - org: hetzner
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.timetac.com/en/company/subprocessors/", updated_at: 2026-11-30 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+related: []
+notes: "Operator TimeTac GmbH (Graz) acquired Timeular in June 2025 (per CB Insights). The EU hosting statement and the sub-processor list (AWS EMEA Sarl and Hetzner Online GmbH as hosting) are TimeTac's and are not confirmed as separate for Timeular. No Timeular-specific hosting page is documented. Product name is listed as EARLY on TimeTac's site."
+sources:
+  - url: https://www.timetac.com/en/company/subprocessors/
+    updated_at: 2026-11-30
+  - url: https://www.timetac.com/en/data-processing-agreement/
+    updated_at: 2026-11-30
+  - url: https://www.cbinsights.com/company/timeular
+    updated_at: 2026-11-30

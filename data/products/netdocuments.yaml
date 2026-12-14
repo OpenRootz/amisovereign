@@ -1,0 +1,29 @@
+id: netdocuments
+name: NetDocuments
+categories: [legal]
+types: [legal-documents]
+kind: service
+operator: netdocuments
+website: https://www.netdocuments.com
+description: Cloud document and email management system for law firms.
+hosting: [US, GB, DE, CA, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://pages.netdocuments.com/rs/549-CKV-717/images/sml-brochure-datasheet-ndflexstore.pdf", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy names no data centres, cloud providers or sub-processors; customer data is processed under the customer's direction. Login information page lists separate services, each in its own data centre, for the US, UK, Germany, Canada and Australia (plus a US Government service); ndFlexStore adds regional storage on Microsoft Azure in other countries (2016 release: Canada, Singapore, Germany, Ireland, Japan, Brazil, India)."
+sources:
+  - url: "https://www.netdocuments.com/privacy-policy"
+    updated_at: 2026-11-25
+  - url: "https://support.netdocuments.com/s/article/205217820"
+    updated_at: 2026-11-26
+  - url: "https://www.netdocuments.com/press-releases/ndflexstore"
+    updated_at: 2026-11-26
+  - url: "https://pages.netdocuments.com/rs/549-CKV-717/images/sml-brochure-datasheet-ndflexstore.pdf"
+    updated_at: 2026-11-26

@@ -1,0 +1,22 @@
+id: pretix
+name: pretix
+categories: [hospitality]
+types: [ticketing]
+kind: software
+operator: pretix-gmbh
+website: https://pretix.eu
+description: Open-source ticket shop and event box-office software that you run on your own server.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: AGPL-3.0
+self_hostable: true
+data_export: open-format
+related: [pretix-hosted]
+notes: The hosted service is a separate product (pretix-hosted). Operator was rami.io GmbH until July 2025.
+sources:
+  - url: https://rami.io/
+    updated_at: 2026-11-30
+  - url: https://pretix.eu/
+    updated_at: 2026-11-30

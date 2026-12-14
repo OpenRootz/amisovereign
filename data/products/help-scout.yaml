@@ -1,0 +1,25 @@
+id: help-scout
+name: Help Scout
+categories: [support]
+types: [help-desk]
+kind: service
+operator: help-scout
+website: https://www.helpscout.com
+description: Shared inbox and help desk software for customer support teams.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Sub-processor list shows cloud infrastructure hosting in the USA. Two sub-processors (Pinecone, Pusher) are listed in the UK.
+    sources: [{ url: https://www.helpscout.com/company/legal/sub-processors/, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Sub-processor list places most providers in the USA plus Pinecone and Pusher in the UK. Customer region choice not stated.
+sources:
+  - url: https://www.helpscout.com/company/legal/sub-processors/
+    updated_at: 2026-11-25
+  - url: https://www.helpscout.com/company/legal/privacy/
+    updated_at: 2026-11-25

@@ -1,0 +1,19 @@
+id: enboarder
+name: Enboarder
+categories: [hr]
+kind: service
+operator: enboarder-inc
+website: https://www.enboarder.com
+description: Employee onboarding and engagement platform, backed by NewSpring Capital, Greycroft and Next Coast Ventures.
+hosting: [US, EU, CA]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Policy says data is kept on computer servers in a controlled environment and transferred to Australia, UK and the US; no storage regions or hosting provider named. The help centre (help.enboarder.com) has no data-location article. An archived snapshot (2023-07-05) of the vendor security page says the company has dedicated data storage centres in United States, Europe, Asia Pacific and Canada; recorded as US, EU (Europe) and CA. Asia Pacific has no country or bloc code and is not recorded."
+sources:
+  - url: https://www.enboarder.com/privacy
+    updated_at: 2026-11-25
+  - url: https://web.archive.org/web/20230705055419/https://enboarder.com/security/
+    updated_at: 2023-07-05

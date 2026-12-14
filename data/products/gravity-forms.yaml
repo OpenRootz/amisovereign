@@ -1,0 +1,18 @@
+id: gravity-forms
+name: Gravity Forms
+categories: [forms]
+types: [wp-forms]
+kind: software
+operator: rocketgenius
+website: https://www.gravityforms.com
+description: Commercial WordPress form builder plugin installed on the site.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Vendor Rocketgenius Inc. per its site footer. Gravity Forms is not on WordPress.org. Third-party add-ons (e.g. Gravity Wiz) are not covered."
+sources:
+  - url: https://www.gravityforms.com/terms-of-service/
+    updated_at: 2026-12-01

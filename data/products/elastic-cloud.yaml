@@ -1,0 +1,36 @@
+id: elastic-cloud
+name: Elastic Cloud
+brands: [Elasticsearch Service, Elastic Cloud Serverless]
+categories: [monitoring, ecommerce]
+types: [observability, site-search]
+kind: service
+operator: elastic
+website: https://www.elastic.co
+description: Hosted Elasticsearch, Kibana and observability and security services on AWS, Google Cloud and Azure.
+hosting: [US, CA, BR, IE, GB, FR, DE, IT, SE, FI, BE, NL, CH, ZA, BH, IN, SG, ID, HK, TW, JP, KR, AU, IL]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.elastic.co/agreements/external_subprocessors, updated_at: 2026-11-25 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://www.elastic.co/agreements/external_subprocessors, updated_at: 2026-11-25 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://www.elastic.co/agreements/external_subprocessors, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: open-core
+self_hostable: false
+data_export: unknown
+notes: "Customers choose the region on AWS, GCP or Azure; countries derived from the regions page (approximate, a few such as Spain, Poland, UAE may be missing). Elasticsearch core is available under AGPL, but the cloud service is proprietary."
+sources:
+  - url: https://www.elastic.co/agreements/external_subprocessors
+    updated_at: 2026-11-25
+  - url: https://www.elastic.co/docs/reference/cloud/cloud-hosted/regions
+    updated_at: 2026-11-25
+  - url: https://www.elastic.co/guide/en/cloud/current/ec-regions-templates-instances.html
+    updated_at: 2026-11-26

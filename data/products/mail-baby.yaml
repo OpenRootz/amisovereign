@@ -1,0 +1,21 @@
+id: mail-baby
+name: Mail Baby
+brands: [MailBaby]
+categories: [email-sending]
+types: [transactional-email]
+kind: service
+operator: interserver-inc
+website: https://www.mail.baby
+description: Outbound SMTP smart host with spam filtering for sending email from servers, sold per message.
+hosting: []
+dependencies: []
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is InterServer according to InterServer's developer package and third-party reviews; the Mail Baby site itself names no legal entity or country and says sign-up is via my.interserver.net. Server or data location is not stated on the site (only SPF sending addresses). The operating entity is not confirmed by the site itself. Hosting is not recorded."
+sources:
+  - url: https://www.mail.baby/
+    updated_at: 2026-12-01
+  - url: https://packagist.org/packages/interserver/mailbaby-client-php
+    updated_at: 2026-12-01

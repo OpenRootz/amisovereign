@@ -1,0 +1,18 @@
+id: dmarc-analyzer
+name: "DMARC Analyzer"
+categories: [security]
+types: [dmarc]
+kind: service
+operator: mimecast
+website: https://www.mimecast.com/products/dmarc-analyzer/
+description: "DMARC reporting and monitoring."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "A Mimecast product. The cited sources do not say where customer data is stored."
+sources:
+  - url: https://www.mimecast.com/products/dmarc-analyzer/
+    updated_at: 2026-12-14

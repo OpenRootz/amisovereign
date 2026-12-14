@@ -1,0 +1,22 @@
+id: moniker
+name: Moniker
+categories: [dns]
+types: [domain-registrar]
+kind: service
+operator: moniker-online-services
+website: https://www.moniker.com
+description: ICANN-accredited domain registrar and DNS service aimed at domain investors.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The terms and privacy policy do not state where customer data is stored, so hosting is not recorded. The About page gives the owner chain: KeyDrive acquired Moniker in 2014 and joined Team Internet Group in 2018. Registrar operations (WHOIS privacy service etc.) are not documented further. An article on the Self Development Kit for PHP mentions 'our main data center in Germany' only in a latency remark about the API server, not as a statement of where customer data is stored. The privacy policy names no storage location for customer data, only Google servers 'mostly located outside of the EU' for font requests."
+sources:
+  - url: https://www.moniker.com/en/aboutus.html
+    updated_at: 2026-12-02
+  - url: https://www.moniker.com/en/terms-and-conditions
+    updated_at: 2026-12-02
+  - url: https://www.moniker.com/en/privacy-policy
+    updated_at: 2026-12-05

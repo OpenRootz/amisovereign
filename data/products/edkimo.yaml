@@ -1,0 +1,20 @@
+id: edkimo
+name: Edkimo
+categories: [forms]
+types: [survey]
+kind: service
+operator: edkimo
+website: https://edkimo.com
+description: Anonymous survey and voting tool that needs no sign-up for respondents.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Homepage says GDPR-compliant with servers in Germany. Sub-processors not stated."
+sources:
+  - url: https://edkimo.com/en/
+    updated_at: 2026-11-30
+  - url: https://edkimo.com/en/legal
+    updated_at: 2026-11-30

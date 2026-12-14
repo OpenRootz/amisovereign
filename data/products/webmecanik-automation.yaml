@@ -1,0 +1,21 @@
+id: webmecanik-automation
+name: Webmecanik Automation
+brands: [Webmecanik]
+categories: [marketing]
+types: [marketing-automation]
+kind: service
+operator: webmecanik
+website: https://en.webmecanik.com/automation/
+description: Marketing automation platform from France.
+hosting: [FR]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Homepage says data is 100% hosted in France. It also lists Switzerland, Canada, US and Australia as options on request, which are not listed as hosting. Operator confirmed by legal notice (Webmecanik SAS, Annecy). Hosting provider not named."
+sources:
+  - url: https://www.webmecanik.com/
+    updated_at: 2026-11-30
+  - url: https://www.webmecanik.com/legal-notice
+    updated_at: 2026-11-30

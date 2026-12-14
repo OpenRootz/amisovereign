@@ -1,0 +1,29 @@
+id: hotjar
+name: Hotjar
+categories: [analytics]
+types: [behaviour-analytics]
+kind: service
+operator: contentsquare
+website: https://www.hotjar.com
+description: Behaviour analytics with heatmaps, session recordings and feedback polls for websites.
+hosting: [IE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: AWS eu-west-1 (Ireland) per Hotjar help centre.
+    sources: [{ url: https://help.hotjar.com/hc/en-us/articles/36819972898193-Data-Safety-Privacy-Security, updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hotjar's help centre says user and usage data is stored in Ireland on AWS eu-west-1. Contentsquare's June 2026 sub-processor page lists customer-selectable AWS regions (Ireland, Frankfurt, Virginia) for its own products; that is not stated for Hotjar, so it is not recorded. Hotjar says some sub-processors (monitoring, business support) are outside the EU. Now part of Contentsquare (acquired 2021 per Contentsquare's about page). Export options are not documented."
+sources:
+  - url: https://contentsquare.com/hotjar/
+    updated_at: 2026-11-25
+  - url: https://contentsquare.com/about-us/
+    updated_at: 2026-11-25
+  - url: https://help.hotjar.com/hc/en-us/articles/36819972898193-Data-Safety-Privacy-Security
+    updated_at: 2026-11-26
+  - url: https://help.hotjar.com/hc/en-us/articles/36820023091089-Security-FAQs
+    updated_at: 2026-11-26

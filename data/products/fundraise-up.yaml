@@ -1,0 +1,20 @@
+id: fundraise-up
+name: Fundraise Up
+categories: [nonprofit]
+types: [donations]
+kind: service
+operator: fundraise-up-inc
+website: https://fundraiseup.com
+description: US donation-page and checkout software for nonprofits, with payment processing and donor data tools.
+hosting: [US, CA, EU]
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The security page says donor data is kept on encrypted, geographically distributed infrastructure without naming countries; residency is referred to the Trust Center. Payment data is tokenized through Stripe, the only third party named; Stripe is not recorded as a dependency here. Stripe and PayPal are integrations only. The GDPR page states that Fundraise Up operates SOC 2, PCI DSS Level 1 and ISO 27001 certified data servers in the United States, European Union and Canada to store supporter data. One passage limits this to EU/EEA and UK organizations, and the page does not say customers can choose a location or name a hosting provider, so hosting is not recorded."
+sources:
+  - url: https://fundraiseup.com/platform/security/
+    updated_at: 2026-12-01
+  - url: https://fundraiseup.com/docs/gdpr/
+    updated_at: 2026-12-02

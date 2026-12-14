@@ -1,0 +1,21 @@
+id: openphone
+name: Quo
+brands: [OpenPhone]
+categories: [telephony]
+types: [business-phone]
+kind: service
+operator: openphone-technologies
+website: https://www.quo.com
+description: "Business phone and messaging app, formerly OpenPhone."
+hosting: [US]
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says data is hosted on U.S. servers; hosting provider not named."
+sources:
+  - url: https://www.quo.com/privacy
+    updated_at: 2026-11-25
+  - url: https://quo.com/blog/next-chapter/
+    updated_at: 2026-11-25

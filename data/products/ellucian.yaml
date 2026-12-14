@@ -1,0 +1,25 @@
+id: ellucian
+name: Ellucian
+categories: [education]
+types: [university-administration]
+kind: service
+operator: ellucian
+website: https://www.ellucian.com
+description: Higher-education administration software (student information systems, ERP) for universities.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Ellucian's February 2025 newsroom item announces Banner SaaS on AWS in the United Arab Emirates, showing its SaaS runs on AWS. Regions used for other customers are not stated in sources, so hosting is not recorded."
+    sources: [{ url: "https://www.ellucian.com/newsroom/ellucian-banner-saas-now-available-aws-united-arab-emirates", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Owned by Blackstone and Vista Equity Partners since 2021. Hosting is on AWS per the dependency above, but no country list is published. The privacy page names no hosting location or sub-processors. The AWS Public Sector blog says most Ellucian products run on AWS, with no region. The only wording on storage is generic: data may be stored where Ellucian or its sub-processors have facilities. Hosting is not recorded."
+sources:
+  - url: https://www.blackstone.com/press-releases/article/higher-education-technology-company-ellucian-to-be-acquired-by-blackstone-and-vista-equity-partners/
+    updated_at: 2026-11-25
+  - url: https://www.ellucian.com/privacy
+    updated_at: 2026-11-26

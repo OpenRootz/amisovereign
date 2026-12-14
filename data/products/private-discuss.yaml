@@ -1,0 +1,24 @@
+id: private-discuss
+name: Private Discuss
+categories: [messaging, video]
+types: [team-chat, video-meetings, webinars]
+kind: service
+operator: private-discuss
+website: https://private-discuss.com
+description: Sovereign collaboration tool with encrypted messaging, video calls, webinars and file transfer; also deployable on own servers.
+hosting: [FR]
+dependencies:
+  - org: ovhcloud
+    role: hosting
+    data: content
+    sources: [{ url: "https://private-discuss.com/en/legal", updated_at: 2026-11-30 }]
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "The legal page names OVH SAS as the service provider ensuring storage, so OVH is kept as a dependency. The physical data location is not stated. On-premise deployment per the homepage. The vendor says deployment is on French servers or in SaaS mode."
+sources:
+  - url: https://private-discuss.com/en/
+    updated_at: 2026-11-30
+  - url: https://private-discuss.com/en/legal
+    updated_at: 2026-11-30

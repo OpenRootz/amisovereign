@@ -1,0 +1,18 @@
+id: shiprocket
+name: Shiprocket
+categories: [shipping]
+types: [shipping-platform]
+kind: service
+operator: shiprocket
+website: https://www.shiprocket.in
+description: Shipping aggregator and logistics platform for Indian and cross-border e-commerce sellers.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy and terms pages do not state where data is hosted, and no sub-processors are named. The only storage statement relates to the Shiprocket Capital lending privacy policy (India-only storage for borrower data), a separate product from the shipping platform. Hosting is not recorded."
+sources:
+  - url: https://www.shiprocket.in/privacy-policy/
+    updated_at: 2026-12-01

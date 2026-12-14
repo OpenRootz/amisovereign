@@ -1,0 +1,19 @@
+id: kcp
+name: KCP
+brands: [KCP PAY]
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: nhn-kcp
+website: https://kcp.co.kr
+description: South Korean payment gateway (PG) service for online merchants, including KCP PAY quick account-transfer payments.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator named in the footer as NHN KCP Corp. Owned in part by NHN Corporation (not controlling) per secondary sources. No hosting statement or sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://kcp.co.kr/
+    updated_at: 2026-12-02

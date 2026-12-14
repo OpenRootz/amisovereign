@@ -1,0 +1,20 @@
+id: hostpoint-meet
+name: Hostpoint Meet
+categories: [video]
+types: [video-meetings]
+kind: service
+operator: hostpoint
+website: https://www.hostpoint.ch/en/meet/
+description: Free video conferencing service from Hostpoint, Switzerland.
+hosting: [CH]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Meet page says all servers are located in Switzerland and all data is stored there; no sub-processor named. Service is based on open-source Jitsi. Operator Hostpoint AG per imprint."
+sources:
+  - url: https://www.hostpoint.ch/en/meet/
+    updated_at: 2026-11-30
+  - url: https://www.hostpoint.ch/hostpoint/kontakt-agb.html
+    updated_at: 2026-11-30

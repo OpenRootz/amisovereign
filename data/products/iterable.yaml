@@ -1,0 +1,31 @@
+id: iterable
+name: Iterable
+categories: [marketing, email-sending]
+types: [customer-engagement, newsletter]
+kind: service
+operator: iterable
+website: https://iterable.com
+description: Cross-channel marketing platform for email, SMS, push and in-app messaging.
+hosting: [US, IE]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://iterable.com/legal/iterable-sub-processors, updated_at: 2026-11-25 }]
+  - org: twilio
+    role: email-delivery
+    data: content
+    sources: [{ url: https://iterable.com/legal/iterable-sub-processors, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Sub-processor list gives processing locations (US, Ireland, Germany, Belgium, EEA/Switzerland) per vendor, but does not state where customer data is stored; region is partly customer-choice. Twilio role is SMS sending; Telnyx and others also listed. Projects are hosted in the US data centre or the European Data Center in Ireland, set by contract (all projects of an organisation in one); the EDC keeps storage and processing in the EU. AWS is listed for infrastructure in the US and Ireland."
+sources:
+  - url: "https://iterable.com/legal/iterable-sub-processors"
+    updated_at: 2026-11-25
+  - url: "https://support.iterable.com/hc/en-us/articles/17572750887444-Iterable-s-European-Data-Center-EDC"
+    updated_at: 2026-11-26
+  - url: "https://iterable.com/legal/iterable-sub-processors-042026/"
+    updated_at: 2026-11-26

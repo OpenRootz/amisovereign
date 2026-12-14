@@ -1,0 +1,23 @@
+id: cognism
+name: Cognism
+categories: [crm]
+types: [sales-intelligence]
+kind: service
+operator: cognism
+website: https://www.cognism.com
+description: B2B sales intelligence and contact data platform.
+hosting: [IE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Cognism Platform hosted by AWS in Ireland per privacy policy.
+    sources: [{ url: https://www.cognism.com/privacy-policy, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Privacy policy says personal data is stored inside the EU and that data may be transferred to the US and other countries. Affiliates Cognism d.o.o. (Croatia) and Mailtastic, Kaspr and Cognism DOOEL act under intra-group agreements.
+sources:
+  - url: https://www.cognism.com/privacy-policy
+    updated_at: 2026-11-25

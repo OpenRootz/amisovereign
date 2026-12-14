@@ -1,0 +1,20 @@
+id: mittwald
+name: mittwald
+categories: [hosting]
+types: [web-hosting]
+kind: service
+operator: mittwald
+website: https://www.mittwald.de
+description: German managed web hosting for agencies and websites, with a TYPO3 and e-commerce focus.
+hosting: [DE]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "The site's data-centre section says the hosting is in Germany ('In Deutschland'). The sub-processor list is not documented."
+sources:
+  - url: https://www.mittwald.de/datenschutz
+    updated_at: 2026-12-01
+  - url: https://www.mittwald.de/impressum
+    updated_at: 2026-12-01

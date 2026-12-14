@@ -1,0 +1,47 @@
+id: kahoot
+name: Kahoot!
+categories: [education]
+types: [classroom-tools]
+kind: service
+operator: kahoot
+website: https://kahoot.com
+description: Game-based learning and quiz platform for classrooms and businesses.
+hosting: [EU, CA, AU, US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "AWS EMEA SARL operates regional hosting: AWS Europe (EU), AWS US, AWS AP (Australia) and AWS Japan."
+    sources: [{ url: https://trust.kahoot.com/sub-processors/, updated_at: 2026-11-26 }]
+  - org: google
+    role: hosting
+    data: content
+    notes: Google Cloud EU/Canada for core product hosting and long-term storage.
+    sources: [{ url: https://trust.kahoot.com/sub-processors/, updated_at: 2026-11-26 }]
+  - org: hetzner
+    role: hosting
+    data: content
+    notes: Hetzner Germany for core product hosting for customers and long-term storage.
+    sources: [{ url: https://trust.kahoot.com/sub-processors/, updated_at: 2026-11-26 }]
+  - org: cloudflare
+    role: cdn
+    data: content
+    notes: Video uploads in Kahoot! Story; may access personal data if videos contain it.
+    sources: [{ url: https://trust.kahoot.com/sub-processors/, updated_at: 2026-11-26 }]
+  - org: twilio
+    role: email-delivery
+    data: content
+    notes: SendGrid (Twilio Ireland) sends service emails to users, processing in the EU.
+    sources: [{ url: https://trust.kahoot.com/sub-processors/, updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operated by Kahoot! AS (Oslo, Norway). Kahoot's sub-processor page says it has data centres in the EU, Canada, Australia and the USA; long-term storage of personal data for customer services is on servers in the EU and Canada, and EU users' data is processed only in the EU and Canada, except personal data in videos or support tickets. Whether customers can choose a region is not stated, so hosting is not marked customer-choice. The privacy notice names no processors or hosting locations and gives no self-service bulk export (portable copy on request). Owned by a 2023 investor group led by Goldman Sachs Asset Management (per Wikipedia)."
+sources:
+  - url: https://trust.kahoot.com/privacy-policy/
+    updated_at: 2026-11-25
+  - url: https://trust.kahoot.com/sub-processors/
+    updated_at: 2026-11-26
+  - url: https://en.wikipedia.org/wiki/Kahoot!
+    updated_at: 2026-11-25

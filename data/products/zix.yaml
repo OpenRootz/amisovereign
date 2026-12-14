@@ -1,0 +1,19 @@
+id: zix
+name: AppRiver / Zix
+brands: [AppRiver, Zix]
+categories: [security]
+types: [email-security, email-encryption]
+kind: service
+operator: opentext
+website: https://www.zix.com
+description: "Email security and encryption services from AppRiver and Zix, now owned by OpenText."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The OpenText privacy policy lists AppRiver, LLC and Zix Corporation as covered entities but names no storage location, so hosting is not recorded. No sub-processor list is published."
+sources:
+  - url: https://www.opentext.com/about/privacy/
+    updated_at: 2026-12-01

@@ -1,0 +1,20 @@
+id: ccm19
+name: CCM19
+categories: [consent]
+types: [consent-management]
+kind: software
+operator: papoo-software-media-gmbh
+website: https://www.ccm19.de
+description: Cookie consent manager available as a self-hosted install or a cloud service.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Self-hosted edition keeps data on the customer's servers. The vendor says the cloud edition is hosted in Germany without US cloud providers; this is a vendor claim not confirmed independently. License is not confirmed."
+sources:
+  - url: https://www.ccm19.de/en/about-us-the-history-of-ccm19.html
+    updated_at: 2026-11-25
+  - url: https://www.ccm19.de/en/faq/how-do-cookie-consent-solutions-differ-on-premise-amp-in-the-cloud.html
+    updated_at: 2026-11-25

@@ -1,0 +1,18 @@
+id: pinterest
+name: Pinterest
+categories: [social]
+types: [social-network]
+kind: service
+operator: pinterest-inc
+website: https://www.pinterest.com
+description: Visual discovery and bookmarking social network.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy names only the United States as a storage country ('including in the United States'); no other countries are named. Pinterest Europe Ltd (Ireland) is controller for EEA, UK and Swiss users."
+sources:
+  - url: https://policy.pinterest.com/en/privacy-policy
+    updated_at: 2026-12-01

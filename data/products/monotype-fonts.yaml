@@ -1,0 +1,21 @@
+id: monotype-fonts
+name: Monotype Fonts
+brands: [MyFonts, Fonts.com]
+categories: [fonts-media]
+types: [web-fonts]
+kind: service
+operator: monotype
+website: https://www.monotype.com
+description: Commercial font licensing and web font service (MyFonts, Fonts.com brands).
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: none
+notes: "Owned by HGGC since its 2019 buyout. The Monotype privacy policy says personal data received under the Data Privacy Framework is shared with affiliates worldwide and with unnamed hosting and IT infrastructure providers, but gives no storage location. No Monotype sub-processor list is documented. The Frontify integration is a product connection, not a sub-processor. A web-font hosting how-to article is about customers hosting their own font files, not about where Monotype stores data. Hosting is not recorded."
+sources:
+  - url: https://www.monotype.com/legal/terms-of-use
+    updated_at: 2026-12-01
+  - url: https://www.monotype.com/legal/privacy-policy
+    updated_at: 2026-12-02

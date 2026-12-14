@@ -1,0 +1,20 @@
+id: icontact
+name: "iContact"
+categories: [email-sending]
+types: [newsletter]
+kind: service
+operator: j2-martech-corp
+website: https://www.icontact.com
+description: "Email marketing platform."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://www.icontact.com/about-us/
+    updated_at: 2026-12-14
+  - url: https://www.icontact.com/legal/terms-conditions/
+    updated_at: 2026-12-14

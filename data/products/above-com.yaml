@@ -1,0 +1,22 @@
+id: above-com
+name: Above.com
+categories: [dns]
+types: [domain-market, domain-registrar]
+kind: service
+operator: above-com-pty-ltd
+website: https://above.com
+description: Domain registrar, parking and marketplace platform run by Above.com Pty Ltd, part of Trillion.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Launched 2008 as Trillion's domain portfolio platform. One secondary source calls it GoDaddy-owned, which conflicts with sources that link it to Trillion. The privacy page names no storage location. above.com/subprocessors has no sub-processor list, only generic page tags such as Google Tag Manager, so hosting is not recorded."
+sources:
+  - url: https://above.com/about.html
+    updated_at: 2026-12-01
+  - url: https://trillion.com/company.html
+    updated_at: 2026-12-01
+  - url: https://above.com/privacy.html
+    updated_at: 2026-12-02

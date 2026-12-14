@@ -1,0 +1,23 @@
+id: symantec-email-security-cloud
+name: Symantec Email Security.cloud
+brands: [Email Security.cloud, MessageLabs Email Security]
+categories: [security]
+types: [email-security]
+kind: service
+operator: broadcom
+website: https://www.broadcom.com/products/cyber-security/network/messaging/email-security-cloud
+description: Cloud email security service from Broadcom (formerly Symantec and MessageLabs) for Microsoft 365 and Google Workspace.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Acquired with the Symantec enterprise business in 2019 (Wikipedia). Broadcom announced decommissioning of the Mumbai and Hyderabad data centres in India in October 2024, which shows that the service was operated from India earlier, but no current hosting countries are documented. Broadcom's privacy page names no storage location for this service. Broadcom's 'Data Usage Programs' wording concerns usage information, and the data-center-security articles describe other products. No sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://www.broadcom.com/products/cyber-security/network/messaging/email-security-cloud
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Broadcom_Inc.
+    updated_at: 2026-12-01
+  - url: https://www.broadcom.com/company/legal/privacy
+    updated_at: 2026-12-02

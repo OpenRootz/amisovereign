@@ -1,0 +1,20 @@
+id: all-inkl
+name: ALL-INKL.COM
+categories: [hosting, dns]
+types: [web-hosting, domain-registrar, servers]
+kind: service
+operator: all-inkl
+website: https://all-inkl.com
+description: German web hosting, domains and managed server hosting in its own data centres.
+hosting: [DE]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "The company's data-centre page and FAQ say its data centres are in Dresden, Germany, and that customer data is stored only in Germany."
+sources:
+  - url: https://all-inkl.com/en/about-us/datacenter/
+    updated_at: 2026-12-01
+  - url: https://www.all-inkl.com/impressum/
+    updated_at: 2026-12-01

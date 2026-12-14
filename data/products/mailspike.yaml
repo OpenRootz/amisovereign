@@ -1,0 +1,19 @@
+id: mailspike
+name: "Mailspike"
+categories: [security]
+kind: service
+operator: anubisnetworks
+website: https://mailspike.io
+description: "IP reputation service against spam."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://mailspike.io/ip_verify
+    updated_at: 2026-12-14
+  - url: https://www.anubisnetworks.com/
+    updated_at: 2026-12-14

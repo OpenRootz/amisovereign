@@ -1,0 +1,19 @@
+id: jane-app
+name: Jane App
+categories: [healthcare]
+types: [therapy-practice, patient-booking]
+kind: service
+operator: jane-software
+website: https://jane.app
+description: Clinic management platform for health practitioners with online booking, billing and patient records.
+hosting: [CA, US, GB, AU]
+hosting_mode: customer-choice
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Subscriber picks a regional data centre at sign-up (Canada default if unavailable in their region). SMS and secure messaging use US-based providers and may temporarily store reminder data in the US. Sub-processor list not confirmed."
+dependencies: []
+sources:
+  - url: https://jane.app/privacy
+    updated_at: 2026-11-25

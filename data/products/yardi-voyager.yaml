@@ -1,0 +1,24 @@
+id: yardi-voyager
+name: Yardi Voyager
+categories: [real-estate]
+types: [property-management]
+kind: service
+operator: yardi
+website: https://www.yardi.com
+description: Property management and accounting software for residential and commercial real estate.
+hosting: [GB, EEA]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Yardi's privacy statement (archived 2024 copy) covers data stored by Yardi for clients but names no location. Yardi blog posts (about 2013-2016, dated) describe a network of Yardi Cloud data centres in North America, Canada, Europe, Asia Pacific and Australia, with no per-client location; they are not recorded because they are dated and do not name where a given client's data sits. The Yardi status page lists Voyager7s and Voyager8 without region tags, while other Yardi products have US, Canada, UK, Europe and ANZ components; this is not mapped to Voyager hosting. The vendor's own UK G-Cloud 15 listing (Yardi Voyager, not a reseller) answers 'Data storage and processing locations: United Kingdom, European Economic Area (EEA)'. This is limited evidence and possibly incomplete, as G-Cloud only offers UK/EEA/other checkboxes and describes the offering for UK public-sector buyers."
+sources:
+  - url: https://www.applytosupply.digitalmarketplace.service.gov.uk/g-cloud/services/963860172777641
+    updated_at: 2026-11-26
+  - url: https://web.archive.org/web/20240622233253/https://www.yardi.com/privacy-policy
+    updated_at: 2024-06-22
+  - url: https://www.yardi.com/blog/sydney-data-center/
+    updated_at: 2026-11-26
+  - url: https://en.wikipedia.org/wiki/Yardi_Systems
+    updated_at: 2026-11-25

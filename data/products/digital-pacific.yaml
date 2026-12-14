@@ -1,0 +1,20 @@
+id: digital-pacific
+name: Digital Pacific
+categories: [hosting]
+types: [web-hosting]
+kind: service
+operator: digital-pacific
+website: https://www.digitalpacific.com.au
+description: Australian web hosting and cloud provider, a Web.com partner, with Sydney-based data centres.
+hosting: [AU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Network page: 'Digital Pacific operate a vast network across 5 Data Centres on the eastern coast of Australia.' The privacy policy says customer information is disclosed to authorities in Australia; no sub-processor list is named. Owner is not confirmed."
+sources:
+  - url: https://www.digitalpacific.com.au/network/
+    updated_at: 2026-12-01
+  - url: https://digitalpacific.com.au/about/agreements/privacy-policy
+    updated_at: 2026-12-01

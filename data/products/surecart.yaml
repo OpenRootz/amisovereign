@@ -1,0 +1,20 @@
+id: surecart
+name: SureCart
+categories: [ecommerce]
+types: [shop-cart]
+kind: service
+operator: surecart-inc
+website: https://surecart.com
+description: Ecommerce and sales management platform with a WordPress plugin and cloud service.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator named in the terms of service (SureCart Inc., Delaware law). Terms state that some software components are GPL-licensed; the hosted service itself is not open source. Privacy policy says the United States is where 'our servers are primarily located' (India is named as an operating location, not a storage one), so recorded as US; the list is not exhaustive."
+sources:
+  - url: https://surecart.com/terms
+    updated_at: 2026-12-02
+  - url: https://surecart.com/privacy
+    updated_at: 2026-12-02

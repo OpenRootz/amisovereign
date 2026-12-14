@@ -1,0 +1,18 @@
+id: parsely
+name: Parse.ly
+categories: [analytics]
+types: [publisher-analytics]
+kind: service
+operator: automattic
+website: https://www.parse.ly
+description: Audience analytics and content analytics for publishers.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy (redirected to the WPVIP page) says WPVIP Inc collects information for Parse.ly and names Automattic as WPVIP's parent. WPVIP Inc country and entity are not confirmed, so the operator is recorded as Automattic. Data may be stored or accessed outside the EEA; no location is named, and the text mentions cloud storage vendors only generically. parse.ly/subprocessors redirects to the WPVIP list (AWS, Google Cloud, Automattic), which gives no location and does not say it covers Parse.ly. A statement that data is processed and stored in US data centres in Virginia and Oregon is not confirmed on a Parse.ly page. Hosting is not recorded."
+sources:
+  - url: https://wpvip.com/privacy/
+    updated_at: 2026-12-01

@@ -1,0 +1,20 @@
+id: passbolt-cloud
+name: Passbolt Cloud
+brands: [Passbolt Cloud Site]
+categories: [identity]
+types: [password-manager]
+kind: service
+operator: passbolt-sa
+website: https://www.passbolt.com
+description: Hosted version of the Passbolt team password manager, run by Passbolt SA.
+hosting: [BE, DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: open-format
+related: [passbolt]
+notes: "Privacy policy says the Cloud Site data is hosted in Belgium and Germany. It names Google Cloud Platform only for the company websites, and does not name the provider for Cloud Site data, so no dependency is listed."
+sources:
+  - url: https://www.passbolt.com/privacy
+    updated_at: 2026-11-30

@@ -1,0 +1,30 @@
+id: smartsheet
+name: Smartsheet
+categories: [project-management]
+types: [project-management]
+kind: service
+operator: smartsheet
+website: https://www.smartsheet.com
+description: Work management and spreadsheet-style project tracking platform.
+hosting: [US, DE, IE, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: US (Virginia/Ohio; GovCloud Oregon for Gov), EU in Frankfurt with backup in Dublin, Australia in Sydney with backup in Melbourne.
+    sources: [{ url: https://help.smartsheet.com/articles/2483116-data-residency, updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: Taken private in January 2025 by funds managed by Blackstone and Vista Equity Partners. Region (US, EU, Australia) is fixed at account creation with no migration path. Sheets and reports export to Excel, PDF and Google Sheets per the help article; a CSV menu entry was not confirmed.
+sources:
+  - url: https://www.smartsheet.com/content-center/news/blackstone-and-vista-equity-partners-complete-acquisition-smartsheet
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Smartsheet
+    updated_at: 2026-11-25
+  - url: https://help.smartsheet.com/articles/2483116-data-residency
+    updated_at: 2026-11-26
+  - url: https://help.smartsheet.com/articles/770623-exporting-sheets-reports-from-smartsheet
+    updated_at: 2026-11-26

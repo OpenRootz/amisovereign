@@ -1,0 +1,27 @@
+id: topdesk
+name: TOPdesk
+categories: [it-management]
+types: [it-service-management]
+kind: service
+operator: topdesk
+website: https://www.topdesk.com
+description: Service management and IT service desk software from Delft, Netherlands.
+hosting: [AU, BR, CA, DE, IE, NL, NO, SE, GB, US]
+hosting_mode: customer-choice
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Ownership is unresolved: founders kept majority control per company statements, CVC Growth Funds holds a significant minority stake since 2023, and the ACM describes joint control by CVC SIF and Old John Founders B.V. The SaaS-information page lists 11 Microsoft Azure sites (AU, BR, CA, NL, IE, DE, SE, NO, UK, US) and says customers choose where their environment is hosted. Userpilot (analytics sub-processor, EU/FR) is not recorded."
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://page.topdesk.com/SaaS-information, updated_at: 2026-12-02 }]
+sources:
+  - url: https://www.topdesk.com/en/about-topdesk/
+    updated_at: 2026-12-01
+  - url: https://www.acm.nl/nl/node/24825
+    updated_at: 2026-12-01
+  - url: https://www.topdesk.com/en/legal/privacy-statement/
+    updated_at: 2026-12-02

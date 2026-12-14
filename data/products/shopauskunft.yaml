@@ -1,0 +1,32 @@
+id: shopauskunft
+name: Shopauskunft
+categories: [marketing]
+types: [customer-reviews]
+kind: service
+operator: shopauskunft-gmbh
+website: https://www.shopauskunft.de
+description: German shop review and trust-rating portal that collects customer reviews for online shops.
+hosting: []
+dependencies:
+  - org: hubspot
+    role: support
+    data: content
+    sources:
+      - url: https://www.shopauskunft.de/datenschutz
+        updated_at: 2026-12-01
+  - org: google
+    role: analytics
+    data: metadata
+    sources:
+      - url: https://www.shopauskunft.de/datenschutz
+        updated_at: 2026-12-01
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy names HubSpot (chat and contact forms, data may go to the USA) and Google Analytics 4 (usage data stored on Google servers in the USA). These cover analytics on the vendor's own site and possible HubSpot transfers, not the service itself. The policy does not name the server host or state where the site is hosted, so hosting is not recorded. Part of the Händlerbund group per the group's pages."
+sources:
+  - url: https://www.shopauskunft.de/impressum
+    updated_at: 2026-12-01
+  - url: https://www.shopauskunft.de/datenschutz
+    updated_at: 2026-12-01

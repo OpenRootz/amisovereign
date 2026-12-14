@@ -1,0 +1,21 @@
+id: amanda
+name: AMANDA
+categories: [government]
+types: [permitting]
+kind: service
+operator: calytera
+website: https://www.calytera.com
+description: Permitting, licensing, land-management and compliance software for governments (formerly CSDC).
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+brands: [Calytera AMANDA, CSDC AMANDA]
+notes: "CSDC rebranded as Calytera, which Granicus acquired in October 2020; the AMANDA mark is held by Calytera US Inc. A Granicus licensing document says AMANDA may be installed in a public cloud such as Azure or AWS, subject to conditions; the customer's chosen cloud and region are not stated. granicus.com/security says Granicus's own cloud relies on Azure and AWS but does not mention AMANDA. No public source states where AMANDA data is stored, so hosting is not recorded."
+sources:
+  - url: https://www.govtech.com/biz/Granicus-Acquires-Gov-Focused-Software-Company-Calytera.html
+    updated_at: 2026-11-25
+  - url: https://granicus.com/wp-content/uploads/flowdown-pcl-enterprise-calytera_Sep2025.pdf
+    updated_at: 2026-11-26

@@ -1,0 +1,21 @@
+id: mail-dealer
+name: Mail Dealer
+brands: [メールディーラー, 楽楽自動応対]
+categories: [support]
+types: [help-desk]
+kind: service
+operator: rakus
+website: https://www.onamae.com/business/product/116006/
+description: "Cloud shared-mailbox and customer email support system from RAKUS."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Product name appears to have changed to 楽楽自動応対 (earlier name Mail Dealer). Hosting locations are not documented in public sources; no Mail Dealer sub-processor list is published."
+sources:
+  - url: https://www.onamae.com/business/product/116006/
+    updated_at: 2026-12-01
+  - url: https://www.rakus.co.jp/company/
+    updated_at: 2026-12-01

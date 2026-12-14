@@ -1,0 +1,19 @@
+id: x-ads
+name: X Ads
+brands: [Twitter Ads, X Ads Manager]
+categories: [marketing]
+types: [ad-platform]
+kind: service
+operator: x-corp
+website: https://business.x.com
+description: Advertising platform of the X social network, including the X conversion pixel.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting is not recorded: the X privacy pages and X's own sub-processor list (privacy.x.com/subprocessors) state no storage location that could be used. Third-party lists naming X Corp. are not vendor statements. Operator is X Corp. (owned by xAI, then SpaceX per Wikipedia). The EEA entity is not confirmed."
+sources:
+  - url: https://en.wikipedia.org/wiki/X_(social_network)
+    updated_at: 2026-12-01

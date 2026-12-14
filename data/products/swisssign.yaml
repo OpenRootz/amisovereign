@@ -1,0 +1,20 @@
+id: swisssign
+name: SwissSign
+categories: [certificates]
+types: [tls-certificates]
+kind: service
+operator: swisssign
+website: https://www.swisssign.com
+description: Swiss certificate authority (qualified and non-qualified certificates, electronic signature) owned by Swiss Post.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Swiss Post acquired full ownership in Oct 2021. No sub-processor list is published. Hosting locations are not documented in public sources."
+sources:
+  - url: https://site.post.ch/en/about-us/media/press-releases/swiss-post-acquires-swisssign-group-ltd
+    updated_at: 2026-12-01
+  - url: https://www.swissid.ch/swisssign/en/media.html
+    updated_at: 2026-12-01

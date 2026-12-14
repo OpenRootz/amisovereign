@@ -1,0 +1,17 @@
+id: applyboard
+name: ApplyBoard
+categories: [education]
+kind: service
+operator: applyboard
+website: https://www.applyboard.com
+description: Online platform connecting international students with schools and managing study-abroad applications.
+hosting: [US, CA]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Privacy policy says data is stored predominantly on service providers' cloud servers in the USA, except the ApplyProof application, which is hosted entirely in Canada. Providers are not named.
+sources:
+  - url: https://www.applyboard.com/privacy-policy
+    updated_at: 2026-11-25

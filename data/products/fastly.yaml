@@ -1,0 +1,30 @@
+id: fastly
+name: Fastly
+categories: [hosting]
+types: [cdn]
+kind: service
+operator: fastly-inc
+website: https://www.fastly.com
+description: Edge cloud platform and CDN that delivers and protects web content and apps through a global network of points of presence.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://docs.fastly.com/guides/sub-processors", updated_at: 2026-12-02 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://docs.fastly.com/guides/sub-processors", updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "No source states where customer data is stored. The Fastly sub-processor page (last updated 2026-09-14) names AWS, Google, MongoDB Atlas, Backblaze and Wasabi for backend data hosting and object storage with no region; the affiliate and third-party location columns are processing locations only. AWS and Google are recorded as hosting dependencies. Hosting is not recorded."
+sources:
+  - url: https://www.fastly.com/about/
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Fastly
+    updated_at: 2026-12-01
+  - url: https://docs.fastly.com/guides/sub-processors
+    updated_at: 2026-12-02

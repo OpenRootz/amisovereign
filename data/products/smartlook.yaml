@@ -1,0 +1,18 @@
+id: smartlook
+name: Smartlook
+categories: [analytics]
+types: [behaviour-analytics, product-analytics]
+kind: service
+operator: cisco
+website: https://www.smartlook.com
+description: Session recording and product analytics for web and mobile apps.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Smartlook says it has joined Cisco and will wind down into Digital Experience Analytics within Splunk Observability Cloud. The subprocessors page shows a wind-down FAQ (platform to be deactivated and remaining customer data deleted) without a list. Operator recorded as Cisco; the Czech origin is not confirmed. The privacy policy names no storage location, data centre or hosting provider. The status page lists AWS eu-central-1 components, but that is not a statement about customer data storage. Hosting is not recorded."
+sources:
+  - url: https://www.smartlook.com/privacy-policy/
+    updated_at: 2026-12-01

@@ -1,0 +1,22 @@
+id: a-small-orange
+name: A Small Orange
+categories: [hosting]
+types: [web-hosting]
+kind: service
+operator: a-small-orange-llc
+website: https://www.asmallorange.com
+description: Web hosting provider (customer login at customers.asmallorange.com) whose privacy and abuse links point to Newfold Digital.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is A Small Orange LLC per the Terms of Service. The Terms mention 'its parent' without naming it, so no owner is recorded. The Privacy Notice links to Newfold's privacy centre, and an earlier press note says Endurance acquired the brand in 2012. Neither the Newfold privacy centre nor the A Small Orange pages state a data location (the terms mention only storage quotas and server monitoring), and no sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://www.asmallorange.com/legal/terms/
+    updated_at: 2026-12-02
+  - url: https://customers.asmallorange.com/index.php?rp=/login
+    updated_at: 2026-12-02
+  - url: https://newfold.com/privacy-center
+    updated_at: 2026-12-02

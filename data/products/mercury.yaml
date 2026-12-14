@@ -1,0 +1,20 @@
+id: mercury
+name: Mercury
+categories: [banking]
+types: [business-banking]
+kind: service
+operator: mercury
+website: https://mercury.com
+description: Online business banking for startups and small businesses.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The security page says data is encrypted at rest and in transit and names no region. The privacy policy says data may be stored in the United States or any other country where Mercury or its providers operate; no specific regions are named. Banking through Choice Financial Group and Column N.A. (Members FDIC). The wearemercury.com sub-processor list covers a different Mercury product (a recruiting platform), and the payroll DPA names no sub-processors. Hosting is not recorded."
+sources:
+  - url: https://mercury.com/security
+    updated_at: 2026-11-25
+  - url: https://mercury.com/legal/privacy
+    updated_at: 2026-11-25

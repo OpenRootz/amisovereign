@@ -1,0 +1,21 @@
+id: amap
+name: Amap
+brands: [Gaode Maps, 高德地图]
+categories: [maps]
+types: [maps-api]
+kind: service
+operator: autonavi-software
+website: https://www.amap.com
+description: Chinese map and navigation service run by AutoNavi (Gaode), owned by Alibaba since 2014.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "The developer platform page names no legal entity or data location. The amap.com privacy page shows only a map interface with no data location or operating entity. No sub-processor list is published. The only regional hint is an Alibaba-hosted regional name, which is not a storage statement. Hosting is not recorded."
+sources:
+  - url: https://lbs.amap.com/
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/AutoNavi
+    updated_at: 2026-12-01

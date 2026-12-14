@@ -1,0 +1,18 @@
+id: spaceweb
+name: SpaceWeb
+categories: [hosting]
+types: [web-hosting, servers]
+kind: service
+operator: spaceweb-llc
+website: https://sweb.ru
+description: Russian web hosting and VPS provider.
+hosting: [RU, NL]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Site states: 'Наши ЦОД — в Санкт-Петербурге, Москве и Амстердаме' (data centres in St Petersburg, Moscow and Amsterdam). It does not say which service runs where. Owner not confirmed."
+sources:
+  - url: https://sweb.ru/
+    updated_at: 2026-12-01

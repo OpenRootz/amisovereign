@@ -1,0 +1,23 @@
+id: firebase
+name: Firebase
+categories: [hosting]
+types: [app-database, app-platform]
+kind: service
+operator: google
+website: https://firebase.google.com
+description: "Google's app development platform (database, auth, hosting, messaging)."
+hosting: [US, CA, MX, CL, BR, GB, BE, NL, IT, DE, FI, SE, PL, CH, ES, FR, QA, SA, IL, IN, SG, ID, TH, HK, TW, JP, KR, AU, ZA]
+hosting_mode: customer-choice
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Location is chosen per resource: Cloud Firestore database, Realtime Database instance and Cloud Storage bucket are each set to a region when provisioned, with no global default. Countries listed are those in the Cloud Firestore regional and multi-region list, which is the main Firebase data store; Realtime Database and Cloud Storage offer their own (smaller) lists, which are not covered here. Firebase Hosting is not covered by the location pages. Some Firebase products do not allow location selection. The data processing terms say data may be processed in any country where Google has facilities."
+sources:
+  - url: https://firebase.google.com/docs/firestore/locations
+    updated_at: 2026-11-26
+  - url: https://firebase.google.com/docs/projects/locations
+    updated_at: 2026-11-26
+  - url: https://firebase.google.com/terms/data-processing-terms
+    updated_at: 2026-11-25

@@ -1,0 +1,20 @@
+id: activetrail
+name: ActiveTrail
+categories: [email-sending, marketing]
+types: [newsletter, marketing-automation]
+kind: service
+operator: activetrail-ltd
+website: https://www.activetrail.com
+description: "Marketing automation platform for email, SMS, WhatsApp and mobile push."
+hosting: [EU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says data is stored on a private server farm and cloud services located within the EU, with no country named (EU recorded as in rapidmail). Processing also happens at offices in Israel. Cloud providers not named."
+sources:
+  - url: https://www.activetrail.com/privacy-policy/
+    updated_at: 2026-12-01
+  - url: https://www.activetrail.com/terms-and-conditions/
+    updated_at: 2026-12-01

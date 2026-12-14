@@ -1,0 +1,20 @@
+id: hypertec-cloud
+name: Hypertec Cloud
+categories: [hosting]
+types: [cloud-platform, managed-cloud, servers]
+kind: service
+operator: hypertec-group
+website: https://www.hypertec.com
+description: Canadian cloud arm offering cloud instances, bare metal, block and object storage.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "Hosting countries are not documented. Hypertec's Montreal data centres were sold to Vantage Data Centers in 2020, so the cloud's own sites are unknown. Press releases describe it as a partner for the Canadian sovereign government cloud. The vendor homepage states no hosting region and no sub-processor list is published. The 5C Data Centers acquisition press release describes data centre capacity, not where Hypertec Cloud customer data is stored. Ownership and the reported spin-off to 5C Group are not confirmed."
+sources:
+  - url: https://www.estruxture.com/press-releases/thinkon-hypertec-aptum-and-estruxture-launch-canadas-first-end-to-end-sovereign-ai-ready-government-cloud
+    updated_at: 2026-11-25
+  - url: https://www.datacenterknowledge.com/vantage-acquired-digital-bridge/vantage-buys-hypertec-s-hyperscale-data-centers-montreal
+    updated_at: 2026-11-25

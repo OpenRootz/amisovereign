@@ -1,0 +1,28 @@
+id: practicepanther
+name: PracticePanther
+categories: [legal]
+types: [law-practice]
+kind: service
+operator: practicepanther
+website: https://www.practicepanther.com
+description: Cloud law practice management software for small and mid-sized firms.
+hosting: []
+dependencies:
+  - org: box
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.practicepanther.com/security/", updated_at: 2026-11-26 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.practicepanther.com/security/", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Part of the Paradigm group per 2018-2021 reports. Security page: the platform is 'powered by Box.com' for secure content storage, and Microsoft Azure geo-redundant servers hold backups 'in more than one location'. No countries or regions are named, so hosting is not recorded. The GDPR article says the rules apply 'regardless of the location of the processing server' and states no location. No sub-processor list is published."
+sources:
+  - url: https://techindex.law.stanford.edu/companies/practicepanther
+    updated_at: 2026-11-25
+  - url: https://www.practicepanther.com/security/
+    updated_at: 2026-11-26

@@ -1,0 +1,19 @@
+id: google-tag-manager
+name: Google Tag Manager
+brands: [gtag, Global Site Tag]
+categories: [analytics]
+types: [tag-management]
+kind: service
+operator: google
+website: https://tagmanager.google.com
+description: Tag management system from Google that loads analytics and marketing tags into websites and apps without code changes.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Google's Tag Manager introduction and support pages say the site or app communicates with Tag Manager servers without naming their location. The current Ads sub-processor page gives no storage location either. Storage countries are not recorded. The gtag / Global Site Tag snippet is the same Google tag family."
+sources:
+  - url: https://support.google.com/tagmanager/answer/6102821
+    updated_at: 2026-12-01

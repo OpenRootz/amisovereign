@@ -1,0 +1,21 @@
+id: no-ip
+name: No-IP
+brands: [Vitalwerks]
+categories: [dns]
+types: [dns-hosting, domain-registrar]
+kind: service
+operator: vitalwerks-internet-solutions-llc
+website: https://www.noip.com
+description: Dynamic DNS, DNS and domain service run by Vitalwerks Internet Solutions, LLC (doing business as No-IP).
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The No-IP privacy page says 'The Service is hosted in the United States' and does not name third-party hosting and data-processing providers, so hosting is US. Owner is not confirmed."
+sources:
+  - url: https://www.noip.com/legal/terms
+    updated_at: 2026-12-01
+  - url: https://www.noip.com/legal/privacy
+    updated_at: 2026-12-01

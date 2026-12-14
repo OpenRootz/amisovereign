@@ -1,0 +1,28 @@
+id: socketlabs
+name: SocketLabs
+categories: [email-sending]
+types: [transactional-email]
+kind: service
+operator: socketlabs-llc
+website: https://www.socketlabs.com
+description: Email delivery API (SMTP and HTTP) for transactional and marketing email.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.socketlabs.com/legal/gdpr/", updated_at: 2026-12-05 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.socketlabs.com/legal/gdpr/", updated_at: 2026-12-05 }]
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy names SocketLabs LLC and lists sub-processor categories (cloud storage, colocation and hosting) without names or locations. It names no storage country and says only that transfers to foreign countries use safeguards. Owner not stated. The GDPR page (socketlabs.com/legal/gdpr/) has a sub-processor table listing Amazon Web Services and Microsoft Corporation under purpose 'Hosting & Infrastructure', with a 'Location' column giving each provider's seat (UK, US). That column is not a storage statement and no data location is stated, so hosting is not recorded. AWS and Microsoft are recorded as hosting providers."
+sources:
+  - url: https://www.socketlabs.com/privacy-policy/
+    updated_at: 2026-12-01
+  - url: https://www.socketlabs.com/legal/gdpr/
+    updated_at: 2026-12-05

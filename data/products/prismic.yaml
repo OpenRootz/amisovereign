@@ -1,0 +1,26 @@
+id: prismic
+name: Prismic
+categories: [cms]
+types: [headless-cms]
+kind: service
+operator: prismic
+website: https://prismic.io
+description: Headless CMS SaaS for websites and apps.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://prismic.io/legal/security", updated_at: 2026-12-05 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names no hosting providers or regions; it says the sub-processor list and DPA cover transfers. The security page says 'Prismic services and customer data are hosted on Amazon Web Services (AWS) infrastructure in the us-east-1 region (Northern Virginia, USA).' Hosting is therefore US, with AWS as hosting dependency. eu.prismic.io hosts exist, but no EU storage option is stated on the security page."
+sources:
+  - url: https://prismic.io/legal/security
+    updated_at: 2026-12-05
+  - url: https://prismic.io/legal/privacy
+    updated_at: 2026-11-25
+  - url: https://www.prismic.io/legal/privacy
+    updated_at: 2026-11-26

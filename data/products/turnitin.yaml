@@ -1,0 +1,27 @@
+id: turnitin
+name: Turnitin
+categories: [education]
+kind: service
+operator: turnitin
+website: https://www.turnitin.com
+description: Plagiarism detection and academic integrity platform for schools and universities.
+hosting: [DE, US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://go.turnitin.com/gdpr
+        updated_at: 2026-11-26
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting per Turnitin's GDPR FAQ (go.turnitin.com/gdpr, copyright 2025 footer, cites the July 2023 EU adequacy decision): where the AWS platform is used, data is stored exclusively in Frankfurt (EU); the submissions database is located in the United States. A German university DPA from 2024 gives the same picture. Regional storage for Feedback Studio in the EU and APAC is being rolled out for new customers from mid-to-late 2026 (Turnitin blog); existing accounts cannot convert. Owned by Advance Publications since 2019. The sub-processor list is not documented in public sources."
+sources:
+  - url: https://go.turnitin.com/gdpr
+    updated_at: 2026-11-26
+  - url: https://www.turnitin.co.uk/blog/turnitin-feedback-studio-regional-data-storage-now-available-in-the-eu-and-apac
+    updated_at: 2026-11-26
+  - url: https://en.wikipedia.org/wiki/Turnitin
+    updated_at: 2026-11-25

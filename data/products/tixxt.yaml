@@ -1,0 +1,29 @@
+id: tixxt
+name: tixxt
+brands: [mixxt]
+categories: [nonprofit]
+types: [membership-management]
+kind: service
+operator: mixxt
+website: https://www.tixxt.com
+description: Member portal and app platform for associations and chambers, covering communication, teamwork and governance.
+hosting: [DE]
+dependencies:
+  - org: datev-eg
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.tixxt.com/de/expertise/sicherheit-datenschutz/", updated_at: 2026-11-30 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The imprint names mixxt GmbH (Bonn). The privacy page at /datenschutz names no hosting location. The security page says tixxt runs on its own racks in a fully redundant sister data centre of DATEV in Nuremberg."
+sources:
+  - url: https://www.tixxt.com/datenschutz
+    updated_at: 2026-11-30
+  - url: https://www.tixxt.com/de/impressum
+    updated_at: 2026-11-30
+  - url: https://www.tixxt.com/de/
+    updated_at: 2026-11-30
+  - url: "https://www.tixxt.com/de/expertise/sicherheit-datenschutz/"
+    updated_at: 2026-11-30

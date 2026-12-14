@@ -1,0 +1,23 @@
+id: shipstation
+name: ShipStation
+brands: [Stamps.com, ShippingEasy, ShipWorks, ShipEngine]
+categories: [shipping, ecommerce]
+types: [shipping-platform, order-management]
+kind: service
+operator: auctane
+website: https://www.shipstation.com
+description: Multi-carrier shipping and order management software for e-commerce sellers, run by Auctane and branded ShipStation Global after its 2026 merger with WWEX Group.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Packlink is a separate company and is not confirmed as an Auctane brand, so it is not listed. The Auctane privacy policy (redirects to shipstationglobal.com) says US persons' information 'shall be stored and kept within the United States' and EEA/UK data 'may' be stored in the EEA or US. This covers only some users, so hosting is not recorded. The Auctane sub-processor listing (March 2024) is multi-brand. Privacy addenda for US states and Canadian residents give no storage location. The DHL and ODBC help articles describe features, not hosting."
+sources:
+  - url: https://www.shipstation.com/
+    updated_at: 2026-12-01
+  - url: https://www.thomabravo.com/press-releases/wwex-group-and-auctane-complete-merger-creating-leading-logistics-provider-shipstation-global
+    updated_at: 2026-12-01
+  - url: https://www.shipstationglobal.com/legal/privacy-policy/
+    updated_at: 2026-12-02

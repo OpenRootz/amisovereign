@@ -1,0 +1,29 @@
+id: deepl
+name: DeepL
+brands: [DeepL Translator, DeepL Pro]
+categories: [ai]
+types: [translation]
+kind: service
+operator: deepl-se
+website: https://www.deepl.com/translator
+description: Machine translation service and translator app.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: "https://support.deepl.com/hc/en-us/articles/26380849099932-DeepL-infrastructure-and-data-protection"
+        updated_at: 2026-11-30
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy and Pro security page state no storage location. The Pro data security page refers to a Trust Center. A support article on infrastructure says services in Europe run on DeepL's own infrastructure plus AWS, and other regions on AWS only; no country is named. It also says 'By default, customer content may be processed in different regions' and that a data residency option is sales-managed. The DORA info page names no sub-processor or location and defers processing locations to DPA Annex 1. Saved-translations and file-storage help articles name no location. Hosting is therefore not recorded."
+sources:
+  - url: https://www.deepl.com/pro-data-security
+    updated_at: 2026-11-30
+  - url: https://www.deepl.com/publisher
+    updated_at: 2026-11-30
+  - url: https://www.deepl.com/uk/dora-info
+    updated_at: 2026-12-02

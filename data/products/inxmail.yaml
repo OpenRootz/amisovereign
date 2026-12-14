@@ -1,0 +1,20 @@
+id: inxmail
+name: Inxmail
+categories: [email-sending]
+types: [newsletter]
+kind: service
+operator: inxmail-gmbh
+website: https://www.inxmail.com
+description: Email marketing and newsletter software for companies, with a German operator.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Platform page says hosting in Germany and the footer states servers in the EU. Privacy policy gives no infrastructure provider for the core product. Inxmail is not part of Spotler (only an integration exists)."
+sources:
+  - url: https://www.inxmail.de/en/data-conditions/
+    updated_at: 2026-12-01
+  - url: https://www.inxmail.de/en/legal-notice/
+    updated_at: 2026-12-01

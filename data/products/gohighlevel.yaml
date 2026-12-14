@@ -1,0 +1,29 @@
+id: gohighlevel
+name: HighLevel
+brands: [GoHighLevel, LeadConnector]
+categories: [marketing, crm]
+types: [marketing-automation, crm]
+kind: service
+operator: highlevel-llc
+website: https://www.gohighlevel.com
+description: All-in-one CRM and marketing automation platform for agencies and small businesses.
+hosting: [US]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://www.gohighlevel.com/subprocessors, updated_at: 2026-12-01 }]
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.gohighlevel.com/subprocessors, updated_at: 2026-12-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Sub-processor list shows Google Cloud Services and Amazon Web Services for data storage, both located in the United States. Privacy policy says personal data may be transferred to affiliates or providers in India."
+sources:
+  - url: https://www.gohighlevel.com/privacy-policy
+    updated_at: 2026-12-01
+  - url: https://www.gohighlevel.com/subprocessors
+    updated_at: 2026-12-01

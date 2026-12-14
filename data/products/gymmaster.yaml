@@ -1,0 +1,18 @@
+id: gymmaster
+name: GymMaster
+categories: [hospitality]
+types: [studio-management]
+kind: service
+operator: treshna-enterprises
+website: https://www.gymmaster.com
+description: Gym and fitness club management software for memberships, bookings and access.
+hosting: [US, SG, AU, DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Privacy policy says data is held with "top tier, third party data hosting providers" in the US, Singapore, Australia and Germany; providers not named.
+sources:
+  - url: https://www.gymmaster.com/privacy-policy
+    updated_at: 2026-11-25

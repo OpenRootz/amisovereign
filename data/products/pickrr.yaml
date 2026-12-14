@@ -1,0 +1,18 @@
+id: pickrr
+name: "Pickrr"
+categories: [shipping]
+types: [shipping-platform]
+kind: service
+operator: pickrr-technologies
+website: https://www.pickrr.com
+description: "Indian shipping aggregator and courier-booking platform for e-commerce sellers, part of Shiprocket since 2022."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting locations are not documented in public sources."
+sources:
+  - url: https://www.businessinsider.in/business/startups/news/shiprocket-acquires-e-commerce-platform-pickrr-for-rs-1560-cr/amp_articleshow/92220460.cms
+    updated_at: 2026-12-01

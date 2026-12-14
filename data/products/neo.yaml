@@ -1,0 +1,18 @@
+id: neo
+name: "Neo"
+categories: [banking]
+types: [consumer-banking]
+kind: service
+operator: neo-financial
+website: https://www.neofinancial.com
+description: "Canadian consumer finance app offering a Neo Mastercard, savings account and cash-back rewards, run by Neo Financial Technologies Inc."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says cloud service providers store information and that service providers may be located in Canada or other foreign jurisdictions, but names no provider or country. This is may-wording and not recorded as hosting. No vendor list is documented, so hosting is unknown. A page on Quebec marketing opt-outs names no storage location."
+sources:
+  - url: https://www.neofinancial.com/legal/privacy-policy
+    updated_at: 2026-11-25

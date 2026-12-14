@@ -1,0 +1,27 @@
+id: ex-libris-alma
+name: Ex Libris Alma
+brands: [Ex Libris, Primo]
+categories: [education]
+types: [library-systems]
+kind: service
+operator: clarivate
+website: https://clarivate.com
+description: Cloud library services platform (Alma) and discovery layer (Primo) run by Ex Libris, a Clarivate business.
+hosting: [US, NL, DE, SG, AU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://clarivate.com/information-security/cloud-services-bcp/", updated_at: 2026-12-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting per Clarivate's 2024 data-center notice: customers are placed in a regional primary/secondary pair (US Chicago and Seattle, Europe Amsterdam and Munich, APAC Singapore and Sydney). Older Clarivate material names Frankfurt and Canada, so the regions may have changed; the placement of individual tenants is not confirmed. Operator is the Clarivate group; the Ex Libris contracting entity and its country are not documented."
+sources:
+  - url: https://clarivate.com/information-security/ex-libris-establishes-new-second-data-centers-in-three-regions/
+    updated_at: 2026-12-01
+  - url: https://clarivate.com/information-security/cloud-services-bcp/
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Clarivate
+    updated_at: 2026-12-01

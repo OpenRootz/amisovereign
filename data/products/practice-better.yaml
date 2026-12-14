@@ -1,0 +1,22 @@
+id: practice-better
+name: Practice Better
+categories: [healthcare]
+types: [therapy-practice]
+kind: service
+operator: green-patch
+website: https://www.practicebetter.io
+description: All-in-one practice management platform for health and wellness practitioners (scheduling, client records, payments).
+hosting: [CA]
+dependencies: []
+notes: "Privacy policy (practicebetter.io/privacy): for users outside Canada, personal information is transferred 'to Canada and process[ed] there'. Operator is Green Patch Inc. (App Store seller listing); the country is derived from Ontario governing law and Toronto listings, not from a registry. Analytics cookies stored by Google in the US are not customer content and are not recorded."
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://www.practicebetter.io/terms-of-service
+    updated_at: 2026-11-25
+  - url: https://innovationbanking.cibc.com/en/portfolio/practice-better
+    updated_at: 2026-11-25
+  - url: https://www.practicebetter.io/privacy
+    updated_at: 2026-11-26

@@ -1,0 +1,27 @@
+id: taxdome
+name: TaxDome
+categories: [accounting]
+types: [accounting-practice]
+kind: service
+operator: taxdome
+website: https://taxdome.com
+description: Practice management and client portal software for accounting and tax firms.
+hosting: [US, CA]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://taxdome.com/policies/security", updated_at: 2026-11-26 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Security policy says data is hosted on AWS in the region selected at provisioning (US firms stay in the US). TaxDome stores data on AWS in a region set by the firm's location or selected at provisioning: US firms in the US, Canadian firms in Canada (per PIPEDA page). Other regions (e.g. Australia, EU) are not stated, so hosting is not recorded."
+sources:
+  - url: "https://taxdome.com/policies/security"
+    updated_at: 2026-11-26
+  - url: "https://taxdome.com/policies/pipeda"
+    updated_at: 2026-11-26
+  - url: "https://taxdome.com/policies/security-policy"
+    updated_at: 2026-11-26

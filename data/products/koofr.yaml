@@ -1,0 +1,22 @@
+id: koofr
+name: Koofr
+categories: [cloud-storage]
+types: [cloud-storage]
+kind: service
+operator: koofr
+website: https://koofr.eu
+description: Cloud file storage and sync service.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says servers are hosted in Germany in ISO 27001 certified data centres, with no provider named. Operator Koofr d.o.o. is in Ljubljana, Slovenia per the privacy policy."
+sources:
+  - url: https://koofr.eu/tos/
+    updated_at: 2026-11-30
+  - url: https://koofr.eu/
+    updated_at: 2026-11-30
+  - url: https://koofr.eu/privacy/
+    updated_at: 2026-11-30

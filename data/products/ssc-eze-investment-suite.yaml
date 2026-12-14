@@ -1,0 +1,20 @@
+id: ssc-eze-investment-suite
+name: Eze Investment Suite
+brands: [SS&C Eze]
+categories: [banking]
+kind: service
+operator: ssc-technologies
+website: https://www.ssctech.com
+description: Investment management software suite for asset managers, part of SS&C.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Product named in Wikipedia history of SS&C; deployment model not confirmed. SS&C privacy statement (group-wide) says transfers may go to countries outside the EEA and UK, but names no storage countries or hosting providers. Client data is handled as processor under client agreements, so that statement does not settle Eze hosting. The SS&C Eze sub-processor page covers SS&C Eze products generally, not Investment Suite; it names AWS, Equinix and others with entity countries only and no hosting region or role, so AWS is not recorded. The security addendum page names no hosting location, and the only storage-related item on the SS&C privacy page is a Nevada opt-out clause. Hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/SS%26C_Technologies
+    updated_at: 2026-11-25
+  - url: https://www.ssctech.com/privacy
+    updated_at: 2026-11-26

@@ -1,0 +1,22 @@
+id: hurricane-electric
+name: Hurricane Electric
+categories: [hosting]
+types: [colocation]
+kind: service
+operator: hurricane-electric-llc
+website: https://he.net
+description: US internet backbone and colocation provider that also runs a free IPv6 tunnel broker.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Carrier-neutral colocation in Fremont and San Jose (Cloudscene, Wikipedia). The he.net privacy page names no storage location or data centre for customer data; its own Fremont data centres are not stated as customer storage. No sub-processor list is published, so hosting is not recorded. Ownership is not disclosed."
+sources:
+  - url: https://he.net/privacy.html
+    updated_at: 2026-12-02
+  - url: https://en.wikipedia.org/wiki/Hurricane_Electric
+    updated_at: 2026-12-01
+  - url: https://webrate.org/asn/6939
+    updated_at: 2026-12-01

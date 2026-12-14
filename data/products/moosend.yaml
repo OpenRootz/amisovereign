@@ -1,0 +1,26 @@
+id: moosend
+name: Moosend
+categories: [email-sending, marketing]
+types: [newsletter, marketing-automation]
+kind: service
+operator: constant-contact
+website: https://moosend.com
+description: Email marketing and automation platform, acquired by Sitecore in 2021 and later sold to Constant Contact.
+hosting: [EU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.moosend.com/trust/", updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Constant Contact acquired Moosend from Sitecore (announcement by Clearlake, date not given). Sitecore is EQT-controlled, so the ownership chain of the former owner is EQT. The Moosend trust page says customer contact data is securely hosted in the EU on AWS (no country named), so hosting is EU with AWS as hosting provider. Backup locations are not stated."
+sources:
+  - url: https://clearlake.com/news/constant-contact-acquires-moosend-from-sitecore/
+    updated_at: 2026-12-01
+  - url: https://www.cmswire.com/the-wire/constant-contact-acquires-moosend-from-sitecore/
+    updated_at: 2026-12-01
+  - url: https://www.moosend.com/trust/
+    updated_at: 2026-12-02

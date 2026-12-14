@@ -1,0 +1,20 @@
+id: dynadot
+name: Dynadot
+categories: [dns, hosting]
+types: [domain-registrar, web-hosting]
+kind: service
+operator: dynadot-llc
+website: https://www.dynadot.com
+description: US domain registrar and web host based in San Mateo, California.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy page, security page and hub pages name no data storage countries or provider, and no sub-processor list is published. The hosting product Dynadot sells to customers (web hosting help pages) is not data storage for the company. Hosting is not recorded."
+sources:
+  - url: https://www.dynadot.com/
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Dynadot
+    updated_at: 2026-12-01

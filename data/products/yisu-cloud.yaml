@@ -1,0 +1,18 @@
+id: yisu-cloud
+name: Yisu Cloud
+categories: [hosting]
+types: [cloud-platform]
+kind: service
+operator: guangzhou-yisu-cloud-computing
+website: https://www.yisu.com
+description: Chinese cloud computing and hosting provider with data centres in China and several other regions.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site says it operates 13 domestic and 21 global data centres, listing US West, US East, Germany, Beijing, Guangzhou, Japan and Hong Kong. The site makes no statement about where customer data is stored, so hosting is not recorded. Operator country is inferred from the Guangzhou address and ICP filing. The registry lists AS136970 and AS138152 as YISU CLOUD LTD (Hong Kong). No sub-processor list is published."
+sources:
+  - url: https://www.yisu.com/
+    updated_at: 2026-12-02

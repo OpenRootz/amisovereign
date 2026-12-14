@@ -1,0 +1,18 @@
+id: pagely
+name: "Pagely"
+categories: [hosting]
+types: [managed-wordpress]
+kind: service
+operator: pagely-llc
+website: https://pagely.com
+description: "Managed WordPress hosting."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://pagely.com/legal/terms-of-service-agreement/
+    updated_at: 2026-12-14

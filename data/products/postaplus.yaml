@@ -1,0 +1,18 @@
+id: postaplus
+name: "Postaplus"
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: postaplus
+website: https://www.postaplus.com
+description: "Courier and parcel tracking service."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://www.postaplus.com/
+    updated_at: 2026-12-14

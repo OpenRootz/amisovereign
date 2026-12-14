@@ -1,0 +1,28 @@
+id: pagerduty
+name: PagerDuty
+categories: [monitoring]
+kind: service
+operator: pagerduty
+website: https://www.pagerduty.com
+description: Incident response and on-call alerting platform.
+hosting: [US, DE]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.pagerduty.com/subprocessors, updated_at: 2026-11-25 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://www.pagerduty.com/subprocessors, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Customers choose a US or EU service region. The EU primary hosting facility is in Frankfurt, Germany, on AWS per the 2021 press release. Sub-processor locations vary by service region."
+sources:
+  - url: https://www.pagerduty.com/subprocessors
+    updated_at: 2026-11-25
+  - url: https://www.pagerduty.com/newsroom/european-data-hosting/
+    updated_at: 2026-11-25

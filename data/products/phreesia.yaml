@@ -1,0 +1,22 @@
+id: phreesia
+name: Phreesia
+categories: [healthcare]
+types: [patient-booking]
+kind: service
+operator: phreesia
+website: https://www.phreesia.com
+description: Patient intake, check-in and payments platform for healthcare providers and pharmacies.
+hosting: []
+dependencies: []
+notes: "Privacy policy says Phreesia 'may use cloud computing companies' without naming them, and gives no storage countries. An archived version of the policy likewise names no storage country and says services are not provided in the UK or EEA. The platform page names HITRUST, SOC 2 Type 2 and PCI certifications only. PHI is covered by a separate Patient Privacy and Security page (privacy.phreesia.net), whose content is not covered here. No sub-processor list is published. Hosting is not recorded."
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://www.phreesia.com/privacy-policy/
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Phreesia
+    updated_at: 2026-11-25
+  - url: https://www.phreesia.com/platform/
+    updated_at: 2026-11-26

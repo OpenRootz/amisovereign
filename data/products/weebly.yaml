@@ -1,0 +1,22 @@
+id: weebly
+name: Weebly
+categories: [cms, ecommerce]
+types: [site-builder, online-shop]
+kind: service
+operator: block
+website: https://www.weebly.com
+description: Hosted website builder with online store features, owned by Block (formerly Square).
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "Acquired by Square in 2018 (now Block, Inc.). Storage locations and sub-processors are not documented: weebly.com/privacy redirects to the Square privacy policy, which states no data location; only a 2016 archived privacy notice exists, and a community staff reply pointed users to a privacy-policy generator rather than naming a data centre. No sub-processor list is published. Export: third-party guides describe a site archive (ZIP) from Settings, sent by email, plus a WordPress WXR export for content. Users report the ZIP excludes blog posts and store products and cannot be re-imported, so data export is unknown. No official Weebly export documentation exists. Hosting is not recorded."
+sources:
+  - url: https://block.xyz/inside/press-release-weebly-acquisition
+    updated_at: 2026-11-25
+  - url: https://sellercommunity.com/t5/Weebly-Getting-Started/Where-is-Data-Stored/m-p/488777
+    updated_at: 2026-11-26
+  - url: https://www.weebly.com/privacy
+    updated_at: 2026-12-02

@@ -1,0 +1,21 @@
+id: postnl
+name: PostNL
+brands: [TNT (former brand)]
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: postnl
+website: https://www.postnl.nl
+description: "Dutch mail, parcel and e-commerce delivery service of PostNL N.V., listed on Euronext Amsterdam."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Formerly TNT N.V.; TNT Express was separated in 2011. No shareholder data is stated, so no owners are recorded. The privacy statement says personal data is mainly processed within the EEA, which is processing wording without a storage location, so hosting is not recorded. No PostNL sub-processor list is published; only privacy statements about group companies exist."
+sources:
+  - url: https://www.postnl.nl/en/privacy-statement/
+    updated_at: 2026-12-02
+  - url: https://en.wikipedia.org/wiki/PostNL
+    updated_at: 2026-12-01

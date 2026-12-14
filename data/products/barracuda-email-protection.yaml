@@ -1,0 +1,31 @@
+id: barracuda-email-protection
+name: Barracuda Email Protection
+categories: [security]
+types: [email-security]
+kind: service
+operator: barracuda-networks
+website: https://www.barracuda.com
+description: Email security for Microsoft 365 and gateway deployments, from Barracuda Networks.
+hosting: [AU, CA, DE, GB, IN, US]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://trust.barracuda.com/legal/data-center-locations, updated_at: 2026-12-02 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://trust.barracuda.com/legal/data-center-locations, updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Barracuda's trust page points to a DPA and sub-processor list that are not publicly available. The trust center says Barracuda uses AWS and Azure data centres to store customer data at rest, with a per-product region table, so AWS and Microsoft are listed as hosting dependencies. The Email Protection products span many regions and no single location applies to the whole family, so hosting is not recorded at family level. Email Gateway Defense (the core of the family) uses AWS regions Sydney, Canada Central, Frankfurt, London, Mumbai and Ohio, so hosting is AU, CA, DE, GB, IN, US with customer choice. Other family products differ (Impersonation Protection, Incident Response and Security Awareness Training are US only; Cloud Archiving adds many Azure regions). Owner KKR per Wikipedia (acquisition completed Aug 2022). Gateway appliances exist as well; only the cloud service is listed."
+sources:
+  - url: https://trust.barracuda.com/privacy
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Barracuda_Networks
+    updated_at: 2026-12-01
+  - url: https://trust.barracuda.com/legal/data-center-locations
+    updated_at: 2026-12-02

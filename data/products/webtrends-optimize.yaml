@@ -1,0 +1,21 @@
+id: webtrends-optimize
+name: Webtrends Optimize
+brands: [Optimize]
+categories: [analytics]
+types: [ab-testing]
+kind: service
+operator: accelerate-group
+website: https://www.webtrends-optimize.com
+description: Website testing, personalization and optimization platform.
+hosting: [NL]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operated by Accelerate Group Ltd, trading as Webtrends Optimize, per the company page footer. Not Webtrends Inc (the Portland analytics company, a separate business since a 2018 management buyout). The privacy page (webtrends-optimize.com/privacy) says all data is stored in Amsterdam, and also lists data collection centres in Australia, the Netherlands and Dublin and processing in the US and other countries. Collection centres pass data on to storage, so hosting is NL. Cloud providers are not named."
+sources:
+  - url: https://www.webtrends-optimize.com/company/
+    updated_at: 2026-12-01
+  - url: https://www.webtrends-optimize.com/privacy
+    updated_at: 2026-12-02

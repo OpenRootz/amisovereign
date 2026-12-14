@@ -1,0 +1,23 @@
+id: top-hat
+name: Top Hat
+brands: [Top Hat Monocle]
+categories: [education]
+types: [classroom-tools]
+kind: service
+operator: top-hat
+website: https://tophat.com
+description: Classroom engagement and digital course-material platform for universities and colleges.
+hosting: [US, CA]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy notice: 'We store your information on servers based in the US and Canada.' Contracting entities: Tophatmonocle (US) Corp. (Delaware) for US users, Top Hat (AUS) Pty Ltd. for Australia and New Zealand, and Tophatmonocle Corp. (Canadian) for other users. Cloud provider and sub-processors not named. Private Toronto company."
+sources:
+  - url: https://tophat.com/news/toronto-digital-textbook-publisher-top-hat-raises-130-million-from-georgian-recruits-new-ceo/
+    updated_at: 2026-11-25
+  - url: https://tophat.com/company/legal/jurisdisction-specific-privacy-requirements/
+    updated_at: 2026-11-26
+  - url: https://tophat.com/company/legal/privacy-policy
+    updated_at: 2026-11-26

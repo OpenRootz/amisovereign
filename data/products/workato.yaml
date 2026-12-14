@@ -1,0 +1,32 @@
+id: workato
+name: Workato
+categories: [automation]
+types: [integration-platform, workflow-automation]
+kind: service
+operator: workato
+website: https://www.workato.com
+description: Enterprise automation and integration platform (recipes, iPaaS).
+hosting: [US, DE, AU, JP, SG, GB, IL, KR]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: US data center is on AWS US East; EU data center is on AWS EU Central (Frankfurt). Other regions' providers not named.
+    sources:
+      - url: https://docs.workato.com/en/datacenter/datacenter-overview
+        updated_at: 2026-11-26
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Enterprise customers choose the region where automation data is stored and processed; each account lives in one regional data center and data is not transferred across regions. Self-service plans (Free, Pro, Developer Sandbox) are hosted in US data centers. Regions listed in the overview: US, EU (Germany, AWS EU Central), AU, JP, SG, UK, IL, KR, plus CN with a separate page for the greater China region (not listed here). AI features (genies) run on models hosted in US, EU and APAC regions and respect residency where possible, so inference may leave the region. Recipe package export is a zip of JSON files; no account-wide data export is documented."
+sources:
+  - url: https://www.wikipedia.org/wiki/Workato
+    updated_at: 2026-11-25
+  - url: https://docs.workato.com/en/datacenter/datacenter-overview
+    updated_at: 2026-11-26
+  - url: https://docs.workato.com/en/agentic/agent-studio/data
+    updated_at: 2026-11-26
+  - url: https://docs.workato.com/en/recipe-development-lifecycle/export.html
+    updated_at: 2026-11-26

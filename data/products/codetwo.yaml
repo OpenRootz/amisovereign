@@ -1,0 +1,26 @@
+id: codetwo
+name: CodeTwo
+categories: [mailbox]
+types: [email-signature]
+kind: service
+operator: codetwo
+website: https://www.codetwo.com
+description: "Email signature and Exchange and Microsoft 365 administration software."
+hosting: [US, CA, IE, GB, DE, AU, AE]
+hosting_mode: customer-choice
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: "Azure datacentre in the region the customer chooses; Microsoft Ireland Operations is the sole sub-processor per the DPA"
+    sources: [{ url: https://www.codetwo.com/regulations/dpa/, updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Cloud-based and on-premises products. The DPA (29 Jan 2026) says data is processed in Azure datacentres in a region the customer chooses. The Email Signatures 365 region list (West US, North Central US, Canada East, North Europe, UK South, Germany West Central, Australia East, UAE North; West Europe closed to new customers) is mapped to countries; North Europe is Ireland. This applies to Email Signatures 365 only."
+sources:
+  - url: https://www.codetwo.com/company/
+    updated_at: 2026-12-01
+  - url: https://www.codetwo.com/email-signatures/multiple-geolocations
+    updated_at: 2026-12-02

@@ -1,0 +1,20 @@
+id: memberclicks
+name: MemberClicks
+categories: [nonprofit]
+types: [membership-management]
+kind: service
+operator: personify
+website: https://www.memberclicks.com
+description: Association and membership management software, now part of Personify.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "MemberClicks' data processing terms (memberclicks.com/legal/data-processing/, dated 15 May 2022) reportedly say that EU/EEA client data goes to MemberClicks' US-based servers. That document relies on Privacy Shield certification, which lapsed as a transfer basis in 2020. No current transfer mechanism is stated. Acquired by Personify on 23 December 2020 (per secondary sources). Personify's privacy policy covers MemberClicks LLC as an affiliate and says data may be shared with hosting providers. Personify's sub-processor list is not documented in public sources."
+sources:
+  - url: https://personifycorp.com/privacy-policy/
+    updated_at: 2026-11-25
+  - url: https://memberclicks.com/legal/data-processing/
+    updated_at: 2026-11-26

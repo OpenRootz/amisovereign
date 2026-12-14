@@ -1,0 +1,21 @@
+id: cloudpayments
+name: CloudPayments
+brands: [CloudKassir, CloudTips]
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: cloudpayments-llc
+website: https://cloudpayments.ru
+description: Russian online payment acquiring service for websites and apps, with the CloudKassir cloud cash register and CloudTips tipping service.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is named on the legal information page as ООО «КЛАУДПЭЙМЕНТС», Moscow. The about page says the Cloud group is part of T-Bank. No hosting location or sub-processor list is documented in public sources."
+sources:
+  - url: https://cloudpayments.ru/legal-information/
+    updated_at: 2026-12-02
+  - url: https://cloudpayments.ru/about/
+    updated_at: 2026-12-02

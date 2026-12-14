@@ -1,0 +1,18 @@
+id: asiatech
+name: "Asiatech"
+categories: [hosting]
+types: [web-hosting, servers, cdn]
+kind: service
+operator: asiatech-data-transmission
+website: https://asiatech.ir
+description: "Iranian internet provider with VPS, website hosting and a content delivery network."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://en.wikipedia.org/wiki/Asiatech_Data_Transmission
+    updated_at: 2026-12-14

@@ -1,0 +1,32 @@
+id: lightspeed-golf
+name: Lightspeed Golf
+brands: [Chronogolf]
+categories: [hospitality, payments]
+kind: service
+operator: lightspeed-commerce
+website: https://lightspeedhq.com/golf
+description: Golf course management and point-of-sale software, formerly Chronogolf (Montreal), acquired by Lightspeed in 2019 and rebranded.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Listed as cloud hosting provider for Golf on the Lightspeed sub-processor list; region not stated.
+    sources: [{ url: https://www.lightspeedhq.com/legal/subprocessors/, updated_at: 2026-11-25 }]
+  - org: google
+    role: hosting
+    data: content
+    notes: Listed as cloud hosting provider for Golf on the Lightspeed sub-processor list; region not stated.
+    sources: [{ url: https://www.lightspeedhq.com/legal/subprocessors/, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Golf sub-processors also include Datadog, HubSpot, Stripe and Twilio (US) for various functions; they are not listed as dependencies as they are not hosting. The sub-processor list gives Golf's cloud hosting providers (Amazon Web Services, Google, Hetzner for G-Series) with a location column that is the provider's seat (USA, Germany), not a customer data location. The Lightspeed privacy policy says personal data 'may be stored on servers located in a country other than' where it is collected, with no region named. Hosting is not recorded. The global Lightspeed list is shared with Retail and Restaurant and names only headquarters locations."
+sources:
+  - url: https://www.lightspeedhq.com/legal/subprocessors/
+    updated_at: 2026-12-05
+  - url: https://lightspeedhq.com/blog/chronogolf-is-acquired-by-lightspeed
+    updated_at: 2026-11-25
+  - url: https://www.lightspeedhq.com/legal/privacy-policy/
+    updated_at: 2026-12-02

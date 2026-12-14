@@ -1,0 +1,22 @@
+id: zen-cart
+name: Zen Cart
+brands: [ZenCart]
+categories: [ecommerce]
+types: [online-shop]
+kind: software
+operator: zen-ventures-llc
+website: https://www.zen-cart.com
+description: Open-source PHP online shop software, forked from osCommerce in 2003 and released under the GPL.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: GPL
+self_hostable: true
+data_export: unknown
+notes: "The GPL licence version is not documented. Operator name comes from secondary sources."
+sources:
+  - url: https://www.zen-cart.com/
+    updated_at: 2026-12-01
+  - url: https://github.com/drbyte/zencart
+    updated_at: 2026-12-01

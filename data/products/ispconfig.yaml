@@ -1,0 +1,19 @@
+id: ispconfig
+name: ISPConfig
+categories: [hosting]
+types: [hosting-panel]
+kind: software
+operator: ispconfig-ug
+website: https://www.ispconfig.org
+description: Open-source web hosting control panel for managing multiple servers, websites, mail and DNS.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: BSD-3-Clause
+self_hostable: true
+data_export: unknown
+notes: "Licence is stated as BSD on Wikipedia; the exact variant is not confirmed in the repository. The developer company's seat is derived from other records."
+sources:
+  - url: https://en.wikipedia.org/wiki/ISPConfig
+    updated_at: 2026-12-01

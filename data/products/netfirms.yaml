@@ -1,0 +1,20 @@
+id: netfirms
+name: Netfirms
+categories: [hosting, dns]
+types: [web-hosting, domain-registrar]
+kind: service
+operator: netfirms-inc
+website: https://www.netfirms.com
+description: Web hosting and domain services brand of Netfirms, Inc., a Canadian company founded in 1998.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Reviews from 2025 say the brand no longer works as an independent storefront. Data location and sub-processors are not documented in public sources, so hosting is not recorded."
+sources:
+  - url: https://cira.ca/uploads/2023/05/00121-netfirm.ca_.pdf
+    updated_at: 2026-12-01
+  - url: https://www.g2.com/products/netfirms/
+    updated_at: 2026-12-01

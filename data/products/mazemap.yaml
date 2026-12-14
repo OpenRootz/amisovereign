@@ -1,0 +1,19 @@
+id: mazemap
+name: MazeMap
+categories: [maps]
+kind: service
+operator: mazemap-as
+website: https://www.mazemap.com
+description: Indoor maps and wayfinding SaaS for universities, hospitals and offices.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "Terms say the service is provided by MazeMap AS in Trondheim. The terms, privacy policy and home page name no storage location or hosting provider and no sub-processors, so none is recorded. Acquired Thing Technologies GmbH in February 2026 (per a press release)."
+sources:
+  - url: https://www.mazemap.com/terms
+    updated_at: 2026-12-01
+  - url: https://www.mazemap.com/
+    updated_at: 2026-12-01

@@ -1,0 +1,18 @@
+id: icompass
+name: iCompass
+categories: [legal, government]
+types: [board-portal, civic-communication]
+kind: service
+operator: icompass-technologies
+website: https://www.icompass.tech
+description: Meeting, agenda and board management software for municipalities and boards.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting is not documented. The icompass.tech domain now serves a different compliance product (iCompaas), and its sub-processor page lists that product, which is a different product. No iCompass Technologies list is published, so hosting is not recorded."
+sources:
+  - url: https://www.bctechnology.com/news/2018/2/7/Kelowna-based-Icompass-Technologies-Acquired-by-Large-US-based-Software-Company.cfm
+    updated_at: 2026-11-25

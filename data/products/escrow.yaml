@@ -1,0 +1,17 @@
+id: escrow
+name: Escrow.com
+categories: [payments]
+kind: service
+operator: escrow-com
+website: https://www.escrow.com
+description: Online escrow service that holds funds for buyers and sellers, mainly for domain names and online transactions.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator Escrow.com, Inc. per the site footer. No Escrow.com sub-processor list is published, and hosting locations are not documented in public sources."
+sources:
+  - url: https://www.escrow.com/
+    updated_at: 2026-12-02

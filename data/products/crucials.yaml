@@ -1,0 +1,18 @@
+id: crucials
+name: "Crucials"
+categories: [ecommerce]
+kind: service
+website: https://crucials.io
+description: "App suite for BigCommerce shops."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "No source names a company or organisation as operator; the site gives only a postal address in Hanoi, Vietnam, and terms under Delaware law. The cited sources do not say where customer data is stored."
+sources:
+  - url: https://crucials.io/
+    updated_at: 2026-12-14
+  - url: https://crucials.io/terms-of-service
+    updated_at: 2026-12-14

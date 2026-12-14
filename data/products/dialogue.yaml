@@ -1,0 +1,18 @@
+id: dialogue
+name: Dialogue
+categories: [healthcare]
+types: [telehealth]
+kind: service
+operator: dialogue-health-technologies
+website: https://www.dialogue.co
+description: Canadian virtual care and clinic platform for patient-provider care.
+hosting: [CA]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says information is stored in Canada, but trusted vendors may handle limited information outside Quebec or Canada (support, feedback, payments). Sub-processors not named in the policy."
+dependencies: []
+sources:
+  - url: https://www.dialogue.co/privacy
+    updated_at: 2026-11-25

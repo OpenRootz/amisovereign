@@ -1,0 +1,21 @@
+id: mastercard
+name: Mastercard
+brands: [Maestro, Click to Pay]
+categories: [payments]
+types: [card-network]
+kind: service
+operator: mastercard
+website: https://www.mastercard.com
+description: Card payment network and payment processing services.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting and data locations are not documented in public sources. Maestro and Click to Pay are recorded as brands. A Mastercard article (2025) says it already operates more than a dozen data centres across Europe and is building three new ones in France (about EUR 250 million), and that Mastercard Europe SA (Waterloo, Belgium) is subject only to European law; it names no other countries and does not say where cardholder data is stored, so hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/Mastercard
+    updated_at: 2026-12-01
+  - url: "https://web.archive.org/web/20260807165500/https://www.mastercard.com/de/de/news-and-trends/perspektiven/2025/f%C3%B6rderung-von-vertrauen-und-innovation-in-europas-digitaler-wirtschaft.html"
+    updated_at: 2026-08-07

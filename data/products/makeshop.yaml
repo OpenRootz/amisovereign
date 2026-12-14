@@ -1,0 +1,20 @@
+id: makeshop
+name: MakeShop
+categories: [ecommerce]
+types: [online-shop]
+kind: service
+operator: gmo-makeshop
+website: https://www.makeshop.jp
+description: Japanese e-commerce platform for building and running online shops.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator and GMO Internet Group membership are from makeshop.jp. The makeshop.co.jp privacy policy names no storage country or data centre and only says some work is outsourced. No MakeShop sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://www.makeshop.jp/
+    updated_at: 2026-12-02
+  - url: https://www.makeshop.co.jp/privacy/
+    updated_at: 2026-12-02

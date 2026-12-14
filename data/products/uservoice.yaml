@@ -1,0 +1,27 @@
+id: uservoice
+name: UserVoice
+categories: [support]
+kind: service
+operator: curious-four
+website: https://www.uservoice.com
+description: Product feedback and customer idea management platform.
+hosting: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator Curious Four dba UserVoice (Wilmington, DE). Ownership sources conflict: one says Curious acquired it in November 2025; older profiles say Verint (2021) or Pendo (2023). uservoice.com/security-compliance says 'Our primary hosting provider is the Google Cloud Platform' and nightly encrypted backups are stored with AWS, with no region named; both are recorded as dependencies. The sub-processor list itself is an external spreadsheet link. Jira help articles mention 'Accounts hosted in the EU' without a list of regions, which is a region choice without countries, so hosting is not recorded."
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://www.uservoice.com/security-compliance, updated_at: 2026-12-02 }]
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.uservoice.com/security-compliance, updated_at: 2026-12-02 }]
+sources:
+  - url: https://www.uservoice.com/security-compliance
+    updated_at: 2026-12-02
+  - url: https://www.uservoice.com/privacy
+    updated_at: 2026-12-01

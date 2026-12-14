@@ -1,0 +1,44 @@
+id: lianamailer
+name: LianaMailer
+categories: [email-sending]
+types: [newsletter]
+kind: service
+operator: liana-technologies-oy
+website: https://www.lianatech.com
+description: Email marketing platform from Liana Technologies for marketing teams and agencies.
+hosting: [FI]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.lianatech.com/documents/subprocessors-2.html", updated_at: 2026-12-02 }]
+  - org: upcloud
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.lianatech.com/documents/subprocessors-2.html", updated_at: 2026-12-02 }]
+  - org: hetzner
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.lianatech.com/documents/subprocessors-2.html", updated_at: 2026-12-02 }]
+  - org: twilio
+    role: other
+    data: metadata
+    sources: [{ url: "https://www.lianatech.com/documents/subprocessors-2.html", updated_at: 2026-12-02 }]
+  - org: okta
+    role: other
+    data: metadata
+    sources: [{ url: "https://www.lianatech.com/documents/subprocessors-2.html", updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Ownership by Ilkka Oyj is from the company facts page (stake not stated); the acquisition date conflicts across sources. The Liana sub-processor list (EU service) says Google Cloud hosts the service with 'GCP Hamina is used as our primary region' (Finland) and EU-only cross-region buckets, and names Upcloud (private MTA, Helsinki) and Hetzner (shared MTA, Germany) as hosts, so hosting is FI. The privacy policy (section 1.5) says personal data processed by Liana is 'primarily located in the EU or the European Economic Area'."
+sources:
+  - url: https://www.lianatech.com/resources/about-us/facts-and-figures.html
+    updated_at: 2026-12-01
+  - url: https://www.lianatech.com/solutions/email-marketing.html
+    updated_at: 2026-12-01
+  - url: https://www.lianatech.com/privacy-policy
+    updated_at: 2026-12-02
+  - url: https://www.lianatech.com/documents/subprocessors-2.html
+    updated_at: 2026-12-02

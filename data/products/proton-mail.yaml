@@ -1,0 +1,21 @@
+id: proton-mail
+name: Proton Mail
+categories: [mailbox]
+types: [email-provider]
+kind: service
+operator: proton-ag
+website: https://proton.me/mail
+description: End-to-end encrypted email from Switzerland.
+hosting: [CH]
+dependencies: []
+encryption: zero-access
+open_source: clients
+license: GPL-3.0 (clients)
+self_hostable: false
+data_export: open-format
+notes: "Since mid-2025 Proton has been moving some infrastructure out of Switzerland in response to proposed Swiss surveillance rules. The first moves were the Lumo AI service to Germany and planned AI data centres in Germany and Norway. Core mail hosting is still listed as Switzerland; the extent of the move for mail is unconfirmed."
+sources:
+  - url: https://proton.me/mail
+    updated_at: 2026-11-25
+  - url: https://heise.de/-10538664
+    updated_at: 2026-11-25

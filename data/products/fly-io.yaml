@@ -1,0 +1,21 @@
+id: fly-io
+name: Fly.io
+categories: [hosting]
+types: [app-platform]
+kind: service
+operator: fly-io
+website: https://fly.io
+description: Platform for running apps and VMs close to users in worldwide regions.
+hosting: [NL, SE, FR, US, DE, BR, ZA, GB, JP, SG, AU, CA]
+hosting_mode: customer-choice
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Customers pick app regions from the regions list (Amsterdam, Stockholm, Paris, Dallas, Secaucus, Frankfurt, Sao Paulo, Ashburn, Johannesburg, Los Angeles, London, Tokyo, Chicago, Singapore, San Jose, Sydney, Toronto). Fly.io's own account data is stored and processed in the US. Infrastructure sub-processors are not stated in the cited sources."
+sources:
+  - url: https://docs.fly.io/reference/regions
+    updated_at: 2026-11-25
+  - url: https://fly.io/legal/privacy-policy/
+    updated_at: 2026-11-25

@@ -1,0 +1,19 @@
+id: colissimo
+name: Colissimo
+brands: [La Poste]
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: la-poste
+website: https://www.laposte.fr
+description: "Parcel delivery service of La Poste, the French state-controlled postal group."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "La Poste is 66% Caisse des Depots and 34% French State. The laposte.fr legal notice says the website is hosted by La Poste, which is site hosting and not a customer data location. The La Poste Colissimo personal data policy says all personal data is processed within the EU but allows subcontractors outside the EU or EEA, and names no hosting provider or storage location. A La Poste news article on dematerialised payslips (laposte.fr/entreprise-collectivites/actualites/bulletin-paie-dematerialise-rgpd) is generic advice on choosing a French or EU host for a payslip service, not a statement about Colissimo. Hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/La_Poste_(France)
+    updated_at: 2026-12-01

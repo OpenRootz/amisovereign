@@ -1,0 +1,36 @@
+id: bynder
+name: Bynder
+brands: [Webdam]
+categories: [marketing]
+types: [digital-assets]
+kind: service
+operator: bynder
+website: https://www.bynder.com
+description: Digital asset management (DAM) platform for brand content.
+hosting: [DE, JP, US]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.bynder.com/en/privacy-policy/, updated_at: 2026-11-25 }, { url: https://www.bynder.com/en/legal/sub-processors/, updated_at: 2026-11-26 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://www.bynder.com/en/legal/sub-processors/, updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says AWS maintains the servers, names no hosting region, and says data may be transferred to and from the US. The security page names AWS as the storage partner without a region or country. The sub-processor list names AWS EMEA SARL as the entity that hosts and stores Customer Data (entity country Luxembourg, which is an entity seat and not a storage location) and Google Cloud EMEA for Bynder Studio; Google is recorded as a dependency for Bynder Studio. The help article 'Where does Bynder Store Assets' says assets are by default in Frankfurt, Germany, and the customer chooses the region before setup from global regions (Tokyo, Frankfurt, N. Virginia, California) or US-only regions (Ohio, Oregon). Hosting is DE, JP, US as customer-choice. Webdam (acquired 2018) is now part of Bynder's product line. The DPA is not public."
+sources:
+  - url: "https://www.bynder.com/en/privacy-policy/"
+    updated_at: 2026-11-25
+  - url: "https://www.techzine.eu/news/applications/97928/thl-acquires-digital-asset-management-vendor-bynder-for-e330-million/"
+    updated_at: 2026-11-25
+  - url: "https://www.bynder.com/security/"
+    updated_at: 2026-11-26
+  - url: "https://www.bynder.com/en/legal/sub-processors/"
+    updated_at: 2026-12-02
+  - url: "https://support.bynder.com/hc/en-us/articles/360013934099-Where-does-Bynder-Store-Assets"
+    updated_at: 2026-12-05

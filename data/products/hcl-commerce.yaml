@@ -1,0 +1,19 @@
+id: hcl-commerce
+name: HCL Commerce
+brands: [HCL Commerce Cloud]
+categories: [ecommerce]
+types: [enterprise-shop]
+kind: software
+operator: hcl-technologies
+website: https://www.hcl-software.com/commerce
+description: "Enterprise e-commerce platform (formerly IBM WebSphere Commerce), offered for self-hosting or as HCL Commerce Cloud."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Formerly IBM WebSphere Commerce; HCL took it over in 2019. Hosting depends on the deployment."
+sources:
+  - url: https://www.hcl-software.com/commerce
+    updated_at: 2026-12-02

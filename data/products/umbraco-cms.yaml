@@ -1,0 +1,19 @@
+id: umbraco-cms
+name: Umbraco CMS
+categories: [cms]
+types: [cms]
+kind: software
+operator: umbraco-as
+website: https://umbraco.com
+description: Open-source .NET content management system that you install and run yourself.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT
+self_hostable: true
+data_export: unknown
+related: [umbraco-cloud]
+sources:
+  - url: https://en.wikipedia.org/wiki/Umbraco
+    updated_at: 2026-11-25

@@ -1,0 +1,26 @@
+id: memtime
+name: Memtime
+categories: [scheduling]
+types: [time-tracking]
+kind: service
+operator: memtime-gmbh
+website: https://www.memtime.com
+description: Automatic time tracking that records activity on desktop for billing and reporting.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.memtime.com/privacy, updated_at: 2026-11-30 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Desktop clients for Mac, Windows and Linux. The privacy page names AWS (EMEA entity in Luxembourg) for infrastructure and CloudFront CDN, with no region stated, and says data 'may be processed and stored on the provider’s servers' without a place. The pricing page says recorded activity data stays offline on the user's device and is never uploaded to the cloud; the Spanish privacy-by-design page says not storing data in the cloud protects client data. No Memtime sub-processor list is published. Server hosting location is not recorded."
+sources:
+  - url: https://www.memtime.com/impressum
+    updated_at: 2026-11-30
+  - url: https://www.memtime.com/privacy
+    updated_at: 2026-11-30
+  - url: "https://www.memtime.com/pricing"
+    updated_at: 2026-11-30

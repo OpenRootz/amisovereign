@@ -1,0 +1,22 @@
+id: ueeshop
+name: UEESHOP
+categories: [ecommerce]
+types: [online-shop]
+kind: service
+operator: guangzhou-lianya-network-technology
+website: https://ueeshop.com
+description: Hosted online store builder for cross-border sellers, operated from China.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "ueeshop.com/privacy.html says only that data is collected from pages hosted on Ueeshop. The /shop_host/ server page shows the words United States and Hong Kong as captions beside a server image without saying where customer data is stored, and names no cloud provider, so hosting is not recorded. No vendor sub-processor list is published."
+sources:
+  - url: https://ueeshop.com
+    updated_at: 2026-12-01
+  - url: https://ueeshop.com/privacy.html
+    updated_at: 2026-12-02
+  - url: https://ueeshop.com/shop_host/
+    updated_at: 2026-12-02

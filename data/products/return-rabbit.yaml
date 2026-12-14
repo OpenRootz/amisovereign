@@ -1,0 +1,20 @@
+id: return-rabbit
+name: Return Rabbit
+categories: [shipping]
+types: [returns]
+kind: service
+operator: auctane
+website: https://www.returnrabbit.com
+description: Returns management platform for Shopify merchants with a customer return portal, exchanges and return automation.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Terms of service say the app is operated by Auctane LLC, while other sources name Auctane, Inc. The footer shows only '© Return Rabbit 2024'. Hosting locations and sub-processors are not stated in the homepage, terms, contact or careers pages, and no sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://returnrabbit.com/terms-of-service/
+    updated_at: 2026-12-02
+  - url: https://www.returnrabbit.com/
+    updated_at: 2026-12-02

@@ -1,0 +1,21 @@
+id: opentext-extended-ecm
+name: OpenText Extended ECM
+brands: [Extended ECM, OpenText Content Management]
+categories: [cloud-storage]
+types: [document-management]
+kind: service
+operator: opentext
+website: https://www.opentext.com/products/extended-ecm
+description: Enterprise content management platform from OpenText, sold as OpenText-hosted cloud plans or as licences for self-hosting.
+hosting: [CA, GB, DE, FR, AU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Hosting from OpenText's sovereign AI cloud page, which names data centres in Canada, UK, Germany, France and Australia as 'key regions'. It does not say which region a given customer uses, and it is marketing copy rather than a contractual statement. OpenText lists AWS, Google Cloud and Microsoft Azure as public-cloud partners; not confirmed as hosts of customer data, so not recorded as dependencies. Licence plans allow hosting in the customer's own data centre."
+sources:
+  - url: https://www.opentext.com/ca/sovereign-ai-cloud
+    updated_at: 2026-11-25
+  - url: https://opentext.com/products/extended-ecm/plans
+    updated_at: 2026-11-25

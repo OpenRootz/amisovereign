@@ -1,0 +1,18 @@
+id: mailhardener
+name: Mailhardener
+categories: [security]
+types: [dmarc]
+kind: service
+operator: mailhardener-bv
+website: https://www.mailhardener.com
+description: "Email authentication and DMARC management service."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Data locations are not stated in the privacy statement or the security overview. The vendor information page names only Stripe for payments (US, a company seat, not storage), and the security overview states no data sub-processors. Hosting is not recorded."
+sources:
+  - url: https://www.mailhardener.com/privacy-statement
+    updated_at: 2026-12-01

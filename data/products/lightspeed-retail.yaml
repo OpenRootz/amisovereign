@@ -1,0 +1,31 @@
+id: lightspeed-retail
+name: Lightspeed Retail
+brands: [Lightspeed POS, Lightspeed Retail (R-Series)]
+categories: [payments]
+types: [point-of-sale]
+kind: service
+operator: lightspeed-commerce
+website: https://www.lightspeedhq.com
+description: Cloud point-of-sale and inventory system for retail stores, run by Lightspeed Commerce Inc. of Montreal.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Cloud hosting for Retail (R-Series) per the sub-processor list; region not stated.
+    sources: [{ url: https://www.lightspeedhq.com/legal/subprocessors/, updated_at: 2026-11-25 }]
+  - org: google
+    role: hosting
+    data: content
+    notes: Cloud hosting and data analysis for Retail (R-Series) per the sub-processor list; region not stated.
+    sources: [{ url: https://www.lightspeedhq.com/legal/subprocessors/, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says data may be stored in countries other than where it is collected, including the US and Canada, without naming storage regions. No customer region choice is documented. The sub-processor list names AWS, Google Cloud and Hetzner Online GmbH as cloud hosting providers, with a location column showing only company headquarters. The row 'Hetzner Online GmbH Cloud hosting provider Hospitality (G-Series) Germany' shows Hetzner is not a Retail (R-Series) provider, so no Hetzner dependency is recorded. The AWS and Google rows for Retail (R-Series) apply. The privacy policy says data 'may be stored on servers located in a country other than' where it is collected, with no region. Hosting is not recorded."
+sources:
+  - url: https://www.lightspeedhq.com/legal/privacy-policy/
+    updated_at: 2026-11-25
+  - url: https://www.lightspeedhq.com/legal/subprocessors/
+    updated_at: 2026-12-05

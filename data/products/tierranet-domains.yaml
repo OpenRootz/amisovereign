@@ -1,0 +1,21 @@
+id: tierranet-domains
+name: TierraNet Domains
+brands: [DomainDiscover]
+categories: [dns]
+types: [domain-registrar]
+kind: service
+operator: tierranet-inc
+website: https://www.tierra.net/domains
+description: Domain name registration and DNS service sold by TierraNet, formerly under the DomainDiscover brand.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "DomainDiscover redirects to tierra.net; TierraNet's help centre says DomainDiscover was its brand. The terms of service give a US corporate address only, with no storage or host country. No statement of where domain or DNS data is stored is published and no sub-processor list exists, so hosting is not recorded. Parent ClearHello is named on tierra.net/about but its seat is not stated."
+sources:
+  - url: https://www.tierra.net/domains
+    updated_at: 2026-12-02
+  - url: https://www.tierra.net/TOS_current/universal_terms
+    updated_at: 2026-12-02

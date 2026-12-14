@@ -1,0 +1,27 @@
+id: crowdtech
+name: "Crowdtech"
+categories: [forms]
+types: [survey]
+kind: service
+operator: crowdtech
+website: https://crowdtech.com
+description: "Dutch platform for online research communities and customer surveys."
+hosting: [NL]
+dependencies:
+  - org: equinix
+    role: hosting
+    data: content
+    notes: "Equinix AM5/AM8 Amsterdam"
+    sources: [{ url: https://crowdtech.com/trust-center/, updated_at: 2026-12-02 }]
+  - org: microsoft
+    role: other
+    data: content
+    sources: [{ url: https://crowdtech.com/trust-center/, updated_at: 2026-12-02 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Trust center: servers in Equinix AM5/AM8, Amsterdam. Spotler also named as a processor."
+sources:
+  - url: https://crowdtech.com/trust-center/
+    updated_at: 2026-12-02

@@ -1,0 +1,18 @@
+id: merchantpro
+name: MerchantPro
+categories: [ecommerce]
+types: [online-shop]
+kind: service
+operator: shopmania-net
+website: https://www.merchantpro.ro
+description: Romanian hosted e-commerce platform for online shops.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is derived from the terms, which name SC ShopMania Net SRL as owner of the MerchantPro trademarks. Terms say no personal data is transferred outside the EEA without consent (art. 3.9), which is a restriction, not a statement of hosting location, so hosting is not recorded. No MerchantPro sub-processor list is published."
+sources:
+  - url: https://merchantpro.ro/termeni-utilizare
+    updated_at: 2026-12-01

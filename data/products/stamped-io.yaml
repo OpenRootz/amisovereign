@@ -1,0 +1,25 @@
+id: stamped-io
+name: Stamped.io
+categories: [marketing]
+types: [customer-reviews, loyalty]
+kind: service
+operator: stamped
+website: https://stamped.io
+description: Product reviews, loyalty and referral tools for ecommerce.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "DNS check: app.stamped.io resolves to AWS IP ranges (us-west-2). This shows where the web app is served from, not where data is stored."
+    sources:
+      - url: https://ip-ranges.amazonaws.com/ip-ranges.json
+        updated_at: 2026-11-26
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Owned by WeCommerce since 2021 (per press reports). No Stamped sub-processor list is published. An archived privacy policy (snapshot dated 2025-11-09) has only generic transfer language with no storage location. Hosting locations are not documented in public sources."
+sources:
+  - url: https://blog.stamped.io/stamped-blog/blog/wecommerce-acquisition-of-stamped-io
+    updated_at: 2026-11-25

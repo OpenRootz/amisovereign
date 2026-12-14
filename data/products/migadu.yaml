@@ -1,0 +1,20 @@
+id: migadu
+name: Migadu
+categories: [mailbox]
+types: [email-provider]
+kind: service
+operator: migadu-mail
+website: https://www.migadu.com
+description: Email hosting for custom domains with IMAP, POP and SMTP access.
+hosting: []
+dependencies: []
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy page names Migadu-Mail GmbH in Switzerland as controller and says datacentre providers hold international certifications, but names no provider and no server country. The home page and privacy page give Switzerland only as the company seat. The sub-processor list covers payments only (Stripe, PayPal). Hosting is not recorded."
+sources:
+  - url: https://www.migadu.com/
+    updated_at: 2026-11-30
+  - url: https://www.migadu.com/privacy/
+    updated_at: 2026-11-30

@@ -1,0 +1,21 @@
+id: payu
+name: "PayU"
+brands: ["PayU Global"]
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: payu
+website: https://corporate.payu.com
+description: "Dutch payment service provider for online merchants, present in many emerging markets, owned by Naspers per Wikipedia."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Ownership is presumed from Wikipedia; the Prosus link is not confirmed. Hosting is not stated and no PayU sub-processor list is published."
+sources:
+  - url: https://en.wikipedia.org/wiki/PayU
+    updated_at: 2026-12-01
+  - url: https://corporate.payu.com/
+    updated_at: 2026-12-01

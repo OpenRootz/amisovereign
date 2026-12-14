@@ -1,0 +1,29 @@
+id: factorial
+name: Factorial
+brands: [Factorial HR, FactorialHR]
+categories: [hr]
+types: [hr-suite]
+kind: service
+operator: everyday-software-sl
+website: https://factorial.com
+description: All-in-one HR, time tracking, payroll and talent software for SMEs, operated from Spain.
+hosting: [DE, SE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://factorial.com/sub-processors, updated_at: 2026-11-25 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://factorial.com/sub-processors, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Privacy policy says data is hosted in the EU. Sub-processor list gives AWS (Frankfurt) for web hosting and Azure (Germany and Sweden); Google Cloud is also listed with EU servers and is not recorded as a dependency.
+sources:
+  - url: https://factorial.com/privacy
+    updated_at: 2026-11-25
+  - url: https://factorial.com/sub-processors
+    updated_at: 2026-11-25

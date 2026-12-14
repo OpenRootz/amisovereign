@@ -1,0 +1,33 @@
+id: smtp2go
+name: SMTP2GO
+categories: [email-sending]
+types: [transactional-email]
+kind: service
+operator: sand-dune-mail
+website: https://www.smtp2go.com
+description: SMTP relay and email delivery service run by Sand Dune Mail Ltd in New Zealand.
+hosting: [AU, NL, US]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://support.smtp2go.com/hc/en-gb/articles/360018225773-Sub-Processor-List, updated_at: 2026-12-05 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://support.smtp2go.com/hc/en-gb/articles/360018225773-Sub-Processor-List, updated_at: 2026-12-05 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy page says EEA users' personal data is stored within the EEA, but gives no general hosting location. The homepage mentions a 'multi data center infrastructure' without naming locations, and a marketing flyer mentions US and European data centres without a stated customer storage location. The Worldwide Server Locations article says data centres in Chicago, Reston, Amsterdam and Sydney 'store your account information', that sign-up location sets the data centre and that customers may request Amsterdam, Sydney or US placement. The Sub-Processor List gives per-vendor data locations. Hosting is set to AU, NL, US as customer-choice, and AWS and Google are recorded as hosting dependencies."
+sources:
+  - url: https://www.smtp2go.com/legal/
+    updated_at: 2026-12-01
+  - url: https://www.smtp2go.com/
+    updated_at: 2026-12-02
+  - url: https://support.smtp2go.com/hc/en-gb/articles/227835308-Worldwide-Server-Locations-IP-Addresses-and-Email-Routing
+    updated_at: 2026-12-05
+  - url: https://support.smtp2go.com/hc/en-gb/articles/360018225773-Sub-Processor-List
+    updated_at: 2026-12-05

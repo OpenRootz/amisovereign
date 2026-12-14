@@ -1,0 +1,33 @@
+id: geoapify
+name: Geoapify
+categories: [maps]
+types: [maps-api]
+kind: service
+operator: keptago-ltd
+website: https://www.geoapify.com
+description: Map tiles, geocoding and routing APIs hosted in EU data centres.
+hosting: [EU]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.geoapify.com/privacy-policy
+        updated_at: 2026-12-01
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    notes: API traffic is handled by a globally distributed network, so requests may be processed outside the EU.
+    sources:
+      - url: https://www.geoapify.com/privacy-policy
+        updated_at: 2026-12-01
+notes: "The privacy policy says services are hosted in EU data centres, with servers by Hetzner. Bunny CDN handles .eu API calls and is not on the listed DPA set, so it is not recorded as a dependency. The legal entity comes from the imprint (KEPTAGO LTD, Cyprus)."
+sources:
+  - url: https://www.geoapify.com/privacy-policy
+    updated_at: 2026-12-01
+  - url: https://www.geoapify.com/imprint
+    updated_at: 2026-12-01

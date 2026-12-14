@@ -1,0 +1,20 @@
+id: webpt
+name: WebPT
+categories: [healthcare]
+types: [therapy-practice]
+kind: service
+operator: webpt
+website: https://www.webpt.com
+description: Cloud EMR and practice management software for physical therapy and rehab clinics.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "WebPT's data-storage blog says WebPT houses all its data at IO Data Centers (Phoenix and Scottsdale, Arizona, and Edison, New Jersey) and that its marketing team visited IO Phoenix. The privacy policy says data is transferred to the US and names no hosting provider. IO Data Centers is named as well but not listed as a dependency. Chat content is recorded by an unnamed provider. ISO-certified (2018) per WebPT's HIPAA page."
+sources:
+  - url: https://www.webpt.com/blog/far-more-lock-key-webpts-data-storage
+    updated_at: 2026-11-26
+  - url: https://www.webpt.com/privacy-policy
+    updated_at: 2026-11-25

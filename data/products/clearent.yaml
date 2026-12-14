@@ -1,0 +1,22 @@
+id: clearent
+name: Clearent
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: xplor-technologies
+website: https://www.xplortech.com
+description: Card payment processing, now part of Xplor Technologies (Xplor Pay).
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+data_export: unknown
+self_hostable: false
+notes: "Clearent now operates as Xplor Pay (per Xplor Pay pages). Xplor's privacy notice says it acts as a processor for most customer data and does not cover data processed for customers. It names data centres in the EU, UK, US, CA, AU and NZ, but these apply to personal data Xplor collects, not to customer data it processes for merchants, so hosting is not recorded. No Clearent data-centre or sub-processor list is published, and no public source gives a hosting region."
+sources:
+  - url: https://pitchbook.com/profiles/company/128396-17
+    updated_at: 2026-11-25
+  - url: https://xplorpay.com/?p=103
+    updated_at: 2026-11-26
+  - url: https://xplor.com/?p=470
+    updated_at: 2026-11-26

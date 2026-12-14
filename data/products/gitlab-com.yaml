@@ -1,0 +1,37 @@
+id: gitlab-com
+name: GitLab.com
+brands: [GitLab]
+categories: [developer]
+types: [code-hosting, ci-cd]
+kind: service
+operator: gitlab
+website: https://gitlab.com
+description: Hosted GitLab software forge (Git repositories, CI/CD and DevSecOps) run by GitLab Inc.
+hosting: [US]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    notes: "Runners and CI infrastructure in Google Cloud US regions (us-central1, us-east1, us-east5). Storage of core customer data not confirmed in the cited sources."
+    sources:
+      - url: https://docs.gitlab.com/ee/user/gitlab_com/index.html
+        updated_at: 2026-11-25
+  - org: cloudflare
+    role: cdn
+    data: content
+    notes: Fronts GitLab.com web and API traffic.
+    sources:
+      - url: https://docs.gitlab.com/ee/user/gitlab_com/index.html
+        updated_at: 2026-11-25
+encryption: unknown
+open_source: open-core
+license: MIT
+self_hostable: false
+data_export: open-format
+related: [gitlab-self-managed]
+notes: "Hosting countries are only partly documented. Cited sources list US Google Cloud regions and AWS us-east-1 for macOS runners. No EU residency option was confirmed."
+sources:
+  - url: https://docs.gitlab.com/ee/user/gitlab_com/index.html
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/GitLab_Inc.
+    updated_at: 2026-11-25

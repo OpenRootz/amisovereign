@@ -1,0 +1,20 @@
+id: contact-form-7
+name: Contact Form 7
+categories: [forms]
+types: [wp-forms]
+kind: software
+operator: rock-lobster-inc
+website: https://wordpress.org/plugins/contact-form-7/
+description: Free WordPress contact form plugin installed on the site; one of the most installed form plugins on WordPress.org.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+notes: "Author line on WordPress.org is Rock Lobster Inc.; legal entity and owners are not confirmed. The licence is not stated on the plugin page."
+sources:
+  - url: https://wordpress.org/plugins/contact-form-7/
+    updated_at: 2026-12-01
+  - url: https://profiles.wordpress.org/rocklobsterinc/
+    updated_at: 2026-12-01

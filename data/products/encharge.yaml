@@ -1,0 +1,31 @@
+id: encharge
+name: "Encharge"
+categories: [marketing, email-sending]
+types: [marketing-automation, newsletter]
+kind: service
+operator: pxch-holding-i
+website: https://encharge.io
+description: "Marketing automation and email platform for SaaS companies."
+hosting: [IE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://gdpr.encharge.io/, updated_at: 2026-12-02 }]
+  - org: twilio
+    role: email-delivery
+    data: content
+    notes: "Twilio SendGrid"
+    sources: [{ url: https://gdpr.encharge.io/, updated_at: 2026-12-02 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "gdpr.encharge.io/subprocessors states that Encharge uses an AWS data centre in Ireland to host all app data, so hosting is set to IE. Twilio's US infrastructure is for email sending only."
+sources:
+  - url: https://encharge.io/privacy-policy/
+    updated_at: 2026-12-02
+  - url: https://gdpr.encharge.io/
+    updated_at: 2026-12-02
+  - url: https://gdpr.encharge.io/subprocessors
+    updated_at: 2026-12-02

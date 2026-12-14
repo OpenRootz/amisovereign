@@ -1,0 +1,19 @@
+id: hetzner
+name: Hetzner
+categories: [hosting, dns]
+types: [web-hosting, cloud-platform, servers, dns-hosting]
+kind: service
+operator: hetzner
+website: https://www.hetzner.com
+description: German hosting provider offering cloud servers, dedicated servers and DNS.
+hosting: [DE, FI, US, SG]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Locations: Nuremberg and Falkenstein (Germany), Helsinki (Finland), Ashburn and Hillsboro (USA), Singapore. Shareholders are not stated."
+sources:
+  - url: https://www.hetzner.com/unternehmen/rechenzentrum/
+    updated_at: 2026-11-25

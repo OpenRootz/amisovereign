@@ -1,0 +1,23 @@
+id: hostpapa
+name: HostPapa
+categories: [hosting]
+types: [web-hosting, servers, managed-wordpress]
+kind: service
+operator: hostpapa
+website: https://www.hostpapa.com
+description: Canadian shared, VPS, reseller and managed WordPress hosting provider.
+hosting: [CA, US, IE]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The data-centre page lists Toronto (CA), Los Angeles and Miami (US) and Dublin (IE), and advises picking the location closest to your customers. Wikipedia says HostPapa operates data centres in Buffalo (NY), Amsterdam and California, which does not match the company's own page."
+sources:
+  - url: https://en.wikipedia.org/wiki/HostPapa
+    updated_at: 2026-12-01
+  - url: https://www.hostpapa.com/
+    updated_at: 2026-12-01
+  - url: "https://www.hostpapa.com/about-hostpapa/data-centers/"
+    updated_at: 2026-12-02

@@ -1,0 +1,19 @@
+id: ctt
+name: CTT
+brands: [CTT Expresso, CTT Correios de Portugal]
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: ctt
+website: https://www.ctt.pt
+description: "Portuguese postal and parcel service of CTT - Correios de Portugal, S.A., listed on Euronext Lisbon."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Current shareholder structure is not confirmed, so no owner is recorded. The CTT Expresso brand is not confirmed in the cited sources. No privacy or sub-processor information gives a storage location, so hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/CTT_Correios_de_Portugal
+    updated_at: 2026-12-01

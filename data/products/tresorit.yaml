@@ -1,0 +1,28 @@
+id: tresorit
+name: Tresorit
+categories: [cloud-storage]
+types: [cloud-storage]
+kind: service
+operator: tresorit
+website: https://tresorit.com
+description: Zero-knowledge encrypted file storage and sharing from Switzerland.
+hosting: [CH, IE, DE]
+hosting_mode: customer-choice
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: metadata
+    notes: "Content is encrypted on the device, so Azure sees ciphertext; Tresorit states that content is stored in Azure in Ireland by default. Metadata visibility is not documented."
+    sources:
+      - url: https://support.tresorit.com/hc/en-us/articles/360017472540-Service-and-data-storage-locations
+        updated_at: 2026-11-25
+encryption: zero-access
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: "Swiss customers default to Swiss data centers. Other customers default to Microsoft Azure in Ireland. Germany is listed as an option. Third-party listings also mention UK, France, US, Canada and Singapore; not confirmed."
+sources:
+  - url: https://support.tresorit.com/hc/en-us/articles/360017472540-Service-and-data-storage-locations
+    updated_at: 2026-11-25
+  - url: https://tresorit.com/features/data-residency-options
+    updated_at: 2026-11-25

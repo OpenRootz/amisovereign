@@ -1,0 +1,23 @@
+id: hypernode
+name: Hypernode
+brands: [Byte]
+categories: [hosting]
+types: [managed-cloud]
+kind: service
+operator: byte-bv
+website: https://www.hypernode.com
+description: Managed hosting platform for e-commerce sites, formerly sold as Byte.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Says its infrastructure is data centre independent and that it can connect to any data centre location, with no list of countries, so hosting is not recorded. The privacy page and the cloud-providers docs page give no country. No Hypernode sub-processor list is published. Part of team.blue (presumed). Hipex was combined into the same e-commerce hosting arm in 2021."
+sources:
+  - url: https://hypernode.com/en/privacy/
+    updated_at: 2026-12-02
+  - url: https://docs.hypernode.com/about-hypernode/about-hypernode/which-cloud-providers-do-we-use.html
+    updated_at: 2026-12-02
+  - url: https://www.hypernode.com/en/e-commerce-leaders-hipex-and-hypernode-join-forces/
+    updated_at: 2026-12-01

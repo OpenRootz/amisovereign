@@ -1,0 +1,21 @@
+id: 2checkout
+name: 2Checkout
+brands: [Verifone Payments]
+categories: [payments]
+types: [merchant-of-record, payment-gateway]
+kind: service
+operator: verifone
+website: https://www.2checkout.com
+description: Payment and merchant-of-record checkout service, now part of Verifone.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Acquired by Verifone in 2020 and rebranded as part of Verifone. The privacy notice covers Verifone Payments B.V. (formerly Avangate B.V.), Avangate Inc., 2Checkout.com Inc and affiliates, so the contracting entity varies. The Data Sharing and Processing Addendum says the sub-processor list is in Schedule 3.A, but that list is not publicly available. No data location is stated, so hosting is not recorded."
+sources:
+  - url: https://www.2checkout.com/legal/privacy/
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Verifone
+    updated_at: 2026-12-01

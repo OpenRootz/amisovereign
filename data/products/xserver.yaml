@@ -1,0 +1,20 @@
+id: xserver
+name: XServer
+categories: [hosting]
+types: [web-hosting]
+kind: service
+operator: xserver
+website: https://www.xserver.ne.jp
+description: Japanese shared and cloud hosting provider, one of the best-known .jp hosts.
+hosting: [JP]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting is limited to Japan: Xserver's FAQ says its servers are in a major domestic data center, with no city, prefecture or operator named. Parent company and ownership are not documented; a market directory groups it under Netowl/XServer."
+sources:
+  - url: https://www.xserver.ne.jp/support/faq/service_server_datacenter.php
+    updated_at: 2026-11-25
+  - url: https://www.cbinsights.com/company/xserver-inc
+    updated_at: 2026-11-25

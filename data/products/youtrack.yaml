@@ -1,0 +1,24 @@
+id: youtrack
+name: "YouTrack"
+categories: [project-management]
+types: [issue-tracking, project-management]
+kind: service
+operator: jetbrains
+website: https://www.jetbrains.com/youtrack/
+description: "Issue tracker and project management tool from JetBrains, as a cloud service or on-premises."
+hosting: [US, IE, DE, SG]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Amazon Web Services EMEA SARL"
+    sources: [{ url: https://www.jetbrains.com/legal/docs/privacy/third-parties/, updated_at: 2026-12-02 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "YouTrack Cloud: customer picks US West (N. California), EU (Ireland or Frankfurt) or Asia Pacific (Singapore). An on-premises version also exists."
+sources:
+  - url: https://www.jetbrains.com/legal/docs/privacy/third-parties/
+    updated_at: 2026-12-02

@@ -1,0 +1,23 @@
+id: teleguard
+name: TeleGuard
+brands: [TeleGuard messenger]
+categories: [messaging]
+types: [messenger]
+kind: service
+operator: swisscows-ag
+website: https://teleguard.com
+description: End-to-end encrypted messenger that deletes messages after delivery.
+hosting: [CH]
+dependencies: []
+encryption: e2e
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The home page says all servers are in data centres in Switzerland and that user data is not stored on the servers; the privacy page says messages are deleted from the server after delivery. No hosting provider is named. Operator is from the imprint."
+sources:
+  - url: https://teleguard.com/en/privacy
+    updated_at: 2026-11-30
+  - url: https://teleguard.com/en/imprint
+    updated_at: 2026-11-30
+  - url: https://teleguard.com/en/
+    updated_at: 2026-11-30

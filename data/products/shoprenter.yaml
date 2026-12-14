@@ -1,0 +1,18 @@
+id: shoprenter
+name: Shoprenter
+categories: [ecommerce]
+types: [online-shop]
+kind: service
+operator: shoprenter-kft
+website: https://www.shoprenter.hu
+description: "Hungarian hosted e-commerce platform for online stores."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting locations are not documented in public sources."
+sources:
+  - url: https://www.shoprenter.hu
+    updated_at: 2026-12-02

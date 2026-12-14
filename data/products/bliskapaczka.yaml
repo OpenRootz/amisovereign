@@ -1,0 +1,20 @@
+id: bliskapaczka
+name: Bliskapaczka
+categories: [shipping]
+types: [shipping-platform]
+kind: service
+operator: alsendo
+website: https://www.bliskapaczka.pl
+description: Polish parcel shipping platform for booking and comparing courier deliveries.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator from the contact page. Hosting locations are not stated on the homepage or contact page, and no sub-processor list is published. An Alsendo Group parent is not stated on the homepage or contact page."
+sources:
+  - url: https://www.bliskapaczka.pl/kontakt
+    updated_at: 2026-12-02
+  - url: https://www.bliskapaczka.pl/
+    updated_at: 2026-12-02

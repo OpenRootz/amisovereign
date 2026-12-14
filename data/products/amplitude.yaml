@@ -1,0 +1,32 @@
+id: amplitude
+name: Amplitude
+categories: [analytics]
+types: [product-analytics]
+kind: service
+operator: amplitude
+website: https://amplitude.com
+description: Digital analytics platform for product and behavioural analytics.
+hosting: [US, DE]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Amplitude says its US and EU data centres are hosted by AWS; the EU centre is in Frankfurt.
+    sources: [{ url: https://amplitude.com/blog/data-residency-and-privacy, updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: "Customers pick the US or the EU (Frankfurt) data centre; the EU centre is physically isolated and supports Analytics and Experiment (2021 press release, may be outdated). Details come from the Amplitude blog, press release and community posts. The privacy notice says data may be transferred to the US or other countries. Named service providers (Datadog, Sentry, Intercom, Cheq, Stripe) are cookie or service providers, not confirmed sub-processors. The Export API returns a ZIP of gzipped JSON event files."
+sources:
+  - url: https://amplitude.com/privacy
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Amplitude_(company)
+    updated_at: 2026-11-25
+  - url: https://amplitude.com/blog/data-residency-and-privacy
+    updated_at: 2026-11-26
+  - url: https://amplitude.com/press/amplitude-launches-new-data-centre-in-germany-to-support-rapid-customer-growth-in-the-eu
+    updated_at: 2026-11-26
+  - url: https://amplitude.com/docs/apis/analytics/export
+    updated_at: 2026-11-26

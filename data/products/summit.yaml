@@ -1,0 +1,23 @@
+id: summit
+name: "Summit"
+brands: ["Deft", "ServerCentral"]
+categories: [hosting]
+types: [managed-cloud]
+kind: service
+operator: summit-hosting
+website: https://summithq.com
+description: "Application hosting, private cloud and managed infrastructure."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "deft.com now leads to Summit. The compliance page names servers in the United States, the EEA and Asia for the data it collects; a location for customers' hosted data is not given."
+sources:
+  - url: https://summithq.com/legal/compliance/
+    updated_at: 2026-12-14
+  - url: https://summithq.com/legal/privacy-policy/
+    updated_at: 2026-12-14
+  - url: https://summithq.com/summitacquiresdeft/
+    updated_at: 2026-12-14

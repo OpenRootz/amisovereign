@@ -1,0 +1,20 @@
+id: deswik
+name: Deswik
+categories: [mining]
+types: [mine-planning]
+kind: software
+operator: deswik
+website: https://www.deswik.com/
+description: Mine design, scheduling and operations planning software suite.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: Licensed desktop/planning software; hosting not applicable to the installed product. Cloud-based tools are mentioned on the vendor site without locations.
+sources:
+  - url: https://www.deswik.com/
+    updated_at: 2026-11-25
+  - url: https://www.itpro.com/business-strategy/acquisition/367299/sandvik-completes-deswik-acquisition
+    updated_at: 2026-11-25

@@ -1,0 +1,21 @@
+id: google-drive
+name: Google Drive
+categories: [cloud-storage]
+types: [cloud-storage]
+kind: service
+operator: google
+website: https://workspace.google.com
+description: File storage and sharing that is part of Google Workspace.
+hosting: [US]
+hosting_mode: customer-choice
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: "Workspace admins set a data region (US, Europe (country not given) or none) for data at rest. Drive files follow the data-region policy of the user who creates them. The search index is covered for the US region only. Edition requirements differ across Google pages. Consumer Google Drive is not covered by the admin data-region setting."
+sources:
+  - url: https://support.google.com/a/answer/9223653
+    updated_at: 2026-11-25
+  - url: https://support.google.com/a/answer/14310030
+    updated_at: 2026-11-25

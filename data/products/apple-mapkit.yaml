@@ -1,0 +1,19 @@
+id: apple-mapkit
+name: Apple MapKit JS
+brands: [Apple Maps Snapshots, Apple Maps Server API]
+categories: [maps]
+types: [maps-api]
+kind: service
+operator: apple
+website: https://developer.apple.com/maps/web/
+description: Apple's web mapping API (MapKit JS) for embedding Apple Maps in websites, plus static map snapshots.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "The MapKit JS page has no data location or processing statement, only a link to Apple's general privacy policy. No sub-processor list is published. Hosting is not recorded. Usage limits per developer membership: 250,000 map views per day."
+sources:
+  - url: https://developer.apple.com/maps/web/
+    updated_at: 2026-12-01

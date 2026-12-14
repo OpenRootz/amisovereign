@@ -1,0 +1,20 @@
+id: plone
+name: Plone
+categories: [cms]
+types: [cms]
+kind: software
+operator: plone-foundation
+website: https://plone.org
+description: Open-source Python content management system that you install and run on your own server.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+notes: "Licence is not confirmed on a primary page."
+sources:
+  - url: https://plone.org/foundation
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Plone_(software)
+    updated_at: 2026-12-01

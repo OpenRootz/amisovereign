@@ -1,0 +1,20 @@
+id: zoneedit
+name: ZoneEdit
+categories: [dns]
+types: [dns-hosting]
+kind: service
+operator: easydns-technologies-inc
+website: https://zoneedit.com
+description: Managed DNS hosting service, owned by easyDNS since 2014.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "easyDNS acquired ZoneEdit in August 2014 (Wikipedia). The privacy policy contains PIPEDA and EU-registrant wording but states no data storage location, so hosting is not recorded. No ZoneEdit sub-processor list is published."
+sources:
+  - url: https://zoneedit.com/
+    updated_at: 2026-12-01
+  - url: https://en.Wikipedia.com/wiki/EasyDNS
+    updated_at: 2026-12-01

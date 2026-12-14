@@ -1,0 +1,24 @@
+id: concrete-cms
+name: Concrete CMS
+brands: [concrete5]
+categories: [cms]
+types: [cms]
+kind: software
+operator: portlandlabs-inc
+website: https://www.concretecms.org
+description: Open-source content management system maintained by PortlandLabs, Inc.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT
+self_hostable: true
+data_export: unknown
+notes: "Open-source status is taken from the project's own description; the licence is not stated. PortlandLabs also runs Concrete CMS Hosting, whose locations are not stated in public sources."
+sources:
+  - url: https://github.com/concretecms/concretecms
+    updated_at: 2026-12-02
+  - url: https://www.concretecms.org/
+    updated_at: 2026-12-02
+  - url: https://www.concretecms.com/about/legal/privacy-policy
+    updated_at: 2026-12-02

@@ -1,0 +1,30 @@
+id: pipedrive
+name: Pipedrive
+categories: [crm]
+types: [crm]
+kind: service
+operator: pipedrive
+website: https://www.pipedrive.com
+description: Sales CRM for small and mid-sized sales teams.
+hosting: [DE, IE, GB, US, CA, AU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Pipedrive's subprocessor page says AWS hosts Client Data, in seven AWS regions (Frankfurt, Dublin, London, US East, US West, Montreal, Sydney).
+    sources: [{ url: "https://www.pipedrive.com/en/subprocessors", updated_at: 2026-11-25 }]
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    notes: CDN, security and DNS; processes IP addresses.
+    sources: [{ url: "https://www.pipedrive.com/en/subprocessors", updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "New sign-ups are placed by region by default: EU clients in Frankfurt or Dublin, other European/EMEA in London, the rest in US. Accounts may sometimes be hosted elsewhere. Current sub-processor page is the basis for the country list; a help-center version is older."
+sources:
+  - url: https://www.pipedrive.com/en/subprocessors
+    updated_at: 2026-11-25
+  - url: https://www.pipedrive.com/en/newsroom/pipedrive-launches-montreal-data-centre-to-support-canadian-data-residency-requirements
+    updated_at: 2026-11-25

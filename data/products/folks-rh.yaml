@@ -1,0 +1,20 @@
+id: folks-rh
+name: Folks RH
+categories: [hr]
+types: [hr-suite]
+kind: service
+operator: folks-rh
+website: https://folksrh.com
+description: Quebec-built all-in-one HR and payroll SaaS for Canadian SMEs.
+hosting: [CA]
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Vendor security FAQ says employee records, payroll data and personal information are stored on Canadian servers. The hosting provider is not named. Its privacy policy says personal information may go to partners providing data hosting and back-up, without naming them. Sub-processor list not stated in the cited sources."
+sources:
+  - url: https://folksrh.com/en/our-story/
+    updated_at: 2026-11-25
+  - url: https://folksrh.com/en/security/
+    updated_at: 2026-11-26

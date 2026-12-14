@@ -1,0 +1,21 @@
+id: axigen
+name: Axigen Mail Server
+brands: [Axigen]
+categories: [mailbox]
+types: [mail-server]
+kind: software
+operator: axigen-messaging
+website: https://www.axigen.com
+description: Windows and Linux mail server software from Axigen Messaging SRL in Romania.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Proprietary software with a free version for personal and lab use. Owner not identified."
+sources:
+  - url: https://axigen.com/legal/privacy-policy/
+    updated_at: 2026-11-30
+  - url: https://axigen.com/mail-server/security/
+    updated_at: 2026-11-30

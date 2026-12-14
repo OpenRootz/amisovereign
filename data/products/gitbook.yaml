@@ -1,0 +1,36 @@
+id: gitbook
+name: GitBook
+categories: [knowledge]
+types: [docs-publishing]
+kind: service
+operator: gitbook-inc
+website: https://www.gitbook.com
+description: Hosted documentation and knowledge-base publishing service for teams.
+hosting: [US]
+dependencies:
+  - org: cloudflare
+    role: hosting
+    data: content
+    sources:
+      - url: https://gitbook.com/docs/policies/privacy-and-security/security/subprocessors
+        updated_at: 2026-12-01
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://gitbook.com/docs/policies/privacy-and-security/security/subprocessors, updated_at: 2026-12-02 }]
+  - org: vercel
+    role: hosting
+    data: content
+    sources: [{ url: https://gitbook.com/docs/policies/privacy-and-security/security/subprocessors, updated_at: 2026-12-02 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: 'The sub-processor list (21 rows) names Google Cloud/Firebase (hosting and database), Cloudflare (hosting), PlanetScale and Vercel (hosting and compute) as hosting or infrastructure vendors, all with processing location United States; Google and Vercel are recorded as dependencies. The list does not say where customer data is stored. The security FAQ answers "Where is GitBook hosted?" with Google Cloud and says "Customer data is stored in U.S. data centers". This is a single location with no customer choice, so hosting is US. No EU storage option is named. Encryption level is not stated; at-rest is assumed as a SaaS default.'
+sources:
+  - url: https://gitbook.com/docs/policies/privacy-and-security/security/subprocessors
+    updated_at: 2026-12-02
+  - url: https://www.gitbook.com/
+    updated_at: 2026-12-01
+  - url: https://gitbook.com/docs/policies/privacy-and-security/security/security-faq
+    updated_at: 2026-12-05

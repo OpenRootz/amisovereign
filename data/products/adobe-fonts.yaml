@@ -1,0 +1,21 @@
+id: adobe-fonts
+name: Adobe Fonts
+brands: [Typekit, Adobe Typekit]
+categories: [fonts-media]
+types: [web-fonts]
+kind: service
+operator: adobe
+website: https://fonts.adobe.com
+description: Licensed web font service from Adobe for embedding fonts on websites.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: none
+notes: "Adobe's contracting entity depends on the customer: Adobe Inc. (US) in North America, Adobe KK (Japan) in Japan, and Adobe Systems Software Ireland Limited elsewhere (per Adobe's terms). Operator is recorded as the parent. Neither the fonts site nor Adobe's terms give a storage location, and Adobe's sub-processor page has no entry naming Adobe Fonts, so hosting is not recorded."
+sources:
+  - url: https://www.adobe.com/legal/terms.html
+    updated_at: 2026-12-01
+  - url: https://fonts.adobe.com/
+    updated_at: 2026-12-02

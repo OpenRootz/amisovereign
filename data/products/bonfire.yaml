@@ -1,0 +1,18 @@
+id: bonfire
+name: "Bonfire"
+categories: [ecommerce]
+types: [merch]
+kind: service
+operator: bonfire-com
+website: https://www.bonfire.com
+description: "Custom merchandise design and online selling platform."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://www.bonfire.com/
+    updated_at: 2026-12-14

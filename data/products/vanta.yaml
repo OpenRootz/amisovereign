@@ -1,0 +1,26 @@
+id: vanta
+name: Vanta
+brands: [Vanta Trust Center]
+categories: [security]
+types: [compliance-automation]
+kind: service
+operator: vanta
+website: https://www.vanta.com
+description: Automated compliance and security monitoring platform for SOC 2, ISO 27001 and similar frameworks.
+hosting: [US, DE, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.vanta.com/security, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Regions are US (default), EU (AWS Frankfurt) and AUS. A regional tenant does not guarantee that all sub-processors operate only in that region. Choice follows the sign-in region, not the customer's location."
+sources:
+  - url: https://help.vanta.com/en/articles/14667543-vanta-eu-and-aus-regions-sign-in-integrations-and-data-residency
+    updated_at: 2026-11-25
+  - url: https://www.vanta.com/resources/accelerating-international-momentum-announcing-vantas-eu-data-centre
+    updated_at: 2026-11-25

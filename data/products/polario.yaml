@@ -1,0 +1,23 @@
+id: polario
+name: Polario
+categories: [marketing]
+kind: service
+operator: plazz-ag
+website: https://polario.app
+description: No-code event and community app platform from Germany.
+hosting: [DE]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://polario.app/de/compliance/", updated_at: 2026-12-01 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator confirmed by imprint (plazz AG, Erfurt). The compliance page says server hosting is in Germany and links a statement on using Google Cloud Platform; no region is named on the page."
+sources:
+  - url: https://polario.app/imprint
+    updated_at: 2026-11-30
+  - url: "https://polario.app/de/compliance/"
+    updated_at: 2026-12-01

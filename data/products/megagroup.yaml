@@ -1,0 +1,20 @@
+id: megagroup
+name: Megagroup
+categories: [cms]
+types: [site-builder]
+kind: service
+operator: megagroup-ru
+website: https://megagroup.ru
+description: Russian web studio whose offer includes a managed site, control panel and its own site constructor.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is ООО «Мегагрупп.ру» per the requisites page. The offer covers site maintenance and access to a management system. Hosting location is not stated on the home page or elsewhere, so it is not recorded. The offer names ООО «Мегагрупп-Дизайн» as contractor; the two are not reconciled."
+sources:
+  - url: https://megagroup.ru/compani/docs/rekvizity
+    updated_at: 2026-12-02
+  - url: https://megagroup.ru/compani/docs/oferta
+    updated_at: 2026-12-02

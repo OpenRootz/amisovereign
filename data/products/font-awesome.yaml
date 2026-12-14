@@ -1,0 +1,28 @@
+id: font-awesome
+name: Font Awesome
+categories: [fonts-media]
+kind: service
+operator: fonticons-inc
+website: https://fontawesome.com
+description: Icon font and SVG icon toolkit, delivered by CDN or self-hosted.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://fontawesome.com/privacy, updated_at: 2026-12-02 }]
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    sources: [{ url: https://fontawesome.com/privacy, updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: open-core
+license: "CC-BY-4.0 / SIL OFL / MIT (free icons); Pro proprietary"
+self_hostable: true
+data_export: none
+notes: "Free edition can be downloaded and self-hosted; the CDN path is a web service. Pro icons are under a proprietary licence. The privacy page says account, website-use and CDN-use data are stored on servers in the United States; Cloudflare (CDN) and AWS (cloud servers) are named as providers."
+sources:
+  - url: https://fontawesome.com/privacy
+    updated_at: 2026-12-02
+  - url: https://fontawesome.com/license
+    updated_at: 2026-12-01

@@ -1,0 +1,29 @@
+id: karbon
+name: Karbon
+categories: [accounting]
+types: [accounting-practice]
+kind: service
+operator: karbon
+website: https://karbonhq.com
+description: Workflow and practice management software for accounting firms.
+hosting: [EU, GB]
+hosting_mode: customer-choice
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://karbonhq.com/security", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says servers may be hosted by an unnamed third-party provider; Google API services are used. The security page says uploaded files are protected with Microsoft Defender for Storage (Azure) and that customer data is stored on enterprise-grade cloud computers, with no region named. The help article 'Is Karbon GDPR compliant' says data is stored within EU and UK data centers for European or UK customers who request this on the setup of their account; the GDPR statement says EU users run a version operated in the EU. Hosting is set to EU and GB as customer-choice."
+sources:
+  - url: https://karbonhq.com/privacy-policy/
+    updated_at: 2026-12-02
+  - url: "https://karbonhq.com/security"
+    updated_at: 2026-11-26
+  - url: https://help.karbonhq.com/s/articles/103579-is-karbon-gdpr-compliant
+    updated_at: 2026-12-05
+  - url: https://karbonhq.com/gdpr-compliance-statement-and-roadmap/
+    updated_at: 2026-12-05

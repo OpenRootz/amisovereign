@@ -1,0 +1,23 @@
+id: kriptano
+name: Kriptano
+categories: [security]
+kind: service
+operator: pozivnet
+website: https://kriptano.com
+description: Zero-knowledge one-time links for sending passwords and files, with encryption done in the browser.
+hosting: [EU]
+dependencies:
+  - org: cloudflare
+    role: hosting
+    data: none
+    sources: [{ url: https://kriptano.com/en/privacy/, updated_at: 2026-11-30 }]
+encryption: e2e
+open_source: none
+self_hostable: false
+data_export: none
+notes: "Privacy policy says data is processed in the European Union and that servers and database are in the EU, without naming a country. Cloudflare R2 holds ciphertext only, in an EU-jurisdiction bucket. Resend (USA) handles outgoing login and notification emails, never secret content."
+sources:
+  - url: https://kriptano.com/en/privacy/
+    updated_at: 2026-11-30
+  - url: https://kriptano.com/en/security/
+    updated_at: 2026-11-30

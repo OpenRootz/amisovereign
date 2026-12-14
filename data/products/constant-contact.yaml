@@ -1,0 +1,23 @@
+id: constant-contact
+name: Constant Contact
+brands: [SharpSpring, Lead Gen & CRM]
+categories: [email-sending]
+types: [newsletter]
+kind: service
+operator: constant-contact
+website: https://www.constantcontact.com
+description: Email marketing and small-business marketing platform.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Owned by Clearlake Capital (lead investor). The Constant Contact security page and a GDPR knowledge base article say data is housed or mainly stored in US data centres, so hosting is US. The evidence is limited and no list of sites is given. Vision6 (Australian brand now part of Constant Contact) stores PII in Brisbane, but that is a different service and not recorded. SharpSpring (acquired 2021) is not discontinued: it was rebranded Lead Gen & CRM and continues to be developed by Constant Contact, so it is covered by this product."
+sources:
+  - url: https://www.prnewswire.com/news-releases/clearlake-backed-constant-contact-closes-new-strategic-investment-to-accelerate-growth-302576957.html
+    updated_at: 2026-11-25
+  - url: https://knowledgebase.constantcontact.com/lead-gen-crm/articles/KnowledgeBase/50677-SharpSpring-Rebrand-to-Lead-Gen-CRM
+    updated_at: 2026-11-26
+  - url: https://www.constantcontact.com/security
+    updated_at: 2026-11-26

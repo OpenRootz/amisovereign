@@ -1,0 +1,24 @@
+id: horoshop
+name: Horoshop
+categories: [ecommerce]
+types: [online-shop]
+kind: service
+operator: horoshop-llc
+website: https://horoshop.ua
+description: Ukrainian SaaS platform for building and running online shops.
+hosting: [FR]
+dependencies:
+  - org: ovhcloud
+    role: hosting
+    data: content
+    sources: [{ url: "https://horoshop.ua/ru/privacy-policy/", updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator named in the Horoshop offer and privacy policy (ТОВ «Хорошоп», EDRPOU 43218562). The privacy policy states that storage and processing of personal data is at OVH in Roubaix, France, so FR is recorded with OVH as hosting dependency. The site describes itself as serving 13,000+ clients (homepage claim). Founding year is not confirmed."
+sources:
+  - url: https://horoshop.ua/ru/privacy-policy/
+    updated_at: 2026-12-02
+  - url: https://horoshop.ua/ru/terms/
+    updated_at: 2026-12-02

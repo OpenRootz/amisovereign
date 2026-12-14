@@ -1,0 +1,20 @@
+id: redbubble
+name: Redbubble
+categories: [ecommerce]
+types: [merch]
+kind: service
+operator: articore-group
+website: https://www.redbubble.com
+description: Online marketplace where independent artists sell print-on-demand products made by Redbubble.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operated by Articore Group; its former parent name is Redbubble Limited. Storage locations are not documented in public sources."
+sources:
+  - url: https://insideretail.com.au/digital/ecommerce/articore-lauds-turnaround-strategy-eyes-growth-202603
+    updated_at: 2026-12-01
+  - url: https://kalkine.com.au/news/technology/what-happened-to-redbubble-how-the-melbourne-marketplace-became-articore-group-asxatg
+    updated_at: 2026-12-01

@@ -1,0 +1,21 @@
+id: lumen
+name: Lumen
+brands: [CenturyLink, Level 3]
+categories: [hosting]
+types: [colocation]
+kind: service
+operator: lumen-technologies
+website: https://www.lumen.com
+description: Network, cloud connectivity and edge services from Lumen Technologies.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "Hosting locations are not documented in public sources. The trust-centre page lists Amazon Web Services, Google Cloud and Microsoft only as technology partners of Lumen's cloud services, with no statement of where customer data is stored. Hosting is not recorded."
+sources:
+  - url: https://www.lumen.com/en-us/about.html
+    updated_at: 2026-12-01
+  - url: https://www.lumen.com/en-sg/about/legal/trust-center/security-and-compliance.html
+    updated_at: 2026-12-05

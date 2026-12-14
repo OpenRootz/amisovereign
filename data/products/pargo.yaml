@@ -1,0 +1,20 @@
+id: pargo
+name: Pargo
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: pargopoints-pty-ltd
+website: https://www.pargo.co.za
+description: South African click-and-collect and drop-off network with over 4,000 pickup points.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator legal name from the site; South Africa is taken from the Cape Town office and local contacts. No parent or data-location statement is documented. The privacy policy names no storage country, region or provider, and no sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://www.pargo.co.za/
+    updated_at: 2026-12-01
+  - url: https://www.pargo.co.za/privacy-policy
+    updated_at: 2026-12-02

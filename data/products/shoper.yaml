@@ -1,0 +1,18 @@
+id: shoper
+name: Shoper
+categories: [ecommerce]
+types: [online-shop]
+kind: service
+operator: cyber-folks
+website: https://www.shoper.pl
+description: Polish hosted e-commerce platform, run by cyber_Folks S.A.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Site links to a merger plan for Shoper and cyber_Folks, so the product may be merged into cyber_Folks. The privacy policy names no storage or hosting location for the shop; the only named locations are the US and Ireland for AI providers and the US for Google services. Regional hosts eu.app.shoper.pl and us.app.shoper.pl exist, but no statement ties them to data storage. Hosting is not recorded."
+sources:
+  - url: https://www.shoper.pl/
+    updated_at: 2026-12-01

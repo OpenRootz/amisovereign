@@ -1,0 +1,18 @@
+id: shadowfax
+name: "Shadowfax"
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: shadowfax-technologies
+website: https://www.shadowfax.in
+description: "Indian delivery and logistics service."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://www.shadowfax.in/terms-of-service
+    updated_at: 2026-12-14

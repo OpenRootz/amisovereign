@@ -1,0 +1,33 @@
+id: vonage
+name: Vonage
+categories: [telephony]
+types: [business-phone, communication-api]
+kind: service
+operator: vonage
+website: https://www.vonage.com
+description: Cloud communications platform and business phone service, owned by Ericsson.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "DNS check: api.vonage.com resolves to AWS IP ranges (us-east-1). This shows where the web app is served from, not where data is stored."
+    sources:
+      - url: https://ip-ranges.amazonaws.com/ip-ranges.json
+        updated_at: 2026-11-26
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://www.vonage.co.uk/communications-apis/platform/gdpr/sub-processors/, updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Vonage APIs sub-processor page says Vonage keeps 'an up-to-date list of the names and locations' of sub-processors and names no storage location. The vonage.co.uk sub-processor page lists Amazon Web Services (cloud infrastructure, United States) and Google (cloud infrastructure, European Union; elsewhere described as US, EU or global by customer requirement) in a location column; this is not a stated storage location, and the table content is only weakly sourced. An older archived security page (IBM Softlayer and AWS in Europe, US and SE Asia) is dated and not recorded. Regional options exist (Voice API US/EU/APAC geo-locations; Video API regional media zones; an api-eu host), but they do not state where data is stored. Hosting is not recorded."
+sources:
+  - url: https://www.vonage.co.uk/communications-apis/platform/gdpr/sub-processors/
+    updated_at: 2026-11-26
+  - url: https://en.wikipedia.org/wiki/Vonage
+    updated_at: 2026-11-25
+  - url: https://web.archive.org/web/20260808011156/https://www.vonage.co.uk/communications-apis/platform/gdpr/sub-processors/
+    updated_at: 2026-08-08

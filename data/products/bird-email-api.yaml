@@ -1,0 +1,24 @@
+id: bird-email-api
+name: Bird Email API
+brands: [SparkPost, MessageBird Email]
+categories: [email-sending]
+types: [transactional-email]
+kind: service
+operator: bird-b-v
+website: https://bird.com/email-api
+description: Transactional and marketing email API, formerly sold as SparkPost, now run by Bird.
+hosting: [IE, US]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://bird.com/legal/subprocessors, updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "sparkpost.com redirects to the Bird email API page. The controlling owner of Bird B.V. is not stated. The current bird.com legal subprocessors page (last updated 11 Nov 2026) lists Amazon Web Services EMEA SARL for cloud email sending in the Email platform section with location Ireland (optional) and USA, so Ireland and USA are recorded as customer-choice hosting. The source is a location column; the Bird Platform and Engagement Platform rows concern other products. AWS is also listed as a dependency."
+sources:
+  - url: https://bird.com/legal
+    updated_at: 2026-12-01

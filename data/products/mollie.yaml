@@ -1,0 +1,29 @@
+id: mollie
+name: Mollie
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: mollie
+website: https://www.mollie.com
+description: Payment service provider for European businesses, now combined with GoCardless.
+hosting: [NL, BE, DE, FI]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    notes: "Sub-processor list (Annex B to the DPA, effective 12 October 2026) names Google Cloud Platform for public cloud hosting of the Mollie dashboard (EU: Belgium, Netherlands, Germany, Finland) and for hosting dispute evidence and transaction logs (EU multiregion)."
+    sources:
+      - url: https://www.mollie.com/legal/sub-processors
+        updated_at: 2026-11-26
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting follows the current sub-processor list (Annex B to the DPA, effective 12 October 2026): Google Cloud hosts the Mollie dashboard in Belgium, the Netherlands, Germany and Finland, and dispute evidence, transaction logs and platform data in an EU multiregion. The list covers the Disputes, Invoicing and Receipt Capture services only; where core payment processing data is stored is not stated. Disputes also go to PPRO (Ireland, Germany), Checkout.com (Ireland) and Rapyd (US / Iceland), not covered here. The privacy page names Ekata (Mastercard) for onboarding fraud prevention. The security page names no storage region. An older Dutch security page (archived 11 July 2026, since removed) said all data was stored on Dutch servers; it is superseded by the current sub-processor list."
+sources:
+  - url: https://www.mollie.com/en/privacy
+    updated_at: 2026-11-25
+  - url: https://mollie.com/news/mollie-and-gocardless
+    updated_at: 2026-11-25
+  - url: https://www.mollie.com/legal/sub-processors
+    updated_at: 2026-11-30

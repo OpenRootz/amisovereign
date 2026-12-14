@@ -1,0 +1,22 @@
+id: surf
+name: "SURF"
+brands: ["SURFdrive", "SURFfilesender", "SURFconext"]
+categories: [education, cloud-storage]
+kind: service
+operator: surf-bv
+website: https://www.surf.nl
+description: "Shared IT services for Dutch education and research, such as SURFdrive, SURFfilesender and SURFconext."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://www.surf.nl/privacyverklaring-surf-bv
+    updated_at: 2026-12-14
+  - url: https://www.surf.nl/over-surf
+    updated_at: 2026-12-14
+  - url: https://www.surf.nl/diensten
+    updated_at: 2026-12-14

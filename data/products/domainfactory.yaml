@@ -1,0 +1,39 @@
+id: domainfactory
+name: domainFACTORY
+brands: [DomainFactory]
+categories: [hosting, dns]
+types: [web-hosting, domain-registrar]
+kind: service
+operator: domainfactory-gmbh
+website: https://www.df.eu
+description: German web hosting and domain registration provider.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.df.eu/fileadmin/media/doc/DomainFactory_SubprocessorList_27APR26.pdf, updated_at: 2026-12-02 }]
+  - org: ovhcloud
+    role: hosting
+    data: content
+    sources: [{ url: https://www.df.eu/fileadmin/media/doc/DomainFactory_SubprocessorList_27APR26.pdf, updated_at: 2026-12-02 }]
+  - org: godaddy
+    role: hosting
+    data: content
+    sources: [{ url: https://www.df.eu/fileadmin/media/doc/DomainFactory_SubprocessorList_27APR26.pdf, updated_at: 2026-12-02 }]
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    sources: [{ url: https://www.df.eu/fileadmin/media/doc/DomainFactory_SubprocessorList_27APR26.pdf, updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The TOMs, terms and datenschutz page name no data-centre location. The current shareholder is not confirmed; the 2013 Host Europe Group acquisition is the last known ownership event. The sub-processor list (DomainFactory_SubprocessorList_27APR26.pdf, Annex 1) names OVH 'Data center colocation facilities in Germany' for 'Customer hosted data', AWS hosting customer websites or customer hosted data with no region stated, and GoDaddy Operating Company 'data centres supporting selected products in The Netherlands, France, Singapore & USA'. These entries are partial, product-specific and mixed, and no single stated location covers the product, so hosting is not recorded. GoDaddy Operating Company is listed as a provider."
+sources:
+  - url: https://www.df.eu/de/impressum
+    updated_at: 2026-12-01
+  - url: https://www.df.eu/fileadmin/user_upload/DF_TOMs_GDPR_V1.6_English.pdf
+    updated_at: 2026-12-01
+  - url: https://www.df.eu/fileadmin/media/doc/DomainFactory_SubprocessorList_27APR26.pdf
+    updated_at: 2026-12-02

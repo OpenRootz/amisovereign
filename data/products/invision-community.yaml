@@ -1,0 +1,21 @@
+id: invision-community
+name: Invision Community
+brands: [IPS Community Suite, Invision Power Board]
+categories: [cms]
+types: [forum]
+kind: software
+operator: invision-power-services
+website: https://invisioncommunity.com
+description: Forum and community software from Invision Power Services, installed and run by the site owner.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Paid licence software; the product was formerly Invision Power Board and IPS Community Suite. The operator name comes from the About page as quoted in third-party listings and from trademark records. Vendor cloud hosting locations are not documented."
+sources:
+  - url: https://invisioncommunity.com/about-us
+    updated_at: 2026-12-02
+  - url: https://trademark.justia.com/owners/invision-power-services-inc-1928115
+    updated_at: 2026-12-02

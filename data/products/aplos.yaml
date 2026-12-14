@@ -1,0 +1,31 @@
+id: aplos
+name: Aplos
+categories: [nonprofit, accounting]
+types: [donor-management, bookkeeping]
+kind: service
+operator: aplos-software
+website: https://www.aplos.com
+description: Accounting and donor management software for churches and nonprofits.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Live security page: data 'stored using Amazon Web Services (AWS), based in the U.S.'; backups via Amazon RDS."
+    sources:
+      - url: https://www.aplos.com/security
+        updated_at: 2026-11-30
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Aplos's own glossary and 2021 security overview describe encrypted cloud storage and 256-bit TLS in transit but name no hosting provider or data-centre location (the only source for that is a 2021 document). The security page says customer data is 'stored using Amazon Web Services (AWS), based in the U.S.' (archived copy dated 2026-10-02), and the current security page confirms AWS in the US. No sub-processor list is published. Hosting is US."
+sources:
+  - url: https://www.aplos.com/security
+    updated_at: 2026-11-30
+  - url: https://www.businesswire.com/news/home/20220223005285/en/5154028/Aplos-Joins-ASG-to-Scale-Up-Industry-leading-Nonprofit-Software-Platform
+    updated_at: 2026-11-25
+  - url: https://www.aplos.com/glossary/cybersecurity
+    updated_at: 2026-11-26
+  - url: https://www.aplos.com/support/wp-content/uploads/sites/2/2021/04/Aplos-Security-Overview.pdf
+    updated_at: 2026-11-26

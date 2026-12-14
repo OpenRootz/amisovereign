@@ -1,0 +1,20 @@
+id: blotout
+name: Blotout
+categories: [analytics]
+types: [customer-data]
+kind: service
+operator: blotout-inc
+website: https://www.blotout.io
+description: First-party customer data and signal measurement service run by Blotout Inc.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy: 'Our Services are hosted in the United States'; no cloud provider is named. Marketing describes deployment in the customer's cloud, which is not confirmed in the cited sources."
+sources:
+  - url: https://www.blotout.io/privacy-policy
+    updated_at: 2026-12-02
+  - url: https://www.blotout.io/terms-of-service
+    updated_at: 2026-12-02

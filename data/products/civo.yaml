@@ -1,0 +1,19 @@
+id: civo
+name: Civo
+categories: [hosting]
+types: [cloud-platform]
+kind: service
+operator: civo
+website: https://www.civo.com
+description: Developer-focused cloud provider with Kubernetes and VM services, marketed as a UK sovereign cloud.
+hosting: [GB, US, DE, IN]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Countries are those the Civo newsroom names for existing regions (US, UK, Germany, India); no cities named. Planned sites in Europe, Asia and the Middle East are not included. Sub-processor list not stated in the cited sources."
+sources:
+  - url: https://www.civo.com/newsroom/civo-built-for-more
+    updated_at: 2026-11-25

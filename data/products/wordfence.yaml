@@ -1,0 +1,17 @@
+id: wordfence
+name: Wordfence
+categories: [security]
+kind: software
+operator: defiant-inc
+website: https://www.wordfence.com
+description: WordPress security plugin with firewall and malware scanning, plus a cloud API.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The plugin runs on your WordPress site; the Wordfence API/Central is run by Defiant Inc. (Seattle). A company statement says Defiant is 100% founder owned. No storage location is stated in the cited sources, so hosting is not recorded."
+sources:
+  - url: https://www.wordfence.com/about-wordfence/
+    updated_at: 2026-12-01

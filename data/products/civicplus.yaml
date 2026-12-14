@@ -1,0 +1,24 @@
+id: civicplus
+name: CivicPlus
+categories: [government]
+types: [civic-communication]
+kind: service
+operator: civicplus
+website: https://www.civicplus.com
+description: Website, records, meeting management and 311 software for US local governments.
+hosting: [US]
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://www.civicplus.help/legal-center/docs/municipal-websites-evolve-privacy-statement, updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting location is taken from the sub-processor table in CivicPlus's Municipal Websites Evolve privacy statement: Microsoft Azure (hosting and servers, Platinum customers) and NetSolus d/b/a IP Pathways (website hosting, non-platinum customers), both listed as USA. The table is product-specific; other CivicPlus products (for example asset management) also name Azure in their privacy statements. Analytics vendors (Google Analytics, Pendo.io) are listed but do not host content. The security annex names a 'Data Center Region' without defining it."
+sources:
+  - url: https://www.civicplus.help/legal-center/docs/municipal-websites-evolve-privacy-statement
+    updated_at: 2026-11-26
+  - url: https://www.civicplus.help/civicplus-help-center/docs/civicplus-privacy-policy
+    updated_at: 2026-11-25

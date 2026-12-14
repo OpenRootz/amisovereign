@@ -1,0 +1,20 @@
+id: returnlogic
+name: ReturnLogic
+categories: [shipping]
+types: [returns]
+kind: service
+operator: returnlogic
+website: https://www.returnlogic.com
+description: Returns and exchanges management platform for ecommerce merchants.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting locations are not stated in the homepage, privacy, FAQ or company pages, and no sub-processor list is published. The operator is named on the privacy page; the FAQ says the company was founded in 2015. Hosting is not recorded."
+sources:
+  - url: https://www.returnlogic.com/privacy/
+    updated_at: 2026-12-02
+  - url: https://www.returnlogic.com/company/frequently-asked-questions/
+    updated_at: 2026-12-02

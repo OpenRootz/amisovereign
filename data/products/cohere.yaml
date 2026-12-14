@@ -1,0 +1,29 @@
+id: cohere
+name: Cohere
+categories: [ai]
+types: [ai-models]
+kind: service
+operator: cohere
+website: https://cohere.com
+description: Enterprise AI platform offering language models, embeddings and retrieval (North, Command, Embed).
+hosting: [US]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    notes: Trust Center says hosting is on Google Cloud Platform servers in US-Central; the sub-processor list shows Google Cloud with USA infrastructure location.
+    sources:
+      - url: https://trustcenter.cohere.com/
+        updated_at: 2026-11-26
+      - url: https://cohere.com/privacy
+        updated_at: 2026-11-25
+notes: "Trust Center: Cohere says it does not use servers outside the US, and can in some cases configure its offering so no customer data is stored on its systems (data purged after processing, with feature limits). Nine sub-processors are listed, all with US location; the full list is behind a 'View all' link. Private deployments (VPC, on-premises, Model Vault) exist. A third-party summary says enterprise customers can choose storage regions, but Cohere's own pages name no region options. Customer data export is not described (only deletion on request). The status of the Aleph Alpha merger is not documented."
+sources:
+  - url: https://cohere.com/privacy
+    updated_at: 2026-11-25
+  - url: https://trustcenter.cohere.com/
+    updated_at: 2026-11-26

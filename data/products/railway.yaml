@@ -1,0 +1,27 @@
+id: railway
+name: Railway
+categories: [hosting]
+types: [app-platform, app-database]
+kind: service
+operator: railway-corporation
+website: https://railway.com
+description: "Platform-as-a-service for deploying apps, databases and services."
+hosting: [US, NL, SG]
+hosting_mode: customer-choice
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://railway.com/legal/dpa, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Official regions: US West (California), US East (Virginia), EU West (Amsterdam, Netherlands), Southeast Asia (Singapore). DPA: infrastructure runs on Google Cloud; forum answers say Railway also runs own hardware and logs are stored in US West regardless of region."
+sources:
+  - url: https://railway.com/legal/dpa
+    updated_at: 2026-11-25
+  - url: https://station.railway.com/questions/data-residency-88129d64
+    updated_at: 2026-11-25
+  - url: https://docs.railway.com/reference/deployment-regions
+    updated_at: 2026-11-26

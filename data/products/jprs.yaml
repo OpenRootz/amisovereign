@@ -1,0 +1,18 @@
+id: jprs
+name: JPRS .jp domain registry
+brands: [Japan Registry Services]
+categories: [dns]
+kind: service
+operator: jprs
+website: https://jprs.co.jp
+description: Registry operator for the .jp top-level domain, which handles registration of Japanese .jp domain names.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The about page lists only .JP domain services; it does not mention public TLS certificates. Data location is not stated and no sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://jprs.co.jp/en/about/
+    updated_at: 2026-12-01

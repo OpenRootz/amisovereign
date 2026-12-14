@@ -1,0 +1,45 @@
+id: algolia
+name: Algolia
+categories: [ecommerce]
+types: [site-search]
+kind: service
+operator: algolia-sas
+website: https://www.algolia.com
+description: Hosted search-as-a-service API used to add search and recommendations to websites and apps.
+hosting: [US, FR, DE, GB, CA, SG, BR, JP, AU, IN, HK, ZA]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.algolia.com/policies/infrastructure-and-sub-processors", updated_at: 2026-12-02 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.algolia.com/policies/infrastructure-and-sub-processors", updated_at: 2026-12-02 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.algolia.com/policies/infrastructure-and-sub-processors", updated_at: 2026-12-02 }]
+  - org: ovhcloud
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.algolia.com/policies/infrastructure-and-sub-processors", updated_at: 2026-12-02 }]
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources: [{ url: "https://www.algolia.com/policies/infrastructure-and-sub-processors", updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says data may be moved, processed and stored in the United States and any other country where Algolia operates. The infrastructure page lists AWS, Google, Microsoft, OVH and Cloudflare as providers with only their headquarters countries, and algolia.com/subprocessors (updated January 2026) lists AWS, Google, Microsoft and server providers with corporate locations only, so these give no customer data region. EEA data stays in region only under DPA conditions. The help article 'Where are classic clusters and servers located' says you can pick the region when you create your account, and lists the cluster regions (US, France, Germany, UK, Canada, Singapore, Brazil, Japan, Australia, India, Hong Kong, South Africa); the Netherlands and Middle East entries are DSN-only and not listed. Hosting is set as customer-choice; free and pay-as-you-go plans have region restrictions. The operator entity is not confirmed."
+sources:
+  - url: https://www.algolia.com/policies/privacy/
+    updated_at: 2026-12-01
+  - url: https://www.algolia.com/policies/infrastructure-and-sub-processors
+    updated_at: 2026-12-02
+  - url: https://www.algolia.com/subprocessors
+    updated_at: 2026-12-02
+  - url: https://support.algolia.com/hc/en-us/articles/4406981912977-Where-are-classic-clusters-and-servers-located
+    updated_at: 2026-12-05

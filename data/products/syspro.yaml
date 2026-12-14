@@ -1,0 +1,20 @@
+id: syspro
+name: SYSPRO
+categories: [erp]
+types: [erp]
+kind: software
+operator: syspro-software
+website: https://www.syspro.com
+description: Manufacturing and distribution ERP developed in South Africa, sold as software to install or host.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Self-hosting is the usual model in practice, but no cited SYSPRO source confirms on-premise options, so it is not recorded as self-hostable. Advent International majority owner since 2024."
+sources:
+  - url: https://itweb.africa/office/syspro/about
+    updated_at: 2026-11-25
+  - url: https://www.engineerit.co.za/article/syspro-gets-new-owner
+    updated_at: 2026-11-25

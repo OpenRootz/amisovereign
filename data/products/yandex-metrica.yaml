@@ -1,0 +1,23 @@
+id: yandex-metrica
+name: Yandex Metrica
+brands: [AppMetrica]
+categories: [analytics]
+types: [web-analytics, behaviour-analytics]
+kind: service
+operator: yandex-llc
+website: https://metrica.yandex.com
+description: Web and app traffic analytics service from Yandex, used on sites and in mobile apps.
+hosting: [RU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Yandex's data handling page says data received from app developers is stored in a distributed storage platform in Finland and in Russia; the developer instructions say EU and Russian Federation. The page covers app developers (AppMetrica) and is not the basis for the web counter hosting, so Finland is not recorded. Section 7.3 of yandex.com/legal/confidential says user data is stored in databases located on the territory of the Russian Federation, so hosting is RU. Operator is Yandex LLC; the Metrica terms page names no storage location. Russian data-localisation law applies to Russian users' personal data."
+sources:
+  - url: https://yandex.com/company/blog/how-yandex-stores-user-data
+    updated_at: 2026-12-01
+  - url: https://yandex.com/legal/metrica_termsofuse/en/
+    updated_at: 2026-12-01
+  - url: https://yandex.com/legal/confidential/
+    updated_at: 2026-12-02

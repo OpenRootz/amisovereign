@@ -1,0 +1,21 @@
+id: drupal
+name: Drupal
+categories: [cms]
+types: [cms, enterprise-cms]
+kind: software
+operator: drupal-association
+website: https://www.drupal.org
+description: Open-source PHP content management framework that you install and run on your own server.
+hosting: []
+encryption: unknown
+open_source: full
+license: GPL-2.0-or-later
+self_hostable: true
+data_export: unknown
+dependencies: []
+notes: "The Drupal trademark is held by Dries Buytaert individually and licensed to the Drupal Association."
+sources:
+  - url: https://www.drupal.org/trademark
+    updated_at: 2026-11-25
+  - url: https://www.drupal.org/association/faq
+    updated_at: 2026-11-25

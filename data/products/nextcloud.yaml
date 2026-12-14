@@ -1,0 +1,17 @@
+id: nextcloud
+name: Nextcloud
+categories: [cloud-storage]
+types: [cloud-storage]
+kind: software
+operator: nextcloud-gmbh
+website: https://nextcloud.com
+description: Self-hosted file sync, sharing and collaboration.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: full
+license: AGPL-3.0
+self_hostable: true
+data_export: open-format
+sources:
+  - url: https://github.com/nextcloud/server

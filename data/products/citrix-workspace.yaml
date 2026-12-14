@@ -1,0 +1,25 @@
+id: citrix-workspace
+name: Citrix Workspace
+brands: [Citrix Cloud, Citrix DaaS]
+categories: [office]
+kind: service
+operator: cloud-software-group
+website: https://www.citrix.com
+description: Cloud-hosted virtual apps, desktops and file access service from Citrix (Cloud Software Group).
+hosting: [US]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.citrix.com/buy/licensing/subprocessor-list.html
+        updated_at: 2026-11-25
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Region is chosen at onboarding (United States, European Union or Asia Pacific South) and cannot be changed. Customer content and logs are stored in the chosen region. The EU and Asia Pacific South regions are not listed as hosting countries because the country is not stated in sources (EU region is in the EU; APAC South country not confirmed); networking services use the US region. Subprocessor list shows AWS hosting in the US."
+sources:
+  - url: https://docs.citrix.com/en-us/citrix-cloud/overview/signing-up-for-citrix-cloud/geographical-considerations.html
+    updated_at: 2026-11-25

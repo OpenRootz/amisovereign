@@ -1,0 +1,19 @@
+id: manageengine
+name: ManageEngine
+categories: [it-management]
+types: [it-service-management, device-management]
+kind: service
+operator: zoho-corporation
+website: https://www.manageengine.com
+description: Suite of IT management tools (service desk, endpoint management, monitoring), mostly cloud-hosted per country by Zoho.
+hosting: [US, NL, IE, IN, AU, JP, CN, CA, GB, SA, AE, SG]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: Data centre list from ManageEngine's Know Your Datacenter page. Customer's account country picks the data centre. Geo-mirrors for disaster recovery are on select products; their locations are not given. Self-hosted editions exist for many products; the cloud service is the one listed here.
+sources:
+  - url: https://www.manageengine.com/know-your-datacenter.html
+    updated_at: 2026-11-25

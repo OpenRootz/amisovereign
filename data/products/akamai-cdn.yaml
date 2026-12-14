@@ -1,0 +1,21 @@
+id: akamai-cdn
+name: Akamai CDN & Security
+brands: [Akamai CDN, Akamai Edge]
+categories: [hosting, security]
+types: [cdn, ddos-protection]
+kind: service
+operator: akamai
+website: https://www.akamai.com
+description: Content delivery network and edge security service run by Akamai Technologies.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Akamai acts as processor for customer content according to its data-protection overview. The Trust Center shows no sub-processor list, and no points-of-presence list or storage location is available in public sources, so no hosting countries or sub-processors are recorded. The Linode sub-processor list does not cover the CDN."
+sources:
+  - url: https://www.akamai.com/site/en/documents/akamai/overview-of-akamai-personal-data-processing-activities-and-role.pdf
+    updated_at: 2026-12-01
+  - url: https://www.akamai.com/legal/compliance/privacy-trust-center
+    updated_at: 2026-12-01

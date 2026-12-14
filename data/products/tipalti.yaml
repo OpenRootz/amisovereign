@@ -1,0 +1,18 @@
+id: tipalti
+name: Tipalti
+categories: [accounting]
+types: [accounts-payable]
+kind: service
+operator: tipalti
+website: https://tipalti.com
+description: Cloud platform for accounts payable, supplier payouts and global payments automation.
+hosting: [US, IL, GB, DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Privacy policy says the primary storage location is the United States and personal data is also processed in Israel, the UK and Germany. No hosting provider is named.
+sources:
+  - url: https://tipalti.com/legal/privacy-policy/
+    updated_at: 2026-11-25

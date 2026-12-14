@@ -1,0 +1,20 @@
+id: joomla
+name: Joomla!
+categories: [cms]
+types: [cms]
+kind: software
+operator: open-source-matters
+website: https://www.joomla.org
+description: Open-source PHP content management system that you install and run on your own server.
+hosting: []
+encryption: unknown
+open_source: full
+license: GPL-2.0-or-later
+self_hostable: true
+data_export: unknown
+dependencies: []
+sources:
+  - url: https://www.joomla.org/about-joomla/the-project.html
+    updated_at: 2026-11-25
+  - url: https://www.opensourcematters.org/organisation/faq.html
+    updated_at: 2026-11-25

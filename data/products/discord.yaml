@@ -1,0 +1,18 @@
+id: discord
+name: Discord
+categories: [messaging]
+types: [team-chat]
+kind: service
+operator: discord-inc
+website: https://discord.com
+description: Voice, video and text chat platform for communities and teams.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Privacy policy states servers are located in the US and that other countries may be used; these are not named. EEA users are contracted with Discord Netherlands BV.
+sources:
+  - url: https://discord.com/privacy
+    updated_at: 2026-11-25

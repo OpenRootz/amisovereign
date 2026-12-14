@@ -1,0 +1,22 @@
+id: microsoft-clarity
+name: Microsoft Clarity
+categories: [analytics]
+types: [behaviour-analytics]
+kind: service
+operator: microsoft
+website: https://clarity.microsoft.com
+description: Free website analytics with session recordings, heatmaps and ML insights from Microsoft.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Clarity FAQ says data is stored in the Microsoft Azure cloud service but names no regions or countries. EU customers contract with Microsoft Ireland Operations Limited. Microsoft's general privacy statement says primary storage is typically in the user's region or the US, which is not Clarity-specific, so it is not recorded. No customer region choice is documented. Microsoft is listed as the hosting dependency; hosting location is not recorded."
+sources:
+  - url: https://learn.microsoft.com/clarity/faq
+    updated_at: 2026-12-02
+  - url: https://learn.microsoft.com/en/clarity/faq
+    updated_at: 2026-12-01
+  - url: https://www.microsoft.com/en-us/privacy/privacystatement
+    updated_at: 2026-12-01

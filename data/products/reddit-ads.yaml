@@ -1,0 +1,19 @@
+id: reddit-ads
+name: Reddit Ads
+brands: [Reddit Ads Manager, Reddit Pixel]
+categories: [marketing]
+types: [ad-platform]
+kind: service
+operator: reddit-inc
+website: https://ads.reddit.com
+description: Advertising platform for ads shown on Reddit, with the Reddit Pixel conversion tag.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is Reddit, Inc. of San Francisco per Wikipedia. Hosting locations are not documented in public sources, so hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/Reddit
+    updated_at: 2026-12-01

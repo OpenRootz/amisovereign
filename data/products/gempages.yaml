@@ -1,0 +1,20 @@
+id: gempages
+name: "GemPages"
+categories: [ecommerce]
+types: [shop-page-builder]
+kind: service
+operator: gemcommerce
+website: https://gempages.net
+description: "Page and funnel builder for Shopify shops."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://gempages.net/pages/privacy
+    updated_at: 2026-12-14
+  - url: https://gempages.net/pages/tos
+    updated_at: 2026-12-14

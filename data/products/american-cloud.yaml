@@ -1,0 +1,23 @@
+id: american-cloud
+name: "American Cloud"
+brands: ["EGIHosting", "OpenColo"]
+categories: [hosting]
+types: [cloud-platform, colocation]
+kind: service
+operator: american-cloud-llc
+website: https://americancloud.com
+description: "Cloud servers and colocation in the United States."
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "egihosting.com now leads to American Cloud. The privacy policy says services are provided from data centres in the United States."
+sources:
+  - url: https://americancloud.com/about
+    updated_at: 2026-12-14
+  - url: https://americancloud.com/legal/privacy-policy
+    updated_at: 2026-12-14
+  - url: https://americancloud.com/products/data-center
+    updated_at: 2026-12-14

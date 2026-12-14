@@ -1,0 +1,18 @@
+id: zaslat
+name: Zaslat
+categories: [shipping]
+types: [shipping-platform]
+kind: service
+operator: zaslat-sro
+website: https://www.zaslat.cz
+description: Czech online portal that compares parcel carriers (including Balikovna, DPD, FedEx, GLS, PPL and UPS) for domestic and international shipping.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator and company ID are from the site. No data-location or sub-processor statement is published, so hosting is not recorded."
+sources:
+  - url: https://www.zaslat.cz/
+    updated_at: 2026-12-01

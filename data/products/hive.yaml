@@ -1,0 +1,18 @@
+id: hive
+name: Hive
+categories: [project-management]
+types: [project-management]
+kind: service
+operator: hive-technology
+website: https://hive.com
+description: Cloud project and work management platform with tasks, time tracking and collaboration.
+hosting: [US]
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says personal information may be stored or processed on US servers; the hosting provider is not named. Encryption level is not documented."
+sources:
+  - url: https://www.hive.com/privacy-policy/
+    updated_at: 2026-11-25

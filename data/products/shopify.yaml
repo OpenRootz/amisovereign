@@ -1,0 +1,31 @@
+id: shopify
+name: Shopify
+brands: [Shopify Plus]
+categories: [ecommerce]
+types: [online-shop]
+kind: service
+operator: shopify
+website: https://www.shopify.com
+description: Hosted e-commerce platform for building online stores.
+hosting: [CA, US]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://help.shopify.com/en/manual/privacy-and-security/privacy/subprocessors", updated_at: 2026-11-25 }]
+  - org: google
+    role: hosting
+    data: content
+    notes: Shopify rebalances storage across Google Cloud Platform regions.
+    sources: [{ url: "https://help.shopify.com/en/manual/privacy-and-security/privacy/international-data-transfers/onward-transfers", updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Merchants can choose a European hosting location for store, order and customer data (EEA, UK or Switzerland, exact country not named); otherwise North America. The EEA is not a single country, so it is noted here only. Processing can occur in Canada and the US regardless.
+sources:
+  - url: https://help.shopify.com/en/manual/privacy-and-security/privacy/international-data-transfers/onward-transfers
+    updated_at: 2026-11-25
+  - url: https://www.shopify.com/investors/resources
+    updated_at: 2026-11-25

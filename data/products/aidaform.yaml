@@ -1,0 +1,24 @@
+id: aidaform
+name: "AidaForm"
+categories: [forms]
+types: [form-builder, survey]
+kind: service
+operator: komorebi
+website: https://aidaform.com
+description: "Online form and survey builder."
+hosting: [DE, US, IE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Privacy policy says the service runs on AWS; regions are Frankfurt, US and Ireland as stated in the privacy policy."
+    sources: [{ url: "https://aidaform.com/privacy-policy.html", updated_at: 2026-12-02 }]
+encryption: unknown
+hosting_mode: customer-choice
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The AidaForm privacy policy says EU/EEA, UK and Swiss customers' account and form data are stored in Frankfurt (AWS eu-central-1). Other customers' account data is in the USA or Ireland, and form data follows the data centre selected per form (Germany, or Global = US or Ireland). Hosted on AWS."
+sources:
+  - url: https://aidaform.com/privacy-policy.html
+    updated_at: 2026-12-02

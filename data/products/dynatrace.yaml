@@ -1,0 +1,35 @@
+id: dynatrace
+name: Dynatrace
+categories: [monitoring]
+types: [observability]
+kind: service
+operator: dynatrace-inc
+website: https://www.dynatrace.com
+description: Observability and application performance monitoring platform with AI-based root cause analysis.
+hosting: [US, IE, AU, GB, DE, NL, CA, BR, SG, IN, JP, IL, AE, CH]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://docs.dynatrace.com/docs/manage/data-privacy-and-security/data-security/data-security-controls", updated_at: 2026-12-02 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://docs.dynatrace.com/docs/manage/data-privacy-and-security/data-security/data-security-controls", updated_at: 2026-12-02 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://docs.dynatrace.com/docs/manage/data-privacy-and-security/data-security/data-security-controls", updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy page says Dynatrace is hosted in secure data centres but names no locations or sub-processor list. Listed company, no controlling owner recorded. A 2025-2026 take-private by Thoma Bravo is not confirmed. The docs page lists AWS, Azure and Google Cloud regions (Virginia, Oregon, Arizona, Ireland, Sydney, London, Frankfurt, Netherlands, Toronto, Sao Paulo, Singapore, Mumbai, Tokyo, Tel Aviv, Dubai, Zurich); countries are mapped from the regions here and regions marked on request are included, so the list is approximate and customer-selected."
+sources:
+  - url: https://docs.dynatrace.com/docs/manage/data-privacy-and-security/data-security/data-security-controls
+    updated_at: 2026-12-02
+  - url: https://www.dynatrace.com/company/legal/privacy/
+    updated_at: 2026-12-01
+  - url: https://ir.dynatrace.com/sec-filings/all-sec-filings/content/0000950170-24-013822/primary_doc.html
+    updated_at: 2026-12-01

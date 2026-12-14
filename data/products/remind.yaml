@@ -1,0 +1,34 @@
+id: remind
+name: Remind
+categories: [education]
+types: [school-communication]
+kind: service
+operator: parentsquare
+website: https://www.remind.com
+description: School-to-family messaging platform for teachers, parents and students; acquired by ParentSquare in late 2023.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://trust.parentsquare.com/subprocessors
+        updated_at: 2026-11-26
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://trust.parentsquare.com/subprocessors
+        updated_at: 2026-11-26
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Formerly Remind101. Remind Hub states compliance with the EU-US Data Privacy Framework for transfers to the US. The ParentSquare trust-centre sub-processor list (shared with Remind) names AWS and Google Cloud for 'Core ParentSquare/Remind application hosting' with no storage location. The ParentSquare security page states AWS hosting with US-based data storage and processing, but that covers the ParentSquare platform rather than the Remind product, and the Remind district terms allow storage in any country. The Remind privacy policy names no storage country and says a third party hosts databases without naming it. No Remind-specific hosting statement exists in public sources. Hosting is not recorded."
+sources:
+  - url: https://www.parentsquare.com/privacy
+    updated_at: 2026-11-25
+  - url: https://trust.parentsquare.com/subprocessors
+    updated_at: 2026-11-26
+  - url: https://www.businesswire.com/news/home/20231201458293/en
+    updated_at: 2026-11-25

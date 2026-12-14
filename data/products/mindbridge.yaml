@@ -1,0 +1,26 @@
+id: mindbridge
+name: MindBridge
+categories: [accounting]
+types: [audit]
+kind: service
+operator: mindbridge
+website: https://www.mindbridge.ai
+description: "AI-based audit and financial transaction analytics platform for auditors and finance teams."
+hosting: [EU, CA, US, AU]
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://trust.mindbridge.ai/, updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Trust Center names Microsoft Azure as a sub-processor. No hosting region is stated on the Trust Center pages. The privacy policy only says data may go to Canada, where MindBridge is located, which is not recorded as hosting. The Permitted sub-processors annex of the MindBridge Data Processing Addendum (undated, copyright 2026) lists Microsoft Azure hosting and running the application services with stated location 'EU, CAN, USA and AUS', so EU, CA, US and AU are recorded as hosting. This is weak evidence: the annex is undated, it is not the live trust centre, and no customer choice is stated."
+sources:
+  - url: https://www.mindbridge.ai/?p=1705
+    updated_at: 2026-12-02
+  - url: https://www.mindbridge.ai/about/
+    updated_at: 2026-11-25
+  - url: https://trust.mindbridge.ai/
+    updated_at: 2026-11-26

@@ -1,0 +1,18 @@
+id: shippit
+name: "Shippit"
+categories: [shipping]
+types: [shipping-platform]
+kind: service
+operator: shippit-pty-ltd
+website: https://www.shippit.com
+description: "Multi-carrier shipping and delivery management software."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://www.shippit.com/terms
+    updated_at: 2026-12-14

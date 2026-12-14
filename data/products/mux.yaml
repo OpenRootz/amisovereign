@@ -1,0 +1,18 @@
+id: mux
+name: Mux
+categories: [video]
+types: [video-hosting]
+kind: service
+operator: mux-inc
+website: https://www.mux.com
+description: Video API for encoding, hosting and streaming video for developers.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says 'we must transfer your data to the U.S. and process it there' to provide the service. Customer data is governed by a separate Data Processing Addendum, which was not confirmed."
+sources:
+  - url: https://mux.com/privacy
+    updated_at: 2026-12-01

@@ -1,0 +1,31 @@
+id: speakap
+name: Speakap
+categories: [knowledge]
+types: [employee-app]
+kind: service
+operator: speakap
+website: https://www.speakap.com
+description: Employee communication and onboarding platform from the Netherlands.
+hosting: [EU, US]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: "https://resources.speakap.com/hubfs/resources/en/Security-White-Paper-EN-Version-4.1.pdf"
+        updated_at: 2026-11-30
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator confirmed by imprint (Amsterdam). Privacy statement lists a hosting party but does not name it or give a location, and says data may go outside the EEA. No Speakap sub-processor list is published. The security white paper names AWS as sub-processor; its region is not documented. The security-compliance page says 'Speakap data is hosted in ISO 27001 certified data centers in the EU or US' with no transfer between regions, and the insight page 'Frontline employee communication platform security for CTOs' says 'With Speakap, you choose'. Hosting is set to EU and US as customer choice."
+sources:
+  - url: https://www.speakap.com/impressum
+    updated_at: 2026-11-30
+  - url: https://speakap.com/en/privacy
+    updated_at: 2026-11-30
+  - url: https://www.speakap.com/security-compliance
+    updated_at: 2026-12-05
+  - url: https://www.speakap.com/insights/frontline-employee-communication-platform-security-for-ctos
+    updated_at: 2026-12-05

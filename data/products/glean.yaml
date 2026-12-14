@@ -1,0 +1,36 @@
+id: glean
+name: Glean
+categories: [knowledge, ai]
+kind: service
+operator: glean
+website: https://www.glean.com
+description: Enterprise AI search and assistant that connects a company's apps and documents.
+hosting: [US]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    notes: "Cloud service provider and LLM provider; location listed as United States, customer may select another location."
+    sources: [{ url: https://www.glean.com/legal/subprocessors, updated_at: 2026-11-26 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: "Cloud service provider and LLM provider; location listed as United States, customer may select another location."
+    sources: [{ url: https://www.glean.com/legal/subprocessors, updated_at: 2026-11-26 }]
+  - org: aws
+    role: hosting
+    data: content
+    notes: Optional sub-processor for customers who choose AWS; location listed as United States, customer may select another location.
+    sources: [{ url: https://www.glean.com/legal/subprocessors, updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Glean's sub-processor page lists every entity with a United States location, and marks the cloud providers (AWS, Google, Microsoft) as customer-selectable ('customers have discretion to select a different Cloud Service Provider and location'). The page does not name the other locations on offer. Storage regions are otherwise referred to the Security & Architecture Hub (docs.glean.com/security/home). Also listed: Glean Search Technologies India Private Limited for remote support, security and debugging access. Customers can host Glean in their own cloud tenant."
+sources:
+  - url: https://trust.glean.com
+    updated_at: 2026-11-26
+  - url: https://www.glean.com/legal/subprocessors
+    updated_at: 2026-11-26
+  - url: https://glean.com/privacy-policy
+    updated_at: 2026-11-25

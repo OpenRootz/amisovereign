@@ -1,0 +1,20 @@
+id: recurly
+name: "Recurly"
+categories: [payments]
+types: [subscription-billing]
+kind: service
+operator: recurly-inc
+website: https://recurly.com
+description: "Subscription billing and recurring revenue management platform for subscription businesses."
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Ownership unclear (Accel-KKR investor; a secondary source calls it a subsidiary without naming a parent). The privacy policy says the Services are hosted and operated in the United States on U.S. servers unless otherwise agreed, so hosting is US. No data centre or cloud provider is named, and no sub-processor list is published."
+sources:
+  - url: https://recurly.com/legal/privacy/
+    updated_at: 2026-12-02
+  - url: https://www.accel-kkr.com/portfolio-company/recurly/
+    updated_at: 2026-12-01

@@ -1,0 +1,18 @@
+id: sylius
+name: Sylius
+categories: [ecommerce]
+types: [online-shop, enterprise-shop]
+kind: software
+operator: sylius
+website: https://sylius.com
+description: Open-source headless e-commerce platform built on Symfony, developed by Sylius with a Poznań headquarters.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+notes: "Licence not confirmed (the repository is linked from the project page); not recorded. Legal entity behind the project not confirmed."
+sources:
+  - url: https://sylius.com/
+    updated_at: 2026-12-01

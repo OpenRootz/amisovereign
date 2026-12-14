@@ -1,0 +1,20 @@
+id: happy-returns
+name: "Happy Returns"
+categories: [shipping]
+types: [returns]
+kind: service
+operator: happy-returns-llc
+website: https://happyreturns.com
+description: "Returns software and reverse logistics for online shops."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://happyreturns.com/
+    updated_at: 2026-12-14
+  - url: https://happyreturns.com/terms
+    updated_at: 2026-12-14

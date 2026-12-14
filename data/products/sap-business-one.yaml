@@ -1,0 +1,20 @@
+id: sap-business-one
+name: SAP Business One
+categories: [erp]
+types: [erp]
+kind: software
+operator: sap
+website: https://www.sap.com/products/erp/business-one.html
+description: ERP for small and midsize businesses, installed on customer servers, with cloud deployments via SAP-run data centers or partner hosting.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "The main offering is the on-premise product under perpetual licence; a cloud version is sold with hosting by partners or SAP data centers. Who hosts the cloud version and in which countries is not documented."
+sources:
+  - url: https://assets.cdn.sap.com/agreements/leveled-partner-agreements/rup/sap-partneredge-run-business-one-cloud-specific-terms-and-conditions-apj-english-v6-2021.pdf
+    updated_at: 2026-11-25
+  - url: https://www.dbta.com/Editorial/News-Flashes/SAP-Allows-Business-One-Cloud-to-Run-on-Data-Centers-Powered-by-SAP-107617.aspx
+    updated_at: 2026-11-25

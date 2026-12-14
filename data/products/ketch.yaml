@@ -1,0 +1,18 @@
+id: ketch
+name: Ketch
+categories: [consent]
+types: [consent-management]
+kind: service
+operator: ketch
+website: https://ketch.com
+description: Privacy infrastructure SaaS covering consent management, data mapping and data subject requests.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Privacy policy says personal information is transferred to and stored by Ketch in the US. Affiliates Ketch Kloud Limited (England and Wales) and Ketch Kloud India Private Limited may process data, and the policy says processing may occur in their locations and at third parties (not named). Hosting provider not named. Users may request a copy in a portable, commonly used format; product self-export format not documented.
+sources:
+  - url: https://ketch.com/privacy-policy
+    updated_at: 2026-11-25

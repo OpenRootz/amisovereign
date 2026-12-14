@@ -1,0 +1,20 @@
+id: yandex-cloud
+name: Yandex Cloud
+categories: [hosting]
+types: [cloud-platform]
+kind: service
+operator: yandex-llc
+website: https://yandex.cloud
+description: Cloud computing platform of Yandex, run from Russian data centres.
+hosting: [RU]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "A 2024 DCD report says the Russian Yandex entity runs five data centres in Russia. Nebius, the former Yandex N.V., split off in 2024; its Finnish site is not part of Yandex Cloud. The owner of Yandex LLC is not recorded."
+sources:
+  - url: https://yandex.cloud/en/docs/overview/
+    updated_at: 2026-12-01
+  - url: https://www.datacenterdynamics.com/en/news/yandexs-european-operation-rebrands-to-nebius-company-plans-data-center-expansion-for-gpu-cloud/
+    updated_at: 2026-12-01

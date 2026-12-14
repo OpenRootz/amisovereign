@@ -1,0 +1,22 @@
+id: anedot
+name: Anedot
+categories: [nonprofit]
+types: [donations]
+kind: service
+operator: anedot-inc
+website: https://www.anedot.com
+description: Donation and fundraising platform for churches and nonprofits, with privacy-focused donor pages.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says data is shared only with the organization the donor gave to, and that data is stored on secure servers in the U.S. It names no hosting or cloud provider. Hosting is US."
+sources:
+  - url: https://www.anedot.com/privacy
+    updated_at: 2026-12-02
+  - url: https://www.anedot.com/contact
+    updated_at: 2026-12-02
+  - url: https://www.anedot.com/privacy-policy
+    updated_at: 2026-12-02

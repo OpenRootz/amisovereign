@@ -1,0 +1,21 @@
+id: colis-prive
+name: Colis Prive
+brands: [Colis Prive France]
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: colis-prive
+website: https://www.colisprive.fr
+description: "French last-mile parcel delivery service, owned by CMA CGM since 2022."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The legal notice gives no shareholder. It says the website is hosted by OVH (no country stated). The privacy policy names only partners that host the website and says data is stored in a secure environment without a location. No sub-processor list is published and no customer-data storage location is stated, so hosting is not recorded."
+sources:
+  - url: https://colisprive.fr/en/mentions-legales/
+    updated_at: 2026-12-01
+  - url: https://www.cmacgm-group.com/en/news-media/cma-cgm-group-expanding-last-mile-logistics-colis-prive
+    updated_at: 2026-12-01

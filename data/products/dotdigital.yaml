@@ -1,0 +1,28 @@
+id: dotdigital
+name: Dotdigital
+categories: [marketing, email-sending]
+types: [marketing-automation, newsletter]
+kind: service
+operator: dotdigital-group
+website: https://dotdigital.com
+description: "Omnichannel marketing automation platform."
+hosting: [IE, NL, SE, EU, US, AU]
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://dotdigital.com/trust-center/", updated_at: 2026-11-26 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://dotdigital.com/trust-center/", updated_at: 2026-11-26 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Trust center: data is stored in a region set by the account location. EU region uses Azure North Europe (Ireland), West Europe (Netherlands) and Sweden plus Google's Europe region (country not named); US region uses Azure Central US and East US 2 plus Google Americas; Australia region uses Azure Australia East/South East and Google Sydney."
+sources:
+  - url: "https://www.londonstockexchange.com/news-article/DOTD/acquisition-of-alia/17486332"
+    updated_at: 2026-11-25
+  - url: "https://dotdigital.com/trust-center/"
+    updated_at: 2026-11-26

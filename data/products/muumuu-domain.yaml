@@ -1,0 +1,20 @@
+id: muumuu-domain
+name: MuuMuu Domain
+categories: [dns]
+types: [domain-registrar]
+kind: service
+operator: gmo-pepabo
+website: https://www.muumuu-domain.com
+description: "Japanese domain registration and management service run by GMO Pepabo since 2004."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Listed in GMO Pepabo's hosting segment. No storage location is documented in public sources, so hosting is not recorded."
+sources:
+  - url: https://pdf.pepabo.com/other/pepabo_company_information_e.pdf
+    updated_at: 2026-12-01
+  - url: https://gmo.jp/en/service/search/1
+    updated_at: 2026-12-01

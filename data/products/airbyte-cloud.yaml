@@ -1,0 +1,21 @@
+id: airbyte-cloud
+name: Airbyte Cloud
+brands: [Airbyte]
+categories: [data]
+types: [data-integration]
+kind: service
+operator: airbyte
+website: https://airbyte.com
+description: Hosted data integration (ELT) service that syncs data from sources into warehouses and lakes.
+hosting: [US]
+hosting_mode: customer-choice
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [airbyte]
+notes: "Region is chosen per workspace (US or EU). The control plane runs in the US. Enterprise Flex keeps records in the customer's own infrastructure. Cloud sub-processors are not named on the security page."
+sources:
+  - url: https://airbyte.com/security
+    updated_at: 2026-11-25

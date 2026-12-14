@@ -1,0 +1,32 @@
+id: tawk-to
+name: tawk.to
+categories: [support]
+types: [live-chat]
+kind: service
+operator: tawk-to-inc
+website: https://www.tawk.to
+description: Free live chat widget for websites, operated by tawk.to inc.
+hosting: [US, IE]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator tawk.to inc. (Nevada, US). The privacy policy says 'we do all processing in the United States', which is processing wording, not a storage statement. The current sub-processor list names DigitalOcean (data hosting) and AWS (data hosting and email, in USA and Ireland) as the data-hosting locations, so hosting is US and IE."
+dependencies:
+  - org: digitalocean
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.tawk.to/data-protection/sub-processors/", updated_at: 2026-12-02 }]
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.tawk.to/data-protection/sub-processors/", updated_at: 2026-12-02 }]
+sources:
+  - url: https://www.tawk.to/terms-of-service/
+    updated_at: 2026-12-01
+  - url: https://www.tawk.to/gdpr/
+    updated_at: 2026-12-01
+  - url: https://www.tawk.to/privacy-policy/
+    updated_at: 2026-12-02
+  - url: https://www.tawk.to/data-protection/sub-processors/
+    updated_at: 2026-12-02

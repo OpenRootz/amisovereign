@@ -1,0 +1,23 @@
+id: uk2
+name: UK2
+brands: [UK2 Group, UK2.net]
+categories: [hosting, dns]
+types: [web-hosting, domain-registrar]
+kind: service
+operator: uk-2-limited
+website: https://www.uk2.net
+description: UK2 is a UK web hosting and domain provider run by UK-2 Limited, a Leeds-registered company.
+hosting: [GB]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting country GB comes from the privacy policy: personal data and payment information are stored on databases located in the UK. That statement covers UK2's own customer data; it does not say where hosted website files are stored, so GB is listed with that caveat. Your.Online acquisition (2 Feb 2026) recorded as company news, no owner. UK2 Group's other brands (Midphase, Westhost, Resell.Biz) are not recorded."
+sources:
+  - url: https://www.uk2.net/terms-and-conditions/privacy-policy/
+    updated_at: 2026-12-02
+  - url: https://www.uk2.net/contact-us/
+    updated_at: 2026-12-02
+  - url: https://your.online/uk2-group-joins-your-online/
+    updated_at: 2026-12-02

@@ -1,0 +1,24 @@
+id: mapbox
+name: Mapbox
+categories: [maps]
+types: [maps-api]
+kind: service
+operator: mapbox-inc
+website: https://www.mapbox.com
+description: Map tiles, SDKs, geocoding, routing and traffic data for developers.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.mapbox.com/legal/privacy
+        updated_at: 2026-12-01
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy: primary storage in AWS in the United States; CDN caching in regions outside the US; Mapbox says it cannot limit processing to Europe."
+sources:
+  - url: https://www.mapbox.com/legal/privacy
+    updated_at: 2026-12-01

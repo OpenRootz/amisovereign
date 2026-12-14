@@ -1,0 +1,27 @@
+id: five9
+name: Five9
+categories: [telephony]
+types: [contact-centre]
+kind: service
+operator: five9
+website: https://www.five9.com
+description: "Cloud contact centre platform."
+hosting: [US, GB, DE, NL, IN, CA]
+hosting_mode: customer-choice
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://documentation.five9.com/bundle/technical-reqs/page/technical-reqs/network/other-VoIP-services/five9-internet-domains-and-ip-addresses.htm", updated_at: 2026-11-26 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Five9's domains and IP page maps data centres to regional domains: US (Santa Clara, Atlanta), UK (London), EU (Frankfurt and a Google Cloud site in the Netherlands), India (Delhi, Mumbai) and Canada (five9.ca); EU and UK share some resources for redundancy. The 2023 10-K also named Australia, which the newer page does not list."
+sources:
+  - url: "https://finviz.com/news/417780/five9-to-acquire-level-ai-advancing-ai-powered-cx-platform"
+    updated_at: 2026-11-25
+  - url: "https://www.five9.com/news/news-releases/five9-extends-emea-footprint-expansion-data-centers-frankfurt-and-amsterdam"
+    updated_at: 2026-11-26
+  - url: "https://documentation.five9.com/bundle/technical-reqs/page/technical-reqs/network/other-VoIP-services/five9-internet-domains-and-ip-addresses.htm"
+    updated_at: 2026-11-26

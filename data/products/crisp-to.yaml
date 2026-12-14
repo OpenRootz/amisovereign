@@ -1,0 +1,22 @@
+id: crisp-to
+name: crisp.to
+categories: [marketing]
+types: [link-shortener]
+kind: service
+operator: devspace-hub-srl
+website: https://crisp.to
+description: QR codes, short links and link-in-bio pages that do not expire.
+hosting: []
+dependencies:
+  - org: cloudflare
+    role: hosting
+    data: metadata
+    sources: [{ url: https://docs.crisp.to/privacy/, updated_at: 2026-11-30 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names Cloudflare for hosting, storage, network and analytics, without a country. Stripe handles payments. No country or sub-processor list is given for crisp.to. The crisp.chat sub-processor list (DigitalOcean, Scaleway, AWS) belongs to Crisp, a France-based vendor, and does not apply to crisp.to. Hosting is not recorded."
+sources:
+  - url: https://docs.crisp.to/privacy/
+    updated_at: 2026-11-30

@@ -1,0 +1,20 @@
+id: 1c-bitrix
+name: 1C-Bitrix
+categories: [cms, ecommerce]
+types: [cms, online-shop, enterprise-shop]
+kind: software
+operator: 1c-bitrix
+website: https://www.1c-bitrix.ru
+description: Commercial Russian CMS and e-commerce platform that you install and run on your own server.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+dependencies: []
+notes: Licensed commercially per editions; a Bitrix24 on-premise product also exists. Vendor is a Russian company; sanctions listings exist for the company and its director. Ownership unresolved.
+sources:
+  - url: https://www.1c-bitrix.ru/download/law/eula_bus.pdf
+    updated_at: 2026-11-25
+  - url: https://habr.com/ru/companies/trinion/articles/315538
+    updated_at: 2026-11-25

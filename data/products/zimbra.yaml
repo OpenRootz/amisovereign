@@ -1,0 +1,20 @@
+id: zimbra
+name: Zimbra
+categories: [mailbox]
+types: [mail-server]
+kind: software
+operator: synacor
+website: https://www.zimbra.com
+description: Open-source email, calendar and collaboration server suite, sold commercially by Synacor and runnable on Linux servers.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+notes: "Described as an open-source email, calendaring and collaboration software suite that runs on many Linux distributions (Wikipedia). Synacor is the owner of Zimbra per Wikipedia (acquired 2015). Licence and any hosted-service data locations are not documented; the SaaS/ISP-hosted variant is not covered here."
+sources:
+  - url: https://en.wikipedia.org/wiki/Zimbra
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Synacor
+    updated_at: 2026-12-01

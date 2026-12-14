@@ -1,0 +1,20 @@
+id: cryptpad-fr
+name: CryptPad.fr
+categories: [office, cloud-storage]
+types: [office-suite, cloud-storage]
+kind: service
+operator: xwiki-sas
+website: https://cryptpad.fr
+description: Flagship hosted CryptPad instance run by XWiki SAS.
+hosting: [FR]
+dependencies: []
+encryption: e2e
+open_source: full
+license: AGPL-3.0
+self_hostable: false
+data_export: open-format
+related: [cryptpad]
+notes: "CryptPad.fr is hosted in France by XWiki SAS and is subject to French law. The hosting provider is not named."
+sources:
+  - url: https://cryptpad.fr
+    updated_at: 2026-11-30

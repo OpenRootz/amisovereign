@@ -1,0 +1,32 @@
+id: onlyoffice-docspace
+name: ONLYOFFICE DocSpace
+brands: [ONLYOFFICE DocSpace Cloud]
+categories: [office, cloud-storage]
+types: [office-suite, cloud-storage]
+kind: service
+operator: ascensio-system-sia
+website: https://www.onlyoffice.com
+description: Collaboration room platform with document editing and file sharing, offered as a hosted cloud and as a self-hosted product.
+hosting: [DE, US]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Privacy policy states Amazon AWS cloud storage holds user files; location follows the Portal region chosen by the portal admin at setup.
+    sources:
+      - url: https://www.onlyoffice.com/privacy.aspx
+        updated_at: 2026-11-26
+encryption: at-rest
+open_source: open-core
+self_hostable: true
+data_export: unknown
+related: [onlyoffice-docs]
+notes: "Privacy policy lists portal regions EU (Germany) and US West (Oregon), set by the portal administrator at initial setup. Data export is not confirmed. Self-hosted DocSpace is an option but its licence terms are not confirmed."
+sources:
+  - url: https://www.onlyoffice.com/privacy.aspx
+    updated_at: 2026-11-26
+  - url: https://en.wikipedia.org/wiki/OnlyOffice
+    updated_at: 2026-11-25
+  - url: https://onlyoffice.com/blog/2026/04/onlyfacts-about-onlyoffice
+    updated_at: 2026-11-25

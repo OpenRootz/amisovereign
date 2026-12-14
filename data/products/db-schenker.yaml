@@ -1,0 +1,19 @@
+id: db-schenker
+name: "DB Schenker"
+brands: [DB Schenker AG]
+categories: [shipping]
+types: [freight-forwarding]
+kind: service
+operator: dsv
+website: https://www.dsv.com
+description: "Freight forwarding and logistics brand, now owned by DSV after the April 2025 acquisition from Deutsche Bahn."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Brand operated under DSV. The DSV privacy notice (dbschenker.com is merged into DSV.com) names no providers and no storage location, only possible transfers outside the EU/EEA. DSV lists for other products do not apply, so hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/DSV_(company)
+    updated_at: 2026-12-01

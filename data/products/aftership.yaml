@@ -1,0 +1,32 @@
+id: aftership
+name: AfterShip
+categories: [shipping]
+types: [parcel-tracking]
+kind: service
+operator: aftership-ltd
+website: https://www.aftership.com
+description: Parcel tracking and post-purchase platform used by online retailers.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://aftership.com/legal/gdpr
+        updated_at: 2026-12-01
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://aftership.com/legal/gdpr
+        updated_at: 2026-12-01
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "GDPR page says services run on Google Cloud and AWS infrastructure in the United States. Subprocessor list shows Alibaba Cloud (Hong Kong) used only for SMS in China."
+sources:
+  - url: https://aftership.com/legal/gdpr
+    updated_at: 2026-12-01
+  - url: https://aftership.com/legal/privacy-for-end-users
+    updated_at: 2026-12-01

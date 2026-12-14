@@ -1,0 +1,24 @@
+id: hypervault
+name: "Hypervault"
+categories: [hosting]
+types: [cloud-platform]
+kind: service
+operator: gts-data
+website: https://hypervault.com
+description: "Belgian cloud service operated by GTS DATA B.V."
+hosting: [EU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The security page says: 'We store your encrypted data exclusively on servers located in high-security datacenters within the European Union.' It names no country, so hosting is the EU bloc. The GDPR page names no storage location, hosting provider or sub-processor, and no sub-processor list is published."
+sources:
+  - url: https://hypervault.com/gdpr
+    updated_at: 2026-12-02
+  - url: https://hypervault.com/terms-of-service
+    updated_at: 2026-12-02
+  - url: https://hypervault.com/gdpr-compliance
+    updated_at: 2026-12-02
+  - url: https://hypervault.com/security
+    updated_at: 2026-12-05

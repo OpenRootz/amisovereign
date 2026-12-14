@@ -1,0 +1,18 @@
+id: schoology
+name: Schoology
+categories: [education]
+types: [learning-management]
+kind: service
+operator: powerschool
+website: https://www.schoology.com
+description: Learning management system for K-12 and higher education, owned by PowerSchool.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Acquired by PowerSchool in 2019. Neither the PowerSchool nor the Schoology help and privacy pages list Schoology hosting locations or sub-processors, and no Schoology sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/Schoology
+    updated_at: 2026-11-25

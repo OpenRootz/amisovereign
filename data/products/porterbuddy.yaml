@@ -1,0 +1,18 @@
+id: porterbuddy
+name: Porterbuddy
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: instabox-norway-as
+website: https://www.porterbuddy.com
+description: Norwegian home-delivery service for online orders with delivery-time choice, SMS tracking and contactless delivery.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator name from a footer link on the site; the legal page is not covered here. Site links legal pages to instabee.com; group ownership is not confirmed. No Porterbuddy sub-processor list is published (the Porter help article concerns a different company). Hosting is not recorded."
+sources:
+  - url: https://www.porterbuddy.com/
+    updated_at: 2026-12-01

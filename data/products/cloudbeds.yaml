@@ -1,0 +1,18 @@
+id: cloudbeds
+name: Cloudbeds
+categories: [hospitality]
+types: [hotel-management, vacation-rental]
+kind: service
+operator: cloudbeds
+website: https://www.cloudbeds.com
+description: Cloud property management system and booking engine for hotels and vacation rentals, run by Digital Arbitrage, Inc. (d/b/a Cloudbeds) of San Diego.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Privacy policy says the sites are hosted in and provided from the United States but data may move to other countries and service providers may operate abroad. No cloud or hosting provider or sub-processor named. Encryption described only for in-transit booking data (SSL).
+sources:
+  - url: https://www.cloudbeds.com/privacy-policy/
+    updated_at: 2026-11-25

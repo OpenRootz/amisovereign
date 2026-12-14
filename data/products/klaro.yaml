@@ -1,0 +1,21 @@
+id: klaro
+name: Klaro!
+categories: [consent]
+types: [consent-management]
+kind: software
+operator: kiprotect-gmbh
+website: https://klaro.org
+description: Open-source consent manager you self-host on your site; KIProtect also sells a hosted Company plan.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: BSD-3-Clause
+self_hostable: true
+data_export: unknown
+notes: "Hosted SaaS plan by KIProtect (EUR 79/mo annual or EUR 99/mo monthly, per its pricing page) is not separately listed as a product. The hosted service's hosting locations are not documented. The README gives the licence as BSD-3; the exact SPDX identifier is not confirmed."
+sources:
+  - url: https://github.com/kiprotect/klaro
+    updated_at: 2026-11-25
+  - url: https://klaro.org/resources/privacy
+    updated_at: 2026-11-25

@@ -1,0 +1,19 @@
+id: ultradns
+name: UltraDNS
+brands: [Vercara UltraDNS]
+categories: [dns]
+types: [dns-hosting]
+kind: service
+operator: digicert
+website: https://vercara.digicert.com/
+description: Managed DNS service from Vercara, which the site describes as a DigiCert company.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Vercara site header reads a DigiCert company. Storage locations are not documented. No UltraDNS sub-processor list is published. The DigiCert sub-processor list (digicert.com/content/dam/digicert/pdfs/legal/sub-processor-list.pdf) names AWS for 'Manage data storage, operations, and reporting' with no region and no statement about UltraDNS, so hosting is not recorded."
+sources:
+  - url: https://vercara.digicert.com/
+    updated_at: 2026-12-01

@@ -1,0 +1,33 @@
+id: spotler
+name: Spotler
+brands: [Flowmailer, Spotler SendPro]
+categories: [email-sending]
+types: [transactional-email, newsletter]
+kind: service
+operator: spotler-group
+website: https://spotler.com
+description: Email marketing, automation and transactional email platform; Flowmailer is now part of Spotler under the SendPro name.
+hosting: []
+dependencies:
+  - org: digital-realty-trust
+    role: hosting
+    data: content
+    sources: [{ url: "https://trust.spotler.com/?p=1239", updated_at: 2026-12-02 }]
+  - org: equinix
+    role: hosting
+    data: content
+    sources: [{ url: "https://trust.spotler.com/?p=1239", updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Spotler privacy policy names no hosting country and no owner; it names only AI and analytics processors, mostly without locations. The Flowmailer platform was merged into Spotler (per the Spotler site). Owner not confirmed; secondary sources show investors but no controlling holder. The Flowmailer compliance page (redirected to spotler.com/compliance) shows only a 'Hosted in Europe' badge with no location, and it covers one sub-brand anyway. The Spotler trust page lists sub-processors per product; the Spotler SendPro section (Flowmailer platform, now SendPro) names Digital Realty and Equinix data centres in The Netherlands for hosting and data storage, but that covers the SendPro sub-brand only. Iron Mountain AMS-1 is also listed. The trust page https://trust.spotler.com/connect-data-security-policy says the databases and applications of Spotler Connect (a separate data-driven marketing product, not the SendPro email platform this entry covers) are hosted in AWS Frankfurt; that is one product only. Hosting is not recorded for this entry."
+sources:
+  - url: https://spotler.com/flowmailer-now-sendpro
+    updated_at: 2026-12-01
+  - url: https://www.spotler.com/privacy-policy
+    updated_at: 2026-12-01
+  - url: https://spotler.com/compliance?popup=flowmailer-en
+    updated_at: 2026-12-02
+  - url: https://trust.spotler.com/?p=1239
+    updated_at: 2026-12-02

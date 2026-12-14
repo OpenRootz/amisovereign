@@ -1,0 +1,22 @@
+id: wesendit
+name: "WeSendit"
+categories: [cloud-storage]
+types: [file-transfer]
+kind: service
+operator: wesendit-media
+website: https://www.wesendit.com
+description: "Swiss file-transfer service."
+hosting: [CH]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The sub-processor page does not name the sub-processors. The data-sovereignty page says storage depends on the cloud, node-network or multivendor model and names no countries or providers; it also mentions storage via the WeSendit Node Network or third-party providers. The Terms of Use say 'Please be advised the Services are hosted in Switzerland', so hosting is CH. The sub-processor page names no hosting provider, so no dependency is recorded."
+sources:
+  - url: https://www.wesendit.com/explore/en/legal/sub-processors
+    updated_at: 2026-12-02
+  - url: https://www.wesendit.com/explore/en/legal/data-sovereignty
+    updated_at: 2026-12-02
+  - url: https://www.wesendit.com/terms-of-use
+    updated_at: 2026-12-05

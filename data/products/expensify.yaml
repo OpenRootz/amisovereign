@@ -1,0 +1,25 @@
+id: expensify
+name: Expensify
+categories: [accounting]
+types: [expense-management]
+kind: service
+operator: expensify
+website: https://www.expensify.com
+description: Expense reporting, receipt capture and corporate card management.
+hosting: [US]
+dependencies:
+  - org: openai
+    role: ai
+    data: content
+    notes: "Privacy policy says OpenAI receives member-generated content to help ensure compliance with the Acceptable Use Policy."
+    sources: [{ url: https://www.expensify.com/privacy, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says European user data is stored on servers in the United States. Payment partners (PayPal, The Bancorp Bank) are omitted because they are not listed as data hosts."
+sources:
+  - url: https://www.expensify.com/privacy
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Expensify
+    updated_at: 2026-11-25

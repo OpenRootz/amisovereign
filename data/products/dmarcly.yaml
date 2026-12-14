@@ -1,0 +1,22 @@
+id: dmarcly
+name: DMARCLY
+categories: [security]
+types: [dmarc]
+kind: service
+operator: sbit-group-llc
+website: https://dmarcly.com
+description: "DMARC monitoring and SPF flattening service for email senders."
+hosting: [US, DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator from the homepage footer (SBIT Group, LLC, Seattle address on the contact page). The privacy text names US servers (Fremont, California) and EU servers (Frankfurt, Germany); the EU host is eu.dmarcly.com. Not the same product as DMARC Report (DuoCircle LLC). Secondary sources disagree on the seat (Delaware, Ohio, Seattle)."
+sources:
+  - url: https://dmarcly.com/privacy
+    updated_at: 2026-12-02
+  - url: https://dmarcly.com/contact
+    updated_at: 2026-12-02
+  - url: https://dmarcly.com/
+    updated_at: 2026-12-02

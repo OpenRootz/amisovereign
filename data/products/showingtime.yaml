@@ -1,0 +1,21 @@
+id: showingtime
+name: ShowingTime
+brands: [ShowingTime+, Showing Suite]
+categories: [real-estate]
+types: [showing-scheduling]
+kind: service
+operator: showingtime-com
+website: https://showingtime.com
+description: Showing-appointment management and market-stats software for residential real estate, owned by Zillow Group.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy notice (showingtime.com/privacy-policy redirects to zillow-workspace.com/privacy) says personal data of users in Canada 'will be processed in the United States'. This is a processing statement, not a data-centre location; US is recorded on that basis. The security page gives no storage location. Cloud provider and sub-processors are not named."
+sources:
+  - url: https://showingtime.com/our-story
+    updated_at: 2026-11-25
+  - url: https://zillow-workspace.com/privacy
+    updated_at: 2026-11-26

@@ -1,0 +1,22 @@
+id: skilljar
+name: Skilljar
+categories: [education]
+types: [corporate-training]
+kind: service
+operator: skilljar-inc
+website: https://www.skilljar.com
+description: Customer education and training platform.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.skilljar.com/security, updated_at: 2026-12-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Security page: Skilljar only processes data in the United States and stores it via Amazon Web Services."
+sources:
+  - url: https://www.skilljar.com/security
+    updated_at: 2026-12-01

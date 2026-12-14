@@ -1,0 +1,20 @@
+id: brex
+name: Brex
+categories: [accounting, banking]
+types: [expense-management, business-banking]
+kind: service
+operator: brex
+website: https://www.brex.com
+description: Corporate cards, spend management and business banking for companies.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Brex privacy policy says its primary data centres are in the United States, and that personal information may also be processed in other countries where Brex, its affiliates or service providers operate. Company Data is governed by a DPA not confirmed. Full sub-processor list is in the Trust Center, not confirmed. Owned by Capital One since April 2026."
+sources:
+  - url: https://www.brex.com/legal/privacy
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Brex
+    updated_at: 2026-11-25

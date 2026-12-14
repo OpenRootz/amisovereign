@@ -1,0 +1,18 @@
+id: pflogistics
+name: "PFLogistics"
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: parcel-freight-logistics
+website: https://pflogistics.com.au
+description: "Australian parcel and freight carrier."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://pflogistics.com.au/terms-and-conditions
+    updated_at: 2026-12-14

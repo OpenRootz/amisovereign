@@ -1,0 +1,20 @@
+id: forcepoint-email-security
+name: Forcepoint Email Security
+categories: [security]
+types: [email-security]
+kind: service
+operator: forcepoint
+website: https://www.forcepoint.com
+description: Cloud and on-premises email security for threat protection and data loss prevention, from Forcepoint.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Owner Francisco Partners per Wikipedia (2021 purchase from RTX). The Forcepoint privacy policy does not state cloud service data location or providers (only SCCs and a DPPM reference). The Forcepoint sub-processor list (September 2024, for Forcepoint Products generally, not Email Security specifically) names Amazon and Microsoft cloud services and co-location data centre providers with no storage country, so no dependency is recorded. The data-security compliance page names no storage location. Hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/Forcepoint
+    updated_at: 2026-12-01
+  - url: https://forcepoint.com/sites/default/files/2024-09/datasheet-forcepoint-sub-processors-list-Sep24-en.pdf
+    updated_at: 2026-12-02

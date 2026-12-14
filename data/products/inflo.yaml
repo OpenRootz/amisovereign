@@ -1,0 +1,27 @@
+id: inflo
+name: Inflo
+categories: [accounting]
+types: [audit]
+kind: service
+operator: inflo-group
+website: https://inflo.com
+description: "AI-assisted digital audit platform for accounting firms."
+hosting: [IE, NL, US, CA, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://inflo.com/security, updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The security page says all data is hosted and processed within Microsoft Azure data centres in several regions, with each Inflo instance assigned to a dedicated database, and that data is replicated and backed up within Azure. Inflo's own security page (archived 2026-08-08) lists per-instance Azure data centres: EMEA North Europe (Ireland) with backup West Europe (Netherlands); US West US 2 (Washington) with backup West Central US (Wyoming); Canada and Latin America Canada Central (Toronto) with backup Canada East (Quebec City); APAC Australia East (New South Wales) with backup Australia Southeast (Victoria). The instance is chosen by region, so hosting is customer-choice and lists the countries of the primary and backup sites."
+sources:
+  - url: https://web.archive.org/web/20260808220806/https://inflo.com/security/
+    updated_at: 2026-08-08
+  - url: https://inflo.com/
+    updated_at: 2026-11-25
+  - url: https://inflo.com/security
+    updated_at: 2026-11-26

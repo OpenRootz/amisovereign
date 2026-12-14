@@ -1,0 +1,19 @@
+id: 6sense
+name: 6sense
+brands: [6sense Revenue AI]
+categories: [marketing, crm]
+types: [account-based-marketing, sales-intelligence]
+kind: service
+operator: 6sense-insights-inc
+website: https://6sense.com
+description: Account-based marketing and sales platform that uses buyer intent data to identify accounts.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says personal information may be stored in the United States, in the cloud, on its servers or on affiliate or third-party servers. The US is the only country named; no EU storage location is stated."
+sources:
+  - url: https://6sense.com/privacy-policy/
+    updated_at: 2026-12-01

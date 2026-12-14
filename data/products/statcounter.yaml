@@ -1,0 +1,18 @@
+id: statcounter
+name: StatCounter
+categories: [analytics]
+types: [web-analytics]
+kind: service
+operator: statcounter
+website: https://statcounter.com
+description: Free and paid web traffic analytics service with a visitor counter and a public global market-share dataset.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting locations are not documented in public sources, and no sub-processor list is published. Operator is Dublin-based; legal entity not confirmed."
+sources:
+  - url: https://en.wikipedia.org/wiki/StatCounter
+    updated_at: 2026-12-01

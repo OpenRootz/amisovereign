@@ -1,0 +1,28 @@
+id: harness
+name: Harness
+categories: [developer]
+types: [ci-cd, feature-flags]
+kind: service
+operator: harness
+website: https://www.harness.io
+description: Software delivery platform covering CI/CD, feature flags and cloud cost management.
+hosting: [US]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://developer.harness.io/docs/harness-cloud-operations/harness_saas_architecture
+        updated_at: 2026-11-26
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Harness SaaS runs on Google Cloud Platform in two US regions (us-west1 primary, us-west2 failover), per Harness's architecture page. Customer-selectable hosting locations are not described on that page. Its sub-processor list (trust.harness.io) names Redis, MacStadium, Microsoft, AWS and Google without roles or locations, so only the GCP hosting is recorded. The self-managed (on-premises) option is not covered here."
+sources:
+  - url: https://www.harness.io/company/about-us
+    updated_at: 2026-11-25
+  - url: https://developer.harness.io/docs/harness-cloud-operations/harness_saas_architecture
+    updated_at: 2026-11-26
+  - url: https://trust.harness.io/subprocessors
+    updated_at: 2026-11-26

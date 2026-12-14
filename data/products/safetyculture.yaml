@@ -1,0 +1,20 @@
+id: safetyculture
+name: "Mitti (SafetyCulture)"
+brands: ["SafetyCulture", "iAuditor"]
+categories: [project-management]
+kind: service
+operator: mitti-holdings
+website: https://mitti.com
+description: "Workplace inspections, safety and operations platform, formerly SafetyCulture."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://apps.apple.com/us/app/mitti-by-safetyculture/id499999532
+    updated_at: 2026-12-14
+  - url: https://mitti.com/legal/privacy-policy
+    updated_at: 2026-12-14

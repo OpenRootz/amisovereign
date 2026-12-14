@@ -1,0 +1,27 @@
+id: go1
+name: Go1
+categories: [education]
+types: [corporate-training]
+kind: service
+operator: go1
+website: https://www.go1.com
+description: Subscription library of online courses for enterprise and education learning.
+hosting: [AU, US, IE]
+hosting_mode: customer-choice
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.go1.com/faqs", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Go1 FAQ says the platform is hosted on Microsoft Azure; customers can choose to store PII in Australia, the United States or the EU (Ireland), while processing mainly happens in Australia. The (older) privacy policy says data is stored in the US and Australia by default."
+sources:
+  - url: "https://advance.qld.gov.au/innovation-in-queensland/innovation-stories/igniting-innovation-the-go1-journey-from-logan-startup-to-brisbanes-first-unicorn"
+    updated_at: 2026-11-25
+  - url: "https://go1.com/en-au/terms/privacy-policy"
+    updated_at: 2026-11-26
+  - url: "https://www.go1.com/faqs"
+    updated_at: 2026-11-26

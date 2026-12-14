@@ -1,0 +1,20 @@
+id: iyzico
+name: iyzico
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: iyzico-odeme
+website: https://www.iyzico.com
+description: Turkish online and in-store payment service for merchants, with a marketplace payout product.
+hosting: [TR]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Owned via PayU Fintech Holding B.V. per the shareholding table. Section 7 of the privacy policy states that the entire IT infrastructure is located in Turkey, so hosting is TR."
+sources:
+  - url: https://www.iyzico.com/hakkimizda/kurumsal-yonetim/
+    updated_at: 2026-12-02
+  - url: https://www.iyzico.com/gizlilik-politikasi
+    updated_at: 2026-12-02

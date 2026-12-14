@@ -1,0 +1,20 @@
+id: questrade
+name: "Questrade"
+categories: [banking]
+types: [consumer-banking]
+kind: service
+operator: questrade-inc
+website: https://www.questrade.com
+description: "Canadian online brokerage for stocks, ETFs and registered accounts (TFSA, RRSP), run by Questrade, Inc."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy states no storage locations or hosting providers. It says data may be held or processed outside Canada, which is not a storage location statement, so hosting is not recorded. Website analytics tags are not treated as dependencies. No Questrade sub-processor list is published."
+sources:
+  - url: https://www.questrade.com/privacy
+    updated_at: 2026-11-25
+  - url: "https://www.questrade.com/disclosure/privacy-policy-and-security/privacy-policy"
+    updated_at: 2026-11-26

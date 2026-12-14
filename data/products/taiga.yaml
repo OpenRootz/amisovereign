@@ -1,0 +1,23 @@
+id: taiga
+name: Taiga
+categories: [project-management]
+types: [issue-tracking, project-management]
+kind: software
+operator: taiga-cloud-services
+website: https://taiga.io
+description: Open-source agile project management tool (Scrum and Kanban) that can be self-hosted.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MPL-2.0
+self_hostable: true
+data_export: open-format
+notes: "Repository taigaio/taiga-back is MPL-2.0. Operator from the Taiga privacy policy, which names TAIGA CLOUD SERVICES, S.L. and the Spanish branch of Kaleidos Inc as joint controllers."
+sources:
+  - url: https://taiga.io/privacy-policy
+    updated_at: 2026-11-30
+  - url: https://github.com/taigaio/taiga-back
+    updated_at: 2026-11-30
+  - url: https://taiga.io/about-us
+    updated_at: 2026-11-30

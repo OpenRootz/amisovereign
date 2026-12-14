@@ -1,0 +1,26 @@
+id: buildertrend
+name: Buildertrend
+categories: [construction]
+types: [construction-management]
+kind: service
+operator: buildertrend-solutions
+website: https://buildertrend.com
+description: Cloud construction management software for residential builders and remodelers.
+hosting: []
+dependencies:
+  - org: google
+    role: analytics
+    data: metadata
+    sources:
+      - url: https://buildertrend.com/privacy-policy/
+        updated_at: 2026-11-25
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names Google Analytics; web hosting, CRM and payment providers are unnamed and no storage location is stated. The EEA policy says personal information 'may be transferred to and stored in countries outside' the EEA, which is only a possibility, so hosting is not recorded. Buildertrend publishes no sub-processor list, and no third-party source gives a hosting statement."
+sources:
+  - url: https://buildertrend.com/privacy-policy/
+    updated_at: 2026-11-25
+  - url: https://buildertrend.com/about/
+    updated_at: 2026-11-25

@@ -1,0 +1,28 @@
+id: connectwise
+name: ConnectWise
+brands: [ConnectWise Manage, ConnectWise RMM, ConnectWise Asio]
+categories: [it-management]
+types: [remote-monitoring]
+kind: service
+operator: connectwise
+website: https://www.connectwise.com
+description: PSA and RMM software for managed service providers (MSPs).
+hosting: [AU, CA, DE, IN, IE, JP, SG, ZA, GB, US]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://docs.connectwise.com/ConnectWise_Business_Knowledge/200/ConnectWise_Sub-Processors", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy mentions hosting and IT providers in general without naming them or regions. The sub-processor list gives AWS data locations in Australia, Canada, Germany, India, Ireland, Japan, Singapore, South Africa, the UK and the US, noting that not every product is offered in every region. The Manage security controls document says data stays in the region the partner specifies. A ConnectWise IP-address page says the platform is hosted on Azure, which conflicts. Hosting is left unknown."
+sources:
+  - url: "https://www.connectwise.com/company/privacy-policy"
+    updated_at: 2026-11-25
+  - url: "https://university.connectwise.com/content/userdocs/business_knowledge/ConnectWise_Manage_Security_Controls.pdf"
+    updated_at: 2026-11-26
+  - url: "https://docs.connectwise.com/ConnectWise_Business_Knowledge/200/ConnectWise_Sub-Processors"
+    updated_at: 2026-11-26

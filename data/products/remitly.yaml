@@ -1,0 +1,25 @@
+id: remitly
+name: Remitly
+categories: [payments]
+kind: service
+operator: remitly
+website: https://www.remitly.com
+description: Online international money transfer service for consumers sending money to over 170 countries.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://ir.remitly.com/static-files/d82354f4-cfc3-453c-b3cd-a68f0e31a47c", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Licensed as a money transmitter by the New York State DFS. The privacy page does not state where data is stored or name hosting providers. SEC filings (2022-2024): the platform is hosted on third-party cloud infrastructure, including AWS, with two facilities on the US west coast; the Canada privacy policy says data is also kept in other jurisdictions."
+sources:
+  - url: "https://www.remitly.com/us/en/help/privacy-policy"
+    updated_at: 2026-11-25
+  - url: "https://en.wikipedia.org/wiki/Remitly"
+    updated_at: 2026-11-25
+  - url: "https://ir.remitly.com/static-files/d82354f4-cfc3-453c-b3cd-a68f0e31a47c"
+    updated_at: 2026-11-26

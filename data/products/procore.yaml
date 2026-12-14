@@ -1,0 +1,27 @@
+id: procore
+name: Procore
+categories: [construction]
+types: [construction-management]
+kind: service
+operator: procore
+website: https://www.procore.com
+description: Cloud construction management platform for project management, documents and field operations.
+hosting: [US, GB, DE]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://support.procore.com/faq/where-and-how-does-procore-store-customer-information
+        updated_at: 2026-11-25
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Application Zones offered in US, UK and EU (EU hosted in Germany per support page). Some data leaves the region (authentication is global; Connection Manager and Sandboxes are US-only). Sub-processor list not confirmed."
+sources:
+  - url: https://support.procore.com/faq/what-are-procore-zones
+    updated_at: 2026-11-25
+  - url: https://www.procore.com/legal/privacy
+    updated_at: 2026-11-25

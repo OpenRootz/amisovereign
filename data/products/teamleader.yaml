@@ -1,0 +1,24 @@
+id: teamleader
+name: Teamleader
+categories: [project-management, crm]
+types: [project-management, agency-management, crm]
+kind: service
+operator: teamleader
+website: https://www.teamleader.eu
+description: Business software for CRM, project and work management and invoicing.
+hosting: [IE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.teamleader.eu/legal/sub-processors-teamleader-focus, updated_at: 2026-11-30 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Sub-processor list for Focus names AWS for cloud infrastructure, hosting and storage, with location EU (Dublin, Ireland). Teamleader Orbit uses a separate sub-processor list and is not covered here."
+sources:
+  - url: https://www.teamleader.eu/legal/sub-processors-teamleader-focus
+    updated_at: 2026-11-30
+  - url: https://www.teamleader.eu/legal
+    updated_at: 2026-11-30

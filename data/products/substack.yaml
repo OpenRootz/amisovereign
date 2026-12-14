@@ -1,0 +1,20 @@
+id: substack
+name: Substack
+categories: [cms]
+types: [publishing]
+kind: service
+operator: substack-inc
+website: https://substack.com
+description: Hosted newsletter and publishing platform where writers publish and charge subscriptions.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says Substack Inc. complies with the EU-U.S. Data Privacy Framework, but names no storage country and lists no hosting providers other than unnamed categories; hosting is not recorded. Cookies show AWS load balancing, which is not a sub-processor statement and is not recorded. No sub-processor list is published."
+sources:
+  - url: https://substack.com/privacy
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Substack
+    updated_at: 2026-12-01

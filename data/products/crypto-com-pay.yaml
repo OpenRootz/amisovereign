@@ -1,0 +1,23 @@
+id: crypto-com-pay
+name: Crypto.com Pay
+brands: [Crypto.com Pay]
+categories: [payments]
+types: [crypto-payments]
+kind: service
+operator: foris-dax-mt-limited
+website: https://crypto.com
+description: Crypto payment product of Crypto.com for accepting and sending cryptocurrency payments.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is the Malta entity named on the Pay page. Whether Pay is run by another group company (the Singapore business via Foris DAX Asia) is not confirmed. No sub-processor list is published and the global privacy index names no providers or storage location. The privacy dashboard lists regional notices but no Pay storage statement. The Canada notice says personal information 'may be transferred' to the USA, Europe and Singapore, and 'may be transferred outside of your province or country and processed in other countries'. This is transfer wording with no storage location, so hosting is not recorded."
+sources:
+  - url: https://crypto.com/privacy/en/canada
+    updated_at: 2026-12-02
+  - url: https://crypto.com/en/privacy
+    updated_at: 2026-12-02
+  - url: https://crypto.com/eea/pay
+    updated_at: 2026-12-02

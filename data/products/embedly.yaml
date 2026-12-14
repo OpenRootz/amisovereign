@@ -1,0 +1,21 @@
+id: embedly
+name: Embedly
+categories: [developer]
+kind: service
+operator: embedly-llc
+website: https://embed.ly
+description: Embedding and oEmbed API for rich media content, acquired by Medium in 2016.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Medium acquired Embedly in 2016 (TechCrunch). Terms page last updated 06/13/2024 and footer shows 2026; a bug report notes the free tier was removed. Current service status is not confirmed. The legal terms give California law and arbitration but no storage location, and no Embedly sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://embed.ly/terms
+    updated_at: 2026-12-02
+  - url: https://techcrunch.com/2016/08/02/medium-naps-embedly-to-add-to-its-list-of-publisher-tools
+    updated_at: 2026-12-02
+  - url: https://embed.ly/legal
+    updated_at: 2026-12-02

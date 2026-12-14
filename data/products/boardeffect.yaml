@@ -1,0 +1,20 @@
+id: boardeffect
+name: BoardEffect
+categories: [legal]
+types: [board-portal]
+kind: service
+operator: diligent
+website: https://www.boardeffect.com
+description: Board portal and meeting management software for boards and governance teams.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site is owned and operated by Diligent Corporation per its privacy policy. BoardEffect's security page says only robust physical data centre security, with no location or provider named. The privacy policy says personal information 'may be transferred to, stored and processed in various countries', which is not a storage statement. Diligent's trust page for its Diligent One Platform says data is stored on AWS in regional data centres (US, Canada, Europe, UK, Asia Pacific, others) and customers can choose a storage region, but it describes the Diligent One Platform, and it is not confirmed that BoardEffect tenants use this setup. No sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://www.boardeffect.com/privacy-policy/
+    updated_at: 2026-11-25
+  - url: https://www.diligent.com/gb/trust
+    updated_at: 2026-11-26

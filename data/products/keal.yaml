@@ -1,0 +1,18 @@
+id: keal
+name: Keal
+categories: [insurance]
+types: [insurance-broker]
+kind: service
+operator: keal-technology
+website: https://www.keal.com
+description: Canadian broker management system for insurance brokers, owned by Vertafore since 2016.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting location and sub-processors are not documented in public sources. News of the Vertafore acquisition and rebrand gives no hosting location."
+sources:
+  - url: https://vertafore.com/resources/press-releases/vertafore-acquires-keal-technology
+    updated_at: 2026-11-25

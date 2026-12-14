@@ -1,0 +1,18 @@
+id: trustico
+name: Trustico
+categories: [certificates]
+types: [tls-certificates]
+kind: service
+operator: trustico-online-limited
+website: https://www.trustico.com
+description: Online reseller of SSL/TLS certificates issued by third-party certificate authorities.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The operator is taken from Wikipedia and a directory. Company numbers are not recorded. No sub-processor list is published (trustico.com/subprocessors redirects to shop.trustico.com). A Google Cloud mention on a shop page carries no storage statement. Hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.com/wiki/Trustico
+    updated_at: 2026-12-01

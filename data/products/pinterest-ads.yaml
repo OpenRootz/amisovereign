@@ -1,0 +1,19 @@
+id: pinterest-ads
+name: Pinterest Ads
+brands: [Pinterest Advertising, Pinterest Tag]
+categories: [marketing]
+types: [ad-platform]
+kind: service
+operator: pinterest-inc
+website: https://ads.pinterest.com
+description: Advertising platform and conversion tag for ads shown on Pinterest.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Pinterest's privacy policy says information is stored outside the home country, including in the United States. No other storage country is named. Pinterest Europe Ltd (Ireland) is controller for EEA users."
+sources:
+  - url: https://policy.pinterest.com/en/privacy-policy
+    updated_at: 2026-12-01

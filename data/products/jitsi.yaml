@@ -1,0 +1,22 @@
+id: jitsi
+name: Jitsi Meet
+brands: [Jitsi]
+categories: [video]
+types: [video-meetings]
+kind: software
+operator: 8x8
+website: https://jitsi.org
+description: Open-source video conferencing platform that can be self-hosted.
+hosting: []
+dependencies: []
+encryption: transport
+open_source: full
+license: Apache-2.0
+self_hostable: true
+data_export: unknown
+notes: "Jitsi is a trademark of 8x8, Inc. per jitsi.org. The hosted version (JaaS) is a separate offering not covered here. 8x8's incorporation jurisdiction is not confirmed; headquarters are in Campbell, California."
+sources:
+  - url: https://jitsi.org/
+    updated_at: 2026-11-30
+  - url: https://github.com/jitsi/jitsi-meet
+    updated_at: 2026-11-30

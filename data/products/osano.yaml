@@ -1,0 +1,25 @@
+id: osano
+name: Osano
+categories: [consent]
+types: [consent-management]
+kind: service
+operator: osano
+website: https://www.osano.com
+description: Consent management and privacy compliance platform (CMP and data privacy tools).
+hosting: [IE, US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Osano says it is built entirely on Amazon Web Services, with the application running on CloudFront.
+    sources: [{ url: "https://www.osano.com/faq", updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Visitor and consent data is stored in a Dublin, Ireland data centre, and Osano states it does not transfer personal data outside the EEA. Administrator account data is in a Virginia, USA data centre. Berlin and Frankfurt appear only as failover routing, so they are not counted as storage. Encryption is per-customer key and salted SHA-512 hashing, which is not end-to-end. No data-export statement documented on the FAQ; the DPA sub-processor list (osano.trusthub.com) was not confirmed. Acquired WireWheel (2023)."
+sources:
+  - url: https://www.osano.com/pr/osano-acquires-wirewheel
+    updated_at: 2026-11-25
+  - url: https://www.osano.com/faq
+    updated_at: 2026-11-25

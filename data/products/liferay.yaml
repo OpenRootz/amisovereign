@@ -1,0 +1,19 @@
+id: liferay
+name: Liferay DXP
+brands: [Liferay Portal]
+categories: [cms]
+types: [enterprise-cms]
+kind: software
+operator: liferay
+website: https://www.liferay.com
+description: Open-source enterprise portal and digital experience platform that you install and run on your own infrastructure.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+self_hostable: true
+data_export: unknown
+notes: "Community edition (Liferay Portal) is open source; Liferay DXP is the commercial subscription edition. Liferay also sells hosted deployments, which are not recorded here. Licence details are not confirmed on a primary page."
+sources:
+  - url: https://en.wikipedia.org/wiki/Liferay
+    updated_at: 2026-12-01

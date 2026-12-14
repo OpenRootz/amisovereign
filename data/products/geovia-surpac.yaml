@@ -1,0 +1,21 @@
+id: geovia-surpac
+name: GEOVIA Surpac
+brands: [Surpac]
+categories: [mining]
+types: [mine-planning, geological-modelling]
+kind: software
+operator: dassault-systemes
+website: https://www.3ds.com/products/geovia
+description: Geology and mine planning software sold under Dassault Systemes' GEOVIA brand.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: 'Installed software with a cloud connection option ("Connecting Surpac to the Cloud"); deployment details are not documented. Acquired via Gemcom Software (2012 deal, completed 2013).'
+sources:
+  - url: https://www.3ds.com/products/geovia
+    updated_at: 2026-11-25
+  - url: https://www.3ds.com/newsroom/press-releases/dassault-systemes-announces-new-capabilities-five-key-geovia-mining-applications-minexpo-2012
+    updated_at: 2026-11-25

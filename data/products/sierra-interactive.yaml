@@ -1,0 +1,18 @@
+id: sierra-interactive
+name: Sierra Interactive
+categories: [real-estate]
+types: [real-estate-crm]
+kind: service
+operator: sierra-interactive
+website: https://www.sierrainteractive.com
+description: Real-estate CRM and website platform for agents and teams.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Acquired Oct 2022 by ASG (Alpine Investors-backed). Hosting and sub-processors are not documented in public sources. A help article says Cloudflare may temporarily restrict traffic from outside the US; that is traffic filtering, not storage. Hosting is not recorded."
+sources:
+  - url: https://www.inman.com/2022/10/13/asg-acquires-real-estate-software-company-sierra-interactive/
+    updated_at: 2026-11-25

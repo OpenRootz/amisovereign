@@ -1,0 +1,24 @@
+id: proctorio
+name: Proctorio
+categories: [education]
+types: [exam-proctoring]
+kind: service
+operator: proctorio-inc
+website: https://proctorio.com
+description: Remote exam proctoring and online test monitoring for schools and universities.
+hosting: [US, EU, CA, JP, AU, ZA, SG, IN]
+hosting_mode: customer-choice
+dependencies:
+  - org: cloudflare
+    role: other
+    data: metadata
+    notes: Cloudflare Turnstile bot detection on dashboard sign-in and sign-up pages only, not within proctored sessions.
+    sources: [{ url: https://proctorio.com/privacy, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Institutions choose a data center; the privacy notice lists US, Europe, Canada, Japan, Australia, South Africa, Singapore and India (Europe country not named, so recorded as EU). Unnamed third-party cloud provider and ID-verification provider are not listed. Test-taker data is said to be encrypted with a key held by the institution.
+sources:
+  - url: https://proctorio.com/privacy
+    updated_at: 2026-11-25

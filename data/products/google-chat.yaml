@@ -1,0 +1,21 @@
+id: google-chat
+name: Google Chat
+categories: [messaging]
+types: [team-chat]
+kind: service
+operator: google
+website: https://chat.google.com
+description: Team messaging service in Google Workspace.
+hosting: [US, EU]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Data regions (US or Europe) are available only on supported paid editions (Business Standard/Plus, Enterprise Standard/Plus, Education Standard/Plus, Frontline and Enterprise Essentials Plus); other users are not covered and consumer accounts have no region choice. Individual countries inside 'Europe' are not stated, so the region is recorded as EU. Direct messages between users in different regions are stored in both regions."
+sources:
+  - url: https://support.google.com/a/answer/9223653
+    updated_at: 2026-11-25
+  - url: https://knowledge.workspace.google.com/admin/compliance/choose-a-geographic-location-for-your-data
+    updated_at: 2026-11-26

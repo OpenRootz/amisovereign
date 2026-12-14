@@ -1,0 +1,21 @@
+id: globalsign
+name: GlobalSign
+brands: [AlphaSSL]
+categories: [certificates]
+types: [tls-certificates]
+kind: service
+operator: gmo-globalsign
+website: https://www.globalsign.com
+description: Certificate authority for TLS, code signing and digital identity, part of the GMO Internet Group.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Owned by GMO Internet Group (Japan). Belgian origin (GlobalSign NV). The repository page links a privacy policy and a sub-processor list without giving storage locations. A regional host (eu.globalsign.com) and a Cloudflare mention in an IoT article are not storage statements. Data location is not documented in public sources, so hosting is not recorded."
+sources:
+  - url: https://www.globalsign.com/en/repository
+    updated_at: 2026-12-01
+  - url: https://www.gmogshd.com/english/aboutus/group/
+    updated_at: 2026-12-01

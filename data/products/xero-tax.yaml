@@ -1,0 +1,43 @@
+id: xero-tax
+name: Xero Tax
+categories: [accounting]
+types: [tax-preparation]
+kind: service
+operator: xero
+website: https://www.xero.com/nz/tax/
+description: "Tax return and tax compliance software from Xero."
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Xero's GDPR campaign page says Xero uses AWS, with servers located in the US, to host its online and mobile services. The page is undated and not specific to Xero Tax."
+    sources: [{ url: "https://www.xero.com/au/campaigns/xero-and-gdpr/", updated_at: 2026-11-26 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.xero.com/legal/xero-subprocessors/", updated_at: 2026-12-05 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.xero.com/legal/xero-subprocessors/", updated_at: 2026-12-05 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting is not recorded: the Xero tax page and Xero's security page name no data location. Xero's undated GDPR campaign page says AWS US servers host its services, but a third-party consumer-data blog says AWS Sydney; the sources conflict and neither names Xero Tax. Xero's data-protection page only says data is replicated across several locations (an archived 2026 version says the same, with unnamed data centres). Xero support, security and status pages give no tax-specific hosting location; status components naming countries are product regions, not hosting. The privacy policy (xero.com/us/legal/privacy) names Australia, New Zealand and the United States only as an example list ('such as') with no regions. The company-wide sub-processor page gives only the country of each sub-processor entity and says nothing about where data is stored. Xero's current sub-processor list names Amazon Web Services, Google Cloud Platform and Microsoft Azure as cloud infrastructure providers, with a country column giving each provider's seat (United States); that column is not a storage location, so hosting is not recorded. Google and Microsoft are recorded as hosting dependencies alongside AWS."
+sources:
+  - url: "https://www.xero.com/legal/xero-subprocessors/"
+    updated_at: 2026-12-05
+  - url: https://www.xero.com/nz/tax/
+    updated_at: 2026-11-25
+  - url: https://www.xero.com/security/
+    updated_at: 2026-11-26
+  - url: https://www.xero.com/security/data-protection/
+    updated_at: 2026-11-26
+  - url: https://www.xero.com/au/campaigns/xero-and-gdpr/
+    updated_at: 2026-11-26
+  - url: https://www.xero.com/us/legal/privacy/
+    updated_at: 2026-12-02
+  - url: https://www.xero.com/us/security/
+    updated_at: 2026-12-02

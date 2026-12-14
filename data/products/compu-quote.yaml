@@ -1,0 +1,19 @@
+id: compu-quote
+name: Compu-Quote
+categories: [insurance]
+kind: service
+operator: applied-systems
+website: https://insurance-canada.ca/?p=27982
+description: Canadian insurance rating and quoting software (OmniRater, AutoRater), acquired by Applied Systems in 2012.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Current product status and hosting are not documented. The product's own domain (compu-quote.com) does not resolve. Not the same as Compulife Quote (US life insurance software). The insurance-canada.ca page is a 2012 news item on the Applied Systems acquisition and names no hosting location. A statement that it 'runs on AWS in Canada' describes PolicyStream, a different product. No sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://insurance-canada.ca/?p=27982
+    updated_at: 2026-11-26
+  - url: https://www.insurancejournal.com/news/international/2012/06/05/250077.htm
+    updated_at: 2026-11-25

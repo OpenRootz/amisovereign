@@ -1,0 +1,21 @@
+id: signal
+name: Signal
+categories: [messaging]
+types: [messenger]
+kind: service
+operator: signal-messenger
+website: https://signal.org
+description: End-to-end encrypted messenger run by a US non-profit.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Messages are end-to-end encrypted; the host sees ciphertext and connection metadata.
+encryption: e2e
+open_source: full
+license: AGPL-3.0
+self_hostable: false
+data_export: none
+sources:
+  - url: https://github.com/signalapp

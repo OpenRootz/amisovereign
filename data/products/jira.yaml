@@ -1,0 +1,26 @@
+id: jira
+name: Jira
+brands: [Jira Cloud, Jira Software]
+categories: [project-management]
+types: [issue-tracking, project-management]
+kind: service
+operator: atlassian
+website: https://www.atlassian.com
+description: Issue tracking and agile project management for software and business teams.
+hosting: [US, DE, IE, GB, CH, CA, AU, JP, SG, KR, IN]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.atlassian.com/legal/sub-processors, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Atlassian data residency (Jira and Confluence): pinned data can be placed in US, EU, Germany, UK, Switzerland, Canada, Australia, Japan, Singapore, South Korea or India (AWS regions: US East/West, Frankfurt, Dublin, London, Zurich, Canada Central, Sydney, Tokyo, Singapore, Seoul, Mumbai); the default 'Global' setting is dynamically placed in any AWS region. Hosting lists the countries of the pinnable regions (IE for the EU option via Dublin). Self-hosted Data Center is a separate product not covered here. Encryption and export are not confirmed."
+sources:
+  - url: https://www.atlassian.com/legal/sub-processors
+    updated_at: 2026-11-25
+  - url: https://support.atlassian.com/security-and-access-policies/docs/understand-data-residency/
+    updated_at: 2026-11-26

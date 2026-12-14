@@ -1,0 +1,22 @@
+id: element
+name: Element
+brands: [Element Web, Element X]
+categories: [messaging]
+types: [team-chat, messenger]
+kind: software
+operator: element-creations-ltd
+website: https://element.io
+description: Open-source Matrix messaging client that can be used with self-hosted or hosted Matrix servers.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: AGPL-3.0
+self_hostable: true
+data_export: unknown
+notes: "README names New Vector Ltd as copyright holder and licensor; Synapse README (2025) names Element Creations Ltd as licensor and trademark owner, used here as operator. Client only; the Matrix homeserver (e.g. Synapse) is a separate product and not covered here. Repository README lists AGPL-3.0 and GPL-3.0 with a paid Element Commercial License for some components, hence open-core. End-to-end encryption in Matrix rooms is optional and depends on room settings."
+sources:
+  - url: https://github.com/element-hq/element-web
+    updated_at: 2026-11-30
+  - url: https://element.io/en/legal
+    updated_at: 2026-11-30

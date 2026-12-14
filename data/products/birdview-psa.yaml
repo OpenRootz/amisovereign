@@ -1,0 +1,23 @@
+id: birdview-psa
+name: Birdview PSA
+categories: [project-management]
+types: [agency-management]
+kind: service
+operator: logic-software-inc
+website: https://birdviewpsa.com
+description: "Professional services automation and project management software."
+hosting: [US, CA, IE]
+hosting_mode: customer-choice
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://birdviewpsa.com/company/sub-processor-list/, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Azure hosts data in US, Canada or Ireland per sub-processor list; the region selection mechanism is not covered by the cited sources."
+sources:
+  - url: https://birdviewpsa.com/company/sub-processor-list/
+    updated_at: 2026-11-25

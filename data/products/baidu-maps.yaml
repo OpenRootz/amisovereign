@@ -1,0 +1,23 @@
+id: baidu-maps
+name: Baidu Maps
+brands: [百度地图]
+categories: [maps]
+types: [maps-api]
+kind: service
+operator: beijing-baidu-netcom
+website: https://map.baidu.com
+description: Chinese map, navigation and transit app and web service provided by Baidu.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "Available only in Chinese per Wikipedia. Map data comes from NavInfo, MapKing, HERE, LocalKing and OpenStreetMap (Wikipedia, cited as community-edited). The map.baidu.com page shows no storage or privacy statement and no Baidu Maps sub-processor list exists; a third-party vendor's sub-processor page naming Baidu does not describe Baidu Maps hosting. Hosting is not recorded."
+sources:
+  - url: https://apps.apple.com/app/id452186370
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Baidu_Maps
+    updated_at: 2026-12-01
+  - url: https://map.baidu.com/
+    updated_at: 2026-12-02

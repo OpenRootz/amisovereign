@@ -1,0 +1,19 @@
+id: pair-networks
+name: "Pair Networks"
+brands: ["pairNetworks"]
+categories: [hosting, dns]
+types: [web-hosting, domain-registrar]
+kind: service
+operator: pair-networks-inc
+website: https://www.pair.com
+description: "Web hosting and domains."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://policy.pair.com/hosting/service-contracts/privacy.html
+    updated_at: 2026-12-14

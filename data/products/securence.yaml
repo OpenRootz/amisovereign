@@ -1,0 +1,18 @@
+id: securence
+name: Securence
+categories: [security]
+types: [email-security]
+kind: service
+operator: securence
+website: https://securence.com
+description: "Cloud email security and filtering service."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Parent is US Internet Corp per the About page. Hosting locations are not documented in public sources."
+sources:
+  - url: https://securence.com/pages/about
+    updated_at: 2026-12-01

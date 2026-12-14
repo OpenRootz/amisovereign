@@ -1,0 +1,31 @@
+id: sezzle
+name: Sezzle
+categories: [payments]
+types: [buy-now-pay-later]
+kind: service
+operator: sezzle
+website: https://www.sezzle.com
+description: Buy-now-pay-later service for online shoppers and merchants in the US and Canada.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "DNS check: my.sezzle.com and api.sezzle.com resolves to AWS IP ranges (us-west-2). This shows where the web app is served from, not where data is stored."
+    sources:
+      - url: https://ip-ranges.amazonaws.com/ip-ranges.json
+        updated_at: 2026-11-26
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy (legal.sezzle.com) says personal information may be transferred to affiliates, service providers and agents located in the United States or other jurisdictions, and that Sezzle stores and processes it, without naming countries or providers. The Canada privacy notice says providers 'may process and store your Information outside of ... Canada, including in the United States' and that information 'could be processed in' several countries; this is may/could wording. Plaid and Sophtron are named for bank verification (locations not stated). The help centre, trust page and subprocessors page give no storage or sub-processor information. Hosting is not recorded."
+sources:
+  - url: https://www.sezzle.com/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Sezzle
+    updated_at: 2026-11-25
+  - url: https://legal.sezzle.com/privacy/en-us/
+    updated_at: 2026-11-26
+  - url: https://www.sezzle.com/legal/privacy-policy
+    updated_at: 2026-12-02

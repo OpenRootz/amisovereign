@@ -1,0 +1,37 @@
+id: adobe-marketo-engage
+name: "Adobe Marketo Engage"
+brands: [Marketo]
+categories: [marketing, email-sending]
+types: [marketing-automation, newsletter]
+kind: service
+operator: adobe
+website: https://business.adobe.com/products/marketo/
+description: "Marketing automation platform for email, lead management and campaigns, part of Adobe Experience Cloud."
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.adobe.com/privacy/sub-processors.html", updated_at: 2026-12-02 }]
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.adobe.com/privacy/sub-processors.html", updated_at: 2026-12-02 }]
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources: [{ url: "https://www.adobe.com/privacy/sub-processors.html", updated_at: 2026-12-02 }]
+  - org: sendgrid
+    role: email-delivery
+    data: content
+    sources: [{ url: "https://www.adobe.com/privacy/sub-processors.html", updated_at: 2026-12-02 }]
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting is set per contract at signing. The Adobe hosting page shows the Marketo regions only in a map image, including its February 2026 archived version. The Adobe trust page gives Marketo hosting only as a map image. The Marketo data-centre documentation page is no longer available. The current sub-processor list names AWS, Azure, Snowflake, MongoDB, Cloudflare, Sisense and SendGrid with processing countries, and lists Marketo Engage storage entries (Microsoft Azure, AWS, Snowflake, MongoDB), Cloudflare CDN and SendGrid email with generic Cloud Services locations, so no Marketo-specific storage country is recorded. Hosting is not recorded; Microsoft, AWS, Cloudflare and SendGrid are recorded as dependencies. The December 2023 sub-processor list showed hosting in EU and US. Unconfirmed reports say Marketo pods are moving from a private data centre to AWS, with a schedule for 2026; no countries or dependencies are listed for that."
+sources:
+  - url: https://www.adobe.com/trust/experience-cloud-hosting-locations.html
+    updated_at: 2026-11-26
+  - url: https://www.adobe.com/privacy/sub-processors.html
+    updated_at: 2026-12-02

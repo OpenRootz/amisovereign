@@ -1,0 +1,18 @@
+id: opensrs
+name: "OpenSRS"
+categories: [dns]
+types: [domain-reseller]
+kind: service
+operator: tucows-inc
+website: https://opensrs.com
+description: "Reseller platform for domains, email and certificates."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names Tucows Inc. The cited sources do not say where customer data is stored."
+sources:
+  - url: https://opensrs.com/privacy
+    updated_at: 2026-12-14

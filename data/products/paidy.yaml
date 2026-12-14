@@ -1,0 +1,19 @@
+id: paidy
+name: Paidy
+brands: [ペイディ]
+categories: [payments]
+types: [buy-now-pay-later]
+kind: service
+operator: paidy
+website: https://paidy.com
+description: Japanese pay-later (buy-now-pay-later) payment service for online and in-store purchases, with monthly billing.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator Paidy Inc. (株式会社Paidy) per the company profile and site footer. The company page gives no storage information. Owner, hosting and sub-processors are not confirmed. Hosting is not recorded."
+sources:
+  - url: https://paidy.com/company
+    updated_at: 2026-12-02

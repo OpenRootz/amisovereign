@@ -1,0 +1,20 @@
+id: abx-express
+name: ABX Express
+categories: [shipping]
+types: [parcel-carrier, fulfilment]
+kind: service
+operator: abx-express
+website: https://abxexpress.com.my
+description: Malaysian express courier and logistics company offering parcel delivery, inventory and pick-and-pack services.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting locations are not stated on the privacy and copyright page or the services page, and no sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://abxexpress.com.my/Home/PrivacyAndCopyright
+    updated_at: 2026-12-02
+  - url: https://abxexpress.com.my/abxexpress-services
+    updated_at: 2026-12-02

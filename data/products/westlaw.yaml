@@ -1,0 +1,24 @@
+id: westlaw
+name: Westlaw
+categories: [legal]
+types: [legal-research]
+kind: service
+operator: thomson-reuters
+website: https://www.thomsonreuters.com
+description: Legal research database and platform from Thomson Reuters.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.thomsonreuters.com/en/privacy-statement.html
+        updated_at: 2026-11-25
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Privacy statement says Sensitive Government Personal Data and Government Customer Data are stored in the US and names AWS and Azure Government clouds for certain government products. General storage locations for Westlaw customer data are not documented, so hosting lists only the US for the documented government data.
+sources:
+  - url: https://www.thomsonreuters.com/en/privacy-statement.html
+    updated_at: 2026-11-25

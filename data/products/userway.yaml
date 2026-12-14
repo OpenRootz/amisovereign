@@ -1,0 +1,26 @@
+id: userway
+name: UserWay
+categories: [accessibility]
+types: [accessibility-tools]
+kind: service
+operator: level-access
+website: https://userway.org
+description: Accessibility widget and AI remediation tools, now part of Level Access.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://trust.levelaccess.com:443/faq", updated_at: 2026-12-05 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Acquired by Level Access (deal closed March 2024) and keeps its brand. Level Access investors JMI Equity and KKR-managed funds are not recorded as owners. userway.org/privacy names no cloud or hosting provider (only Greenhouse for recruitment) and gives only transfer destinations (US, Canada, Mexico, Israel, EU, UK), not storage. No UserWay sub-processor list is published. The trust-centre FAQ (linked from the UserWay help article as the 'UserWay Trust Center, powered by Level Access') says 'Widget Services data is stored in AWS Oregon' and, under 'Where does Level Access store data?', 'We host customer data in AWS data centers located in the United States'. Hosting is set to US and AWS is recorded as hosting provider. The FAQ is shared with Level Access, and the Oregon sentence is the widget-specific one."
+sources:
+  - url: https://www.levelaccess.com/news/level-access-completes-acquisition-of-userway-signaling-the-next-evolution-of-digital-accessibility/
+    updated_at: 2026-12-01
+  - url: "https://trust.levelaccess.com:443/faq"
+    updated_at: 2026-12-05
+  - url: https://help.userway.org/en/articles/12997638-userway-trust-center-powered-by-level-access
+    updated_at: 2026-12-05

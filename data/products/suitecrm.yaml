@@ -1,0 +1,19 @@
+id: suitecrm
+name: SuiteCRM
+categories: [crm]
+types: [crm]
+kind: software
+operator: suitecrm-ltd
+website: https://suitecrm.com
+description: Open-source CRM application that you install and run on your own infrastructure.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: AGPL-3.0
+self_hostable: true
+data_export: open-format
+notes: Open-core model; SuiteCRM Ltd also sells hosted SuiteCRM, which is not covered here.
+sources:
+  - url: https://suitecrm.com/about/about-us/suitecrm-ltd/
+    updated_at: 2026-11-30

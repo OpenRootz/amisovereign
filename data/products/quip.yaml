@@ -1,0 +1,30 @@
+id: quip
+name: Quip
+categories: [office]
+types: [office-suite]
+kind: service
+operator: salesforce
+website: https://quip.com
+description: Salesforce document and spreadsheet editor with chat, built into shared documents.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://compliance.salesforce.com/en/services/quip
+        updated_at: 2026-11-25
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Standard Quip is listed in Salesforce compliance materials as running on Hyperforce/AWS. Salesforce's infrastructure and sub-processor PDF (dated 2026-11-24) lists AWS in the United States as the hosting provider for all Quip functionality, so hosting is US. Quip VPC is a dedicated AWS deployment with customer-chosen geography, not covered here."
+sources:
+  - url: https://www.salesforce.com/content/dam/web/en_us/www/documents/legal/misc/salesforce-infrastructure-and-subprocessors.pdf
+    updated_at: 2026-12-02
+  - url: https://compliance.salesforce.com/en/services/quip
+    updated_at: 2026-11-25
+  - url: https://Quip.com/virtual-private-cloud
+    updated_at: 2026-11-25
+  - url: https://www.salesforce.com/company/legal/trust-and-compliance-documentation/
+    updated_at: 2026-11-26

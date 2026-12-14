@@ -1,0 +1,20 @@
+id: october-cms
+name: "October CMS"
+categories: [cms]
+types: [cms]
+kind: software
+operator: responsiv
+website: https://octobercms.com
+description: "Self-hosted content management system based on Laravel."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Source-available under a commercial licence agreement."
+sources:
+  - url: https://octobercms.com/help/license/eula
+    updated_at: 2026-12-14
+  - url: https://github.com/octobercms/october
+    updated_at: 2026-12-14

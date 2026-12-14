@@ -1,0 +1,26 @@
+id: zoominfo
+name: ZoomInfo
+brands: [ZoomInfo GTM]
+categories: [crm]
+types: [sales-intelligence]
+kind: service
+operator: zoominfo
+website: https://www.zoominfo.com
+description: B2B contact and company data platform for sales and marketing teams.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Listed as cloud hosting and infrastructure provider; hosting regions not stated.
+    sources: [{ url: https://www.zoominfo.com/legal/subprocessors, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The sub-processor list (updated Jul 2026) names mostly US sub-processors plus affiliates in Canada, Israel, India, UK and Ireland (29 third-party and 7 affiliate entries). Sub-processors also include several AI providers and Databricks, Snowflake, MongoDB, Box and Wasabi (not recorded as dependencies). The list names Amazon Web Services, Inc. (USA) as cloud hosting provider and Box for document hosting; the storage region is not stated. Its Location column is company location, not storage. The trust portal, privacy policy, AWS Marketplace listing and cloud-partner pages name no hosting countries, and status components have no regions. A help article says email data ingested by Chorus is 'stored in Microsoft Azure data centers located in the United States', but that covers the Chorus product only, not ZoomInfo's core platform. The privacy policy says data is stored or processed outside the EEA, UK and Switzerland with no named country. Hosting is not recorded."
+sources:
+  - url: https://www.zoominfo.com/legal/subprocessors
+    updated_at: 2026-12-02
+  - url: https://www.zoominfo.com/privacy-policy
+    updated_at: 2026-12-02

@@ -1,0 +1,18 @@
+id: iubenda
+name: iubenda
+categories: [consent]
+types: [consent-management]
+kind: service
+operator: iubenda-srl
+website: https://www.iubenda.com
+description: Consent management and legal-document generator for websites, covering cookie banners and privacy policies.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The iubenda server-location help page names only the Milan registered office. The Legal and Privacy Hub names no sub-processors or storage location and says the sub-processor list is available on request. Ownership by team.blue is taken from the iubenda imprint. A third-party vendor-review site claims AWS Ireland, which iubenda does not confirm. OVH and Rackspace appear in a 2015-2024 support forum thread about adding them as hosting categories to the privacy-policy generator, which is not a statement of where iubenda stores data. Hosting is not recorded."
+sources:
+  - url: https://www.iubenda.com/it/help/155
+    updated_at: 2026-12-01

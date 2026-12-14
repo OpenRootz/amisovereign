@@ -1,0 +1,21 @@
+id: peertube
+name: PeerTube
+categories: [video]
+types: [video-hosting, video-platform]
+kind: software
+operator: framasoft
+website: https://joinpeertube.org
+description: Federated, ActivityPub-based video hosting platform that you run on your own server.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: AGPL-3.0
+self_hostable: true
+data_export: open-format
+notes: Created and maintained by Framasoft, a French association. Third-party instances are operated by their own administrators.
+sources:
+  - url: https://contact.framasoft.org/faq
+    updated_at: 2026-11-30
+  - url: https://joinpeertube.org/
+    updated_at: 2026-11-30

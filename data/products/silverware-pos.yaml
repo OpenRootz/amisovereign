@@ -1,0 +1,18 @@
+id: silverware-pos
+name: Silverware POS
+categories: [hospitality]
+types: [restaurant-pos]
+kind: service
+operator: silverware-pos
+website: https://www.silverwarepos.com
+description: Restaurant point-of-sale software with online ordering, loyalty and inventory.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says information is stored on its own secure servers; it names no country, data centre or cloud provider. Other pages that mention the product (Clover, ETS, Silverware Pay payment integrations) name no hosting provider or storage location. Hosting is not recorded."
+sources:
+  - url: https://www.silverwarepos.com/privacy-policy
+    updated_at: 2026-11-25

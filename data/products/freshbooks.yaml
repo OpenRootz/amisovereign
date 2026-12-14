@@ -1,0 +1,30 @@
+id: freshbooks
+name: FreshBooks
+categories: [accounting]
+types: [bookkeeping]
+kind: service
+operator: 2ndsite
+website: https://www.freshbooks.com
+description: Cloud accounting and invoicing software for small and medium-sized businesses.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Listed in FreshBooks' third-party sub-processor table for cloud hosting of product features, data hosting region United States."
+    sources: [{ url: "https://www.freshbooks.com/third-party-sub-processors", updated_at: 2026-11-26 }]
+  - org: google
+    role: hosting
+    data: content
+    notes: "FreshBooks' security page names Google Cloud Platform as its hosting provider. The sub-processor table lists GCP for cloud hosting, data hosting region United States."
+    sources: [{ url: "https://www.freshbooks.com/third-party-sub-processors", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operated by 2ndSite Inc., Toronto. Hosting is US, from FreshBooks' sub-processor table (AWS and GCP both listed with US hosting region). A third-party blog claims AWS us-east-1 plus eu-west-1 for EU data, without naming a source. No EU or Canadian hosting option is documented. Data export and encryption are not documented."
+sources:
+  - url: https://www.freshbooks.com/third-party-sub-processors
+    updated_at: 2026-11-26
+  - url: https://en.wikipedia.org/wiki/FreshBooks
+    updated_at: 2026-11-25

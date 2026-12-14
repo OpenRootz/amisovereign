@@ -1,0 +1,17 @@
+id: petalmd
+name: PetalMD
+categories: [healthcare]
+kind: service
+operator: petal-solutions
+website: https://www.petal-health.com
+description: Canadian healthcare software platform for clinicians (PetalMD).
+hosting: [CA]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Operator is Petal Solutions Inc. The site says customer data is hosted locally in Canada. Cloud provider not named.
+sources:
+  - url: https://www.petal-health.com/fr/
+    updated_at: 2026-11-25

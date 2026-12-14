@@ -1,0 +1,24 @@
+id: insales
+name: inSales
+categories: [ecommerce]
+types: [online-shop]
+kind: service
+operator: insales-rus
+website: https://www.insales.ru
+description: Russian online-shop platform for small and medium retailers.
+hosting: [RU]
+dependencies:
+  - org: selectel
+    role: hosting
+    data: content
+    sources: [{ url: https://www.insales.ru/page/hosting, updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator from the insales.ru footer. The hosting FAQ at insales.ru/page/hosting says the equipment is in a Selectel data centre in Moscow. Partners Cloud.ru, Selectel and Yandex Cloud also store data, without a named country. Ownership is presumed from the Sber2B statement only."
+sources:
+  - url: https://www.insales.ru/page/hosting
+    updated_at: 2026-12-02
+  - url: https://www.insales.ru/
+    updated_at: 2026-12-02

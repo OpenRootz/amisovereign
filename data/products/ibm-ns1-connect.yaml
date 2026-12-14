@@ -1,0 +1,21 @@
+id: ibm-ns1-connect
+name: IBM NS1 Connect
+brands: [NS1 Connect, NS1]
+categories: [dns]
+types: [dns-hosting]
+kind: service
+operator: ibm
+website: https://www.ibm.com/products/ns1-connect
+description: Managed authoritative DNS and traffic management service, sold by IBM after its 2023 acquisition of NS1 (NSONE, Inc.).
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "NS1 was acquired by IBM in early 2023 (completed Q1 2023). The IBM NS1 Connect product page cites 26+ points of presence on six continents without listing locations, so hosting is not recorded. The NS1 privacy URL redirects to the IBM product page, which names no storage regions, and the IBM legal index names no storage location. No sub-processor list is published. NetBox Labs was separated from NS1 in the deal."
+sources:
+  - url: https://www.ibm.com/products/ns1-connect
+    updated_at: 2026-11-25
+  - url: https://marketscreener.com/quote/stock/IBM-4828/news/International-Business-Machines-Corporation-completed-the-acquisition-of-NSONE-Inc-43690276
+    updated_at: 2026-11-25

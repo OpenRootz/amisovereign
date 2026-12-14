@@ -1,0 +1,18 @@
+id: micrologic-cloud
+name: Micrologic Cloud
+categories: [hosting]
+types: [cloud-platform]
+kind: service
+operator: micrologic
+website: https://www.micrologic.ca
+description: Quebec sovereign cloud provider hosting services from two Tier-3 data centres in Quebec and Montreal.
+hosting: [CA]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "Hosting in Quebec and Montreal per a CIO article. The website URL is derived from the domain and not confirmed. The company claims 100% Canadian ownership; this is not independently confirmed."
+sources:
+  - url: https://www.cio.com/article/472431/micro-logics-projet-cirrus-bringing-sovereign-cloud-to-canada.html
+    updated_at: 2026-11-25

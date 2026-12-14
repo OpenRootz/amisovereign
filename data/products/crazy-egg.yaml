@@ -1,0 +1,18 @@
+id: crazy-egg
+name: Crazy Egg
+categories: [analytics]
+types: [behaviour-analytics, ab-testing]
+kind: service
+operator: crazy-egg-inc
+website: https://www.crazyegg.com
+description: Website behaviour analytics platform with heatmaps, scroll maps and A/B testing.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says information may be stored in the United States or other countries, and that client data is held on Crazy Egg's servers, without naming locations. It also says users consent to 'the collection, storage, processing, and transfer of your information in and to the United States' (consent wording). Sub-processors are not listed; users must ask for them. The support privacy policy names no sub-processor and no storage country beyond the United States in 'may' wording. Hosting is therefore not recorded."
+sources:
+  - url: https://www.crazyegg.com/privacy
+    updated_at: 2026-12-01

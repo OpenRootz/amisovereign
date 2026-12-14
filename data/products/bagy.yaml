@@ -1,0 +1,22 @@
+id: bagy
+name: Bagy
+categories: [ecommerce]
+types: [online-shop]
+kind: service
+operator: lwsa
+website: https://www.bagy.com.br
+description: Brazilian hosted e-commerce platform for small businesses and social sellers.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Locaweb (now LWSA) bought 100 percent of Bagy in 2021 per press. Bagy's own legal entity and CNPJ are not confirmed (a CNPJ shown in the footer cannot be tied to LWSA). The LWSA group policy says data may go to service providers abroad, including cloud providers, and Locaweb's data-centre claim is not tied to Bagy. No sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://www.bagy.com.br/
+    updated_at: 2026-12-01
+  - url: https://mercadoeconsumo.com.br/13/07/2021/economia/locaweb-compra-bagy-com-foco-em-pmes-pessoas-fisicas-e-influenciadores-2/
+    updated_at: 2026-12-01
+  - url: https://www.locaweb.com.br/politicas/
+    updated_at: 2026-12-02

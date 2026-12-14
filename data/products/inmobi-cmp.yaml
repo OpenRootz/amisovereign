@@ -1,0 +1,21 @@
+id: inmobi-cmp
+name: InMobi CMP
+brands: [Quantcast Choice]
+categories: [consent]
+types: [consent-management]
+kind: service
+operator: inmobi-pte
+website: https://advertising.inmobi.com
+description: Consent management platform, formerly Quantcast Choice, acquired by InMobi in 2023 and offered free to publishers.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting and sub-processors are not documented. The InMobi privacy policy contains no hosting or sub-processor statements. Product login is at choice.inmobi.com. Operator is InMobi Pte Ltd (Singapore); parent group not determined. Hosting is not stated in the cited sources, so it is not recorded."
+sources:
+  - url: https://inmobi.com/company/press/inmobi-acquires-quantcast-choice-to-enhance-frictionless-consent-management-for-publishers
+    updated_at: 2026-11-25
+  - url: https://advertising.inmobi.com/privacy-policy
+    updated_at: 2026-11-25

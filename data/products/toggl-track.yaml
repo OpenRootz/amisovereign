@@ -1,0 +1,27 @@
+id: toggl-track
+name: Toggl Track
+brands: [Toggl]
+categories: [scheduling]
+types: [time-tracking]
+kind: service
+operator: toggl
+website: https://toggl.com
+description: Time tracking software for individuals and teams.
+hosting: [US]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://toggl.com/legal/security/", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says hosting and cloud providers are used and data may transfer to the US, but names no providers or storage countries. The security policy says infrastructure is on Google Cloud Platform in data centres in Iowa, United States. Toggl's EU hosting (Google Cloud europe-west1, Belgium) is only for the newer Toggl product, not Toggl Track."
+sources:
+  - url: "https://toggl.com/legal/privacy/"
+    updated_at: 2026-11-25
+  - url: "https://docs.toggl.com/eu-data-hosting-in-toggl"
+    updated_at: 2026-11-26
+  - url: "https://toggl.com/legal/security/"
+    updated_at: 2026-11-26

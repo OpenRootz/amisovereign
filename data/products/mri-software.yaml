@@ -1,0 +1,24 @@
+id: mri-software
+name: MRI Software
+categories: [real-estate]
+types: [property-management]
+kind: service
+operator: mri-software
+website: https://www.mrisoftware.com
+description: Property management and real-estate software suite (including MRI Platform/Horizon) for landlords and property managers.
+hosting: [CA, GB, IE, NL, DE]
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources:
+      - { url: https://www.mrisoftware.com/news/mri-softwares-first-cloud-instance-in-canada-expands-regional-presence/, updated_at: 2026-11-26 }
+      - { url: https://mrisoftware.checkpointid.com/gdpr/, updated_at: 2026-11-26 }
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting is by product line, not per client. Canada: MRI's Canadian cloud instance is part of the Microsoft Azure footprint in Toronto and Quebec, and clients can host data in Canada. UK, Ireland, Netherlands and Germany: MRI's GDPR hosting table lists Azure and some non-Azure colocation sites (Cardiff, London, Edinburgh, Dublin, Amsterdam, Middenmeer, Frankfurt, Berlin). US and other regions are not stated in the sources. The hosting provider for the US footprint is not documented."
+sources:
+  - url: https://en.wikipedia.org/wiki/MRI_Software
+    updated_at: 2026-11-25

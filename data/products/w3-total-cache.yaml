@@ -1,0 +1,20 @@
+id: w3-total-cache
+name: W3 Total Cache
+categories: [cms]
+types: [wp-performance]
+kind: software
+operator: inmotion-hosting
+website: https://www.boldgrid.com/w3-total-cache/
+description: WordPress performance plugin for page, object and database caching with CDN support.
+hosting: []
+dependencies: []
+open_source: full
+self_hostable: true
+encryption: unknown
+data_export: unknown
+notes: "Published on the WordPress.org directory by BoldGrid, a trademark of InMotion Hosting, Inc. The directory page does not name a company beyond BoldGrid and its licence is not stated there; the directory requires GPL-compatible licences. The developer W3 EDGE is not named in the page text."
+sources:
+  - url: https://wordpress.org/plugins/w3-total-cache/
+    updated_at: 2026-12-01
+  - url: https://www.boldgrid.com/w3-total-cache/
+    updated_at: 2026-12-01

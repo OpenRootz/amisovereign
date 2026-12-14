@@ -1,0 +1,47 @@
+id: zoom
+name: Zoom
+categories: [video, telephony]
+types: [video-meetings, webinars, business-phone]
+kind: service
+operator: zoom
+website: https://zoom.us
+description: Video meetings and phone platform from Zoom Video Communications.
+hosting: [US, AU, CA, EU, IN, SA, SG, GB]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Locations listed on the sub-processor page include Australia, Brazil, Canada, Europe, India, Japan, Singapore, Taiwan and the United States.
+    sources: [{ url: https://www.zoom.com/en/trust/subprocessors/, updated_at: 2026-11-26 }]
+  - org: oracle
+    role: hosting
+    data: content
+    notes: Cloud service provider locations listed - Mexico, United States, Saudi Arabia.
+    sources: [{ url: https://www.zoom.com/en/trust/subprocessors/, updated_at: 2026-11-26 }]
+  - org: google
+    role: hosting
+    data: content
+    notes: Google Cloud Platform, also used for intelligent features.
+    sources: [{ url: https://www.zoom.com/en/trust/subprocessors/, updated_at: 2026-11-26 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: Listed as cloud service provider with location Switzerland.
+    sources: [{ url: https://www.zoom.com/en/trust/subprocessors/, updated_at: 2026-11-26 }]
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    sources: [{ url: https://www.zoom.com/en/trust/subprocessors/, updated_at: 2026-11-26 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: Zoom Regional Infrastructure (May 2026 fact sheet) lets Education and Enterprise customers be hosted in Australia, Canada, the European Union, India, Saudi Arabia, Singapore or the United Kingdom; the EU entry names no member state, so it is recorded as EU. Other customers are hosted in Zoom's global infrastructure (US assumed as default region, not stated per country). Regional hosting has exceptions (safety and security, support, analytics, billing, global platform operations). The sub-processor page says Zoom owns or controls the rest of the hosting infrastructure. Cloud recordings can be downloaded as MP4/M4A and meeting lists exported as CSV (university help pages). Content encrypted at rest with AES-256 per Zoom documentation.
+sources:
+  - url: https://media.zoom.com/download/assets/zoom-regional-infrastructure-fact-sheet.pdf/3677a57a63ef11f1a9c5ea4a884c415f
+    updated_at: 2026-11-25
+  - url: https://www.zoom.com/en/trust/subprocessors/
+    updated_at: 2026-11-26
+  - url: https://it.stonybrook.edu/help/kb/downloading-your-zoom-cloud-recordings
+    updated_at: 2026-11-26

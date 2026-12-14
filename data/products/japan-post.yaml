@@ -1,0 +1,21 @@
+id: japan-post
+name: Japan Post
+brands: [Yu-Pack, Japan Post Holdings]
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: japan-post-holdings
+website: https://www.post.japanpost.jp
+description: "Parcel and postal service of Japan Post Holdings Co., Ltd., listed on the Tokyo Stock Exchange."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Government stake percentage is uncertain. The privacy page (post.japanpost.jp/privacy/) says personal data is handled in foreign countries but names none. The overseas-handling privacy page lists storage countries (Hong Kong, United States, Switzerland, EU countries, Norway) only for side services such as international courier, customs data, a generative AI feature and the Post Office app, and names no general hosting provider. These are noted only; hosting is not recorded."
+sources:
+  - url: https://www.post.japanpost.jp/privacy/
+    updated_at: 2026-12-02
+  - url: https://en.wikipedia.org/wiki/Japan_Post_Holdings
+    updated_at: 2026-12-01

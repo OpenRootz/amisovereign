@@ -1,0 +1,28 @@
+id: eclinicalworks
+name: eClinicalWorks
+brands: [eCW]
+categories: [healthcare]
+types: [medical-records]
+kind: service
+operator: eclinicalworks
+website: https://www.eclinicalworks.com
+description: Cloud EHR and practice management software for ambulatory care, including the Healow patient platform.
+hosting: []
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: "The vendor's own page, 'The eClinicalWorks Cloud Powered by Microsoft Azure', says the EHR, patient portal and Healow apps are hosted on Azure. A Microsoft customer story describes zone-redundant VMs with disaster recovery in a different region. No region or country is named in any source."
+    sources: [{ url: "https://www.eclinicalworks.com/?p=22230", updated_at: 2026-11-26 }, { url: "https://www.microsoft.com/en/customers/story/1511398322448057370-eclinicalworks-azure-health-provider", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says services are intended for US use and information is transferred to and processed in the US; this is transfer wording rather than a storage location, and no provider is named. The trust page names no hosting location, country or sub-processor, and no sub-processor list is published. The vendor's Azure page and a Microsoft customer story name no region or country. Hosting is not recorded."
+sources:
+  - url: https://request.eclinicalworks.com/privacy/privacy-policy.php
+    updated_at: 2026-11-25
+  - url: https://www.eclinicalworks.com/trust
+    updated_at: 2026-11-26
+  - url: https://hitconsultant.net/2022/08/30/eclinicalworks-invested-microsoft-azure/
+    updated_at: 2026-11-26

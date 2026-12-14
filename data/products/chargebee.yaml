@@ -1,0 +1,25 @@
+id: chargebee
+name: Chargebee
+categories: [payments]
+types: [subscription-billing]
+kind: service
+operator: chargebee-inc
+website: https://www.chargebee.com
+description: "Subscription billing and revenue management."
+hosting: [US, DE, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://chargebee.com/privacy/sub-processors, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "AWS regions US East (N. Virginia), EU (Frankfurt), Asia Pacific (Sydney); separate account per region."
+sources:
+  - url: https://chargebee.com/privacy/sub-processors
+    updated_at: 2026-11-25
+  - url: https://chargebee.com/docs/data-centers.html
+    updated_at: 2026-11-25

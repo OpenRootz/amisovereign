@@ -1,0 +1,17 @@
+id: tripleseat
+name: Tripleseat
+categories: [hospitality]
+kind: service
+operator: tripleseat
+website: https://www.tripleseat.com
+description: Sales and booking software for restaurant and venue event spaces.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Privacy policy states systems are located in the United States "or any other country where Tripleseat operates"; no hosting provider named.
+sources:
+  - url: https://www.tripleseat.com/privacy-policy/
+    updated_at: 2026-11-25

@@ -1,0 +1,18 @@
+id: dailymotion
+name: Dailymotion
+categories: [video]
+types: [video-platform]
+kind: service
+operator: dailymotion
+website: https://www.dailymotion.com
+description: French online video-sharing platform for publishing and embedding videos.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Owned by Canal+ per Wikipedia (before 2024 by Vivendi). No sub-processor list is published. The Integration FAQ answer 'Where are your data centers? US-W and EU' belongs to the ad-exchange integration (bid requests, VAST) rather than the video platform. The privacy policy says only that Dailymotion's policy is to use servers in Europe 'whenever technically possible'. Hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/Dailymotion
+    updated_at: 2026-12-01

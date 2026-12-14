@@ -1,0 +1,23 @@
+id: breeze-checkout
+name: Breeze
+brands: [Breeze Checkout, super.money Breeze]
+categories: [ecommerce]
+types: [shop-checkout]
+kind: service
+operator: juspay-technologies
+website: https://juspay.io
+description: Checkout platform from Juspay for Indian D2C brands, with one-click checkout, UPI and cards.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Juspay's Breeze checkout; it is not the same as Breeze Intelligence (HubSpot), and the exact product is not confirmed. The Juspay privacy policy mentions transfers outside the EEA to external third parties but names no storage location or provider and has no 'stored in', data-centre or server-location wording. No sub-processor list is published. Hypercredit (a lending product's privacy policy and terms, 'processing (including using and storing)' with no place) is a different product. Hosting is not recorded."
+sources:
+  - url: https://juspay.io/about
+    updated_at: 2026-12-02
+  - url: https://juspay.io/privacy-policy
+    updated_at: 2026-12-05
+  - url: https://juspay.io/newsroom/breeze-by-juspay-and-super-money-announce-checkout-partnership-to-serve-500m-shoppers
+    updated_at: 2026-12-02

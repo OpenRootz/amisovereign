@@ -1,0 +1,20 @@
+id: packlink
+name: "Packlink"
+categories: [shipping]
+types: [shipping-platform]
+kind: service
+operator: auctane-slu
+website: https://www.packlink.com
+description: "Courier comparison and parcel shipping."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://www.packlink.com/en-GB/terms-and-conditions/
+    updated_at: 2026-12-14
+  - url: https://www.packlink.com/en-GB/
+    updated_at: 2026-12-14

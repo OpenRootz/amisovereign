@@ -1,0 +1,30 @@
+id: tomtom
+name: TomTom
+categories: [maps]
+types: [maps-api]
+kind: service
+operator: tomtom-nv
+website: https://www.tomtom.com
+description: Maps, traffic, navigation and location APIs for developers and vehicle makers.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://tomtom.com/privacy/more-information", updated_at: 2026-12-02 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://tomtom.com/privacy/more-information", updated_at: 2026-12-02 }]
+notes: "The privacy statement gives no storage location or sub-processor list. The TomTom sub-processor list names AWS EMEA and Microsoft Ireland for cloud hosting and storage of all data with no location stated; it says data is stored by default in certain European countries without naming them. A help article only covers deleting system usage data from TomTom's storage. Hosting is not recorded. Developer API data location is not documented."
+sources:
+  - url: https://www.tomtom.com/legal/privacy-statement/
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/TomTom
+    updated_at: 2026-12-01
+  - url: https://tomtom.com/privacy/more-information
+    updated_at: 2026-12-02

@@ -1,0 +1,21 @@
+id: china-unicom-cloud
+name: China Unicom Cloud
+brands: [Unicom Cloud, 联通云]
+categories: [hosting]
+types: [cloud-platform]
+kind: service
+operator: unicom-cloud-data
+website: https://cucloud.cn
+description: Cloud computing service branded Unicom Cloud (联通云), developed by Unicom Cloud Data Co., Ltd.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "No data residency statement is published on cucloud.cn; press reports mention overseas nodes. Owner chain presumed. No sub-processor list is published. Press reports China Unicom Global Hong Kong and Singapore data centres, which belong to a different unit. Hosting is not recorded."
+sources:
+  - url: https://cucloud.cn/
+    updated_at: 2026-12-02
+  - url: https://en.wikipedia.org/wiki/China_Unicom
+    updated_at: 2026-12-02

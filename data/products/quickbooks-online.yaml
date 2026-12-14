@@ -1,0 +1,31 @@
+id: quickbooks-online
+name: QuickBooks Online
+categories: [accounting]
+types: [bookkeeping]
+kind: service
+operator: intuit
+website: https://quickbooks.intuit.com
+description: Intuit's cloud-based accounting service for bookkeeping, invoicing, expenses and reporting.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Production equipment is housed in Intuit-operated and AWS data centres.
+    sources: [{ url: https://quickbooks.intuit.com/au/security/, updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: "Intuit's security page names AWS and Intuit-operated data centres but no countries; the US security page repeats this and the help centre names no data location. Community replies (not official) say data is held in the US with no UK servers, and that storage follows the user's country. The Intuit privacy statement says Intuit may store personal information in the US and in any other country where it operates facilities, a generic statement not specific to QuickBooks. It also says US tax return information is processed and stored in the United States (one data category). Neither makes a QuickBooks customer-data storage location a stated fact. The 2018 DPA sub-processor page covers QuickBooks Payroll only. Hosting is not recorded. Reports and lists can be exported to Excel (zip) from Settings, Export data."
+sources:
+  - url: https://www.intuit.com/privacy/statement/
+    updated_at: 2026-12-02
+  - url: https://en.wikipedia.org/wiki/QuickBooks
+    updated_at: 2026-11-25
+  - url: https://quickbooks.intuit.com/au/security/
+    updated_at: 2026-11-26
+  - url: https://quickbooks.intuit.com/learn-support/en-us/help-articles/export-reports-lists-and-more/00/261915
+    updated_at: 2026-11-26
+  - url: "https://quickbooks.intuit.com/security/"
+    updated_at: 2026-11-26

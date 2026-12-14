@@ -1,0 +1,29 @@
+id: namely
+name: Namely
+categories: [hr]
+types: [hr-suite]
+kind: service
+operator: namely-inc
+website: https://www.namely.com
+description: HR, payroll and benefits platform for mid-sized US employers, now part of the Vensure and PrismHR group.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Weak evidence: an archived 2024 version of the vendor trust page says the platform is hosted on AWS; no region is named."
+    sources:
+      - url: "https://web.archive.org/web/20240916124000/https://namely.com/trust/"
+        updated_at: 2024-09-16
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting is set to US only, from an archived 2024 version of the trust page, which says the platform is hosted on AWS in multiple US data centres. The current trust page names no hosting provider or location, so this is weak evidence and AWS is not recorded. The privacy policy names no storage location."
+sources:
+  - url: https://www.namely.com/about
+    updated_at: 2026-11-25
+  - url: https://www.namely.com/trust
+    updated_at: 2026-11-26
+  - url: "https://web.archive.org/web/20240916124000/https://namely.com/trust/"
+    updated_at: 2024-09-16

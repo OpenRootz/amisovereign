@@ -1,0 +1,25 @@
+id: crea-webforms
+name: CREA WEBForms
+categories: [real-estate]
+kind: service
+operator: crea
+website: https://www.crea.ca/technology/crea-webforms/
+description: Online library of standard Canadian real-estate forms and clauses for REALTORS, with listing auto-population and e-signature integration.
+hosting: []
+dependencies:
+  - org: lone-wolf-technologies
+    role: other
+    data: content
+    sources: [{ url: https://crea.ca/privacy/realtors-and-global-affiliates, updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "CREA's privacy page says WEBForms is powered by Lone Wolf (as the TransactionDesk platform) and member personal information is handled under Lone Wolf's privacy statement. The CREA WEBForms page and privacy hub themselves name no storage location, hosting provider or Lone Wolf. CREA's general privacy policy does not commit to Canadian storage; it says 'Many of our products, including REALTOR.ca, use third party service providers, for example, to store information in the Cloud. Some of these service providers, and the databases where they store Personal Information, are located outside of Canada'. This is a general statement for many products that names neither WEBForms nor a country. No sub-processor list is published, so hosting is not recorded. Not available in Quebec."
+sources:
+  - url: https://www.crea.ca/technology/crea-webforms/
+    updated_at: 2026-11-25
+  - url: https://www.crea.ca/privacy/general-policy-information/
+    updated_at: 2026-12-05
+  - url: https://crea.ca/privacy/realtors-and-global-affiliates
+    updated_at: 2026-11-26

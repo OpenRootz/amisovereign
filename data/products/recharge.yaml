@@ -1,0 +1,21 @@
+id: recharge
+name: Recharge
+categories: [ecommerce]
+types: [shop-subscriptions]
+kind: service
+operator: recharge-payments
+website: https://getrecharge.com
+brands: [Recharge Payments]
+description: Subscription billing and recurring payments app for Shopify merchants.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The operator's legal name is not stated. Headquarters in Santa Monica per the site footer. Privacy policy: the services are hosted and data is stored in the United States."
+sources:
+  - url: "https://www.getrecharge.com/"
+    updated_at: 2026-11-25
+  - url: "https://getrecharge.com/privacy-policy/"
+    updated_at: 2026-11-26

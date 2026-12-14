@@ -1,0 +1,19 @@
+id: discuz
+name: "Discuz!"
+categories: [cms]
+types: [forum]
+kind: software
+website: https://www.discuz.vip
+description: "Chinese self-hosted forum software."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Originally developed by Comsenz, which Tencent acquired in 2010. The current operator of the project is not named in the sources, so none is recorded. Wikipedia lists the licence as proprietary, free for non-commercial use."
+sources:
+  - url: https://en.wikipedia.org/wiki/Discuz!
+    updated_at: 2026-12-14
+  - url: https://www.discuz.vip/
+    updated_at: 2026-12-14

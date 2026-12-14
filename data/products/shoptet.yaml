@@ -1,0 +1,20 @@
+id: shoptet
+name: Shoptet
+categories: [ecommerce]
+types: [online-shop]
+kind: service
+operator: shoptet-as
+website: https://www.shoptet.com
+description: Czech-origin hosted e-commerce platform for online shops, with Shoptet offices and customers across Central Europe.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Ownership changed to team.blue in 2025. The contact page and privacy references state no hosting location. The English Shoptet PDF names no sub-processors or storage location. Hosting is not recorded."
+sources:
+  - url: https://www.shoptet.com/
+    updated_at: 2026-12-01
+  - url: https://www.shoptet.cz/kontakt/
+    updated_at: 2026-12-01

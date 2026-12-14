@@ -1,0 +1,24 @@
+id: avalara-avatax
+name: Avalara AvaTax
+brands: [AvaTax, Avalara]
+categories: [accounting]
+kind: service
+operator: avalara-inc
+website: https://www.avalara.com
+description: Cloud sales tax calculation and compliance platform.
+hosting: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Vista Equity Partners completed its acquisition of Avalara in October 2022. The site says customer data is stored in data centres with backup systems; countries are not stated. The trust centre names AWS, Azure, GCP and OCI for multicloud deployment with no locations. The DPA sub-processor list names Amazon Web Services for 'cloud-based computing and data hosting services' (the Entity Control column is its seat, United States). The DPA says Avalara 'may process and store your data in your region' or transfer it to the US, which is not a stated storage location. AWS is recorded as hosting provider; hosting is not recorded."
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://legal.avalara.com/dpa, updated_at: 2026-12-05 }]
+sources:
+  - url: https://legal.avalara.com/dpa
+    updated_at: 2026-12-05
+  - url: https://www.avalara.com/us/en/legal/privacy-policy.html
+    updated_at: 2026-12-01

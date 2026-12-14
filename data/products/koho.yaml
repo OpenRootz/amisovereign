@@ -1,0 +1,20 @@
+id: koho
+name: KOHO
+categories: [banking]
+types: [consumer-banking]
+kind: service
+operator: koho
+website: https://www.koho.ca
+description: Canadian prepaid-card and spending/savings fintech app issued by KOHO Financial Inc.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The security page says personal data is stored 'within our databases' and card data in a dedicated PCI environment, with no country, region or provider named. No sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://www.koho.ca/
+    updated_at: 2026-11-25
+  - url: https://koho.ca/security
+    updated_at: 2026-12-02

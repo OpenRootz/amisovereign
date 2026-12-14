@@ -1,0 +1,36 @@
+id: cheq
+name: CHEQ
+categories: [security]
+types: [ad-security]
+kind: service
+operator: cheq
+website: https://www.cheq.ai
+description: Cybersecurity platform for ad fraud, click fraud and digital identity verification.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://cheq.ai/sub-processors, updated_at: 2026-12-02 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://cheq.ai/sub-processors, updated_at: 2026-12-02 }]
+  - org: intercom
+    role: support
+    data: content
+    sources: [{ url: https://cheq.ai/sub-processors, updated_at: 2026-12-02 }]
+  - org: zendesk
+    role: support
+    data: content
+    sources: [{ url: https://cheq.ai/sub-processors, updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Acquired ClickCease (2020) and Deduce (2025) per secondary sources. The sub-processor page lists AWS (hosting, 'US/EU') and Microsoft Azure (hosting, 'EU') plus Intercom and Zendesk for support; its 'Location of Processing' column is not stated to mean storage, so hosting is not recorded. The privacy Q&A page (cheq.ai/privacyqanda/) reportedly cites AWS for the CHEQ SaaS product, Ireland for EU data subjects and the US for others; this is not confirmed elsewhere."
+sources:
+  - url: https://cheq.ai/sub-processors
+    updated_at: 2026-12-02
+  - url: https://weforum.org/organizations/cheq
+    updated_at: 2026-12-01

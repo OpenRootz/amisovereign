@@ -1,0 +1,23 @@
+id: oracle-netsuite
+name: Oracle NetSuite
+brands: [NetSuite]
+categories: [erp]
+types: [erp]
+kind: service
+operator: oracle
+website: https://www.netsuite.com
+description: Multi-tenant cloud ERP and accounting suite for midsize companies, run by Oracle on OCI.
+hosting: [US, CA, BR, IN, GB, DE, NL, AU, JP]
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Oracle's NetSuite help confirms the service is hosted from OCI data centres. Customers cannot choose their data centre, and Oracle balances accounts within each geographic region. The site list is from an undated NetSuite brochure (Ashburn, Chicago, Montreal, Phoenix, San Jose, Toronto, Amsterdam, Frankfurt, London, Newport, Hyderabad, Melbourne, Mumbai, Osaka, Sydney, Tokyo) plus a Brazil expansion, so it may be incomplete or out of date. The sub-processor list is only available inside the NetSuite account, so it is not covered by the cited sources. Moves to OCI are one-way."
+sources:
+  - url: https://us-approval.netsuite.com/portal/collateral/public/ds-netsuite-data-center.pdf
+    updated_at: 2026-11-25
+  - url: https://www.netsuite.com/portal/resource/articles/cloud-saas/why-is-netsuite-moving-to-oracle-cloud-infrastructure.shtml
+    updated_at: 2026-11-25
+  - url: https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/article_34140437468.html
+    updated_at: 2026-11-25

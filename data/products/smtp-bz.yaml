@@ -1,0 +1,17 @@
+id: smtp-bz
+name: "SMTP.BZ"
+categories: [email-sending]
+types: [transactional-email]
+kind: service
+website: https://smtp.bz
+description: "Russian SMTP relay for transactional and bulk email."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Run by a Russian sole proprietor (ИП) rather than a company, so no operator is recorded. The cited sources do not say where customer data is stored."
+sources:
+  - url: https://smtp.bz/
+    updated_at: 2026-12-14

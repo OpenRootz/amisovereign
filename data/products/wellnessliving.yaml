@@ -1,0 +1,23 @@
+id: wellnessliving
+name: WellnessLiving
+categories: [hospitality]
+types: [studio-management]
+kind: service
+operator: wellnessliving
+website: https://www.wellnessliving.com
+description: Scheduling, billing and marketing software for fitness studios, spas and wellness businesses.
+hosting: [AU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Policy states Australian customers' data is stored in AWS Asia Pacific (Sydney); other regions not stated.
+    sources: [{ url: https://www.wellnessliving.com/privacy-policy/, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Only the Australian storage region is documented; storage for other customers is not stated. Also uses Amazon SES, Mailgun, Constant Contact and Salesforce Pardot for email.
+sources:
+  - url: https://www.wellnessliving.com/privacy-policy/
+    updated_at: 2026-11-25

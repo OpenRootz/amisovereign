@@ -1,0 +1,19 @@
+id: gravatar
+name: Gravatar
+categories: [social]
+kind: service
+operator: automattic
+website: https://gravatar.com
+description: Avatar service that serves profile images linked to email addresses across websites.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Owned by Automattic since 2007 per Wikipedia. Avatars are served from a Gravatar web server addressed by an MD5 hash of the email; server location is not stated. The Automattic privacy page (which gravatar.com/privacy redirects to) gives no storage location for Gravatar data, only a general EEA/UK transfer statement. The Ireland entities named there are the legal entities for 'Designated Countries' users, not a storage place, and the general 'may be used, stored, and/or accessed' wording is too weak to rely on. No Gravatar sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://automattic.com/privacy/
+    updated_at: 2026-12-02
+  - url: https://en.wikipedia.org/wiki/Gravatar
+    updated_at: 2026-12-01

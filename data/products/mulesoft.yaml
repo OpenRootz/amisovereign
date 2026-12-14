@@ -1,0 +1,31 @@
+id: mulesoft
+name: MuleSoft Anypoint Platform
+brands: [MuleSoft]
+categories: [automation]
+types: [integration-platform]
+kind: service
+operator: mulesoft
+website: https://www.mulesoft.com
+description: Integration and API management platform (Anypoint), owned by Salesforce.
+hosting: [US, EU, CA, BR, JP, IN, AU, GB]
+hosting_mode: customer-choice
+dependencies:
+  - org: salesforce
+    role: hosting
+    data: content
+    notes: Salesforce Hyperforce hosts the Canada, Brazil, Japan, India, Australia and Government Cloud Plus control planes, per MuleSoft's hosting page. The page does not name the provider for the US, EU or UK clouds.
+    sources:
+      - url: https://docs.mulesoft.com/hosting-home/
+        updated_at: 2026-11-26
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Control planes are regional 'clouds' and each Anypoint Platform organization lives in exactly one cloud, which is chosen by the customer. Listed clouds: US (default), EU, Canada, Brazil, Japan, India, Australia, United Kingdom, and MuleSoft Government Cloud (US, FedRAMP). The EU Cloud's country is not stated on the hosting page (a secondary source says Dublin and Frankfurt), so it is recorded as EU. Runtime region (e.g. CloudHub 2.0 Frankfurt) is separate from control-plane data residency. Mule runtime is also available as a self-managed product (PCE), not covered here. Salesforce owns MuleSoft; the 2017 EU control plane release notes say migration between regions is manual."
+sources:
+  - url: https://en.wikipedia.org/wiki/MuleSoft
+    updated_at: 2026-11-25
+  - url: https://docs.mulesoft.com/hosting-home/
+    updated_at: 2026-11-26
+  - url: https://docs.mulesoft.com/eu-control-plane/
+    updated_at: 2026-11-26

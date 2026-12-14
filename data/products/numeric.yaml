@@ -1,0 +1,17 @@
+id: numeric
+name: Numeric
+categories: [accounting]
+types: [financial-close]
+kind: service
+operator: numeric
+website: https://www.numeric.io
+description: Month-end close and accounting automation software.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+data_export: unknown
+self_hostable: false
+sources:
+  - url: https://help.numeric.io/articles/8337651077-subprocessors
+    updated_at: 2026-11-25

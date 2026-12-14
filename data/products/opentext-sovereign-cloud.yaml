@@ -1,0 +1,24 @@
+id: opentext-sovereign-cloud
+name: OpenText Sovereign Cloud
+categories: [hosting]
+types: [cloud-platform]
+kind: service
+operator: opentext
+website: https://www.opentext.com
+description: Canadian sovereign cloud for government and business, run from TELUS data centres in Canada.
+hosting: [CA]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Runs in TELUS data centres in Rimouski, Quebec and Kamloops, B.C. (per OpenText and TELUS press material). Residency claims are vendor statements; contract terms and foreign-law access are not confirmed."
+dependencies:
+  - org: telus
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.opentext.com/about/press-releases/opentext-and-telus-partner-to-deliver-canadian-sovereign-ai-powered-solutions-for-government-and-business
+        updated_at: 2026-11-25
+sources:
+  - url: https://www.opentext.com/about/press-releases/opentext-and-telus-partner-to-deliver-canadian-sovereign-ai-powered-solutions-for-government-and-business
+    updated_at: 2026-11-25

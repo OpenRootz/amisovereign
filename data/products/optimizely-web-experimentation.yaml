@@ -1,0 +1,35 @@
+id: optimizely-web-experimentation
+name: Optimizely Web Experimentation
+brands: [Optimizely]
+categories: [analytics]
+types: [ab-testing]
+kind: service
+operator: optimizely
+website: https://www.optimizely.com
+description: A/B testing and personalisation service for websites from Optimizely.
+hosting: [US, EU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.optimizely.com/legal/sub-processors/third-party/, updated_at: 2026-12-02 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://www.optimizely.com/legal/sub-processors/third-party/, updated_at: 2026-12-02 }]
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources: [{ url: https://www.optimizely.com/legal/sub-processors/third-party/, updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy notice says personal data is stored by a cloud hosting provider on secure servers, with no countries, regions or data centres named. It says data may move to the US. The Optimizely third-party sub-processor list (updated 15 June 2026) lists AWS for United States and Google Cloud for United States and Europe under Web and Feature Experimentation, with Cloudflare mapped to the customer data centre; hosting is set from those rows (US, EU) without a stated customer choice. Optimizely's CMS is a separate product and not covered here."
+sources:
+  - url: https://www.optimizely.com/legal/sub-processors/third-party/
+    updated_at: 2026-12-02
+  - url: https://www.optimizely.com/legal/subprocessors/
+    updated_at: 2026-12-02
+  - url: https://www.optimizely.com/legal/privacy/
+    updated_at: 2026-12-01

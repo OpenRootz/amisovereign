@@ -1,0 +1,17 @@
+id: akismet
+name: Akismet
+categories: [security]
+kind: service
+operator: automattic
+website: https://akismet.com
+description: Spam and comment filtering API for websites and forms.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Akismet is brought to you by Automattic per its privacy page. The page says data is securely stored and deleted but names no location. akismet.com/gdpr says data is stored on servers located all over the world and names no sub-processors or host, which is not a hosting statement. Hosting is not recorded."
+sources:
+  - url: https://akismet.com/privacy/
+    updated_at: 2026-12-02

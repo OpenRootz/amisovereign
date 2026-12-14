@@ -1,0 +1,32 @@
+id: mailjet
+name: Mailjet
+brands: [Mailjet by Sinch]
+categories: [email-sending]
+types: [transactional-email, newsletter]
+kind: service
+operator: sinch
+website: https://www.mailjet.com
+description: Email delivery and marketing platform, a Sinch Email brand.
+hosting: [US, EU]
+hosting_mode: customer-choice
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://www.mailjet.com/privacy-policy/, updated_at: 2026-11-25 }]
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.mailjet.com/privacy-policy/, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says platforms are hosted 'throughout the United States or Europe' at the customer's choice, with no transfers between the two. It says the platform runs on Google Cloud, AWS, MacStadium and Rackspace data centres in the United States or Europe, depending on where the customer chose to deploy. No European country is named, so hosting is not recorded. Operator entity is Mailjet S.A.S. (France) per a secondary source, not confirmed on the policy page."
+sources:
+  - url: "https://www.mailjet.com/privacy-policy/"
+    updated_at: 2026-11-25
+  - url: "https://sinch.com/news/sinch-acquires-mailgun-and-mailjet/"
+    updated_at: 2026-11-25
+  - url: "https://www.mailjet.com/legal/privacy-policy/"
+    updated_at: 2026-11-26

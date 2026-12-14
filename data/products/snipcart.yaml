@@ -1,0 +1,22 @@
+id: snipcart
+name: Snipcart
+categories: [ecommerce]
+types: [shop-cart]
+kind: service
+operator: snipcart-inc
+website: https://snipcart.com
+description: Shopping cart and checkout service that plugs into existing websites.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Acquired by Duda (2021 per BetaKit and a secondary source) and still offered as its own product. Neither the homepage nor the terms of service state a storage location. Hosting is not recorded."
+sources:
+  - url: https://snipcart.com
+    updated_at: 2026-12-01
+  - url: https://betakit.com/duda-acquires-quebec-based-e-commerce-startup-snipcart/
+    updated_at: 2026-12-01
+  - url: https://snipcart.com/terms-of-service
+    updated_at: 2026-12-02

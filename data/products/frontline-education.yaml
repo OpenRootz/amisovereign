@@ -1,0 +1,19 @@
+id: frontline-education
+name: Frontline Education
+categories: [education, hr]
+kind: service
+operator: frontline-education
+website: https://www.frontlineeducation.com
+description: K-12 education administration software for schools and districts, owned by Roper Technologies since 2022.
+hosting: [US, CA]
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Security page says data is held in five data centers in the United States and Canada. Sub-processor list not confirmed; AWS is named only by a third-party blog."
+sources:
+  - url: https://www.frontlineeducation.com/about/commitment-to-security
+    updated_at: 2026-12-01
+  - url: https://www.sec.gov/Archives/edgar/data/882835/000119312522233743/d356123dex991.htm
+    updated_at: 2026-12-01

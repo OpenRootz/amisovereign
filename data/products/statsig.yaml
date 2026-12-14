@@ -1,0 +1,22 @@
+id: statsig
+name: Statsig
+categories: [developer, analytics]
+types: [feature-flags, ab-testing, product-analytics]
+kind: service
+operator: statsig
+website: https://www.statsig.com
+description: Product experimentation, feature flags and real-time analytics platform.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "OpenAI announced the acquisition of Statsig on 2 September 2025 (all-stock, reported about 1.1 billion dollars) and has completed it. The statsig.com privacy page redirects to an Amplitude page that does not mention Statsig. statsig.com/legal/subprocessors redirects to the Amplitude sub-processor list (updated November 23, 2026), which has no Statsig-specific section, so no hosting or sub-processor is recorded. The trust page (trust.statsig.com, 'Customers can choose US or EU hosting') is the Amplitude Trust Center (page title 'Amplitude Trust Center', Amplitude products), a different product. Statsig's reliability FAQ says only 'Statsig deploys services in multiple regions' without naming countries. Hosting is not recorded."
+sources:
+  - url: https://openai.com/index/vijaye-raji-to-become-cto-of-applications-with-acquisition-of-statsig/
+    updated_at: 2026-12-01
+  - url: https://docs.statsig.com/infrastructure/reliability-faq
+    updated_at: 2026-12-05
+  - url: https://statsig.com/blog/openai-acquisition
+    updated_at: 2026-12-01

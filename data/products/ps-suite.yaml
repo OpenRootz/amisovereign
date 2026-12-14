@@ -1,0 +1,19 @@
+id: ps-suite
+name: PS Suite EMR
+brands: [Practice Solutions]
+categories: [healthcare]
+types: [medical-records]
+kind: service
+operator: telus
+website: https://www.telus.com/en/health/health-professionals/clinics/ps-suite
+description: Canadian EMR from TELUS Health, formerly Practice Solutions, used by physicians across Canada.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting locations are not documented. TELUS describes its cloud Collaborative Health Record as the migration path, with no data-residency statement. The TELUS privacy page has no data location statement, and an archived 2026 TELUS page names no hosting location. Third-party listings give no hosting location. Vendor-reported usage figures only. Hosting is not recorded."
+dependencies: []
+sources:
+  - url: https://www.telus.com/en/health/health-professionals/clinics/ps-suite
+    updated_at: 2026-11-25

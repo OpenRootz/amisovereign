@@ -1,0 +1,26 @@
+id: diligent
+name: Diligent
+brands: [Diligent Boards, Diligent One Platform]
+categories: [legal, security]
+types: [board-portal, governance-risk]
+kind: service
+operator: diligent
+website: https://www.diligent.com
+description: Board portal and governance, risk and compliance (GRC) software-as-a-service.
+hosting: [US, CA, DE, GB, JP, SG, AU, BR, ZA]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.diligent.com/trust", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy notice names no hosting regions or sub-processors, only categories, and data residency is not documented. Trust page: Diligent One is hosted on AWS; data and backups stay in a single region, set by the order-form address unless the customer picks another: US East (N. Virginia), Canada Central, Frankfurt, London, Tokyo, Singapore, Sydney, Brazil, South Africa, plus AWS GovCloud for US public sector."
+sources:
+  - url: "https://www.diligent.com/privacy"
+    updated_at: 2026-11-25
+  - url: "https://www.diligent.com/trust"
+    updated_at: 2026-11-26

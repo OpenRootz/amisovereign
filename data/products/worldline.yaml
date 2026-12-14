@@ -1,0 +1,23 @@
+id: worldline
+name: Worldline
+brands: [Ogone, Bambora]
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: worldline
+website: https://worldline.com
+description: European payment processing and merchant services.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Listed company with no controlling shareholder. Ogone and Bambora are recorded as brands. The privacy notice (worldline.com/en/home/privacy; the en-gr version says information is 'stored on our or our subcontractors' secure servers') names no country; the country wording is about transfers. The Worldline Direct sub-processor list for Worldline e-Commerce Solutions BV/SRL (no revision date shown) says infrastructure services are provided by Worldline affiliates located in the EEA. That is an affiliate location, not a stated storage location; the list names no data centre or cloud provider and covers one legal entity only. Hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/Worldline_SA
+    updated_at: 2026-12-01
+  - url: https://worldline.com/en/home/privacy
+    updated_at: 2026-12-02
+  - url: https://docs.direct.worldline-solutions.com/en/security-and-risk-management/security/list-of-subcontractors-wecs
+    updated_at: 2026-12-02

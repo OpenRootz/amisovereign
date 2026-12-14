@@ -1,0 +1,17 @@
+id: jetengine
+name: "JetEngine"
+brands: ["Crocoblock"]
+categories: [cms]
+kind: software
+operator: jetimpex
+website: https://crocoblock.com/plugins/jetengine/
+description: "Dynamic content plugin for WordPress."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+sources:
+  - url: https://crocoblock.com/privacy-policy/
+    updated_at: 2026-12-14

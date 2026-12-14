@@ -1,0 +1,29 @@
+id: coveo
+name: Coveo
+categories: [ecommerce]
+types: [site-search]
+kind: service
+operator: coveo
+website: https://www.coveo.com
+description: AI-powered search, recommendations and personalization platform for enterprises and commerce.
+hosting: [US, CA, IE, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://docs.coveo.com/en/3141/", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting regions and the sub-processor list are not documented in public sources. Search engine providers are unknown. Coveo docs: hosted on AWS; customers choose a primary region (US East, Canada Central, Ireland, Australia) for index, search, machine learning, analytics and admin console. A Snowflake data share lists Paris (eu-west-3) as the disaster-recovery site for the EU."
+sources:
+  - url: "https://www.coveo.com/en/company/legal"
+    updated_at: 2026-11-25
+  - url: "https://en.wikipedia.org/wiki/Coveo"
+    updated_at: 2026-11-25
+  - url: "https://docs.coveo.com/en/2976/"
+    updated_at: 2026-11-26
+  - url: "https://docs.coveo.com/en/3141/"
+    updated_at: 2026-11-26

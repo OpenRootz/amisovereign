@@ -1,0 +1,28 @@
+id: qohash
+name: Qohash
+brands: [Qostodian]
+categories: [security]
+kind: service
+operator: qohash
+website: https://qohash.com
+description: Data risk management platform (Qostodian) for discovering and reducing risk in unstructured data.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://trust.qohash.com/subprocessors", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Headquarters Quebec City per CB Insights, plus a US presence. The privacy page says personal information may be processed in the United States and other jurisdictions, and that customer data on the Qostodian platform is governed by the customer services agreement, with no storage location stated. No hosting or cloud sub-processor is named in the privacy policy (only analytics and hosting-category providers). The trust-centre sub-processor list (trust.qohash.com/subprocessors) lists Amazon Web Services for 'Infrastructure Hosting' (Core Product) with location 'Canada, US, EU'. It does not say the location column means where customer data is stored, so hosting is not recorded. Google Cloud and Azure appear only as customer-environment components and are not recorded. Whether Qostodian is self-hostable is not documented. The Microsoft 365 app certification index and Microsoft Learn have no entry for this product."
+sources:
+  - url: https://www.cbinsights.com/company/qohash
+    updated_at: 2026-11-25
+  - url: https://qohash.com/contact
+    updated_at: 2026-11-25
+  - url: https://www.qohash.com/privacy-policy
+    updated_at: 2026-11-26
+  - url: "https://trust.qohash.com/subprocessors"
+    updated_at: 2026-11-26

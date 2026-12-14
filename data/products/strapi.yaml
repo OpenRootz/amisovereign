@@ -1,0 +1,21 @@
+id: strapi
+name: Strapi
+brands: [Strapi CMS, Strapi Community Edition]
+categories: [cms]
+types: [headless-cms]
+kind: software
+operator: strapi
+website: https://strapi.io
+description: Open-source headless CMS that you install and run yourself.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT
+self_hostable: true
+data_export: open-format
+related: [strapi-cloud]
+notes: "Community Edition is MIT licensed; enterprise (ee/) directories have a separate licence. Licence version details are not confirmed beyond the LICENSE file header."
+sources:
+  - url: https://github.com/strapi/strapi/blob/develop/LICENSE
+    updated_at: 2026-11-25

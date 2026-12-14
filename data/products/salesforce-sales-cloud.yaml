@@ -1,0 +1,30 @@
+id: salesforce-sales-cloud
+name: Salesforce Sales Cloud
+categories: [crm]
+types: [crm]
+kind: service
+operator: salesforce
+website: https://www.salesforce.com
+description: Sales CRM application on the Salesforce platform.
+hosting: [SE, NL, US, JP, AU, BR, CA, FR, DE, IN, ID, IL, IT, SG, ZA, KR, CH, AE, GB]
+hosting_mode: customer-choice
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.salesforce.com/content/dam/web/en_us/www/documents/legal/misc/salesforce-infrastructure-and-subprocessors.pdf", updated_at: 2026-12-02 }]
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Hyperforce, the infrastructure Sales Cloud is built on, uses public clouds; an AWS case study describes Salesforce building its CRM offerings on AWS. Other cloud providers are not documented."
+    sources: [{ url: "https://aws.amazon.com/blogs/industries/salesforce-innovates-its-crm-offerings-and-accelerates-global-growth-by-building-on-aws", updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting list from the Salesforce infrastructure and sub-processor PDF: Salesforce Services orgs are hosted on AWS, Google Cloud or Salesforce infrastructure in one of 19 countries, chosen by the customer or an account executive when the org is created. Some features (mail transfer agent, PDF export and others) are processed on AWS in every region. EU Operating Zone (EU and Switzerland) is a paid option."
+sources:
+  - url: https://www.salesforce.com/content/dam/web/en_us/www/documents/legal/misc/salesforce-infrastructure-and-subprocessors.pdf
+    updated_at: 2026-12-02
+  - url: https://www.salesforce.com/platform/public-cloud-infrastructure/
+    updated_at: 2026-11-25

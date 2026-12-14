@@ -1,0 +1,19 @@
+id: liquid-web
+name: Liquid Web
+brands: [Nexcess]
+categories: [hosting]
+types: [web-hosting, servers, managed-wordpress]
+kind: service
+operator: liquid-web
+website: https://www.liquidweb.com
+description: Managed WordPress, VPS and dedicated hosting for businesses, now including the Nexcess brand.
+hosting: [US, NL, GB]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "Data-centre page lists Lansing MI, Southfield MI, Phoenix AZ, San Jose CA, Ashburn VA, Amsterdam and London. Whether customers choose the site is not documented."
+sources:
+  - url: https://www.liquidweb.com/data-centers/
+    updated_at: 2026-12-01

@@ -1,0 +1,19 @@
+id: opentelemetry
+name: OpenTelemetry
+categories: [monitoring]
+kind: software
+operator: cloud-native-computing-foundation
+website: https://opentelemetry.io
+description: Open-source observability framework with APIs, SDKs and a collector for traces, metrics and logs.
+hosting: []
+dependencies: []
+open_source: full
+self_hostable: true
+encryption: unknown
+data_export: open-format
+notes: "Hosted and governed by the CNCF (CNCF graduated project per opentelemetry.io). Export format is the open OTLP protocol; the spec is not separately confirmed."
+sources:
+  - url: https://opentelemetry.io/
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Cloud_Native_Computing_Foundation
+    updated_at: 2026-12-01

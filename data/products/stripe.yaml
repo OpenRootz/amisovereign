@@ -1,0 +1,35 @@
+id: stripe
+name: Stripe
+categories: [payments]
+types: [payment-gateway, subscription-billing]
+kind: service
+operator: stripe
+website: https://stripe.com
+description: Payment processing and billing platform.
+hosting: [US, IN]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://stripe.com/de/legal/service-providers, updated_at: 2026-11-26 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://stripe.com/de/legal/service-providers, updated_at: 2026-11-26 }]
+  - org: snowflake
+    role: hosting
+    data: content
+    notes: Cloud infrastructure for business user and end customer data per the sub-processor list.
+    sources: [{ url: https://stripe.com/de/legal/service-providers, updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: "Sub-processor list names AWS (US and India entities), Microsoft Azure and Snowflake as cloud infrastructure providers, and Stripe Data Pipeline providers (AWS, Databricks, Google, Microsoft, Snowflake). It describes a multi-region set-up with data centres in the US and India for authentication, and says Stripe India stores certain data on servers in India for localisation rules. Data centre countries of the cloud providers are otherwise not listed. Payments, balance and payout data can be exported as CSV from the Dashboard."
+sources:
+  - url: https://stripe.com/legal/privacy-center
+    updated_at: 2026-11-25
+  - url: https://stripe.com/de/legal/service-providers
+    updated_at: 2026-11-26
+  - url: https://support.stripe.com/questions/exporting-payment-data
+    updated_at: 2026-11-26

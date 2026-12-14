@@ -1,0 +1,20 @@
+id: tolgee
+name: Tolgee
+categories: [developer]
+kind: software
+operator: tolgee-s-r-o
+website: https://tolgee.io
+description: Open-source, web-based localization platform for developers and translators.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: "Apache-2.0 with Tolgee EL for some parts"
+self_hostable: true
+data_export: unknown
+notes: "The README badge reads Apache 2.0 with a Tolgee license (EL). Self-hosting is implied by the open-source platform. Deployment documentation and the hosted Tolgee cloud are not documented here."
+sources:
+  - url: https://github.com/tolgee/tolgee-platform
+    updated_at: 2026-11-30
+  - url: https://tolgee.io/terms
+    updated_at: 2026-11-30

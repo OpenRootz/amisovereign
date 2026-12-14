@@ -1,0 +1,22 @@
+id: epic-ehr
+name: Epic
+categories: [healthcare]
+types: [hospital-records]
+kind: service
+operator: epic-systems
+website: https://www.epic.com
+description: Large electronic health record suite from Epic Systems, hosted by Epic in Wisconsin or on customer-chosen cloud or own facilities.
+hosting: [US]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosted by Epic Hosting from Verona, Wisconsin, with Mayo Clinic Rochester (Minnesota) reported as backup site. Customers can also run Epic on Azure or AWS or in their own or third-party facilities (per vendor documentation and cloud-vendor marketing, not Epic's own pages)."
+dependencies: []
+sources:
+  - url: https://en.wikipedia.org/wiki/Epic_Systems
+    updated_at: 2026-11-25
+  - url: https://baxtel.com/data-center/epic-systems-verona
+    updated_at: 2026-11-25
+  - url: https://aws.amazon.com/health/solutions/epic
+    updated_at: 2026-11-25

@@ -1,0 +1,28 @@
+id: veracross
+name: Veracross
+categories: [education]
+types: [student-information]
+kind: service
+operator: veracross
+website: https://www.veracross.com
+description: Hosted information system for private and independent K-12 schools (student records, admissions, advancement).
+hosting: [US, EU, AU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.veracross.com/privacy-policy
+        updated_at: 2026-11-26
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy lists Amazon Web Services among its IT service providers that provide data hosting services (processors based in the US). The security page says customer data is hosted with third-party cloud providers, without naming them or a region. Private equity owned. The vendor status page (status.veracross.com components) lists separate US, EU and AU components for its products, taken as regional instances; hosting is set to US, EU, AU. Which region a given school uses is not stated."
+sources:
+  - url: https://status.veracross.com/
+    updated_at: 2026-11-26
+  - url: https://www.veracross.com/privacy-policy
+    updated_at: 2026-11-26
+  - url: https://www.veracross.com/about
+    updated_at: 2026-11-25

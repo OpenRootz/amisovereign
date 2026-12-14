@@ -1,0 +1,45 @@
+id: bullhorn
+name: Bullhorn
+brands: [Bullhorn Recruitment Cloud]
+categories: [recruiting]
+types: [staffing-software]
+kind: service
+operator: bullhorn
+website: https://www.bullhorn.com
+description: Cloud applicant tracking and CRM platform for staffing and recruiting firms.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Cloud hosting in Ireland, Luxembourg, the Netherlands and the US per the sub-processor page.
+    sources: [{ url: https://www.bullhorn.com/legal/sub-processors/, updated_at: 2026-11-25 }]
+  - org: google
+    role: hosting
+    data: content
+    notes: Google Cloud Platform hosting in Ireland and the US.
+    sources: [{ url: https://www.bullhorn.com/legal/sub-processors/, updated_at: 2026-11-25 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: Cloud hosting in the Netherlands and the US.
+    sources: [{ url: https://www.bullhorn.com/legal/sub-processors/, updated_at: 2026-11-25 }]
+  - org: openai
+    role: ai
+    data: content
+    notes: AI services (GPT and transcription).
+    sources: [{ url: https://www.bullhorn.com/legal/sub-processors/, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The sub-processor page lists cloud hosting providers in IE, LU, NL and US, plus Hong Kong (DigitalOcean) for some Time & Expense and VMS Sync services, and Bullhorn group hosting in AU, CA, DE, IE, NL, UK and US. It does not map customer data to specific regions. The current listing (version August 25, 2026; bullhorn.com/legal/sub-processors/) names Amazon Web Services, Inc. (US) as hosting sub-processor for most products and Amazon Data Services Ireland for Bullhorn Analytics, and also lists AWS, Google Cloud and Microsoft hosting. Its country column is headed 'Corporate (HQ) Location', which marks entity seats rather than storage, although the 'Bullhorn and its Group Companies, Cloud hosting services' row (AU, CA, DE, IE, NL, UK, US) could be read as storage regions if the company confirmed it. The status page shows separate US, EU, UK, CA and APAC environments without stating their countries. No customer data region is named, so hosting is not recorded. Owned by Insight Partners since 2017 per the press release; the privacy page calls it founder-led."
+sources:
+  - url: https://www.bullhorn.com/sub-processors/
+    updated_at: 2026-12-02
+  - url: https://www.bullhorn.com/legal/sub-processors/
+    updated_at: 2026-11-25
+  - url: https://www.bullhorn.com/privacy-policy/
+    updated_at: 2026-11-25
+  - url: https://www.bullhorn.com/news-and-press/press-releases/bullhorn-partners-insight-ventures-power-next-phase-growth/
+    updated_at: 2026-11-25

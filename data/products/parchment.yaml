@@ -1,0 +1,17 @@
+id: parchment
+name: Parchment
+categories: [education]
+kind: service
+operator: parchment
+website: https://www.parchment.com
+description: Academic transcript and credential exchange platform for schools and universities.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Privacy policy says it currently stores or transfers personal information in the United States. Owned by Instructure since February 2024.
+sources:
+  - url: https://www.parchment.com/privacy-policy
+    updated_at: 2026-11-25

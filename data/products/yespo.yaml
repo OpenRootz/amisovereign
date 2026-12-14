@@ -1,0 +1,25 @@
+id: yespo
+name: "Yespo"
+brands: ["eSputnik"]
+categories: [marketing, analytics, email-sending]
+types: [customer-engagement, customer-data, newsletter]
+kind: service
+operator: retention-yes
+website: https://yespo.io
+description: "Customer data platform and omnichannel marketing, also sold as eSputnik."
+hosting: [IE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://yespo.io/privacy-policy
+        updated_at: 2026-12-14
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says data is hosted in Dublin, Ireland, on Amazon Web Services."
+sources:
+  - url: https://yespo.io/privacy-policy
+    updated_at: 2026-12-14

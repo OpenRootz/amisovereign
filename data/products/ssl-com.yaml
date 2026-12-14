@@ -1,0 +1,20 @@
+id: ssl-com
+name: SSL.com
+categories: [certificates]
+types: [tls-certificates]
+kind: service
+operator: ssl-inc
+website: https://www.ssl.com
+description: Houston-based certificate authority selling TLS, code signing and S/MIME certificates.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy: data is stored on servers that may be located 'in the United States or abroad', which is not a stated location, so hosting is not recorded. Bought VikingCloud's certificate portfolio in Nov 2025. Privately held per public profiles; no parent is named. No SSL.com sub-processor list is published, and the privacy policy names no sub-processor or storage location."
+sources:
+  - url: https://www.ssl.com/privacy-policy
+    updated_at: 2026-12-01
+  - url: https://www.ssl.com/about/
+    updated_at: 2026-12-01

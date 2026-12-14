@@ -1,0 +1,18 @@
+id: sharethis
+name: ShareThis
+categories: [social, consent]
+types: [share-buttons, consent-management]
+kind: service
+operator: predactiv
+website: https://sharethis.com
+description: "Share buttons, follow buttons and consent tools for websites; the collected visitor data is also licensed for ad targeting."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy notice: ShareThis is a division of Predactiv, Inc. and licenses data collected through its tools to advertisers. The notice says 'We generally process data in the United States', which is a processing statement, not a storage location. It names Amazon Web Services only as an example of data storage providers ('such as'), with no region or contract scope, so no AWS dependency is recorded. Hosting is not recorded."
+sources:
+  - url: https://sharethis.com/privacy/
+    updated_at: 2026-12-02

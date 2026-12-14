@@ -1,0 +1,22 @@
+id: buypass
+name: Buypass
+categories: [certificates]
+types: [tls-certificates]
+kind: service
+operator: buypass-as
+website: https://www.buypass.com
+description: Norwegian certificate authority for TLS and qualified electronic signatures, plus ID products.
+hosting: [EEA]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Owned since Oct 2024 by Total Specific Solutions (NL). Buypass's own site states it remains a Norwegian company. The privacy policy says storage and processing take place within the EU/EEA or in countries with an adequate level of protection, so hosting is recorded as EEA (the adequacy countries are not named). Buypass also sells identity and payment products, not covered here."
+sources:
+  - url: https://buypass.com/news/change-of-ownership-in-buypass-as
+    updated_at: 2026-12-01
+  - url: https://www.buypass.com/
+    updated_at: 2026-12-01
+  - url: https://www.buypass.com/security/privacy-policy
+    updated_at: 2026-12-02

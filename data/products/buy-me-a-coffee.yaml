@@ -1,0 +1,18 @@
+id: buy-me-a-coffee
+name: Buy Me a Coffee
+categories: [payments]
+types: [creator-support]
+kind: service
+operator: publisherr-inc
+website: https://buymeacoffee.com
+description: Platform where creators receive tips and memberships from supporters.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator named from the terms of use. Hosting, payment processors and sub-processors are not documented in the terms, and no sub-processor list is published. The privacy policy may list sub-processors."
+sources:
+  - url: https://buymeacoffee.com/terms
+    updated_at: 2026-12-01

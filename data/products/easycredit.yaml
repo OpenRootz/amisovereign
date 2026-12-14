@@ -1,0 +1,19 @@
+id: easycredit
+name: "easyCredit"
+brands: ["easyCredit-Ratenkredit"]
+categories: [payments]
+types: [buy-now-pay-later]
+kind: service
+operator: teambank-ag
+website: https://www.easykredit.de
+description: "German instalment and buy-now-pay-later credit brand of TeamBank AG (Nuremberg) for online and retail merchants."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "DZ BANK holds more than 10 percent per legal notice; no controlling owner listed. The datenschutz page names no data storage location or provider, only a general third-country transfer statement. No sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://www.teambank.de/impressum
+    updated_at: 2026-12-01

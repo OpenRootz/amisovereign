@@ -1,0 +1,39 @@
+id: zitadel-cloud
+name: "ZITADEL Cloud"
+categories: [identity]
+types: [login-sso]
+kind: service
+operator: caos
+website: https://zitadel.com
+description: "Hosted identity and access management service run by the ZITADEL team."
+hosting: [US, EU, CH, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    notes: "Google Cloud Platform; region designated by the customer"
+    sources: [{ url: https://trust.zitadel.com/subprocessors, updated_at: 2026-12-02 }]
+  - org: activecampaign
+    role: email-delivery
+    data: content
+    notes: "Postmark (AC PM LLC), optional, USA"
+    sources: [{ url: https://trust.zitadel.com/subprocessors, updated_at: 2026-12-02 }]
+  - org: twilio
+    role: other
+    data: content
+    notes: "SMS, optional, USA"
+    sources: [{ url: https://trust.zitadel.com/subprocessors, updated_at: 2026-12-02 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [zitadel]
+notes: "The sub-processor list at trust.zitadel.com names Google Cloud (region designated by the customer, no countries), Postmark (USA, optional transactional email) and Twilio (USA, optional communication). The list does not confirm the ActiveCampaign dependency. The help article 'Where is Zitadel Cloud data stored (Data Region)?' says 'You can choose between United States, European Union, Switzerland, and Australia region when creating an instance' and 'ZITADEL encrypts all cloud data backups and stores them within the Google Cloud Platform infrastructure in the same region as your main instance', so hosting is US, EU, CH, AU with customer-choice."
+sources:
+  - url: https://trust.zitadel.com/subprocessors
+    updated_at: 2026-12-02
+  - url: https://help.zitadel.com/where-is-zitadel-cloud-data-stored
+    updated_at: 2026-12-05
+  - url: https://zitadel.com/docs/legal/terms-of-service
+    updated_at: 2026-12-02

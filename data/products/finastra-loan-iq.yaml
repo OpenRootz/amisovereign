@@ -1,0 +1,18 @@
+id: finastra-loan-iq
+name: Loan IQ
+brands: [Finastra Loan IQ]
+categories: [banking]
+kind: software
+operator: finastra
+website: https://www.finastra.com
+description: Finastra's commercial lending platform for banks.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Named in Wikipedia as Finastra's lending product; deployment options are not documented."
+sources:
+  - url: https://en.wikipedia.org/wiki/Finastra
+    updated_at: 2026-11-25

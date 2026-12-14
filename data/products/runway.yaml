@@ -1,0 +1,31 @@
+id: runway
+name: Runway
+brands: [RunwayML]
+categories: [ai]
+types: [ai-media]
+kind: service
+operator: runway
+website: https://runway.com
+description: AI video and image generation platform for creative professionals.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://runway.com/customer-subprocessors", updated_at: 2026-12-02 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://runway.com/customer-subprocessors", updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "runway.com/customer-subprocessors names AWS and Google Cloud as cloud providers, with a Processor Location column showing USA, and states no data centre or storage region. The privacy policy names no storage country. Hosting is not recorded."
+sources:
+  - url: "https://runway.com/customer-subprocessors"
+    updated_at: 2026-12-02
+  - url: "https://runway.com/privacy-policy"
+    updated_at: 2026-12-02
+  - url: https://runway.com/privacy
+    updated_at: 2026-11-25

@@ -1,0 +1,18 @@
+id: ultratax-cs
+name: UltraTax CS
+categories: [accounting]
+types: [tax-preparation]
+kind: software
+operator: thomson-reuters
+website: https://www.thomsonreuters.com
+description: Professional tax preparation software for US accounting firms; run locally or via hosted/cloud options.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+data_export: unknown
+self_hostable: true
+sources:
+  - url: https://www.thomsonreuters.com/en-us/help/ultratax-cs/get-started/set-up/data-locations
+    updated_at: 2026-11-25
+notes: "Also an installed product; hosted options via Thomson Reuters or third parties. Data locations not stated."

@@ -1,0 +1,26 @@
+id: costar
+name: CoStar
+categories: [real-estate]
+kind: service
+operator: costar-group
+website: https://www.costar.com
+description: Commercial real estate information, analytics and marketplace platform.
+hosting: [US]
+hosting_mode: fixed
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://aws.amazon.com/solutions/case-studies/costar-opensearch-case-study, updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "An AWS case study says CoStar uses AWS native services for its data plane. No AWS region or CoStar data-centre location is stated, so hosting is not recorded. The CoStar DPA incorporates a sub-processor list by reference (Matterport measures). A 2023 archived DPA names no hosting location. Matterport trust-page statements (AWS with an unnamed region) are not CoStar statements. The CoStar Global Modular DPA (costar.com/en-gb/about/terms-conditions-costar-dpa) is said to hold the sub-processor list in its schedules. The privacy notice says personal data may be provided directly in, transferred to or stored in the United States, where CoStar is headquartered, or stored in other countries where affiliates or processors operate. Besides the US, CoStar regularly processes personal data in the UK, Australia, New Zealand, Switzerland, India and the Philippines (processing, not storage)."
+sources:
+  - url: https://en.wikipedia.org/wiki/CoStar_Group
+    updated_at: 2026-11-25
+  - url: https://www.costar.com/about/terms-conditions-costar-dpa
+    updated_at: 2026-11-26
+  - url: "https://www.costar.com/de-de/ueber/datenschutzerklarung"
+    updated_at: 2026-12-02

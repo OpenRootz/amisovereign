@@ -1,0 +1,21 @@
+id: sagawa-express
+name: "Sagawa Express"
+brands: [Sagawa Express Co., Ltd., "Sagawa Express (佐川急便)"]
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: sg-holdings
+website: https://www.sagawa-exp.co.jp
+description: "Japanese parcel carrier run by Sagawa Express Co., Ltd., part of the SG Holdings group."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting locations are not documented in public sources. The homepage names no data storage location or data centre, and no sub-processor list is published."
+sources:
+  - url: "https://www.sagawa-exp.co.jp/"
+    updated_at: 2026-12-02
+  - url: https://en.wikipedia.org/wiki/Sagawa_Express
+    updated_at: 2026-12-01

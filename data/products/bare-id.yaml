@@ -1,0 +1,20 @@
+id: bare-id
+name: Bare.ID
+categories: [identity]
+types: [login-sso]
+kind: service
+operator: bare-id
+website: https://www.bare.id
+description: Identity and access management platform covering login, single sign-on and identity administration.
+hosting: [DE]
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The FAQ says all data is processed exclusively in German data centres (ISO 27001 and BSI C5 certified, operators not named). Open-source status is not confirmed, so it is not recorded as open source. Sub-processors are not documented."
+sources:
+  - url: https://www.bare.id
+    updated_at: 2026-11-30
+  - url: https://www.bare.id/impressum
+    updated_at: 2026-11-30

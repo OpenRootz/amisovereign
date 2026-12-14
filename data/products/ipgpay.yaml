@@ -1,0 +1,20 @@
+id: ipgpay
+name: IPGPAY
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: mint-payments
+website: https://www.ipgpay.com
+description: "White-label e-commerce payment gateway, part of Mint Payments since 2021."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "IPG Group was acquired by Mint Payments in September 2021; operator is set to Mint. ipgpay.com/subprocessors redirects to mintpayments.com, a different domain. The Mint global privacy policy (Sep 2025) says sub-processor details are available on request and names no storage country. Hosting is not recorded."
+sources:
+  - url: https://blog.mintpayments.com/press/mint-acquires-ipg-group-a-state-of-the-art-ecommerce-payment-gateway
+    updated_at: 2026-12-02
+  - url: https://www.mintpayments.com/policies/privacy
+    updated_at: 2026-12-02

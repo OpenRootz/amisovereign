@@ -1,0 +1,20 @@
+id: shipany
+name: ShipAny
+categories: [shipping]
+types: [shipping-platform, parcel-tracking]
+kind: service
+operator: shipany-limited
+website: https://www.shipany.io
+description: Shipping platform for online stores that compares quotes from several carriers, prints labels, arranges pickups and tracks parcels, serving Hong Kong, Taiwan and Southeast Asia.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator from the site footer. The privacy page gives no storage location, only that data is accessible by authorised staff and delivery partners. The subprocessors page names no sub-processors or storage location (only service coverage in Hong Kong, Taiwan and Southeast Asia). Hosting is not recorded."
+sources:
+  - url: https://www.shipany.io/
+    updated_at: 2026-12-01
+  - url: https://www.shipany.io/privacy/
+    updated_at: 2026-12-02

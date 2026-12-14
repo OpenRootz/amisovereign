@@ -1,0 +1,20 @@
+id: coinbase-commerce
+name: Coinbase Commerce
+categories: [payments]
+types: [crypto-payments]
+kind: service
+operator: coinbase-global
+website: https://www.coinbase.com/commerce
+description: "Crypto payment acceptance for merchants by Coinbase."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting locations are not documented in public sources. The Global Privacy Policy covers other products and says transfers go to Coinbase Inc. in the US under SCCs. The help-centre 'data-center-locations' page names Equinix NY5 Secaucus, New Jersey, but for the derivatives/exchange disaster-recovery setup, a different product. No Coinbase Commerce sub-processor list is published. Commerce.com is a different company."
+sources:
+  - url: https://en.wikipedia.org/wiki/Coinbase
+    updated_at: 2026-12-02
+  - url: https://help.coinbase.com/en/derivatives/connectivity/data-center-locations
+    updated_at: 2026-12-05

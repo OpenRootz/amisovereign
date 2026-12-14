@@ -1,0 +1,28 @@
+id: foxids
+name: FoxIDs
+categories: [identity]
+types: [login-sso]
+kind: service
+operator: foxids-aps
+website: https://www.foxids.com
+description: Identity service for login, OAuth 2.0, OpenID Connect and SAML 2.0, operated by FoxIDs ApS in Denmark.
+hosting: [FR]
+dependencies:
+  - org: ovhcloud
+    role: hosting
+    data: content
+    sources: [{ url: https://www.foxids.com/legal/dataprotectionagreement, updated_at: 2026-11-30 }]
+  - org: scaleway
+    role: hosting
+    data: content
+    sources: [{ url: https://www.foxids.com/legal/dataprotectionagreement, updated_at: 2026-11-30 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting locations are from the DPA sub-processor table (OVHcloud Gravelines and Strasbourg; Scaleway Paris, all France). Trust page states hosted in Europe. Open-source status is not confirmed."
+sources:
+  - url: https://www.foxids.com/legal/dataprotectionagreement
+    updated_at: 2026-11-30
+  - url: https://trust.foxids.com
+    updated_at: 2026-11-30

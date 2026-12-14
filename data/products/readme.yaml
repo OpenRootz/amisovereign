@@ -1,0 +1,20 @@
+id: readme
+name: "ReadMe"
+categories: [knowledge]
+types: [docs-publishing]
+kind: service
+operator: readme
+website: https://readme.com
+description: "Hosted API documentation."
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says information is hosted on servers in the United States."
+sources:
+  - url: https://readme.com/privacy
+    updated_at: 2026-12-14
+  - url: https://readme.com/tos
+    updated_at: 2026-12-14

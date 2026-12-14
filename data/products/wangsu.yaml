@@ -1,0 +1,20 @@
+id: wangsu
+name: Wangsu
+categories: [hosting]
+types: [cdn]
+kind: service
+operator: wangsu-science-technology
+website: https://www.wangsu.com
+description: Chinese CDN and cloud services provider, listed on the Shenzhen Stock Exchange.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Storage locations are not documented in public sources, so hosting is not recorded. Parent of CDNetworks (separate product). EZVIZ and Openli pages name Wangsu only as their own sub-processor, which does not describe Wangsu's storage."
+sources:
+  - url: https://simplywall.st/stocks/cn/software/szse-300017/wangsu-science-technologyltd-shares/ownership
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/CDNetworks
+    updated_at: 2026-12-01

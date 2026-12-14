@@ -1,0 +1,23 @@
+id: sentry-self-hosted
+name: Sentry Self-Hosted
+brands: [Sentry]
+categories: [monitoring]
+types: [error-tracking]
+kind: software
+operator: functional-software
+website: https://sentry.io
+description: Sentry's error tracking platform, installed and run on your own servers with Docker.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+license: FSL
+self_hostable: true
+data_export: unknown
+related: [sentry-cloud]
+notes: "Source-available under FSL, not an OSI open-source licence. Third-party sources disagree on the licence name; the repo LICENSE is authoritative. Data export format is not confirmed."
+sources:
+  - url: https://www.github.com/getsentry/self-hosted/releases?page=2
+    updated_at: 2026-11-25
+  - url: https://docs.sentry.io/server/
+    updated_at: 2026-11-25

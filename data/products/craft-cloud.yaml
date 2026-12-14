@@ -1,0 +1,30 @@
+id: craft-cloud
+name: Craft Cloud
+categories: [cms]
+types: [cms]
+kind: service
+operator: pixel-and-tonic
+website: https://craftcms.com/cloud
+description: Managed hosting platform for Craft CMS sites, run by the Craft CMS company.
+hosting: []
+dependencies:
+  - org: cloudflare
+    role: cdn
+    data: content
+    notes: "Static pages cached and protected by Cloudflare; regions not stated"
+    sources: [{ url: https://craftcms.com/cloud, updated_at: 2026-12-02 }]
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://craftcms.com/subprocessors, updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [craft-cms]
+notes: "Hosting regions and infrastructure providers are not documented, so hosting is not recorded. The craftcms.com/cloud page names Cloudflare for caching and firewall but no hosting region or country, so Cloudflare is a dependency. The craftcms.com/subprocessors list names AWS for hosting and storage with no region or country (the listed addresses are company addresses), so AWS is a dependency."
+sources:
+  - url: https://craftcms.com/cloud
+    updated_at: 2026-12-01
+  - url: https://craftcms.com/subprocessors
+    updated_at: 2026-12-02

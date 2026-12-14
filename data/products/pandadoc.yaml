@@ -1,0 +1,26 @@
+id: pandadoc
+name: PandaDoc
+categories: [e-signature]
+types: [e-signature]
+kind: service
+operator: pandadoc
+website: https://www.pandadoc.com
+description: Document automation and e-signature platform for proposals, quotes and contracts.
+hosting: [US, DE]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "PandaDoc says its services run on AWS. Specific AWS regions are not named in the sources."
+    sources: [{ url: "https://www.pandadoc.com/legal/subprocessors/", updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Customers choose the US or EU version at sign-up; the EU version is hosted in Frankfurt, Germany. Data cannot be moved between data centers, so a customer needing both needs two accounts."
+sources:
+  - url: https://pandadoc.com/legal/pandadoc-data-residency/
+    updated_at: 2026-11-25
+  - url: https://www.pandadoc.com/legal/subprocessors/
+    updated_at: 2026-11-25

@@ -1,0 +1,20 @@
+id: ccavenue
+name: CCAvenue
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: avenuesai-limited
+website: https://www.ccavenue.com
+description: Indian payment gateway and payment aggregator for merchants and web shops.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operated by AvenuesAI Limited per its terms; the legacy Infibeam Avenues name is not confirmed. The privacy policy and terms mention a data centre without naming a country. No sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://www.ccavenue.com/terms-conditions
+    updated_at: 2026-12-02
+  - url: https://www.ccavenue.com/company-profiles
+    updated_at: 2026-12-02

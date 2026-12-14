@@ -1,0 +1,38 @@
+id: insider
+name: Insider
+brands: [Insider One]
+categories: [marketing]
+types: [customer-engagement]
+kind: service
+operator: sosyo-plus
+website: https://useinsider.com
+description: Customer experience and marketing platform for personalization, messaging and recommendations.
+hosting: [IE, US, ID, AE, KR, HK, AU, BR, IN, TR, SG, MY]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://insiderone.com/legal/subprocessors, updated_at: 2026-12-02 }]
+  - org: google
+    role: other
+    data: content
+    sources: [{ url: https://insiderone.com/legal/subprocessors, updated_at: 2026-12-02 }]
+  - org: twilio
+    role: email-delivery
+    data: content
+    sources: [{ url: https://insiderone.com/legal/subprocessors, updated_at: 2026-12-02 }]
+  - org: anthropic
+    role: ai
+    data: content
+    sources: [{ url: https://insiderone.com/legal/subprocessors, updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operated under the Insider One brand by Sosyo Plus, Istanbul (Turkey), according to the Insider One privacy policy. The policy lists Turkey as a transfer destination but names no hosting location. Member firms of Insider One are separate legal entities. The current sub-processor page names AWS as hosting provider with a default processing location of Ireland and deployment regions in the USA, Indonesia, UAE, South Korea, Hong Kong, Australia, Brazil, India, Turkey, Singapore and Malaysia; ClickHouse uses the same options. Google, Twilio, Anthropic and Huawei Cloud (Turkey only) are also named; the Insider group affiliates are given by registered address only."
+sources:
+  - url: https://insiderone.com/privacy-policy/
+    updated_at: 2026-12-01
+  - url: https://insiderone.com/legal/subprocessors
+    updated_at: 2026-12-02

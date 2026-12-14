@@ -1,0 +1,18 @@
+id: quadranet
+name: "QuadraNet"
+categories: [hosting]
+types: [servers, colocation]
+kind: service
+operator: quadranet
+website: https://quadranet.com
+description: "Dedicated server and colocation provider."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://quadranet.com/
+    updated_at: 2026-12-14

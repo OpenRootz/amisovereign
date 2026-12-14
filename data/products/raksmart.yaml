@@ -1,0 +1,22 @@
+id: raksmart
+name: RAKsmart
+categories: [hosting]
+types: [servers, colocation]
+kind: service
+operator: peg-tech-inc
+website: https://www.raksmart.com
+description: "Dedicated servers, VPS and colocation hosting."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operated by Peg Tech Inc. per the company site. Peg Technic appears to be the same operator. The homepage lists data-centre region codes FRA, KUL, SG, TYO, SEL, TW, HK, LA and SV without saying which one stores customer data. The privacy policy states no storage location, and no customer-choice statement is made. The About page says RakSmart is based in San Jose, CA and that its data centres are 'located in strategic locations' with Tier 3 facilities in global Internet hubs, but it names no countries. No sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://www.raksmart.com/
+    updated_at: 2026-12-02
+  - url: https://raksmart.com/article/details/a_id/290.html
+    updated_at: 2026-12-01
+  - url: "https://www.raksmart.com/all/about.html"
+    updated_at: 2026-12-02

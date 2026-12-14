@@ -1,0 +1,26 @@
+id: follow-up-boss
+name: Follow Up Boss
+categories: [real-estate]
+types: [real-estate-crm]
+kind: service
+operator: zillow-group
+website: https://www.followupboss.com
+description: CRM for real-estate agents and teams.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Part of Zillow Group since Dec 2023 but kept as a standalone brand. The security page says data is backed up daily to multiple redundant data centers, without naming locations. The privacy notice (November 2025 version) says it shares data with hosting vendors, analytics partners and payment processors, without naming them. No sub-processor list is published; only generic 'leading cloud platform' wording exists. The terms of service (followupboss.com/legal-pages/terms-of-service) say 'The Services are hosted in the United States.' Hosting is set to US; the security page's unnamed backup data centres are consistent with this."
+sources:
+  - url: https://www.followupboss.com/about
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Zillow
+    updated_at: 2026-11-25
+  - url: https://www.followupboss.com/security
+    updated_at: 2026-11-26
+  - url: https://www.followupboss.com/privacy
+    updated_at: 2026-11-26
+  - url: https://www.followupboss.com/legal-pages/terms-of-service
+    updated_at: 2026-12-05

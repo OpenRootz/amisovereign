@@ -1,0 +1,30 @@
+id: ashby
+name: Ashby
+categories: [recruiting]
+types: [applicant-tracking]
+kind: service
+operator: ashby-inc
+website: https://www.ashbyhq.com
+description: Applicant tracking and recruiting analytics software.
+hosting: [US]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says data is stored on servers in data centres, without naming the provider or the country. The /security page names AWS as hosting provider and Cloudflare in the server infrastructure, with no country or region for production data; both are recorded as dependencies. The Ashby GDPR page (ashbyhq.com/resources/gdpr) states that Ashby stores and processes data in the United States, so hosting is US. Ashby is described as a US-based company."
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.ashbyhq.com/security, updated_at: 2026-12-02 }]
+  - org: cloudflare
+    role: other
+    data: content
+    sources: [{ url: https://www.ashbyhq.com/security, updated_at: 2026-12-02 }]
+sources:
+  - url: https://www.ashbyhq.com/resources/gdpr
+    updated_at: 2026-12-02
+  - url: https://www.ashbyhq.com/privacy
+    updated_at: 2026-12-01
+  - url: https://www.ashbyhq.com/security
+    updated_at: 2026-12-02

@@ -1,0 +1,20 @@
+id: drchrono
+name: DrChrono
+categories: [healthcare]
+types: [medical-records]
+kind: service
+operator: evercommerce
+website: https://www.drchrono.com
+description: Cloud EHR and practice management software for US physicians, owned by EverCommerce since 2021.
+hosting: [US]
+dependencies: []
+notes: Privacy page says information is maintained in the United States; it names vendors only by function (hosting, performance monitoring) and names no provider. Operator named on privacy page as EverHealth Solutions Inc. dba DrChrono.
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://www.drchrono.com/privacy/
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/DrChrono
+    updated_at: 2026-11-25

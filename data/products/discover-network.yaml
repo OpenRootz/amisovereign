@@ -1,0 +1,19 @@
+id: discover-network
+name: Discover Global Network
+brands: [Discover Card, Discover Network]
+categories: [payments]
+types: [card-network]
+kind: service
+operator: capital-one
+website: https://www.discover.com
+description: Card network and payment services of Discover, now part of Capital One.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Capital One completed its acquisition of Discover Financial Services on 18 May 2025 per Wikipedia, so the network is operated by a US listed bank holding company. No sub-processor list is published and data locations are not documented, so hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/Discover_Financial_Services
+    updated_at: 2026-12-01

@@ -1,0 +1,18 @@
+id: masterbase
+name: MasterBase
+brands: [MB3 Email Marketing]
+categories: [automation, email-sending]
+kind: service
+operator: masterbase-ou
+website: https://www.masterbase.com
+description: "Spanish-language process automation platform (Essential Systems) that includes the MB3 email marketing tool."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is MasterBase OÜ, Tallinn, Estonia, registry code 14889846, per the site footer. The product's main positioning is process automation; the email category covers the MB3 module only. A secondary source names OÜ EESTIPINV as sole shareholder; this is unconfirmed and not recorded. The privacy page and homepage name no storage country or hosting provider, and no sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://masterbase.com/es/quienes-somos/
+    updated_at: 2026-12-02

@@ -1,0 +1,19 @@
+id: talkdesk
+name: Talkdesk
+categories: [telephony]
+types: [contact-centre]
+kind: service
+operator: talkdesk
+website: https://www.talkdesk.com
+description: Cloud contact centre platform for customer service and sales teams.
+hosting: [US, CA, AU, GB]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Europe is an offered option (no country named). Default processing and storage in the United States; customers can choose processing facilities in Europe, Canada, Australia and the UK. Sub-processor list is available on request only, so none are recorded.
+sources:
+  - url: https://www.talkdesk.com/privacy-policy/
+    updated_at: 2026-11-25

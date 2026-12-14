@@ -1,0 +1,26 @@
+id: readdy
+name: Readdy
+categories: [cms]
+types: [site-builder]
+kind: service
+operator: innovate-link-inc
+website: https://readdy.ai
+description: AI website builder that generates websites, templates and member areas.
+hosting: [SG, US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://readdy.ai/privacy-policy
+        updated_at: 2026-12-02
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Terms: Readdy is provided by Innovate Link Inc., Singapore address, Singapore law. The terms do not state a hosting location. The privacy policy says personal data collected by operations is stored within Singapore and the United States, with user data in Singapore held with Amazon Web Services, and AI feature input and output stored in the United States and other unnamed regions. Hosting is set to SG and US."
+sources:
+  - url: https://readdy.ai/privacy-policy
+    updated_at: 2026-12-02
+  - url: https://readdy.ai/terms-of-service
+    updated_at: 2026-12-02

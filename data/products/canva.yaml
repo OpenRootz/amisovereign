@@ -1,0 +1,25 @@
+id: canva
+name: Canva
+categories: [design]
+types: [graphic-design, presentations]
+kind: service
+operator: canva
+website: https://www.canva.com
+description: Online design platform for graphics, presentations and documents.
+hosting: [US, AU, SG, GB, PH, NZ]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Named as a storage provider for Canva Education data; not confirmed for all customers.
+    sources:
+      - url: https://www.canva.com/policies/privacy-policy/
+        updated_at: 2026-11-25
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Privacy policy says data is stored and processed in the US, Australia, Singapore, the EU, the UK, the Philippines and New Zealand (EU is not an ISO country code and is not listed).
+sources:
+  - url: https://www.canva.com/policies/privacy-policy/
+    updated_at: 2026-11-25

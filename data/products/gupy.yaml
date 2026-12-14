@@ -1,0 +1,32 @@
+id: gupy
+name: Gupy
+categories: [recruiting]
+types: [applicant-tracking]
+kind: service
+operator: gupy-tecnologia-em-recrutamento
+website: https://www.gupy.io
+description: Brazilian recruiting and applicant tracking platform.
+hosting: [US]
+dependencies:
+  - org: salesforce
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.gupy.io/politica-de-privacidade", updated_at: 2026-12-01 }]
+  - org: hubspot
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.gupy.io/politica-de-privacidade", updated_at: 2026-12-01 }]
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.gupy.io/aviso-de-privacidade-candidatos", updated_at: 2026-12-05 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says data is stored on platforms it names as Salesforce and/or HubSpot cloud platforms and may be transferred to the US or EU only if those providers keep databases there; it gives no storage regions. The operating entity is a Brazilian company (CNPJ). A separate privacy notice ('Onde e por quanto tempo manteremos seus dados?') says data is stored in the cloud by Amazon Web Services, whose server is in the state of Virginia, USA; hosting is set to US and AWS is recorded as a hosting dependency. The two documents conflict, since the privacy policy names Salesforce and HubSpot instead. No sub-processor list is published."
+sources:
+  - url: "https://www.gupy.io/aviso-de-privacidade-candidatos"
+    updated_at: 2026-12-05
+  - url: https://www.gupy.io/politica-de-privacidade
+    updated_at: 2026-12-01

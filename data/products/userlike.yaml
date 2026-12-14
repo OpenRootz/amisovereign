@@ -1,0 +1,29 @@
+id: userlike
+name: Userlike
+brands: [Lime Connect]
+categories: [support]
+types: [live-chat]
+kind: service
+operator: lime-connect-gmbh
+website: https://www.userlike.com
+description: Live chat and customer messaging software, now run by Lime Connect (Userlike) GmbH within the Lime Technologies group.
+hosting: [DE]
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    sources: [{ url: https://faq.lime-connect.com/all-documents/what-are-your-data-security-measures, updated_at: 2026-12-05 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "userlike.com redirects to connect.lime-technologies.com. The Lime Connect FAQ (the brand this product now sells under) says all personal chat data is saved exclusively on the data centre provider's servers in Germany, and that chat data is processed in Germany by Hetzner Online GmbH; hosting is set to DE and Hetzner is recorded as hosting provider. The Lime sub-processor page covers Lime CRM, Lime Go and related features (mostly Sweden and EU), with no entry for Userlike/Lime Connect; it states that affiliate processing is located in the affiliate's country of registration (Lime Connect: Germany), which is processing location, not storage."
+sources:
+  - url: https://faq.lime-connect.com/all-documents/how-does-lime-connect-handle-personal-data-where-are-these-stored-and-how-are-they-secured
+    updated_at: 2026-12-05
+  - url: https://faq.lime-connect.com/all-documents/what-are-your-data-security-measures
+    updated_at: 2026-12-05
+  - url: https://www.lime-technologies.com/en/legal/subprocessors/
+    updated_at: 2026-11-30
+  - url: https://connect.lime-technologies.com/en/legal/imprint/
+    updated_at: 2026-11-30

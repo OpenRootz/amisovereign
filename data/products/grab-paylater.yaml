@@ -1,0 +1,23 @@
+id: grab-paylater
+name: GrabPay PayLater
+brands: [Grab PayLater]
+categories: [payments]
+types: [buy-now-pay-later]
+kind: service
+operator: gfin-services-singapore
+website: https://www.grab.com/sg/terms-policies/paylater/
+description: Buy-now-pay-later credit service offered inside the Grab app and partner shops in Southeast Asia.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Singapore terms name GFin Services (S) Pte. Ltd. as the contracting entity. Terms for other markets (for example Malaysia) may name other entities; only the Singapore terms are cited. The PayLater terms and the Grab privacy notice name no storage location for PayLater customer data. The only storage-type wording concerns a partner's GrabPay wallet (transport terms) and cookies. No GrabPay PayLater sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://www.grab.com/sg/terms-policies/paylater/
+    updated_at: 2026-12-01
+  - url: https://www.sec.gov/Archives/edgar/data/1855612/000185561225000013/ck0001855612-20241231.htm
+    updated_at: 2026-12-01
+  - url: https://www.grab.com/sg/terms-policies/privacy-notice/
+    updated_at: 2026-12-05

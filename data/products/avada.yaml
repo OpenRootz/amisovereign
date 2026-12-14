@@ -1,0 +1,21 @@
+id: avada
+name: Avada
+brands: [Avada Commerce, Avada Shopify apps]
+categories: [ecommerce]
+types: [shop-upsell]
+kind: service
+operator: avada-commerce-pte-ltd
+website: https://avada.io
+description: Suite of Shopify apps for store conversion, marketing and operations, run by Avada Commerce.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is named on avada.io. The about page says the company is headquartered in Vietnam while the company form is Singapore Pte. Ltd.; the privacy policy names Avada Commerce, Inc. The privacy policy names only 'the United States and elsewhere' and Google Analytics storage with no location, and no hosting provider. The DPA (avada.io/dpa) refers to a sub-processor Exhibit A that is not published in the page text and says data may be transferred anywhere in the world. The backups page says 'By default, backups are stored in: US merchants : us-central1 (Google Cloud Storage)' with EU and APAC regions; that applies to the Backups & Restore app only, and the Blocko and ChatGPT-ads pages name other apps. Hosting is not recorded."
+sources:
+  - url: https://avada.io/about-us
+    updated_at: 2026-12-02
+  - url: https://avada.io/privacy-policy
+    updated_at: 2026-12-02

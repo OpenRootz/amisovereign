@@ -1,0 +1,25 @@
+id: notion
+name: Notion
+categories: [knowledge, project-management]
+types: [wiki, notes, project-management]
+kind: service
+operator: notion-labs
+website: https://www.notion.com
+description: All-in-one workspace for notes, wikis, docs and project databases.
+hosting: [US, DE, IE, JP, KR]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.notion.com/help/data-residency, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: "Data residency options include Frankfurt and Ireland (EU), and Tokyo, Osaka and Seoul (Japan and Korea, contact account team). Not all data is covered by residency. Notion AI uses LLM providers (e.g. Anthropic, OpenAI) listed in the subprocessor list."
+sources:
+  - url: https://www.notion.com/help/data-residency
+    updated_at: 2026-11-25
+  - url: https://notion.notion.site/Notion-s-List-of-Subprocessors-268fa5bcfa0f46b6bc29436b21676734?pvs=74
+    updated_at: 2026-11-25

@@ -1,0 +1,30 @@
+id: acumbamail
+name: Acumbamail
+categories: [email-sending]
+types: [newsletter]
+kind: service
+operator: acumbamail
+website: https://acumbamail.com
+description: Email marketing and newsletter platform.
+hosting: [ES]
+dependencies:
+  - org: stackscale
+    role: hosting
+    data: content
+    sources: [{ url: "https://acumbamail.com/en/terms-of-use/", updated_at: 2026-12-01 }]
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://acumbamail.com/en/terms-of-use/", updated_at: 2026-12-01 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Spanish seat supported by the Ciudad Real address and Spanish DPA reference. The terms of use, Appendix 3, list Stackscale S.L. for hosting services with location Spain, and AWS for storing images uploaded in the editor."
+sources:
+  - url: https://acumbamail.com/en/privacy-policy/
+    updated_at: 2026-11-30
+  - url: https://acumbamail.com/legal/subprocessors
+    updated_at: 2026-11-30
+  - url: "https://acumbamail.com/en/terms-of-use/"
+    updated_at: 2026-12-01

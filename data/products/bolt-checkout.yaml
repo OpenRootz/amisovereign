@@ -1,0 +1,21 @@
+id: bolt-checkout
+name: Bolt
+brands: [Bolt Checkout]
+categories: [ecommerce]
+types: [shop-checkout]
+kind: service
+operator: bolt-financial
+website: https://www.boltapp.com/checkout
+description: One-click checkout product for online merchants that stores shoppers' shipping and payment details.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The checkout page says shopper PII is tokenized and securely stored, but names no region or country. The boltapp.com privacy policy names no storage location and only describes safeguards for data sent outside the EEA, UK and Switzerland. No sub-processor list is published and no GDPR notice gives hosting details. The earlier bolt.com domain was a different site (redirect to bolt.eu). Hosting is not recorded."
+sources:
+  - url: https://www.boltapp.com/privacy
+    updated_at: 2026-12-02
+  - url: https://www.boltapp.com/checkout
+    updated_at: 2026-12-02

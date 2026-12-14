@@ -1,0 +1,17 @@
+id: borrowell
+name: Borrowell
+categories: [banking]
+kind: service
+operator: borrowell
+website: https://borrowell.com
+description: Canadian credit-score monitoring and loan/credit-card marketplace app.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says personal information may be transferred, shared or stored outside Canada, including the United States; no specific hosting is named and no storage location or cloud provider is given. A transfer is not a storage statement. No sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://borrowell.com/privacy-policy
+    updated_at: 2026-11-25

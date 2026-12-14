@@ -1,0 +1,17 @@
+id: modified-ecommerce
+name: "modified eCommerce Shopsoftware"
+categories: [ecommerce]
+types: [online-shop]
+kind: software
+website: https://www.modified-shop.org
+description: "German self-hosted shop system."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+notes: "heise lists it as open source and names an individual as publisher; no company is named. The licence text is not documented here."
+sources:
+  - url: https://www.heise.de/download/product/modified-ecommerce-shopsoftware-79522
+    updated_at: 2026-12-14

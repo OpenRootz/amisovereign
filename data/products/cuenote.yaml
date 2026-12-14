@@ -1,0 +1,21 @@
+id: cuenote
+name: CueNote
+brands: [Cuenote FC, ROC]
+categories: [email-sending]
+types: [newsletter]
+kind: service
+operator: ymirlink
+website: https://www.cuenote.jp
+description: Japanese email delivery and marketing service (Cuenote FC) run by YMIRLINK, Inc.
+hosting: [JP]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Certifications (ISMS, Privacy Mark) are shown, but the homepage gives no data-storage location. The security page (/fc/security/) says a domestic Japanese data centre is used (日本国内データセンターを採用) and that daily backups are kept there. No provider is named, so hosting is JP."
+sources:
+  - url: https://www.cuenote.jp/
+    updated_at: 2026-12-01
+  - url: https://www.cuenote.jp/fc/security/
+    updated_at: 2026-12-02

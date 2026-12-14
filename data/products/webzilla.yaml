@@ -1,0 +1,20 @@
+id: webzilla
+name: "Webzilla"
+categories: [hosting]
+types: [servers]
+kind: service
+operator: webzilla
+website: https://webzilla.com
+description: "Dedicated and custom hosting."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://webzilla.com/
+    updated_at: 2026-12-14
+  - url: https://webzilla.com/legal.html
+    updated_at: 2026-12-14

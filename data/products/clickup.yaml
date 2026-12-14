@@ -1,0 +1,35 @@
+id: clickup
+name: ClickUp
+categories: [project-management]
+types: [project-management]
+kind: service
+operator: mango-technologies
+website: https://clickup.com
+description: Project management, docs and chat workspace for teams.
+hosting: [US, IE, DE, AU, SG]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://clickup.com/dpa/subprocessors, updated_at: 2026-11-25 }]
+  - org: anthropic
+    role: ai
+    data: content
+    notes: Used for ClickUp AI features; data processed outside the selected region per the help center.
+    sources: [{ url: https://clickup.com/dpa/subprocessors, updated_at: 2026-11-25 }]
+  - org: openai
+    role: ai
+    data: content
+    notes: Used for application AI features.
+    sources: [{ url: https://clickup.com/dpa/subprocessors, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Enterprise customers can choose the storage region among five AWS regions (USA, Ireland, Germany, Australia, Singapore) at no charge. ClickUp AI processes data outside the selected region.
+sources:
+  - url: https://clickup.com/dpa/subprocessors
+    updated_at: 2026-11-25
+  - url: https://help.clickup.com/hc/en-us/articles/15999383444247-Data-Hosting
+    updated_at: 2026-11-25

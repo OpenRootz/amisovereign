@@ -1,0 +1,23 @@
+id: sentry-cloud
+name: Sentry
+brands: [Sentry SaaS]
+categories: [monitoring]
+types: [error-tracking]
+kind: service
+operator: functional-software
+website: https://sentry.io
+description: Hosted application error tracking and performance monitoring.
+hosting: [US, DE]
+hosting_mode: customer-choice
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [sentry-self-hosted]
+notes: "Data storage is chosen as US (Iowa) or EU (Frankfurt, Germany). The cloud provider and sub-processors are not named in the cited sources."
+sources:
+  - url: https://docs.sentry.io/organization/data-storage-location/
+    updated_at: 2026-11-25
+  - url: https://planetscale.com/legal/subprocessors
+    updated_at: 2026-11-25

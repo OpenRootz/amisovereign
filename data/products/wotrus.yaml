@@ -1,0 +1,18 @@
+id: wotrus
+name: WoTrus
+categories: [certificates]
+types: [tls-certificates]
+kind: service
+operator: wotrus-ca-limited
+website: https://www.wotrus.com
+description: Chinese certificate authority that issues TLS/SSL certificates and sells them through its own site.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator from the site copyright line and Shenzhen address. The site lists the affiliated brand WoSign; its browser-trust history is not covered here. Owner is not documented. No sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://www.wotrus.com/
+    updated_at: 2026-12-01

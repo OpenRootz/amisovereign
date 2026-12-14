@@ -1,0 +1,19 @@
+id: retention-com
+name: Retention.com
+categories: [marketing]
+kind: service
+operator: retention-com
+website: https://www.retention.com
+description: E-commerce retention and identity-resolution marketing platform, mainly for Shopify brands.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Austin, Texas headquarters per secondary sources. The privacy policy says it generally stores the information used in its Services in the United States, and that website data is held on web servers in the United States (worded as likely to be the case). Recorded as US, with hedged wording."
+sources:
+  - url: https://www.retention.com/privacy-policy
+    updated_at: 2026-12-02
+  - url: https://www.cbinsights.com/company/retentioncom
+    updated_at: 2026-12-01

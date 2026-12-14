@@ -1,0 +1,18 @@
+id: happyfox
+name: HappyFox
+categories: [support]
+types: [help-desk]
+kind: service
+operator: happyfox-inc
+website: https://www.happyfox.com
+description: Help desk and ticketing software for customer support teams.
+hosting: [US]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says personal data is primarily stored in the United States; customers can opt for a European data centre, but the country is not named and some data may still be stored in the US and other jurisdictions."
+dependencies: []
+sources:
+  - url: https://www.happyfox.com/privacy-policy
+    updated_at: 2026-12-01

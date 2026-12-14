@@ -1,0 +1,38 @@
+id: harvest
+name: Harvest
+categories: [scheduling, accounting]
+types: [time-tracking, bookkeeping]
+kind: service
+operator: bending-spoons
+website: https://www.getharvest.com
+description: Time tracking and invoicing software.
+hosting: [US]
+dependencies:
+  - org: stripe
+    role: payments
+    data: metadata
+    sources:
+      - url: https://www.getharvest.com/privacy
+        updated_at: 2026-11-25
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://trust.getharvest.com/controls", updated_at: 2026-11-26 }]
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://support.getharvest.com/hc/en-us/articles/360048685851-Security-FAQ", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Harvest's privacy policy names Bending Spoons S.p.A. (Milan) as controller. It says cloud and hosting vendors are used but names none; storage countries are not stated. The Trust Center says all servers are in the United States; infrastructure is on Google Cloud, with AWS used for backups and file storage (also US)."
+sources:
+  - url: "https://www.getharvest.com/privacy"
+    updated_at: 2026-11-25
+  - url: "https://www.getharvest.com/privacy-policy/subprocessors"
+    updated_at: 2026-11-26
+  - url: "https://trust.getharvest.com/controls"
+    updated_at: 2026-11-26
+  - url: "https://support.getharvest.com/hc/en-us/articles/360048685851-Security-FAQ"
+    updated_at: 2026-11-26

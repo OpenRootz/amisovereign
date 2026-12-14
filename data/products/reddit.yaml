@@ -1,0 +1,20 @@
+id: reddit
+name: Reddit
+categories: [social]
+types: [social-network]
+kind: service
+operator: reddit-inc
+website: https://www.reddit.com
+description: Forum-based social news and community platform.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Reddit Ads sub-processor list names Google Cloud Platform and Amazon Web Services for data hosting and storage with location 'Global', so no country is recorded. Hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/Reddit
+    updated_at: 2026-12-01
+  - url: "https://business.reddithelp.com/s/article/Reddit-Ads-Subprocessors"
+    updated_at: 2026-12-02

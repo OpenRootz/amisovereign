@@ -1,0 +1,22 @@
+id: sunbit
+name: Sunbit
+categories: [payments]
+types: [buy-now-pay-later]
+kind: service
+operator: sunbit-inc
+website: https://www.sunbit.com
+description: US point-of-sale instalment financing for everyday expenses (dental, auto) and a no-fee credit card.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Terms say services are for US use only. The consumer privacy policy says users accessing from outside the US consent to storage in 'our facilities in the United States', but the policy excludes Gramm-Leach-Bliley financing data (the core product data), so hosting is not recorded. No sub-processor list is published."
+sources:
+  - url: https://sunbit.com/terms-of-use/
+    updated_at: 2026-12-02
+  - url: https://www.sunbit.com/
+    updated_at: 2026-12-02
+  - url: https://sunbit.com/consumer_privacy/
+    updated_at: 2026-12-02

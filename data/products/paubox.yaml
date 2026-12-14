@@ -1,0 +1,29 @@
+id: paubox
+name: Paubox
+brands: [Paubox Email Suite]
+categories: [security]
+types: [email-encryption]
+kind: service
+operator: paubox-inc
+website: https://www.paubox.com
+description: HIPAA-oriented email encryption and secure sending service for healthcare organisations, sold as a cloud service.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.paubox.com/security
+        updated_at: 2026-12-01
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Security page says Paubox runs on AWS as its HIPAA-compliant cloud platform but names no countries or regions. The privacy policy states 'Our servers are located in the United States', recorded as US; the AWS region is not named. Encryption level is not stated; at-rest is assumed as a SaaS default."
+sources:
+  - url: https://www.paubox.com/security
+    updated_at: 2026-12-01
+  - url: https://www.paubox.com/
+    updated_at: 2026-12-01
+  - url: https://www.paubox.com/privacy-policy
+    updated_at: 2026-12-02

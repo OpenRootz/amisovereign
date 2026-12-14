@@ -1,0 +1,21 @@
+id: rhino
+name: Rhinoceros 3D
+brands: [Rhino, Rhino 3D]
+categories: [construction]
+types: [cad]
+kind: software
+operator: robert-mcneel-associates
+website: https://www.rhino3d.com
+description: Commercial NURBS 3D modeling software used in architecture, product design and fabrication.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+license: proprietary
+self_hostable: false
+data_export: open-format
+sources:
+  - url: https://en.wikipedia.org/wiki/Rhinoceros_3D
+    updated_at: 2026-11-25
+  - url: https://www.rhino3d.com/privacy/
+    updated_at: 2026-11-25

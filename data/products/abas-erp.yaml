@@ -1,0 +1,18 @@
+id: abas-erp
+name: abas ERP
+categories: [erp]
+types: [erp]
+kind: software
+operator: abas-software
+website: https://www.abas.de
+description: German manufacturing ERP, owned by Forterro since 2019.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The deployment model is not documented; a separate abas cloud offering may exist. abas has been part of Forterro since the 2019 acquisition."
+sources:
+  - url: https://forterro.com/en/news/forterro-acquires-abas
+    updated_at: 2026-11-25

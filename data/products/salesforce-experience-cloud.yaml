@@ -1,0 +1,34 @@
+id: salesforce-experience-cloud
+name: Salesforce Experience Cloud
+brands: [Community Cloud]
+categories: [cms]
+types: [enterprise-cms]
+kind: service
+operator: salesforce
+website: https://www.salesforce.com/products/experience-cloud/overview/
+description: Salesforce service for building branded websites, portals and communities for customers and partners.
+hosting: [SE, NL, US, JP, AU, BR, CA, FR, DE, IN, ID, IL, IT, SG, ZA, KR, CH, AE, GB]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.salesforce.com/content/dam/web/en_us/www/documents/legal/misc/salesforce-infrastructure-and-subprocessors.pdf", updated_at: 2026-12-02 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.salesforce.com/content/dam/web/en_us/www/documents/legal/misc/salesforce-infrastructure-and-subprocessors.pdf", updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Salesforce's trust index lists Experience Cloud (formerly Community Cloud) under Hyperforce or other infrastructure. The Salesforce instance-location article covers Salesforce Services in general and does not name Experience Cloud. Salesforce's infrastructure and sub-processor PDF lists Experience Cloud under Salesforce Services, hosted on AWS, Google Cloud or Salesforce infrastructure in a region chosen when the org is created (19 countries), so hosting is customer-choice."
+sources:
+  - url: https://www.salesforce.com/content/dam/web/en_us/www/documents/legal/misc/salesforce-infrastructure-and-subprocessors.pdf
+    updated_at: 2026-12-02
+  - url: "https://help.salesforce.com/s/articleView?id=000314281&language=en_US&type=1"
+    updated_at: 2026-12-02
+  - url: https://www.salesforce.com/company/legal/trust-and-compliance-documentation/
+    updated_at: 2026-12-02
+  - url: https://www.salesforce.com/news/press-releases/2026/01/22/salesforce-signs-definitive-agreement-to-acquire-contentful/
+    updated_at: 2026-12-02

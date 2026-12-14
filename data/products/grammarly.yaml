@@ -1,0 +1,29 @@
+id: grammarly
+name: Grammarly
+brands: [Superhuman Writer]
+categories: [ai]
+types: [ai-writing]
+kind: service
+operator: grammarly
+website: https://www.grammarly.com
+description: AI writing assistant for grammar, tone and clarity, now part of Superhuman.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://support.grammarly.com/hc/en-us/articles/20916119474829-Privacy-and-security-FAQs", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Grammarly's privacy and security FAQ (help centre article) states data hosting in Amazon Web Services data centers in the US East region, and the same FAQ says all data is stored on AWS servers in the United States; the security page repeats the US East statement. The privacy policy is now issued by Superhuman Platform Inc. (formerly Grammarly), San Francisco, and names no storage countries. The Superhuman sub-processor page names AWS, Google and Azure plus group entities in Germany, Poland, Ukraine and Canada, but does not say which store customer data. Access requests are answered in a portable format; no self-service export is documented."
+sources:
+  - url: https://superhuman.com/legal/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://www.superhuman.com/legal/subprocessors
+    updated_at: 2026-11-26
+  - url: https://support.grammarly.com/hc/en-us/articles/20916119474829-Privacy-and-security-FAQs
+    updated_at: 2026-11-26
+  - url: https://www.grammarly.com/security
+    updated_at: 2026-11-26

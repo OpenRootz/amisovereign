@@ -1,0 +1,20 @@
+id: tradedoubler
+name: Tradedoubler
+categories: [marketing]
+types: [affiliate]
+kind: service
+operator: tradedoubler-ab
+website: https://www.tradedoubler.com
+description: Performance marketing and affiliate network based in Stockholm, with influencer marketing tools.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Ownership is presumed (Reworld Media); the acquisitions reported in the press were influencer platforms, not an affiliate network. The privacy policy (registered office Stockholm) names no storage country or data centre, only unnamed IT-hosting/cloud providers and transfers 'outside of the EU/EEA'; it also mentions transfers to countries with adequacy decisions such as the UK. No sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/Tradedoubler
+    updated_at: 2026-12-01
+  - url: https://www.tradedoubler.com/en/privacy-policy/
+    updated_at: 2026-12-02

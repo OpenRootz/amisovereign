@@ -1,0 +1,18 @@
+id: sketchup
+name: SketchUp
+brands: [SketchUp Pro, SketchUp Free]
+categories: [construction]
+types: [cad]
+kind: software
+operator: trimble
+website: https://www.sketchup.com
+description: 3D modeling software for architecture, interior and construction design, owned by Trimble since 2012.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: open-format
+sources:
+  - url: https://en.wikipedia.org/wiki/Trimble_Inc.
+    updated_at: 2026-11-25

@@ -1,0 +1,22 @@
+id: partial-ly
+name: Partial.ly
+categories: [payments]
+types: [buy-now-pay-later]
+kind: service
+operator: partially-inc
+website: https://partial.ly
+description: Merchant tool for payment plans, layaway, deposits and invoicing that lets merchants set their own terms.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Merchant terms name the operator Partially Inc. The privacy policy names no storage country or provider; Plaid is named only for ACH bank authorisation. No sub-processor list is published. Storage locations and sub-processors are not documented."
+sources:
+  - url: https://partial.ly/terms/merchant
+    updated_at: 2026-12-02
+  - url: https://partial.ly/about
+    updated_at: 2026-12-02
+  - url: https://partial.ly/privacy
+    updated_at: 2026-12-02

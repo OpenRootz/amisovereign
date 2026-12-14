@@ -1,0 +1,25 @@
+id: jasper
+name: Jasper
+brands: [Jasper AI]
+categories: [ai]
+types: [ai-writing]
+kind: service
+operator: jasper-ai
+website: https://www.jasper.ai
+description: AI writing and marketing content platform for businesses.
+hosting: [US]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://jasper.ai/security, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Jasper states its application is hosted in US-East regions on Google Cloud Platform and encrypts data at rest with AES256."
+sources:
+  - url: https://jasper.ai/security
+    updated_at: 2026-11-25
+  - url: https://jasper.ai/ethics
+    updated_at: 2026-11-25

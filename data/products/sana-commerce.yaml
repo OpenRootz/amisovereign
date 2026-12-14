@@ -1,0 +1,22 @@
+id: sana-commerce
+name: Sana Commerce
+categories: [ecommerce]
+types: [enterprise-shop]
+kind: service
+operator: sana-commerce-emea
+website: https://www.sana-commerce.com
+description: Commerce platform for B2B and B2C online shops, including product information management and content management.
+hosting: []
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.sana-commerce.com/privacy-statement/", updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator taken from the privacy statement's postal address. The privacy statement names Microsoft Azure only as an example cloud provider for hosting and data storage, with no region, so Microsoft is a dependency and hosting is not recorded. The Sana Commerce DPA says the sub-processor list is given on request and names no providers or locations. The sanalabs.com sub-processor list covers other Sana products and does not apply. It is not confirmed whether Sana Commerce is a separate product from other Sana entities."
+sources:
+  - url: https://www.sana-commerce.com/privacy-statement/
+    updated_at: 2026-12-02

@@ -1,0 +1,38 @@
+id: rebuy
+name: Rebuy
+categories: [ecommerce]
+types: [shop-upsell]
+kind: service
+operator: rebuy
+website: https://www.rebuyengine.com
+description: AI product recommendation and personalization app for Shopify and Shopify Plus stores.
+hosting: []
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.rebuyengine.com/legal/sub-processors
+        updated_at: 2026-12-02
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources:
+      - url: https://www.rebuyengine.com/legal/sub-processors
+        updated_at: 2026-12-02
+  - org: intercom
+    role: support
+    data: content
+    sources:
+      - url: https://www.rebuyengine.com/legal/sub-processors
+        updated_at: 2026-12-02
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Edina, Minnesota per the Shopify App Store listing. The sub-processor page (rebuyengine.com/legal/sub-processors) lists Google Cloud Platform for 'Cloud hosting provider, data storage', Cloudflare for CDN and Intercom for support. Its ENTITY COUNTRY column shows 'United States'; that gives the provider's seat, not the storage location. Google is recorded as a dependency; hosting is not recorded."
+sources:
+  - url: https://www.rebuyengine.com/legal/sub-processors
+    updated_at: 2026-12-02
+  - url: https://apps.shopify.com/rebuy
+    updated_at: 2026-12-01

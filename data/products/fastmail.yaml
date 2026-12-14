@@ -1,0 +1,20 @@
+id: fastmail
+name: Fastmail
+categories: [mailbox]
+types: [email-provider]
+kind: service
+operator: fastmail-pty-ltd
+website: https://www.fastmail.com
+description: Independent paid email, calendar and contacts service run by Fastmail Pty Ltd from Melbourne, Australia.
+hosting: [US, NL]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Wikipedia states Fastmail's servers are in Philadelphia, St. Louis and Amsterdam (US and NL). Fastmail's own privacy page names only transfer countries (US, Netherlands, Australia, India, Austria) and points to a security help page, so the server locations rest on the Wikipedia statement. Privacy policy lists Fastmail Pty Ltd as the legal entity."
+sources:
+  - url: https://en.wikipedia.org/wiki/Fastmail
+    updated_at: 2026-12-01
+  - url: https://www.fastmail.com/about/privacy/
+    updated_at: 2026-12-01

@@ -1,0 +1,20 @@
+id: infomaniak
+name: Infomaniak
+categories: [hosting, cloud-storage]
+types: [web-hosting, cloud-platform, cloud-storage]
+kind: service
+operator: infomaniak
+website: https://www.infomaniak.com
+description: Swiss web hosting and cloud collaboration provider with data centres in Geneva.
+hosting: [CH]
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Company says it develops and runs its data centres exclusively in Switzerland (Geneva). Legal entity name conflicts between the legal notice (AG) and other pages (SA). Sub-processors are not stated in the cited sources."
+sources:
+  - url: https://www.infomaniak.com/de/datacenter-housing
+    updated_at: 2026-11-30
+  - url: https://www.infomaniak.com/de/agb/rechtliche-hinweise
+    updated_at: 2026-11-30

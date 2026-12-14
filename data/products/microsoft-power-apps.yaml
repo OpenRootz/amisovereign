@@ -1,0 +1,21 @@
+id: microsoft-power-apps
+name: Microsoft Power Apps
+brands: [Power Apps, Power Platform]
+categories: [developer]
+types: [low-code]
+kind: service
+operator: microsoft
+website: https://powerapps.microsoft.com
+description: Low-code app builder within Microsoft Power Platform.
+hosting: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Customer data stays in the tenant's Azure macro-region geography (for example North America covers US and Canada); the exact datacenter can change within it unless the Advanced Data Residency add-on is bought. The Microsoft data-storage page says the admin can select a macro geography 'such as North America, Europe, or Asia-Pacific' and the platform assigns the datacenter region. The Power Platform compliance page says data is kept in the customer-selected geo (with Microsoft Azure Blob and Azure SQL for metadata). The geo country list is only on a Trust Center page that gives no countries. No country is fixed by the sources, so hosting is not recorded; Microsoft is listed as the Azure hosting dependency. Customer-configured connectors can move data out of the geography."
+dependencies: []
+sources:
+  - url: https://learn.microsoft.com/en-us/power-platform/admin/wp-compliance-data-privacy
+    updated_at: 2026-12-02
+  - url: https://learn.microsoft.com/en-us/power-platform/admin/security/data-storage
+    updated_at: 2026-12-01

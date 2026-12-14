@@ -1,0 +1,24 @@
+id: fellow
+name: Fellow
+categories: [ai]
+types: [ai-notetaker]
+kind: service
+operator: fellow-insights
+website: https://fellow.ai
+description: Meeting notes and meeting management app with AI summaries.
+hosting: [CA]
+dependencies:
+  - org: aws
+    role: hosting
+    data: metadata
+    sources: [{ url: https://fellow.ai/privacy-policy, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says its servers are hosted on AWS and mentions a primary data centre without naming its location. Customer data region not stated. Security page: hosted on AWS Canada Central with backups on AWS; US data residency is available on request (not listed as a standard option)."
+sources:
+  - url: "https://fellow.ai/privacy-policy"
+    updated_at: 2026-11-25
+  - url: "https://fellow.ai/security"
+    updated_at: 2026-11-26

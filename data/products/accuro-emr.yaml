@@ -1,0 +1,22 @@
+id: accuro-emr
+name: Accuro EMR
+categories: [healthcare]
+types: [medical-records]
+kind: service
+operator: qhr-technologies
+website: https://qhrtechnologies.com
+description: Canadian electronic medical record platform for primary care physicians, made by QHR Technologies.
+hosting: [CA]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says Accuro EMR is only hosted in Canadian data centres and personal health information is always stored in Canada. The same policy lists some supporting services (backup, web application firewall, email, payment processing) as processed outside Canada without naming vendors. QHR ownership reports conflict."
+dependencies: []
+sources:
+  - url: https://www.ontariomd.ca/emr-certification/certified-emrs/certified-emr-details/qhr-technologies-inc
+    updated_at: 2026-11-25
+  - url: https://dealroom.co/news/173964-lgi-buys-accuro-maker-qhr-adding-25-000-primary-care-providers/
+    updated_at: 2026-11-25
+  - url: https://qhrtechnologies.com/privacy
+    updated_at: 2026-11-26

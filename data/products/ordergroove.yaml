@@ -1,0 +1,18 @@
+id: ordergroove
+name: Ordergroove
+categories: [ecommerce]
+types: [shop-subscriptions]
+kind: service
+operator: ordergroove-inc
+website: https://www.ordergroove.com
+description: Subscription and recurring-order software for online retailers.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says the website is hosted and the service provided in the United States. Named sub-processors not stated."
+sources:
+  - url: https://www.ordergroove.com/privacy-policy
+    updated_at: 2026-12-01

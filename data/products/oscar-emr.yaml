@@ -1,0 +1,21 @@
+id: oscar-emr
+name: OSCAR EMR
+categories: [healthcare]
+types: [medical-records]
+kind: software
+operator: mcmaster-university
+website: https://fammed.mcmaster.ca/oscar-emr/
+description: Free, web-based open-source electronic medical record system created for academic primary care clinics in Ontario.
+hosting: []
+encryption: unknown
+open_source: full
+license: GPL-2.0
+self_hostable: true
+data_export: unknown
+notes: "Developed at McMaster University with community maintenance; deployed codebase managed by Well EMR Group, which sells it as OSCAR Pro (a separate listing). Operator is the originating institution, not the current maintainer."
+dependencies: []
+sources:
+  - url: https://fammed.mcmaster.ca/oscar-emr/
+    updated_at: 2026-11-25
+  - url: https://sourceforge.net/projects/oscarmcmaster/
+    updated_at: 2026-11-25

@@ -1,0 +1,23 @@
+id: teamwork-com
+name: Teamwork.com
+categories: [project-management]
+types: [agency-management, project-management]
+kind: service
+operator: teamwork-crew
+website: https://www.teamwork.com
+description: Project management and client collaboration platform.
+hosting: [US, IE]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://teamwork.com/security/physical-security, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Customers choose between AWS N. Virginia (US) and AWS Dublin (IE) per Teamwork's security page. A Slack app listing also mentions Australia, which Teamwork's own page does not confirm.
+sources:
+  - url: https://teamwork.com/security/physical-security
+    updated_at: 2026-11-25

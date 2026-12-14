@@ -1,0 +1,36 @@
+id: sanity
+name: Sanity
+categories: [cms]
+types: [headless-cms]
+kind: service
+operator: sanity
+website: https://www.sanity.io
+description: Headless content platform with the Content Lake data store and hosted Studio.
+hosting: [BE, US]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    notes: Google Cloud Platform hosts the Sanity Platform and all related data; primary location Belgium, with the United States also listed. No specific GCP region named.
+    sources:
+      - url: https://www.sanity.io/legal/third-party-sub-processors
+        updated_at: 2026-11-26
+  - org: aws
+    role: hosting
+    data: content
+    notes: Runs the Functions feature; locations US and Germany.
+    sources:
+      - url: https://www.sanity.io/legal/third-party-sub-processors
+        updated_at: 2026-11-26
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Content Lake's primary location is Belgium on GCP (per Sanity's sub-processor page, which also lists the US as a location for processing). Sanity's help answers conflict on whether projects can pick an EU or US dataset region; no official region choice is documented, so no region choice is recorded. The privacy policy says the site is hosted in the US. Other sub-processors with locations: ClickHouse (Netherlands), Temporal Cloud (Ireland), Plain (UK), Sentry (US), OpenAI and Anthropic (US). The open-source status of Sanity Studio is not confirmed."
+sources:
+  - url: https://www.sanity.io/legal/privacy
+    updated_at: 2026-11-25
+  - url: https://www.sanity.io/legal/third-party-sub-processors
+    updated_at: 2026-11-26
+  - url: https://www.sanity.io/answers/questions-about-storage-location-and-installation-options-for-sanity-io
+    updated_at: 2026-11-26

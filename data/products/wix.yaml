@@ -1,0 +1,29 @@
+id: wix
+name: Wix
+brands: [Wix Stores]
+categories: [cms, ecommerce]
+types: [site-builder, online-shop]
+kind: service
+operator: wix
+website: https://www.wix.com
+description: Hosted website builder with online store and domain features.
+hosting: [US, IE, JP, IL]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://support.wix.com/en/article/list-of-wixs-sub-processors", updated_at: 2026-11-25 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://support.wix.com/en/article/list-of-wixs-sub-processors", updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Data center locations conflict across Wix pages (trust FAQ says North America and Europe; privacy hub lists US, Ireland, Japan, Israel). Wix also runs its own data centers. The privacy hub list is shown here.
+sources:
+  - url: https://www.wix.com/manage/privacy-security-hub/faq
+    updated_at: 2026-11-25
+  - url: https://support.wix.com/en/article/list-of-wixs-sub-processors
+    updated_at: 2026-11-25

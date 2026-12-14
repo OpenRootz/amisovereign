@@ -1,0 +1,21 @@
+id: zarinpal
+name: Zarinpal
+brands: [Zarinpal, Pardakht Yar, پرداخت یار]
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: hamrah-pardaz-zarin
+website: https://www.zarinpal.com
+description: Iranian online payment gateway for merchants, operated by Hamrah Pardaz Zarin.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The terms page (zarinpal.com/terms) says vendor data is kept in 'Zarinpal's data center' but does not name its location or provider, so hosting is not recorded. Country of operation is Iran as stated by the terms page (governed by the laws of the Islamic Republic of Iran). No sub-processor list is published. Owner is not documented in public sources."
+sources:
+  - url: https://www.zarinpal.com/terms
+    updated_at: 2026-12-01
+  - url: https://www.ripe.net/membership/indices/data/ir.zarinpal.html
+    updated_at: 2026-12-01

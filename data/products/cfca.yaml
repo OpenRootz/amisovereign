@@ -1,0 +1,21 @@
+id: cfca
+name: CFCA
+brands: [China Financial Certification Authority]
+categories: [certificates]
+types: [tls-certificates]
+kind: service
+operator: cfca
+website: https://www.cfca.com.cn
+description: Chinese certificate authority for server certificates and electronic banking certificates, initiated by the People's Bank of China.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Shareholders are not stated; no owner is recorded. Data location is not stated and CFCA publishes no sub-processor list. The certification practice statement's key-storage wording (certificate, private key and password storage, usage) says nothing about where CFCA holds customer data. Hosting is not recorded."
+sources:
+  - url: https://www.cfca.com.cn/
+    updated_at: 2026-12-01
+  - url: https://gleif.org/newsroom/press-releases/pioneering-digital-organizational-identity-in-apac-gleif-confirms-china-financial-certification-authority-as-first-china-based-q/2025-02-20_pioneering-digital-organizational-identity-in-apac_v1.0_final-approved_zh.pdf
+    updated_at: 2026-12-01

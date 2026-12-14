@@ -1,0 +1,20 @@
+id: edsembli
+name: Edsembli
+categories: [education]
+types: [student-information]
+kind: service
+operator: sparkrock-edsembli
+website: https://www.edsembli.com
+description: Student information system, HR and finance software for Ontario school boards.
+hosting: [CA]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy: 'Our primary data centers are located in Canada. For Canadian customers, all personal information is stored and processed within Canada unless explicitly agreed otherwise.' It does not say where US customer data is stored, and names no hosting provider."
+sources:
+  - url: https://oecm.ca/supplier-partners/sparkrock-edsembli-inc/
+    updated_at: 2026-11-25
+  - url: https://www.edsembli.com/privacy-policy
+    updated_at: 2026-11-26

@@ -1,0 +1,21 @@
+id: hongkong-post-e-cert
+name: Hongkong Post e-Cert
+brands: [Hongkong Post Certification Authority, Government e-Cert]
+categories: [certificates]
+types: [tls-certificates]
+kind: service
+operator: hongkong-post
+website: https://www.hongkongpost.gov.hk
+description: Hong Kong government certification authority issuing personal and organisation e-Certs for electronic transactions.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Government service; the operator's ownership record is incomplete. The e-Cert privacy pages state no storage location or hosting provider. The e-Cert CPS only refers to a subcontractor appendix (Appendix G). Hosting is not recorded."
+sources:
+  - url: https://www.ecert.gov.hk/en/index.html
+    updated_at: 2026-12-02
+  - url: https://www.hongkongpost.gov.hk/
+    updated_at: 2026-12-01

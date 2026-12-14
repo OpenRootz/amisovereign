@@ -1,0 +1,18 @@
+id: shiphero
+name: "ShipHero"
+categories: [shipping]
+types: [warehouse]
+kind: service
+operator: shiphero-technology
+website: https://www.shiphero.com
+description: "Warehouse management and fulfilment software."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://www.shiphero.com/terms-of-service-software
+    updated_at: 2026-12-14

@@ -1,0 +1,32 @@
+id: salesforce-commerce-cloud
+name: Salesforce Commerce Cloud
+brands: [B2C Commerce]
+categories: [ecommerce]
+types: [enterprise-shop]
+kind: service
+website: https://www.salesforce.com/company/legal/trust-and-compliance-documentation/
+operator: salesforce
+description: Enterprise hosted e-commerce platform from Salesforce, formerly Demandware.
+hosting: [US, AU, FR, DE, GB, SE, NL, JP]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.salesforce.com/content/dam/web/en_us/www/documents/legal/misc/salesforce-infrastructure-and-subprocessors.pdf", updated_at: 2026-12-02 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting countries and sub-processors are not confirmed in Salesforce's general pages. Salesforce's compliance site lists 'B2C Commerce / Commerce Cloud (Hyperforce)' as a separate service with AWS-based Hyperforce certificates, and Commerce Cloud was announced on Hyperforce in Canada; availability is not a storage statement. Salesforce's infrastructure and sub-processor PDF says B2C Commerce customer data is hosted in one of these regions on Salesforce infrastructure (US, AU, FR, DE, GB, SE, NL, JP), or on Hyperforce AWS in the US or Germany, so hosting is customer-choice."
+sources:
+  - url: https://www.salesforce.com/content/dam/web/en_us/www/documents/legal/misc/salesforce-infrastructure-and-subprocessors.pdf
+    updated_at: 2026-12-02
+  - url: "https://help.salesforce.com/s/articleView?id=000314281&language=en_US&type=1"
+    updated_at: 2026-12-02
+  - url: https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/misc/salesforce-infrastructure-and-subprocessors.pdf
+    updated_at: 2026-11-25
+  - url: https://compliance.salesforce.com/en/services/b2c-commerce-commerce-cloud-hyperforce
+    updated_at: 2026-11-25
+  - url: https://www.salesforce.com/ca/blog/salesforce-will-debut-multiple-clouds-on-hyperforce-in-canada/
+    updated_at: 2026-11-26

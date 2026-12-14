@@ -1,0 +1,18 @@
+id: limesurvey
+name: LimeSurvey
+categories: [forms]
+types: [survey]
+kind: software
+operator: limesurvey-gmbh
+website: https://www.limesurvey.org
+description: Open-source survey application, installed on your own server.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: open-format
+notes: "Licence is not confirmed."
+sources:
+  - url: https://www.limesurvey.org/legal-notice
+    updated_at: 2026-11-30

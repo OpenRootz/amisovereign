@@ -1,0 +1,24 @@
+id: xwiki
+name: XWiki
+categories: [knowledge]
+types: [wiki]
+kind: software
+operator: xwiki-sas
+website: https://www.xwiki.org
+description: Open-source wiki and knowledge management platform developed by XWiki SAS in France.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: LGPL-2.1
+self_hostable: true
+data_export: open-format
+related: [xwiki-cloud]
+notes: "Self-hosted software; hosting is chosen by the installer. The hosted service is a separate product."
+sources:
+  - url: https://github.com/xwiki/xwiki-platform
+    updated_at: 2026-11-30
+  - url: https://xwiki.com/en/legal-notice
+    updated_at: 2026-11-30
+  - url: https://xwiki.com/en/choose-your-hosting-wiki
+    updated_at: 2026-11-30

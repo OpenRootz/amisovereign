@@ -1,0 +1,22 @@
+id: rtcomm
+name: RTComm
+categories: [hosting]
+types: [colocation]
+kind: service
+operator: rtcomm-jsc
+website: https://www.rtcomm.ru
+description: Russian internet and Wi-Fi provider that also offers a data centre and colocation service (Дата-Центр РТКОММ).
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator АО «РТКомм.РУ», Moscow, per the site footer and contacts page. The homepage describes a data centre and colocation service but gives no location for its data centre and no statement on where customer data is stored. No sub-processor list is published. No owner stated; the Rostelecom mention is a service link only, not an ownership claim. Hosting is not recorded."
+sources:
+  - url: "https://www.rtcomm.ru/"
+    updated_at: 2026-12-02
+  - url: https://www.rtcomm.ru/contacts
+    updated_at: 2026-12-02
+  - url: https://www.rtcomm.ru/about
+    updated_at: 2026-12-02

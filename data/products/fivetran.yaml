@@ -1,0 +1,43 @@
+id: fivetran
+name: Fivetran
+brands: [Fivetran + dbt Labs]
+categories: [data]
+types: [data-integration]
+kind: service
+operator: fivetran
+website: https://www.fivetran.com
+description: Managed data pipelines that replicate SaaS and database sources into data warehouses.
+hosting: [US, CA, DE, IE, SE, FR, NL]
+hosting_mode: customer-choice
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    notes: Google Cloud Platform is the default cloud provider for pipeline processing.
+    sources:
+      - url: https://www.fivetran.com/docs/privacy
+        updated_at: 2026-11-26
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.fivetran.com/docs/privacy
+        updated_at: 2026-11-26
+  - org: microsoft
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.fivetran.com/docs/privacy
+        updated_at: 2026-11-26
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Merged with dbt Labs (closed 1 June 2026). The docs say data connections run on servers in the US, Canada and the EU, with GCP, AWS and Azure as providers, and the customer selects the processing location when configuring a destination (Enterprise and Business Critical plans can choose provider and region). Hosting lists the country-level EU locations named in the regional table (Frankfurt, Dublin, Stockholm, Paris, Netherlands). Fivetran also says it operates in the UK, Australia, Singapore, India, Japan, South Korea, Indonesia, the Middle East and Switzerland, but storage there is not stated, so those are not listed. Sub-processors are listed by name with locations on the privacy page. Data export is not described in the cited sources. Trust Center sub-processor list is not covered by the cited sources."
+sources:
+  - url: https://www.fivetran.com/trust
+    updated_at: 2026-11-25
+  - url: https://www.fivetran.com/press/fivetran-dbt-labs-complete-merger-to-create-the-data-infrastructure-for-trusted-ai-agents
+    updated_at: 2026-11-25
+  - url: https://www.fivetran.com/docs/privacy
+    updated_at: 2026-11-26

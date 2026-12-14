@@ -1,0 +1,22 @@
+id: value-domain
+name: Value Domain
+categories: [dns]
+types: [domain-registrar]
+kind: service
+operator: gmo-digirock
+website: https://www.value-domain.com
+description: "Japanese domain registrar and DNS service run by GMO DigiRock."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Value Domain home page names only its rental-server brands and the operator GMO DigiRock. Paid hosting is sold under a separate GMO DigiRock brand (Value Server). No storage location or sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://gmo.jp/en/news/article/507
+    updated_at: 2026-12-01
+  - url: https://gmo.jp/en/service/search/1
+    updated_at: 2026-12-01
+  - url: https://www.value-domain.com/
+    updated_at: 2026-12-02

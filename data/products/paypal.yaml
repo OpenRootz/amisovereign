@@ -1,0 +1,20 @@
+id: paypal
+name: PayPal
+categories: [payments]
+types: [payment-method, payment-gateway]
+kind: service
+operator: paypal
+website: https://www.paypal.com
+description: Online payments and wallet service.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+data_export: open-format
+self_hostable: false
+notes: "Activity history and statements can be downloaded as CSV, TAB or PDF (up to 7 years, 12 months per request). PayPal documents that it runs primary and secondary data centres and may transfer data outside the country of collection, but no data centre countries or cloud providers are named. The PayPal privacy statement has only data-request and credit-reference-agency wording with no storage place ('the information they have stored about you'). Braintree's sub-processor list and a regional PayPal Korea third-party list cover other scopes. Hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/Braintree_(company)
+    updated_at: 2026-11-25
+  - url: https://developer.paypal.com/docs/reports/online-reports/activity-download/
+    updated_at: 2026-11-26

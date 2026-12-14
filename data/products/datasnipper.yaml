@@ -1,0 +1,31 @@
+id: datasnipper
+name: DataSnipper
+categories: [accounting]
+types: [audit]
+kind: service
+operator: datasnipper
+website: https://www.datasnipper.com
+description: Audit and finance automation add-in for Excel, run as a cloud service by DataSnipper B.V.
+hosting: [EEA, US, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.datasnipper.com/security", updated_at: 2026-11-26 }]
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://trust.datasnipper.com/subprocessors", updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Data storage locations are not stated in the privacy policy or the public site. The security page says infrastructure is on Microsoft Azure; OCR runs in the Azure region tied to the licence, integrations use US or EU deployments, and ManageDS telemetry is in the Netherlands. The vendor trust page names no hosting country. The current sub-processor page (trust.datasnipper.com) lists Amazon Web Services for cloud infrastructure hosting with region EEA or US, and Microsoft for cloud hosting with EEA, US or Australia (Australia only if the customer selects it). These are recorded as customer-choice hosting, although a region column is weaker evidence than a storage sentence. No single hosting country is stated."
+sources:
+  - url: "https://www.datasnipper.com/privacy-policy"
+    updated_at: 2026-11-25
+  - url: "https://www.datasnipper.com/security"
+    updated_at: 2026-11-26
+  - url: "https://trust.datasnipper.com/subprocessors"
+    updated_at: 2026-12-02

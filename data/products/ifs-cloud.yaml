@@ -1,0 +1,28 @@
+id: ifs-cloud
+name: IFS Cloud
+categories: [erp]
+types: [erp]
+kind: service
+operator: ifs-ab
+website: https://www.ifs.com/ifs-cloud
+description: Enterprise ERP and EAM suite, offered as IFS-run SaaS or deployed on-premise or in customer-chosen locations.
+hosting: []
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://blog.ifs.com/on-premises-vs-cloud-software-in-defense/", updated_at: 2026-11-26 }]
+encryption: at-rest
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "EURA (European Restricted Access) service: IFS Cloud and data are hosted in EU and EFTA data centers, isolated from other regions, with premium Swiss and Norwegian residency options; support access is limited to IFS staff in the EU, EFTA and UK (IFS EURA fact sheet, 2025). The standard hosting locations are not documented, so hosting is not recorded. The IFS blog says IFS Cloud (managed) runs on Microsoft Azure in a subset of Azure data centres chosen by the customer; ITAR workloads run on Azure Government (US) and the EURA service covers EU/EFTA/UK residency. No region list is published. IFS Cloud can also be self-hosted. Hosting sub-processors are not recorded because no list of them is documented in public sources. The sources date from 2021 to 2025."
+sources:
+  - url: "https://www.ifs.com/en/insights/news/ifs-launches-ifs-cloud"
+    updated_at: 2026-11-25
+  - url: "https://www.ifs.com/it/insights/assets/cloud-restricted-access-fact-sheet"
+    updated_at: 2026-11-25
+  - url: "https://www.ifs.com/-/media10/project/ifs/ifs/files/legal/ifs-list-of-subprocessors--01-2025.pdf"
+    updated_at: 2026-11-25
+  - url: "https://blog.ifs.com/on-premises-vs-cloud-software-in-defense/"
+    updated_at: 2026-11-26

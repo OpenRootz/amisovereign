@@ -1,0 +1,20 @@
+id: netlock
+name: NetLock
+categories: [certificates]
+types: [tls-certificates]
+kind: service
+operator: netlock-kft
+website: https://netlock.hu
+description: Hungarian certification provider issuing qualified electronic signature, TLS and authentication certificates.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Owners are not documented in public sources. The NETLOCK about page and netlock.com/company name NETLOCK Kft. and a Budapest office but no owner and no data-centre location; a photo caption mentions a Luxembourg headquarters, which is unresolved. No sub-processor list is documented. Data location is not stated, so hosting is not recorded."
+sources:
+  - url: https://netlock.hu/about-us/?lang=en
+    updated_at: 2026-12-01
+  - url: https://netlock.com/company
+    updated_at: 2026-12-02

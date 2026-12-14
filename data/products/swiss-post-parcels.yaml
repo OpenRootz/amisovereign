@@ -1,0 +1,19 @@
+id: swiss-post-parcels
+name: Swiss Post parcels
+brands: [Die Schweizerische Post, Swiss Post]
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: swiss-post
+website: https://www.post.ch
+description: "Parcel delivery service of Swiss Post Ltd, fully owned by the Swiss Confederation."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The owner is taken from the Swiss Post Wikipedia article. Parcel brand names not confirmed. The Swiss Post data protection notice names controller entities and a partners clause, with no storage location, and no parcel sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/Swiss_Post
+    updated_at: 2026-12-01

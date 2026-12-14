@@ -1,0 +1,20 @@
+id: runbox
+name: Runbox
+categories: [mailbox]
+types: [email-provider]
+kind: service
+operator: runbox-solutions-as
+website: https://runbox.com
+description: Email service with mailboxes hosted in Norway.
+hosting: ["NO"]
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: "Site: 'The Runbox email servers are located in Norway'. Operator is Runbox Solutions AS, Oslo, independent and employee owned."
+sources:
+  - url: https://runbox.com/
+    updated_at: 2026-11-30
+  - url: https://runbox.com/about-us/
+    updated_at: 2026-11-30

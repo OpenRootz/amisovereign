@@ -1,0 +1,19 @@
+id: stability-ai
+name: Stability AI
+brands: [DreamStudio, Stable Diffusion]
+categories: [ai]
+types: [ai-media]
+kind: service
+operator: stability-ai
+website: https://stability.ai
+description: UK-based generative AI company offering image, video and audio models through its platform and API.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says data is processed on servers in the US and outside the EEA, UK and Switzerland, without naming other countries. Some model weights are published openly, but the hosted service is not open source."
+sources:
+  - url: https://stability.ai/privacypolicy
+    updated_at: 2026-11-25

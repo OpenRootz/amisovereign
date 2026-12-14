@@ -1,0 +1,25 @@
+id: evernote
+name: Evernote
+categories: [knowledge]
+types: [notes]
+kind: service
+operator: bending-spoons
+website: https://evernote.com
+description: Note-taking app for storing, organising and sharing notes.
+hosting: [US]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    notes: Evernote sub-processor list names Google Cloud for infrastructure services, location United States.
+    sources: [{ url: "https://evernote.com/en-us/privacy/vendors", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: "Acquired by Bending Spoons (announced November 2022). Privacy page names Bending Spoons US Inc. as the entity. Hosting US is taken only from the Enterprise sub-processor list (vendors page), where the infrastructure providers Google Cloud, Fastly, Bird and hCaptcha are listed with United States location. Evernote's own privacy pages name no storage country, and the 2016 Google Cloud move is the only other storage statement, so the US hosting value is unconfirmed. Data export format is open-format."
+sources:
+  - url: https://evernote.com/legal/privacy
+    updated_at: 2026-11-25
+  - url: https://evernote.com/en-us/privacy/vendors
+    updated_at: 2026-11-26

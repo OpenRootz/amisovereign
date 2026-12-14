@@ -1,0 +1,18 @@
+id: bold-commerce
+name: Bold Commerce
+categories: [ecommerce]
+types: [shop-upsell]
+kind: service
+operator: bold-innovation-group
+website: https://boldcommerce.com
+description: Ecommerce app developer headquartered in Winnipeg, Manitoba, known for apps on the Shopify platform; run by Bold Innovation Group Ltd.
+hosting: [CA, US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Privacy policy says personal data may be housed on servers in Canada, the United States and the EEA, and names no hosting provider. EEA is not a country code, so only CA and US are listed. Hosting list is approximate.
+sources:
+  - url: https://boldcommerce.com/privacy
+    updated_at: 2026-11-25

@@ -1,0 +1,24 @@
+id: telus-cloud
+name: TELUS Cloud
+brands: [TELUS Sovereign AI Factory]
+categories: [hosting]
+types: [cloud-platform]
+kind: service
+operator: telus
+website: https://www.telus.com
+description: Canadian sovereign cloud and AI compute hosted in TELUS-owned data centres.
+hosting: [CA]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The name TELUS Cloud does not appear exactly; the offering described is TELUS Sovereign AI Factory (Rimouski, Quebec and Kamloops, B.C. sites). TELUS states processing and storage stay in Canada; the factory opened on 2025-09-24 and is described as 100% Canadian-controlled and operated (launch release). This is vendor marketing only; contract terms and foreign-law access are not documented."
+dependencies: []
+sources:
+  - url: https://telus.com/en/business/medium-large/sovereign-ai-factory
+    updated_at: 2026-11-25
+  - url: https://www.telus.com/about/news-and-events/media-releases/telus-opens-canadas-first-fully-sovereign-ai-factory
+    updated_at: 2026-11-25
+  - url: https://web.archive.org/web/20260722153811/https://www.telus.com/en/about/news-and-events/media-releases/telus-opens-canadas-first-fully-sovereign-ai-factory
+    updated_at: 2026-07-22
+    note: archived snapshot

@@ -1,0 +1,21 @@
+id: unionpay
+name: UnionPay
+brands: [China UnionPay, UnionPay International]
+categories: [payments]
+types: [card-network]
+kind: service
+operator: china-unionpay
+website: https://www.unionpayintl.com
+description: Chinese bank card network and EFTPOS interbank network.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: 'Operator is a Chinese state-owned corporation (Shanghai). No owner is recorded because Wikipedia''s ownership statement and stakes do not establish a controlling owner. The UnionPay International privacy notice (m.unionpayintl.com/en/privacyNotice/, V2.0, 30 Oct 2024) says "We will store your information in the People''s Republic of China", but it applies to the Official Website and its products on it, not the card network itself. The 360workshop privacy notice v4 (PDF) is for another service. Both are website- or service-scoped, so hosting is not recorded. The B2B privacy policy names no sub-processors or storage location and defers to a unified account policy. No UnionPay sub-processor list is published.'
+sources:
+  - url: https://en.wikipedia.org/wiki/China_UnionPay
+    updated_at: 2026-12-01
+  - url: https://www.unionpayintl.com/en/aboutus/
+    updated_at: 2026-12-01

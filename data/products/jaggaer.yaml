@@ -1,0 +1,29 @@
+id: jaggaer
+name: JAGGAER
+brands: [JAGGAER Spend Management]
+categories: [accounting]
+types: [procurement]
+kind: service
+operator: jaggaer-llc
+website: https://www.jaggaer.com
+description: Procurement and spend management software for enterprises (sourcing, supplier and category management).
+hosting: [US, DE, IE, GB, AE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.jaggaer.com/au/subprocessors/
+        updated_at: 2026-12-02
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator per the trademark notice on jaggaer.com. Category is spend management, not shipping. Vista Equity Partners acquired JAGGAER from Cinven in 2024. The privacy page names no storage location and refers to a separate service privacy policy. The AU sub-processor list says AWS hosts JAGGAER with processing in US, Germany, Ireland, UK and UAE, routed by client region (EU clients to Germany or Ireland, UK and APAC clients to UK, UAE-region clients to UAE)."
+sources:
+  - url: https://www.jaggaer.com/au/subprocessors/
+    updated_at: 2026-12-02
+  - url: https://www.jaggaer.com/privacy-policy
+    updated_at: 2026-12-02
+  - url: https://www.vistaequitypartners.com/news/vista-equity-partners-acquires-jaggaer/
+    updated_at: 2026-12-02

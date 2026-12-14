@@ -1,0 +1,25 @@
+id: hubspot-sales-hub
+name: HubSpot Sales Hub
+brands: [HubSpot CRM]
+categories: [crm]
+types: [crm]
+kind: service
+operator: hubspot
+website: https://www.hubspot.com
+description: Sales CRM module of the HubSpot platform.
+hosting: [US, CA, AU, DE]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: HubSpot says product infrastructure runs on AWS.
+    sources: [{ url: "https://knowledge.hubspot.com/account-security/hubspot-cloud-infrastructure-and-data-hosting-frequently-asked-questions?facet1=sales", updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: "Same HubSpot hosting regions as Marketing Hub (US, Canada, Australia, EU Germany). Region is chosen per account at setup. The hosting list is the documented regions; it does not say which region applies to a given account, and some storage or processing may occur in the USA."
+sources:
+  - url: https://knowledge.hubspot.com/account-security/hubspot-cloud-infrastructure-and-data-hosting-frequently-asked-questions?facet1=sales
+    updated_at: 2026-11-25

@@ -1,0 +1,26 @@
+id: raisers-edge-nxt
+name: Raiser's Edge NXT
+categories: [nonprofit]
+types: [donor-management]
+kind: service
+operator: blackbaud
+website: https://www.blackbaud.com
+description: Cloud fundraising CRM for donor management and engagement used by nonprofits.
+hosting: []
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources:
+      - url: https://hello.blackbaud.com/rs/053-MXJ-131/images/Blackbaud%20Cloud%20Operations%20in%20a%20Microsoft%20Azure%20Environment_Canada.pdf
+        updated_at: 2026-11-26
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Blackbaud's Azure document describes Blackbaud Cloud Operations powered by Microsoft Azure; Raiser's Edge NXT is listed as running in the Blackbaud Cloud on Azure. The Canadian Azure PDF suggests Canadian customers' data resides in Canada; this is not recorded as hosting because the statement is not confirmed in full. The privacy page says data is on password-controlled servers without naming locations, and the trust centre names none. The Blackbaud sub-processor table's 'Country' column is the provider's country (AWS EMEA only for JustGiving); no storage statement for Raiser's Edge NXT appears on the trust, privacy or subprocessor pages. Hosting is not recorded."
+sources:
+  - url: https://www.blackbaud.com/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://trust.blackbaud.com/
+    updated_at: 2026-11-26

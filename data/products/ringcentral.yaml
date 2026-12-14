@@ -1,0 +1,34 @@
+id: ringcentral
+name: RingCentral
+categories: [telephony, messaging]
+types: [business-phone, contact-centre, team-chat]
+kind: service
+operator: ringcentral
+website: https://www.ringcentral.com
+description: Cloud phone system, contact centre and team messaging.
+hosting: [US, CA, GB, DE, AU, IN, SG, FR]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Data-centre hosting; locations depend on account location.
+    sources: [{ url: https://www.ringcentral.com/legal/dpa-subprocessor-list.html, updated_at: 2026-11-25 }]
+  - org: google
+    role: hosting
+    data: content
+    notes: Google Cloud hosting and speech-to-text in Canada, Germany, UK, Australia or US depending on account.
+    sources: [{ url: https://www.ringcentral.com/legal/dpa-subprocessor-list.html, updated_at: 2026-11-25 }]
+  - org: openai
+    role: ai
+    data: content
+    notes: Intelligence features; US, or Ireland with a customer setting.
+    sources: [{ url: https://www.ringcentral.com/legal/dpa-subprocessor-list.html, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Hosting list combines AWS and Google Cloud account-dependent locations from the sub-processor list; Japan is not listed there.
+sources:
+  - url: https://www.ringcentral.com/legal/dpa-subprocessor-list.html
+    updated_at: 2026-11-25

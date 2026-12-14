@@ -1,0 +1,22 @@
+id: sophos
+name: Sophos
+brands: [Sophos Central, Sophos Intercept X, Sophos Fusion]
+categories: [security]
+types: [endpoint-security]
+kind: service
+operator: sophos
+website: https://www.sophos.com
+description: Endpoint, firewall and managed detection and response security platform delivered through the Sophos Central cloud console.
+hosting: [US, DE, IE, CA, AU, IN, AE]
+hosting_mode: customer-choice
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting list is taken from Sophos announcements and a community support reply (blog posts from several years ago; the region list may be outdated). No sub-processor list is available, so dependencies are not recorded. Account region is chosen at creation."
+sources:
+  - url: https://www.sophos.com/en-gb/blog/new-sophos-central-data-center-is-now-live-in-australia
+    updated_at: 2026-11-25
+  - url: https://www.sophos.com/en-gb/blog/the-sophos-central-uae-region-is-now-live
+    updated_at: 2026-11-25

@@ -1,0 +1,21 @@
+id: woocommerce
+name: WooCommerce
+categories: [ecommerce]
+types: [online-shop]
+kind: software
+website: https://github.com/woocommerce/woocommerce
+operator: automattic
+description: Open-source e-commerce plugin for WordPress, developed by Automattic and the WooCommerce team.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: GPL-3.0
+self_hostable: true
+data_export: unknown
+notes: "Readme of recent releases declares GPLv3. Runs on any WordPress host, so the data location depends on the installer's hosting."
+sources:
+  - url: https://github.com/woocommerce/woocommerce
+    updated_at: 2026-11-25
+  - url: https://plugins.svn.wordpress.org/woocommerce/tags/5.2.3/readme.txt
+    updated_at: 2026-11-25

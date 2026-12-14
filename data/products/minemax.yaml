@@ -1,0 +1,21 @@
+id: minemax
+name: Minemax
+brands: [Minemax Scheduler, Minemax Tempo, Minemax Planner]
+categories: [mining]
+types: [mine-planning]
+kind: software
+operator: minemax
+website: https://docs.dataminesoftware.com/Minemax/index.htm
+description: Mine planning and scheduling software (Scheduler for strategic schedule optimisation, Tempo for detailed operational planning) sold by Minemax Pty Ltd.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Owned by the Datamine group (Vela / Datamine acquisition, Feb 2020); ultimate owner presumed to be Constellation Software via Vela. The installation model is taken from product documentation without further detail."
+sources:
+  - url: https://docs.dataminesoftware.com/Minemax/MSM/Latest/B-Introduction-Topics/About-Minemax.htm
+    updated_at: 2026-11-25
+  - url: https://www.miningmagazine.com/company/minemax
+    updated_at: 2026-11-25

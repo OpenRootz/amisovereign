@@ -1,0 +1,20 @@
+id: pixelyoursite
+name: PixelYourSite
+categories: [marketing, analytics]
+kind: software
+operator: minimal-work-srl
+website: https://www.pixelyoursite.com
+description: WordPress plugin that adds advertising and analytics tracking pixels and event tracking to a site.
+hosting: []
+dependencies: []
+open_source: open-core
+license: unknown
+self_hostable: true
+encryption: unknown
+data_export: unknown
+notes: "Free version is listed on WordPress.org; Pro and paid add-ons are sold separately. The plugin page names only the developer 'PixelYourSite'; the operating company is taken from the website privacy policy. Licence not stated in the cited sources."
+sources:
+  - url: https://wordpress.org/plugins/pixelyoursite/
+    updated_at: 2026-12-01
+  - url: https://www.pixelyoursite.com/privacy-policy
+    updated_at: 2026-12-01

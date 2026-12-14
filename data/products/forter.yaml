@@ -1,0 +1,18 @@
+id: forter
+name: Forter
+categories: [payments]
+types: [fraud-prevention]
+kind: service
+operator: forter
+website: https://www.forter.com
+description: Fraud prevention and identity platform for online merchants and payments.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy gives transfer language but no storage location and no named sub-processors; it names only company addresses and a generic 'data hosting providers' category. No sub-processor list is published. The EU data-centre page says 'Our European data center' and 'Hosting data within the EU enables our customers to mitigate some of the risks', without naming a country or saying whether EU hosting is the default or an option for all customers. Hosting is not recorded."
+sources:
+  - url: https://www.forter.com/privacy-policy/
+    updated_at: 2026-12-01

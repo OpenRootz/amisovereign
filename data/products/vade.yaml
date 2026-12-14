@@ -1,0 +1,23 @@
+id: vade
+name: "Vade"
+brands: ["Vade Secure"]
+categories: [security]
+types: [email-security]
+kind: service
+operator: vade
+website: https://www.vadesecure.com/en/
+description: "Email security for providers and businesses."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://www.vadesecure.com/en/privacy
+    updated_at: 2026-12-14
+  - url: https://www.vadesecure.com/en/
+    updated_at: 2026-12-14
+  - url: https://www.hornetsecurity.com/en/company/
+    updated_at: 2026-12-14

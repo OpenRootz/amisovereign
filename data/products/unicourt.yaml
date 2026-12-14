@@ -1,0 +1,24 @@
+id: unicourt
+name: UniCourt
+categories: [legal]
+kind: service
+operator: unicourt
+website: https://unicourt.com
+description: Court data and litigation analytics platform.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "DNS check: app.unicourt.com resolves to AWS IP ranges (us-east-1). This shows where the web app is served from, not where data is stored."
+    sources:
+      - url: https://ip-ranges.amazonaws.com/ip-ranges.json
+        updated_at: 2026-11-26
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting is unconfirmed; AWS is recorded from the DNS records only. The archived UniCourt privacy policy says data is stored in data centres and may be processed in systems outside the home country, with no country named. No third-party source or sub-processor list gives a hosting location, so hosting is not recorded."
+sources:
+  - url: https://unicourt.com/legal/privacy-policy
+    updated_at: 2026-11-25

@@ -1,0 +1,19 @@
+id: ghost
+name: Ghost
+categories: [cms]
+types: [publishing]
+kind: software
+operator: ghost-foundation
+website: https://ghost.org
+description: Open-source publishing platform for blogs and newsletters that you install and run on your own server.
+hosting: []
+encryption: unknown
+open_source: full
+license: MIT
+self_hostable: true
+data_export: unknown
+dependencies: []
+related: [ghost-pro]
+sources:
+  - url: https://ghost.org/changelog/moving-to-singapore/
+    updated_at: 2026-11-25

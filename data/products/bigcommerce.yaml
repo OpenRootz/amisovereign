@@ -1,0 +1,40 @@
+id: bigcommerce
+name: BigCommerce
+categories: [ecommerce]
+types: [online-shop]
+kind: service
+operator: bigcommerce-holdings
+website: https://www.bigcommerce.com
+description: Hosted SaaS e-commerce platform for merchants.
+hosting: [US, EU, AU]
+dependencies:
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    notes: "DDoS protection and CDN, listed with USA as processing location on BigCommerce's sub-processor list. Metadata assumed for DDoS/traffic handling."
+    sources:
+      - url: https://www.bigcommerce.com/privacy/data-processors/
+        updated_at: 2026-11-25
+  - org: amazon
+    role: analytics
+    data: metadata
+    notes: "Online store metrics and analytics, listed with USA as processing location on BigCommerce's sub-processor list."
+    sources:
+      - url: https://www.bigcommerce.com/privacy/data-processors/
+        updated_at: 2026-11-25
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.bigcommerce.com/blog/regional-infrastructure-migration/", updated_at: 2026-11-26 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: "Sub-processor versions conflict: the UK and Australian regional pages list different vendors, and a third-party tracker says a May 2026 revision added AI sub-processors. The core hosting provider (Atlassian is listed as tied to infrastructure hosting, with USA, Germany or Australia) and hosting region are not confirmed, so hosting and infrastructure dependencies are not recorded. Confluent and Snowflake (USA) are not recorded as dependencies. Export: native CSV exports of products and orders via the admin (templates), so the export is in an open format. Customer export is not confirmed. The BigCommerce blog (2026) says store instances run in a regional data centre (US, EU or AU); new stores are set up in the appropriate region, older ones were provisioned in the US. Migrations run on Google Cloud Workflows and Google Cloud Storage; some data may still be processed in other regions. EU country not named."
+sources:
+  - url: "https://www.bigcommerce.com/privacy/data-processors/"
+    updated_at: 2026-11-25
+  - url: "https://support.bigcommerce.com/articles/en_US/Knowledge/Exporting-Products"
+    updated_at: 2026-11-25
+  - url: "https://www.bigcommerce.com/blog/regional-infrastructure-migration/"
+    updated_at: 2026-11-26

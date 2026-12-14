@@ -1,0 +1,21 @@
+id: kueski-pay
+name: Kueski Pay
+brands: [Kueski]
+categories: [payments]
+types: [buy-now-pay-later]
+kind: service
+operator: kueski-sapi-de-cv
+website: https://kueski.com
+description: Mexican buy-now-pay-later service for online shoppers.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator named in kueski.com footer as Kueski, S.A.P.I. de C.V., SOFOM, E.N.R. Ownership is not documented. The privacy FAQ says 'Almacenamos y procesamos tu información' without naming a place. The controller address in Guadalajara is a seat, not storage. The homepage says Kueski only operates in Mexico, an operating statement and not a storage one. No sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://kueski.com/
+    updated_at: 2026-12-02
+  - url: https://www.kueskipay.com/tyc
+    updated_at: 2026-12-02

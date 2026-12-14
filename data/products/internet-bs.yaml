@@ -1,0 +1,18 @@
+id: internet-bs
+name: Internet.bs
+categories: [dns]
+types: [domain-reseller, domain-registrar]
+kind: service
+operator: team-internet-group
+website: https://internet.bs
+description: Domain registrar and reseller platform, acquired by CentralNic (now Team Internet) in 2014.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is set to the parent group; the legal entity running Internet.bs is not confirmed. Hosting locations are not documented in public sources, and no sub-processor list is published."
+sources:
+  - url: https://en.wikipedia.org/wiki/Team_Internet
+    updated_at: 2026-12-01

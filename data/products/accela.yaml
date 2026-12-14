@@ -1,0 +1,18 @@
+id: accela
+name: Accela
+categories: [government]
+types: [permitting]
+kind: service
+operator: accela
+website: https://www.accela.com
+description: Cloud civic software for permitting, licensing, code enforcement and planning used by local governments.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says information may be stored or processed in the US and other countries where Accela maintains facilities; no data centre or cloud provider named. Sub-processor list not confirmed."
+sources:
+  - url: https://www.accela.com/privacy-policy/
+    updated_at: 2026-11-25

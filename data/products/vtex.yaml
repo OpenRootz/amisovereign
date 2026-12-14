@@ -1,0 +1,31 @@
+id: vtex
+name: VTEX
+categories: [ecommerce]
+types: [enterprise-shop]
+kind: service
+operator: vtex
+website: https://vtex.com
+description: Enterprise SaaS e-commerce and digital commerce platform, NYSE-listed, of Brazilian origin.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "VTEX's cloud infrastructure page says its routers are distributed across multiple AWS Availability Zones and names AWS as a partner. No region or country list is given."
+    sources: [{ url: "https://developers.vtex.com/docs/guides/cloud-infrastructure", updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Default hosting regions are not stated, so hosting is not recorded. Optional Data Protection Plus (closed beta, select regions, part of VTEX Shield, fees may apply) lets stores choose AWS us-east-1 (Virginia, USA) or AWS eu-west-1 (Ireland) for Profile System personal data (names, emails, shipping addresses), with backups in the same region. VTEX docs say data is stored on AWS in Northern Virginia (us-east-1); an older FAQ says no alternative region can be chosen. Export: admin order export to CSV (download link expires after 72 hours). Catalog and customer export are not documented, so data export is unknown. Operator entity is Cayman-incorporated per the 20-F address."
+sources:
+  - url: "https://s28.q4cdn.com/761427389/files/doc_financials/2025/ar/Annual-Report-2025.pdf"
+    updated_at: 2026-11-25
+  - url: "https://developers.vtex.com/docs/guides/cloud-infrastructure"
+    updated_at: 2026-11-25
+  - url: "https://developers.vtex.com/docs/guides/data-residency"
+    updated_at: 2026-11-25
+  - url: "https://help.vtex.com/en/docs/tracks/exporting-an-order"
+    updated_at: 2026-11-25
+  - url: "https://developers.vtex.com/docs/guides/data-privacy"
+    updated_at: 2026-11-26

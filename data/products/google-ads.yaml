@@ -1,0 +1,26 @@
+id: google-ads
+name: "Google Ads"
+categories: [marketing]
+types: [ad-platform]
+kind: service
+operator: google
+website: https://ads.google.com
+description: "Online advertising platform (search, display, video) developed by Google, launched as AdWords in 2000."
+dependencies: []
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Google's privacy policy, its privacy frameworks page and its data-centre locations page list facilities company-wide but do not tie Google Ads data to any facility or country. The Google Ads Data Processing Terms sub-processor page lists affiliate and third-party support subprocessors with locations (for example Ireland, United States, India, Poland). These describe where support services are provided or corporate locations, not where data is stored. Hosting is not recorded."
+sources:
+  - url: https://policies.google.com/privacy/frameworks
+    updated_at: 2026-12-02
+  - url: https://en.wikipedia.org/wiki/Google_Ads
+    updated_at: 2026-11-25
+  - url: https://policies.google.com/privacy
+    updated_at: 2026-11-26
+  - url: https://www.google.com/about/datacenters/locations/
+    updated_at: 2026-11-26
+  - url: https://business.safety.google/adssubprocessors/
+    updated_at: 2026-11-26

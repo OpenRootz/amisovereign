@@ -1,0 +1,27 @@
+id: arctic-wolf
+name: Arctic Wolf
+categories: [security]
+kind: service
+operator: arctic-wolf
+website: https://arcticwolf.com
+description: Managed detection and response (MDR) and security operations service.
+hosting: [US, DE, CA, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Arctic Wolf sub-processor list: AWS Data Center and Hosting for MDR in USA, Canada, Germany and Australia (data residency column)."
+    sources: [{ url: "https://arcticwolf.com/?p=14021", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Arctic Wolf sub-processor list (arcticwolf.com/?p=14021) states AWS hosting for MDR in USA, Canada, Germany and Australia, so AU is included. The storage matrix covers Aurora Endpoint Security only; MDR defers to the Order Form Platform location. Arctic Wolf acquired Cylance from BlackBerry (completed February 2025 per Wikipedia), which is a separate product. An Arctic Wolf press release (copyright 2021, may be dated) says customers can choose the United States, Germany or Canada for Security Operations Cloud data. The data storage location matrix (updated 2026-10-19) defers MDR locations to the supplemental product terms; Aurora Endpoint Security offers US, Frankfurt, ANZ, Canada, South America and Japan storage regions."
+sources:
+  - url: "https://en.wikipedia.org/wiki/Arctic_Wolf_Networks"
+    updated_at: 2026-11-25
+  - url: "https://arcticwolf.com/?p=52652"
+    updated_at: 2026-11-26
+  - url: "https://docs.arcticwolf.com/en/additional-information-about-products-and-services/supplemental-agreement-documentation-and-other-information/supplemental-agreement-documentation/data/data-storage-location-matrix"
+    updated_at: 2026-11-26

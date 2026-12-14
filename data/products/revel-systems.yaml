@@ -1,0 +1,20 @@
+id: revel-systems
+name: Revel Systems
+categories: [payments, hospitality]
+types: [point-of-sale, restaurant-pos]
+kind: service
+operator: revel-systems
+website: https://en.wikipedia.org/wiki/Revel_Systems
+description: Cloud point-of-sale platform for multi-location restaurants and retailers, owned by Shift4 Payments since June 2024.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Owned by Shift4 Payments since June 2024 (acquisition completed 13 June 2024). The Revel privacy page redirects to Shift4. Revel's DPA refers to a Cloud Environment and sub-processors without naming the provider or location. Shift4's acquiring-services sub-processor list (not confirmed to apply to Revel) names Markley (US data centre hosting), Telehouse Deutschland, Oracle and AWS. No Revel-specific hosting provider or region is documented. Hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/Revel_Systems
+    updated_at: 2026-11-25
+  - url: https://www.sec.gov/Archives/edgar/data/1794669/000179466925000011/four-20241231.htm
+    updated_at: 2026-11-25

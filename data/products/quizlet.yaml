@@ -1,0 +1,21 @@
+id: quizlet
+name: Quizlet
+categories: [education]
+kind: service
+operator: quizlet
+website: https://quizlet.com
+description: Flashcards, study tools and learning apps for students and teachers.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "San Francisco. Acquired Slader (2021). Quizlet's help centre states its services are provided from services located in the United States, and a school-district summary of its privacy terms lists US data storage. That summary is the only storage statement. No sub-processor list is published."
+sources:
+  - url: https://en.wikipedia.org/wiki/Quizlet
+    updated_at: 2026-11-25
+  - url: https://help.quizlet.com/hc/en-au/articles/360030253571-GDPR-compliance
+    updated_at: 2026-11-26
+  - url: https://www.sd68.bc.ca/wp-content/uploads/Quizlet-PPIA-Summary.pdf
+    updated_at: 2026-11-26

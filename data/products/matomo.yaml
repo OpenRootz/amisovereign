@@ -1,0 +1,22 @@
+id: matomo
+name: Matomo On-Premise
+brands: [Matomo, Piwik]
+categories: [analytics]
+types: [web-analytics]
+kind: software
+operator: innocraft
+website: https://matomo.org
+description: Free and open-source web analytics platform you install on your own servers.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: open-format
+related: [matomo-cloud]
+notes: "Described as free and open source by Wikipedia; the licence is not named in the sources, so none is recorded. Developed by an international team; InnoCraft operates the Matomo Cloud service and is named as the operator here."
+sources:
+  - url: https://matomo.org/privacy-policy/
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Matomo_(software)
+    updated_at: 2026-11-25

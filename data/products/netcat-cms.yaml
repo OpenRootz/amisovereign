@@ -1,0 +1,19 @@
+id: netcat-cms
+name: "NetCat"
+categories: [cms]
+types: [cms]
+kind: software
+operator: netcat-ooo
+website: https://netcat.ru
+description: "Russian commercial content management system."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+sources:
+  - url: https://netcat.ru/
+    updated_at: 2026-12-14
+  - url: https://netcat.ru/about/soglashenie-ob-obrabotke-personalnyh-dannyh/
+    updated_at: 2026-12-14

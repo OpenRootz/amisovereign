@@ -1,0 +1,32 @@
+id: relativityone
+name: RelativityOne
+brands: [Relativity aiR]
+categories: [legal]
+types: [e-discovery]
+kind: service
+operator: relativity
+website: https://www.relativity.com
+description: Cloud e-discovery and legal review platform.
+hosting: [US, CA, BR, GB, IE, FR, DE, NL, CH, ZA, AE, IN, SG, HK, KR, JP, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://help.relativity.com/RelativityaiR/Content/Getting_Started/RelativityOne_downtime_windows.htm", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting regions are not confirmed. Relativity aiR (aiR for Review, aiR for Privilege, aiR for Case Strategy) is an AI feature suite inside RelativityOne, not a rename; LLMs use Microsoft Azure OpenAI services per the vendor help pages. RelativityOne is hosted on Microsoft Azure in the region the customer selects: US (Iowa, Virginia), Canada, Brazil, UK, Ireland, France, Germany, Netherlands, Switzerland, South Africa, UAE, India, Singapore, Hong Kong, South Korea, Japan and Australia; a Government edition is hosted on Azure Government in the US. aiR AI inference may take place outside the storage region (e.g. EU Data Boundary, Japan)."
+sources:
+  - url: "https://www.relativity.com/news-events/press-release-relativity-announces-strategic-investment-from-silver-lake/"
+    updated_at: 2026-11-25
+  - url: "https://help.relativity.com/RelativityOne/Content/Relativity/aiR_for_Review/aiR_for_Review.htm"
+    updated_at: 2026-11-26
+  - url: "https://help.relativity.com/RelativityOne/Content/Relativity/AI_Products_and_Features.htm"
+    updated_at: 2026-11-26
+  - url: "https://help.relativity.com/RelativityOne/Content/Getting_Started/Deployment_and_Processing_Geos.htm"
+    updated_at: 2026-11-26
+  - url: "https://help.relativity.com/RelativityaiR/Content/Getting_Started/RelativityOne_downtime_windows.htm"
+    updated_at: 2026-11-26

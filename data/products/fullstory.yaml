@@ -1,0 +1,19 @@
+id: fullstory
+name: FullStory
+categories: [analytics]
+types: [behaviour-analytics, product-analytics]
+kind: service
+operator: fullstory-inc
+website: https://www.fullstory.com
+description: Digital experience analytics platform with session replay and product analytics.
+hosting: [US]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says FullStory has data centres in the US and in the European Union, and the customer chooses at contract. No EU country is named, so only US is listed. Hosting provider is not named in the policy. Sub-processor list: fullstory.com/legal/subprocessor-list/."
+sources:
+  - url: https://www.fullstory.com/legal/privacy-policy/
+    updated_at: 2026-12-01

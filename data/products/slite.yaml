@@ -1,0 +1,24 @@
+id: slite
+name: Slite
+categories: [knowledge]
+types: [wiki]
+kind: service
+operator: slite-inc
+website: https://slite.com
+description: Team knowledge base and documentation tool with AI search.
+hosting: [BE]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://slite.com/help/9jKB19d_7cVNSi, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Production data on Google Cloud Platform in the EU (St. Ghislain, Belgium). Slite says it does not offer end-to-end encryption; data in transit uses TLS. Some US analytics sub-processors listed.
+sources:
+  - url: https://slite.com/help/9jKB19d_7cVNSi
+    updated_at: 2026-11-25
+  - url: https://slite.com/help/1n_zqy6ByfWGTV
+    updated_at: 2026-11-25

@@ -1,0 +1,21 @@
+id: seafile
+name: "Seafile"
+categories: [cloud-storage]
+types: [cloud-storage]
+kind: software
+operator: seatable
+website: https://www.seafile.com
+description: "File sync and share server for self-hosting, with a community and a professional edition."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: "AGPL-3.0"
+self_hostable: true
+data_export: unknown
+notes: "Community server under AGPL-3.0 (LICENSE.txt); the Professional Edition is proprietary."
+sources:
+  - url: https://www.seafile.com
+    updated_at: 2026-12-02
+  - url: https://github.com/haiwen/seafile-server
+    updated_at: 2026-12-02

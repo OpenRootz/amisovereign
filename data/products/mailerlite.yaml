@@ -1,0 +1,30 @@
+id: mailerlite
+name: MailerLite
+categories: [email-sending]
+types: [newsletter]
+kind: service
+operator: mailerlite-uab
+website: https://www.mailerlite.com
+description: Email marketing platform from Vilnius, Lithuania.
+hosting: [DE, NL]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.mailerlite.com/legal/data-processing-agreement
+        updated_at: 2026-11-25
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: "DPA Annex 4 lists Google Cloud EMEA Ltd for hosting, database and analytics. Processing is in Germany (legacy platform) and the Netherlands (new platform). Annex 2 says data is stored in the EU. Vercom S.A. (Poland) is the shareholder and group service provider, not an infrastructure dependency, so it is not listed. Owned by Vercom S.A. since 2022. Stake size conflicts between sources (65% vs 100%)."
+sources:
+  - url: https://techcrunch.com/2022/04/28/vercom-acquires-marketing-automation-startup-mailerlite-for-90m
+    updated_at: 2026-11-25
+  - url: https://motieka.com/news/represented-a-lithuanian-startup-mailerlite-in-selling-100%E2%80%AF-of-shares-to-the-polish-company/
+    updated_at: 2026-11-25
+  - url: https://www.mailerlite.com/legal/data-processing-agreement
+    updated_at: 2026-11-25
+  - url: https://www.mailerlite.com/help/is-my-data-safe-with-mailerlite
+    updated_at: 2026-11-25

@@ -1,0 +1,30 @@
+id: nuvei
+name: Nuvei
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: nuvei
+website: https://www.nuvei.com
+description: Global payment processing platform headquartered in Montreal.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.nuvei.com/service-pages/privacy-policy-nuvei-uab, updated_at: 2026-12-05 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://www.nuvei.com/service-pages/privacy-policy-nuvei-uab, updated_at: 2026-12-05 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Nuvei Global Services B.V. privacy notice (last updated 01.04.2022) says personal data it processes as described there is stored on Nuvei's secure servers in the EU/EEA; this covers that notice only, not a product-wide hosting statement. The Nuvei UAB privacy policy lists 'Cloud and hosting providers' Amazon Web Services and Google (for that entity's processing), so both are recorded as hosting dependencies. The regional-hubs wording in the Nuvei blog is generic compliance advice, not a Nuvei statement. No product-wide storage location is stated and no sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/Nuvei
+    updated_at: 2026-11-25
+  - url: "https://nuvei.com/privacy-notice-bv/"
+    updated_at: 2026-12-02
+  - url: https://www.nuvei.com/service-pages/privacy-policy-nuvei-uab
+    updated_at: 2026-12-05

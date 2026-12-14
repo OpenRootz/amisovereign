@@ -1,0 +1,18 @@
+id: cyberfolks
+name: cyber_Folks
+categories: [hosting, dns]
+types: [web-hosting, domain-registrar]
+kind: service
+operator: cyber-folks
+website: https://cyberfolks.pl
+description: Polish web hosting and domain provider, part of the cyber_Folks group.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says personal data may go to data centres, subcontractors and technicians but names no countries. It names the Poznan seat and EEA-based analytics providers but gives no server or data-centre location. The hosting product pages describe security and backups and say nothing about where data centres or customer data are located. No sub-processor list is published. Hosting is therefore not recorded. The parent group is listed in Warsaw."
+sources:
+  - url: https://cyberfolks.pl/polityka-prywatnosci/
+    updated_at: 2026-12-01

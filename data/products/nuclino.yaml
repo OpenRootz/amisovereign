@@ -1,0 +1,24 @@
+id: nuclino
+name: Nuclino
+categories: [knowledge]
+types: [wiki]
+kind: service
+operator: nuclino-gmbh
+website: https://www.nuclino.com
+description: Wiki and knowledge base for teams, combining docs and project items.
+hosting: [EU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.nuclino.com/legal/subprocessors", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Sub-processor list (July 2024): AWS EMEA SARL and Heroku, Inc. host data in Europe (country not named); other sub-processors (support, CDN, AI images) operate in the US and Europe. Third-party sites mention AWS for the website, which is not confirmed. Hosting country is not documented."
+sources:
+  - url: "https://www.nuclino.com/about"
+    updated_at: 2026-11-25
+  - url: "https://www.nuclino.com/legal/subprocessors"
+    updated_at: 2026-11-26

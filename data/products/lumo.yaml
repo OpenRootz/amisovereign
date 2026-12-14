@@ -1,0 +1,24 @@
+id: lumo
+name: Lumo
+brands: [Lumo by Proton]
+categories: [ai]
+types: [ai-assistant]
+kind: service
+operator: proton-ag
+website: https://lumo.proton.me
+description: Privacy-focused AI chat assistant that does not keep logs.
+hosting: []
+dependencies: []
+encryption: zero-access
+open_source: none
+self_hostable: false
+data_export: unknown
+related: []
+notes: "Operator is Proton AG per the Proton blog. Encryption is the vendor's own claim. The landing page says Lumo saves nothing on Proton servers but names no location. The Lumo support and explainer pages say the models run only on servers Proton controls and that Lumo is built and based in Europe; no country or data centre is named. Hosting is not recorded."
+sources:
+  - url: https://proton.me/support/lumo-privacy
+    updated_at: 2026-12-02
+  - url: https://proton.me/blog/lumo-ai
+    updated_at: 2026-11-30
+  - url: https://lumo.proton.me/
+    updated_at: 2026-11-30

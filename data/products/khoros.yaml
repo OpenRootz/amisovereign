@@ -1,0 +1,26 @@
+id: khoros
+name: "Khoros"
+categories: [marketing, cms]
+types: [social-media-management, forum]
+kind: service
+operator: khoros
+website: https://khoros.com
+description: "Social media management, customer care and community software."
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://khoros.ai/trust-center/", updated_at: 2026-11-26 }]
+hosting: [US, IE, AU]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says information may be stored in the EEA, US or any other country, and service data may be transferred to the US; no fixed hosting region named. Owned by IgniteTech since May 2025. Trust center: products are primarily hosted in AWS data centres in the US, Ireland and Australia (assignment per customer not stated)."
+sources:
+  - url: "https://khoros.ai/privacy?fromcom=1&"
+    updated_at: 2026-11-25
+  - url: "https://khoros.com/press-release/2025/ignitetech-acquires-khoros-to-transform-customer-connections-in-the-ai-answer-engine-era"
+    updated_at: 2026-11-25
+  - url: "https://khoros.ai/trust-center/"
+    updated_at: 2026-11-26

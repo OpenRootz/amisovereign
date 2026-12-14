@@ -1,0 +1,23 @@
+id: skymail
+name: Skymail
+brands: [Skynova]
+categories: [mailbox]
+types: [email-provider]
+kind: service
+operator: skymail-servico-de-computacao
+website: https://skynova.com.br
+description: "Brazilian corporate email, collaboration and cloud backup service (now sold under the Skynova brand)."
+hosting: [BR]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator from the privacy policy (SKYMAIL SERVIÇO DE COMPUTAÇÃO, CNPJ 17.644.286/0001-40, São Paulo). The privacy policy says 'all data centers are located within Brazil' and that no international transfers are made to provide the services; hosting is set to BR. An optional storage option on partner platforms for client companies is separate from the service's own hosting. A similar CNPJ belongs to a different company (Techmail)."
+sources:
+  - url: "https://skynova.com.br/en/privacy-policy/"
+    updated_at: 2026-12-05
+  - url: https://skynova.com.br/politica-de-privacidade/
+    updated_at: 2026-12-02
+  - url: https://skynova.com.br/
+    updated_at: 2026-12-02

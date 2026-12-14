@@ -1,0 +1,18 @@
+id: selectel
+name: Selectel
+categories: [hosting]
+types: [cloud-platform, servers]
+kind: service
+operator: selectel
+website: https://selectel.ru
+description: Russian hosting and cloud provider headquartered in St Petersburg.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "Data-centre countries for the main hosting service are not documented, so hosting is not recorded. The personal data policy PDF names no data-centre country or hosting provider. The availability pages (docs.selectel.ru/data-storage-system/about/data-storage-system-availability-by-location/ and the certified-DC segment page) list Saint Petersburg, Moscow, Novosibirsk, Tashkent, Almaty and Nairobi, but only for individual sub-products, not as a general statement of where customer data is stored."
+sources:
+  - url: https://en.wikipedia.org/wiki/Selectel
+    updated_at: 2026-12-01

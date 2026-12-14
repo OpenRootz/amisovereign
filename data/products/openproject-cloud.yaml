@@ -1,0 +1,29 @@
+id: openproject-cloud
+name: OpenProject Cloud
+brands: [OpenProject Enterprise cloud]
+categories: [project-management]
+types: [issue-tracking, project-management]
+kind: service
+operator: openproject-gmbh
+website: https://www.openproject.org
+description: Hosted OpenProject project management service run by OpenProject.
+hosting: [DE, FR]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.openproject.org/docs/enterprise-guide/enterprise-cloud-guide/enterprise-cloud-faq/", updated_at: 2026-11-30 }]
+  - org: scaleway
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.openproject.org/docs/enterprise-guide/enterprise-cloud-guide/enterprise-cloud-faq/", updated_at: 2026-11-30 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [openproject]
+notes: "The enterprise cloud FAQ says openproject.com is hosted at AWS in Frankfurt, Germany, and that Scaleway (France) became the sole data centre provider for the EU shard from March 2026. A French or German location is available on request. Earlier sources named AWS Ireland, which this FAQ does not confirm."
+sources:
+  - url: "https://www.openproject.org/docs/enterprise-guide/enterprise-cloud-guide/enterprise-cloud-faq/"
+    updated_at: 2026-11-30

@@ -1,0 +1,18 @@
+id: bunny-fonts
+name: "Bunny Fonts"
+categories: [fonts-media]
+types: [web-fonts]
+kind: service
+operator: bunnyway
+website: https://fonts.bunny.net
+description: "Web font service without tracking."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The vendor says no logs or personal data are collected. The cited sources do not say where customer data is stored."
+sources:
+  - url: https://fonts.bunny.net/about
+    updated_at: 2026-12-14

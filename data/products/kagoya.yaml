@@ -1,0 +1,19 @@
+id: kagoya
+name: Kagoya
+brands: [KAGOYA, Kagoya Cloud]
+categories: [hosting]
+types: [web-hosting, servers]
+kind: service
+operator: kagoya-japan
+website: https://www.kagoya.jp
+description: Japanese web hosting, server and cloud services.
+hosting: [JP]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting is JP, based on the operator's statement that its in-house data centre is in Keihanna Science City, Kyoto Prefecture. Region choice per service is not documented."
+sources:
+  - url: https://www.kagoya.jp/
+    updated_at: 2026-12-01

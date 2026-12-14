@@ -1,0 +1,19 @@
+id: tiktok
+name: TikTok
+brands: [TikTok for Business]
+categories: [social]
+types: [social-network]
+kind: service
+operator: tiktok-ltd
+website: https://www.tiktok.com
+description: Short-video social network operated by TikTok Ltd.
+hosting: [US, MY, SG]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy names servers in the United States, Malaysia and Singapore and no storage partners. Affiliates and service providers may get remote access or process data outside the user's country. Ireland is named only as the controller's location. EEA controller."
+sources:
+  - url: https://www.tiktok.com/legal/page/global/privacy-policy/en
+    updated_at: 2026-12-01

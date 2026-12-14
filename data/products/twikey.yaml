@@ -1,0 +1,20 @@
+id: twikey
+name: Twikey
+categories: [payments]
+types: [direct-debit]
+kind: service
+operator: twikey-nv
+website: https://www.twikey.com
+description: Belgian platform for SEPA direct debit mandates and recurring payment collection for merchants.
+hosting: [EU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy notice names Twikey NV (Belgium) and Twikey BV (Netherlands) as controller entities without saying which applies to which activity; Twikey NV is used here. It says personal data is shared with cloud hosting and analytics providers without naming them, and names Enable Banking and Tink as open-banking sub-processors, without storage countries. The FAQ answers 'Is the information stored correctly? And where is it stored?' with 'We store all information in secure data centers ... The information is only stored within Europe.' Hosting is set to EU (bloc wording)."
+sources:
+  - url: https://www.twikey.com/privacy.html
+    updated_at: 2026-12-01
+  - url: https://www.twikey.com/faq/
+    updated_at: 2026-12-05

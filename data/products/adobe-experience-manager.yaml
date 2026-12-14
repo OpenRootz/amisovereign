@@ -1,0 +1,34 @@
+id: adobe-experience-manager
+name: Adobe Experience Manager
+categories: [cms]
+types: [enterprise-cms]
+kind: service
+operator: adobe
+website: https://business.adobe.com/products/experience-manager/adobe-experience-manager.html
+description: Enterprise CMS offered as a managed cloud service and as on-premise software.
+hosting: []
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: "Adobe sub-processor statement names Microsoft Azure as cloud hosting for Adobe Cloud Services, which includes AEM. AEM-specific regions not confirmed."
+    sources: [{ url: "https://www.adobe.com/privacy/sub-processors.html", updated_at: 2026-11-25 }]
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Adobe sub-processor list names AWS for hosting Adobe applications across Experience, Creative and Document Cloud. AEM is not named by product."
+    sources: [{ url: "https://www.adobe.com/privacy/sub-processors.html", updated_at: 2026-11-26 }]
+  - org: fastly-inc
+    role: cdn
+    data: content
+    sources: [{ url: "https://www.adobe.com/privacy/sub-processors.html", updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "The Adobe Trust Center hosting page shows AEM hosting locations only as a map image and says locations are provisioned at contract signing. Adobe's sub-processor list names Azure and AWS for Adobe Cloud Services, with processing locations (USA, EU, UK, Canada, India, Australia, Singapore, Japan), and in the generic Cloud Services sections Microsoft Azure, Fastly, MongoDB and New Relic; none of this is an AEM region list or an AEM-specific storage country. Hosting is not recorded. Fastly is recorded as CDN. On-premise AEM exists, so self-hosting is possible."
+sources:
+  - url: https://www.adobe.com/trust/experience-cloud-hosting-locations
+    updated_at: 2026-11-26
+  - url: https://www.adobe.com/privacy/sub-processors.html
+    updated_at: 2026-12-02

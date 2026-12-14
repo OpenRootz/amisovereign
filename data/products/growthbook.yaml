@@ -1,0 +1,20 @@
+id: growthbook
+name: GrowthBook
+categories: [developer, analytics]
+types: [feature-flags, ab-testing]
+kind: service
+operator: growthbook
+website: https://www.growthbook.io
+description: Feature flagging and A/B testing platform with a cloud service and a self-hostable product.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: open-core
+self_hostable: true
+data_export: unknown
+notes: "Privacy policy says cloud data is held by third-party providers located in the United States. README says Open Core: most code is MIT, but some directories are under the GrowthBook Enterprise Licence. Self-hosted version is available via Docker."
+sources:
+  - url: https://growthbook.io/privacy
+    updated_at: 2026-12-01
+  - url: https://github.com/growthbook/growthbook
+    updated_at: 2026-12-01

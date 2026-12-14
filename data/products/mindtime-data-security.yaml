@@ -1,0 +1,18 @@
+id: mindtime-data-security
+name: Mindtime Data Security
+categories: [security]
+types: [backup]
+kind: service
+operator: mindtime-backup-bv
+website: https://mindtime.eu
+description: Managed backup and data security service for Google Workspace and other business data, run from Dutch and German data centres.
+hosting: [NL, DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The legal page states that backups are stored only in its own data centres in the Netherlands and Germany. A processing agreement is offered; the sub-processor list is not documented."
+sources:
+  - url: https://mindtime.eu/legal/
+    updated_at: 2026-11-30

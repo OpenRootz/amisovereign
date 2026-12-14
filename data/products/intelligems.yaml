@@ -1,0 +1,18 @@
+id: intelligems
+name: "Intelligems"
+categories: [analytics]
+types: [ab-testing]
+kind: service
+operator: intelligems-inc
+website: https://www.intelligems.io
+description: "Price, offer and content testing for online shops."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://www.intelligems.io/terms-of-service
+    updated_at: 2026-12-14

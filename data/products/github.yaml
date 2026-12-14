@@ -1,0 +1,27 @@
+id: github
+name: GitHub
+categories: [developer]
+types: [code-hosting, ci-cd]
+kind: service
+operator: github
+website: https://github.com
+description: Cloud code hosting and collaboration platform for Git repositories, with CI/CD (Actions) and packages.
+hosting: [US]
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: "Data-residency regions are Azure regions. Whether all default GitHub.com data is on Azure was not confirmed in the cited sources."
+    sources:
+      - url: https://docs.github.com/en/enterprise-cloud@latest/admin/data-residency/about-github-enterprise-cloud-with-data-residency
+        updated_at: 2026-11-25
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Default GitHub.com data is stored in the USA. Enterprise Cloud with data residency lets customers choose EU (Azure regions in Norway and Switzerland), Australia, US or Japan; that option is a separate offering, not covered here. GitHub Enterprise Server is a self-hosted product, not covered here."
+sources:
+  - url: https://docs.github.com/en/enterprise-cloud@latest/admin/data-residency/about-github-enterprise-cloud-with-data-residency
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/GitHub
+    updated_at: 2026-11-25

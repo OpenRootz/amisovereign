@@ -1,0 +1,22 @@
+id: chatwoot
+name: Chatwoot
+categories: [support]
+types: [live-chat, help-desk]
+kind: software
+operator: chatwoot-inc
+website: https://www.chatwoot.com
+description: Open-source customer engagement and live chat platform that can be self-hosted.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: MIT (core); enterprise/ directory under its own license
+self_hostable: true
+data_export: unknown
+related: [chatwoot-cloud]
+notes: "Core is MIT-licensed per the repository LICENSE; the enterprise/ directory is separately licensed. Operator is Chatwoot, Inc., Delaware per its handbook."
+sources:
+  - url: https://github.com/chatwoot/chatwoot
+    updated_at: 2026-11-30
+  - url: https://www.chatwoot.com/hc/handbook/en/categories/company
+    updated_at: 2026-11-30

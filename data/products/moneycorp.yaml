@@ -1,0 +1,21 @@
+id: moneycorp
+name: Moneycorp
+brands: [Moneycorp Explorer Card]
+categories: [payments]
+types: [business-fx]
+kind: service
+operator: ttt-moneycorp
+website: https://www.moneycorp.com
+description: UK currency exchange and international payments service for businesses and private clients.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says data may be transferred to and stored in destinations inside and outside the UK and EEA, without naming the countries. Hosting is therefore not recorded. Other group companies (Moneycorp Bank Limited, Moneycorp Shared Services) are not covered here."
+sources:
+  - url: https://www.moneycorp.com/en-gb/legal
+    updated_at: 2026-12-02
+  - url: https://www.moneycorp.com/en-gb/legal/privacy-policy
+    updated_at: 2026-12-02

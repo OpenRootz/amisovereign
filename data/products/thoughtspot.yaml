@@ -1,0 +1,36 @@
+id: thoughtspot
+name: ThoughtSpot
+categories: [data]
+types: [business-intelligence]
+kind: service
+operator: thoughtspot
+website: https://www.thoughtspot.com
+description: Search- and AI-driven analytics platform for business users.
+hosting: [US, AU, IE, DE, SG, JP, GB, AE, CA]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says each customer controls the deployment of its Product and the data hosted in it under separate terms; no storage location or hosting provider is named. The trust page states no region either. ThoughtSpot Cloud documentation (requirements and support page, latest version) lists AWS and GCP regions, including US East, US West, Sydney, Ireland, Frankfurt, Singapore and Japan; hosting is the union of their countries. Customers on multi-tenant plans do not choose: ThoughtSpot designates the AWS region."
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    notes: "ThoughtSpot Cloud requirements page lists GCP regions US East (Virginia), Frankfurt, Sydney, Tokyo and London."
+    sources:
+      - url: https://docs.thoughtspot.com/cloud/latest/ts-cloud-requirements-support
+        updated_at: 2026-11-30
+  - org: aws
+    role: hosting
+    data: content
+    notes: "ThoughtSpot Cloud requirements page lists AWS regions US East (N. Virginia), US West (Oregon), Sydney, Ireland, Frankfurt, Singapore, Japan, London, Middle East (UAE) and Canada. Multi-tenant plans (Team, Essentials, Pro) run only on AWS in a region ThoughtSpot designates."
+    sources:
+      - url: https://docs.thoughtspot.com/cloud/latest/ts-cloud-requirements-support
+        updated_at: 2026-11-30
+sources:
+  - url: https://en.wikipedia.org/wiki/ThoughtSpot
+    updated_at: 2026-11-25
+  - url: https://www.thoughtspot.com/privacy-policy
+    updated_at: 2026-11-26
+  - url: https://www.thoughtspot.com/trust
+    updated_at: 2026-11-26

@@ -1,0 +1,19 @@
+id: woltlab-suite
+name: WoltLab Suite
+brands: [WoltLab Burning Board, Burning Board]
+categories: [cms]
+types: [forum]
+kind: software
+operator: woltlab-gmbh
+website: https://www.woltlab.com
+description: Proprietary PHP forum and community software (Burning Board).
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Developed by WoltLab GmbH in Potsdam, Germany. Commercial licence; no open-source edition documented in the cited sources. The Impressum is not covered by the cited sources."
+sources:
+  - url: https://www.cbinsights.com/company/woltlab
+    updated_at: 2026-12-01

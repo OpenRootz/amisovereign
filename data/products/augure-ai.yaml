@@ -1,0 +1,50 @@
+id: augure-ai
+name: Augure
+categories: [ai]
+types: [ai-assistant, ai-models]
+kind: service
+operator: altercation-company
+website: https://augureai.ca
+description: Canadian-hosted AI assistant and model platform for regulated industries (legal, tax, Quebec French), with a developer API.
+hosting: [CA]
+dependencies:
+  - org: ovhcloud
+    role: hosting
+    data: content
+    sources: [{ url: "https://augureai.ca/privacy", updated_at: 2026-11-26 }]
+  - org: scaleway
+    role: ai
+    data: content
+    notes: Last-resort inference fallback in the EU, zero data retention (server-error requests may be kept up to two weeks).
+    sources: [{ url: "https://augureai.ca/privacy", updated_at: 2026-11-26 }]
+  - org: mistral-ai
+    role: ai
+    data: content
+    notes: EU inference fallback under a zero-retention agreement.
+    sources: [{ url: "https://augureai.ca/privacy", updated_at: 2026-11-26 }]
+  - org: supabase
+    role: other
+    data: metadata
+    notes: Sign-in and authentication, stored in AWS Canada Central.
+    sources: [{ url: "https://augureai.ca/privacy", updated_at: 2026-11-26 }]
+  - org: stripe
+    role: payments
+    data: metadata
+    sources: [{ url: "https://augureai.ca/privacy", updated_at: 2026-11-26 }]
+  - org: google
+    role: support
+    data: metadata
+    notes: Support email via Google Workspace.
+    sources: [{ url: "https://augureai.ca/privacy", updated_at: 2026-11-26 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy (November 2026): account records, conversations and documents are stored in Canada (OVHcloud, Beauharnois, Quebec). Inference runs first on Augure-operated GPU servers in Toronto and Calgary or Canadian providers (Spur Innovation, CARouter), and only as a last resort with Scaleway or Mistral AI in the EU, never US providers. Payment (Stripe), email delivery (Resend, US), support email (Google Workspace) and some web search providers are outside Canada. Security page: CyberSecure Canada certified, SOC 2 and ISO 27001 in progress; encryption at rest for documents, sign-in records, tokens and backups. Enterprise deployments in the customer's environment are offered as a service. Not related to Augure, the PR software by ARGUS."
+sources:
+  - url: https://augureai.ca/privacy
+    updated_at: 2026-11-26
+  - url: https://augureai.ca/terms
+    updated_at: 2026-11-26
+  - url: https://augureai.ca/security
+    updated_at: 2026-11-26

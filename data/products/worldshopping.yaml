@@ -1,0 +1,20 @@
+id: worldshopping
+name: WorldShopping
+categories: [shipping]
+types: [proxy-shopping]
+kind: service
+operator: zigzag
+website: https://www.worldshopping.global
+description: Japanese proxy-shopping and international forwarding service that buys from Japanese online shops and ships to about 228 countries and regions.
+hosting: [JP]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The operator (株式会社ジグザグ) is taken from a job-board company profile, not from the service's own legal page, so it is not confirmed. Hosting in Japan is inferred from the Japan-based warehouse operations and is not stated in a data-location source. An official help article says some shops moved their overseas purchasing service from WorldShopping to Buyee."
+sources:
+  - url: https://www.worldshopping.global/?p=1143
+    updated_at: 2026-12-01
+  - url: https://help.worldshopping.global/hc/en-us/articles/4830455040798-What-kind-of-service-is-WorldShopping
+    updated_at: 2026-12-01

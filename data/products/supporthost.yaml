@@ -1,0 +1,20 @@
+id: supporthost
+name: SupportHost
+categories: [hosting, dns]
+types: [web-hosting, domain-registrar]
+kind: service
+operator: supporthost-ou
+website: https://supporthost.com
+description: Estonian-operated web hosting, domain, SSL and certified email (PEC) provider for Italian and European customers.
+hosting: [EU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy: 'The personal data of the interested party are stored within the European Union.' No country named, so recorded as EU. Some transfers outside the EU are mentioned for domains/servers in countries without an adequacy decision, and the sub-processor list is available on request. Sub-processor Clickatell is said to host data in Ireland. Operator has a single private shareholder, not recorded as owner."
+sources:
+  - url: https://supporthost.com/privacy-policy
+    updated_at: 2026-12-01
+  - url: https://supporthost.com/security/
+    updated_at: 2026-12-01

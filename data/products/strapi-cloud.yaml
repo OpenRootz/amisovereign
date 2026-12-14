@@ -1,0 +1,25 @@
+id: strapi-cloud
+name: Strapi Cloud
+brands: [Strapi Cloud]
+categories: [cms]
+types: [headless-cms]
+kind: service
+operator: strapi-inc
+website: https://strapi.io
+description: Managed hosting for Strapi CMS projects run by Strapi, Inc.
+hosting: [US, EU]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [strapi]
+notes: "Contracted by Strapi, Inc., a Delaware (US) corporation, per the Strapi Cloud Terms of Service and DPA. The DPA says processing may happen outside the EEA, including in the US. Hosting region is chosen per project at creation and cannot be changed later. Strapi's documentation, as quoted in its blog, lists three selectable regions: US (East), Europe (West) and Asia (Southeast). Europe is recorded as EU; the Asia (Southeast) country is not stated, so it is not recorded. AWS is not confirmed in any source. Media files in external providers (S3, Cloudinary) can sit elsewhere."
+sources:
+  - url: https://strapi.io/cloud-legal
+    updated_at: 2026-12-01
+  - url: https://strapi.io/about-us
+    updated_at: 2026-11-25
+  - url: https://strapi.io/blog/headless-cms-regulated-industries-data-residency-sovereignty
+    updated_at: 2026-11-26

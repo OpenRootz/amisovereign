@@ -1,0 +1,28 @@
+id: trusted-shops
+name: Trusted Shops
+categories: [marketing]
+types: [customer-reviews]
+kind: service
+operator: trusted-shops-se
+website: https://www.trustedshops.de
+description: German seal and customer review service for online shops, with buyer protection and review collection.
+hosting: [DE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://business.trustedshops.com/terms/legal_order_processing_appendices", updated_at: 2026-12-02 }]
+  - org: anexia
+    role: hosting
+    data: content
+    sources: [{ url: "https://business.trustedshops.com/terms/legal_order_processing_appendices", updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is Trusted Shops SE, Köln. The imprint names Köln as seat and no shareholders. The Trusted Shops order processing appendices list an AWS server in Frankfurt and ANEXIA servers in Frankfurt and Munich, Germany, with Anexia stating all data is processed exclusively in Germany, so hosting is DE. Mailjet (transactional e-mail) states its servers are exclusively in the EU and is not recorded."
+sources:
+  - url: https://www.trustedshops.de/impressum/
+    updated_at: 2026-12-01
+  - url: https://business.trustedshops.com/terms/legal_order_processing_appendices
+    updated_at: 2026-12-02

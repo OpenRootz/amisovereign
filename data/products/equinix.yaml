@@ -1,0 +1,19 @@
+id: equinix
+name: Equinix
+categories: [hosting]
+types: [colocation]
+kind: service
+operator: equinix
+website: https://www.equinix.com
+description: Colocation and interconnection data centres in 70+ metros, where customers rent space and cloud capacity.
+hosting: [US, BR, CL, DE, JP, AU]
+hosting_mode: customer-choice
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "Customers pick the metro. The country list is the subset named on the data-centre page (Silicon Valley and Washington DC, Rio de Janeiro, Santiago, Dusseldorf and Frankfurt, Tokyo and Osaka, Sydney and Perth); it is not complete."
+sources:
+  - url: https://www.equinix.com/data-centers/
+    updated_at: 2026-12-01

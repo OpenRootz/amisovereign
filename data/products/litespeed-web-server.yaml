@@ -1,0 +1,19 @@
+id: litespeed-web-server
+name: LiteSpeed Web Server
+brands: [OpenLiteSpeed, LiteSpeed Enterprise]
+categories: [hosting]
+kind: software
+operator: litespeed-technologies
+website: https://openlitespeed.org
+description: Web server software. OpenLiteSpeed is the free open-source edition; LiteSpeed Web Server Enterprise is the commercial edition from the same company.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: GPL-3.0
+self_hostable: true
+data_export: none
+notes: "Open-core: OpenLiteSpeed (GPLv3) is the free edition; Enterprise features are proprietary. Using OpenLiteSpeed inside a proprietary product needs an OEM licence from LiteSpeed. Data export is not applicable to web server software."
+sources:
+  - url: https://openlitespeed.org
+    updated_at: 2026-12-01

@@ -1,0 +1,21 @@
+id: google-programmable-search
+name: Programmable Search Engine
+brands: [Google Custom Search]
+categories: [ecommerce]
+types: [site-search]
+kind: service
+operator: google
+website: https://developers.google.com/custom-search/docs/overview
+description: Google service for building a search engine over one website or a set of websites, embeddable on a page or queried by API.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The developer overview does not say where data is stored or processed, and Google's general privacy frameworks page makes only generic global-server statements. No product sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://policies.google.com/privacy/frameworks
+    updated_at: 2026-12-02
+  - url: https://developers.google.com/custom-search/docs/overview
+    updated_at: 2026-12-01

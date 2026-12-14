@@ -1,0 +1,24 @@
+id: purelymail
+name: Purelymail
+categories: [mailbox]
+types: [email-provider]
+kind: service
+operator: purelymail-llc
+website: https://purelymail.com
+description: "Low-cost email hosting for custom domains."
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://support.purelymail.com/support/solutions/articles/159000437399-data-privacy", updated_at: 2026-12-05 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Small operator; the company's own policy page describes business-continuity risk. The data-privacy help article says 'Server Infrastructure Location: Purelymail servers, storage volumes, and backups are hosted in the United States using Amazon Web Services (AWS).' Hosting is set to US and AWS is recorded as hosting provider. No sub-processor list is published."
+sources:
+  - url: https://purelymail.com/docs/companyPolicy
+    updated_at: 2026-12-01
+  - url: "https://support.purelymail.com/support/solutions/articles/159000437399-data-privacy"
+    updated_at: 2026-12-05

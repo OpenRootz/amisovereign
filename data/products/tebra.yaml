@@ -1,0 +1,25 @@
+id: tebra
+name: Tebra
+brands: [Kareo]
+categories: [healthcare]
+types: [medical-records]
+kind: service
+operator: tebra
+website: https://www.tebra.com
+description: Cloud practice management, billing and EHR platform for US medical practices, formerly Kareo.
+hosting: []
+dependencies: []
+notes: "The privacy notice says personal information is kept on Tebra's servers and those of unnamed service providers and may be processed in a foreign country. The security page says services are housed 'on a highly secure and controlled platform in our private and public cloud data centers', with no locations or providers named. No sub-processor list is published. Hosting is not recorded."
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://www.tebra.com/platform-privacy-policy/
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Tebra
+    updated_at: 2026-11-25
+  - url: https://www.tebra.com/security
+    updated_at: 2026-11-26
+  - url: https://www.tebra.com/privacy-policy
+    updated_at: 2026-12-02

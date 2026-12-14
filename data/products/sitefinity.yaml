@@ -1,0 +1,27 @@
+id: sitefinity
+name: Progress Sitefinity
+brands: [Sitefinity, Sitefinity Cloud]
+categories: [cms]
+types: [enterprise-cms]
+kind: software
+operator: progress-software
+website: https://www.progress.com/sitefinity-cms
+description: Commercial content management system from Progress, installed on-premises or run as a cloud platform (Sitefinity Cloud).
+hosting: []
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.progress.com/sitefinity-cms/cloud
+        updated_at: 2026-12-01
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Sitefinity Cloud is described as built on Microsoft Azure; the page gives no data-location statement, so hosting is not recorded. Also offered as a fully managed SaaS by Progress. Licence terms are not stated on the page."
+sources:
+  - url: https://www.progress.com/sitefinity-cms
+    updated_at: 2026-12-01
+  - url: https://www.progress.com/sitefinity-cms/cloud
+    updated_at: 2026-12-01

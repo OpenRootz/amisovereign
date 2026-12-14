@@ -1,0 +1,31 @@
+id: hugging-face
+name: Hugging Face
+brands: [Hugging Face Hub]
+categories: [ai]
+types: [ai-models]
+kind: service
+operator: hugging-face
+website: https://huggingface.co
+description: Platform for hosting and sharing machine learning models, datasets and apps.
+hosting: [US, FR]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://huggingface.co/privacy, updated_at: 2026-11-25 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://huggingface.co/privacy, updated_at: 2026-11-25 }]
+  - org: ovhcloud
+    role: hosting
+    data: content
+    sources: [{ url: https://huggingface.co/privacy, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says the company and its servers are in the US; OVHcloud (France) is listed as an infrastructure sub-processor. Public models are downloadable, but the hosted platform is not open source."
+sources:
+  - url: https://huggingface.co/privacy
+    updated_at: 2026-11-25

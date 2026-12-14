@@ -1,0 +1,29 @@
+id: staffbase
+name: Staffbase
+categories: [knowledge]
+types: [employee-app]
+kind: service
+operator: staffbase
+website: https://staffbase.com
+description: Employee app and intranet platform from Germany.
+hosting: [DE, US, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://staffbase.com/security, updated_at: 2026-11-30 }]
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://staffbase.com/security, updated_at: 2026-11-30 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator confirmed by site notice (Staffbase SE, Chemnitz). Security page says customers choose EU hosting (Microsoft Azure and AWS in Frankfurt, Germany), US hosting or Australian hosting, so those countries are listed."
+sources:
+  - url: https://www.staffbase.com/legal/site-notice
+    updated_at: 2026-11-30
+  - url: https://staffbase.com/security
+    updated_at: 2026-11-30

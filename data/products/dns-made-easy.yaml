@@ -1,0 +1,18 @@
+id: dns-made-easy
+name: DNS Made Easy
+categories: [dns]
+types: [dns-hosting]
+kind: service
+operator: digicert
+website: https://dnsmadeeasy.com
+description: Managed DNS service sold as a DigiCert company.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Site footer says DigiCert company. No sub-processor list is published by DNS Made Easy itself; other vendors' lists (DigitalOcean, Tiggee) name it only as their vendor. Storage locations are not documented, so hosting is not recorded."
+sources:
+  - url: https://dnsmadeeasy.com/
+    updated_at: 2026-12-01

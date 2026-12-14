@@ -1,0 +1,19 @@
+id: amilia
+name: Amilia
+categories: [hospitality]
+kind: service
+operator: amilia
+website: https://www.amilia.com
+description: Cloud platform for recreation programs, memberships and bookings run by municipalities, clubs and businesses.
+hosting: [CA, US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says personal information may be held in Canada, the United States and Quebec. Trust page names Backblaze (US) for encrypted backups; not recorded as a dependency."
+sources:
+  - url: https://www.amilia.com/legal/privacy
+    updated_at: 2026-11-25
+  - url: https://trust.amilia.com/
+    updated_at: 2026-11-25

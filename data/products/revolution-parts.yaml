@@ -1,0 +1,17 @@
+id: revolution-parts
+name: Revolution Parts
+categories: [automotive, ecommerce]
+kind: service
+operator: revolutionparts-inc
+website: https://www.revolutionparts.com
+description: Ecommerce and marketplace platform for automotive parts dealers.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is RevolutionParts, Inc. (footer copyright), Tempe, Arizona. The homepage names no hosting provider or storage country. The data processing addendum says the sub-processor list is available on request and that personal data may be stored or processed in the United States or any other country where the company or its subprocessors have facilities, which is not a stated storage location. Hosting is not recorded."
+sources:
+  - url: https://www.revolutionparts.com/
+    updated_at: 2026-12-02

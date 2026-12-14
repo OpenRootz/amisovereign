@@ -1,0 +1,18 @@
+id: entrust
+name: "Entrust"
+categories: [certificates, identity]
+types: [tls-certificates, identity-verification]
+kind: service
+operator: entrust-corporation
+website: https://www.entrust.com
+description: "Digital certificates, identity verification and card issuance."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://en.wikipedia.org/wiki/Entrust
+    updated_at: 2026-12-14

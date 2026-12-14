@@ -1,0 +1,27 @@
+id: rippling
+name: Rippling
+categories: [hr, it-management]
+types: [hr-suite, device-management]
+kind: service
+operator: people-center
+website: https://www.rippling.com
+description: Unified HR, IT and payroll platform.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Rippling's security page says all data is housed in US-based AWS data centers across multiple availability zones."
+    sources:
+      - { url: "https://www.rippling.com/security", updated_at: 2026-11-26 }
+      - { url: "https://aws.amazon.com/solutions/case-studies/rippling-case-study", updated_at: 2026-11-26 }
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting is US per Rippling's security page. Conflicting: Rippling's blog describes an EU multiregion architecture (not naming countries) and the AI feature note says model processing is in the US. The privacy page names no storage countries, and office locations (UK, Canada, Ireland, Australia) are not data locations. A secondary source lists UK, Canada and Ireland as storage or processing countries, unconfirmed. Whether EU customers are stored in the EU, and in which countries, is unresolved. The DPA is at app.rippling.com/legal/dpa. Data export is not documented."
+sources:
+  - url: https://www.rippling.com/privacy
+    updated_at: 2026-11-26
+  - url: https://www.rippling.com/blog/multiregion-data-residency-qcon-alex-strachan
+    updated_at: 2026-11-26

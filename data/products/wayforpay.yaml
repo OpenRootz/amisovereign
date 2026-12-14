@@ -1,0 +1,18 @@
+id: wayforpay
+name: WayForPay
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: wayforpay-sro
+website: https://wayforpay.com
+description: "Payment gateway and online payment service widely used in Ukraine, with an EU entity in Czechia."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator from the help-centre privacy text (WAYFORPAY s.r.o., GDPR) and the Czech register. A Ukrainian operating entity for Ukrainian merchants is not confirmed. Hosting is not stated and no sub-processor list is published."
+sources:
+  - url: https://help.wayforpay.com/view/755229227
+    updated_at: 2026-12-02

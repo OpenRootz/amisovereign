@@ -1,0 +1,30 @@
+id: auth0
+name: Auth0
+categories: [identity]
+types: [login-sso]
+kind: service
+operator: okta
+website: https://auth0.com
+description: Customer identity and authentication service (login, SSO, MFA) owned by Okta.
+hosting: [US, AU, CA, JP, GB]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Wikipedia states Auth0 services are built on Amazon Web Services."
+    sources:
+      - url: https://en.wikipedia.org/wiki/Auth0
+        updated_at: 2026-11-25
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Tenant data stays in the region chosen at creation (US, EU or AU per community sources; the endpoint documentation also lists Canada, Japan and UK, and the EU region's country is not named, so it is not listed). Tenants cannot be moved between regions. Aggregate telemetry is stored in the EU. Part of the information comes from community posts and is not confirmed by the vendor."
+sources:
+  - url: https://auth0.com/docs/security/public-cloud-service-endpoints
+    updated_at: 2026-11-25
+  - url: https://auth0.com/blog/the-uk-joins-existing-emea-regions-for-public-cloud-deployments/
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Auth0
+    updated_at: 2026-11-25

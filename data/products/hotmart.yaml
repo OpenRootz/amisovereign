@@ -1,0 +1,20 @@
+id: hotmart
+name: Hotmart
+categories: [ecommerce, education]
+types: [digital-products, online-courses]
+kind: service
+operator: hotmart-bv
+website: https://hotmart.com
+description: Platform for creators to sell online courses and digital products, with checkout and payment processing.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator for the global terms is Hotmart B.V. (Amsterdam, Netherlands); the venue clause is Amsterdam. Hotmart's own about page says headquarters are in The Netherlands. The terms say the contracting company varies by country of residence and transaction, so Brazilian transactions may go through Launch Pad Tecnologia Ltda. The Creators DPA (section 11) names no sub-processors and no storage location, and the Brazilian privacy notice uses 'armazenam' only generically, so hosting is not recorded."
+sources:
+  - url: https://hotmart.com/en/legal/terms-of-use
+    updated_at: 2026-12-02
+  - url: https://hotmart.com/en/about
+    updated_at: 2026-12-02

@@ -1,0 +1,20 @@
+id: openmage
+name: "OpenMage LTS"
+categories: [ecommerce]
+types: [online-shop, enterprise-shop]
+kind: software
+website: https://www.openmage.org
+description: "Community-maintained fork of Magento 1."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: OSL-3.0
+self_hostable: true
+data_export: unknown
+notes: "Community project; no legal entity is named."
+sources:
+  - url: https://www.openmage.org/
+    updated_at: 2026-12-14
+  - url: https://github.com/OpenMage/magento-lts
+    updated_at: 2026-12-14

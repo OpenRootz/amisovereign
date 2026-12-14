@@ -1,0 +1,19 @@
+id: datalife-engine
+name: DataLife Engine
+brands: [DLE]
+categories: [cms]
+types: [cms]
+kind: software
+operator: softnews-media-group
+website: https://dle-news.com
+description: Proprietary PHP content management system for news sites, blogs and portals, sold by licence.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "The site footer names SoftNews Media Group LLC as the copyright holder."
+sources:
+  - url: https://dle-news.com/
+    updated_at: 2026-12-14

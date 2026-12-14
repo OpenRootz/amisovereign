@@ -1,0 +1,24 @@
+id: silktide
+name: Silktide
+categories: [accessibility]
+types: [accessibility-tools]
+kind: service
+operator: silktide-limited
+website: https://silktide.com
+description: Website accessibility, quality and compliance monitoring platform.
+hosting: [US, EU, AU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://silktide.com/legal/sub-processors/", updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Terms say hosting region depends on customer location and is listed on the sub-processor page. Contracting entity varies by region. The sub-processor list shows AWS entities hosting in the United States, Europe and Australia (processing location Australia), recorded as US, EU and AU. The page does not say whether the customer picks the region, so customer choice is not recorded."
+sources:
+  - url: https://silktide.com/legal/sub-processors/
+    updated_at: 2026-12-02
+  - url: https://silktide.com/terms/
+    updated_at: 2026-12-01

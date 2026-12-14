@@ -1,0 +1,26 @@
+id: pitch
+name: Pitch
+categories: [design]
+types: [presentations]
+kind: service
+operator: pitch
+website: https://pitch.com
+description: Collaborative presentation software for building and sharing decks.
+hosting: [IE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://pitch.com/gdpr
+        updated_at: 2026-11-25
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Pitch's GDPR page says data is hosted on AWS in the eu-west-1 (Ireland) region. Pitch's privacy policy says some processors process data outside the EU; the list is available on request.
+sources:
+  - url: https://pitch.com/gdpr
+    updated_at: 2026-11-25
+  - url: https://pitch.com/privacy-policy
+    updated_at: 2026-11-25

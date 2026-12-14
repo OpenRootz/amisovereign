@@ -1,0 +1,29 @@
+id: nice-cxone
+name: NICE CXone
+categories: [telephony]
+types: [contact-centre]
+kind: service
+operator: nice-ltd
+website: https://www.nice.com
+description: Cloud contact-centre platform run by NiCE, built on AWS public cloud.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Public cloud storage runs on AWS S3, EBS and Glacier per NICE's data-processing page."
+    sources:
+      - url: https://help.nicecxone.com/Content/globalfeatures/tsa/securinginformation/dataprocessingstorage/tsadataprocessingstorage.htm
+        updated_at: 2026-11-25
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Public cloud storage runs on AWS S3, EBS and Glacier per NICE's data-processing page. That page does not name data centre regions, and other sources disagree: help pages list US, EU, AU, CA, SG, JP, UK, BR and others, and a 2026 press release describes South Africa residency. The NICE help page 'AWS Data Regions and Centers' lists processing centres in Oregon, North Virginia, Frankfurt, London, Montreal, Sydney and Osaka, and the help pages also list US, Canada, UK, Germany, Australia, Brazil, Singapore and Japan; none says which one a tenant uses or that the customer chooses. The multi-region storage page leaves regions unnamed. The data-processing page states CXone does not support data sovereignty restrictions and allows cross-border transfer and processing. Hosting is not recorded until a tenant-level residency statement is published."
+sources:
+  - url: https://help.nicecxone.com/Content/globalfeatures/tsa/securinginformation/dataprocessingstorage/tsadataprocessingstorage.htm
+    updated_at: 2026-11-25
+  - url: https://www.nice.com/press-releases/nice-launches-local-dedicated-cxone-instance-in-south-africa-expanding-ai-customer-experience-capabilities-across-the-continent
+    updated_at: 2026-11-25
+  - url: "https://help.nicecxone.com/Content/globalfeatures/tsa/securitylayers/physical%20security/awsdataregionsandcenters.htm"
+    updated_at: 2026-12-02

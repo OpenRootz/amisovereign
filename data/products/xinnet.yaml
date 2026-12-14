@@ -1,0 +1,18 @@
+id: xinnet
+name: Xinnet (新网)
+categories: [hosting, dns]
+types: [web-hosting, domain-registrar]
+kind: service
+operator: beijing-xinnet
+website: https://www.xinnet.com
+description: Chinese domain registrar and cloud hosting provider, with domestic and Hong Kong cloud hosting.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site lists domestic and Hong Kong cloud hosting categories but does not state the data centre locations. Hosting is not recorded. No sub-processor list is published. Owner is not documented in public sources."
+sources:
+  - url: https://www.xinnet.com/
+    updated_at: 2026-12-01

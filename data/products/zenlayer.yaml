@@ -1,0 +1,20 @@
+id: zenlayer
+name: Zenlayer
+categories: [hosting]
+types: [colocation, cdn, cloud-platform]
+kind: service
+operator: zenlayer-inc
+website: https://www.zenlayer.com
+description: "Cloud, edge and colocation services with 400+ edge nodes in 50+ countries."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site makes no data residency commitment and names no specific data centres in its own text; the homepage names no data-centre location for customer data. The privacy policy says personal information 'may be stored in or accessed from multiple countries, including the United States' and that the company is located in the US. The bare-metal location FAQ gives only general site-selection advice, with no storage statement for customer data. A BytePlus sub-processor list names Zenlayer for CDN and DDoS work; it is another product's list and gives no hosting. Hosting is not recorded."
+sources:
+  - url: https://www.zenlayer.com/
+    updated_at: 2026-12-01
+  - url: https://www.zenlayer.com/privacy-policy/
+    updated_at: 2026-12-05

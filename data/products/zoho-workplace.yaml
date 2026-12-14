@@ -1,0 +1,24 @@
+id: zoho-workplace
+name: Zoho Workplace
+brands: [Zoho Mail, Zoho WorkDrive, Zoho Writer, Zoho Sheet, Zoho Show]
+categories: [office, mailbox, cloud-storage]
+types: [office-suite, email-provider, cloud-storage]
+kind: service
+website: https://www.zoho.com
+operator: zoho-corporation
+description: Hosted office suite bundling mail, file storage, documents, spreadsheets and presentations from Zoho.
+hosting: [US, EU, IN, AU, JP, CN]
+hosting_mode: customer-choice
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting follows the Zoho domain the admin signs up on (Zoho Mail GDPR page): zoho.com United States, zoho.eu European Union, zoho.in India, zoho.com.au Australia, zoho.jp Japan, zoho.com.cn China. Zoho Mail service data stays in its region; migration from US to EU can be requested. Zoho's account help page says the data center is set from the signup IP and cannot be picked, which conflicts with the GDPR page, so the choice is recorded as customer-choice with this caveat. Mail is used as the proxy for Workplace; the locations of WorkDrive, Writer, Sheet and Show are not documented separately. The EU is shown as a bloc; Zoho does not name the EU facility country in its own docs (a community post cites Amsterdam and Dublin, not confirmed by Zoho)."
+sources:
+  - url: https://www.zoho.com/mail/help/zoho-mail-gdpr-compliance.html
+    updated_at: 2026-11-26
+  - url: https://help.zoho.com/portal/en/kb/accounts/manage-your-zoho-account/articles/data-center-for-zoho-account
+    updated_at: 2026-11-25
+  - url: https://www.zoho.com/privacy/privacy-faq.html
+    updated_at: 2026-11-25

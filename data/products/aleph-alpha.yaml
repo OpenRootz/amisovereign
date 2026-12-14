@@ -1,0 +1,20 @@
+id: aleph-alpha
+name: "Aleph Alpha"
+categories: [ai]
+types: [ai-models]
+kind: service
+operator: aleph-alpha-gmbh
+website: https://aleph-alpha.com
+description: "Language models and AI solutions for companies and public institutions."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://aleph-alpha.com/impressum/
+    updated_at: 2026-12-14
+  - url: https://siliconangle.com/2026/09/16/cohere-and-aleph-alpha-agree-to-merge-in-reported-20b-deal/
+    updated_at: 2026-12-14

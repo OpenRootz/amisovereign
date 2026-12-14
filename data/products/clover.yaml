@@ -1,0 +1,22 @@
+id: clover
+name: Clover
+categories: [payments]
+types: [point-of-sale]
+kind: service
+operator: fiserv
+website: https://www.clover.com
+description: Point-of-sale hardware and software for small merchants, offered by Fiserv.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is Fiserv per its public company listing; legal entity and data locations are not confirmed from the Clover privacy page. Clover developer docs list the countries where Clover operates (US, Canada, UK, Ireland, Germany, Austria, Argentina), which is market availability rather than hosting. The docs also show API regions ('North America—United States and Canada'), and eu.clover.com is a regional hostname, but no statement says where customer data is stored. Clover's privacy notices name no storage sites, and a Fiserv annual report has no data-location statement. A Slack Marketplace listing for Clover Security (not Clover's own disclosure) describes US AWS storage. Hosting is not recorded."
+sources:
+  - url: https://www.clover.com/privacy
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Fiserv
+    updated_at: 2026-11-25
+  - url: https://docs.clover.com/
+    updated_at: 2026-11-26

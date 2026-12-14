@@ -1,0 +1,18 @@
+id: roomraccoon
+name: RoomRaccoon
+categories: [hospitality]
+types: [hotel-management]
+kind: service
+operator: roomraccoon
+website: https://www.roomraccoon.com
+description: Cloud hotel management platform (PMS, channel manager, revenue management) for independent hotels.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting locations are not documented in public sources. No RoomRaccoon sub-processor list is published."
+sources:
+  - url: https://siliconcanals.com/breda-based-hotel-software-startup-roomraccoon-acquires-dutch-software-company-vuursteen-bv/
+    updated_at: 2026-11-25

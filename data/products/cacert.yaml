@@ -1,0 +1,18 @@
+id: cacert
+name: CAcert
+categories: [certificates]
+types: [tls-certificates]
+kind: service
+operator: cacert-inc
+website: https://www.cacert.org
+description: Free community certificate authority that issues TLS and email certificates, run by a non-profit association.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Most browsers, email clients and operating systems do not trust CAcert roots by default, and Mozilla withdrew its inclusion request in April 2007 (per Wikipedia). Hosting location is not stated, and CAcert publishes no sub-processor list."
+sources:
+  - url: https://en.wikipedia.org/wiki/CAcert
+    updated_at: 2026-12-02

@@ -1,0 +1,25 @@
+id: conquest-planning
+name: Conquest Planning
+categories: [banking]
+types: [financial-planning]
+kind: service
+operator: conquest-planning
+website: https://conquestplanning.com
+description: Cloud financial planning software (Strategic Advice Manager) used by advisors and banks.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "DNS check: login.conquestplanning.com resolves to AWS IP ranges (ca-central-1). This shows where the web app is served from, not where data is stored."
+    sources:
+      - url: https://ip-ranges.amazonaws.com/ip-ranges.json
+        updated_at: 2026-11-26
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says data may be stored and processed in Canada, the United States, the United Kingdom or Ireland, depending on providers. It does not say which provider holds which data, so no hosting country is recorded. No sub-processor list is published."
+sources:
+  - url: https://conquestplanning.com/privacy-policy/
+    updated_at: 2026-11-25

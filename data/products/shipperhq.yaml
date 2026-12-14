@@ -1,0 +1,18 @@
+id: shipperhq
+name: ShipperHQ
+categories: [shipping]
+types: [delivery-checkout]
+kind: service
+operator: zowta-llc
+website: https://www.shipperhq.com
+description: Shipping rate and checkout delivery-option software for ecommerce merchants.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator named in the privacy policy as Zowta, LLC d/b/a ShipperHQ (Texas). The privacy policy says data will be transferred to and processed in the United States (processing wording) and stored securely, with no location. Cloud sub-processors are named only by category, and the list is in the DPA. Hosting is not recorded."
+sources:
+  - url: https://shipperhq.com/privacy
+    updated_at: 2026-12-02

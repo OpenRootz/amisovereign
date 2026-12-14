@@ -1,0 +1,26 @@
+id: contentful
+name: Contentful
+categories: [cms]
+types: [headless-cms]
+kind: service
+operator: contentful
+website: https://www.contentful.com
+description: Headless content management platform with API-based content delivery.
+hosting: [US, IE, DE]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Default US region us-east-1 (secondary us-west-2). EU data residency uses eu-west-1 (Ireland) with eu-central-1 (Frankfurt) for backups.
+    sources: [{ url: "https://contentful.com/developers/docs/infrastructure/eu-data-residency", updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Acquired by Salesforce; Salesforce states the deal completed 1 Sep 2026. Legal seat Berlin.
+sources:
+  - url: https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-contentful/
+    updated_at: 2026-11-25
+  - url: https://www.contentful.com/help/faq/backup-security-and-hosting/
+    updated_at: 2026-11-25

@@ -1,0 +1,22 @@
+id: mojohost
+name: MojoHost
+categories: [hosting]
+types: [servers, web-hosting]
+kind: service
+operator: easy-online-solutions
+website: https://www.mojohost.com
+description: Web hosting, dedicated servers, VPS and cloud compute provider with data centres in Michigan, Florida and the Netherlands.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting is not recorded. The infrastructure pages list Michigan, Florida and Netherlands (Amsterdam) data centres and product locations, describing them as where servers sit, but no page states that customer data is stored there or that customers choose the location. Data-centre operators are not named. The privacy policy (last updated April 2022) says information 'might be stored and processed in the United States or any other country' with facilities, which is may-wording and names no data centre. No sub-processor list is documented, so no dependencies are recorded."
+sources:
+  - url: https://www.mojohost.com/privacy
+    updated_at: 2026-12-02
+  - url: https://mojohost.com/about-mojohost/infrastructure/
+    updated_at: 2026-12-02
+  - url: https://mojohost.com/privacy-policy/
+    updated_at: 2026-12-02

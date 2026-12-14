@@ -1,0 +1,20 @@
+id: intershop
+name: Intershop
+categories: [ecommerce]
+types: [enterprise-shop]
+kind: software
+operator: intershop-communications-ag
+website: https://www.intershop.com
+description: Enterprise commerce software from Intershop Communications AG in Jena, sold as cloud and on-premise.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Customer data hosting is not stated in the public pages. No controlling owner or listing is stated. Intershop Holding AG (Switzerland) is not affiliated, per the legal notice."
+sources:
+  - url: https://www.intershop.com/
+    updated_at: 2026-12-01
+  - url: https://www.intershop.com/en/legal-notice/
+    updated_at: 2026-12-01

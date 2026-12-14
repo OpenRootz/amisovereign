@@ -1,0 +1,32 @@
+id: brightcove
+name: Brightcove
+categories: [video]
+types: [video-hosting]
+kind: service
+operator: brightcove-inc
+website: https://www.brightcove.com
+description: Enterprise online video platform for hosting, encoding and delivering video.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.brightcove.com/services-subprocessors", updated_at: 2026-12-02 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.brightcove.com/services-subprocessors", updated_at: 2026-12-02 }]
+  - org: akamai
+    role: cdn
+    data: content
+    sources: [{ url: "https://www.brightcove.com/services-subprocessors", updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Acquired by Bending Spoons, completed February 2025 per Wikipedia. The services-subprocessors page (July 2026) names AWS, Google Cloud and MongoDB for infrastructure with United States in the country column, but that column is the sub-processor location and no storage region is stated. AWS, Google and Akamai (CDN) are recorded as dependencies. The privacy policy says data may be transferred, stored or processed wherever the company operates and names no storage location. Hosting is not recorded."
+sources:
+  - url: https://www.brightcove.com/services-subprocessors
+    updated_at: 2026-12-02
+  - url: https://en.wikipedia.org/wiki/Brightcove
+    updated_at: 2026-12-01

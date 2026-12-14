@@ -1,0 +1,21 @@
+id: docusaurus
+name: Docusaurus
+categories: [knowledge]
+types: [docs-publishing]
+kind: software
+operator: meta-platforms
+website: https://docusaurus.io
+description: Open-source static site generator for documentation websites.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT
+self_hostable: true
+data_export: unknown
+notes: Developed and maintained by Meta Open Source. Content is plain Markdown in your own repository.
+sources:
+  - url: https://github.com/facebook/docusaurus
+    updated_at: 2026-11-25
+  - url: https://docusaurus.io/
+    updated_at: 2026-11-25

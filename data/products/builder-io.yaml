@@ -1,0 +1,44 @@
+id: builder-io
+name: Builder.io
+categories: [cms]
+types: [headless-cms]
+kind: service
+operator: builder-io-inc
+website: https://www.builder.io
+description: Visual headless CMS and page builder for websites and apps.
+hosting: [US]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    notes: "Google Cloud Platform, main hosting provider per the sub-processor list"
+    sources: [{ url: "https://trust.builder.io/subprocessors", updated_at: 2026-12-02 }]
+  - org: aws
+    role: cdn
+    data: metadata
+    notes: "AWS CDN and logging per the sub-processor list"
+    sources: [{ url: "https://trust.builder.io/subprocessors", updated_at: 2026-12-02 }]
+  - org: anthropic
+    role: ai
+    data: content
+    notes: "Hosted LLM provider per the sub-processor list."
+    sources: [{ url: "https://trust.builder.io/subprocessors", updated_at: 2026-12-02 }]
+  - org: openai
+    role: ai
+    data: content
+    notes: "Hosted LLM provider per the sub-processor list."
+    sources: [{ url: "https://trust.builder.io/subprocessors", updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: clients
+self_hostable: false
+data_export: unknown
+notes: "Client SDKs are open source; the hosted platform is not. The live sub-processor list (trust.builder.io/subprocessors) names Google Cloud as main hosting provider and AWS, Anthropic and OpenAI as other processors. The trust centre FAQ answers 'Where is our data stored?' with 'Data is stored in GCP us-central-1 (Council Bluffs, Iowa)', so hosting is US (a single region is stated, with no customer choice)."
+sources:
+  - url: https://trust.builder.io/subprocessors
+    updated_at: 2026-12-02
+  - url: https://www.builder.io/about
+    updated_at: 2026-12-01
+  - url: https://www.builder.io/legal/terms
+    updated_at: 2026-12-14
+  - url: https://trust.builder.io/faq
+    updated_at: 2026-12-05

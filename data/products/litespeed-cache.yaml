@@ -1,0 +1,18 @@
+id: litespeed-cache
+name: LiteSpeed Cache
+categories: [cms]
+types: [wp-performance]
+kind: software
+operator: litespeed-technologies
+website: https://www.litespeedtech.com
+description: WordPress caching and site acceleration plugin installed on the site; free on WordPress.org.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+notes: "WordPress.org says the plugin is open source; the licence is not stated on the plugin page. Operator is privately held."
+sources:
+  - url: https://wordpress.org/plugins/litespeed-cache/
+    updated_at: 2026-12-01

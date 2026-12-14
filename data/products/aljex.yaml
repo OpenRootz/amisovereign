@@ -1,0 +1,21 @@
+id: aljex
+name: Aljex
+brands: [Descartes Aljex]
+categories: [shipping]
+types: [freight-software]
+kind: service
+operator: descartes
+website: https://www.aljex.com
+description: Transportation management system (TMS) for freight brokers and agents, sold under the Descartes Aljex name.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site footer reads The Descartes Systems Group Inc. copyright; the page does not name the operating entity, so Descartes is taken as operator on that basis. Hosting is not stated in public sources, and no sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://www.aljex.com/
+    updated_at: 2026-12-02
+  - url: https://www.aljex.com/about/
+    updated_at: 2026-12-02

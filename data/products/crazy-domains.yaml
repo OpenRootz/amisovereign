@@ -1,0 +1,21 @@
+id: crazy-domains
+name: Crazy Domains
+brands: [Freeparking]
+categories: [dns, hosting]
+types: [domain-registrar, web-hosting]
+kind: service
+operator: dreamscape-networks-international
+website: https://crazydomains.com
+description: Domain registrar and web hosting brand; the New Zealand Freeparking registrar was folded into it in 2025.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Freeparking (NZ) now operates as Crazy Domains per the Freeparking and Crazy Domains NZ pages. Data storage locations are not stated and no sub-processor list is published, so hosting is not recorded. Ownership above the Singapore entity is presumed from the Newfold acquisition of Dreamscape Networks."
+sources:
+  - url: https://crazydomains.com/help/article/faq-freeparking-is-becoming-crazy-domains
+    updated_at: 2026-12-01
+  - url: https://www.freeparking.co.nz/ppc/domain-names
+    updated_at: 2026-12-01

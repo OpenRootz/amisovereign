@@ -1,0 +1,22 @@
+id: reverso
+name: Reverso
+categories: [ai]
+types: [translation]
+kind: service
+operator: reverso-sas
+website: https://www.reverso.net
+description: French translation and language tools service (text translation, dictionary, grammar).
+hosting: [EU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The vendor corporate page claims 'European' hosting with ISO 27001 and SecNumCloud certification, but names no country or provider. The pricing page for Reverso Documents says it is hosted entirely in Europe, without a country; no statement covers the main translation service. The Reverso privacy policy (archived snapshot of 2026-07-12) says personal data is hosted in Europe, so hosting is set to EU; this rests on one snapshot only and is uncertain. The policy also says payment data is processed by Braintree, Google and Apple; no further storage place is named."
+sources:
+  - url: https://www.societe.com/societe/reverso-335309993.html
+    updated_at: 2026-11-30
+  - url: "https://documents.reverso.net/Pricing.aspx"
+    updated_at: 2026-12-01
+  - url: https://web.archive.org/web/20260712174827/https://www.reverso.net/privacy/ru
+    updated_at: 2026-07-12

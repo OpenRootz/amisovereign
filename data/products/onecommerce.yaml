@@ -1,0 +1,17 @@
+id: onecommerce
+name: "OneCommerce"
+categories: [ecommerce]
+kind: service
+operator: onecommerce-ltd
+website: https://onecommerce.io
+description: "Suite of apps for Shopify and marketplace sellers."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://onecommerce.io/terms-of-services/
+    updated_at: 2026-12-14

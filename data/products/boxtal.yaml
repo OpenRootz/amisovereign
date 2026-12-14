@@ -1,0 +1,20 @@
+id: boxtal
+name: Boxtal
+categories: [shipping]
+types: [shipping-platform]
+kind: service
+operator: boxtal
+website: https://www.boxtal.com
+description: Multi-carrier shipping SaaS for e-commerce and logistics, based in France.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Sub-processors are not documented and no sub-processor list is published. The boxtal.com websites are hosted in Ireland, which covers the marketing sites rather than product data. Hosting is not recorded."
+sources:
+  - url: https://www.boxtal.com/
+    updated_at: 2026-12-01
+  - url: https://legal.boxtal.com/fr/fr/politique-confidentialite
+    updated_at: 2026-12-01

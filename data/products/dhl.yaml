@@ -1,0 +1,23 @@
+id: dhl
+name: DHL
+brands: [DHL Express, Deutsche Post]
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: deutsche-post
+website: https://www.dhl.com
+description: "Parcel and express delivery service run by Deutsche Post AG, part of the DHL Group."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Listed parent; KfW holds a stake (size not confirmed). The Deutsche Post DPA page says 'A list of sub-processors is provided in Annex III'. No public source states a storage country, so hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/DHL_Group
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Deutsche_Post
+    updated_at: 2026-12-01
+  - url: https://www.deutschepost.de/de/s/sendungsverfolgung/verfolgen-brief/auftragsverarbeitung-en.html
+    updated_at: 2026-12-02

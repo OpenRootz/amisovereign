@@ -1,0 +1,20 @@
+id: mybb
+name: "MyBB"
+categories: [cms]
+types: [forum]
+kind: software
+website: https://mybb.com
+description: "Self-hosted forum software."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: LGPL
+self_hostable: true
+data_export: unknown
+notes: "Developed by the MyBB Group; no legal entity is named."
+sources:
+  - url: https://mybb.com/
+    updated_at: 2026-12-14
+  - url: https://en.wikipedia.org/wiki/MyBB
+    updated_at: 2026-12-14

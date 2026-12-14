@@ -1,0 +1,18 @@
+id: qscale
+name: QScale
+categories: [hosting]
+types: [colocation]
+kind: service
+operator: qscale
+website: https://www.qscale.com
+description: Data centre and AI compute infrastructure provider with its Q01 campus near Quebec City.
+hosting: [CA]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Customer terms, residency commitments and tenant model are not documented in public sources. Ownership change pending per a May 2026 headline."
+dependencies: []
+sources:
+  - url: https://www.qscale.com
+    updated_at: 2026-11-25

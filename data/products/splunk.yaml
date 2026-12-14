@@ -1,0 +1,42 @@
+id: splunk
+name: Splunk
+brands: [Splunk Cloud Platform, Splunk Observability Cloud]
+categories: [monitoring]
+types: [observability]
+kind: service
+operator: splunk
+website: https://www.splunk.com
+description: Log analytics, security information and event management (SIEM), and observability platform, offered as a cloud service.
+hosting: [US, CA, GB, IE, DE, FR, IT, SE, BE, IN, ID, KR, SG, AU, JP, IL, BR, SA]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://help.splunk.com/en/splunk-cloud-platform/get-started/service-terms-and-policies/10.7
+        updated_at: 2026-11-26
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://help.splunk.com/en/splunk-cloud-platform/get-started/service-terms-and-policies/10.7
+        updated_at: 2026-11-26
+  - org: microsoft
+    role: hosting
+    data: content
+    sources:
+      - url: https://help.splunk.com/en/splunk-cloud-platform/get-started/service-terms-and-policies/10.7
+        updated_at: 2026-11-26
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Acquired by Cisco in March 2024; Cisco is the ultimate owner. Hosting is the set of regions listed for new Splunk Cloud Platform stacks in the service terms (AWS Victoria Experience, Google Cloud and Azure, plus Classic Experience sites in Stockholm and Belgium); the page does not spell out the selection mechanics, so customer-choice is inferred from the per-stack region list. The sub-processor list moved to Cisco's Trust Portal (the splunk.com page is retired). Splunk Enterprise, the self-hosted product, is not included here."
+sources:
+  - url: https://investor.cisco.com/news/news-details/2024/Cisco-Completes-Acquisition-of-Splunk/default.aspx
+    updated_at: 2026-11-25
+  - url: https://help.splunk.com/en/splunk-cloud-platform/get-started/service-terms-and-policies/10.7
+    updated_at: 2026-11-26
+  - url: https://www.splunk.com/en_us/legal/sub-processors.html
+    updated_at: 2026-11-26

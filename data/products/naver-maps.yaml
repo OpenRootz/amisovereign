@@ -1,0 +1,21 @@
+id: naver-maps
+name: Naver Maps
+brands: [Naver Map, NAVER Map API]
+categories: [maps]
+types: [maps-api]
+kind: service
+operator: naver-corp
+website: https://map.naver.com
+description: South Korean map, navigation and transit service run by NAVER Corp.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "NAVER Corp. site and news pages contain no statement on where Naver Maps data is stored. No Naver Maps sub-processor list is documented. A Naver Cloud GDPR FAQ exists but its content on storage is not documented. Hosting is not recorded."
+sources:
+  - url: https://www.navercorp.com/en/
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Naver
+    updated_at: 2026-12-01

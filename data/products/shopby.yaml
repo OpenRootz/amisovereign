@@ -1,0 +1,21 @@
+id: shopby
+name: Shopby
+brands: [NHN Commerce, Shopby]
+categories: [ecommerce]
+types: [online-shop]
+kind: service
+operator: nhn-commerce
+website: https://www.nhn-commerce.com
+description: Korean e-commerce platform (shopping mall builder) run by NHN Commerce.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Product name from press describing NHN Commerce's Shopby solution. The company website is not covered by the cited sources, so product details rely on press coverage. nhn-commerce.com redirects to godo.co.kr, whose pages name the Seoul-based entity NHN Commerce Corp. but no storage location. Hosting is not recorded."
+sources:
+  - url: https://www.godo.co.kr/
+    updated_at: 2026-12-02
+  - url: https://www.asiae.co.kr/en/article/2023060917212836171
+    updated_at: 2026-12-01

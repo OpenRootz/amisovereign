@@ -1,0 +1,20 @@
+id: lamapoll
+name: LamaPoll
+categories: [forms]
+types: [survey]
+kind: service
+operator: lamano
+website: https://www.lamapoll.de
+description: Online survey tool made in Germany.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Homepage states server location Germany ('Serverstandort Deutschland'). Operator is confirmed by the imprint. No sub-processor list is published."
+sources:
+  - url: https://www.lamapoll.de/
+    updated_at: 2026-11-30
+  - url: https://www.lamapoll.de/Support/Impressum
+    updated_at: 2026-11-30

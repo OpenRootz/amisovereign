@@ -1,0 +1,20 @@
+id: ticimax
+name: Ticimax
+categories: [ecommerce]
+types: [online-shop]
+kind: service
+operator: ticimax-bilisim-teknolojileri
+website: https://www.ticimax.com
+description: Turkish e-commerce software for building and running online shops, with e-export features.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Legal name is from job-board and company profile listings. Hosting and sub-processors are not documented in public sources. Ownership is not documented."
+sources:
+  - url: https://www.ticimax.com/bizi-taniyin
+    updated_at: 2026-12-01
+  - url: https://www.kariyer.net/firma-profil/ticimax-bilisim-teknolojileri-a-s-27639-19379
+    updated_at: 2026-12-01

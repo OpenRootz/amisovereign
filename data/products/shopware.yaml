@@ -1,0 +1,21 @@
+id: shopware
+name: Shopware
+categories: [ecommerce]
+types: [online-shop, enterprise-shop]
+kind: software
+operator: shopware-ag
+website: https://www.shopware.com
+description: German e-commerce platform; Shopware 6 is developed in the open on GitHub with a free Community Edition.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: MIT
+self_hostable: true
+data_export: unknown
+notes: "Shopware 6 core is MIT per Shopware's open-source page; Shopware 5 was AGPL-3.0 (dual licence). The Wikipedia infobox lists MIT and commercial licences. Commercial Enterprise features and a Shopware SaaS offering exist; the SaaS is not recorded here. Open-core status is derived from the open/proprietary split."
+sources:
+  - url: https://shopware.com/en/community/open-source/
+    updated_at: 2026-11-25
+  - url: https://github.com/shopware/shopware/
+    updated_at: 2026-11-25

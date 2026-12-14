@@ -1,0 +1,20 @@
+id: 4px
+name: 4PX
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: shenzhen-4px
+website: https://www.4px.com
+description: Cross-border parcel shipping and logistics service run from Shenzhen, China.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting and privacy terms are not documented in public sources: the legal pages of 4px.com are not covered by the cited sources, and no sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://www.4px.com/
+    updated_at: 2026-12-02
+  - url: https://sg.finance.yahoo.com/news/singposts-19-75-stake-chinese-164642744.html
+    updated_at: 2026-12-02

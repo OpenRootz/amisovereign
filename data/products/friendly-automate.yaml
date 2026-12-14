@@ -1,0 +1,27 @@
+id: friendly-automate
+name: Friendly Automate
+brands: [Friendly]
+categories: [marketing, email-sending]
+types: [marketing-automation, newsletter]
+kind: service
+operator: friendly-llc
+website: https://friendly.ch/automate
+description: Swiss-hosted automation and email tool for website and customer data processing.
+hosting: [CH]
+dependencies:
+  - org: infomaniak
+    role: hosting
+    data: content
+    sources: [{ url: https://friendly.ch/en/privacy/automate, updated_at: 2026-11-30 }]
+  - org: aws
+    role: email-delivery
+    data: metadata
+    sources: [{ url: https://friendly.ch/en/privacy/automate, updated_at: 2026-11-30 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Sub-processor table: Infomaniak hosts products in Switzerland; Friendly stores customer data exclusively in Switzerland. Emails sent via Amazon AWS with EU locations. Operator country CH is derived from the Swiss VAT ID."
+sources:
+  - url: https://friendly.ch/en/privacy/automate
+    updated_at: 2026-11-30

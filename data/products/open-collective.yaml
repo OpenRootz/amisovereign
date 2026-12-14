@@ -1,0 +1,21 @@
+id: open-collective
+name: Open Collective
+categories: [payments, nonprofit]
+types: [creator-support, donations]
+kind: service
+operator: ofi-technologies
+website: https://opencollective.com
+description: Platform for transparent fundraising, donations and fiscal hosting for open-source projects and communities.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT
+self_hostable: true
+data_export: unknown
+notes: "Platform code: LICENSE in github.com/opencollective/opencollective is MIT (© 2023 Open Collective). Operator OFi Technologies LLC runs the platform under the Open Finance Consortium. Payment processors (Stripe, PayPal, Wise) take card and bank payments. Self-hosting is inferred from the MIT licence, not from a self-hosting guide. The privacy policy names only the operator and payment processors, and no sub-processor list is published. Hosting locations are not documented in public sources, so hosting is not recorded."
+sources:
+  - url: https://github.com/opencollective/opencollective/blob/main/LICENSE
+    updated_at: 2026-12-02
+  - url: https://opencollective.com/about
+    updated_at: 2026-12-02

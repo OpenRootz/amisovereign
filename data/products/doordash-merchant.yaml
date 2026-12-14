@@ -1,0 +1,21 @@
+id: doordash-merchant
+name: DoorDash Merchant
+brands: [DoorDash Drive, DoorDash Storefront]
+categories: [hospitality]
+types: [food-delivery]
+kind: service
+operator: doordash
+website: https://www.doordash.com
+description: Merchant-side DoorDash tools for restaurants (order management and delivery for merchants); DoorDash, Inc. is a US delivery platform.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Scope limited to DoorDash merchant-facing products; the consumer app is not covered. The merchant privacy policy (en-us, last updated September 2026) covers merchants for Marketplace, Storefront and Drive. It says personal information may be processed on servers located outside the jurisdiction, but names no country or provider. No sub-processor list is published; the merchant terms name only Stripe as payment processor. Hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/DoorDash
+    updated_at: 2026-11-25
+  - url: https://help.doordash.com/en-us/legal/article/mx-merchant-and-customer-privacy-policy
+    updated_at: 2026-11-26

@@ -1,0 +1,22 @@
+id: dynamics-365-finance-operations
+name: Microsoft Dynamics 365 Finance & Operations
+brands: [Dynamics 365 Finance, Dynamics 365 Supply Chain Management]
+categories: [erp]
+types: [erp]
+kind: service
+operator: microsoft
+website: https://dynamics.microsoft.com/finance/overview/
+description: Microsoft's enterprise ERP for large and midsize organisations, run on Azure.
+hosting: [US, FR, NO, ZA, CH, AE]
+hosting_mode: customer-choice
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Data residency follows the geography chosen for the environment (Lifecycle Services runs in that geo). Listed geographies per Microsoft's deployment page: United States, Europe, France, Norway, South Africa, Switzerland, UAE; 'Europe' not mapped to a country code. Cloud-only."
+sources:
+  - url: https://learn.microsoft.com/fr-fr/dynamics365/fin-ops-core/dev-itpro/deployment/deployment-options-geo
+    updated_at: 2026-11-25
+  - url: https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/deployment/environment-migration-process
+    updated_at: 2026-11-25

@@ -1,0 +1,18 @@
+id: borlabs-cookie
+name: Borlabs Cookie
+categories: [consent]
+types: [consent-management]
+kind: software
+operator: borlabs-gmbh
+website: https://borlabs.io
+description: Commercial WordPress plugin for cookie consent and blocking of third-party content, installed on the site.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Proprietary plugin sold by Borlabs GmbH (Hamburg). The licence text is not confirmed."
+sources:
+  - url: https://www.borlabs.io/legal-notice/
+    updated_at: 2026-11-25

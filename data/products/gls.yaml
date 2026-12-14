@@ -1,0 +1,21 @@
+id: gls
+name: GLS
+brands: [GLS Group, General Logistics Systems]
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: general-logistics-systems
+website: https://www.gls-group.eu
+description: "European parcel delivery service run by General Logistics Systems B.V., a subsidiary of International Distribution Services."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Owned via IDS. The GLS data protection page names no storage country, data centre or hosting provider. No GLS sub-processor list is published. Hosting locations are not documented in public sources."
+sources:
+  - url: http://gls-group.eu/EU/en/data-protection/
+    updated_at: 2026-12-02
+  - url: https://en.wikipedia.org/wiki/GLS_Group
+    updated_at: 2026-12-01

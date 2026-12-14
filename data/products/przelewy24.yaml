@@ -1,0 +1,23 @@
+id: przelewy24
+name: "Przelewy24"
+brands: ["P24"]
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: payro-sa
+website: https://www.przelewy24.pl
+description: "Polish online payment gateway offering bank transfers and card payments to merchants, run by PayPro SA."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator name is from the terms page. Parent is not stated. The privacy page says information is kept in a secure data centre without naming a country or operator. The GDPR notice, including PayPro's GDPR payer notice, names only unnamed hosting and IT service entities and states no storage country. Hosting is not recorded."
+sources:
+  - url: https://www.przelewy24.pl/polityka-prywatnosci
+    updated_at: 2026-12-02
+  - url: https://www.przelewy24.pl/obowiazek-informacyjny-rodo-platnicy
+    updated_at: 2026-12-02
+  - url: https://www.przelewy24.pl/regulamin
+    updated_at: 2026-12-01

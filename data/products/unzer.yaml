@@ -1,0 +1,25 @@
+id: unzer
+name: Unzer
+brands: [heidelpay]
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: unzer
+website: https://www.unzer.com
+description: German payment service provider for online merchants.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Formerly heidelpay. Ownership is conflicting in sources: KKR's majority was reported to be handed to creditors in 2023, with completion unconfirmed. No owner is recorded. unzer.com/de/datenschutz/ names no storage locations, data centres, hosting providers or sub-processors. The payolution end-customer privacy notice ('Ihre personenbezogenen Daten können auf US-Servern von US-Dienstleistern verarbeitet werden') concerns a different product and only a possibility, and the website-tools notice ('may be transferred to the US servers') is a transfer statement; neither settles hosting. The trust centre subprocessor and FAQ pages show 'No subprocessors found' and 'No matching questions found'. Hosting is not recorded."
+sources:
+  - url: https://news.bloomberglaw.com/mergers-and-acquisitions/kkr-said-to-hand-embattled-payments-firm-unzer-to-creditors
+    updated_at: 2026-12-01
+  - url: https://www.unzer.com/en/datenschutzhinweise-payolution-endkunden/
+    updated_at: 2026-12-05
+  - url: https://trust.unzer.com/subprocessors
+    updated_at: 2026-12-05
+  - url: https://www.unzer.com/de/datenschutz/
+    updated_at: 2026-12-02

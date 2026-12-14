@@ -1,0 +1,36 @@
+id: lightspeed-restaurant
+name: Lightspeed Restaurant
+brands: [Lightspeed K-Series]
+categories: [hospitality]
+types: [restaurant-pos]
+kind: service
+operator: lightspeed-commerce
+website: https://www.lightspeedhq.com
+description: Cloud point-of-sale and management platform for restaurants (K-Series), run by Lightspeed Commerce Inc. of Montreal.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Listed as cloud hosting provider for Hospitality (K-Series) on the Lightspeed sub-processor list; region not stated.
+    sources: [{ url: https://www.lightspeedhq.com/legal/subprocessors/, updated_at: 2026-11-25 }]
+  - org: google
+    role: hosting
+    data: content
+    notes: Listed as cloud hosting provider for Hospitality (K-Series) on the Lightspeed sub-processor list; region not stated.
+    sources: [{ url: https://www.lightspeedhq.com/legal/subprocessors/, updated_at: 2026-11-25 }]
+  - org: hetzner
+    role: hosting
+    data: content
+    notes: Cloud hosting provider on the sub-processor list (Germany is the HQ location shown); storage region not stated.
+    sources: [{ url: https://www.lightspeedhq.com/legal/subprocessors/, updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The sub-processor page lists headquarters countries of providers, not data-hosting regions. It names AWS, Google Cloud and Hetzner Online GmbH as cloud hosting providers. The row 'Hetzner Online GmbH | Cloud hosting provider | Hospitality (G-Series) | Germany' covers the G-Series, not this K-Series product, and its Germany column is the seat, so no Hetzner dependency is recorded. The Lightspeed privacy policy says personal data 'may be stored on servers located in a country other than' where it is collected, with no region named. Hosting is not recorded."
+sources:
+  - url: https://www.lightspeedhq.com/legal/subprocessors/
+    updated_at: 2026-12-02
+  - url: https://www.lightspeedhq.com/legal/privacy-policy/
+    updated_at: 2026-12-02

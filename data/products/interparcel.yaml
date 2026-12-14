@@ -1,0 +1,20 @@
+id: interparcel
+name: Interparcel
+categories: [shipping]
+types: [shipping-platform]
+kind: service
+operator: interparcel
+website: https://uk.interparcel.com
+description: UK online parcel booking service that books collections with a choice of UK courier carriers.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy and terms state no hosting location, and no sub-processor list is published. The terms say UK residents only can order. Hosting is not recorded."
+sources:
+  - url: https://uk.interparcel.com/privacy
+    updated_at: 2026-12-02
+  - url: https://uk.interparcel.com/terms
+    updated_at: 2026-12-02

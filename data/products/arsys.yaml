@@ -1,0 +1,22 @@
+id: arsys
+name: Arsys
+categories: [hosting, dns]
+types: [web-hosting, cloud-platform, domain-registrar]
+kind: service
+operator: arsys-internet-sl
+website: https://www.arsys.es
+description: Spanish web hosting, domain and cloud provider, part of the United Internet group.
+hosting: [ES]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The legal page says the Logroño data centre holds Tier III certification, so hosting is ES. The page also says Arsys belongs to the IONOS group."
+sources:
+  - url: https://arsys.net/legal
+    updated_at: 2026-12-01
+  - url: https://www.united-internet.de/en/brands/arsys/
+    updated_at: 2026-12-01
+  - url: https://www.arsys.es/legal
+    updated_at: 2026-12-02

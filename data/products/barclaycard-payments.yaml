@@ -1,0 +1,19 @@
+id: barclaycard-payments
+name: Barclaycard Payments
+brands: [Barclaycard]
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: barclays-bank-plc
+website: https://www.barclaycard.co.uk/business/payments
+description: Card acceptance and payment services for UK businesses under the Barclaycard brand.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Barclaycard page names Barclays Bank PLC and Barclaycard International Payments Limited as the Barclaycard trading-name entities; which one contracts for merchant acquiring is not confirmed, so Barclays Bank PLC is taken as operator. No storage location is stated and no sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://www.barclaycard.co.uk/business/payments
+    updated_at: 2026-12-01

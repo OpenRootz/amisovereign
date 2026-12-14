@@ -1,0 +1,22 @@
+id: rocket-matter
+name: Rocket Matter
+categories: [legal]
+types: [law-practice]
+kind: service
+operator: profitsolv
+website: https://www.rocketmatter.com
+description: Cloud legal practice management and billing software.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Acquired by ProfitSolv Sept 2020. The privacy policy (also archived 2026-05-03) names no hosting provider or storage country; the sub-processor list is available only on request by email. The payment vendor for card data is not named. Hosting is not recorded."
+sources:
+  - url: https://www.lawnext.com/2020/09/pioneering-cloud-practice-management-platform-rocket-matter-acquired-by-private-equity-firm.html
+    updated_at: 2026-11-25
+  - url: https://www.rocketmatter.com/privacy-policy
+    updated_at: 2026-11-26
+  - url: https://web.archive.org/web/20260503015449/https://www.rocketmatter.com/privacy-policy/
+    updated_at: 2026-05-03

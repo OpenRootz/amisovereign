@@ -1,0 +1,28 @@
+id: centralreach
+name: CentralReach
+categories: [healthcare]
+types: [therapy-practice]
+kind: service
+operator: centralreach
+website: https://centralreach.com
+description: Cloud practice management and clinical software for autism and other behavioral health providers.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.centralreach.com/security/, updated_at: 2026-11-26 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://www.centralreach.com/security/, updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The website privacy policy says data may be stored and processed in the US 'and other locations around the world' without naming them; it also states it does not govern CentralReach products under contract. The security page says products leverage Amazon Web Services and Microsoft Azure, so both are recorded as hosting providers with content data; no region or country is named. The Data Privacy Addendum says Customer Content is processed in the United States but names no hosting provider or data centre and points to privacy@centralreach.com for the sub-processor list; this is processing wording, not storage. The API addendum concerns ITAR data. Hosting is not recorded."
+sources:
+  - url: https://centralreach.com/legal/data-privacy-addendum/
+    updated_at: 2026-12-02
+  - url: https://centralreach.com/privacy-policy/
+    updated_at: 2026-11-25

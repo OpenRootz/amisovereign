@@ -1,0 +1,20 @@
+id: 20i
+name: 20i
+categories: [hosting]
+types: [web-hosting]
+kind: service
+operator: 20i-ltd
+website: https://www.20i.com
+description: UK web hosting provider that offers a choice of over 60 data centres.
+hosting: [GB]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Customers choose from more than 60 data centres, but their countries appear only on a map image. The 20i Ltd privacy policy says personal data is primarily stored on its own servers in the United Kingdom and that hosted website data is stored in the location the customer chooses. Only GB is recorded as hosting."
+sources:
+  - url: https://www.20i.com/
+    updated_at: 2026-12-01
+  - url: https://www.20i.com/legal/20i-ltd-privacy-policy
+    updated_at: 2026-12-02

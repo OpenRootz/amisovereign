@@ -1,0 +1,23 @@
+id: storyblok
+name: Storyblok
+categories: [cms]
+types: [headless-cms]
+kind: service
+operator: storyblok
+website: https://www.storyblok.com
+description: Headless CMS SaaS with customer-selectable data residency on AWS.
+hosting: [DE, US, CA, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.storyblok.com/security, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Security page lists AWS data centres in US and Canada, Germany and Australia under flexible data residency. One page says Frankfurt specifically; the region is picked when creating a space.
+sources:
+  - url: https://www.storyblok.com/security
+    updated_at: 2026-11-25

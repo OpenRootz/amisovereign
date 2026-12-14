@@ -1,0 +1,20 @@
+id: read-the-docs
+name: Read the Docs
+brands: [readthedocs.org]
+categories: [knowledge]
+types: [docs-publishing]
+kind: software
+operator: read-the-docs-inc
+website: https://readthedocs.org
+description: Open source documentation build and hosting system for software projects.
+hosting: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: open-format
+related: [read-the-docs-hosted]
+notes: "Open source project; licence is not confirmed in the cited sources."
+dependencies: []
+sources:
+  - url: https://docs.readthedocs.io/page/about/index.html
+    updated_at: 2026-12-01

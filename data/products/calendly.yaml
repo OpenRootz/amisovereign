@@ -1,0 +1,18 @@
+id: calendly
+name: Calendly
+categories: [scheduling]
+types: [appointment-booking]
+kind: service
+operator: calendly
+website: https://calendly.com
+description: Appointment scheduling and booking software.
+hosting: [US]
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy notice says information is processed and stored in the United States or other countries where Calendly or its service providers operate. The sub-processor list with data-centre countries is linked but its content is not covered by the cited sources. Hosting (US) is therefore partial."
+sources:
+  - url: https://www.calendly.com/legal/privacy-notice
+    updated_at: 2026-11-25

@@ -1,0 +1,25 @@
+id: powerschool
+name: PowerSchool
+brands: [PowerSchool SIS]
+categories: [education]
+types: [student-information]
+kind: service
+operator: powerschool
+website: https://www.powerschool.com
+description: Cloud student information system and education software for K-12 schools.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www1.powerschool.com/company/strategic-partners/aws/", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Owned by Bain Capital since its October 2024 take-private. PowerSchool's own AWS partner page says hosted products run on AWS, so AWS is recorded as a dependency. No region or country is named, so hosting is not recorded. The AWS Marketplace listing for Performance Matters names no region and says it is not deployed on AWS. A Canadian hosting statement exists only for another product. No PowerSchool sub-processor list is published."
+sources:
+  - url: https://en.wikipedia.org/wiki/PowerSchool
+    updated_at: 2026-11-25
+  - url: https://www1.powerschool.com/company/strategic-partners/aws/
+    updated_at: 2026-11-26

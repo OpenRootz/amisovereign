@@ -1,0 +1,21 @@
+id: zammad
+name: Zammad
+categories: [support]
+types: [help-desk]
+kind: software
+operator: zammad-gmbh
+website: https://zammad.com
+description: Open-source web-based helpdesk and ticket system that you run on your own servers.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: AGPL-3.0
+self_hostable: true
+data_export: open-format
+notes: Developed by Zammad GmbH in cooperation with the Zammad Foundation, which holds the open-source project.
+sources:
+  - url: https://zammad.com/en/company/imprint
+    updated_at: 2026-11-30
+  - url: https://www.zammad.com/en/company/about-us
+    updated_at: 2026-11-30

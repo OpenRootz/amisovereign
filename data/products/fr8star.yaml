@@ -1,0 +1,17 @@
+id: fr8star
+name: "FR8Star"
+categories: [shipping]
+kind: service
+operator: fr8-revolution
+website: https://www.fr8star.com
+description: "Online marketplace for heavy haul and open-deck freight."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://www.fleetowner.com/technology/article/21695667/fr8-rolls-out-heavy-haul-online-marketplace
+    updated_at: 2026-12-14

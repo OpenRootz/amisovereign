@@ -1,0 +1,21 @@
+id: inpost
+name: InPost
+brands: [InPost Locker, InPost Paczkomat]
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: inpost
+website: https://inpost.eu
+description: "Parcel locker and delivery network operated by InPost S.A., listed on Euronext Amsterdam; takeover by an Advent/FedEx-led consortium agreed in February 2026."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The closing of the takeover is not confirmed in the sources, so no owner is recorded as confirmed. Seat and country are uncertain. The Polish privacy link leads to a terms page that names no storage location, and no sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/InPost
+    updated_at: 2026-12-01
+  - url: https://www.morningstar.com/news/dow-jones/202602091530/advent-fedex-led-consortium-to-buy-parcel-delivery-provider-inpost-for-92-billion
+    updated_at: 2026-12-01

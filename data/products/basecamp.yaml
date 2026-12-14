@@ -1,0 +1,20 @@
+id: basecamp
+name: Basecamp
+categories: [project-management]
+types: [project-management]
+kind: service
+operator: 37signals
+website: https://basecamp.com
+description: Team project tool with to-dos, message boards and schedules.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Runs on 37signals-owned servers in Ashburn, Virginia and Chicago, Illinois, housed in a facility operated by Deft. Sub-processor list not confirmed; the privacy policy names AI assistant providers (Anthropic, OpenAI, Help Scout) without locations, so they are not recorded as dependencies."
+sources:
+  - url: https://dev.37signals.com/37signals-datacenter-overview/
+    updated_at: 2026-11-25
+  - url: https://37signals.com/policies/privacy
+    updated_at: 2026-11-25

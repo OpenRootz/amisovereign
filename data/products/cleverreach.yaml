@@ -1,0 +1,20 @@
+id: cleverreach
+name: CleverReach
+categories: [email-sending, marketing]
+types: [newsletter, marketing-automation]
+kind: service
+operator: cleverreach
+website: https://www.cleverreach.com
+description: German email marketing platform for newsletters and automation.
+hosting: [DE, EU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy gives storage per sub-processor (e.g. HubSpot servers in Germany 'among other places', Zendesk in the USA) but has no general hosting statement. The homepage states that all data is stored exclusively on CleverReach servers in Germany and the EU, so hosting is set from that. Owner not stated."
+sources:
+  - url: https://www.cleverreach.com/en/privacy-policy/
+    updated_at: 2026-12-01
+  - url: https://www.cleverreach.com/en/
+    updated_at: 2026-12-02

@@ -1,0 +1,20 @@
+id: baserow-cloud
+name: Baserow Cloud
+brands: [Baserow Cloud]
+categories: [project-management]
+types: [nocode-database]
+kind: service
+operator: baserow-bv
+website: https://baserow.io
+description: Hosted Baserow no-code database run by the Dutch company that develops it.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: open-format
+related: [baserow]
+notes: "Baserow's data residency page says Baserow Cloud stores all customer data in Germany (EU). A community forum post from an earlier period mentions Amsterdam servers at Digital Ocean; it is dated and not attributed to Baserow. No sub-processor list is documented, so no dependencies are recorded."
+sources:
+  - url: https://baserow.io/blog/baserow-data-residency
+    updated_at: 2026-11-30

@@ -1,0 +1,24 @@
+id: pingdom
+name: Pingdom
+brands: [SolarWinds Pingdom]
+categories: [monitoring]
+kind: service
+operator: solarwinds
+website: https://www.pingdom.com
+description: Website and uptime monitoring service, a SolarWinds product.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator SolarWinds Worldwide, LLC per the product page footer. The SolarWinds existing processors and subprocessors page lists Pingdom rows, with AWS for hosted services; its United States location column is the sub-processor's location, not a hosting region. Customer data hosting locations are not stated, so hosting is not recorded."
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.solarwinds.com/legal/legal-documents/existing-solarwinds-processors-and-subprocessors", updated_at: 2026-12-02 }]
+sources:
+  - url: https://www.pingdom.com/
+    updated_at: 2026-12-01
+  - url: https://www.solarwinds.com/legal/legal-documents/existing-solarwinds-processors-and-subprocessors
+    updated_at: 2026-12-02

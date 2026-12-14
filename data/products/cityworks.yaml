@@ -1,0 +1,25 @@
+id: cityworks
+name: Cityworks
+categories: [government]
+types: [permitting, public-assets]
+kind: service
+operator: trimble
+brands: [Azteca Systems]
+website: https://www.cityworks.com
+description: Enterprise asset management and permitting software combined with GIS for local governments and utilities.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.trimble.com/en/blog/construction/article/6-reasons-to-use-cityworks-online, updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Acquired by Trimble in October 2019 from Azteca Systems LLC (which does business as Cityworks). Cityworks Online (cloud offering) is described in Trimble's blog as running on AWS; the source is marketing and gives no region, so hosting is not recorded. No Azure link is documented for Cityworks Online. The cityworks.com privacy page redirects to Trimble's asset lifecycle site, which names no storage countries or cloud region. Trimble's privacy notice names Trimble Europe B.V. and transfer safeguards but no storage location or country for this product. The cityworks.com sub-processor URL also redirects to Trimble's asset lifecycle site. Cityworks on-premise deployments have no hosting."
+sources:
+  - url: https://news.trimble.com/2019-10-03-Trimble-to-Acquire-Cityworks-to-Expand-Its-Digital-Asset-and-Infrastructure-Management-Solutions
+    updated_at: 2026-11-25
+  - url: https://www.trimble.com/en/legal/privacy-notice
+    updated_at: 2026-11-26

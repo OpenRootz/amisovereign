@@ -1,0 +1,24 @@
+id: sabre-synxis
+name: SynXis
+brands: [SynXis Central Reservation System, SynXis CRS]
+categories: [hospitality]
+kind: service
+operator: sabre
+website: https://www.sabre.com/products/suites/inventory-management/crs
+description: Hotel central reservation system and booking platform sold by Sabre Hospitality.
+hosting: []
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://preferrednet.net/revenue-distribution/synxis-data-migration-to-google-cloud-platform-gcp/", updated_at: 2026-12-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "A 2022 customer notice says SynXis Central Reservations moved from Sabre-managed data centers to Google Cloud Platform, but names no region. Sub-processor list locations are not treated as hosting. No current sub-processor list or DPA is documented, so hosting is not recorded."
+sources:
+  - url: https://preferrednet.net/revenue-distribution/synxis-data-migration-to-google-cloud-platform-gcp/
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Sabre_Corporation
+    updated_at: 2026-12-01

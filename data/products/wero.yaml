@@ -1,0 +1,23 @@
+id: wero
+name: Wero
+brands: [EPI wallet]
+categories: [payments]
+types: [payment-method]
+kind: service
+operator: epi-company-se
+website: https://wero-wallet.eu
+description: European mobile payment wallet for person-to-person and online payments, run by EPI.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operated by EPI Company SE, owned by European bank and payment-provider shareholders with no controlling owner. Live for P2P in Belgium, France and Germany per public reports. wero-wallet.eu and its privacy center name no storage countries, data centres or cloud providers, and no sub-processor list is published. Status-page region names (France, Germany, Belgium, Netherlands) describe availability, not storage. The biometric help article says 'Wero does not store any biometric data', which is not a location. Hosting is not recorded."
+sources:
+  - url: https://epicompany.eu/
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/European_Payments_Initiative
+    updated_at: 2026-12-01
+  - url: https://wero-wallet.eu/privacy-center
+    updated_at: 2026-12-02

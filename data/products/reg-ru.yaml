@@ -1,0 +1,18 @@
+id: reg-ru
+name: REG.RU
+categories: [hosting, dns]
+types: [web-hosting, domain-registrar]
+kind: service
+operator: reg-ru
+website: https://www.reg.ru
+description: Russian domain registrar and web hosting provider.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "Registrar and hosting. Data-centre locations are not documented in public sources. Ownership details are from a 2021 report and are not confirmed as current. No sub-processor list is published; the 152-FZ operator notice names no storage location. Hosting is not recorded."
+sources:
+  - url: https://www.reg.ru/company/news/11633
+    updated_at: 2026-12-01

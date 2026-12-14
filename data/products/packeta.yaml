@@ -1,0 +1,23 @@
+id: packeta
+name: Packeta
+brands: [Zasilkovna, Packeta eCommerce]
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: zasilkovna
+website: https://www.packeta.com
+description: "Parcel-point and delivery network of the Packeta Group, operated through Zasilkovna s.r.o. in Central and Eastern Europe."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Group sold to CVC and EMMA Capital (joint control; the deal closed in March 2024). The privacy policy gives only an entity list and the home page names no storage location. No Packeta sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://www.packeta.com/privacy-policy
+    updated_at: 2026-12-02
+  - url: https://www.zasilkovna.cz/en/about
+    updated_at: 2026-12-01
+  - url: https://www.emmacapital.cz/articles/cvc-and-emma-capital-win-tender-for-packeta
+    updated_at: 2026-12-01

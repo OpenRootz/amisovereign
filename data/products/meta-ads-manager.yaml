@@ -1,0 +1,18 @@
+id: meta-ads-manager
+name: "Meta Ads Manager"
+categories: [marketing]
+types: [ad-platform]
+kind: service
+operator: meta-platforms
+website: https://www.facebook.com/adsmanager
+description: "Advertising management tool for Facebook, Instagram and other Meta placements."
+dependencies: []
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Meta's data centre locations are not listed in public sources for this product, so hosting is not recorded. Meta's privacy policy gives no storage location. The sub-processor lists available are for other Meta products (Meta Horizon Managed Solutions and Workplace) and do not apply. eu.facebook.com appears only as a regional hostname, not a storage statement."
+sources:
+  - url: https://en.wikipedia.org/wiki/Meta_Platforms
+    updated_at: 2026-11-25

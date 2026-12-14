@@ -1,0 +1,21 @@
+id: seequent-leapfrog
+name: Seequent Leapfrog
+brands: [Leapfrog 3D, Leapfrog Geo, Leapfrog Works, Leapfrog Energy]
+categories: [mining]
+types: [geological-modelling]
+kind: software
+operator: seequent
+website: https://www.seequent.com/products-solutions/leapfrog-software/
+description: 3D geological modelling software for mining, energy and civil engineering.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: Desktop software family; owned via Bentley Systems since 2021.
+sources:
+  - url: https://www.seequent.com/bentley-systems-acquires-seequent-ltd/
+    updated_at: 2026-11-25
+  - url: https://www.seequent.com/products-solutions/leapfrog-software/
+    updated_at: 2026-11-25

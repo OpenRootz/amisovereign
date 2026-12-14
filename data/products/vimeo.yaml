@@ -1,0 +1,28 @@
+id: vimeo
+name: Vimeo
+categories: [video]
+types: [video-hosting, video-platform]
+kind: service
+operator: vimeo-inc
+website: https://vimeo.com
+description: Video hosting and streaming platform, acquired by Bending Spoons in 2025.
+hosting: [US, BE, DE]
+hosting_mode: customer-choice
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    notes: Vimeo stores data in Google Cloud locations in the United States (Vimeo help centre).
+    sources: [{ url: "https://help.vimeo.com/hc/en-us/articles/18332131678353-Where-does-Vimeo-store-its-data", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Default storage is Google Cloud in the United States. Enterprise customers can opt in to EU Data Residency (by contacting sales, per workspace), which stores video files, transcodes, transcripts, captions, search index, thumbnails, profile pictures and live streams in Belgium or Germany. Metadata, user profiles, account information, analytics and logs stay outside the EU. Acquisition by Bending Spoons closed 24 November 2025."
+sources:
+  - url: https://vimeo.com/about
+    updated_at: 2026-11-25
+  - url: https://www.sec.gov/Archives/edgar/data/0002004711/000200471126000027/bsp_ex99-2.htm
+    updated_at: 2026-11-25
+  - url: https://help.vimeo.com/hc/en-us/articles/33965163171601-About-Data-Residency-with-Vimeo-Enterprise
+    updated_at: 2026-11-26

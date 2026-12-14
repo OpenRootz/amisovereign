@@ -1,0 +1,19 @@
+id: everbridge
+name: "Everbridge"
+categories: [monitoring]
+kind: service
+operator: everbridge-inc
+website: https://www.everbridge.com
+description: "Mass notification and critical event management."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://en.wikipedia.org/wiki/Everbridge
+    updated_at: 2026-12-14
+  - url: https://www.everbridge.com/about/legal/everbridge-global-privacy-notice/
+    updated_at: 2026-12-14

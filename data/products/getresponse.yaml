@@ -1,0 +1,34 @@
+id: getresponse
+name: GetResponse
+categories: [email-sending, marketing]
+types: [newsletter, marketing-automation, landing-pages]
+kind: service
+operator: getresponse
+website: https://www.getresponse.com
+description: Email marketing, automation and landing page platform.
+hosting: []
+dependencies:
+  - org: google
+    role: support
+    data: content
+    sources: [{ url: https://www.getresponse.com/legal/data-processing-agreement, updated_at: 2026-11-30 }]
+  - org: microsoft
+    role: ai
+    data: content
+    sources: [{ url: https://www.getresponse.com/legal/data-processing-agreement, updated_at: 2026-11-30 }]
+  - org: clickmeeting-sp-z-o-o
+    role: other
+    data: content
+    sources: [{ url: https://www.getresponse.com/legal/data-processing-agreement, updated_at: 2026-11-30 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "DPA Annex 3 (undated) lists sub-processors with processing locations: chat content via Google Cloud in the USA, Belgium, Netherlands and Finland; AI course creation via Microsoft in the EEA (Ireland); webinars via ClickMeeting in France, Germany and Poland; SMS via Vonage. These are feature-level processing locations, not storage of the core email service. Annex 3 names GetResponse S.A. as providing the core service, with account data processed in Canada and the United States for GetResponse Inc. The Brazilian entity variant says Canada, United States by default or Poland depending on service configuration, and no third-party cloud host is named for account data. These locations apply only to customers of the US and Brazilian entities, and the section for GetResponse S.A. (EU customers) names no hosting location. No hosting location is stated for the core email service, so hosting is not recorded."
+sources:
+  - url: https://www.getresponse.com/legal/max-dpa-list-of-subprocessors
+    updated_at: 2026-12-02
+  - url: https://www.getresponse.com/legal/
+    updated_at: 2026-11-30
+  - url: https://www.getresponse.com/legal/data-processing-agreement
+    updated_at: 2026-11-30

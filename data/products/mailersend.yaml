@@ -1,0 +1,20 @@
+id: mailersend
+name: MailerSend
+categories: [email-sending]
+types: [transactional-email]
+kind: service
+operator: mailersend-inc
+website: https://www.mailersend.com
+description: Transactional and marketing email sending service.
+hosting: [EU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator per terms is MailerSend, Inc. (New York). A MailerLite relationship is reported elsewhere but not stated in the terms, so the link is not confirmed. The privacy policy (section 9.3) says data storage centres are in the European Union, so hosting is EU without a named country."
+sources:
+  - url: https://www.mailersend.com/legal/terms-of-service
+    updated_at: 2026-12-01
+  - url: https://www.mailersend.com/legal/privacy-policy
+    updated_at: 2026-12-02

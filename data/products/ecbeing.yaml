@@ -1,0 +1,20 @@
+id: ecbeing
+name: ecbeing
+categories: [ecommerce]
+types: [online-shop]
+kind: service
+operator: ecbeing
+website: https://www.ecbeing.net/
+description: Japanese e-commerce site construction platform (BtoC) and B2B order system provider.
+hosting: [JP]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Parent Soft Create Holdings per supplier page. The privacy page says personal data is in principle stored in Japan on a Tokyo-region cloud platform, with some CDN processing outside Japan. The cloud provider is not named, so no dependency is recorded."
+sources:
+  - url: https://ecnomikata.com/support_company/95
+    updated_at: 2026-12-01
+  - url: https://www.ecbeing.net/privacy
+    updated_at: 2026-12-02

@@ -1,0 +1,22 @@
+id: gandi
+name: Gandi
+categories: [dns, hosting]
+types: [domain-registrar, web-hosting]
+kind: service
+operator: gandi
+website: https://www.gandi.net
+description: French domain registrar and web host, part of the Your.Online group since 2023.
+hosting: [FR, LU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Storage locations are not stated in the privacy policy, which says personal data may be transferred outside the EU, notably for 24-hour technical support by group companies in countries without an adequacy decision. The trust centre names France (Saint-Denis Equinix PA3) and Luxembourg (Bissen LuxConnect DC2) as the data-centre sites for public product infrastructure. Hosting is set to FR and LU; the colocation providers are not recorded as dependencies."
+sources:
+  - url: https://gandi.net/trust-center
+    updated_at: 2026-12-02
+  - url: https://www.gandi.net/en/contracts/privacy-policy
+    updated_at: 2026-12-01
+  - url: https://your.online/press-release/
+    updated_at: 2026-12-01

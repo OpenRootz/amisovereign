@@ -1,0 +1,29 @@
+id: sign-in-enterprise
+name: Sign In Enterprise
+brands: [Traction Guest]
+categories: [it-management]
+kind: service
+operator: sign-in-solutions
+website: https://signinsolutions.com
+description: Low-code enterprise visitor management system, formerly Traction Guest.
+hosting: [US, IE, CA]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://help.signinsolutions.com/en/articles/10578014-where-will-my-data-be-stored", updated_at: 2026-12-05 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Traction Guest (Vancouver, Canada at acquisition) was acquired by Sign In Solutions in Nov 2021 and renamed Sign In Enterprise. The privacy notice says the services use mail relays, payment processors and hosting providers, none named; a list is available on request. The sub-processor page at signinapp.com/terms/sub-processors lists AWS with customer-selectable UK, US, Australia and Sweden locations, but it covers the separate Sign In App product of the same group, not Sign In Enterprise. The help article 'Where will my data be stored?' says 'For US data, servers are located in the US region of AWS, while EU data is stored in the EU region' and lists 'US: Oregon & Ohio', 'EU: Dublin, Ireland', 'CA: Montreal, Canada'. Hosting is set to US, IE and CA as customer-choice (region follows the account), and AWS is recorded as the hosting provider."
+sources:
+  - url: https://signinsolutions.com/about-us/company-history
+    updated_at: 2026-11-26
+  - url: https://www.businesswire.com/news/home/20221027005440/en/ThreatSwitch-Acquired-by-Sign-In-Solutions
+    updated_at: 2026-11-26
+  - url: https://signinsolutions.com/privacy
+    updated_at: 2026-11-26
+  - url: "https://help.signinsolutions.com/en/articles/10578014-where-will-my-data-be-stored"
+    updated_at: 2026-12-05

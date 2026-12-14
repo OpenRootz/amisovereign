@@ -1,0 +1,38 @@
+id: retool
+name: Retool
+categories: [developer]
+types: [low-code]
+kind: service
+operator: retool
+website: https://retool.com
+description: Low-code platform for building internal tools on top of databases and APIs.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: AWS is the third-party hosting provider for Cloud Offerings and for workflow and query caching; subprocessors are in the United States.
+    sources:
+      - url: https://docs.retool.com/legal/subprocessors
+        updated_at: 2026-11-26
+  - org: cloudflare
+    role: other
+    data: metadata
+    notes: DDoS protection for Cloud Offerings.
+    sources:
+      - url: https://docs.retool.com/legal/subprocessors
+        updated_at: 2026-11-26
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Retool Cloud stores applications and data in its primary region, us-west2 (Oregon, US), per Retool's docs; the outbound-region setting only affects query routing (Frankfurt is used for outbound traffic). No official EU data-residency option for Retool Cloud is documented; EU residency appears to require self-hosting. Subprocessor list places all listed subprocessors in the US (AWS, Temporal, Neon, Cloudflare, plus AI model providers OpenAI and Anthropic and others for Retool AI). Apps export as JSON or Toolscript ZIP, which covers app definitions rather than the data stored in them. Self-hosted deployment options are not covered by the cited sources."
+sources:
+  - url: https://retool.com/about
+    updated_at: 2026-11-25
+  - url: https://docs.retool.com/legal/subprocessors
+    updated_at: 2026-11-26
+  - url: https://docs.retool.com/data-sources/concepts/outbound-retool-regions
+    updated_at: 2026-11-26
+  - url: https://docs.retool.com/apps/guides/import-export
+    updated_at: 2026-11-26

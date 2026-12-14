@@ -1,0 +1,18 @@
+id: emma
+name: "Emma"
+categories: [email-sending]
+types: [newsletter]
+kind: service
+operator: marigold
+website: https://myemma.com
+description: "Email marketing platform."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Marigold lists Emma among its products. The cited sources do not say where customer data is stored."
+sources:
+  - url: https://meetmarigold.com/
+    updated_at: 2026-12-14

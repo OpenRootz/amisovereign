@@ -1,0 +1,18 @@
+id: hawk-host
+name: "Hawk Host"
+categories: [hosting]
+types: [web-hosting, servers]
+kind: service
+operator: hawk-host
+website: https://www.hawkhost.com
+description: "Shared, reseller, VPS and cloud hosting."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://www.techradar.com/reviews/hawk-host
+    updated_at: 2026-12-14

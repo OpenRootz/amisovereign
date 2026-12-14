@@ -1,0 +1,21 @@
+id: 2gis
+name: 2GIS
+brands: [DoubleGIS, ДубльГИС]
+categories: [maps]
+types: [maps-api]
+kind: service
+operator: doublegis-llc
+website: https://2gis.com
+description: Russian city map and business directory service from Novosibirsk.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "Sberbank acquired a majority in 2020 per Wikipedia. Ownership after the August 2025 founder exit is not confirmed. The app was removed from the Apple App Store in 2022 according to Wikipedia. The 2GIS privacy policy (law.2gis.ae/privacy) says user data is stored according to applicable legislation and names no location. No sub-processor list is published, and the on-premise architecture components described publicly are not hosting statements, so hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/2GIS
+    updated_at: 2026-12-01
+  - url: https://law.2gis.ae/privacy
+    updated_at: 2026-12-02

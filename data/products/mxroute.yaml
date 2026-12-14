@@ -1,0 +1,18 @@
+id: mxroute
+name: MXroute
+categories: [mailbox]
+types: [email-provider]
+kind: service
+operator: mxroute-llc
+website: https://mxroute.com
+description: "Email hosting and SMTP relay for custom domains."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The MXroute homepage says servers are in a local datacenter, mentioning only physical monitoring, without naming a country, location or provider. Owned by individuals per the BBB profile. Hosting is not recorded."
+sources:
+  - url: https://mxroute.com/
+    updated_at: 2026-12-02

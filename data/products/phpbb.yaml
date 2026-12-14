@@ -1,0 +1,20 @@
+id: phpbb
+name: phpBB
+categories: [cms]
+types: [forum]
+kind: software
+operator: phpbb-limited
+website: https://www.phpbb.com
+description: Self-hosted open-source bulletin board (forum) software.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: GPL-2.0
+self_hostable: true
+data_export: unknown
+sources:
+  - url: https://en.wikipedia.org/wiki/Phpbb
+    updated_at: 2026-12-02
+  - url: https://find-and-update.company-information.service.gov.uk/company/06802736
+    updated_at: 2026-12-02

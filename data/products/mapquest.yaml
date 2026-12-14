@@ -1,0 +1,20 @@
+id: mapquest
+name: MapQuest
+categories: [maps]
+types: [maps-api]
+kind: service
+operator: system1-inc
+website: https://www.mapquest.com
+description: Directions and map service, owned since 2019 by System1, Inc.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "Ownership per Wikipedia (Verizon Media sold MapQuest to System1 in 2019). The System1 site shows MapQuest only as a logo and names no operating entity. Hosting locations are not documented in public sources; no MapQuest sub-processor list is published (Mapbox and Stadia lists belong to other vendors)."
+sources:
+  - url: https://en.wikipedia.org/wiki/MapQuest
+    updated_at: 2026-12-01
+  - url: https://system1.com/
+    updated_at: 2026-12-01

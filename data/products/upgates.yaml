@@ -1,0 +1,24 @@
+id: upgates
+name: UpGates
+categories: [ecommerce]
+types: [online-shop]
+kind: service
+operator: evici-webdesign
+website: https://www.upgates.com
+description: Czech hosted e-commerce platform for online shops.
+hosting: [GB, DE]
+dependencies:
+  - org: linode
+    role: hosting
+    data: content
+    sources: [{ url: https://www.upgates.com/a/privacy-policy, updated_at: 2026-12-05 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is EVici webdesign s.r.o. per the site footer. No UpGates sub-processor list is published (UpGuard is a different company). The privacy policy says 'Server operator - Linode, LLC (the servers are located in London or Frankfurt)' and 'Servers s1, s3 and s6 are located in London (England, UK); other servers are located in Frankfurt (Germany, DE)'. Hosting is set to GB and DE; Linode is recorded as hosting provider."
+sources:
+  - url: https://www.upgates.com/
+    updated_at: 2026-12-01
+  - url: https://www.upgates.com/a/privacy-policy
+    updated_at: 2026-12-05

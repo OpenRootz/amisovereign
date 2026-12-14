@@ -1,0 +1,21 @@
+id: singpost
+name: "SingPost"
+brands: [Singapore Post, POPStation]
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: singapore-post
+website: https://www.singpost.com
+description: "Singapore's designated postal licensee, offering parcel delivery, tracking and POPStation parcel lockers."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says data may be stored in or outside Singapore but names no location or data centre provider. It lists 'storing, hosting, backing up ... of your personal data, whether within or outside Singapore' among processing purposes. The group privacy policy names no providers or locations. Hosting is not recorded."
+sources:
+  - url: https://www.singpost.com/privacy-policy
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Singapore_Post
+    updated_at: 2026-12-01

@@ -1,0 +1,22 @@
+id: penpot-cloud
+name: Penpot (hosted at penpot.app)
+brands: [Penpot Cloud]
+categories: [design]
+types: [ui-design]
+kind: service
+operator: kaleidos
+website: https://penpot.app
+description: Hosted version of the Penpot design tool run by Kaleidos.
+hosting: [EU]
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: false
+data_export: unknown
+related: [penpot]
+notes: "Penpot's security page says the cloud runs in EU-based datacenters, but no country or provider is named, so hosting is recorded as EU. The privacy policy names none either. Google Analytics and PostHog are used for analytics."
+sources:
+  - url: https://penpot.app/security
+    updated_at: 2026-11-26
+  - url: https://penpot.app/privacy-policy
+    updated_at: 2026-11-25

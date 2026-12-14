@@ -1,0 +1,19 @@
+id: jpmorgan-payments
+name: J.P. Morgan Payments
+brands: [JPMorgan Payments]
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: jpmorgan-chase-bank-na
+website: https://www.jpmorgan.com/payments
+description: Merchant payment acceptance and processing service of JPMorgan Chase, offered in several regions.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is the US national bank named in the page footer. Regional merchant-acquiring entities may differ by country. The privacy pages give no sub-processor list and no storage location for Payments, so hosting is not recorded."
+sources:
+  - url: https://www.jpmorgan.com/payments
+    updated_at: 2026-12-02

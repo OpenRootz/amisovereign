@@ -1,0 +1,36 @@
+id: kaseya-vsa
+name: Kaseya VSA
+brands: [Kaseya VSA]
+categories: [it-management]
+types: [remote-monitoring]
+kind: service
+operator: kaseya
+website: https://www.kaseya.com
+description: Remote monitoring and management (RMM) platform for IT service providers, sold by Kaseya.
+hosting: [GB, US, IE, DE, AU]
+dependencies:
+  - org: access-alto
+    role: hosting
+    data: content
+    notes: "Hosting/colocation for VSA in London, New Jersey, Ireland and Frankfurt."
+    sources: [{ url: https://www.kaseya.com/legal/subprocessors/, updated_at: 2026-11-26 }]
+  - org: macquarie-technology-group
+    role: hosting
+    data: content
+    notes: "Macquarie Data Centres, Sydney."
+    sources: [{ url: https://www.kaseya.com/legal/subprocessors/, updated_at: 2026-11-26 }]
+  - org: noris-network
+    role: hosting
+    data: content
+    notes: "Colocation in Munich."
+    sources: [{ url: https://www.kaseya.com/legal/subprocessors/, updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting countries are derived from Kaseya's sub-processor table, which maps hosting and colocation providers to VSA 9 and VSA 10: Access Alto (UK London, US New Jersey, IE, DE Frankfurt) and Macquarie (Sydney, AU) and Noris Network (Munich, DE). Kaseya US LLC (US) handles support and operations. The table does not say which site serves a given customer, and customer region choice is not stated. Cloudflare (worldwide) is listed for VSA 10 SaaS services."
+sources:
+  - url: https://en.wikipedia.org/wiki/Kaseya
+    updated_at: 2026-11-25
+  - url: https://www.kaseya.com/legal/subprocessors/
+    updated_at: 2026-11-26

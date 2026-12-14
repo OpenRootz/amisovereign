@@ -1,0 +1,22 @@
+id: collage-hr
+name: Collage HR
+categories: [hr]
+types: [hr-suite]
+kind: service
+operator: people-corporation
+website: https://www.collage.co
+description: Canadian HR and benefits platform, operated as People Corporation dba Collage HR.
+hosting: [CA]
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Collage's FAQ says client and platform data sit on AWS infrastructure in Montreal. The Slack marketplace listing gives data location Canada with no sub-processors. Collage Technologies Inc. was acquired by People Corporation in Nov 2019."
+sources:
+  - url: https://www.collage.co/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://slack.com/marketplace/A04Q3080C6Q-collage-hr
+    updated_at: 2026-11-25
+  - url: https://www.collage.co/hris
+    updated_at: 2026-11-26

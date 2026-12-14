@@ -1,0 +1,22 @@
+id: yahoo-mail
+name: Yahoo Mail
+categories: [mailbox]
+types: [email-provider]
+kind: service
+operator: yahoo-inc
+website: https://mail.yahoo.com
+description: Yahoo's consumer email service, run by Yahoo Inc.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Yahoo's EU transfer FAQ names Australia, UK, India, US, Canada, Singapore, Taiwan and Israel as transfer destinations for affiliates and suppliers. These are not confirmed storage locations, so hosting is not recorded. The Yahoo privacy policy gives no storage country for Mail, only backup 'offline' storage for disaster recovery. No current sub-processor list exists for Mail; reports of US and Singapore data centres are old. Operator is owned by Apollo funds since 2021, with no later ownership change reported."
+sources:
+  - url: https://techcrunch.com/2021/09/01/apollo-completes-its-5b-acquisition-of-verizon-media-now-known-as-yahoo
+    updated_at: 2026-11-25
+  - url: https://www.yahooinc.com/
+    updated_at: 2026-11-25
+  - url: https://legal.yahoo.com/ie/en/yahoo/privacy/transferfaqs/index.html
+    updated_at: 2026-11-25

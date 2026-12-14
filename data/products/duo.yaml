@@ -1,0 +1,28 @@
+id: duo
+name: Duo
+brands: [Cisco Duo]
+categories: [identity]
+types: [login-sso]
+kind: service
+operator: cisco
+website: https://duo.com
+description: Cloud multi-factor authentication and zero-trust access service, owned by Cisco since 2018.
+hosting: [US, CA, IE, GB, AU, DE, IN, SG, JP]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Cisco's Duo privacy data sheet names AWS as the data-centre operator. The cited copy is hosted on a third-party university site and is not confirmed against Cisco's own site."
+    sources:
+      - url: https://www.uwinnipeg.ca/tech-sector/docs/mfa/cisco-duo-privacy-data-sheet.pdf
+        updated_at: 2026-11-25
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Duo states its data centres are in 9 countries and replicates customer data in real time to at least one additional AWS region. The page maps regions to data centres but does not say whether customers choose their location. Hosting list follows the Duo security page."
+sources:
+  - url: https://duo.com/support/security-and-reliability
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Cisco
+    updated_at: 2026-11-25

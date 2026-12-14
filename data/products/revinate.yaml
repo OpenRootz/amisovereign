@@ -1,0 +1,27 @@
+id: revinate
+name: Revinate
+categories: [hospitality]
+kind: service
+operator: revinate
+website: https://www.revinate.com
+description: Guest data, marketing and direct-booking platform for hotels.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://trust.revinate.com/subprocessors", updated_at: 2026-11-26 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://trust.revinate.com/subprocessors", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Headquartered in Bend, Oregon with offices in Amsterdam and Singapore (trust centre). The trust centre privacy policy states EU-US, UK and Swiss-US DPF participation but no hosting locations or hosting providers. The trust sub-processor list names Amazon Web Services and Google Cloud Platform as cloud providers, plus Zendesk, ScyllaDB and Salesforce; each row gives a location label (US, EU, Czech Republic, Israel) that is not stated as a storage location. Ultimate owner is not confirmed. Hosting is not recorded."
+sources:
+  - url: https://trust.revinate.com/resources?s=kc6e1up24aqw33hrjjfrhr&name=revinate-solutions-privacy-policy
+    updated_at: 2026-11-25
+  - url: "https://trust.revinate.com/subprocessors"
+    updated_at: 2026-11-26

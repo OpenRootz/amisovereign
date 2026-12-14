@@ -1,0 +1,19 @@
+id: fathom-analytics
+name: "Fathom Analytics"
+brands: ["Gauges"]
+categories: [analytics]
+types: [web-analytics]
+kind: service
+operator: conva-ventures
+website: https://usefathom.com
+description: "Cookieless web analytics."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator: Conva Ventures Inc. gaug.es now leads to Fathom Analytics. The cited sources do not say where customer data is stored."
+sources:
+  - url: https://usefathom.com/legal/terms
+    updated_at: 2026-12-14

@@ -1,0 +1,30 @@
+id: hanko
+name: Hanko
+categories: [identity]
+types: [login-sso]
+kind: service
+operator: hanko-gmbh
+website: https://www.hanko.io
+description: Passkey and passwordless authentication service.
+hosting: [DE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.hanko.io/privacy, updated_at: 2026-11-30 }]
+  - org: hetzner
+    role: hosting
+    data: content
+    sources: [{ url: https://www.hanko.io/privacy, updated_at: 2026-11-30 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy page says Hanko Cloud runs on AWS, Hetzner and adesso. The pricing FAQ says Hanko Cloud is currently hosted only in the AWS Frankfurt region; private cloud and other providers are available on request. Hanko also sells self-hosted software, which is not covered here."
+sources:
+  - url: https://www.hanko.io/privacy
+    updated_at: 2026-11-30
+  - url: https://www.hanko.io/legal-notice
+    updated_at: 2026-11-30
+  - url: "https://www.hanko.io/pricing"
+    updated_at: 2026-11-30

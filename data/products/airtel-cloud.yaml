@@ -1,0 +1,21 @@
+id: airtel-cloud
+name: Airtel Cloud
+brands: [Airtel Sovereign Cloud]
+categories: [hosting]
+types: [cloud-platform]
+kind: service
+operator: bharti-airtel
+website: https://www.airtel.in/b2b/sovereign-cloud
+description: Sovereign IaaS and PaaS cloud launched in August 2025 by Xtelify, the digital arm of Bharti Airtel.
+hosting: [IN]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Airtel says all data and metadata stay in India. Airtel's public-cloud page is inconsistent: one passage says the control plane may rest outside the country, another says data and control plane are hosted in India. The control-plane location is not confirmed. Press coverage reports the infrastructure runs on Nxtra data centres. Legal name of Xtelify not confirmed, so the parent is the operator."
+sources:
+  - url: https://www.airtel.in/b2b/sovereign-cloud
+    updated_at: 2026-12-02
+  - url: https://www.airtel.in/press-release/08-2025/airtels-digital-arm-xtelify-launches-pioneering-digital-capabilities-to-accelerate-digital-transformations-for-businesses/
+    updated_at: 2026-12-02

@@ -1,0 +1,20 @@
+id: dinahosting
+name: Dinahosting
+categories: [hosting, dns]
+types: [web-hosting, domain-registrar, servers]
+kind: service
+operator: dinahosting-sl
+website: https://en.dinahosting.com
+description: Spanish web hosting, domain registration and server provider based in Santiago de Compostela.
+hosting: [ES]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy and legal pages name no storage location. The only location statement on them is 'Housed in Spain' for dedicated servers. No sub-processor list is published. The hosting page says the hosting plans are 'hosted in Spain' with a Spanish IP address and calls dinahosting 'Your Green Hosting provider in Spain'; the Madrid data centres (Aire Networks, Global Switch) are named on the company page. Hosting is set to ES as the web host's own service location. Shareholders are not confirmed."
+sources:
+  - url: "https://en.dinahosting.com/hosting"
+    updated_at: 2026-12-05
+  - url: https://en.dinahosting.com/legal/aviso-legal
+    updated_at: 2026-12-01

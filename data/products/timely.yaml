@@ -1,0 +1,24 @@
+id: timely
+name: Timely
+categories: [scheduling]
+types: [time-tracking]
+kind: service
+operator: timely-as
+website: https://memory.ai/timely
+description: Automatic time tracking and timesheets for professional services teams.
+hosting: [IE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.timelyapp.com/security, updated_at: 2026-11-30 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Site: 'Your data is stored on AWS in Ireland', ISO 27001 certified. Operator Timely AS, Oslo."
+sources:
+  - url: https://www.timelyapp.com/security
+    updated_at: 2026-11-30
+  - url: https://memory.ai/timely
+    updated_at: 2026-11-30

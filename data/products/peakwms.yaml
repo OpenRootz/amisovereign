@@ -1,0 +1,18 @@
+id: peakwms
+name: PeakWMS
+categories: [shipping]
+types: [warehouse]
+kind: service
+operator: peakwms-aps
+website: https://www.peakwms.com
+description: Cloud-based warehouse management system for e-commerce, covering picking, packing, goods receiving, returns and stock, with connectors to Shopify, WooCommerce and DanDomain.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Site says it is cloud-based and accessible from anywhere; data-centre location is not stated. No sub-processor list is published (only a Wilmo integration page and release notes exist). Sub-processors are not documented. Hosting is not recorded."
+sources:
+  - url: https://www.peakwms.com/
+    updated_at: 2026-12-01

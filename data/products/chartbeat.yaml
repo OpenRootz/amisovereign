@@ -1,0 +1,18 @@
+id: chartbeat
+name: Chartbeat
+categories: [analytics]
+types: [publisher-analytics]
+kind: service
+operator: chartbeat
+website: https://chartbeat.com
+description: Real-time audience analytics for publishers and websites.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy notice says services are hosted and operated in the United States, and data will be hosted on US servers, with possible transfers to other countries. Sub-processor list not recorded."
+sources:
+  - url: https://chartbeat.com/privacy/
+    updated_at: 2026-12-01

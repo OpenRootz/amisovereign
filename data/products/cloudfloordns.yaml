@@ -1,0 +1,21 @@
+id: cloudfloordns
+name: CloudFloorDNS
+brands: [Microtech USA]
+categories: [dns]
+types: [dns-hosting]
+kind: service
+operator: cloudfloordns-llc
+website: https://www.cloudfloordns.com
+description: Managed DNS service run by CloudFloorDNS, LLC (trading as Microtech USA) in Massachusetts.
+hosting: [EU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "No data location statement appears on the homepage. The terms (DORA service locations) say client account data, zone configuration, backups and logs are processed and stored in the EU; DNS PoPs also run in North America and Asia-Pacific (serving only), so hosting is the EU."
+sources:
+  - url: https://www.cloudfloordns.com/
+    updated_at: 2026-12-01
+  - url: https://www.cloudfloordns.com/terms
+    updated_at: 2026-12-02

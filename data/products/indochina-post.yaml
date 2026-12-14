@@ -1,0 +1,21 @@
+id: indochina-post
+name: Indochina Post
+brands: [Indochina Express]
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: indochina-express-jsc
+website: https://indochinapost.com
+description: Vietnamese express, domestic and international mail and cargo service (air, sea, rail, trucking and warehousing) for shippers.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator name as printed on the site. Head office not labelled (two Vietnamese addresses). Not confirmed as the same business as Indochina Postal and Transportation Company named on a travel site. The privacy page names no storage location and no sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://indochinapost.com/en/about-us/
+    updated_at: 2026-12-02
+  - url: https://indochinapost.com/en/express/
+    updated_at: 2026-12-02

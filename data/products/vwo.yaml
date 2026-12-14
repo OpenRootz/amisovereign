@@ -1,0 +1,26 @@
+id: vwo
+name: VWO
+brands: [VWO Testing, VWO Insights]
+categories: [analytics]
+types: [ab-testing, behaviour-analytics]
+kind: service
+operator: wingify
+website: https://vwo.com
+description: Experimentation, A/B testing and behaviour analytics platform for websites and apps.
+hosting: [US]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    notes: VWO privacy policy says customer account data is stored centrally on Google Cloud Platform in North Virginia, US.
+    sources: [{ url: https://www.wingify.com/privacy-policy, updated_at: 2026-12-01 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy: customer account data stored on Google Cloud (North Virginia); visitor data stored in the US and other countries not named. Wingify may change data centre locations. No EU-specific data centre named. Sub-processor list not linked; the DPA PDF may list them. January 2026 report of a merger with AB Tasty under Everstone."
+sources:
+  - url: https://www.wingify.com/privacy-policy
+    updated_at: 2026-12-01
+  - url: https://www.businesswire.com/news/home/20250124810184/en
+    updated_at: 2026-12-01

@@ -1,0 +1,20 @@
+id: wp-fastest-cache
+name: "WP Fastest Cache"
+categories: [cms]
+types: [wp-performance]
+kind: software
+website: https://www.wpfastestcache.com
+description: "WordPress caching plugin."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: GPL-2.0-or-later
+self_hostable: true
+data_export: unknown
+notes: "WordPress.org names an individual as author; no company is named."
+sources:
+  - url: https://wordpress.org/plugins/wp-fastest-cache/
+    updated_at: 2026-12-14
+  - url: https://plugins.svn.wordpress.org/wp-fastest-cache/trunk/readme.txt
+    updated_at: 2026-12-14

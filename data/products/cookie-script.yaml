@@ -1,0 +1,39 @@
+id: cookie-script
+name: Cookie-Script
+categories: [consent]
+types: [consent-management]
+kind: service
+operator: objectis
+website: https://cookie-script.com
+description: Cookie consent banner SaaS with a script embed; Webflow and other integrations.
+hosting: [NL]
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    notes: Company states it moved the cloud resources that transmit client data to Hetzner, an EU-based provider. Data-centre country not stated.
+    sources: [{ url: "https://cookie-script.com/cookiescript-moved-to-eu-based-cloud-provider", updated_at: 2026-11-25 }]
+  - org: aws
+    role: hosting
+    data: content
+    notes: Sub-processor list gives the AWS region as Europe (Ireland).
+    sources: [{ url: "https://cookie-script.com/legal/third-party-service-provider-list", updated_at: 2026-11-25 }]
+  - org: digitalocean
+    role: hosting
+    data: content
+    notes: Listed on the sub-processor page for servers and infrastructure; location not stated and its current role relative to Hetzner is unclear.
+    sources: [{ url: "https://cookie-script.com/legal/third-party-service-provider-list", updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is Objectis, UAB (Lithuania), per its privacy policy. The company states all servers have always been within the EU but names no country; the EU-only claim is its own. The help centre says all collected data is stored on Europe-based servers in the Netherlands. The current third-party provider list names DigitalOcean for hosting and AWS (Ireland) for aggregated analytics, while a blog post says the company moved to Hetzner (Germany) and has no ties to US companies left; the sources conflict, so hosting countries are not recorded. Payment, analytics and ad providers on the sub-processor list are not hosting providers."
+sources:
+  - url: "https://cookie-script.com/legal/privacy-policy"
+    updated_at: 2026-11-25
+  - url: "https://cookie-script.com/legal/third-party-service-provider-list"
+    updated_at: 2026-11-25
+  - url: "https://help.cookie-script.com/en/features/europe-based-servers"
+    updated_at: 2026-11-26
+  - url: "https://cookie-script.com/blog/eu-data-blockage"
+    updated_at: 2026-11-26

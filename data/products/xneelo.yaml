@@ -1,0 +1,37 @@
+id: xneelo
+name: xneelo
+brands: [Hetzner South Africa]
+categories: [hosting, dns]
+types: [web-hosting, domain-registrar]
+kind: service
+operator: xneelo-pty-ltd
+website: https://xneelo.co.za
+description: South African web hosting, domain and cloud provider, formerly Hetzner South Africa.
+hosting: [ZA, DE]
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    sources: [{ url: https://xneelo.co.za/client-data-processing-agreement/, updated_at: 2026-12-02 }]
+  - org: microsoft
+    role: other
+    data: content
+    sources: [{ url: https://xneelo.co.za/client-data-processing-agreement/, updated_at: 2026-12-02 }]
+  - org: openai
+    role: ai
+    data: content
+    sources: [{ url: https://xneelo.co.za/client-data-processing-agreement/, updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "A PeeringDB record lists xneelo JNB1 in Johannesburg, which is not a statement of customer data location. xneelo's Client Data Processing Agreement lists Hetzner Online for hosting and security with the location 'Global, EU data centres'; the wording is loose. Microsoft and OpenAI are named by country only, and the page says some service providers may operate outside South Africa or the EU/EEA. The security page says 'xneelo houses servers in data centres across three locations: Samrand (Gauteng), Cape Town and Germany' and 'Our Data Centre Park in Samrand is our default hosting location'; hosting is ZA and DE from that statement. The page does not say whether customers choose Cape Town or Germany, so no customer choice is recorded."
+sources:
+  - url: https://www.itweb.co.za/article/hetzner-rebrands-to-xneelo-eyes-global-expansion/raYAyMoVX627J38N
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Xneelo
+    updated_at: 2026-12-01
+  - url: https://xneelo.co.za/client-data-processing-agreement/
+    updated_at: 2026-12-02
+  - url: https://xneelo.co.za/legal/security/
+    updated_at: 2026-12-05

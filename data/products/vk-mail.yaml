@@ -1,0 +1,18 @@
+id: vk-mail
+name: VK Mail
+categories: [mailbox]
+types: [email-provider]
+kind: service
+operator: vk-company
+website: https://mail.ru
+description: Free and business email from VK (formerly Mail.ru Group), used in Russia and CIS countries.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator per Wikipedia (VK Company Limited). The Mail.ru brand name is taken from VK's history. The service's data locations are not documented in public sources, so hosting is not recorded. The operator ownership chain is unconfirmed."
+sources:
+  - url: https://en.wikipedia.org/wiki/VK_(company)
+    updated_at: 2026-12-01

@@ -1,0 +1,23 @@
+id: close-crm
+name: Close
+brands: [Close CRM, Close.io]
+categories: [crm]
+types: [crm]
+kind: service
+operator: close
+website: https://www.close.com
+description: "Sales CRM with calling, email and SMS."
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.close.com/privacy, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy lists AWS and Vercel for hosting and OpenAI API; most services process in the US."
+sources:
+  - url: https://www.close.com/privacy
+    updated_at: 2026-11-25

@@ -1,0 +1,19 @@
+id: report-uri
+name: Report URI
+categories: [security]
+kind: service
+operator: report-uri-ltd
+website: https://report-uri.com
+description: Hosted collector for browser security reports (CSP, Reporting API, security headers).
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operated by Report URI Ltd (UK). Founded 2014 by an individual; no company owner recorded. The privacy policy names Digital Ocean for core application processing and Microsoft Azure for core application storage and database services, with no regions stated. Because these providers appear only in that policy, the DigitalOcean and Microsoft dependencies are not recorded. Hosting is not recorded."
+sources:
+  - url: https://report-uri.io/home/about
+    updated_at: 2026-12-01
+  - url: https://report-uri.io/home/privacy_policy
+    updated_at: 2026-12-02

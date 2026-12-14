@@ -1,0 +1,18 @@
+id: directnic
+name: directNIC
+categories: [dns, hosting]
+types: [domain-registrar, web-hosting]
+kind: service
+operator: dnc-holdings-inc
+website: https://www.directnic.com
+description: Domain registrar with DNS and web hosting, run by DNC Holdings in Louisiana.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Data location is not stated on the site, and no sub-processor list is published. Secondary sources describe DNC Holdings as part of a group that also ran DomainApps and Dotology (2014 article). The directnic.com web-hosting page says 'Our hosting is powered by a secure data center located in New York City', but that is a sold web-hosting service, not the registrar and DNS product, so hosting is not recorded."
+sources:
+  - url: https://www.directnic.com/
+    updated_at: 2026-12-01

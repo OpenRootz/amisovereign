@@ -1,0 +1,30 @@
+id: solidtime
+name: solidtime
+categories: [scheduling]
+types: [time-tracking]
+kind: service
+operator: solidtime-gesbr
+website: https://www.solidtime.io
+description: Open-source-based time tracking service.
+hosting: [EEA, FR]
+dependencies:
+  - org: scaleway
+    role: hosting
+    data: content
+    sources: [{ url: https://www.solidtime.io/subprocessors, updated_at: 2026-11-30 }]
+  - org: ovhcloud
+    role: other
+    data: content
+    sources: [{ url: https://www.solidtime.io/subprocessors, updated_at: 2026-11-30 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy page says data is stored and primarily processed within the EEA, primarily in France with Scaleway, so hosting is EEA and FR. OVH holds offsite backups in France. Open-source status not confirmed."
+sources:
+  - url: https://www.solidtime.io/subprocessors
+    updated_at: 2026-11-30
+  - url: https://www.solidtime.io/terms
+    updated_at: 2026-11-30
+  - url: https://www.solidtime.io/privacy
+    updated_at: 2026-11-30

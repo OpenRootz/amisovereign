@@ -1,0 +1,17 @@
+id: instaleap
+name: "Instaleap"
+categories: [ecommerce, shipping]
+kind: service
+operator: instaleap-llc
+website: https://instaleap.io
+description: "Fulfilment and e-commerce platform for grocery retailers."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://instaleap.io/privacy-policy/
+    updated_at: 2026-12-14

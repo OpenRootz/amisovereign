@@ -1,0 +1,19 @@
+id: nielsen-digital-content-ratings
+name: Nielsen Digital Content Ratings
+brands: [Nielsen DCR, Nielsen Digital Measurement]
+categories: [analytics]
+types: [audience-measurement]
+kind: service
+operator: nielsen-holdings
+website: https://www.nielsen.com
+description: "Nielsen's digital audience measurement tag (Digital Content Ratings) that publishers embed to have their online audiences rated."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The website tag is Nielsen's digital measurement (DCR) SDK. Operator is set to the group holding company; the contracting subsidiary is not identified. No Digital Content Ratings sub-processor list is published, only the us.nielsen.com regional host appears, and no storage location is stated. Hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/Nielsen_Holdings
+    updated_at: 2026-12-02

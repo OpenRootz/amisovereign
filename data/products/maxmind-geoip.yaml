@@ -1,0 +1,18 @@
+id: maxmind-geoip
+name: MaxMind GeoIP
+brands: [GeoIP2, minFraud]
+categories: [maps]
+kind: service
+operator: maxmind-inc
+website: https://www.maxmind.com
+description: IP address geolocation databases and APIs, plus minFraud transaction risk scoring.
+hosting: [US]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "Privacy policy says information may be transferred to, processed, stored and used in the U.S. and other unnamed jurisdictions. No cloud provider named. Google Analytics is named for the website only."
+sources:
+  - url: https://www.maxmind.com/en/privacy-policy
+    updated_at: 2026-12-01

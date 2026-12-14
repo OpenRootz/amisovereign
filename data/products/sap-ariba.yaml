@@ -1,0 +1,30 @@
+id: sap-ariba
+name: SAP Ariba
+brands: [Ariba]
+categories: [accounting]
+types: [procurement]
+kind: service
+operator: sap
+website: https://www.sap.com/products/spend-management/ariba.html
+description: Cloud procurement, sourcing and invoicing software from SAP, acquired by SAP in 2012 and rebranded in 2016.
+hosting: [US, AU, DE, JP, CN, SA, AE]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    notes: "SAP's SOC 1 report title describes SAP Ariba on SAP Infrastructure and Google Cloud Platform."
+    sources: [{ url: "https://www.sap.com/about/trust-center/certification-compliance/sap-ariba-soc-1-2023-h2.html", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting countries come from SAP's Ariba data-center FAQ (sites in Australia, two in Europe, China, Japan, Saudi Arabia, three in the USA, UAE) and SAP SOC reports (Google Cloud sites Council Bluffs, Sydney, Frankfurt, Tokyo; the 2023 H2 SOC 1 also lists SAP-operated sites in Shanghai, Riyadh and Dubai). Europe is mapped to DE from the SOC reports. Each solution can sit in more than one data center and the FAQ gives no per-customer mapping beyond comparing the site URL, so the region is treated as fixed. The Ariba Network gateway default depends on the country profile. Encryption and data export are not confirmed."
+sources:
+  - url: https://en.wikipedia.org/wiki/SAP_Ariba
+    updated_at: 2026-11-25
+  - url: https://support.ariba.com/item/view/KB0632949
+    updated_at: 2026-11-26
+  - url: https://www.sap.com/about/trust-center/certification-compliance/sap-ariba-soc-1-2023-h2.html
+    updated_at: 2026-11-26
+  - url: https://www.sap.com/lithuania/about/trust-center/certification-compliance/sap-ariba-and-sap-business-network-soc-2-2024-h1.html
+    updated_at: 2026-11-26

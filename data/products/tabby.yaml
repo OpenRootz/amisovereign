@@ -1,0 +1,20 @@
+id: tabby
+name: Tabby
+categories: [payments]
+types: [buy-now-pay-later]
+kind: service
+operator: tabby-fz-llc
+website: https://tabby.ai
+description: "Buy now, pay later and payment service in Saudi Arabia, the UAE and other Gulf countries."
+hosting: [SA, AE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting from the privacy policy: data of Saudi data subjects is stored only in Saudi Arabia; data of UAE data subjects in Saudi Arabia and the UAE."
+sources:
+  - url: https://tabby.ai/en-AE/legal/privacy-policy/latest
+    updated_at: 2026-12-02
+  - url: https://tabby.ai/en-SA/privacy-policy
+    updated_at: 2026-12-02

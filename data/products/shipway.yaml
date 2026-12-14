@@ -1,0 +1,19 @@
+id: shipway
+name: Shipway
+brands: [Shipway By Unicommerce]
+categories: [shipping]
+types: [shipping-platform, parcel-tracking, returns]
+kind: service
+operator: shipway-technology-pvt-ltd
+website: https://www.shipway.com
+description: Indian eCommerce shipping platform that aggregates couriers, selects carriers, tracks parcels and handles returns and bulk freight.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: 'Operator from the footer. India is inferred from the company form and the Indian courier focus. Unicommerce is shown as the brand owner on the site but control is not stated, so no owner is recorded. The privacy policy (section 6.1) says "Your information may be transferred to and stored in locations outside of the territory of India". This is a may-statement with no country, so hosting is not recorded.'
+sources:
+  - url: https://www.shipway.com/
+    updated_at: 2026-12-01

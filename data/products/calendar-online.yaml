@@ -1,0 +1,22 @@
+id: calendar-online
+name: Calendar.online
+categories: [scheduling]
+types: [appointment-booking]
+kind: service
+operator: kalender-digital
+website: https://calendar.online
+description: Online appointment and calendar booking service.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The homepage FAQ and footer state that all Calendar.online servers are located in Germany. No sub-processor is named."
+sources:
+  - url: https://calendar.online
+    updated_at: 2026-11-30
+  - url: https://calendar.online/c/impressum?lang=en
+    updated_at: 2026-11-30
+  - url: https://calendar.online/c/privacy?lang=en
+    updated_at: 2026-11-30

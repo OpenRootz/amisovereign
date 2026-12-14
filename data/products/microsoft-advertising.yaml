@@ -1,0 +1,19 @@
+id: microsoft-advertising
+name: Microsoft Advertising
+brands: [Bing Ads, Bing UET tag]
+categories: [marketing]
+types: [ad-platform]
+kind: service
+operator: microsoft
+website: https://ads.microsoft.com
+description: Search and audience advertising platform run by Microsoft, including the Bing UET conversion tag.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Microsoft's privacy statement says the primary storage location is typically the customer's region or the United States, with backups often elsewhere. Region-specific storage for advertising data was not confirmed."
+sources:
+  - url: https://www.microsoft.com/en-us/privacy/privacystatement
+    updated_at: 2026-12-01

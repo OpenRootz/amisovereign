@@ -1,0 +1,21 @@
+id: n8n
+name: n8n (self-hosted)
+brands: [n8n Community Edition]
+categories: [automation]
+types: [workflow-automation]
+kind: software
+operator: n8n-gmbh
+website: https://n8n.io
+description: Fair-code workflow automation tool you run on your own infrastructure.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: Sustainable Use License
+self_hostable: true
+data_export: open-format
+related: [n8n-cloud]
+notes: Source-available under the fair-code Sustainable Use License, not OSI open source. Restricts reselling n8n as a competing hosted service. Enterprise features are proprietary.
+sources:
+  - url: https://en.wikipedia.org/wiki/N8n
+    updated_at: 2026-11-25

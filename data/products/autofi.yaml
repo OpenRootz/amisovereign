@@ -1,0 +1,21 @@
+id: autofi
+name: AutoFi
+categories: [automotive]
+kind: service
+operator: autofi-inc
+website: https://www.autofi.com
+description: Sales and financing platform for car dealers that runs online and in-store vehicle sales, deal structuring and lender routing.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator legal name is from the autofi.com footer. HQ is from secondary sources only. The privacy policy says only 'use of secure facilities for data storage and processing' and names no location or provider. The terms mention 'United States' only in the consumer definition, not as a storage statement. No sub-processor list is published (only a directory mention of a trust centre). Hosting is not recorded."
+sources:
+  - url: https://www.autofi.com/
+    updated_at: 2026-12-02
+  - url: https://www.autofi.com/privacy
+    updated_at: 2026-12-02
+  - url: https://www.autofi.com/privacy-policy/
+    updated_at: 2026-12-05

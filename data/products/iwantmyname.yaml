@@ -1,0 +1,22 @@
+id: iwantmyname
+name: iwantmyname
+categories: [dns]
+types: [domain-registrar]
+kind: service
+operator: ideegeo-group-ltd
+website: https://www.iwantmyname.com
+description: "Domain registrar and DNS service based in Wellington, New Zealand."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The help centre announced that .nz domains would move from ideegeo Group Ltd to 1API GmbH around 25 August 2026; completion is not confirmed. The privacy policy (iwantmyname.com/privacy) names no storage location for account or DNS data; the only US-server wording is for the YouTube embed (Google's servers). The domain search connector is hosted on Cloudflare (a side feature), and Zendesk is named as support processor without a location. No sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://www.iwantmyname.com/privacy
+    updated_at: 2026-12-02
+  - url: https://new.help.iwantmyname.com/hc/en-gb/articles/37784625167901-Administrative-change-to-the-registrar-for-nz-domains-25-August-2026
+    updated_at: 2026-12-01
+  - url: https://scoop.co.nz/stories/BU1908/S00227/nz-domain-registrar-iwantmyname-acquired-by-centralnic.htm
+    updated_at: 2026-12-01

@@ -1,0 +1,18 @@
+id: hostinger
+name: Hostinger
+categories: [hosting, dns, cms]
+types: [web-hosting, domain-registrar, site-builder, servers]
+kind: service
+operator: hostinger
+website: https://www.hostinger.com
+description: Shared, VPS and cloud web hosting plus a website builder, operated from Lithuania.
+hosting: [FR, DE, LT, NL, GB, US, IN, ID, MY, BR]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Data centre countries come from the official About page (Europe: France, Germany, Lithuania, Netherlands, UK; North America: Phoenix, Boston, Asheville; Asia: India, Indonesia, Malaysia; South America: Brazil). Available locations depend on the plan. Encryption is not documented."
+sources:
+  - url: https://www.hostinger.com/about
+    updated_at: 2026-11-25

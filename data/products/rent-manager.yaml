@@ -1,0 +1,32 @@
+id: rent-manager
+name: Rent Manager
+categories: [real-estate]
+types: [property-management]
+kind: service
+operator: london-computer-systems
+website: https://www.rentmanager.com
+description: Property management software for residential and commercial landlords.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.rentmanager.com/?p=57415
+        updated_at: 2026-12-02
+  - org: twilio
+    role: other
+    data: content
+    sources:
+      - url: https://www.rentmanager.com/?p=57415
+        updated_at: 2026-12-02
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says the company is based in the United States and the platform is operated from the US, and that data may be transferred to, stored or processed in the US. That is a general statement, not a storage statement. Backups go to secure offsite centres with no location given. The sub-processor page lists Amazon Web Services for attachment storage and digital processing, Iron Mountain for disaster recovery and backup, and Twilio for telecommunications, with no storage country or region for any of them. Payment processor Zego and analytics Umami/Pendo are named, locations not stated. The deployment model (cloud vs on-premise) is not confirmed. Hosting is not recorded."
+sources:
+  - url: https://www.rentmanager.com/about-rent-manager
+    updated_at: 2026-11-25
+  - url: https://www.rentmanager.com/privacy-policy
+    updated_at: 2026-11-26

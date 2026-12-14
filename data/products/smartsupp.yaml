@@ -1,0 +1,24 @@
+id: smartsupp
+name: Smartsupp
+categories: [support]
+types: [live-chat]
+kind: service
+operator: smartsupp-com-s-r-o
+website: https://www.smartsupp.com
+description: Live chat for websites with a built-in chatbot option.
+hosting: [EU, US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://help.smartsupp.com/en/articles/12647685-list-of-sub-processors, updated_at: 2026-11-30 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Security help article says data is stored primarily in the EU and some in the US and other countries. Sub-processor list names AWS EMEA SARL for data infrastructure with an EU hosting centre."
+sources:
+  - url: https://help.smartsupp.com/en/articles/16556358-security-at-smartsupp
+    updated_at: 2026-11-30
+  - url: https://www.smartsupp.com/en/terms
+    updated_at: 2026-11-30

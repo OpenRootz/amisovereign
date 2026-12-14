@@ -1,0 +1,24 @@
+id: hostaway
+name: Hostaway
+categories: [hospitality]
+types: [vacation-rental]
+kind: service
+operator: hostaway
+website: https://www.hostaway.com
+description: Vacation rental management software for channel management, guest messaging and direct booking.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://support.hostaway.com/hc/en-us/articles/30345876026523-Sub-Processors-Used-by-Hostaway", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy does not name hosting countries or providers; it names a Finnish controller entity (Hostaway Opco Oy), which is not a hosting statement, and says external providers store data. The sub-processor article names AWS (US entity) as cloud provider and Google Cloud, Sentry and OpenAI for AI and monitoring. Its country column gives only the provider's seat, not a storage region; an archived 2025 version of the list likewise gives only headquarters countries (US). Hosting locations are not documented."
+sources:
+  - url: "https://www.hostaway.com/privacy-policy/"
+    updated_at: 2026-11-25
+  - url: "https://support.hostaway.com/hc/en-us/articles/30345876026523-Sub-Processors-Used-by-Hostaway"
+    updated_at: 2026-11-26

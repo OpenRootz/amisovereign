@@ -1,0 +1,29 @@
+id: yext
+name: Yext
+categories: [marketing]
+types: [local-reputation]
+kind: service
+operator: yext-inc
+website: https://www.yext.com
+description: Platform for managing business listings, reviews and the search content of locations across websites and directories.
+hosting: [US, EU]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.yext.com/terms/subprocessors", updated_at: 2026-12-05 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.yext.com/terms/subprocessors", updated_at: 2026-12-05 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "No statement of customer data regions is documented in Yext's privacy pages or trust centre, which names no sub-processor list or hosting regions. Yext says it uses third-party vendors that process data in the US (per Yext docs); EU hosting questions go to the account team. The sub-processors page says that from July 2023 net new EU-based clients have their Client Personal Data stored in the EU unless they request US storage in writing (EU default, US on request, cannot be changed later), so hosting is US and EU as customer-choice. AWS (Hosting, US) and Google Cloud EMEA (Hosting, EU) are recorded as hosting dependencies. The Search UI Setting Cloud Region article (US default, EU option) is a search-widget setting and is not applied separately."
+sources:
+  - url: "https://www.yext.com/terms/subprocessors"
+    updated_at: 2026-12-05
+  - url: https://www.yext.com/terms/dpf
+    updated_at: 2026-12-01

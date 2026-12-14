@@ -1,0 +1,25 @@
+id: bill
+name: BILL
+brands: [Bill.com]
+categories: [accounting]
+types: [accounts-payable, expense-management]
+kind: service
+operator: bill-holdings
+website: https://www.bill.com
+description: Cloud accounts payable, receivable and spend management platform for small and midsize businesses.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.bill.com/faq/security, updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The BILL security FAQ (vendor help-centre page) says production runs on AWS in the US-West-2 (Oregon) region across three availability zones, and full backups are saved to US-East-2; hosting is set to US. Its AP/AR section mentions a co-location facility for disaster recovery with no location named. Data residency outside the US is not stated."
+sources:
+  - url: https://en.wikipedia.org/wiki/Bill.com
+    updated_at: 2026-11-25
+  - url: https://www.bill.com/faq/security
+    updated_at: 2026-11-26

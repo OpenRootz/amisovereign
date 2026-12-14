@@ -1,0 +1,20 @@
+id: epoch
+name: Epoch
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: epoch-com-llc
+website: https://www.epoch.com
+description: "Online payment processing for subscription and digital-content merchants."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says Epoch is certified under the Data Privacy Framework and names no storage country. No sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://www.epoch.com/
+    updated_at: 2026-12-02
+  - url: https://epoch.com/legal_docs/privacy_policy.html
+    updated_at: 2026-12-02

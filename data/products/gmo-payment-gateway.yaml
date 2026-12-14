@@ -1,0 +1,18 @@
+id: gmo-payment-gateway
+name: GMO Payment Gateway
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: gmo-payment-gateway
+website: https://www.gmo-pg.com
+description: Credit card and online payment gateway service for merchants in Japan, run by GMO Payment Gateway, Inc.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator from the site copyright line. The parent company is not documented, so no owner is recorded. The homepage names no data storage location, data centre or hosting provider, only PCI DSS and ISO 27001 statements. The privacy-policy and security pages (corp/security-privacypolicy, service/security) name none either. No GMO Payment Gateway sub-processor list is published; a GlobalSign vendor list naming it is another vendor's list."
+sources:
+  - url: https://www.gmo-pg.com/
+    updated_at: 2026-12-01

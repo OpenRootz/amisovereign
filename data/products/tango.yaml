@@ -1,0 +1,17 @@
+id: tango
+name: Tango
+categories: [knowledge]
+kind: service
+operator: tango-technology-inc
+website: https://www.tango.ai
+description: "Process documentation tool that captures workflows as step-by-step guides."
+hosting: [US]
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says the service is hosted in the United States; provider not named. Domain moved from tango.us to tango.ai."
+sources:
+  - url: https://www.tango.ai/privacy
+    updated_at: 2026-11-25

@@ -1,0 +1,29 @@
+id: plum
+name: Plum
+categories: [recruiting]
+kind: service
+operator: phenom
+website: https://www.plum.io
+description: Psychometric talent assessment platform (Role Model technology) for hiring, now part of Phenom.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://legal.plum.io/privacy", updated_at: 2026-11-26 }]
+  - org: hubspot
+    role: other
+    data: content
+    sources: [{ url: "https://legal.plum.io/privacy", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Acquired by Phenom per a Phenom announcement dated 28 April 2026. Plum privacy policy (legal.plum.io/privacy, which plum.io/privacy redirects to) says platform data is 'stored on servers hosted by Amazon Web Services (AWS) hosted primarily in the United States'; it also names HubSpot as the CRM for website form data and mentions transfers to Canada and the US. 'Primarily' means other locations are possible, so hosting lists only the US as stated. Phenom's privacy policy says data may be stored in any country (generic, not recorded)."
+sources:
+  - url: https://www.phenom.com/blog/phenom-acquires-plum
+    updated_at: 2026-11-25
+  - url: https://legal.plum.io/privacy
+    updated_at: 2026-11-26
+  - url: https://www.phenom.com/privacy-policy
+    updated_at: 2026-11-26

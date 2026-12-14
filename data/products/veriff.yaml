@@ -1,0 +1,32 @@
+id: veriff
+name: Veriff
+categories: [identity]
+types: [identity-verification]
+kind: service
+operator: veriff
+website: https://www.veriff.com
+description: Identity verification API that checks documents and facial biometrics for online businesses.
+hosting: [EEA]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://web.archive.org/web/20260721131118/https://help.veriff.com/en/articles/6896122-sub-processors-used-by-veriff", updated_at: 2026-07-21 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://web.archive.org/web/20260721131118/https://help.veriff.com/en/articles/6896122-sub-processors-used-by-veriff", updated_at: 2026-07-21 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Veriff help article 'Sub-processors used by Veriff' (dated June 10 2026) lists the default sub-processors for service provision: Amazon Web Services EMEA SARL (storage, computing and media processing, primary processing location EEA) and Google Cloud EMEA (computing and media processing, primary processing location EEA). The article gives EEA, not Ireland, so Ireland is not confirmed at country level and the bloc is recorded. Conditional sub-processors (Ocrolus, US; identity checks in India, US, Mexico) are not recorded. The privacy notice names sub-processors with primary locations in a linked list."
+sources:
+  - url: https://help.veriff.com/en/articles/6896122-sub-processors-used-by-veriff
+    updated_at: 2026-11-26
+  - url: https://www.veriff.com/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Veriff
+    updated_at: 2026-11-25
+  - url: https://web.archive.org/web/20260721131118/https://help.veriff.com/en/articles/6896122-sub-processors-used-by-veriff
+    updated_at: 2026-07-21

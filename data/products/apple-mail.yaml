@@ -1,0 +1,18 @@
+id: apple-mail
+name: Apple Mail
+categories: [email-client]
+types: [email-client]
+kind: software
+operator: apple
+website: https://support.apple.com/en-gw/102088
+description: Mail client built into macOS and iOS, used with any IMAP or Exchange account.
+hosting: []
+dependencies: []
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Works with third-party accounts over IMAP and OAuth; mailbox data is held by the provider, not by Apple. Apple does not route third-party accounts through iCloud.
+sources:
+  - url: https://support.apple.com/en-gw/102088
+    updated_at: 2026-11-25

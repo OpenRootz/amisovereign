@@ -1,0 +1,18 @@
+id: instagram
+name: "Instagram"
+categories: [social]
+types: [social-network]
+kind: service
+operator: meta-platforms
+website: https://www.instagram.com
+description: "Photo and short-video social network owned by Meta Platforms."
+dependencies: []
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Meta's privacy policy names no storage location for Instagram. A quote attributed to Meta's data notice says data is stored where Meta has infrastructure, including the United States, Ireland, Denmark and Sweden; this is not Instagram-specific. The Instagram terms say the service stores and transfers data across global systems, which may be owned by Meta Platforms, Inc. or Meta Platforms Ireland Limited, without naming a country. Hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/Instagram
+    updated_at: 2026-11-25

@@ -1,0 +1,18 @@
+id: minerp
+name: MineRP
+categories: [mining]
+types: [mine-planning]
+kind: software
+operator: epiroc
+website: https://www.minerp.com/about-us
+description: Mine planning, execution and analytics software.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Owned by Epiroc (acquisition reported completed around December 2020). Originally Graphic Mining Solutions International (GMSI), founded 1997; the MineRP operating entity is not separately confirmed."
+sources:
+  - url: https://www.minerp.com/about-us
+    updated_at: 2026-11-25

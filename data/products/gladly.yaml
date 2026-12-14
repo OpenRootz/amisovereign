@@ -1,0 +1,20 @@
+id: gladly
+name: Gladly
+categories: [support]
+types: [help-desk]
+kind: service
+operator: gladly
+website: https://www.gladly.com
+description: Customer service platform for omnichannel support and customer messaging.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names no cloud or hosting provider and no hosting countries; it says only that some information is shared outside the EEA and the UK. The operator address is in Millbrae, California; the EU/UK representative VeraSafe Netherlands BV is not a processor. The trust centre (trust.gladly.com) and help-centre pages name no storage country or hosting provider. The GDPR country list in the privacy policy is consent logic, not storage. The help-centre AI security page names Azure, OpenAI, Anthropic and Deepgram as AI partners but gives no storage location for the core platform, so they are not recorded as hosting."
+sources:
+  - url: https://www.gladly.ai/privacy-policy/
+    updated_at: 2026-11-25
+  - url: https://help.gladly.com/docs/ai-security-and-compliance
+    updated_at: 2026-11-26

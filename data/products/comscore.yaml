@@ -1,0 +1,18 @@
+id: comscore
+name: comScore
+categories: [analytics]
+types: [audience-measurement]
+kind: service
+operator: comscore-inc
+website: https://www.comscore.com
+description: Audience measurement and web analytics company that measures website and cross-platform audiences.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says data is processed in the United States, where the central database is operated, and may be maintained in other countries not named. Third-party cloud hosting is used but not named. Sub-processor list not linked."
+sources:
+  - url: https://www.comscore.com/About/Privacy-Policy
+    updated_at: 2026-12-01

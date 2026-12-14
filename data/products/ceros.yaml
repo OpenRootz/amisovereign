@@ -1,0 +1,29 @@
+id: ceros
+name: Ceros
+categories: [marketing]
+kind: service
+operator: ceros
+website: https://www.ceros.com
+description: Platform for building interactive marketing content and campaigns.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Trust Center lists AWS US East (N. Virginia) for the cloud services handling published experience content"
+    sources: [{ url: https://trust.ceros.com/, updated_at: 2026-12-02 }]
+  - org: cloudflare
+    role: cdn
+    data: content
+    notes: "Trust Center lists Cloudflare as CDN, location United States, for content in all Ceros applications"
+    sources: [{ url: https://trust.ceros.com/, updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says information is processed in the United States where the company is based; it names no storage location. The Trust Center sub-processor list (trust.ceros.com) gives AWS US East (N. Virginia) for the services that process published experience content, and Cloudflare (CDN, United States). Hosting is set to US; the AWS row is the only storage-type location."
+sources:
+  - url: https://trust.ceros.com/
+    updated_at: 2026-12-02
+  - url: https://www.ceros.com/privacy-policy/
+    updated_at: 2026-12-01

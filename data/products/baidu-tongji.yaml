@@ -1,0 +1,21 @@
+id: baidu-tongji
+name: Baidu Tongji
+brands: [百度统计, Baidu Analytics]
+categories: [analytics]
+types: [web-analytics]
+kind: service
+operator: beijing-baidu-netcom
+website: https://tongji.baidu.com
+description: Website traffic analytics service from Baidu for sites in China and elsewhere.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator presumed: Baidu's general privacy policy (third-party reprint dated 2022) says Baidu means Beijing Baidu Netcom Science & Technology Co., Ltd. and applies to its products. No Tongji-specific policy is published. No Tongji sub-processor list or data processing terms exist (only general Baidu pages). Storage location is not documented, so hosting is not recorded."
+sources:
+  - url: https://tongji.baidu.com/
+    updated_at: 2026-12-01
+  - url: https://www.elawcn.com/agreement/2025/1021/1570.html
+    updated_at: 2026-12-01

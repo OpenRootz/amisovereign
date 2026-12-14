@@ -1,0 +1,18 @@
+id: unas
+name: "UNAS"
+categories: [ecommerce]
+types: [online-shop]
+kind: service
+operator: unas-online-kft
+website: https://unas.hu
+description: "Hungarian hosted online shop system."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://unas.hu/adatkezelesi-tajekoztato
+    updated_at: 2026-12-14

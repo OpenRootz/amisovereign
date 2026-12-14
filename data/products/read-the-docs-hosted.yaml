@@ -1,0 +1,28 @@
+id: read-the-docs-hosted
+name: Read the Docs Business
+brands: [Read the Docs Community, Read the Docs Business]
+categories: [knowledge]
+types: [docs-publishing]
+kind: service
+operator: read-the-docs-inc
+website: https://about.readthedocs.com
+description: Hosted version of Read the Docs for public and private documentation.
+hosting: [US]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [read-the-docs]
+notes: "Hosted counterpart of the open source Read the Docs. Data residency is not documented in the cited sources, and the Data Processing Addendum's content is not recorded. The sub-processor list (docs.readthedocs.com, last updated August 9 2024) names AWS as cloud infrastructure provider and other services with no hosting or storage location. The privacy policy says 'Information that we collect will be stored and processed in the United States in accordance with this Privacy Policy', so hosting is US. This is a company-wide statement covering the hosted service; no region choice is offered."
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://docs.readthedocs.com/platform/stable/legal/dpa/subprocessors.html", updated_at: 2026-12-02 }]
+sources:
+  - url: https://about.readthedocs.com/privacy-policy/
+    updated_at: 2026-12-05
+  - url: https://readthedocs.com/privacy/
+    updated_at: 2026-12-01
+  - url: https://docs.readthedocs.com/platform/stable/legal/dpa/subprocessors.html
+    updated_at: 2026-12-02

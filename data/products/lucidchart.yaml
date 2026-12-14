@@ -1,0 +1,25 @@
+id: lucidchart
+name: Lucidchart
+categories: [design]
+types: [whiteboard]
+kind: service
+operator: lucid-software
+website: https://www.lucidchart.com
+description: Cloud diagramming and flowchart tool, part of Lucid's suite with Lucidspark.
+hosting: [US, DE, IE, AU]
+hosting_mode: customer-choice
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Lucid's global data residency (Enterprise plans only) stores content at rest in one selected region. US is the default (stored in Virginia, backups Ohio or Oregon); EU is stored in Germany with backups in Ireland; AUS is stored in Sydney with backups in Melbourne. The help centre names no cloud provider or sub-processors. Region changes need sales contact."
+sources:
+  - url: https://help.lucid.co/hc/en-us/articles/21413220876948
+    updated_at: 2026-11-26
+  - url: https://help.lucid.co/hc/en-us/articles/41145564140180
+    updated_at: 2026-11-26
+  - url: https://www.lucid.co/privacy
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Lucidchart
+    updated_at: 2026-11-25

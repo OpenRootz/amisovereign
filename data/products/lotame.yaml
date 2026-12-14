@@ -1,0 +1,24 @@
+id: lotame
+name: Lotame
+categories: [marketing]
+types: [audience-data]
+kind: service
+operator: lotame-solutions-inc
+website: https://www.lotame.com
+description: Audience data management platform used to build and activate audience segments for advertising.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.lotame.com/privacy/toms/, updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Publicis agreed in March 2025 to buy Lotame and fold it into Epsilon; completion is not confirmed. The TOMs page says production runs on AWS with no region named, so AWS is recorded as a dependency and hosting is not recorded. No current sub-processor list is published."
+sources:
+  - url: https://www.epsilon.com/us/about-us/pressroom/lotame-acquisition
+    updated_at: 2026-12-01
+  - url: https://www.lotame.com/privacy/toms/
+    updated_at: 2026-12-02

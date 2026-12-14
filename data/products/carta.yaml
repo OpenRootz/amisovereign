@@ -1,0 +1,30 @@
+id: carta
+name: Carta
+categories: [accounting]
+kind: service
+operator: carta
+website: https://carta.com
+description: Cap table, equity and valuation management software for companies, investors and employees.
+hosting: [US, IE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Carta lists AWS for cloud application platform, file storage and backups. Its sub-processor pages show conflicting AWS locations (EU and USA, or USA only).
+    sources:
+      - url: https://carta.com/legal/sub-processors/
+        updated_at: 2026-11-25
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Carta Europe security page says customer data is stored in Europe (Ireland). The sub-processor list (archived snapshot of 2025-07-08) names AWS in the USA, and for Carta Europe customers AWS in the EU and USA; Google Cloud Platform (USA) is listed for data analysis. The security page (archived snapshot of 2026-11-13) says services run on AWS without naming a region."
+sources:
+  - url: https://web.archive.org/web/20250708011911/https://carta.com/legal/sub-processors/
+    updated_at: 2025-07-08
+    note: archived snapshot
+  - url: https://web.archive.org/web/20261113204928/https://carta.com/security/cap-table-data/
+    updated_at: 2026-11-13
+    note: archived snapshot
+  - url: https://carta.com/security/carta-europe-data-security-privacy/
+    updated_at: 2026-11-25

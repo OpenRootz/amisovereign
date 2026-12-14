@@ -1,0 +1,22 @@
+id: freispace
+name: freispace
+categories: [project-management]
+types: [project-management]
+kind: service
+operator: freispace
+website: https://freispace.com
+description: Web-based project and resource planning platform from Germany.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator named in terms (freispace GmbH, Berlin). The data security page says all data is stored on German servers and no US cloud providers are used. The sub-processor list is at /de/unterauftragsnehmende."
+sources:
+  - url: https://freispace.com/terms
+    updated_at: 2026-11-30
+  - url: "https://freispace.com/de/datensicherheit-dsgvo"
+    updated_at: 2026-11-30
+  - url: "https://freispace.com/subprocessors"
+    updated_at: 2026-11-30

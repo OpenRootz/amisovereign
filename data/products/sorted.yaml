@@ -1,0 +1,20 @@
+id: sorted
+name: "Sorted"
+categories: [shipping]
+types: [shipping-platform, parcel-tracking]
+kind: service
+operator: sorted-group-holdings
+website: https://sorted.com
+description: "Delivery management and parcel tracking platform."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://sorted.com/about
+    updated_at: 2026-12-14
+  - url: https://sorted.com/tcs
+    updated_at: 2026-12-14

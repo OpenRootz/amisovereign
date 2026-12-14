@@ -1,0 +1,18 @@
+id: ingrid
+name: "Ingrid"
+categories: [shipping]
+types: [delivery-checkout, parcel-tracking, returns]
+kind: service
+operator: in-grid-ab
+website: https://www.ingrid.com
+description: "Delivery checkout, tracking and returns platform."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://www.ingrid.com/terms-of-use
+    updated_at: 2026-12-14

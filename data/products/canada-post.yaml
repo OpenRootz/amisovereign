@@ -1,0 +1,21 @@
+id: canada-post
+name: Canada Post
+brands: []
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: canada-post
+website: https://www.canadapost-postescanada.ca
+description: "Shipping and tracking service of Canada Post Corporation, a Crown corporation."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Owner (government of Canada) is presumed from Crown-corporation status. Purolator is a separate company and is not included here. The homepage has no privacy link and the introduction names no storage location. No sub-processor list is published. Identity-check selfie data stored by a third-party authentication provider in Canada for up to 2 hours is one feature of another provider, not this shipping service's storage. Hosting locations are not documented in public sources."
+sources:
+  - url: https://en.wikipedia.org/wiki/Canada_Post
+    updated_at: 2026-12-01
+  - url: https://www.canadapost-postescanada.ca/privacy
+    updated_at: 2026-12-02

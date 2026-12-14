@@ -1,0 +1,34 @@
+id: empirio
+name: Empirio
+categories: [forms]
+types: [survey]
+kind: service
+operator: empirio-ug
+website: https://empirio.ai
+description: AI-assisted online survey maker to create, share and analyse surveys.
+hosting: [EU]
+dependencies:
+  - org: supabase
+    role: hosting
+    data: content
+    sources: [{ url: https://www.empirio.ai/dpa, updated_at: 2026-12-05 }]
+  - org: vercel
+    role: hosting
+    data: content
+    sources: [{ url: https://www.empirio.ai/dpa, updated_at: 2026-12-05 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator from the Impressum at empirio.de, which redirects to empirio.ai. The privacy policy says the websites and e-mail service are hosted by Vercel, AWS EMEA and METAVISION, with no region for customer data; the Google Cloud tag server is tracking. The help page 'Data privacy' says 'All data from empirio.ai is stored exclusively in the European Union – this applies to your account data, your surveys, the collected responses, and all analyses.' Hosting is set to EU (bloc wording). The DPA names Supabase and Vercel for 'Hosting and operational tasks'; both are recorded as hosting dependencies."
+sources:
+  - url: https://www.empirio.ai/de-DE/imprint
+    updated_at: 2026-11-30
+  - url: https://empirio.ai/
+    updated_at: 2026-11-30
+  - url: https://empirio.ai/privacy-policy
+    updated_at: 2026-12-02
+  - url: https://www.empirio.ai/help/data-privacy
+    updated_at: 2026-12-05
+  - url: https://www.empirio.ai/dpa
+    updated_at: 2026-12-05

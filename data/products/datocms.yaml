@@ -1,0 +1,28 @@
+id: datocms
+name: DatoCMS
+categories: [cms]
+types: [headless-cms]
+kind: service
+operator: dato-srl
+website: https://www.datocms.com
+description: Hosted headless content management system with APIs for websites and apps.
+hosting: [IE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.datocms.com/security", updated_at: 2026-12-01 }]
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources: [{ url: "https://www.datocms.com/security", updated_at: 2026-12-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: "Security page says all servers are in the EU, in Ireland, on AWS EKS; Cloudflare handles CDN and WAF. Data centre operators, Stripe, Chargebee, Okta and OneLogin are named but are not described as seeing content (Stripe and Chargebee are payments). Formal sub-processor list not stated in the cited sources. Legal entity DATO SRL, Milan."
+sources:
+  - url: https://www.datocms.com/security
+    updated_at: 2026-12-01
+  - url: https://www.datocms.com/legal/terms
+    updated_at: 2026-12-01

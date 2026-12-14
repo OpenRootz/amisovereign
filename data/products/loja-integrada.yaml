@@ -1,0 +1,21 @@
+id: loja-integrada
+name: Loja Integrada
+brands: [Loja Integrada]
+categories: [ecommerce]
+types: [online-shop]
+kind: service
+operator: loja-integrada-tecnologia-para-softwares
+website: https://lojaintegrada.com.br
+description: Brazilian hosted e-commerce platform for building and running online stores.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting locations and sub-processors are not documented in public sources. The api.eu host indicates a regional endpoint only, not a storage location, so hosting is not recorded."
+sources:
+  - url: https://lojaintegrada.com.br/privacidade/politica-de-direito-dos-titulares-de-dados.pdf
+    updated_at: 2026-12-01
+  - url: https://lojaintegrada.com.br/hub/loja-integrada-gratis/
+    updated_at: 2026-12-01

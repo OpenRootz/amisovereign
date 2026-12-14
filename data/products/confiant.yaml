@@ -1,0 +1,21 @@
+id: confiant
+name: Confiant
+categories: [security]
+types: [ad-security]
+kind: service
+operator: confiant
+website: https://www.confiant.com
+description: Ad security service that detects malicious ads and ad fraud for publishers and ad platforms.
+brands: [ClarityAd]
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Formerly ClarityAd. The privacy policy says personal information is stored and processed by data centres in the US; no provider or sub-processor locations are named."
+sources:
+  - url: https://www.confiant.com/company
+    updated_at: 2026-12-01
+  - url: https://www.confiant.com/privacy-policy
+    updated_at: 2026-12-02

@@ -1,0 +1,19 @@
+id: finby
+name: "finby"
+brands: ["TrustPay"]
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: trustpay
+website: https://www.finby.com
+description: "Payment processing for European online shops, formerly TrustPay."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The legal page names two companies, Finby Finance Limited and TrustPay, a.s.; which one applies depends on the customer's agreement. TrustPay is recorded as operator. The cited sources do not say where customer data is stored."
+sources:
+  - url: https://www.finby.com/legal/
+    updated_at: 2026-12-14

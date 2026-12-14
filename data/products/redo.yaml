@@ -1,0 +1,21 @@
+id: redo
+name: "Redo"
+brands: [Redo Returns]
+categories: [shipping]
+types: [returns, shipping-protection]
+kind: service
+operator: redo-tech
+website: https://www.getredo.com
+description: "US returns and post-purchase platform for online merchants, covering returns, exchanges and shipping protection."
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The security policy states that all customer data is stored in the United States. No data centre or cloud provider is named. The privacy policy adds that data may be accessed elsewhere. Hosting is set to US."
+sources:
+  - url: https://redo.com/redo-security-policy
+    updated_at: 2026-12-02
+  - url: https://www.getredo.com/partner-demo
+    updated_at: 2026-12-01

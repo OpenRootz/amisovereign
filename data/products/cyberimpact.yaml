@@ -1,0 +1,18 @@
+id: cyberimpact
+name: Cyberimpact
+categories: [email-sending]
+types: [newsletter]
+kind: service
+operator: cyberimpact
+website: https://www.cyberimpact.com
+description: Canadian email marketing platform for newsletters and campaigns.
+hosting: [CA]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The vendor states contact data is hosted exclusively on Canadian servers (its own claim). Sub-processors were not identified in the cited sources. A SOC 2 Type II report is mentioned by a secondary source but was not confirmed."
+dependencies: []
+sources:
+  - url: https://www.cyberimpact.com/en/
+    updated_at: 2026-11-25

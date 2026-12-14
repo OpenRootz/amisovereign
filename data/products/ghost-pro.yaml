@@ -1,0 +1,22 @@
+id: ghost-pro
+name: Ghost(Pro)
+categories: [cms]
+types: [publishing]
+kind: service
+operator: ghost-foundation
+website: https://ghost.org
+description: Managed hosting of the Ghost publishing platform by the Ghost Foundation.
+hosting: [NL]
+encryption: unknown
+open_source: full
+license: MIT
+self_hostable: false
+data_export: unknown
+dependencies: []
+related: [ghost]
+notes: "Hosting NL: Ghost's help page (copyright 2026) says all Ghost(Pro) servers are located in Amsterdam. Ghost's DPA (section 6.1) says EU data is stored in data centres within and outside the EU and other customer data may be processed anywhere, so the list may be incomplete. Sub-processors are listed in DPA Annex A, which says only 'available upon request'; unknown. The underlying software is open source."
+sources:
+  - url: https://ghost.org/help/can-you-describe-your-security-and-data-practices/
+    updated_at: 2026-11-25
+  - url: https://ghost.org/dpa
+    updated_at: 2026-11-25

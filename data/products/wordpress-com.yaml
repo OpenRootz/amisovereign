@@ -1,0 +1,24 @@
+id: wordpress-com
+name: WordPress.com
+brands: [Pressable]
+categories: [cms, hosting]
+types: [site-builder, publishing, managed-wordpress]
+kind: service
+operator: automattic
+website: https://wordpress.com
+description: Hosted WordPress service run by Automattic, with managed hosting, updates, backups and support. Pressable is Automattic's separate managed WordPress hosting brand.
+hosting: [US, NL]
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Automattic's privacy policy names no storage countries or hosting providers; it says EU and UK user data may be accessed from outside the EEA/UK under standard contractual clauses. The official support guide 'Choose your site's primary data center' lists US West (Burbank, California), US Central (Dallas-Fort Worth, Texas), US East (Washington, D.C.) and EU West (Amsterdam, Netherlands); each site is copied in real time to a second data center in a different region. Sites on eligible paid plans can choose when hosting features are activated; otherwise WordPress.com picks the data center. Pressable's sub-processor list (Nov 2026) lists Automattic data centers in the United States and Netherlands, and AWS (United States) for data storage and backup; whether these serve WordPress.com is not stated. Pressable's data-centre page lists US and European origin data centres for Pressable, a separate Automattic product; not applied to WordPress.com. A repost of a WordPress.com support post and a dated 2023 Automattic post list the same four selectable primary data centers for Business sites; they are not a confirmed default."
+related: [wordpress]
+sources:
+  - url: https://wordpress.com/support/choose-your-sites-primary-data-center/
+    updated_at: 2026-11-30
+  - url: https://automattic.com/privacy/
+    updated_at: 2026-11-25
+  - url: https://pressable.com/legal/subprocessor-list/
+    updated_at: 2026-11-25

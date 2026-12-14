@@ -1,0 +1,28 @@
+id: insightly
+name: Insightly
+categories: [crm]
+types: [crm]
+kind: service
+operator: insightly
+website: https://www.insightly.com
+description: CRM for small and mid-sized businesses, now part of the Unbounce group.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.insightly.com/wp-content/uploads/2022/09/Insightly-DPA.pdf", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Acquired by/merged with Unbounce in July 2024, both Crest Rock Partners portfolio companies. Hosting and sub-processors not stated in the cited sources. DPA (2022) lists AWS as hosting sub-processor in the United States, and its transfer questionnaire names the US as storage country; the privacy policy mentions an account hosting region without naming others."
+sources:
+  - url: "https://insightly.com/about/"
+    updated_at: 2026-11-25
+  - url: "https://betakit.com/unbounce-to-merge-with-california-based-insightly-following-ceo-change/"
+    updated_at: 2026-11-25
+  - url: "https://www.insightly.com/subprocessors/"
+    updated_at: 2026-11-26
+  - url: "https://www.insightly.com/wp-content/uploads/2022/09/Insightly-DPA.pdf"
+    updated_at: 2026-11-26

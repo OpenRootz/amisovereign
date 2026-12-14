@@ -1,0 +1,22 @@
+id: guesty
+name: Guesty
+categories: [hospitality]
+types: [vacation-rental]
+kind: service
+operator: guesty
+website: https://www.guesty.com
+description: Property management and booking software for short-term rental hosts and managers.
+hosting: [US, IL]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.guesty.com/privacy-policy/, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: 'Privacy policy says data may be stored and processed in the US, Israel and "various locations throughout the globe"; AWS is named only as an example hosting provider. Full sub-processor list not confirmed.'
+sources:
+  - url: https://www.guesty.com/privacy-policy/
+    updated_at: 2026-11-25

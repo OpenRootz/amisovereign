@@ -1,0 +1,29 @@
+id: checkout-com
+name: Checkout.com
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: checkout-com
+website: https://www.checkout.com
+description: Enterprise payment processing platform for online and in-store merchants.
+hosting: [EU]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.checkout.com/legal/privacy-policy, updated_at: 2026-12-01 }, { url: https://trust.checkout.com/faq, updated_at: 2026-12-05 }]
+  - org: snowflake
+    role: other
+    data: content
+    notes: "Named only for biometric data shared with third-party cloud providers."
+    sources: [{ url: https://www.checkout.com/legal/privacy-policy, updated_at: 2026-12-01 }]
+notes: "The privacy notice covers Checkout Ltd and affiliates in several countries and names no hosting countries or data centres. Biometric data may go to Snowflake and AWS; other data may go to group companies and providers in other countries. The trust FAQ answer to 'Where is customer data stored?' says 'Our E-Commerce Infrastructure is hosted in the EU regions of the AWS Cloud Platform', so hosting is EU and AWS is recorded as hosting provider."
+sources:
+  - url: https://www.checkout.com/legal/privacy-policy
+    updated_at: 2026-12-01
+  - url: https://trust.checkout.com/faq
+    updated_at: 2026-12-05

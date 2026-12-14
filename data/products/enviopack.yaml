@@ -1,0 +1,18 @@
+id: enviopack
+name: "Envíopack"
+categories: [shipping]
+types: [shipping-platform]
+kind: service
+operator: enviopack
+website: https://www.enviopack.com
+description: "Shipping platform for online shops in Latin America."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://apps.shopify.com/enviopack
+    updated_at: 2026-12-14

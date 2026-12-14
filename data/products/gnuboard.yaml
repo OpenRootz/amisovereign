@@ -1,0 +1,21 @@
+id: gnuboard
+name: Gnuboard
+brands: [그누보드, Gnuboard 5, Gnuboard7]
+categories: [cms]
+types: [forum]
+kind: software
+operator: sirsoft
+website: https://www.sir.kr
+description: Open-source PHP website and community board system popular in Korea.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+notes: "Source code on GitHub (gnuboard/gnuboard5). The repository page indicates GPL-2.0, but this is not fully confirmed, so no licence is stated. Developed by SIR (SIRSOFT). Newer version 7 announced 2026."
+sources:
+  - url: https://github.com/gnuboard/gnuboard5
+    updated_at: 2026-12-01
+  - url: https://sir.kr/
+    updated_at: 2026-12-14

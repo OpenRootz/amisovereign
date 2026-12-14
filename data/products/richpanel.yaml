@@ -1,0 +1,18 @@
+id: richpanel
+name: Richpanel
+categories: [support]
+types: [help-desk]
+kind: service
+operator: richpanel-inc
+website: https://www.richpanel.com
+description: Helpdesk and customer support platform with e-commerce integrations.
+hosting: [US]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says Richpanel services and help-centre domains are hosted in the United States; data may also be transferred to India and other countries. Sub-processors are not documented."
+dependencies: []
+sources:
+  - url: https://www.richpanel.com/privacy-policy
+    updated_at: 2026-12-01

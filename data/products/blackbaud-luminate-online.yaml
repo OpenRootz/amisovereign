@@ -1,0 +1,21 @@
+id: blackbaud-luminate-online
+name: Blackbaud Luminate Online
+brands: [Convio]
+categories: [nonprofit]
+types: [donor-management, donations]
+kind: service
+operator: blackbaud
+website: https://www.blackbaud.com
+description: "Nonprofit fundraising, donor management and email campaign platform."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says data is stored on password-controlled servers, with transfers to the United States, but names no data centre countries or cloud providers. No Luminate Online security datasheet is covered by the cited sources and no product-specific sub-processor list is published. The sub-processor list (docs.blackbaud.com/privacy/role/subprocessors) has an Infrastructure section with 'Element Critical ... Luminate Online ... United States', but its country column is the supplier's country for all rows and says nothing about where Luminate data is stored. Element Critical is not listed as a dependency. Hosting is not recorded."
+sources:
+  - url: https://www.blackbaud.com/privacy-policy
+    updated_at: 2026-12-01
+  - url: https://docs.blackbaud.com/privacy/role/subprocessors
+    updated_at: 2026-12-05

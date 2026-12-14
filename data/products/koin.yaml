@@ -1,0 +1,18 @@
+id: koin
+name: Koin
+categories: [payments]
+types: [buy-now-pay-later, fraud-prevention]
+kind: service
+operator: koin-adm-cartoes
+website: https://www.koin.com.br
+description: Brazilian anti-fraud and installment (Pix parcelado) payments service for merchants.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Site says KOIN works under banking-as-a-service with partner institutions (not confirmed). The privacy policy has a 'Proteção e armazenamento' heading with no text under it, so no storage location is stated and hosting is not recorded. Not to be confused with Kotzilla, the company behind the Koin Kotlin library, a different company whose sub-processor list does not apply."
+sources:
+  - url: https://www.koin.com.br/
+    updated_at: 2026-12-02

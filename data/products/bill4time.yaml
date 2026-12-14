@@ -1,0 +1,22 @@
+id: bill4time
+name: Bill4Time
+categories: [legal, scheduling]
+types: [law-practice, time-tracking]
+kind: service
+operator: bill4time
+website: https://www.bill4time.com
+description: Time tracking, billing and practice management software for law firms and professionals.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The security statement says data is hosted in a secure data centre with N+1 redundancy, SSAE18 Type II certified, monitored 24x7, with backups stored at a remote location. The provider and country of the data centre are not named. A support article says data in transit is protected by 256-bit SSL. No sub-processor list is published and no third-party source names a hosting provider or location, so hosting is not recorded."
+sources:
+  - url: https://www.abajournal.com/news/article/practice-panther-and-bill4time-combine-to-become-asg-legaltech
+    updated_at: 2026-11-25
+  - url: https://bill4time.com/security-statement
+    updated_at: 2026-11-26
+  - url: https://support.bill4time.com/hc/en-us/articles/204250100-Data-Security
+    updated_at: 2026-11-26

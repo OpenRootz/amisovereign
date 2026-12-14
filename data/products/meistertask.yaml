@@ -1,0 +1,26 @@
+id: meistertask
+name: MeisterTask
+categories: [project-management]
+types: [project-management]
+kind: service
+operator: meisterlabs-gmbh
+website: https://www.meistertask.com
+description: Kanban-style task and project management app.
+hosting: [DE]
+dependencies:
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    sources: [{ url: "https://www.meistertask.com/pages/security", updated_at: 2026-11-30 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy page names a hosting provider without a location. The security page says all servers are in an ISO 27001 certified data centre in Germany; no provider is named. Cloudflare EU servers are used for DDoS protection."
+sources:
+  - url: https://www.meistertask.com/pages/privacy
+    updated_at: 2026-11-30
+  - url: https://www.meistertask.com/pages/imprint
+    updated_at: 2026-11-30
+  - url: "https://www.meistertask.com/pages/security"
+    updated_at: 2026-11-30

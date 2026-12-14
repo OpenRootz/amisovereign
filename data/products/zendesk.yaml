@@ -1,0 +1,35 @@
+id: zendesk
+name: Zendesk
+categories: [support]
+types: [help-desk, live-chat]
+kind: service
+operator: zendesk
+website: https://www.zendesk.com
+description: Hosted customer service and help desk software (ticketing, messaging, help center).
+hosting: [US, AU, JP]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.zendesk.de/company/privacy-and-data-protection/, updated_at: 2026-11-25 }]
+  - org: openai
+    role: ai
+    data: content
+    notes: Used for generative AI features; Zendesk says the endpoints are used without data retention.
+    sources: [{ url: https://www.zendesk.de/company/privacy-and-data-protection/, updated_at: 2026-11-25 }]
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    notes: Edge protection and DDoS mitigation; data-access level not stated.
+    sources: [{ url: https://www.zendesk.de/company/privacy-and-data-protection/, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Data residency options are US, Australia, Japan and the EEA (EEA not listed as a country code), selectable through the Data Center Location add-on or plan. Some AI/QA features may run on Google Cloud in the US/Europe. Owned by Permira and Hellman & Friedman since 2022.
+sources:
+  - url: https://www.zendesk.de/company/privacy-and-data-protection/
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Zendesk
+    updated_at: 2026-11-25

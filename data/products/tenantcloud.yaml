@@ -1,0 +1,18 @@
+id: tenantcloud
+name: TenantCloud
+categories: [real-estate]
+types: [landlord-software, property-management]
+kind: service
+operator: tenantcloud
+website: https://www.tenantcloud.com
+description: Property management and rent collection software for landlords.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy states all information is processed and stored in the United States. No cloud provider or sub-processor list named."
+sources:
+  - url: https://www.tenantcloud.com/privacy-policy
+    updated_at: 2026-11-25

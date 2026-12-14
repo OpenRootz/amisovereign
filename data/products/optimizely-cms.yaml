@@ -1,0 +1,30 @@
+id: optimizely-cms
+name: Optimizely CMS
+categories: [cms]
+types: [enterprise-cms]
+kind: service
+operator: optimizely
+website: https://www.optimizely.com/products/content-management/
+description: Content management product from Optimizely for websites and multi-channel content.
+hosting: []
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://www.optimizely.com/legal/sub-processors/third-party/, updated_at: 2026-12-02 }]
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources: [{ url: https://www.optimizely.com/legal/sub-processors/third-party/, updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator from the privacy notice (Optimizely North America Inc. for US customers). The product page does not name hosting regions or providers. The Optimizely third-party sub-processor list (updated 15 June 2026) gives Microsoft Azure for 'Content Management System (PaaS)' with 'North America, Europe, Middle East, Asia Pacific (Selection by Customer)', a continent-level choice with no countries, so hosting is not recorded and Azure is recorded as a dependency. Self-hosting is not documented, so the absence of self-hosting is not confirmed. Separate from the Optimizely Web Experimentation product."
+sources:
+  - url: https://www.optimizely.com/legal/sub-processors/third-party/
+    updated_at: 2026-12-02
+  - url: https://www.optimizely.com/products/content-management/
+    updated_at: 2026-12-02
+  - url: https://www.optimizely.com/legal/privacy-notice
+    updated_at: 2026-12-02

@@ -1,0 +1,22 @@
+id: wild-apricot
+name: Wild Apricot
+categories: [nonprofit]
+types: [membership-management]
+kind: service
+operator: personify
+website: https://www.wildapricot.com
+description: Membership management and event software for associations and nonprofits.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.wildapricot.com/privacy-policy, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says data is stored on AWS servers in the United States. Payments run through AffiniPay. The policy also refers to unnamed service providers, so the sub-processor list may be incomplete. Operated within Personify, whose current ownership is unconfirmed."
+sources:
+  - url: https://www.wildapricot.com/privacy-policy
+    updated_at: 2026-11-25

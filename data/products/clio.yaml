@@ -1,0 +1,27 @@
+id: clio
+name: Clio
+categories: [legal]
+types: [law-practice]
+kind: service
+operator: clio
+website: https://www.clio.com
+description: Cloud legal practice management platform (case management, billing, client intake).
+hosting: [CA, US, EU, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.clio.com/security/
+        updated_at: 2026-11-25
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Security page says Clio offers hosting choices in Canada, the US, Europe and Australia; the European country is not named in the cited sources, so it is recorded as EU. Uses geo-redundant AWS infrastructure."
+sources:
+  - url: https://www.clio.com/security/
+    updated_at: 2026-11-25
+  - url: https://www.clio.com/privacy/
+    updated_at: 2026-11-25

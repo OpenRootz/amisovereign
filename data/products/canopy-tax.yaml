@@ -1,0 +1,18 @@
+id: canopy-tax
+name: Canopy
+categories: [accounting]
+types: [accounting-practice]
+kind: service
+operator: canopy-tax-inc
+website: https://www.getcanopy.com
+description: "Cloud-based tax and accounting practice management platform for tax professionals."
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says the service is administered in the United States and data may be transferred, processed and stored there. Payment card data is handled by Stripe."
+sources:
+  - url: https://www.getcanopy.com/privacy-policy
+    updated_at: 2026-11-25

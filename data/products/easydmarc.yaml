@@ -1,0 +1,27 @@
+id: easydmarc
+name: EasyDMARC
+categories: [security]
+types: [dmarc]
+kind: service
+operator: easydmarc-inc
+website: https://easydmarc.com
+description: Hosted DMARC, SPF and DKIM email authentication and monitoring service.
+hosting: [US, IE, AU, CA, IN]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://support.easydmarc.com/knowledge-base/data-hosting-locations", updated_at: 2026-12-05 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is EasyDMARC Inc. per the footer; the legal page distinguishes a US entity from an NL entity for EU customers. The legal page has no data storage statement and no sub-processor list is published. The help article Data Hosting Locations says DMARC report collection is hosted on AWS and the region depends on the reporting hostname chosen in DNS: .com/.us in us-east-1 (N. Virginia), .eu in eu-west-1 (Ireland), .au/.nz in ap-southeast-2 (Sydney), Canada in ca-central-1 (Montreal), .asia in ap-south-1 (India). Hosting is set to these countries as customer-choice, scoped to report data. The DPA page names Oracle Cloud, AWS and Azure as main hosts."
+sources:
+  - url: https://easydmarc.com/legal
+    updated_at: 2026-12-02
+  - url: https://easydmarc.com/about-us
+    updated_at: 2026-12-02
+  - url: https://support.easydmarc.com/knowledge-base/data-hosting-locations
+    updated_at: 2026-12-05

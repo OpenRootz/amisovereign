@@ -1,0 +1,34 @@
+id: trustindex
+name: Trustindex
+categories: [marketing]
+types: [customer-reviews]
+kind: service
+operator: trustindex
+website: https://www.trustindex.io
+description: Review widgets that display customer reviews from Google and other sources on websites.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.trustindex.io/data-processing-agreement/, updated_at: 2026-12-02 }]
+  - org: google
+    role: other
+    data: content
+    sources: [{ url: https://www.trustindex.io/data-processing-agreement/, updated_at: 2026-12-02 }]
+  - org: twilio
+    role: other
+    data: content
+    sources: [{ url: https://www.trustindex.io/data-processing-agreement/, updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names no storage location or sub-processors and says only that data may be transferred outside the country; it also says 'Personal Data may be stored, processed, and transferred in countries other than the country in which you are located'. The controller address is Budapest, and the about-us page names Trustindex Ltd, Budapest, with no parent or owner statement. The DPA sub-processor list (section 5.1) names AWS for hosting, with processing locations that 'may include the European Economic Area and the United States', which is not a firm storage location. It also names Google Ireland for APIs and Twilio for SMS; Mailchimp is also named. Hosting is not recorded."
+sources:
+  - url: https://www.trustindex.io/data-processing-agreement/
+    updated_at: 2026-12-02
+  - url: https://www.trustindex.io/privacy-policy/
+    updated_at: 2026-12-01
+  - url: https://www.trustindex.io/about-us/
+    updated_at: 2026-12-02

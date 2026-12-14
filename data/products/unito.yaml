@@ -1,0 +1,28 @@
+id: unito
+name: Unito
+categories: [automation]
+kind: service
+operator: unito-inc
+website: https://unito.io
+description: Two-way sync between work-management tools such as Asana, Jira, Wrike and Salesforce.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Unito sub-processor list (vendor page) names AWS for data hosting; no region beyond the state given."
+    sources:
+      - url: https://web.archive.org/web/20260210154558/https://unito.io/sub-processors/
+        updated_at: 2026-02-10
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Headquartered in Montreal. The vendor's approved sub-processor list (unito.io/sub-processors; archived copy dated 2026-02-10) names AWS for data hosting at VA, U.S.A., MongoDB for cloud hosting at NY, U.S.A., and other US-located processors, including one for customer data aggregation and management and Stripe for payments (California). Hosting is recorded as US and a dependency is recorded for AWS. MongoDB is named but not listed as a dependency."
+sources:
+  - url: https://web.archive.org/web/20260210154558/https://unito.io/sub-processors/
+    updated_at: 2026-02-10
+  - url: https://unito.io/about-us/
+    updated_at: 2026-11-25
+  - url: https://unito.io/sub-processors
+    updated_at: 2026-11-26

@@ -1,0 +1,22 @@
+id: skribble
+name: Skribble
+categories: [e-signature]
+types: [e-signature]
+kind: service
+operator: skribble-ag
+website: https://www.skribble.com
+description: Electronic signature and identity verification service.
+hosting: [CH]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Security page says the platform and all associated data are hosted in Switzerland on two geo-redundant Tier IV data centres. Operator Skribble AG (Zurich) with Skribble Deutschland GmbH as a partner entity per privacy policy. Data centre operator not named."
+sources:
+  - url: https://skribble.com/en/security
+    updated_at: 2026-11-30
+  - url: https://www.skribble.com/en-eu/imprint/
+    updated_at: 2026-11-30
+  - url: https://www.skribble.com/en-eu/privacy/
+    updated_at: 2026-11-30

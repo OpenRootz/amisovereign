@@ -1,0 +1,39 @@
+id: tailscale
+name: Tailscale
+brands: [Tailscale PAM]
+categories: [identity]
+kind: service
+operator: tailscale
+website: https://tailscale.com
+description: Zero-config mesh VPN and access service built on WireGuard, run from a hosted control plane.
+hosting: [US, EEA]
+hosting_mode: fixed
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://tailscale.com/security
+        updated_at: 2026-11-26
+  - org: snowflake
+    role: analytics
+    data: metadata
+    sources:
+      - url: https://tailscale.com/security
+        updated_at: 2026-11-26
+encryption: unknown
+open_source: clients
+self_hostable: false
+data_export: unknown
+notes: "Control plane runs on Linux servers in AWS VPCs; coordination-server data is stored in SQLite and backed up to AWS S3; analytics are stored in Snowflake. DERP relay servers operate on multiple infrastructure providers in multiple regions (not named). The security page names AWS, Snowflake and Stripe but no countries or regions for customer data. The privacy policy says information is maintained and processed in Canada, Germany, the United States and the UK but 'may also' be stored in other jurisdictions, so the list is partial. The sub-processor list (tailscale.com/dpa-subprocessors, last updated 2026-08-26) names AWS as cloud hosting provider for all products with the location 'United States, European Economic Area'; DERP relay hosts (DigitalOcean, Hetzner, Akamai/Linode, Vultr, NetActuate), Snowflake, Atlassian, Vercel (Aperture only) and OpenAI (PAM only) are also listed. The list's location column varies by vendor, and hosting is recorded as US and EEA from the AWS entry. The page has no general data-storage statement. Tailscale acquired Border0 (Vancouver) in March 2026; Border0 is not listed separately. Client software is open source (Wikipedia)."
+sources:
+  - url: https://tailscale.com/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Tailscale
+    updated_at: 2026-11-25
+  - url: https://www.bloomberg.com/news/articles/2026-03-17/canada-cyber-startup-tailscale-buys-border0-as-ai-agents-spill-onto-servers
+    updated_at: 2026-11-25
+  - url: https://tailscale.com/security
+    updated_at: 2026-11-26
+  - url: https://tailscale.com/dpa-subprocessors
+    updated_at: 2026-12-02

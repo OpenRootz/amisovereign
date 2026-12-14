@@ -1,0 +1,21 @@
+id: datatrans
+name: "Datatrans"
+brands: ["Datatrans from Planet"]
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: datatrans-ag
+website: https://www.datatrans.ch
+description: "Swiss payment service provider for online and POS payments, Zurich-based, owned by Advent International and Eurazeo since 2021."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting location is not documented. Advent and Eurazeo jointly control the company; the company site says it is being brought together with other brands under the Planet name. Data centres in Switzerland are mentioned only in an unconfirmed statement. No sub-processor list is published and the privacy URL redirects to a marketing page, so no dependencies are recorded."
+sources:
+  - url: https://datatrans.ch/en/about/press/pr-advent-international-and-eurazeo-acquire-datatrans
+    updated_at: 2026-12-01
+  - url: https://www.walderwyss.com/en/news/2021-11-11_sale-of-datatrans-ag-to-planet-payment-group
+    updated_at: 2026-12-01

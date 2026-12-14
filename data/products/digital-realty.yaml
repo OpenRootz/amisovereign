@@ -1,0 +1,23 @@
+id: digital-realty
+name: Digital Realty
+brands: [Telx]
+categories: [hosting]
+types: [colocation]
+kind: service
+operator: digital-realty-trust
+website: https://www.digitalrealty.com
+description: "Colocation and data centre provider with facilities in many metros worldwide."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: 'The site lists 300+ data centres in 55+ metros but names no countries and makes no data residency statement, so hosting is not recorded (about 35 countries are implied by city names). The sub-processor list (66 entries) covers Digital Realty''s own corporate vendors such as AWS for IT infrastructure, with their server locations; it does not say where customer data in its data centres is hosted. The data-centre pages (digitalrealty.com/data-centers, /emea, /asia-pacific, /emea/paris) are marketing for colocation capacity by region and say "we''re ready to secure and scale your data" with no statement of where customer data is stored. A list of cities is not a storage statement.'
+sources:
+  - url: https://www.digitalrealty.com/data-centers
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Digital_Realty
+    updated_at: 2026-12-01
+  - url: https://www.digitalrealty.com/privacy/sub-processor
+    updated_at: 2026-12-02

@@ -1,0 +1,21 @@
+id: dpd
+name: DPD
+brands: [DPDgroup, Chronopost, Seur, BRT]
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: geopost
+website: https://www.dpd.com
+description: "Parcel delivery network of Geopost, the parcel arm of La Poste."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Brand list from the Wikipedia Geopost article. The DPD Deutschland privacy notice (dpd.com/de/datenschutz) says chatbot and e-mail-bot enquiry data is stored in DPD data centres in Germany and France for six months; this covers that processing only, so hosting is not recorded because parcel data in general is not covered. No sub-processor list is published."
+sources:
+  - url: https://en.wikipedia.org/wiki/Geopost
+    updated_at: 2026-12-01
+  - url: https://www.dpd.com/de/datenschutz
+    updated_at: 2026-12-02

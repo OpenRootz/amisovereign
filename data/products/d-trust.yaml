@@ -1,0 +1,20 @@
+id: d-trust
+name: D-Trust
+categories: [certificates]
+types: [tls-certificates]
+kind: service
+operator: d-trust-gmbh
+website: https://www.d-trust.net
+description: German qualified trust service provider issuing digital certificates and electronic signature products.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Part of the federal-owned Bundesdruckerei group. The site does not state a data location, so hosting is not recorded. Listed in the Bundesnetzagentur eIDAS trust list since 2016 per the site. The privacy statement (d-trust.net/en/privacy-statement) says 'All data processing takes place on servers located in Frankfurt am Main, Germany' only for the Questback survey tool, and names Bundesdruckerei only as host of the website. Neither concerns storage of certificate or signature data. No sub-processor list is published."
+sources:
+  - url: https://www.d-trust.net/de
+    updated_at: 2026-12-01
+  - url: https://www.bundesdruckerei.de/en/group/group-structure
+    updated_at: 2026-12-01

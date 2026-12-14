@@ -1,0 +1,24 @@
+id: read-ai-notetaker
+name: Read AI
+categories: [ai]
+types: [ai-notetaker]
+kind: service
+operator: read-ai
+website: https://www.read.ai
+description: AI meeting assistant that records, transcribes and summarises meetings and email.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://trust.read.ai, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Trust page says all user data is processed and stored in the United States and that AWS can host in the EU or Canada on request. Mixpanel and HubSpot are also listed as sub-processors.
+sources:
+  - url: https://trust.read.ai
+    updated_at: 2026-11-25
+  - url: https://www.read.ai/privacy
+    updated_at: 2026-11-25

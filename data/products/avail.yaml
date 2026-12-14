@@ -1,0 +1,29 @@
+id: avail
+name: Avail
+brands: [Rentalutions]
+categories: [real-estate]
+types: [landlord-software]
+kind: service
+operator: rentalutions
+website: https://www.avail.com
+description: Landlord software for listings, tenant screening, rent collection and leasing, owned by realtor.com's operator.
+hosting: []
+dependencies:
+  - org: plaid
+    role: other
+    data: content
+    sources: [{ url: https://www.avail.com/privacy, updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Avail was formerly Rentalutions. The Terms of Use name Rentalutions, Inc., a Delaware corporation dba Avail, support address Austin, TX; Move, Inc. is the parent. The privacy policy says servers are maintained by an unnamed third-party provider in a secured facility and that 'Avail will store your ACH Information on secure servers', with no location. No sub-processor list is published. Plaid is recorded as a dependency for bank-account linking. Hosting is not recorded."
+sources:
+  - url: https://www.avail.com/about
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Move,_Inc.
+    updated_at: 2026-11-25
+  - url: https://www.avail.com/terms
+    updated_at: 2026-11-26
+  - url: https://www.avail.com/privacy
+    updated_at: 2026-12-02

@@ -1,0 +1,18 @@
+id: elevar
+name: Elevar
+categories: [analytics]
+types: [shop-tracking]
+kind: service
+operator: elevar-design-group
+website: https://www.elevar.com
+description: Shopify conversion and ecommerce tracking tool that sends order and event data to ad platforms and analytics.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Company offices are in Ohio and Kentucky. The privacy policy does not state where data is stored or hosted, and names no country or hosting provider; WordPress-style asset hosting does not establish data location. No parent named. The sub-processor URL redirects to another company's page, and an older Elevar list (last updated January 2023) names US vendors with no hosting region. Hosting is not recorded."
+sources:
+  - url: https://www.elevar.com/privacy-policy
+    updated_at: 2026-12-01

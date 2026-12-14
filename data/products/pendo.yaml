@@ -1,0 +1,27 @@
+id: pendo
+name: Pendo
+categories: [analytics]
+types: [product-analytics]
+kind: service
+operator: pendo
+website: https://www.pendo.io
+description: Product analytics and in-app guidance platform.
+hosting: [US, EU, JP, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://support.pendo.io/hc/en-us/articles/22832528657179-Global-data-hosting", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says personal information is processed in the US and other countries outside Europe, without naming regions or cloud providers. Sub-processor list not provided. Pendo hosts separate, non-replicating environments on Google Cloud: the default US multi-region and an EU multi-region (no personal data outside the EU; country not named); the contract centre also lists Japan and Australia. Anthropic-based AI features are not offered in the EU environment."
+sources:
+  - url: "https://www.pendo.io/legal/privacy-policy/"
+    updated_at: 2026-11-25
+  - url: "https://www.pendo.io/contract-center/customers/"
+    updated_at: 2026-11-26
+  - url: "https://support.pendo.io/hc/en-us/articles/22832528657179-Global-data-hosting"
+    updated_at: 2026-11-26

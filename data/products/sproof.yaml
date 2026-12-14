@@ -1,0 +1,22 @@
+id: sproof
+name: sproof
+categories: [e-signature]
+types: [e-signature]
+kind: service
+operator: sproof-gmbh
+website: https://www.sproof.com
+description: Digital signature and identity verification platform.
+hosting: [EU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Security page says hosting is in ISO 27001-certified data centres in Europe; no provider or country named. Privacy page lists Google Workspace and Atlassian for company use, not hosting."
+sources:
+  - url: https://www.sproof.com/en/security
+    updated_at: 2026-11-30
+  - url: https://www.sproof.com/en/privacy-policy/
+    updated_at: 2026-11-30
+  - url: https://www.sproof.com/en/imprint/
+    updated_at: 2026-11-30

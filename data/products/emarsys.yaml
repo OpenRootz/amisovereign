@@ -1,0 +1,32 @@
+id: emarsys
+name: Emarsys
+categories: [marketing, email-sending]
+types: [customer-engagement, newsletter]
+kind: service
+operator: sap
+website: https://www.emarsys.com
+description: Omnichannel customer engagement and email marketing platform owned by SAP.
+hosting: [AT, BE, DE, IE, SG, US]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    notes: "Google Cloud sites in Dublin, Brussels and Frankfurt per SAP SOC 2 report (2024 H1)."
+    sources: [{ url: "https://www.sap.com/about/trust-center/certification-compliance/sap-emarsys-soc-2-2024-h1.html", updated_at: 2026-12-02 }]
+  - org: aws
+    role: hosting
+    data: content
+    notes: "AWS sites in Dublin, Frankfurt, Northern Virginia and Singapore per SAP SOC 2 report (2024 H1)."
+    sources: [{ url: "https://www.sap.com/about/trust-center/certification-compliance/sap-emarsys-soc-2-2024-h1.html", updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "SAP acquired Emarsys in 2020 (Vienna origin). A 2026 SAP investor document covers a merger agreement with emarsys interactive services GmbH (Berlin), apparently an internal restructuring. Hosting is set from SAP's Emarsys SOC 2 report (2024 H1), which lists data centres in Vienna (owned), Ashburn and Philadelphia (co-location), and Google Cloud and AWS sites in Dublin, Brussels, Frankfurt, Northern Virginia and Singapore. The privacy policy names no location."
+sources:
+  - url: https://news.sap.com/france/2020/11/finalisation-acquisition-emarsys/
+    updated_at: 2026-12-01
+  - url: https://www.sap.com/docs/download/investors/2026/emarsys/emarsys-interactive-services-gmbh-merger-agreement.pdf
+    updated_at: 2026-12-01
+  - url: https://www.emarsys.com/privacy-policy/
+    updated_at: 2026-12-02

@@ -1,0 +1,20 @@
+id: wetracked
+name: Wetracked
+categories: [analytics]
+types: [shop-tracking]
+kind: service
+operator: green-point-technologies-llc
+website: https://www.wetracked.io
+description: Ecommerce ad-tracking and attribution service for Shopify stores.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Terms: services provided by Green Point Technologies LLC, US law. The terms and privacy policy mention encryption and tokenisation but name no storage location. No sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://www.wetracked.io/terms-of-service
+    updated_at: 2026-12-02
+  - url: https://www.wetracked.io/privacy-policy
+    updated_at: 2026-12-02

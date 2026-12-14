@@ -1,0 +1,30 @@
+id: hootsuite
+name: Hootsuite
+categories: [marketing]
+types: [social-media-management]
+kind: service
+operator: hootsuite
+website: https://www.hootsuite.com
+description: Social media management platform for scheduling, publishing and social listening.
+hosting: [US, DE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Core Hootsuite services and Sparkcentral run on AWS (US; Sparkcentral also EU).
+    sources: [{ url: https://www.hootsuite.com/en-gb/legal/subprocessor-list, updated_at: 2026-11-25 }]
+  - org: hetzner
+    role: hosting
+    data: content
+    notes: Cloud infrastructure and storage for the Lumen by Talkwalker services (Germany).
+    sources: [{ url: https://www.hootsuite.com/en-gb/legal/subprocessor-list, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Germany applies to the Lumen by Talkwalker product; core services are listed as US. Sub-processor list (updated Oct 2026) names OpenAI, Microsoft and Google Cloud Canada for AI features. Ownership: no controlling owner confirmed."
+sources:
+  - url: https://www.hootsuite.com/en-gb/legal/subprocessor-list
+    updated_at: 2026-11-25
+  - url: https://hootsuite.com/en-hk/trust-center/privacy
+    updated_at: 2026-11-25

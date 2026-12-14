@@ -1,0 +1,30 @@
+id: clockodo
+name: Clockodo
+categories: [scheduling]
+types: [time-tracking]
+kind: service
+operator: clockodo-gmbh
+website: https://www.clockodo.com/en/
+description: Web-based time tracking and project accounting for agencies and service companies.
+hosting: [DE]
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://www.clockodo.com/de/trust-center/, updated_at: 2026-11-30 }]
+  - org: hetzner
+    role: hosting
+    data: content
+    sources: [{ url: https://www.clockodo.com/de/trust-center/, updated_at: 2026-11-30 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Trust centre and FAQ say data is stored in two data centres in Germany (Frankfurt and Berlin) on Microsoft Azure, with emergency database backups on a Hetzner Online server. AI features are said to process data only in Europe, without a provider named."
+sources:
+  - url: https://www.clockodo.com/impressum
+    updated_at: 2026-11-30
+  - url: https://www.clockodo.com/en/privacy/
+    updated_at: 2026-11-30
+  - url: https://www.clockodo.com/de/trust-center/
+    updated_at: 2026-11-30

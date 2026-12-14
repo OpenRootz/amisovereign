@@ -1,0 +1,18 @@
+id: fingerprint-pro
+name: Fingerprint Pro
+brands: [FingerprintJS, FingerprintJS Pro]
+categories: [analytics, security]
+kind: service
+operator: fingerprintjs-inc
+website: https://fingerprint.com
+description: Browser fingerprinting and device identification service used for fraud prevention and visitor identification.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says the company is located in the US and personal data is transferred to and processed in the US; no EU or regional hosting option is named. The open-source FingerprintJS library is a separate product and is not part of this entry. Sub-processors appear in DPA addenda."
+sources:
+  - url: https://docs.fingerprint.com/docs/privacy-policy
+    updated_at: 2026-12-01

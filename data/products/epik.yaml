@@ -1,0 +1,20 @@
+id: epik
+name: Epik
+categories: [dns, hosting]
+types: [domain-registrar, web-hosting]
+kind: service
+operator: epik-com-llc
+website: https://www.epik.com
+description: US domain registrar and web host based in Sheridan, Wyoming.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Storage locations are not documented. The privacy policy names no parent company. Wikipedia reports Epik's history of hosting disputed content and its founder's role. No sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://www.epik.com/privacy
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Epik_(company)
+    updated_at: 2026-12-01

@@ -1,0 +1,20 @@
+id: piwik-pro
+name: Piwik PRO
+brands: [Piwik PRO Analytics Suite]
+categories: [analytics]
+types: [web-analytics, tag-management]
+kind: service
+operator: piwik-pro-sa
+website: https://piwik.pro
+description: Enterprise web analytics and tag management suite with EU-hosted cloud options.
+hosting: [FR, SE, DE, NL, US, HK]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Privacy policy lists cloud providers and regions for Analytics Suite Cloud: Orange (France), ElastX (Sweden), Azure (Netherlands, Germany, US East, Hong Kong), Leaseweb (US and Germany). Recorded as the regions on offer; which one a customer gets is not stated. Some sub-processors (HubSpot, Intercom) are US-based. On-premise option exists in the customer's own cloud."
+sources:
+  - url: https://piwik.pro/privacy-policy/
+    updated_at: 2026-12-01

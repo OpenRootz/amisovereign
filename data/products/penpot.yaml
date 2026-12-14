@@ -1,0 +1,21 @@
+id: penpot
+name: Penpot
+categories: [design]
+types: [ui-design]
+kind: software
+operator: kaleidos
+website: https://penpot.app
+description: Open-source vector design and prototyping tool that can be self-hosted.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MPL-2.0
+self_hostable: true
+data_export: open-format
+related: [penpot-cloud]
+sources:
+  - url: https://en.wikipedia.org/wiki/Penpot
+    updated_at: 2026-11-25
+  - url: https://penpot.app/privacy-policy
+    updated_at: 2026-11-25

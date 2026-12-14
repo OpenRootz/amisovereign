@@ -1,0 +1,27 @@
+id: rapid7
+name: Rapid7 InsightVM
+brands: [Rapid7 Insight Platform, InsightVM, InsightIDR]
+categories: [security]
+types: [vulnerability-management]
+kind: service
+operator: rapid7
+website: https://www.rapid7.com
+description: Cloud-delivered vulnerability management, detection and response and SIEM platform (Insight platform).
+hosting: [US, CA, DE, IE, JP, AU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.rapid7.com/legal/subprocessors/, updated_at: 2026-11-25 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://www.rapid7.com/legal/subprocessors/, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting countries are AWS processing locations listed in the sub-processor table for customer security data. Google Cloud also processes customer PII in US and EU. Customer-choice not stated."
+sources:
+  - url: https://www.rapid7.com/legal/subprocessors/
+    updated_at: 2026-11-25

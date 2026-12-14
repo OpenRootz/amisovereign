@@ -1,0 +1,22 @@
+id: ik-up
+name: IK-up!
+categories: [knowledge]
+types: [employee-app]
+kind: service
+operator: apicodo
+website: https://www.ik-up.de
+description: Mobile employee app and social intranet for internal communication and collaboration.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy page states no hosting location, and no security page exists. A vendor article says IK-up! is hosted on German servers of apicodo AG and operated entirely by apicodo AG in Germany."
+sources:
+  - url: https://www.ik-up.de/impressum
+    updated_at: 2026-11-30
+  - url: https://www.ik-up.de/
+    updated_at: 2026-11-30
+  - url: "https://www.ik-up.de/mitarbeiter-app-datenschutz-der-sichere-weg-zur-digitalen-unternehmenskommunikation"
+    updated_at: 2026-11-30

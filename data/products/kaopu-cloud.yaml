@@ -1,0 +1,18 @@
+id: kaopu-cloud
+name: "Kaopu Cloud"
+categories: [hosting]
+types: [cdn]
+kind: service
+operator: kaopu-cloud
+website: https://www.kaopucloud.com
+description: "Edge cloud and network provider."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://www.kaopucloud.com/
+    updated_at: 2026-12-14

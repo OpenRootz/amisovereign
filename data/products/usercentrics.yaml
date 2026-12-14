@@ -1,0 +1,26 @@
+id: usercentrics
+name: Usercentrics
+brands: [Cookiebot]
+categories: [consent]
+types: [consent-management]
+kind: service
+operator: usercentrics
+website: https://usercentrics.com
+description: Consent management platform (CMP) for websites and apps, sold also as Cookiebot.
+hosting: [DE, BE]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    notes: Privacy policy says Google Cloud Platform (Google Cloud EMEA Ltd) hosts consent data with servers in Germany and Belgium; data may be transferred to the US and be accessible to US authorities.
+    sources: [{ url: "https://usercentrics.com/privacy-policy/", updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting per privacy policy section III.4 (GCP servers in Germany and Belgium). Intra-group sharing with Cybot A/S (Denmark, Cookiebot origin) and Usercentrics Inc. and other affiliates under a joint controller agreement. Legal entity Usercentrics GmbH, Munich (HRB 241272). No controlling shareholder is stated in the sources. Portability is available on request in a readily usable format per the policy; the product export format is not documented."
+sources:
+  - url: https://usercentrics.com/privacy-policy/
+    updated_at: 2026-11-25
+  - url: https://usercentrics.com/legal-notice/
+    updated_at: 2026-11-25

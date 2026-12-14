@@ -1,0 +1,18 @@
+id: talkspirit
+name: Talkspirit
+categories: [messaging, knowledge]
+types: [team-chat, employee-app]
+kind: service
+operator: talkspirit-sas
+website: https://www.talkspirit.com
+description: Enterprise social network and collaboration platform.
+hosting: [FR]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Imprint: 'Talkspirit est hébergé par Cloud Temple', Nanterre, France. Cloud Temple is not recorded as a dependency (legal name not confirmed)."
+sources:
+  - url: https://www.talkspirit.com/mentions-legales
+    updated_at: 2026-11-30

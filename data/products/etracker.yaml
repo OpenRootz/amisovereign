@@ -1,0 +1,23 @@
+id: etracker
+name: etracker
+brands: [JustRelate etracker]
+categories: [analytics]
+types: [web-analytics]
+kind: service
+operator: justrelate-deutschland-gmbh
+website: https://www.etracker.com
+description: German web analytics service that has been branded as JustRelate etracker since the JustRelate rebrand.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator named in the etracker imprint as JustRelate Deutschland GmbH (Berlin). Ownership is not recorded. The German data-protection page says the data centre is in Hamburg (IPHH server housing), with no third-party access to servers or data, so hosting is DE."
+sources:
+  - url: https://www.etracker.com/en/imprint/
+    updated_at: 2026-12-01
+  - url: https://www.etracker.com/en/data-protection/
+    updated_at: 2026-12-01
+  - url: https://www.etracker.com/de/datenschutz
+    updated_at: 2026-12-02

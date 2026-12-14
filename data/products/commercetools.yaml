@@ -1,0 +1,33 @@
+id: commercetools
+name: commercetools
+categories: [ecommerce]
+types: [enterprise-shop]
+kind: service
+operator: commercetools-gmbh
+website: https://commercetools.com
+description: Headless, API-first commerce platform as a SaaS, headquartered in Munich.
+hosting: [BE, DE, US, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    notes: "Google Ireland Limited, cloud hosting for Composable Commerce, Frontend, Checkout and Connect. Location determined by the customer: EU (Data Center Belgium), USA or Australia."
+    sources: [{ url: "https://commercetools.com/subprocessors", updated_at: 2026-11-25 }]
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Amazon Web Services EMEA SARL, cloud hosting for Composable Commerce, Checkout and Connect. Location determined by the customer: EU (Data Center Germany), USA or Australia."
+    sources: [{ url: "https://commercetools.com/subprocessors", updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: "Hosting is chosen by the customer for cloud hosting: EU (Google Belgium or AWS Germany), USA or Australia, per the sub-processor page. MongoDB Atlas runs the database on the customer-selected cloud and CrowdStrike log management sits in Google Belgium; neither is recorded as a dependency. Export: the Merchant Center exports customers as CSV or JSON, and personal data can be exported as JSON via a commercetools tool. Bulk export of other resources is not documented."
+sources:
+  - url: https://commercetools.com/subprocessors
+    updated_at: 2026-11-25
+  - url: https://commercetools.com/company/about
+    updated_at: 2026-11-25
+  - url: https://docs.commercetools.com/merchant-center/export-data
+    updated_at: 2026-11-25

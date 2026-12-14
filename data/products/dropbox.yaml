@@ -1,0 +1,26 @@
+id: dropbox
+name: Dropbox
+categories: [cloud-storage]
+types: [cloud-storage]
+kind: service
+operator: dropbox
+website: https://www.dropbox.com
+description: Cloud file storage and sync with sharing and collaboration.
+hosting: [US, AU, JP, GB]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Japan and Australia team data is stored on AWS infrastructure per Dropbox help; the US primary location is not attributed here."
+    sources:
+      - url: https://help.dropbox.com/accounts-billing/security/data-transfers-asia-pacific
+        updated_at: 2026-11-25
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: "Default storage is in the US. Australia, EU (country not given), Japan and UK storage is offered to eligible Business/Enterprise teams with a minimum of 10 licences and annual billing; migration between regions is a one-off request. The Dropbox sub-processor list is not confirmed here."
+sources:
+  - url: https://help.dropbox.com/security/physical-location-data-storage
+    updated_at: 2026-11-25

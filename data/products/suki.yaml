@@ -1,0 +1,18 @@
+id: suki
+name: Suki
+categories: [healthcare]
+types: [medical-scribe]
+kind: service
+operator: suki-ai
+website: https://www.suki.ai
+description: AI voice assistant that drafts clinical notes for physicians.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy says data may be transferred to company offices and servers and to third parties located in the US. No cloud provider or sub-processors named; the Trust Portal is not covered by the cited sources.
+sources:
+  - url: https://www.suki.ai/privacy-policy
+    updated_at: 2026-11-25

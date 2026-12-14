@@ -1,0 +1,36 @@
+id: validity
+name: Validity
+brands: [BriteVerify, Everest, 250ok, Return Path, MailCharts, DemandTools, Litmus]
+categories: [email-sending]
+kind: service
+operator: validity-inc
+website: https://www.validity.com
+description: "Email data and marketing tools (email verification, deliverability, data quality) sold under several brands."
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.validity.com/legal/subprocessors/
+        updated_at: 2026-12-02
+  - org: macstadium
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.validity.com/legal/subprocessors/
+        updated_at: 2026-12-02
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says data 'may be stored and processed in any country where we have offices', which is not a storage location. The sub-processor page lists 27 entries, all with 'US' in a location column (a seat column, not storage). It names Amazon Web Services for infrastructure hosting of all services and MacStadium for hosting; both are recorded as dependencies with no region, so hosting is not recorded. Operator is confirmed from the privacy policy (Validity, Inc.) and the Delaware-law terms. The brand list comes from the company page. Owner is not recorded (sources old and conflicting). This entry covers the Validity group; the brands may be separate products and are not split."
+sources:
+  - url: https://www.validity.com/privacy-policy/
+    updated_at: 2026-12-02
+  - url: https://www.validity.com/company/
+    updated_at: 2026-12-02
+  - url: https://www.validity.com/legal/terms-of-service/
+    updated_at: 2026-12-02
+  - url: https://www.validity.com/legal/subprocessors/
+    updated_at: 2026-12-02

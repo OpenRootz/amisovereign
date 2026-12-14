@@ -1,0 +1,21 @@
+id: rpmglobal
+name: RPMGlobal
+brands: [AMT Planner, AMT Insights]
+categories: [mining]
+types: [mine-planning]
+kind: software
+operator: rpmglobal
+website: https://www.rpmglobal.com/
+description: Mining software and training for planning and asset management (AMT platform).
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: Acquired by Caterpillar (completion stated on the vendor site; reported February 2026).
+sources:
+  - url: https://www.rpmglobal.com/
+    updated_at: 2026-11-25
+  - url: https://finance.yahoo.com/news/caterpillar-acquires-mining-software-company-132911009.html
+    updated_at: 2026-11-25

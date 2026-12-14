@@ -1,0 +1,23 @@
+id: timeweb-cloud
+name: Timeweb Cloud
+brands: [Timeweb]
+categories: [hosting]
+types: [cloud-platform, servers]
+kind: service
+operator: timeweb
+website: https://timeweb.cloud
+description: Russian cloud and hosting provider with virtual servers and managed hosting.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "Secondary sources list server locations in Russia, Germany, the Netherlands, Kazakhstan and Poland, but the company site does not confirm them. timeweb.com/en names servers in Saint Petersburg (RU) and Almaty (KZ) and 'own data centres in the RF and Europe' without naming European sites, so the list is partial and hosting is not recorded. A Moscow facility at IXcellerate is documented in PeeringDB and press. Location choice is not stated. The personal data policy at timeweb.com/ru/personal-data-apps/ names no storage location or hosting provider, and no sub-processor list is published."
+sources:
+  - url: https://www.peeringdb.com/asn/9123
+    updated_at: 2026-12-01
+  - url: https://ixcellerate.com/timeweb-cloud-has-opened-a-cloud-point-of-presence-in-moscow-on-the-premises-of-the-ixcellerate-south-campus
+    updated_at: 2026-12-01
+  - url: https://www.timeweb.com/en/
+    updated_at: 2026-12-02

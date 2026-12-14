@@ -1,0 +1,35 @@
+id: greenhouse
+name: Greenhouse
+categories: [recruiting]
+types: [applicant-tracking]
+kind: service
+operator: greenhouse-software
+website: https://www.greenhouse.com
+description: Applicant tracking and hiring software for employers.
+hosting: [US, DE, AU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Greenhouse's subprocessor page lists AWS for server infrastructure and data hosting, with locations United States, Germany and Australia. No AWS region is named."
+    sources: [{ url: "https://www.greenhouse.com/subprocessors-in-use", updated_at: 2026-11-26 }]
+  - org: twilio
+    role: email-delivery
+    data: content
+    notes: "Twilio Inc. (SendGrid): two-factor authentication and email delivery, US processing."
+    sources: [{ url: "https://www.greenhouse.com/subprocessors-in-use", updated_at: 2026-11-26 }]
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    notes: "Email tracking and firewall for Sourcing Automation, US processing."
+    sources: [{ url: "https://www.greenhouse.com/subprocessors-in-use", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: "Hosting countries from the AWS row of Greenhouse's subprocessors-in-use page (the lists are dated and differ between versions; the newest is from August 2026, the Germany and Australia entries are described as added after the US baseline). Customer region choice not stated, so hosting is treated as fixed. Data export: custom reports export as CSV or Excel, and the BI connector gives daily ETL; a full account export was not confirmed. Greenhouse says it has DPAs with all subprocessors."
+sources:
+  - url: https://www.greenhouse.com/subprocessors-in-use
+    updated_at: 2026-11-26
+  - url: https://www.greenhouse.com/privacy
+    updated_at: 2026-11-25

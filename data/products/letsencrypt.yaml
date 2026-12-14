@@ -1,0 +1,23 @@
+id: letsencrypt
+name: Let's Encrypt
+categories: [certificates]
+types: [tls-certificates]
+kind: service
+operator: isrg
+website: https://letsencrypt.org
+description: Free, automated TLS certificate authority run by the nonprofit Internet Security Research Group.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MPL-2.0
+self_hostable: false
+data_export: unknown
+notes: "The CA software (Boulder) is open source under MPL-2.0; clients such as Certbot use the open ACME protocol. The privacy policy names the United States as a place where data 'may' be processed or transferred, which is not a statement of where data is stored, so hosting is empty. It names Google Analytics and Salesforce for website and email marketing, Salesforce and Sage Intacct for donor records, and Stripe for payments, with no hosting provider or region for the CA services."
+sources:
+  - url: https://letsencrypt.org/about/
+    updated_at: 2026-12-01
+  - url: https://letsencrypt.org/privacy/
+    updated_at: 2026-12-01
+  - url: https://github.com/letsencrypt/boulder
+    updated_at: 2026-12-01

@@ -1,0 +1,30 @@
+id: carto
+name: CARTO
+brands: [CartoDB]
+categories: [maps]
+types: [gis]
+kind: service
+operator: carto
+website: https://carto.com
+description: Cloud location intelligence platform with mapping and spatial analysis, formerly CartoDB.
+hosting: [EEA, US, AU, JP]
+hosting_mode: customer-choice
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://docs.carto.com/get-help/legal-and-compliance", updated_at: 2026-12-05 }]
+notes: "The privacy notice says the service 'may be hosted in the United States', which is not a firm storage location. CARTO docs say CARTO Cloud is hosted on Google Cloud Platform in four regions (European Economic Area, North America, Australia, Japan); user-generated content is stored in the organisation's region of choice, and personal data is stored on a server in the US on GCP. Hosting is customer-choice with EEA, US, AU, JP (North America is read as US, which is an interpretation). The legal operator entity is not confirmed."
+sources:
+  - url: "https://docs.carto.com/get-help/legal-and-compliance"
+    updated_at: 2026-12-05
+  - url: "https://docs.carto.com/faqs/security-and-compliance"
+    updated_at: 2026-12-05
+  - url: https://carto.com/about-us/
+    updated_at: 2026-12-01
+  - url: https://carto.com/privacy/
+    updated_at: 2026-12-02

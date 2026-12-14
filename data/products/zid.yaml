@@ -1,0 +1,24 @@
+id: zid
+name: Zid
+categories: [ecommerce]
+types: [online-shop]
+kind: service
+operator: al-qudrah-al-taqniyah
+website: https://zid.sa
+description: "Saudi e-commerce platform for building and running online stores."
+hosting: []
+dependencies:
+  - org: google
+    role: ai
+    data: content
+    sources: [{ url: https://zid.sa/en/legal/privacy-policy/, updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator name and CR number are from the zid.sa page. The zid.sa page names no storage location or hosting provider, so hosting is not recorded. No sub-processor list is published. The zid.sa legal privacy policy names Google Cloud Vertex AI as data processor for AI features with no region, so Google is recorded as an AI dependency; no Saudi or other storage location is stated."
+sources:
+  - url: https://zid.sa/en/
+    updated_at: 2026-12-02
+  - url: https://zid.sa/en/legal/privacy-policy/
+    updated_at: 2026-12-02

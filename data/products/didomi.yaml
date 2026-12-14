@@ -1,0 +1,30 @@
+id: didomi
+name: Didomi
+categories: [consent]
+types: [consent-management]
+kind: service
+operator: didomi-sas
+website: https://www.didomi.io
+description: Paris-based consent and preference management platform.
+hosting: [DE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Sub-processor page says AWS data centres for raw data are in the EU (Frankfurt, Germany) for the CMP, PMP and DSAR service. Contracting entity AWS EMEA SARL (Luxembourg).
+    sources: [{ url: "https://www.didomi.io/sub-processors", updated_at: 2026-11-25 }]
+  - org: snowflake-computing-netherlands
+    role: hosting
+    data: content
+    notes: Hosts client data for the CMP, PMP and DSAR service; Snowflake servers used by Didomi are in AWS eu-central-1 (Frankfurt).
+    sources: [{ url: "https://www.didomi.io/sub-processors", updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The sub-processor page (July 2026) lists AWS and Snowflake in Frankfurt for CMP, PMP and DSAR, so hosting is DE for that service. Addingwell by Didomi is run by Addingwell SAS with data centres in Belgium (separate service, not added to hosting). The parent group of Snowflake (Snowflake Inc.) is not confirmed. Founding year and funding totals conflict across sources and are unresolved. Data export format is not documented."
+sources:
+  - url: https://www.didomi.io/legal-notice
+    updated_at: 2026-11-25
+  - url: https://www.didomi.io/sub-processors
+    updated_at: 2026-11-25

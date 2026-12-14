@@ -1,0 +1,31 @@
+id: raidboxes-emails
+name: Raidboxes Emails
+brands: [Raidboxes email hosting]
+categories: [mailbox]
+types: [email-provider]
+kind: service
+operator: raidboxes-gmbh
+website: https://raidboxes.io/en/email-hosting/
+description: Email hosting offered by the Raidboxes hosting company.
+hosting: [DE]
+dependencies:
+  - org: heinlein-hosting
+    role: hosting
+    data: content
+    sources: [{ url: "https://raidboxes.io/en/legal/privacy/", updated_at: 2026-12-01 }]
+  - org: team-blue
+    role: hosting
+    data: content
+    sources: [{ url: "https://raidboxes.io/dpa/", updated_at: 2026-12-01 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The company security page says server location is in Germany. Privacy policy names Heinlein Hosting GmbH (mailbox.org, Germany) for email. The sub-processor annex of the DPA (provided on request, not public) says existing mailboxes run on mailbox.org servers in Berlin and new mailboxes are hosted with Register S.p.A. (team.blue, Florence); no storage country is given for Register, so only DE is listed. Raidboxes' web hosting service is not covered here."
+sources:
+  - url: https://raidboxes.io/security
+    updated_at: 2026-11-30
+  - url: https://raidboxes.io/en/legal/legal-notice/
+    updated_at: 2026-11-30
+  - url: https://raidboxes.io/en/legal/privacy/
+    updated_at: 2026-11-30

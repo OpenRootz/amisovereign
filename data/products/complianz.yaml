@@ -1,0 +1,19 @@
+id: complianz
+name: Complianz
+brands: [Complianz GDPR/CCPA Cookie Consent]
+categories: [consent]
+types: [consent-management]
+kind: software
+operator: complianz-bv
+website: https://complianz.io
+description: WordPress plugin for cookie consent and GDPR/CCPA compliance, installed on the site.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+notes: "Plugin is listed as open source on WordPress.org; the licence is not stated in the sources. Operator is a Dutch B.V.; the shareholder structure is not documented."
+sources:
+  - url: https://wordpress.org/plugins/complianz-gdpr/
+    updated_at: 2026-11-25

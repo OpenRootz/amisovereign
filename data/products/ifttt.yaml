@@ -1,0 +1,18 @@
+id: ifttt
+name: IFTTT
+categories: [automation]
+types: [workflow-automation]
+kind: service
+operator: ifttt-inc
+website: https://ifttt.com
+description: Consumer web automation service that links apps and devices through "applets".
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says the service is hosted and operated in the United States, with possible transfers to other countries."
+sources:
+  - url: https://ifttt.ai/privacy
+    updated_at: 2026-11-25

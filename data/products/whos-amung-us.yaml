@@ -1,0 +1,18 @@
+id: whos-amung-us
+name: "whos.amung.us"
+categories: [analytics]
+types: [web-analytics]
+kind: service
+operator: whos-amung-us
+website: https://whos.amung.us
+description: "Real-time visitor counter for websites."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://whos.amung.us/legal/terms/
+    updated_at: 2026-12-14

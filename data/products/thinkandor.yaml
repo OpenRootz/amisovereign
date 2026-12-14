@@ -1,0 +1,20 @@
+id: thinkandor
+name: ThinkAndor
+categories: [healthcare]
+types: [telehealth, medical-scribe]
+kind: service
+operator: andor-health
+website: https://andorhealth.com/thinkandor
+description: Configurable virtual health and agentic AI platform for care teams (telehealth, ambient documentation).
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Press items on the Microsoft partnership (2022) say ThinkAndor works with Microsoft Azure and Teams, and Andor uses Azure Health Data Services MedTech for device data. A 2024 report also mentions Google Cloud partnerships. These are integration statements, not a documented hosting location, so no dependency or region is recorded. The Andor homepage names no storage location and no sub-processor list is published."
+sources:
+  - url: https://andorhealth.com/thinkandor
+    updated_at: 2026-11-26
+  - url: https://prnewswire.com/news-releases/andor-health-and-microsoft-partner-to-extend-virtual-care-to-include-hospital-at-home-301502505.html
+    updated_at: 2026-11-26

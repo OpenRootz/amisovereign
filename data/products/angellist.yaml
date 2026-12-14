@@ -1,0 +1,33 @@
+id: angellist
+name: AngelList
+brands: [AngelList Venture]
+categories: [banking]
+kind: service
+operator: al-advisors-management
+website: https://www.angellist.com
+description: Platform for venture funds, syndicates and startup investing infrastructure.
+hosting: [US]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://stack.angellist.com/security
+        updated_at: 2026-11-26
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Listed as a hosting and data-storage subprocessor on the AngelList Trust Center."
+    sources:
+      - url: https://trust-portal.angellist.com/
+        updated_at: 2026-11-26
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Security page says AngelList runs on Google Cloud Platform using servers in Iowa and other US regions. AWS is also named as a hosting subprocessor on the Trust Center. AngelList Venture was renamed AngelList in 2022. The job-board side was split off as Wellfound and is not covered here."
+sources:
+  - url: https://venture.angellist.com/terms
+    updated_at: 2026-11-26
+  - url: https://stack.angellist.com/security
+    updated_at: 2026-11-26

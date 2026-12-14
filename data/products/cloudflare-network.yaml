@@ -1,0 +1,35 @@
+id: cloudflare-network
+name: Cloudflare CDN and Workers
+brands: [Cloudflare CDN, Cloudflare Workers]
+categories: [hosting, security]
+types: [cdn, ddos-protection, app-platform]
+kind: service
+operator: cloudflare
+website: https://www.cloudflare.com/network/
+description: Content delivery, edge security and serverless compute on Cloudflare's global network. DNS is covered by the separate cloudflare product.
+hosting: []
+dependencies:
+  - org: google
+    role: other
+    data: content
+    notes: "Services sub-processor page lists Google for Developer Platform (Workers) with processing locations EEA, United States, Australia, India"
+    sources: [{ url: https://www.cloudflare.com/gdpr/subprocessors/cloudflare-services, updated_at: 2026-12-02 }]
+  - org: oracle
+    role: hosting
+    data: content
+    notes: "Services sub-processor page lists Oracle for Developer Platform and Cache Reserve with multiple processing regions"
+    sources: [{ url: https://www.cloudflare.com/gdpr/subprocessors/cloudflare-services, updated_at: 2026-12-02 }]
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: 'Traffic is processed at edge locations in 100+ countries (348 cities per Cloudflare''s network page), so there is no single data location. Cloudflare''s GDPR FAQ says metadata about customers'' activity is processed in its data centres in the US and Europe for a limited period; this covers metadata only and is not recorded as hosting. The GDPR trust page (cloudflare.com/trust-hub/gdpr) says metadata is "processed on behalf of our customers in our data centers in the United States and Europe" and that most data stays on edge servers; this is processing wording, not storage of customer data. The Data Localization Suite offers controls over where traffic is inspected, keys stored and logs retained. The services sub-processor page lists Google and Oracle with processing regions for Developer Platform and Cache Reserve; these are processing locations, not stated storage. Cloudflare terminates TLS, so it can read content unless the customer uses end-to-end encryption; encryption is transport-level only. Hosting is edge-only and not recorded.'
+sources:
+  - url: https://www.cloudflare.com/gdpr/subprocessors/cloudflare-services
+    updated_at: 2026-12-02
+  - url: https://www.cloudflare.com/network/
+    updated_at: 2026-11-25
+  - url: https://developers.cloudflare.com/data-localization/
+    updated_at: 2026-11-25
+  - url: https://www.cloudflare.com/trust-hub/gdpr/
+    updated_at: 2026-11-26

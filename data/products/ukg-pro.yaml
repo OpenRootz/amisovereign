@@ -1,0 +1,30 @@
+id: ukg-pro
+name: UKG Pro
+brands: [UltiPro]
+categories: [hr]
+types: [hr-suite]
+kind: service
+operator: ukg
+website: https://www.ukg.com
+description: HR, payroll and workforce management suite (formerly Ultimate Software UltiPro).
+hosting: [US, CA, BE, NL]
+hosting_mode: customer-choice
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.ukg.com/sites/default/files/2026-03/Online-Subprocessor-PDF-3-10-2026-2.pdf", updated_at: 2026-11-26 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "UKG publishes an online subprocessor list (PDF). Sub-processor list (March 2026): Google hosts UKG Pro Pay and People Center, with location depending on the chosen infrastructure in the US, Canada, Belgium and the Netherlands; the SOC 3 report lists Google Cloud regions us-east1, us-east4, us-central1 and northamerica-northeast1/2, with Pro WFM also in Australia and Europe (Belgium, Germany, Netherlands)."
+sources:
+  - url: "https://en.wikipedia.org/wiki/UKG"
+    updated_at: 2026-11-25
+  - url: "https://www.ukg.com/sites/default/files/2026-09/Online-Subprocessor-PDF-09-29-2026.pdf"
+    updated_at: 2026-11-25
+  - url: "https://www.ukg.com/sites/default/files/2025-02/UKG-Pro-and-UKG-Pro-Workforce-Management-System-SOC-3-Report_0.pdf"
+    updated_at: 2026-11-26
+  - url: "https://www.ukg.com/sites/default/files/2026-03/Online-Subprocessor-PDF-3-10-2026-2.pdf"
+    updated_at: 2026-11-26

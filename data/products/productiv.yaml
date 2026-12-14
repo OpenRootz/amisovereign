@@ -1,0 +1,28 @@
+id: productiv
+name: Productiv
+categories: [it-management]
+types: [saas-management]
+kind: service
+operator: productiv
+website: https://getproductiv.com
+description: SaaS management platform that tracks software spend and usage.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://productiv.com/partners/aws/", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy names no hosting providers or regions. Productiv runs on AWS infrastructure (trust centre lists AWS); the production region is not stated (developer docs show a us-west-2 upload bucket only as an example). An archived copy (Aug 2025) of Productiv's security assurance page says all production and backup services are hosted within the continental US, so hosting is US."
+sources:
+  - url: "https://getproductiv.com/privacy-policy"
+    updated_at: 2026-11-25
+  - url: "https://productiv.com/security-assurance"
+    updated_at: 2026-11-26
+  - url: "https://productiv.com/partners/aws/"
+    updated_at: 2026-11-26
+  - url: "https://web.archive.org/web/20250819045021/https://productiv.com/security-assurance/"
+    updated_at: 2025-08-19

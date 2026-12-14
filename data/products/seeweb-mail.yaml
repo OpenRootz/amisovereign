@@ -1,0 +1,22 @@
+id: seeweb-mail
+name: Seeweb Mail
+categories: [mailbox]
+types: [email-provider]
+kind: service
+operator: seeweb-srl
+website: https://www.seeweb.it/en/products/cloud-mail
+description: Cloud email hosting service from Italy.
+hosting: [IT]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Seeweb homepage names its Italian data centres (Milan, Frosinone) plus Sofia and Lugano without tying them to mail. Seeweb's archived about-us and european-cloud pages say it operates its cloud on four proprietary data centres in Milan and Frosinone (Italy), with DR and backup in Europe. Supplier named in the terms is SEEWEB srl; its registered seat is not documented."
+sources:
+  - url: "https://web.archive.org/web/20260717233246/https://www.seeweb.it/en/company/european-cloud"
+    updated_at: 2026-07-17
+  - url: "https://web.archive.org/web/20260718001740/https://www.seeweb.it/en/company/about-us"
+    updated_at: 2026-07-18
+  - url: https://www.seeweb.it/en/terms-and-conditions
+    updated_at: 2026-11-30

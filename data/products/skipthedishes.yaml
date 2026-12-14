@@ -1,0 +1,22 @@
+id: skipthedishes
+name: SkipTheDishes
+categories: [hospitality]
+types: [food-delivery]
+kind: service
+operator: just-eat-takeaway
+website: https://www.skipthedishes.com
+description: Food delivery marketplace based in Winnipeg, Canada, a division of Just Eat Takeaway.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Acquired by Just Eat in 2016; part of Just Eat Takeaway after the 2020 merger; brand shortened to Skip in October 2024. Parent taken over by Prosus (completed October 2025). Privacy policy names Stripe as payment processor and says hosting is done by unnamed service providers; no storage countries are stated, so hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/SkipTheDishes
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Just_Eat_Takeaway
+    updated_at: 2026-11-25
+  - url: https://www.skipthedishes.com/privacy
+    updated_at: 2026-11-26

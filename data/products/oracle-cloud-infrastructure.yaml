@@ -1,0 +1,20 @@
+id: oracle-cloud-infrastructure
+name: Oracle Cloud Infrastructure
+brands: [OCI]
+categories: [hosting]
+types: [cloud-platform]
+kind: service
+operator: oracle
+website: https://www.oracle.com/cloud/
+description: Oracle's public cloud for compute, database and storage, with regions in many countries.
+hosting: [US, CA, BR, MX, DE, ES, GB, IN, AU, JP, AE, ZA]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Countries are the main commercial regions from Oracle's public cloud regions page; the list is partial. Sovereign and government realms are isolated and not all are listed. Oracle NetSuite already runs on OCI."
+sources:
+  - url: https://www.oracle.com/cloud/cloud-regions/
+    updated_at: 2026-11-25

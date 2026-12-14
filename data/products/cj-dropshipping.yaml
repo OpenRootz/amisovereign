@@ -1,0 +1,19 @@
+id: cj-dropshipping
+name: "CJdropshipping"
+brands: [CJ Dropshipping, CJ Mall]
+categories: [ecommerce, shipping]
+types: [dropshipping, fulfilment]
+kind: service
+operator: yiwu-cujia-trade
+website: https://cjdropshipping.com
+description: "Dropshipping and fulfilment platform connecting online sellers with product suppliers and warehouses."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The company's own page lists warehouses in several countries. No hosting statement for customer data exists: the user agreement, privacy policy and homepage state no storage location, and no sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://cjdropshipping.com/user-agreement/en
+    updated_at: 2026-12-01

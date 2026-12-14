@@ -1,0 +1,24 @@
+id: planday
+name: Planday
+categories: [hr]
+types: [shift-planning]
+kind: service
+operator: xero
+website: https://www.planday.com
+description: Employee scheduling and workforce management platform, Copenhagen-based.
+hosting: [EU, GB]
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Xero subsidiary since 2021 (announced March 2021). Help centre: data residency and processing in the Planday environment is in the EU/UK per the DPA (EU country and provider not named). Hosting is not recorded."
+sources:
+  - url: "https://planday.com/blog/planday-to-be-acquired-by-xero"
+    updated_at: 2026-11-25
+  - url: "https://blog.xero.com/news-events/xero-to-acquire-planday/"
+    updated_at: 2026-11-25
+  - url: "https://help.planday.com/en/articles/872177-connect-planday-to-ai-assistants-faqs-and-troubleshooting"
+    updated_at: 2026-11-26
+  - url: "https://help.planday.com/en/articles/69484-information-and-data-security-in-planday"
+    updated_at: 2026-11-26

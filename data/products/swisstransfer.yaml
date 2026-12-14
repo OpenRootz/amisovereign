@@ -1,0 +1,18 @@
+id: swisstransfer
+name: SwissTransfer
+categories: [cloud-storage]
+types: [file-transfer]
+kind: service
+operator: infomaniak
+website: https://www.swisstransfer.com
+description: Free file transfer service for large files.
+hosting: [CH]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Site states files are stored in Switzerland and it is run by Infomaniak. Operator is Infomaniak Network SA."
+sources:
+  - url: https://www.swisstransfer.com/en-ch
+    updated_at: 2026-11-30

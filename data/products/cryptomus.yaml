@@ -1,0 +1,20 @@
+id: cryptomus
+name: Cryptomus
+categories: [payments]
+types: [crypto-payments]
+kind: service
+operator: xeltox-enterprises
+website: https://cryptomus.com
+description: Cryptocurrency payment processing and exchange service for merchants and users.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The operator entity comes from FINTRAC's October 2025 penalty release, which names Xeltox as the money services business; the Cryptomus terms do not name the entity. The terms say disputes are governed by the law of the country where the Company is registered (not named). Heleket is a possible sister brand, not confirmed. The privacy policy at cryptomus.com/privacy names no storage country or hosting provider and no sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://fintrac-canafe.canada.ca/new-neuf/nr/2025-10-22-eng?hl=en-GB
+    updated_at: 2026-12-02
+  - url: https://cryptomus.com/tos
+    updated_at: 2026-12-02

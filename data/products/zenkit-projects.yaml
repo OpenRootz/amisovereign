@@ -1,0 +1,27 @@
+id: zenkit-projects
+name: Zenkit Projects
+brands: [Zenkit]
+categories: [project-management]
+types: [project-management]
+kind: service
+operator: axonic-gmbh
+website: https://zenkit.com/en/projects/
+description: Project and work management app from Zenkit.
+hosting: [DE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://zenkit.com/gdpr/", updated_at: 2026-11-30 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "GDPR page says servers are in Germany and content is stored exclusively in Germany, on Amazon Web Services in Frankfurt (AWS Luxembourg contractual partner). Zenkit is a venture of Axonic GmbH per site footer."
+sources:
+  - url: https://zenkit.com/gdpr/
+    updated_at: 2026-11-30
+  - url: https://zenkit.com/security-practices/
+    updated_at: 2026-11-30
+  - url: https://zenkit.com/en/legal-notice
+    updated_at: 2026-11-30

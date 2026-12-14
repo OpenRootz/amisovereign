@@ -1,0 +1,30 @@
+id: podium
+name: "Podium"
+categories: [marketing]
+types: [local-reputation]
+kind: service
+operator: podium
+website: https://www.podium.com
+description: "Business messaging, reviews and payments software for local businesses."
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://trust.podium.com/", updated_at: 2026-11-26 }]
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    sources: [{ url: "https://trust.podium.com/", updated_at: 2026-11-26 }]
+hosting: [US]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting locations and sub-processors are not documented in the privacy policy. Legal centre: services are mainly hosted in the US; the trust centre lists AWS and Cloudflare for cloud infrastructure and Anthropic and Datadog as sub-processors."
+sources:
+  - url: "https://en.wikipedia.org/wiki/Podium_(company)"
+    updated_at: 2026-11-25
+  - url: "https://legal.podium.com/?scid=7011P000000ooQvQAI"
+    updated_at: 2026-11-26
+  - url: "https://trust.podium.com/"
+    updated_at: 2026-11-26

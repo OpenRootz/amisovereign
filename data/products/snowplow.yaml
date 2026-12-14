@@ -1,0 +1,25 @@
+id: snowplow
+name: Snowplow
+categories: [analytics]
+types: [customer-data]
+kind: service
+operator: snowplow-analytics-ltd
+website: https://snowplow.io
+description: Event data pipeline and analytics platform that collects first-party behavioural data for warehouses.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Snowplow sub-processor list says cloud hosting runs on AWS with the region chosen by the customer.
+    sources: [{ url: https://snowplow.io/subprocessors, updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: open-core
+self_hostable: true
+data_export: unknown
+notes: 'Cloud deployments use AWS with a customer-selected region; the sub-processor list at snowplow.io/subprocessors names AWS for "Hosting and storage systems" with location "Selected by customer" and gives no default region or country list. The DPA limits the customer choice to the UK or EEA without naming countries. The Snowflake/Databricks help articles concern the customer''s own warehouse, not Snowplow hosting. Open-source pipeline exists alongside the paid cloud (open-core); licence is not documented. Support entities in the UK, US and Australia see support data. No countries can be set, so hosting is not recorded.'
+sources:
+  - url: https://snowplow.io/subprocessors
+    updated_at: 2026-12-02
+  - url: https://snowplow.io/legal/
+    updated_at: 2026-12-02

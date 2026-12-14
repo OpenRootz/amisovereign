@@ -1,0 +1,20 @@
+id: octopus-deploy
+name: Octopus Deploy
+categories: [developer]
+types: [ci-cd]
+kind: software
+operator: octopus-deploy
+website: https://octopus.com
+description: Release and deployment automation server that the customer installs and runs.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: The hosted Octopus Cloud offering is not covered here. The vendor's privacy policy says sub-processors are listed on its Trust Centre.
+sources:
+  - url: https://octopus.com/company/
+    updated_at: 2026-11-25
+  - url: https://octopus.com/legal/privacy
+    updated_at: 2026-11-25

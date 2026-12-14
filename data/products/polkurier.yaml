@@ -1,0 +1,18 @@
+id: polkurier
+name: Polkurier.pl
+categories: [shipping]
+types: [shipping-platform]
+kind: service
+operator: magnat-net-pl-sp-z-o-o
+website: https://www.polkurier.pl
+description: Polish online portal for booking courier, express, pallet and international parcel shipments, comparing several carriers and integrating with marketplaces such as Allegro.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator from the site's legal details. Page title says 9 carriers, body says 11. No Polkurier sub-processor list is published. Hosting and sub-processors are not documented."
+sources:
+  - url: https://www.polkurier.pl/
+    updated_at: 2026-12-01

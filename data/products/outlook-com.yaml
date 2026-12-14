@@ -1,0 +1,24 @@
+id: outlook-com
+name: Outlook.com
+categories: [mailbox]
+types: [email-provider]
+kind: service
+operator: microsoft
+website: https://outlook.live.com
+description: Microsoft's consumer email service.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Microsoft's 2017 Outlook.com post says accounts are placed in data centres automatically at sign-up, and moved when the owner's main residence changes. Microsoft's general privacy statement, which covers consumer services, lists major data-centre countries (Australia, Austria, Brazil, Canada, Finland, France, Germany, Hong Kong, India, Ireland, Japan, Korea, Luxembourg, Malaysia, the Netherlands, Singapore, South Africa, UK, US) and says primary storage is typically in the user's region or the US, but names no location for Outlook.com mailboxes. The Microsoft data-location page covers business services only, and Microsoft's Online Services subprocessor PDF gives no Outlook storage locations. Microsoft's German privacy page says 'Die EU-Datengrenze von Microsoft ermöglicht es Kunden, ihre Daten innerhalb der EU zu speichern und zu verarbeiten', which is for Microsoft cloud customers and does not cover Outlook.com consumer mailboxes. Hosting is not recorded. Export options (for example PST or the privacy dashboard) are not confirmed."
+sources:
+  - url: https://www.microsoft.com/en-us/privacy/privacystatement
+    updated_at: 2026-12-02
+  - url: https://en.wikipedia.org/wiki/Outlook.com
+    updated_at: 2026-11-25
+  - url: https://blogs.microsoft.com/on-the-issues/2017/10/27/optimizing-outlook-com-ensure-data-close-customers/
+    updated_at: 2026-11-25
+  - url: https://www.microsoft.com/en-us/trustcenter/privacy/data-management/data-location
+    updated_at: 2026-11-25

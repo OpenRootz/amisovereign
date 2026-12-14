@@ -1,0 +1,29 @@
+id: laserfiche
+name: Laserfiche
+categories: [cloud-storage]
+types: [document-management]
+kind: service
+operator: compulink-management-center
+website: https://www.laserfiche.com
+description: "Enterprise content management and workflow automation with Laserfiche Cloud."
+hosting: [US, CA, IE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "AWS is named in a third-party clause sample only and is not confirmed on Laserfiche's own pages."
+    sources: [{ url: https://www.lawinsider.com/clause/data-center-region, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy notice says Laserfiche Cloud data centers are located in the United States, Canada and Ireland. It does not say which region a given customer is placed in, so no customer choice is recorded. The trust page cites regional infrastructure for GDPR (EU), CCPA (US) and PIPEDA (Canada). Its enhanced encryption applies to the Laserfiche Cloud U.S. Region."
+sources:
+  - url: https://www.lawinsider.com/clause/data-center-region
+    updated_at: 2026-11-25
+  - url: https://www.prnewswire.com/ae/news-releases/laserfiche-announces-launch-of-cloud-document-management-and-process-automation-solution-to-emea-region-supports-digital-resiliency-strategies-892890271.html
+    updated_at: 2026-11-25
+  - url: https://www.laserfiche.com/privacy/
+    updated_at: 2026-11-26
+  - url: https://www.laserfiche.com/products/trust-security/
+    updated_at: 2026-11-26

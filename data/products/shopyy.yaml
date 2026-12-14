@@ -1,0 +1,21 @@
+id: shopyy
+name: Shopyy
+brands: [SHOPYY]
+categories: [ecommerce, cms]
+types: [online-shop, site-builder]
+kind: service
+operator: xiamen-zhongheng-tianxia-network-technology
+website: https://www.shopyy.com
+description: SaaS website builder and online shop system for cross-border sellers.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator named on the Shopyy homepage, about and contact pages. Data location is not documented in public sources, so hosting is not recorded."
+sources:
+  - url: https://www.shopyy.com/
+    updated_at: 2026-12-02
+  - url: https://www.shopyy.com/aboutus.html
+    updated_at: 2026-12-02

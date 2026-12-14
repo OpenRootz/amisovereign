@@ -1,0 +1,19 @@
+id: maptek-vulcan
+name: Maptek Vulcan
+brands: [Vulcan]
+categories: [mining]
+types: [mine-planning, geological-modelling]
+kind: software
+operator: maptek
+website: https://www.maptek.com
+description: General mine planning and geological modelling software package.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: Installed software; first released in 1984 per vendor history. Operated by Maptek Pty Ltd.
+sources:
+  - url: https://en.wikipedia.org/wiki/Maptek
+    updated_at: 2026-11-25

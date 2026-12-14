@@ -1,0 +1,18 @@
+id: american-express
+name: American Express
+categories: [payments]
+types: [card-network]
+kind: service
+operator: american-express
+website: https://www.americanexpress.com
+description: Charge and credit card network and payment services.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy pages redirect to the Amex privacy centre, which gives no storage location. No sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/American_Express
+    updated_at: 2026-12-01

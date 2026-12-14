@@ -1,0 +1,20 @@
+id: sailthru
+name: "Sailthru"
+categories: [marketing, email-sending]
+types: [customer-engagement, newsletter]
+kind: service
+operator: zeta-global
+website: https://www.zetaglobal.com/sailthru/
+description: "Email and cross-channel marketing for media and retail."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://www.zetaglobal.com/sailthru/
+    updated_at: 2026-12-14
+  - url: https://www.zetaglobal.com/privacy-policy/
+    updated_at: 2026-12-14

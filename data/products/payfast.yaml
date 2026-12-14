@@ -1,0 +1,21 @@
+id: payfast
+name: PayFast
+brands: [Payfast by Network]
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: payfast-pty-ltd
+website: https://payfast.io
+description: South African online payment gateway for merchants.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Terms say data may be transferred to affiliates and third parties inside or outside the territory, without naming hosting locations or providers. The privacy notice says data 'may be transferred, stored and processed' in other countries and that servers are in a secure facility, but names no country or provider. No sub-processor list is published. The Network International link is not confirmed by the terms. Hosting is not recorded."
+sources:
+  - url: https://payfast.io/terms-and-conditions/
+    updated_at: 2026-12-01
+  - url: https://payfast.io/privacy-policy/
+    updated_at: 2026-12-02

@@ -1,0 +1,33 @@
+id: monday-com
+name: monday.com
+brands: [monday, monday work management]
+categories: [project-management]
+types: [project-management]
+kind: service
+operator: monday-com
+website: https://monday.com
+description: Work management platform for project, task and workflow tracking.
+hosting: [US, EU, AU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Amazon Web Services EMEA SARL listed as the core infrastructure provider in all regions.
+    sources: [{ url: https://monday.com/l/privacy/sub-processors-subsidiaries-support/, updated_at: 2026-11-25 }]
+  - org: google
+    role: hosting
+    data: content
+    notes: Google Cloud EMEA Limited for WorkCanvas, monday code and WorkAssets.
+    sources: [{ url: https://monday.com/l/privacy/sub-processors-subsidiaries-support/, updated_at: 2026-11-25 }]
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    sources: [{ url: https://monday.com/l/privacy/sub-processors-subsidiaries-support/, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "An account is assigned to a primary region (EU, US or APAC/AU). The EU country is not named in the sources, so it is recorded as EU. Only Enterprise EU-region customers have data solely in the EU, according to the sub-processor pages. The regional sub-processor pages conflict in places."
+sources:
+  - url: https://monday.com/l/privacy/sub-processors-subsidiaries-support/
+    updated_at: 2026-11-25

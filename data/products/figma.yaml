@@ -1,0 +1,30 @@
+id: figma
+name: Figma
+brands: [FigJam]
+categories: [design]
+types: [ui-design, whiteboard]
+kind: service
+operator: figma
+website: https://www.figma.com
+description: Browser-based collaborative interface design and whiteboarding tool (Figma and FigJam).
+hosting: [US, DE, IE]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.figma.com/sub-processors/
+        updated_at: 2026-11-25
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Default storage is the United States. EU hosting is limited to Enterprise plans and covers only part of file data (not comments, plugins, file names, fonts or thumbnails per current help article); the EU region runs on AWS eu-central-1 with eu-west-1 for data recovery. Sub-processor list also names Cloudflare, Snowflake, Datadog and others.
+sources:
+  - url: https://www.figma.com/legal/privacy/
+    updated_at: 2026-11-25
+  - url: https://help.figma.com/hc/en-us/articles/15643274574871
+    updated_at: 2026-11-25
+  - url: https://www.figma.com/sub-processors/
+    updated_at: 2026-11-25

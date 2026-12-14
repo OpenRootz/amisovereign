@@ -1,0 +1,18 @@
+id: kashoo
+name: Kashoo
+categories: [accounting]
+types: [bookkeeping]
+kind: service
+operator: kashoo-systems
+website: https://kashoo.com
+description: Cloud accounting software for small businesses.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting locations are not documented in public sources, and no sub-processor list is published."
+sources:
+  - url: https://kashoo.com/about
+    updated_at: 2026-11-26

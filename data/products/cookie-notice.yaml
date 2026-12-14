@@ -1,0 +1,30 @@
+id: cookie-notice
+name: Cookie Notice
+brands: [Cookie Compliance]
+categories: [consent]
+types: [consent-management]
+kind: service
+operator: hu-manity-rights-inc
+website: https://hu-manity.co
+description: WordPress cookie notice plugin connected to the Hu-manity.co Cookie Compliance consent platform.
+hosting: [IE, US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://wordpress.org/plugins/cookie-notice/
+        updated_at: 2026-12-02
+encryption: unknown
+open_source: clients
+license: MIT
+self_hostable: false
+data_export: unknown
+notes: "Plugin is MIT licensed (per the plugin readme); the Hu-manity.co service is not open source. Privacy policy: account and consent data processed in the EU (AWS Ireland region); non-US user data transferred to and processed in the United States. Payment card details handled by Braintree (not listed as a dependency). Plugin author on WordPress.org is 'Humanityco'."
+sources:
+  - url: https://wordpress.org/plugins/cookie-notice/
+    updated_at: 2026-12-02
+  - url: https://plugins.svn.wordpress.org/cookie-notice/trunk/readme.txt
+    updated_at: 2026-12-02
+  - url: https://hu-manity.co/privacy-policy
+    updated_at: 2026-12-02

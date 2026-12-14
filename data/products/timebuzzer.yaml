@@ -1,0 +1,22 @@
+id: timebuzzer
+name: timeBuzzer
+categories: [scheduling]
+types: [time-tracking]
+kind: service
+operator: timebuzzer-gmbh
+website: https://timebuzzer.com
+description: Time tracking and project time reporting tool.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Security page says all data is hosted in ISO 27001 certified data centres and that Germany was deliberately chosen as server location. The data centre operator is not named on the page; a subcontractor list is offered on request."
+sources:
+  - url: https://timebuzzer.com/security
+    updated_at: 2026-11-30
+  - url: https://timebuzzer.com/imprint/
+    updated_at: 2026-11-30
+  - url: https://timebuzzer.com/privacy/
+    updated_at: 2026-11-30

@@ -1,0 +1,21 @@
+id: iij-gio
+name: IIJ GIO
+brands: [IIJ GIO Cloud, IIJ Data Center Service]
+categories: [hosting]
+types: [cloud-platform, managed-cloud]
+kind: service
+operator: iij
+website: https://www.iij.ad.jp/en/
+description: Cloud and data-centre hosting services from Internet Initiative Japan.
+hosting: [JP]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting in JP is based on IIJ's data-centre catalogue listing sites across Japan. The exact sites used for GIO cloud are not confirmed, and the company also mentions one site abroad in a 21-site total. Pricing and region choice are not documented."
+sources:
+  - url: https://cloud.watch.impress.co.jp/docs/cdc/catalog/1520907.html
+    updated_at: 2026-12-01
+  - url: https://www.iij.ad.jp/en/datacenter/museum/history.html
+    updated_at: 2026-12-01

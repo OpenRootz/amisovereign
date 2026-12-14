@@ -1,0 +1,20 @@
+id: sendheap
+name: Sendheap
+categories: [marketing, email-sending]
+types: [shop-marketing, newsletter]
+kind: service
+operator: tekrom-teknoloji
+website: https://www.sendheap.com
+description: Omnichannel marketing automation SaaS for e-commerce sites that sends email, SMS, WhatsApp and push messages on order and cart events.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The homepage, about page and KVKK notice state no hosting locations, and no sub-processor list is published. Heap's sub-processor pages concern a different product."
+sources:
+  - url: https://www.sendheap.com/hakkimizda
+    updated_at: 2026-12-02
+  - url: https://www.sendheap.com/kvkk-aydinlatma-metni
+    updated_at: 2026-12-02

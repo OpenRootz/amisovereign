@@ -1,0 +1,20 @@
+id: timing
+name: Timing
+categories: [scheduling]
+types: [time-tracking]
+kind: software
+operator: timing-software-gmbh
+website: https://timingapp.com
+description: Automatic time tracking app for Mac.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Desktop app; hosting not applicable beyond the operator's own services. The privacy page is cited for the operator name only."
+sources:
+  - url: https://timingapp.com/imprint
+    updated_at: 2026-11-30
+  - url: https://timingapp.com/privacy
+    updated_at: 2026-11-30

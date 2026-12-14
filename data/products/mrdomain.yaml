@@ -1,0 +1,21 @@
+id: mrdomain
+name: MrDomain
+brands: [DonDominio]
+categories: [dns]
+types: [domain-registrar]
+kind: service
+operator: soluciones-corporativas-ip
+website: https://www.mrdomain.com
+description: Domain registrar service run by Soluciones Corporativas IP, S.L. (DonDominio).
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "mrdomain.com redirects to dondominio.com. The DonDominio footer names Soluciones Corporativas IP, SL, and the API terms name the same company for DonDominio and MrDomain. No storage location or sub-processor list is documented for MrDomain. The DonDominio hosting page says its servers are in Spain, but that describes the web hosting plans DonDominio sells, not domain registration data. Hosting is not recorded."
+sources:
+  - url: https://www.dondominio.com/
+    updated_at: 2026-12-01
+  - url: https://www.dondominio.com/en/legal/46/terms-of-use-for-the-application-programming-interface-api-of-dondominio--mrdomain
+    updated_at: 2026-12-01

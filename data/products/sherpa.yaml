@@ -1,0 +1,21 @@
+id: sherpa
+name: Sherpa
+brands: [Sherpa Sender]
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: sherpa-aust
+website: https://www.sherpa.net.au
+description: Australian on-demand same-day courier and delivery platform for businesses, with a consumer app (Sherpa Sender) and integrations with shipping platforms.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The terms name Sherpa (Aust) Pty Ltd (ABN 24 168 403 307) and state no data storage location. The privacy policy says parties that store data are located outside Australia, without naming countries or providers, so hosting is not recorded. Sub-processor lists of other companies named Sherpa (joinsherpa.com, Aline) do not apply."
+sources:
+  - url: https://www.sherpa.net.au/terms
+    updated_at: 2026-12-02
+  - url: https://www.sherpa.net.au/privacy-policy
+    updated_at: 2026-12-02

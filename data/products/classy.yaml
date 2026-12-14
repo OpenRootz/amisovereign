@@ -1,0 +1,21 @@
+id: classy
+name: Classy
+brands: [GoFundMe Pro]
+categories: [nonprofit]
+types: [donations]
+kind: service
+operator: gofundme
+website: https://pro.gofundme.com
+description: Donation and fundraising platform for nonprofits, now sold as GoFundMe Pro.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is GoFundMe, Inc. for US users (other regions contract with other GoFundMe entities). Acquired by GoFundMe in 2022 (secondary sources). The privacy notice states that the Services are hosted in the United States. It also says data may be processed in the United States, India, Poland and Argentina and may be stored in Argentina and India; those are recorded as may-be only, since processing is not storage."
+sources:
+  - url: https://pro.gofundme.com/c/legal/terms/
+    updated_at: 2026-12-02
+  - url: https://pro.gofundme.com/c/legal/privacy-notice/
+    updated_at: 2026-12-02

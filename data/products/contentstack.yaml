@@ -1,0 +1,31 @@
+id: contentstack
+name: Contentstack
+categories: [cms]
+types: [headless-cms]
+kind: service
+operator: contentstack
+website: https://www.contentstack.com
+description: Enterprise headless CMS with regional data residency on AWS, Azure and Google Cloud.
+hosting: [US, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.contentstack.com/docs/administration/about-regions, updated_at: 2026-11-25 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://www.contentstack.com/docs/administration/about-regions, updated_at: 2026-11-25 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://www.contentstack.com/docs/administration/about-regions, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Seven regions are listed (AWS North America, Europe, Australia; Azure North America, Europe; GCP North America, Europe). The customer picks the region at stack creation. The European data-centre country is not confirmed (Netherlands and Frankfurt are reported by secondary sources; Azure Europe support is contradictory), so no EU code is listed. Australia primary is Sydney."
+sources:
+  - url: https://www.contentstack.com/docs/administration/about-regions
+    updated_at: 2026-11-25

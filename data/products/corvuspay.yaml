@@ -1,0 +1,20 @@
+id: corvuspay
+name: CorvusPay
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: corvus-pay
+website: https://www.corvuspay.com
+description: Croatian internet payment gateway and PSD2 payment-initiation provider for web shops.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Licensed by the Croatian National Bank for payment initiation under PSD2 per the site. The privacy notice says personal data is processed in Croatia or EU member states and may be transferred outside the EU; that is processing rather than storage, so hosting is not recorded. No sub-processor list is published."
+sources:
+  - url: https://www.corvuspay.com/
+    updated_at: 2026-12-02
+  - url: https://www.corvuspay.com/kontakt/
+    updated_at: 2026-12-02

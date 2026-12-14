@@ -1,0 +1,26 @@
+id: digify
+name: Digify
+brands: [Digify - Digital Downloads, Trustio Digital Downloads, Madgic Digify]
+categories: [ecommerce]
+types: [digital-products]
+kind: service
+operator: icommerce-viet-nam-co-ltd
+website: https://apps.shopify.com/madgic-digify
+description: Digify is a Shopify app published by Madgic for selling and delivering digital downloads from a Shopify store.
+hosting: [SG]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - { url: https://orichi.info/privacy-policy/, updated_at: 2026-12-02 }
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Developer is shown as Madgic on the Shopify App Store listing. The privacy policy linked from that listing (orichi.info/privacy-policy) names ICOMMERCE VIET NAM CO., LTD as the legal entity providing the apps; the link from the Digify listing to that policy is the basis for the operator. The listing title differs by locale (Trustio Digital Downloads). No owner source. The orichi.info privacy policy states 'our data is hosted in Singapore' and its sub-processor table lists AWS for hosting of all app data with location Singapore, so hosting is SG with AWS as dependency."
+sources:
+  - url: https://apps.shopify.com/madgic-digify
+    updated_at: 2026-12-02
+  - url: https://orichi.info/privacy-policy/
+    updated_at: 2026-12-02

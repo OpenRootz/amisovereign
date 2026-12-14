@@ -1,0 +1,20 @@
+id: shipsy
+name: "Shipsy"
+categories: [shipping]
+types: [freight-software, last-mile]
+kind: service
+operator: llama-logisol
+website: https://shipsy.io
+description: "Gurugram-based SaaS for shipment, delivery and transport management used by logistics operators and shippers."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operating entity name taken from the privacy policy. The policy says data is processed at the company offices and may be kept on computers outside the user's jurisdiction, with no named country or provider. Trust centre question SEC-59 'In what countries is Customer Data stored or processed?' is answered 'stored and processed in the designated deployment region for each customer', and the privacy section says 'Data stays in your chosen region'. The trust centre says the customer selects the cloud provider and deployment region but lists no regions, so hosting is not recorded."
+sources:
+  - url: https://shipsy.io/privacy-policy
+    updated_at: 2026-12-01
+  - url: https://trust.shipsy.io/
+    updated_at: 2026-12-05

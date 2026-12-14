@@ -1,0 +1,20 @@
+id: buckaroo
+name: Buckaroo
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: buckaroo-bv
+website: https://www.buckaroo.eu
+description: Dutch payment service provider offering online payment methods, payment processing and payouts to merchants.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy statement names no hosting location or sub-processors and says data may go to affiliated companies. The terms also name no storage location. Keensight Capital reportedly took a majority stake in 2021 per Buckaroo's own press item; Keensight's legal seat is not confirmed, so no owner is recorded. Buckaroo publishes no sub-processor list, so hosting is not recorded."
+sources:
+  - url: https://www.buckaroo.eu/privacy-statement
+    updated_at: 2026-12-01
+  - url: https://www.buckaroo.eu/large-corporations/blog/keensight-capital-acquires-majority-stake-in-buckaroo-from-blackfin-capital
+    updated_at: 2026-12-01

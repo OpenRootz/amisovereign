@@ -1,0 +1,28 @@
+id: weglot
+name: Weglot
+categories: [cms]
+types: [site-translation]
+kind: service
+operator: weglot-sas
+website: https://www.weglot.com
+description: Website translation service that serves translated versions of a site from a dictionary stored on Weglot servers.
+hosting: [EU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://weglot.com/terms/
+        updated_at: 2026-12-01
+      - url: https://trust.weglot.com/
+        updated_at: 2026-12-02
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Terms say the website is hosted on AWS and the dictionary is stored on Weglot servers. The privacy page says data is hosted by a service provider on servers located in the European Union, recorded as EU without a country. The Trust Center lists AWS as infrastructure hosting with the location 'EU or US' (not mapped to specific data), so AWS stays a dependency and the US part is unresolved. Encryption level is not documented."
+sources:
+  - url: https://weglot.com/terms/
+    updated_at: 2026-12-01
+  - url: https://www.weglot.com/privacy
+    updated_at: 2026-12-02

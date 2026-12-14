@@ -1,0 +1,17 @@
+id: liveinternet
+name: "LiveInternet"
+categories: [analytics, cms]
+types: [web-analytics, publishing]
+kind: service
+website: https://www.liveinternet.ru
+description: "Russian visitor counter and blogging service."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "No source names a company or organisation as operator; the site names only the brand. The cited sources do not say where customer data is stored."
+sources:
+  - url: https://www.liveinternet.ru/
+    updated_at: 2026-12-14

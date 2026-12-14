@@ -1,0 +1,20 @@
+id: autoptimize
+name: "Autoptimize"
+categories: [cms]
+types: [wp-performance]
+kind: software
+operator: optimizing-matters
+website: https://autoptimize.com
+description: "WordPress plugin that optimises scripts, styles and images."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: GPL-3.0
+self_hostable: true
+data_export: unknown
+sources:
+  - url: https://autoptimize.com/en/terms-of-service/
+    updated_at: 2026-12-14
+  - url: https://plugins.svn.wordpress.org/autoptimize/trunk/readme.txt
+    updated_at: 2026-12-14

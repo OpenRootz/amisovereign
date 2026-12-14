@@ -1,0 +1,37 @@
+id: jw-player
+name: JW Player
+brands: [JWP Connatix, JW Player video player]
+categories: [video]
+types: [video-hosting]
+kind: service
+operator: jwp-connatix
+website: https://www.jwplayer.com
+description: Video player and hosting platform for publishers, combined with Connatix in a 2024 merger.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://jwx.com/legal/subprocessors/
+        updated_at: 2026-12-02
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources:
+      - url: https://jwx.com/legal/subprocessors/
+        updated_at: 2026-12-02
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is the merged company, with a New York headquarters per the announcement; the legal seat is not confirmed. The JW Player privacy notice (jwx.com/legal/privacy/) says data may be stored and processed in the United States and other countries without a named location. The sub-processor table (jwx.com/legal/subprocessors/) has the column 'Entity Locations'; AWS server hosting lists Seattle, Ohio, Oregon, Ireland and Luxembourg there, and Snowflake 'Data storage' lists Bozeman, MT. Those are entity locations of the sub-processors, not a statement of where product data is stored. AWS and Cloudflare are dependencies; hosting is not recorded."
+sources:
+  - url: https://jwx.com/legal/subprocessors/
+    updated_at: 2026-12-02
+  - url: https://jwx.com/legal/privacy/
+    updated_at: 2026-12-02
+  - url: https://jwplayer.com/?p=25056
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/JW_Player
+    updated_at: 2026-12-01

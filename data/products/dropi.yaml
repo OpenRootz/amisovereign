@@ -1,0 +1,20 @@
+id: dropi
+name: Dropi
+categories: [ecommerce]
+types: [dropshipping]
+kind: service
+operator: dropi-sas
+website: https://www.dropi.co
+description: Dropshipping and e-commerce logistics platform that connects online sellers with suppliers and carriers in Latin America and parts of Europe.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator name taken from a secondary source; the official site does not name the legal entity. The terms page and privacy policy state no storage location, and no sub-processor list is published. The site says it works with carriers in each country but does not list them as sub-processors. Hosting is not recorded."
+sources:
+  - url: https://www.dropi.co/
+    updated_at: 2026-12-01
+  - url: https://empresite.eleconomistaamerica.co/DROPI-SAS.html
+    updated_at: 2026-12-01

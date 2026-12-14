@@ -1,0 +1,19 @@
+id: roistat
+name: Roistat
+categories: [analytics]
+kind: service
+operator: roistat-inc
+website: https://www.roistat.com
+description: Marketing analytics system that combines CRM, advertising channel and website data into reports.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names Roistat, Inc., a Delaware corporation. It says data is stored within or outside the US, and that content 'will be hosted in servers outside of the United States, including Europe, in Roistat’s sole discretion', so no specific country is recorded. Russian origin and a Moscow headquarters are reported by ZoomInfo and Cuspera; the operator is unresolved. A third-party DPA names Roistat as processor but is not a sub-processor list. Hosting is not recorded."
+sources:
+  - url: https://www.roistat.com/privacy/
+    updated_at: 2026-12-01
+  - url: https://www.zoominfo.com/c/roistat/415190880
+    updated_at: 2026-12-01

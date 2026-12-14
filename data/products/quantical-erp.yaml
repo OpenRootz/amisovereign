@@ -1,0 +1,20 @@
+id: quantical-erp
+name: QUANTICAL.ERP
+categories: [erp]
+types: [erp]
+kind: service
+operator: rwquantical-gmbh
+website: https://erp.quantical.com
+description: Project-based ERP and business management software developed by rwQUANTICAL GmbH in Duesseldorf.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Vendor landing page says production data is hosted on servers in Germany with backups in EU data centres; the backup locations are not named as a country, so only DE is listed. The hosting provider is not named."
+sources:
+  - url: https://erp.quantical.com/en/landing
+    updated_at: 2026-11-30
+  - url: https://www.quantical.com/de/datenschutz/
+    updated_at: 2026-11-30

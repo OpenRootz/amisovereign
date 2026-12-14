@@ -1,0 +1,19 @@
+id: culture-amp
+name: Culture Amp
+categories: [hr]
+types: [performance-management]
+kind: service
+operator: culture-amp
+website: https://www.cultureamp.com
+description: Australian employee feedback and engagement platform.
+hosting: [US, AU]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Servers in the United States, Europe (country not specified) and Australia; data is hosted on the servers the employer selects. The privacy policy also names Anthropic and Google LLMs accessed via AWS or Google Cloud for AI features, but does not name the sub-processor list."
+sources:
+  - url: https://www.cultureamp.com/privacy
+    updated_at: 2026-11-25

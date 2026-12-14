@@ -1,0 +1,21 @@
+id: google-classroom
+name: Google Classroom
+categories: [education]
+types: [learning-management]
+kind: service
+operator: google
+website: https://classroom.google.com
+description: Free classroom management and assignment tool within Google Workspace for Education.
+hosting: [US, EU]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Europe region has no stated countries, so it is recorded as EU. Data regions cover primary Classroom user data (rosters, assignments, grades) for the US and EU regions since Feb 2025, only for Education Standard and Plus; Education Fundamentals is not covered (Google Workspace Updates blog). Editions are per the blog and secondary summaries."
+sources:
+  - url: https://classroom.google.com
+    updated_at: 2026-11-25
+  - url: https://workspaceupdates.googleblog.com/2025/02/expanding-data-regions-coverage-to-google-classroom.html
+    updated_at: 2026-11-26

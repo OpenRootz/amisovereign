@@ -1,0 +1,18 @@
+id: wagtail
+name: Wagtail
+categories: [cms]
+types: [cms]
+kind: software
+operator: torchbox-ltd
+website: https://wagtail.io
+description: Open-source Django-based content management system that you deploy yourself.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: BSD-3-Clause
+self_hostable: true
+data_export: open-format
+sources:
+  - url: https://torchbox.com/legal/
+    updated_at: 2026-11-30

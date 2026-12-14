@@ -1,0 +1,24 @@
+id: conoha
+name: ConoHa
+brands: [ConoHa VPS, ConoHa WING]
+categories: [hosting]
+types: [web-hosting, servers]
+kind: service
+operator: gmo-internet
+website: https://www.conoha.jp
+description: Japanese VPS and web hosting service.
+hosting: [JP, SG, US]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operated by GMO Internet, Inc. per GMO Internet's announcements. Namuwiki (a secondary source) gives data-centre regions Tokyo (JP), Singapore and San Jose (US); a 2015 article likewise names Tokyo, Singapore and US West. Neither is a ConoHa statement. Other third-party listings name Japan, Singapore and US locations. No ConoHa sub-processor list is published."
+sources:
+  - url: https://internet.gmo/en/news/article/51/
+    updated_at: 2026-12-01
+  - url: https://vps.conoha.jp/pdf/vswj005s/conoha_spec_ja.pdf
+    updated_at: 2026-12-01
+  - url: "https://en.namu.wiki/w/ConoHa"
+    updated_at: 2026-12-02

@@ -1,0 +1,30 @@
+id: trustarc
+name: TrustArc Cookie Consent Manager
+brands: [TrustArc]
+categories: [consent]
+types: [consent-management]
+kind: service
+operator: trustarc
+website: https://www.trustarc.com
+description: Cookie consent manager, part of TrustArc's privacy platform.
+hosting: [IE, IN]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: TrustArc sub-processor page says the Cookie Consent Manager runs on AWS in EU West-1 (Dublin, Ireland) or AP South-1 (Mumbai, India). Which region applies per customer is not stated.
+    sources:
+      - { url: "https://trust.trustarc.com/en-US/policies/sub-processors-and-affiliates", updated_at: 2026-11-25 }
+      - { url: "https://trustarc.com/privacy-policy/", updated_at: 2026-11-25 }
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Acquired October 2025 by Main Capital Partners; stake size not stated. HQ Walnut Creek, CA. Hosting is Dublin or Mumbai per the sub-processor page; whether customers can choose is unconfirmed, so no customer choice is recorded. Other TrustArc sub-processors (Mailjet, Salesforce, Microsoft, Google, AI vendors) are not listed because they do not host the consent manager.
+sources:
+  - url: https://trustarc.com/privacy-policy/
+    updated_at: 2026-11-25
+  - url: https://trust.trustarc.com/en-US/policies/sub-processors-and-affiliates
+    updated_at: 2026-11-25
+  - url: https://www.businesswire.com/news/home/20251020319978/en
+    updated_at: 2026-11-25

@@ -1,0 +1,18 @@
+id: sendsay
+name: Sendsay
+categories: [email-sending, analytics]
+types: [newsletter, customer-data]
+kind: service
+operator: internet-proekty-ao
+website: https://sendsay.ru
+description: "Russian email and SMS marketing and customer data platform (CDP)."
+hosting: [RU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: 'Operator from the requisites page (АО «Интернет-проекты»). Owner is not documented. The requisites page states in Russian that the servers are located on the territory of the Russian Federation ("наши серверы расположены на территории РФ"); no hosting provider or data centre is named, so only RU is recorded.'
+sources:
+  - url: https://sendsay.ru/about/rekvizity
+    updated_at: 2026-12-02

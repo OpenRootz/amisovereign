@@ -1,0 +1,26 @@
+id: wave
+name: Wave
+categories: [accounting]
+types: [bookkeeping]
+kind: service
+operator: wave-financial
+website: https://www.waveapps.com
+description: Free-to-use small-business accounting, invoicing and receipt scanning software.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.waveapps.com/blog/waves-big-migration", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Wave Financial Inc. (Toronto) is owned by H&R Block since 2019. Payments are powered by Stripe and Adyen for some regions; they are not listed as dependencies because the policy text does not state their data access. The legal security-and-privacy page says accounting data is stored on servers with strict controls and names no location. Wave moved its services from a private cloud to AWS (blog, about 2022); the storage region is not stated. No sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: "https://www.waveapps.com/privacy"
+    updated_at: 2026-11-25
+  - url: "https://en.wikipedia.org/wiki/Wave_Financial"
+    updated_at: 2026-11-25
+  - url: "https://www.waveapps.com/blog/waves-big-migration"
+    updated_at: 2026-11-26

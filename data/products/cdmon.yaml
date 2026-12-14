@@ -1,0 +1,24 @@
+id: cdmon
+name: cdmon
+categories: [hosting, dns]
+types: [web-hosting, domain-registrar]
+kind: service
+operator: 10dencehispahard-sl
+website: https://www.cdmon.com
+description: Spanish domain registrar and web hosting provider.
+hosting: [ES]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The compliance page (Infrastructure in Spain) says 'All our data centers are located in Spain'; the French hosting starter-kit page says the site and data are hosted on cdmon servers in Spain. Hosting is ES. Owner presumed from registry summaries only."
+sources:
+  - url: "https://www.cdmon.com/en/compliance-security"
+    updated_at: 2026-12-05
+  - url: https://www.cdmon.com/en/about-us
+    updated_at: 2026-12-01
+  - url: https://infonif.economia3.com/ficha-empresa/10dencehispahard-sl
+    updated_at: 2026-12-01
+  - url: https://www.cdmon.com/en/privacy-policy
+    updated_at: 2026-12-02

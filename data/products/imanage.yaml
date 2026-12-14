@@ -1,0 +1,27 @@
+id: imanage
+name: iManage
+categories: [legal]
+types: [legal-documents]
+kind: service
+operator: imanage
+website: https://imanage.com
+description: Document and knowledge management platform used by law firms and corporate legal departments.
+hosting: [AU, BR, CA, EU, JP, SG, CH, AE, GB, US]
+hosting_mode: customer-choice
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://support.imanage.com/resources/subprocessors.htm", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The iManage sub-processor page (support.imanage.com) lists Microsoft Azure data centres in Australia, Brazil, Canada, the EU (country not named), Japan, Singapore, Switzerland, the UAE, the UK and the US, within the region the customer selects for storage. It also lists colocation providers (Csquare US, Digital Realty UK, NEXTDC AU) for storage and AWS for Closing Folders. Each customer's cloud runs in one of these regions."
+sources:
+  - url: "https://www.lawnext.com/2023/04/document-management-company-imanage-says-it-has-taken-strategic-growth-investment-from-bain-capital.html"
+    updated_at: 2026-11-25
+  - url: "https://imanage.com/resources/resource-center/news/imanage-addresses-data-sovereignty-needs-with-new-emea-data-centres/"
+    updated_at: 2026-11-26
+  - url: "https://support.imanage.com/resources/subprocessors.htm"
+    updated_at: 2026-11-26

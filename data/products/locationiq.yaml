@@ -1,0 +1,20 @@
+id: locationiq
+name: LocationIQ
+categories: [maps]
+types: [maps-api]
+kind: service
+operator: unwired-labs
+website: https://locationiq.com
+description: Geocoding, reverse geocoding, maps and routing API operated by Unwired Labs.
+hosting: [US, EU]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "Site states US and EU datacenters without detail on which data goes where. Operator legal entity is from a press release and India is from secondary sources, not a registry."
+sources:
+  - url: https://locationiq.com/
+    updated_at: 2026-12-01
+  - url: https://www.businesswire.com/news/home/20201020005101/en
+    updated_at: 2026-12-01

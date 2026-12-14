@@ -1,0 +1,21 @@
+id: humanstarsapp
+name: HUMANSTARSapp
+brands: [Die Mitarbeiter-App]
+categories: [knowledge]
+types: [employee-app]
+kind: service
+operator: humanstarsapp-gmbh
+website: https://www.humanstars.app
+description: Employee app for internal communication and engagement.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy page states hosting 100% in Germany. Non-essential cookie services send information to the USA, which is not product hosting. Hosting provider not named."
+sources:
+  - url: https://www.humanstars.app/datenschutz
+    updated_at: 2026-11-30
+  - url: https://www.humanstars.app/humanstarsimpressum
+    updated_at: 2026-11-30

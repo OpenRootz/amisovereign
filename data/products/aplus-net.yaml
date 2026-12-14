@@ -1,0 +1,20 @@
+id: aplus-net
+name: Aplus.net
+categories: [hosting, dns, mailbox]
+types: [web-hosting, domain-registrar, email-provider]
+kind: service
+operator: aplus-net-inc
+website: https://www.aplus.net
+description: Shared web hosting, domain registration and email hosting for small businesses.
+hosting: [CA]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy section says data is stored primarily in Canada; the company page names data centres in Miami, Toronto and Dublin. Domain privacy is sold by SyncSuite, LLC (a registration-privacy service). Domains are registered through Hostopia Canada Corp (per the Domain Name Service Agreement in the terms)."
+sources:
+  - url: https://www.aplus.net/company
+    updated_at: 2026-12-02
+  - url: https://www.aplus.net/sites/aplus/files/Terms_and_Conditions.pdf
+    updated_at: 2026-12-02

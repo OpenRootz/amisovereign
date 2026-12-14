@@ -1,0 +1,21 @@
+id: global-e
+name: Global-e
+categories: [ecommerce, payments]
+kind: service
+operator: global-e
+website: https://www.global-e.com
+description: Cross-border e-commerce platform that handles international checkout, duties, taxes and payments for merchants selling to overseas shoppers.
+hosting: [IE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names Global-e Online Ltd. and affiliated group companies as controller, and the US and Israel as processing countries. Sub-processors are described only by category (IT, CRM, analytics etc.); Google Analytics is the only named vendor. The general privacy policy says some information is shared outside the EEA, including with service providers in the US. A Logitech-hosted copy of Global-e's privacy policy says data servers are in the EEA and Ireland; that copy is not published by Global-e itself. The consumer privacy policy (global-e.com/consumer-privacy-policy/) says 'Global-e data servers are located in the European Economic Area (“EEA”). If you used Global-e services, your data is stored and processed in Ireland.' Hosting is set to IE. The Borderfree US statement in the same policy concerns a separate brand."
+sources:
+  - url: https://www.global-e.com/privacy-policy
+    updated_at: 2026-12-01
+  - url: https://investors.global-e.com/ir-resources/faqs
+    updated_at: 2026-12-01
+  - url: https://www.global-e.com/consumer-privacy-policy/
+    updated_at: 2026-12-05

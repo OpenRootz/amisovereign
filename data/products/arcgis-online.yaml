@@ -1,0 +1,20 @@
+id: arcgis-online
+name: ArcGIS Online
+brands: [ArcGIS]
+categories: [maps]
+types: [gis]
+kind: service
+operator: esri
+website: https://www.esri.com/en-us/arcgis/products/arcgis-online/capabilities/infrastructure
+description: Cloud-hosted GIS mapping and location analytics platform from Esri.
+hosting: [US]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Storage region is chosen at purchase and fixed afterwards. Offered regions are US, EU and Asia-Pacific; only US is a country code here because EU and APAC countries are not named in the source. For EU subscriptions authentication is processed in the US. Hosted data does not fail over to other regions. Underlying cloud providers are not stated in the sources."
+sources:
+  - url: https://trust.arcgis.com/en/security/regional-hosting.htm
+    updated_at: 2026-11-25

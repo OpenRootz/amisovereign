@@ -1,0 +1,19 @@
+id: royal-mail
+name: Royal Mail
+brands: [Royal Mail Group, Parcelforce Worldwide]
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: royal-mail-group
+website: https://www.royalmail.com
+description: "UK postal and parcel service operated by Royal Mail Group Limited, owned by International Distribution Services (EP Group since 2025)."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Parcelforce Worldwide is a Royal Mail brand. Hosting locations are not documented in public sources, and no Royal Mail sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/Royal_Mail
+    updated_at: 2026-12-01

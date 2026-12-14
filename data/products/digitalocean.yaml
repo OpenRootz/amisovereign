@@ -1,0 +1,31 @@
+id: digitalocean
+name: DigitalOcean
+categories: [hosting]
+types: [cloud-platform, servers, app-platform, app-database]
+kind: service
+operator: digitalocean
+website: https://www.digitalocean.com
+description: Cloud infrastructure provider for virtual machines, managed databases, storage and app hosting.
+hosting: [US, NL, SG, GB, DE, CA, IN, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Server backups and infrastructure (listed for DigitalOcean and Cloudways).
+    sources: [{ url: "https://digitalocean.com/trust/subprocessors", updated_at: 2026-11-25 }]
+  - org: cloudflare
+    role: cdn
+    data: content
+    notes: Platform security, and CDN/load balancing for App Platform (optional add-on).
+    sources: [{ url: "https://digitalocean.com/trust/subprocessors", updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Regions are the 13 cities in DigitalOcean's regional availability docs. Cloudways, listed as a separate sub-processor section, is not covered by this entry.
+sources:
+  - url: https://docs.digitalocean.com/platform/regional-availability/
+    updated_at: 2026-11-25
+  - url: https://digitalocean.com/trust/subprocessors
+    updated_at: 2026-11-25

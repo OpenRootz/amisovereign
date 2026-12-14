@@ -1,0 +1,40 @@
+id: clickmeeting
+name: ClickMeeting
+categories: [video]
+types: [video-meetings, webinars]
+kind: service
+operator: clickmeeting-sp-z-o-o
+website: https://clickmeeting.com
+description: Webinar and online meeting platform.
+hosting: [FR, DE, PL]
+dependencies:
+  - org: aws
+    role: email-delivery
+    data: metadata
+    sources: [{ url: "https://knowledge.clickmeeting.com/uploads/2025/02/2024.10.sub-processors_list_eng.pdf", updated_at: 2026-11-30 }]
+  - org: deepl-se
+    role: ai
+    data: content
+    sources: [{ url: "https://knowledge.clickmeeting.com/uploads/2025/02/2024.10.sub-processors_list_eng.pdf", updated_at: 2026-11-30 }]
+  - org: ovhcloud
+    role: hosting
+    data: content
+    sources: [{ url: "https://knowledge.clickmeeting.com/privacy-security/privacy-security-faq/", updated_at: 2026-12-05 }]
+  - org: leaseweb
+    role: hosting
+    data: content
+    sources: [{ url: "https://knowledge.clickmeeting.com/privacy-security/privacy-security-faq/", updated_at: 2026-12-05 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy mentions hosting service providers without naming locations; it says they are based mostly in Poland and other EEA countries (e.g. Netherlands, Germany), which describes provider seats rather than storage. The sub-processor list (Oct 2024) covers attendee data only: transactional email via GetResponse (France, Poland) and AWS (France, Germany), translation via DeepL (EEA), maintenance via Zjednoczenie.com (EEA); it states no core hosting location. The privacy FAQ (knowledge.clickmeeting.com/privacy-security/privacy-security-faq/) gives 'The current list of our data centers, where personal data are hosted' with the column 'Data Processing Location': OVH France, Germany, Poland; Amazon Web Services Germany; Leaseweb Germany; and 'Data is stored exclusively within the European Union'. Hosting is set to FR, DE, PL; OVHcloud and Leaseweb are hosting providers (AWS also appears as a data-centre row and is a dependency for email). The country label PL is confirmed by the privacy policy."
+sources:
+  - url: https://legal.clickmeeting.com/privacy-security/privacy-policy/
+    updated_at: 2026-11-30
+  - url: https://clickmeeting.com/about-us
+    updated_at: 2026-11-30
+  - url: "https://knowledge.clickmeeting.com/uploads/2025/02/2024.10.sub-processors_list_eng.pdf"
+    updated_at: 2026-11-30
+  - url: https://knowledge.clickmeeting.com/privacy-security/privacy-security-faq/
+    updated_at: 2026-12-05

@@ -1,0 +1,27 @@
+id: sprout-social
+name: Sprout Social
+categories: [marketing]
+types: [social-media-management]
+kind: service
+operator: sprout-social
+website: https://sproutsocial.com
+description: Social media management, publishing, analytics and influencer marketing platform.
+hosting: [US, DE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://sproutsocial.com/legal/subprocessors/, updated_at: 2026-11-25 }]
+  - org: hetzner
+    role: hosting
+    data: content
+    notes: Hosting provider for the Influencer Marketing platform (Germany).
+    sources: [{ url: https://sproutsocial.com/legal/subprocessors/, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The sub-processor page lists locations per provider, not explicitly where customer data is stored; Germany applies to the Influencer Marketing platform. OpenAI is an AI sub-processor and can be disabled per the Settings text in one version of the list; the two lists conflict.
+sources:
+  - url: https://sproutsocial.com/legal/subprocessors/
+    updated_at: 2026-11-25

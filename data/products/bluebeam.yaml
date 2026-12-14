@@ -1,0 +1,21 @@
+id: bluebeam
+name: Bluebeam Revu
+brands: [Bluebeam]
+categories: [office]
+types: [pdf-tools]
+kind: software
+operator: bluebeam
+website: https://www.bluebeam.com
+description: PDF markup, takeoff and collaboration software for construction document review.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: "Desktop software with optional Bluebeam Cloud; owned by Nemetschek since 2014."
+sources:
+  - url: https://www.bluebeam.com/legal/privacy-policy/
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Bluebeam_Software
+    updated_at: 2026-11-25

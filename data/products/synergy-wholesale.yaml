@@ -1,0 +1,22 @@
+id: synergy-wholesale
+name: Synergy Wholesale
+categories: [hosting, dns]
+types: [web-hosting, domain-reseller, domain-registrar]
+kind: service
+operator: nexigen-digital-pty-ltd
+website: https://synergywholesale.com
+description: Australian domain registrar, reseller platform and web hosting provider.
+hosting: [AU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Sister brand of VentraIP under Nexigen Digital. The Synergy Wholesale privacy policy (version 2.5, updated 29 May 2026) says 'Nexigen Digital operates its infrastructure in NEXTDC Tier IV data centres in Melbourne and Sydney. Customer data that Nexigen Digital holds is stored on infrastructure in these facilities based in Australia.' Hosting is set to AU. No sub-processor list is published (Synergy Sky is a different company)."
+sources:
+  - url: https://synergywholesale.com/about-us/
+    updated_at: 2026-12-01
+  - url: https://abr.business.gov.au/ABN/View/91137543018
+    updated_at: 2026-12-01
+  - url: https://synergywholesale.com/documentation/privacy-policy/
+    updated_at: 2026-12-05

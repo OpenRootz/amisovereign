@@ -1,0 +1,21 @@
+id: pcloud
+name: pCloud
+categories: [cloud-storage]
+types: [cloud-storage]
+kind: service
+operator: pcloud-international-ag
+website: https://www.pcloud.com
+description: Cloud file storage with a choice of US or EU data region.
+hosting: [US, LU]
+hosting_mode: customer-choice
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Users pick the US region (Dallas) or the EU region (Luxembourg) at signup. Ownership of the data centers is disputed: Cloudwards says pCloud owns them, while pCloud partner docs describe colocation. Zero-knowledge add-on is not covered by the cited sources."
+sources:
+  - url: https://pcloud.com/data-regions
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/PCloud
+    updated_at: 2026-11-25

@@ -1,0 +1,18 @@
+id: radar
+name: Radar
+categories: [maps]
+types: [maps-api]
+kind: service
+operator: radar-labs
+website: https://radar.com
+description: Location platform for geocoding, geofencing and location tracking for apps.
+hosting: [US]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "Privacy notice: the services are hosted and operated in the United States through Radar and its service providers. Named analytics vendors (Segment, Google Analytics, Amplitude) are not listed as dependencies because they only receive website usage data."
+sources:
+  - url: https://radar.com/privacy
+    updated_at: 2026-12-01

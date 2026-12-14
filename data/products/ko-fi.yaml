@@ -1,0 +1,18 @@
+id: ko-fi
+name: Ko-fi
+categories: [payments, ecommerce]
+types: [creator-support, digital-products]
+kind: service
+operator: ko-fi-labs-limited
+website: https://ko-fi.com
+description: Platform for creators to take donations, sell digital products and run memberships.
+hosting: []
+dependencies: []
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operated by Ko-Fi Labs Limited (UK company 11087704) per Companies House. The privacy notice says data 'may' go to storage outside the EEA and that 'Your data is transferred to some suppliers located outside of the EEA.' No storage location is named, so hosting is not recorded. No sub-processor list is published. Ownership of Ko-Fi Labs is not documented. Rooster-group entities are not linked to Ko-fi."
+sources:
+  - url: https://find-and-update.company-information.service.gov.uk/company/11087704
+    updated_at: 2026-12-01

@@ -1,0 +1,26 @@
+id: bitrix24
+name: Bitrix24
+brands: [Bitrix24 cloud]
+categories: [project-management, crm]
+types: [project-management, crm]
+kind: service
+operator: alaio-cloud-limited
+website: https://www.bitrix24.com
+description: Cloud collaboration, CRM and task management suite. Distinct from the Russian 1C-Bitrix product.
+hosting: [US, DE]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.bitrix24.com/security/, updated_at: 2026-12-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Security page: Bitrix24 uses Amazon Web Services to host data in US (Virginia) or the EU (Frankfurt, Germany), and customers choose the region. On-premise editions exist. Privacy policy names Alaio Cloud Limited (Cyprus), Alaio Inc. (US) and Bitrix24 India Private Limited."
+sources:
+  - url: https://www.bitrix24.com/security/
+    updated_at: 2026-12-01
+  - url: https://www.bitrix24.com/privacy/
+    updated_at: 2026-12-01

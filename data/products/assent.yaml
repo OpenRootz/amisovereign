@@ -1,0 +1,42 @@
+id: assent
+name: Assent
+categories: [security]
+kind: service
+operator: assent
+website: https://www.assent.com
+description: Supply-chain compliance and sustainability data platform (regulated substances, conflict minerals, ESG).
+hosting: [US, CA, DE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Core services: AWS cloud hosting, listed as United States, Canada and/or Germany."
+    sources:
+      - url: https://www.assent.com/subprocessors
+        updated_at: 2026-11-26
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: "iPoint products: cloud hosting in Germany, Ireland and Netherlands."
+    sources:
+      - url: https://www.assent.com/subprocessors
+        updated_at: 2026-11-26
+  - org: oracle
+    role: hosting
+    data: content
+    notes: "iPoint products: cloud hosting and data storage in Germany, Japan, United States and India."
+    sources:
+      - url: https://www.assent.com/subprocessors
+        updated_at: 2026-11-26
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting countries follow the Assent subprocessor list (core services: US, CA, DE). Subprocessor list says iPoint products use Microsoft and Oracle hosting in other countries and that applicable subprocessors depend on the products used, so the hosting list may be incomplete for iPoint customers."
+sources:
+  - url: https://www.assent.com/
+    updated_at: 2026-11-25
+  - url: https://www.assent.com/subprocessors
+    updated_at: 2026-11-26
+  - url: https://www.assent.com/privacy
+    updated_at: 2026-11-26

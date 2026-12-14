@@ -1,0 +1,24 @@
+id: signature-365
+name: Signature 365
+brands: [Symprex]
+categories: [mailbox]
+types: [email-signature]
+kind: service
+operator: symprex-limited
+website: https://www.symprex.com
+description: "Email signature software for Microsoft 365, Office 365 and Exchange."
+hosting: [GB, EU]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The old signature365.com domain redirects to symprex.com. The Symprex privacy policy says personal information is usually stored on servers in the UK, and Signature 365 stores it on servers in the location the customer chooses (UK or EU). No data centre or cloud provider is named."
+sources:
+  - url: https://www.symprex.com/legal/privacy-policy/
+    updated_at: 2026-12-02
+  - url: https://www.symprex.com/
+    updated_at: 2026-12-01
+  - url: https://www.symprex.com/legal/terms-of-service/
+    updated_at: 2026-12-01

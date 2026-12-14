@@ -1,0 +1,32 @@
+id: semrush
+name: "Semrush"
+categories: [marketing]
+types: [seo-tools]
+kind: service
+operator: semrush
+website: https://www.semrush.com
+description: "SEO, keyword research and online marketing analytics platform."
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.semrush.com/company/legal/sub-processors/", updated_at: 2026-11-26 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.semrush.com/company/legal/sub-processors/", updated_at: 2026-11-26 }]
+hosting: [US, IE]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Owned by Adobe since 28 April 2026. Security page: service data is kept in US data centres (AWS, Google Cloud, Digital Realty). The sub-processor list names AWS cloud storage in the USA and Ireland, Google Cloud and BigQuery in the USA, and Equinix (USA)."
+sources:
+  - url: "https://en.wikipedia.org/wiki/Semrush"
+    updated_at: 2026-11-25
+  - url: "https://news.adobe.com/news/2026/04/adobe-completes-semrush-acquisition"
+    updated_at: 2026-11-25
+  - url: "https://www.semrush.com/company/security/"
+    updated_at: 2026-11-26
+  - url: "https://www.semrush.com/company/legal/sub-processors/"
+    updated_at: 2026-11-26

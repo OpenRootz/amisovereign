@@ -1,0 +1,20 @@
+id: fresa
+name: "Fresa"
+categories: [shipping]
+types: [freight-software]
+kind: service
+operator: fresa-technologies
+website: https://fresatechnologies.com
+description: "Freight forwarding management software."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://fresatechnologies.com/about-us/
+    updated_at: 2026-12-14
+  - url: https://fresatechnologies.com/contact-us/
+    updated_at: 2026-12-14

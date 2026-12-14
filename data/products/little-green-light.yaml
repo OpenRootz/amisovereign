@@ -1,0 +1,20 @@
+id: little-green-light
+name: Little Green Light
+categories: [nonprofit]
+types: [donor-management]
+kind: service
+operator: little-green-light
+website: https://www.littlegreenlight.com
+description: Cloud donor-management database and online forms for small and midsize nonprofits.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "An archived copy of the security page says the company 'carefully selected Lightedge to host our servers'. This gives no country, and Lightedge's site lists 13 US facilities and one in Amsterdam without tying them to this product. Lightedge is not listed as a dependency. No sub-processor list is published. The ITAR clause in the API terms is not a storage location. Hosting is not recorded."
+sources:
+  - url: https://www.littlegreenlight.com/terms
+    updated_at: 2026-11-25
+  - url: https://web.archive.org/web/20261007083432/https://www.littlegreenlight.com/security/
+    updated_at: 2026-10-07

@@ -1,0 +1,18 @@
+id: canadahelps
+name: CanadaHelps
+categories: [nonprofit]
+types: [donations]
+kind: service
+operator: canadahelps
+website: https://www.canadahelps.org
+description: Canadian online donation platform run by a registered charity, used by Canadian charities for donations.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names no hosting provider or data centre. It says personal information may be stored or processed outside Canada, including in the United States, by CanadaHelps or its service providers. Data location is therefore not confirmed as US-only."
+sources:
+  - url: https://www.canadahelps.org/en/privacy-policy/
+    updated_at: 2026-11-25

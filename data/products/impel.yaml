@@ -1,0 +1,29 @@
+id: impel
+name: Impel
+categories: [automotive, marketing]
+kind: service
+operator: augmented-reality-concepts-llc
+website: https://impel.ai
+description: AI marketing and customer engagement platform for automotive retailers.
+hosting: [US, IE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://trust.impel.ai/subprocessors
+        updated_at: 2026-12-02
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is the Impel contracting party for US customers under the terms (New York law). Canadian customers contract with Impel Canada, Inc. The privacy notice gives an address in Syracuse, NY. The privacy policy says 'We store the information we collect from you on servers provided by Amazon Web Services in the U.S. and Ireland'; hosting is set to US and IE. The trust.impel.ai sub-processor list names AWS as cloud provider with US and EU locations but says these are not confirmed storage locations; AWS is a dependency."
+sources:
+  - url: https://impel.ai/privacy-policy/
+    updated_at: 2026-12-05
+  - url: https://trust.impel.ai/subprocessors
+    updated_at: 2026-12-02
+  - url: https://impel.ai/terms-of-use/
+    updated_at: 2026-12-02
+  - url: https://impel.ai/
+    updated_at: 2026-12-02

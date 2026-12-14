@@ -1,0 +1,26 @@
+id: mailcoach
+name: Mailcoach
+categories: [email-sending]
+types: [transactional-email, newsletter]
+kind: service
+operator: spatie-bv
+website: https://mailcoach.app
+description: Email marketing and transactional email platform.
+hosting: [EU]
+dependencies:
+  - org: upcloud
+    role: hosting
+    data: content
+    sources: [{ url: https://mailcoach.app/subprocessors/, updated_at: 2026-11-30 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Terms say Spatie takes care of hosting. The sub-processor page lists UpCloud Oy (Finland) as hosting provider with a location column reading Finland; this is not treated as hosting because the column could be the HQ location, and UpCloud is listed as a dependency. The page https://www.mailcoach.app/privacy-first-email-marketing/ says 'All your data is stored on servers in the European Union'; the wording names a bloc without a country, so hosting is EU."
+sources:
+  - url: https://mailcoach.app/subprocessors/
+    updated_at: 2026-11-30
+  - url: https://mailcoach.app/terms-of-service/
+    updated_at: 2026-11-30
+  - url: https://www.mailcoach.app/privacy-first-email-marketing/
+    updated_at: 2026-12-05

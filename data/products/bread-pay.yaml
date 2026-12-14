@@ -1,0 +1,19 @@
+id: bread-pay
+name: Bread Pay
+brands: [Bread]
+categories: [payments]
+types: [buy-now-pay-later]
+kind: service
+operator: comenity-capital-bank
+website: https://www.breadfinancial.com
+description: Pay-over-time (buy-now-pay-later) and card financing offered by Bread Financial at online checkout.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Bread Pay is made by Comenity Capital Bank per the Bread Financial site. The brand 'Bread' names the group and the savings and card products, which are separate. No sub-processor list is published for Bread Pay. Hosting and sub-processors are not documented."
+sources:
+  - url: https://www.breadfinancial.com/
+    updated_at: 2026-12-02

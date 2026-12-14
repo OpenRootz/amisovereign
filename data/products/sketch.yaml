@@ -1,0 +1,18 @@
+id: sketch
+name: Sketch
+categories: [design]
+types: [ui-design]
+kind: software
+operator: sketch-bv
+website: https://www.sketch.com
+description: Vector interface design app for macOS, with cloud sharing.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The terms offer a Private Cloud plan with a choice of hosting locations, but the locations are not named on the terms page.
+sources:
+  - url: https://www.sketch.com/tos
+    updated_at: 2026-11-25

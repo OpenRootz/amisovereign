@@ -1,0 +1,26 @@
+id: branch
+name: Branch
+brands: [Branch Metrics]
+categories: [analytics]
+types: [mobile-attribution]
+kind: service
+operator: branch-metrics
+website: https://www.branch.io
+description: Mobile deep linking and attribution platform that measures app installs and links.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "The Branch sub-processor table lists AWS for hosting and cloud infrastructure with location USA. Recorded as a dependency; hosting is not recorded because the table location is not a statement of data storage."
+    sources: [{ url: https://legal.branch.io/saas/third-party-list/, updated_at: 2026-12-01 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting location is not explicitly stated for customer data. The sub-processor list (version 8, updated June 2026) gives Amazon Web Services for hosting and cloud infrastructure with data center location USA (country level only). The legal entity is not stated in the cited sources."
+sources:
+  - url: https://legal.branch.io/saas/third-party-list/
+    updated_at: 2026-12-02
+  - url: https://www.branch.io/privacy/
+    updated_at: 2026-12-01

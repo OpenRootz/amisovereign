@@ -1,0 +1,20 @@
+id: poll-for-all
+name: Poll For All
+categories: [forms]
+types: [survey]
+kind: service
+operator: softry-ou
+website: https://www.pollforall.com
+description: Online polls and surveys with free and paid plans.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator Softry OU is registered in Estonia per the about page. The privacy policy and about page name no server location or hosting provider; US-based entities are mentioned only for transfers. The policy says data may be used, stored or accessed by individuals outside the EEA who work for the group; this is access wording, not a storage location. No sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://www.pollforall.com/en/about.html
+    updated_at: 2026-11-30
+  - url: https://www.pollforall.com/en/legal/Privacy-Policy.html
+    updated_at: 2026-11-30

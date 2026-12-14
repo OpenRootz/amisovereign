@@ -1,0 +1,22 @@
+id: cliniko
+name: Cliniko
+categories: [healthcare]
+types: [therapy-practice]
+kind: service
+operator: cliniko
+website: https://www.cliniko.com
+description: Practice management and clinical records software for allied health and healthcare practitioners.
+hosting: [AU]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The security page names Amazon Web Services as hosting partner; Australian accounts are reported as stored in AWS Australia (secondary sources only). Encryption is not confirmed by a primary source."
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.cliniko.com/security/, updated_at: 2026-11-25 }]
+sources:
+  - url: https://www.cliniko.com/security/
+    updated_at: 2026-11-25

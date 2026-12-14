@@ -1,0 +1,18 @@
+id: realtime-register
+name: Realtime Register
+categories: [dns]
+types: [domain-reseller]
+kind: service
+operator: realtime-register-bv
+website: https://www.realtimeregister.com
+description: Domain management platform for registrars, operated by Realtime Register B.V. in the Netherlands.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Country from the Dutch B.V. legal form stated in the privacy statement. The sub-processor page lists Google Cloud Platform (Germany) for search backend functions and Cyso Managed Hosting (Netherlands) for network needs; these are function-specific vendor locations, not a statement of where customer domain data is stored. Help-centre articles and the privacy statement contain no storage location. Hosting is not recorded."
+sources:
+  - url: https://www.realtimeregister.com/legal-trust/privacy-statement
+    updated_at: 2026-12-01

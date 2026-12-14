@@ -1,0 +1,24 @@
+id: aweber
+name: AWeber
+categories: [email-sending]
+types: [newsletter]
+kind: service
+operator: aweber-systems-inc
+website: https://www.aweber.com
+description: Email marketing platform for small businesses and creators.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.aweber.com/dpst.htm, updated_at: 2026-12-01 }]
+notes: "The Data Processing and Security Terms list Amazon (AWS) as cloud infrastructure hosting provider with no region, and the 'stored in our data centers' wording names no location. Other listed processors are payment, support, chat, analytics and A/B testing vendors (not included as dependencies). AWS is the hosting dependency; hosting is not recorded."
+sources:
+  - url: https://www.aweber.com/dpst.htm
+    updated_at: 2026-12-01
+  - url: https://www.aweber.com/privacy.htm
+    updated_at: 2026-12-01

@@ -1,0 +1,28 @@
+id: webflow
+name: Webflow
+brands: [Webflow Ecommerce]
+categories: [cms, ecommerce]
+types: [site-builder, online-shop]
+kind: service
+operator: webflow
+website: https://webflow.com
+description: Hosted visual website builder with CMS and online store.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Third-party summaries say Webflow runs on AWS; this is not confirmed on Webflow's own sub-processor page."
+    sources: [{ url: "https://webflow.com/legal/subprocessors", updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Default storage is US. EU hosting exists only on the Enterprise plan, set up through the account team. EU workspaces run in a separate Webflow region with their own accounts, sites and data, on EU hosts (eu.webflow.com, api.eu.webflow.com). The developer docs give the EU option without naming a country, so no country is recorded. A third-party blog names AWS Ireland for EU sites, which Webflow does not confirm. Cloudflare appears only for Webflow Cloud and MCP storage features, not core hosting. Export: CSV export per CMS collection (backup or move to another platform); no whole-site export is documented, so data export is unknown."
+sources:
+  - url: https://developers.webflow.com/data/reference/eu-hosting
+    updated_at: 2026-11-25
+  - url: https://webflow.com/legal/subprocessors
+    updated_at: 2026-11-25
+  - url: https://webflow.com/feature/export-content-as-a-csv
+    updated_at: 2026-11-25

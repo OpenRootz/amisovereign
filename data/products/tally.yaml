@@ -1,0 +1,25 @@
+id: tally
+name: Tally
+categories: [forms]
+types: [form-builder, survey]
+kind: service
+operator: tally-bv
+website: https://tally.so
+description: Free-form builder for forms and surveys.
+hosting: [EU]
+dependencies:
+  - org: cloudflare
+    role: other
+    data: metadata
+    notes: Cloudflare Turnstile bot protection on the sign-up form; it processes IP address and browser characteristics.
+    sources: [{ url: https://tally.so/privacy, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy notice says data is stored on high-security servers within the European Union (no country named) and does not name the provider or region. Hosting provider not named. Privacy policy says data is stored on servers within the European Union (country and provider not named)."
+sources:
+  - url: "https://tally.so/privacy"
+    updated_at: 2026-11-25
+  - url: "https://tally.so/help/privacy-policy"
+    updated_at: 2026-11-26

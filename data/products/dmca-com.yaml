@@ -1,0 +1,17 @@
+id: dmca-com
+name: DMCA.com
+categories: [security]
+kind: service
+operator: digital-millennium-copyright-act-services-ltd
+website: https://www.dmca.com
+description: Website copyright protection badges and paid DMCA takedown service.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Footer names Digital Millennium Copyright Act Services Ltd.; Global Headquarters in Victoria, British Columbia. The privacy page says personal information is kept on computer servers without naming a location or provider. The Compliance Takedown terms only say submitted information follows the laws of the client's country of registration. No sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://www.dmca.com/Terms.aspx
+    updated_at: 2026-12-02

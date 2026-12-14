@@ -1,0 +1,22 @@
+id: pydio-cells
+name: Pydio Cells
+brands: [Pydio]
+categories: [cloud-storage]
+types: [cloud-storage]
+kind: software
+operator: wire-france
+website: https://pydio.com
+description: Open-source file sharing and sync server that can be self-hosted.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: AGPL-3.0
+self_hostable: true
+data_export: unknown
+notes: "Licence AGPL-3.0 from the pydio/cells repository, which names Pydio as its owner. The legal notice names Wire France SAS as operator. The hosted Pydio service is not covered here."
+sources:
+  - url: https://github.com/pydio/cells
+    updated_at: 2026-11-30
+  - url: https://pydio.com/en/legal-notice/
+    updated_at: 2026-11-30

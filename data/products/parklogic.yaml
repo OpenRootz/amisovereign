@@ -1,0 +1,20 @@
+id: parklogic
+name: ParkLogic
+categories: [dns]
+types: [domain-market]
+kind: service
+operator: parklogic-pty-ltd
+website: https://www.parklogic.com
+description: Domain parking and monetisation service run by ParkLogic Pty Ltd in Melbourne.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names no storage location or provider, and no ParkLogic sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://www.parklogic.com/
+    updated_at: 2026-12-01
+  - url: https://www.parklogic.com/privacy-policy
+    updated_at: 2026-12-02

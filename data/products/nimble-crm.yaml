@@ -1,0 +1,31 @@
+id: nimble-crm
+name: Nimble
+brands: [Nimble CRM]
+categories: [crm]
+types: [crm]
+kind: service
+operator: nimble-inc
+website: https://www.nimble.com
+description: "Relationship management CRM for small teams."
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.nimble.com/subprocessors, updated_at: 2026-12-02 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://www.nimble.com/subprocessors, updated_at: 2026-12-02 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names no storage location or hosting provider. It says business partners provide hosting and data storage services but names none. The Nimble sub-processor page (effective 15 February 2024) has the columns 'Purpose', 'Entity Country' and 'Entity Website' and lists 'Amazon AWS Data Hosting USA' and 'Microsoft Azure Data Hosting USA'. The country is the provider's entity seat, not a storage location, and the page names no region, so hosting is not recorded and AWS and Azure are listed as dependencies."
+sources:
+  - url: https://www.nimble.com/subprocessors
+    updated_at: 2026-12-02
+  - url: https://www.nimble.com/company/terms-of-service/subprocessors/
+    updated_at: 2026-12-05
+  - url: https://www.nimble.com/company/privacy/
+    updated_at: 2026-11-26

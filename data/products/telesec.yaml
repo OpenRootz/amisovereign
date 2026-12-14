@@ -1,0 +1,19 @@
+id: telesec
+name: "Telekom Trust Center (TeleSec)"
+brands: ["TeleSec"]
+categories: [certificates]
+types: [tls-certificates]
+kind: service
+operator: deutsche-telekom-security
+website: https://www.telesec.de
+description: "Certificate authority of Deutsche Telekom Security."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://www.telesec.de/de/impressum
+    updated_at: 2026-12-14

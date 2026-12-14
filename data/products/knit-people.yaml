@@ -1,0 +1,18 @@
+id: knit-people
+name: Knit People
+categories: [hr]
+types: [hr-suite]
+kind: service
+operator: knit-people
+website: https://www.knitpeople.com
+description: Canadian payroll and HR software for small businesses.
+hosting: [CA]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says personal data is transferred to and processed in Canada. Legal entity name is not confirmed."
+sources:
+  - url: https://www.knitpeople.com/privacy-policy
+    updated_at: 2026-11-25

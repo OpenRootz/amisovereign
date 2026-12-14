@@ -1,0 +1,19 @@
+id: google-marketing-platform
+name: Google Marketing Platform
+brands: [Campaign Manager 360, Floodlight, Display & Video 360, DV360]
+categories: [marketing]
+types: [ad-tech]
+kind: service
+operator: google
+website: https://marketingplatform.google.com
+description: Google's suite of ad buying, ad serving and measurement tools, including Campaign Manager 360, Floodlight and Display & Video 360.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting is not recorded: Google's data center list (datacenters.google) shows locations but does not say which store this product's customer data. Operator Google LLC is owned by Alphabet. Only archived Ads sub-processor PDFs (2019 to 2021) and the current Ads list (support locations only) exist; there is no Marketing Platform list. Separate sub-processor terms are not documented."
+sources:
+  - url: https://datacenters.google/locations/
+    updated_at: 2026-12-01

@@ -1,0 +1,17 @@
+id: sumac
+name: Sumac
+categories: [nonprofit]
+kind: service
+operator: societ
+website: https://www.societ.com
+description: Case management software for social-service and nonprofit organisations, operated by Societ.
+hosting: [CA]
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Societ privacy policy says personal information submitted is stored on servers in Canada. Stripe handles payments, and no other hosting provider is named. The policy covers the website, not the Sumac product specifically."
+sources:
+  - url: https://www.societ.com/privacy-policy
+    updated_at: 2026-11-25

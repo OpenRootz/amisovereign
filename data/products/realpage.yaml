@@ -1,0 +1,30 @@
+id: realpage
+name: RealPage
+categories: [real-estate]
+types: [property-management]
+kind: service
+operator: realpage
+website: https://www.realpage.com
+description: Property management and revenue management software for rental housing operators.
+hosting: []
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.realpage.com/legal/sub-processors/", updated_at: 2026-12-02 }]
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.realpage.com/legal/sub-processors/", updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says resident-screening consumer reports are 'securely stored on servers located within the United States'. This covers the Resident Screening products (LeasingDesk and On-Site) only, one product line, so it is not treated as product hosting. Sub-processors and hosting providers are not named on the privacy page, and no sub-processor page is published. Annex C of the RealPage DPA lists AWS (Luxembourg and Frankfurt) for the LOFT Living and other UK and EU product centres and Google Cloud (Eemshaven NL and Frankfurt DE) for other UK and EU centres; no hosting is stated for US product centres. Hosting is not recorded."
+sources:
+  - url: https://www.realpage.com/legal/privacy-policy/
+    updated_at: 2026-11-26
+  - url: https://en.wikipedia.org/wiki/RealPage
+    updated_at: 2026-11-25
+  - url: https://www.realpage.com/legal/sub-processors/
+    updated_at: 2026-12-02

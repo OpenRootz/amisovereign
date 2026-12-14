@@ -1,0 +1,18 @@
+id: imgix
+name: imgix
+categories: [fonts-media]
+types: [image-cdn]
+kind: service
+operator: imgix
+website: https://imgix.com
+description: Image processing and delivery (CDN) service that resizes and optimises images on the fly.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Former name Zebrafish Labs Inc. The privacy page does not state where data is hosted and names no sub-processors; a DPA is linked but not covered by the cited sources. The DPA gives a general sub-processor authorisation with no list or storage location. The terms say the API services do not include image hosting or storage (customers connect their own storage) and name no storage region for hosted services; S3 region names on the status page are not storage statements. Operator country taken from partner listings. Hosting is not recorded."
+sources:
+  - url: https://imgix.com/legal/privacy
+    updated_at: 2026-12-01

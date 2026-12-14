@@ -1,0 +1,31 @@
+id: mural
+name: MURAL
+categories: [design]
+types: [whiteboard]
+kind: service
+operator: mural
+website: https://www.mural.co
+description: Online visual collaboration whiteboard for teams and workshops.
+hosting: [US]
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: Mural FAQ says customer data is hosted on Microsoft Azure.
+    sources:
+      - url: https://www.mural.co/trust-and-security
+        updated_at: 2026-11-26
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: "Mural FAQ: 'By default, Mural customer data is stored in the United States and hosted on Microsoft Azure.' Enterprise plan customers can designate the storage region per workspace, but the regions on offer are not named, so hosting shows only the default. The sub-processor list at mural.co/terms/subprocessors is an archived, outdated version (AWS, Azure, MongoDB, all listed as US); the current list is not documented. Data export: the archived Data Processing Addendum says customers can extract their content in commonly used formats, including PDF, using in-product features."
+sources:
+  - url: https://www.mural.co/legal
+    updated_at: 2026-11-25
+  - url: https://www.mural.co/terms/subprocessors
+    updated_at: 2026-11-25
+  - url: https://www.mural.co/trust-and-security
+    updated_at: 2026-11-26
+  - url: https://www.mural.co/terms/eu-data-act
+    updated_at: 2026-11-26

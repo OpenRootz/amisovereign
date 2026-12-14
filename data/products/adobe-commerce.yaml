@@ -1,0 +1,43 @@
+id: adobe-commerce
+name: Adobe Commerce
+categories: [ecommerce]
+types: [enterprise-shop]
+kind: service
+website: https://experienceleague.adobe.com/docs/commerce-operations/implementation-playbook/infrastructure/cloud/overview.html?lang=en
+operator: adobe
+description: Commercial e-commerce platform from Adobe, offered as Adobe Commerce Cloud (managed SaaS) and as an on-premise licensed product.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Adobe Commerce Cloud Pro projects are hosted on AWS or Azure, chosen by the merchant (Adobe Commerce infrastructure docs). Adobe's sub-processor list does not name AWS for Commerce specifically."
+    sources:
+      - url: https://experienceleague.adobe.com/en/docs/commerce-operations/implementation-playbook/infrastructure/cloud/overview
+        updated_at: 2026-11-25
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: "Adobe sub-processor statement names Microsoft Azure as cloud hosting for Adobe Cloud Services, which includes Adobe Commerce."
+    sources:
+      - url: https://www.adobe.com/privacy/sub-processors.html
+        updated_at: 2026-11-25
+  - org: fastly-inc
+    role: cdn
+    data: content
+    sources: [{ url: "https://www.adobe.com/privacy/sub-processors.html", updated_at: 2026-12-02 }]
+encryption: at-rest
+open_source: none
+self_hostable: true
+data_export: unknown
+related: [magento-open-source]
+notes: "Cloud regions are on AWS or Azure, selectable by the customer. The Commerce regions page names AWS and Azure, but its region maps are images, so no country list is available; the requirement that integration environments use US regions is not a storage statement. Not available in China or Russia (on-premise only there). An on-premise licence exists under Adobe PSLT. Adobe's sub-processor list names Platform.sh (hosts Commerce) and MongoDB Atlas (stores structured content for Commerce customers); these are not recorded as dependencies. It also has Commerce storage entries (Microsoft Azure, MongoDB, Platform.sh, Fastly, SendGrid) under the generic Cloud Services sections with processing locations that are not Commerce-specific, so no hosting country is recorded. Fastly is recorded as CDN. The Adobe Experience League privacy pages describe CCPA and tracking storage only. Hosting is not recorded."
+sources:
+  - url: https://experienceleague.adobe.com/docs/commerce-operations/implementation-playbook/infrastructure/cloud/overview.html?lang=en
+    updated_at: 2026-11-25
+  - url: https://experienceleague.adobe.com/en/docs/commerce-operations/implementation-playbook/infrastructure/cloud/regions
+    updated_at: 2026-11-25
+  - url: https://www.adobe.com/privacy/sub-processors.html
+    updated_at: 2026-12-02
+  - url: https://www.adobe.com/content/dam/cc/en/legal/terms/enterprise/pdfs/PSLT-AdobeCommerceCloud-WW-2025v1.pdf
+    updated_at: 2026-11-25

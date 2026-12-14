@@ -1,0 +1,35 @@
+id: filevine
+name: Filevine
+categories: [legal]
+types: [law-practice]
+kind: service
+operator: filevine
+website: https://www.filevine.com
+description: Cloud case management and legal work platform for law firms, with AI features.
+hosting: [US, CA]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.filevine.com/legal/filevine-security-addendum/", updated_at: 2026-11-26 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.filevine.com/legal/filevine-security-addendum/", updated_at: 2026-11-26 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.filevine.com/legal/filevine-security-addendum/", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says data may be stored and processed in any country where Filevine or its providers operate, including the United States. Named sub-processors include Google and Microsoft analytics tools; AI providers are unnamed. Security addendum: data is stored in US data centres unless the sales order says otherwise; other regions are best effort. Canadian customers get a separate regional deployment (DataBridge uses AWS Canada Central). Instances run on AWS, Azure and Google Cloud."
+sources:
+  - url: "https://filevine.com/privacy-policy/"
+    updated_at: 2026-11-25
+  - url: "https://support.filevine.com/hc/en-us/articles/41499337170587-DataBridge"
+    updated_at: 2026-11-26
+  - url: "https://www.filevine.com/legal/filevine-security-addendum/"
+    updated_at: 2026-11-26

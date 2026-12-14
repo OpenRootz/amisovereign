@@ -1,0 +1,33 @@
+id: crisp-chat
+name: Crisp
+brands: [Crisp Chat]
+categories: [support]
+types: [live-chat, help-desk]
+kind: service
+operator: crisp-im-sas
+website: https://crisp.chat
+description: Live chat, helpdesk and customer messaging platform for websites and apps, made in France.
+hosting: [NL, DE, IE, FR]
+dependencies:
+  - org: digitalocean
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.crisp.chat/en/sub-processors/", updated_at: 2026-11-30 }]
+  - org: scaleway
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.crisp.chat/en/sub-processors/", updated_at: 2026-11-30 }]
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.crisp.chat/en/sub-processors/", updated_at: 2026-11-30 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Sub-processor page lists DigitalOcean for main server hosting (EU: NL and DE), AWS for encrypted backups (EU: IE) and Scaleway infrastructure hosting (EU: FR). Privacy page says data is stored in Europe, with core infrastructure in Amsterdam. Optional AI sub-processors (OpenAI, Gemini, Anthropic, Mistral) are off by default and not listed as hosting."
+sources:
+  - url: https://www.crisp.chat/en/privacy/
+    updated_at: 2026-11-30
+  - url: https://www.crisp.chat/en/sub-processors/
+    updated_at: 2026-11-30

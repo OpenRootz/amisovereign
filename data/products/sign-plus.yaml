@@ -1,0 +1,23 @@
+id: sign-plus
+name: "SIGN.PLUS"
+categories: [e-signature]
+types: [e-signature]
+kind: service
+operator: alohi
+website: https://sign.plus
+description: "Electronic signature service from Swiss company Alohi."
+hosting: [BR, BE, AU, IL, ZA, CA, FI, QA, GB, HK, SA, CL, FR, IN, MX, DE, US, ID, IT, JP, NL, SG, PL, KR, ES, TW, SE, TH, CH]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Data residency in several selectable countries for Enterprise plans. The Alohi Suite data residency FAQ lists 29 region options (Brazil, Canada, Chile, Mexico, US, Belgium, Finland, UK, France, Germany, Italy, Netherlands, Poland, Spain, Sweden, Switzerland, Australia, Hong Kong, India, Indonesia, Japan, Singapore, South Korea, Taiwan, Thailand, Israel, Qatar, Saudi Arabia, South Africa). The Alohi data residency help article (help.alohi.com/hc/en-us/articles/10306558702748) has a Sign.Plus section: on Enterprise plans the account Owner or Admin selects the storage location for live data and backups (Settings, Security, Data Residency) from the listed regions. Signed documents and signatures are stored in the chosen region. Raw files, metadata and thumbnails are processed in Geneva/Zurich regardless of region. Hosting is set to the 29 countries of that list as customer-choice (Switzerland already included). No default region is stated."
+sources:
+  - url: https://help.alohi.com/hc/en-us/articles/10306558702748
+    updated_at: 2026-12-05
+  - url: https://alohi.com/de/legal
+    updated_at: 2026-12-02
+  - url: https://sign.plus
+    updated_at: 2026-12-02

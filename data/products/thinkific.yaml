@@ -1,0 +1,28 @@
+id: thinkific
+name: Thinkific
+categories: [education]
+types: [online-courses]
+kind: service
+operator: thinkific-labs
+website: https://www.thinkific.com
+description: Platform for creating and selling online courses.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.thinkific.com/thinkificsubprocessors/", updated_at: 2026-11-26 }]
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    sources: [{ url: "https://www.thinkific.com/thinkificsubprocessors/", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy states data is processed around the world and does not name storage regions or cloud provider. Payment processor Stripe is omitted (no content access documented). Sub-processor page: production systems are in co-location facilities in the United States, with AWS as infrastructure provider and Cloudflare for DNS and firewall; AI features use AWS Bedrock, Google AI and OpenAI."
+sources:
+  - url: "https://www.thinkific.com/privacy-policy/"
+    updated_at: 2026-11-25
+  - url: "https://www.thinkific.com/thinkificsubprocessors/"
+    updated_at: 2026-11-26

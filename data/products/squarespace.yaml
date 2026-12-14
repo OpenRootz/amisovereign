@@ -1,0 +1,21 @@
+id: squarespace
+name: Squarespace
+brands: [Squarespace Commerce, Squarespace Domains]
+categories: [cms, ecommerce, dns]
+types: [site-builder, online-shop, domain-registrar]
+kind: service
+operator: squarespace
+website: https://www.squarespace.com
+description: Hosted website builder with online store and domain registration.
+hosting: [US]
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting US per the privacy policy, which refers to 'our servers in the US' (wording is 'such as', so exclusivity is not confirmed). The policy mentions cloud and hosting vendors only generically ('information technology vendors', 'data hosting and cloud computing resources') and names no provider or location, so no dependency is listed. Owned by Permira funds since Oct 2024. Users outside the US contract with Squarespace Ireland Limited."
+sources:
+  - url: https://www.squarespace.com/privacy
+    updated_at: 2026-11-25
+  - url: https://www.businesswire.com/news/home/20241016755364/en/Permira-Completes-Acquisition-of-Squarespace
+    updated_at: 2026-11-25

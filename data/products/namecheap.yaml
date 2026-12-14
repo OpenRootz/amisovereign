@@ -1,0 +1,23 @@
+id: namecheap
+name: Namecheap
+categories: [hosting, dns]
+types: [web-hosting, domain-registrar, servers]
+kind: service
+operator: namecheap
+website: https://www.namecheap.com
+description: Domain registrar with shared, VPS and WordPress hosting, headquartered in Phoenix, Arizona.
+hosting: [US, NL, SG, GB]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Namecheap's knowledge-base article (updated 2026-10-27) lists data centres in Phoenix, US (RadiusDC; shared, reseller, Private Email, VPS, dedicated), Amsterdam (shared hosting), Singapore and Farnborough, UK (Datum). Customers are advised to pick the one closest to their audience and can ask billing to move. The data processing addendum does not name storage countries. No sub-processor list is documented. Majority-owned by CVC Capital Partners since Sept 2025 per Wikipedia."
+sources:
+  - url: https://en.wikipedia.org/wiki/Namecheap
+    updated_at: 2026-11-25
+  - url: https://www.namecheap.com/legal/universal/data-processing-addendum.aspx
+    updated_at: 2026-11-25
+  - url: https://www.namecheap.com/support/knowledgebase/article.aspx/136/22/where-are-your-datacenters-located-how-can-i-request-to-change-the-datacenter/
+    updated_at: 2026-11-26

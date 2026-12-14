@@ -1,0 +1,22 @@
+id: campaign-monitor
+name: Campaign Monitor
+categories: [email-sending]
+types: [newsletter]
+kind: service
+operator: campaign-monitor-pty-ltd
+website: https://www.campaignmonitor.com
+description: Email marketing platform for newsletters and campaigns, part of Marigold.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The terms name Campaign Monitor Pty Ltd as the contracting party. The main policies page says the Services 'may be' hosted in the United States, and the terms say subscriber data may be processed or stored on US servers by vendors; both are possibilities. The reseller-channel privacy notice says 'The Website and the Services are provided, supported, and hosted in the United States', so hosting is set to US from that notice, although the main policy is hedged. No sub-processor list is published on Campaign Monitor's own domain; the EverTrue and EEA records name Campaign Monitor as a sub-processor of other companies, which does not apply."
+sources:
+  - url: https://www.campaignmonitor.com/policies/
+    updated_at: 2026-12-01
+  - url: https://www.cbinsights.com/company/campaign-monitor
+    updated_at: 2026-12-01
+  - url: https://www.campaignmonitor.com/external-policies-reseller/
+    updated_at: 2026-12-05

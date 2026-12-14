@@ -1,0 +1,19 @@
+id: dispatchtrack
+name: DispatchTrack
+brands: [Beetrack]
+categories: [shipping]
+types: [last-mile]
+kind: service
+operator: dispatchtrack-llc
+website: https://www.dispatchtrack.com
+description: Last-mile delivery and route-management software for logistics companies; Beetrack (Chile) was acquired in 2021 and is sold under its own brand.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy states no hosting location and names no sub-processors except a UK marketing processor. No security or sub-processor page names a storage location or provider, so hosting is not recorded. Legal seat unconfirmed."
+sources:
+  - url: https://www.dispatchtrack.com/privacy-policy
+    updated_at: 2026-12-01

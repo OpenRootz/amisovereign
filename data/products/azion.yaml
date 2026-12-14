@@ -1,0 +1,20 @@
+id: azion
+name: Azion
+categories: [hosting]
+types: [cdn]
+kind: service
+operator: azion-technologies
+website: https://www.azion.com
+description: Edge computing platform running applications and functions on about 100 edge locations worldwide.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Edge locations are not listed by country on the Azion pages, so hosting is not recorded. The operator is Brazilian per secondary profiles; this is not confirmed against a register. The Azion customer data FAQ names no sub-processor or hosting provider and says data may be processed in globally distributed data centers without naming a country. The privacy policy says data 'may be processed on servers located outside Brazil', and the status-page region names do not state where data is stored. Hosting is not recorded."
+sources:
+  - url: https://www.azion.com/en/about-us/
+    updated_at: 2026-12-01
+  - url: https://www.azion.com/en/documentation/agreements/faq-azion-customers/
+    updated_at: 2026-12-02

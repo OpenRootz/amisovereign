@@ -1,0 +1,27 @@
+id: cin7
+name: Cin7
+categories: [ecommerce]
+types: [order-management]
+kind: service
+operator: cin7-americas
+website: https://www.cin7.com
+description: Cloud inventory and order management software for product businesses, run by Cin7 Americas, Inc. (Denver).
+hosting: [AU, US]
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: Company security page says Cin7 runs on Microsoft Azure; regions not named.
+    sources: [{ url: https://www.cin7.com/security/, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The security page says customer data is stored in geographically diverse locations without naming them. The sub-processor page says Microsoft Azure hosts all functionality, with customer data in one of two regions, Australia or the United States; Google Cloud Platform also holds customer data in the EU or the US (role not stated). Hosting is not recorded."
+sources:
+  - url: "https://www.cin7.com/security/"
+    updated_at: 2026-11-25
+  - url: "https://www.cin7.com/privacy-policy/"
+    updated_at: 2026-11-25
+  - url: "https://www.cin7.com/legal/sub-processor-site/"
+    updated_at: 2026-11-26

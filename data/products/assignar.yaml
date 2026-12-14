@@ -1,0 +1,33 @@
+id: assignar
+name: Assignar
+categories: [construction]
+types: [construction-management]
+kind: service
+operator: assignar
+website: https://assignar.com
+description: Cloud construction operations platform connecting field teams with scheduling, job management and finance workflows.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Security page: servers are located within Amazon Web Services hosting facilities. No AWS region or country is named."
+    sources:
+      - url: https://assignar.com/security/
+        updated_at: 2026-11-26
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is Assignar Pty Ltd (Australian entity); the company says HQ is Denver, Colorado. The security page and FAQ say the platform is hosted on AWS, with geographically separated replicas, but name no region or country. The trust centre (trust.assignar.com) lists 6 subprocessors without hosting locations; its Supabase mention is for customer authentication, not storage. The security page says data is encrypted at rest and in transit. Hosting is not recorded."
+sources:
+  - url: https://assignar.com/about/
+    updated_at: 2026-11-25
+  - url: https://www.assignar.com/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://trust.assignar.com/
+    updated_at: 2026-11-26
+  - url: https://assignar.com/frequently-asked-questions/
+    updated_at: 2026-11-26
+  - url: https://assignar.com/security/
+    updated_at: 2026-12-02

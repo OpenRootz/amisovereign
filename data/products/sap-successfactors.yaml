@@ -1,0 +1,18 @@
+id: sap-successfactors
+name: SAP SuccessFactors
+categories: [hr, recruiting]
+types: [hr-suite, applicant-tracking]
+kind: service
+operator: sap
+website: https://www.successfactors.com
+description: Cloud HR and talent management suite from SAP.
+hosting: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "SAP audit reports list many primary SuccessFactors sites (for example Grove Village IL, Virginia, Toronto, Sao Paulo, Frankfurt, St. Leon-Rot, Singapore, Sydney, Tokyo, Dubai, Riyadh, Shanghai), with Azure or Google Cloud in some cases. Hosting is not recorded because the sites are not tied to a single customer region; customer choice is not confirmed for SuccessFactors. The sub-processor list is in SAP knowledge base article 2796649, which requires an SAP for Me login."
+dependencies: []
+sources:
+  - url: https://www.sap.com/about/trust-center/data-center.html
+    updated_at: 2026-12-01

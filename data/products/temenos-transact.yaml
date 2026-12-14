@@ -1,0 +1,17 @@
+id: temenos-transact
+name: Temenos Transact
+categories: [banking]
+types: [core-banking]
+kind: software
+operator: temenos-ag
+website: https://www.temenos.com
+description: Core banking software platform sold to banks, deployable on-premises or in the cloud.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+sources:
+  - url: https://en.wikipedia.org/wiki/Temenos_AG
+    updated_at: 2026-11-25

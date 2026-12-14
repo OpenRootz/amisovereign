@@ -1,0 +1,19 @@
+id: smaily
+name: Smaily
+brands: [Sendsmaily]
+categories: [email-sending, marketing]
+types: [newsletter, marketing-automation]
+kind: service
+operator: sendsmaily-ou
+website: https://smaily.com
+description: "Email marketing and automation platform."
+hosting: [EU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says data centres are around the EU from unnamed providers (EU recorded, no country named). No providers are listed from the sub-processor list at smaily.com/subprocessors."
+sources:
+  - url: https://smaily.com/privacy-policy/
+    updated_at: 2026-12-01

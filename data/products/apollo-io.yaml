@@ -1,0 +1,21 @@
+id: apollo-io
+name: Apollo.io
+brands: [Apollo, ZenLeads]
+categories: [crm]
+types: [sales-intelligence]
+kind: service
+operator: zenleads-inc
+website: https://www.apollo.io
+description: Sales intelligence and prospecting platform with a contact database and engagement tools.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says data may be processed and stored in the United States and other countries and does not name providers. The data processing addendum (Exhibit 2) says Apollo hosts its Service with outsourced US-based data center providers, so hosting is US. The named providers are on trust.apollo.io. Not the same company as Apollo Global Management."
+sources:
+  - url: https://www.apollo.io/privacy-policy
+    updated_at: 2026-12-01
+  - url: https://apollo.io/dpa
+    updated_at: 2026-12-02

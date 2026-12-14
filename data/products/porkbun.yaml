@@ -1,0 +1,30 @@
+id: porkbun
+name: Porkbun
+categories: [dns, hosting]
+types: [domain-registrar, web-hosting]
+kind: service
+operator: porkbun-llc
+website: https://porkbun.com
+description: US domain registrar and web host, run by Porkbun LLC under Top Level Design.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://porkbun.com/legal/agreement/data_processing_addendum", updated_at: 2026-12-02 }]
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources: [{ url: "https://porkbun.com/legal/agreement/data_processing_addendum", updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "US domain registrar and web host, run by Porkbun LLC under Top Level Design. Parent and ownership are from Wikipedia. The DPA (porkbun.com/legal/agreement/data_processing_addendum) lists AWS, Cloudflare, WP Cloud, Articulation and Extendify, each with a United States location that is not a hosting statement, and says controller data is processed exclusively in third-party cloud infrastructure without naming a country. The privacy policy says Porkbun, LLC in the United States operates the service and that information may be stored on servers located in other countries; this is 'may' wording. Hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/Top_Level_Design
+    updated_at: 2026-12-01
+  - url: https://porkbun.com/privacy
+    updated_at: 2026-12-02
+  - url: https://porkbun.com/legal/agreement/data_processing_addendum
+    updated_at: 2026-12-02

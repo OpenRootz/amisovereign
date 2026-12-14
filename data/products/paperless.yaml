@@ -1,0 +1,22 @@
+id: paperless
+name: Paperless
+categories: [e-signature]
+types: [e-signature]
+kind: service
+operator: paperless-gmbh
+website: https://www.paperless.io
+description: Digital signing and document solution for businesses.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Security page says servers are in Nuremberg and Falkenstein and that only European subprocessors are used; provider names not given."
+sources:
+  - url: https://www.paperless.io/de/sicherheit
+    updated_at: 2026-11-30
+  - url: https://www.paperless.io/de/rechtliches/impressum
+    updated_at: 2026-11-30
+  - url: https://www.paperless.io/de/rechtliches/datenschutz
+    updated_at: 2026-11-30

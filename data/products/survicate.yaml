@@ -1,0 +1,29 @@
+id: survicate
+name: Survicate
+categories: [forms]
+types: [survey]
+kind: service
+operator: survicate-sa
+website: https://survicate.com
+description: Surveys and feedback widgets for websites and products.
+hosting: [EU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Survicate names AWS EMEA SARL as the infrastructure provider. The privacy page gives its country as Luxembourg or Ireland, which is the provider's location and not a stated storage region.
+    sources: [{ url: https://survicate.com/privacy-policy/, updated_at: 2026-11-25 }]
+  - org: openai
+    role: ai
+    data: content
+    sources: [{ url: https://survicate.com/privacy-policy/, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is Survicate S.A. (Poland). Its sub-processor list is long and includes US-based vendors (for example Google, HubSpot, Slack and Anthropic); only the two most relevant are listed here. Security page: all customer data is hosted and processed in EU AWS regions (country not named)."
+sources:
+  - url: "https://survicate.com/privacy-policy/"
+    updated_at: 2026-11-25
+  - url: "https://survicate.com/security/"
+    updated_at: 2026-11-26

@@ -1,0 +1,21 @@
+id: jino
+name: Jino
+brands: [Gino]
+categories: [hosting, dns, mailbox]
+types: [web-hosting, domain-registrar, servers, email-provider]
+kind: service
+operator: avguro-technologies
+website: https://www.jino.ru
+description: Russian shared, VPS and mail hosting provider with domain registration.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator name taken from the site footer. The footer and general pages do not state server locations; a secondary source says Moscow, unconfirmed. The 152-FZ cloud page (jino.ru/cloud/152-fz/, Russian data law) says servers are in Russia with the region chosen at ordering; this covers the 152-FZ cloud line only, so hosting is not recorded pending confirmation. No sub-processor list is published."
+sources:
+  - url: https://www.jino.ru/cloud/152-fz/
+    updated_at: 2026-12-02
+  - url: https://www.jino.ru/
+    updated_at: 2026-12-01

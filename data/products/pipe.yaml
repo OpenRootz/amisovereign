@@ -1,0 +1,30 @@
+id: pipe
+name: Pipe
+categories: [banking]
+types: [business-funding]
+kind: service
+operator: pipe-technologies
+website: https://pipe.com
+description: Platform that turns recurring revenue into upfront capital.
+hosting: []
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://trust.pipe.com/", updated_at: 2026-11-26 }]
+  - org: cloudflare
+    role: hosting
+    data: content
+    sources: [{ url: "https://trust.pipe.com/", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+data_export: unknown
+self_hostable: false
+notes: "Trust centre (trust.pipe.com) lists Cloudflare (hosting and content delivery) and Google Cloud Platform (cloud provider) as sub-processors, each labelled US. The labels do not say where data is stored. The privacy policy says data 'may be transferred, processed, and stored anywhere in the world' (generic, not recorded). The regional eu/us.app hosts are not storage statements. No storage location is stated, so hosting is not recorded. Pipe's privacy policy names GoCardless for UK and Canadian payments, and Google Analytics and LinkedIn analytics."
+sources:
+  - url: https://www.sacra.com/c/pipe
+    updated_at: 2026-11-25
+  - url: https://www.pipe.com/privacy-policy
+    updated_at: 2026-11-26
+  - url: https://trust.pipe.com/
+    updated_at: 2026-11-26

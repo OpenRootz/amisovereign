@@ -1,0 +1,18 @@
+id: gambio
+name: Gambio
+categories: [ecommerce]
+types: [online-shop]
+kind: software
+operator: gambio-gmbh
+website: https://www.gambio.com
+description: German shop software sold by Gambio GmbH, with a cloud hosting option.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Self-hosting and Gambio cloud hosting are both offered per the homepage. Cloud data location not stated. Parent described only as ECOMMERCE ONE in the footer."
+sources:
+  - url: https://www.gambio.com/
+    updated_at: 2026-12-01

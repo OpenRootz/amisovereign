@@ -1,0 +1,18 @@
+id: copy-ai
+name: Copy.ai
+categories: [ai]
+types: [ai-writing]
+kind: service
+operator: copy-ai
+website: https://www.copy.ai
+description: AI copywriting and content generation platform.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy notice says cloud services store and process data in the United States and the European Union (EU country not specified) and that data may be transferred to Brazil, Costa Rica, Philippines or Canada."
+sources:
+  - url: https://www.copy.ai/privacy-policy
+    updated_at: 2026-11-25

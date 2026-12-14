@@ -1,0 +1,29 @@
+id: float
+name: Float
+categories: [accounting]
+types: [expense-management]
+kind: service
+operator: float
+website: https://www.floatfinancial.com
+description: Canadian corporate cards and expense management for businesses.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Company says its infrastructure is built on AWS; AWS regions not stated."
+    sources: [{ url: https://www.floatfinancial.com/security, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Company says it is built for Canada and holds customer funds at Canadian financial institutions. Card networks (Visa, Mastercard) and Thread Bank are named but their data access is not described. The trust center lists AWS as hosting provider in US-East-2 (Ohio); the legal terms say card user information may be stored in Canada and the United States."
+sources:
+  - url: "https://www.floatfinancial.com/security"
+    updated_at: 2026-11-25
+  - url: "https://trust.floatfinancial.com/"
+    updated_at: 2026-11-26
+  - url: "https://floatfinancial.com/legal"
+    updated_at: 2026-11-26
+  - url: "https://floatfinancial.com/features/security"
+    updated_at: 2026-11-26

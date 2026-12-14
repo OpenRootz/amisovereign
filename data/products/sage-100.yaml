@@ -1,0 +1,21 @@
+id: sage-100
+name: Sage 100
+brands: [Sage 100cloud]
+categories: [erp]
+types: [erp]
+kind: software
+operator: sage-group
+website: https://www.sage.com/en-us/sage-business-cloud/
+description: Small-business ERP installed on Windows servers, also hosted in the cloud through Sage Partner Cloud.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Main offering is on-premise software; cloud hosting via Sage Partner Cloud on Azure, AWS or Sage-accredited platforms (providers vary by partner)."
+sources:
+  - url: https://www.capterra.co.uk/compare/156947/167769/sage-100cloud/vs/sage-x3
+    updated_at: 2026-11-25
+  - url: https://www.sage.com/en-us/partners/sage-partner-cloud/
+    updated_at: 2026-11-25

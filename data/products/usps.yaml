@@ -1,0 +1,19 @@
+id: usps
+name: USPS
+brands: [United States Postal Service, Priority Mail]
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: united-states-postal-service
+website: https://www.usps.com
+description: "Shipping and tracking service of the United States Postal Service, an independent establishment of the US executive branch."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting locations are not documented in public sources. No USPS sub-processor list is published."
+sources:
+  - url: https://en.wikipedia.org/wiki/United_States_Postal_Service
+    updated_at: 2026-12-01

@@ -1,0 +1,21 @@
+id: transfernow
+name: TransferNow
+categories: [cloud-storage]
+types: [file-transfer]
+kind: service
+operator: highsense
+website: https://www.transfernow.net/en
+description: Large file transfer service from France.
+hosting: [FR, DE, US, SG]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator confirmed by legal notice (HIGHSENSE SAS, Garches). The legal notice states the website is hosted by Google Cloud France; that is the site host, not a statement on customer file storage. Homepage says users pick a storage region (Paris FR, Frankfurt DE, New York US, Singapore SG, among others), listed as customer-choice; no infrastructure provider named."
+sources:
+  - url: https://www.transfernow.net/en/legal
+    updated_at: 2026-11-30
+  - url: https://www.transfernow.net/en/
+    updated_at: 2026-11-30

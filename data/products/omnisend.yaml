@@ -1,0 +1,26 @@
+id: omnisend
+name: Omnisend
+categories: [marketing, email-sending]
+types: [shop-marketing, newsletter]
+kind: service
+operator: omnisend
+website: https://www.omnisend.com
+description: Ecommerce marketing automation for email and SMS.
+hosting: []
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.omnisend.com/data-processing-agreement/", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says Omnisend normally processes personal data within the EEA, with some transfers outside it. No hosting provider or storage country is named for customer data. The sub-processor list is provided on request only. The 2022 DPA (Annex III) says the services run on Google Cloud Platform (Google Cloud EMEA Limited, Dublin, listed as sub-processor) with Confluent (US) storing customer data events; no region is given for either, and only company-address locations are listed. The support centre, status page and privacy page name no storage region or country. Hosting is not recorded."
+sources:
+  - url: "https://www.omnisend.com/legal/privacy/"
+    updated_at: 2026-11-25
+  - url: "https://www.omnisend.com/data-processing-agreement/"
+    updated_at: 2026-11-26
+  - url: "https://www.omnisend.com/data-processing-agreement-2022-05-26/"
+    updated_at: 2026-12-02

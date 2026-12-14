@@ -1,0 +1,26 @@
+id: caseware-cloud
+name: Caseware Cloud
+brands: [Caseware Working Papers, Caseware]
+categories: [accounting]
+types: [audit]
+kind: service
+operator: caseware-international
+website: https://www.caseware.com
+description: "Cloud audit, accounting and working-papers platform from Caseware."
+hosting: [US, CA, AU, IE]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Caseware allocates a region by customer location (US/N. Virginia, Canada/Montreal, Australia/New South Wales, Ireland/Leinster for other regions); the customer does not pick freely, so hosting is not marked as customer choice."
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Production data is stored on Amazon Web Services.
+    sources:
+      - url: https://www.caseware.com/legal/
+        updated_at: 2026-11-25
+sources:
+  - url: https://www.caseware.com/legal/
+    updated_at: 2026-11-25

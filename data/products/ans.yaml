@@ -1,0 +1,21 @@
+id: ans
+name: ANS
+brands: [UKFast]
+categories: [hosting]
+types: [managed-cloud]
+kind: service
+operator: ans-group-limited
+website: https://www.ans.co.uk
+description: UK managed cloud and hosting provider formed by the merger of ANS and UKFast, with its own UK data centres.
+hosting: [GB]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Site has an 'Our UK Data Centres' section; so the country is GB. Owned by Inflexion since June 2021."
+sources:
+  - url: https://www.ans.co.uk/
+    updated_at: 2026-12-01
+  - url: https://www.prolificnorth.co.uk/news/ukfast-owner-inflexion-acquires-ans/
+    updated_at: 2026-12-01

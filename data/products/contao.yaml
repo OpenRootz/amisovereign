@@ -1,0 +1,18 @@
+id: contao
+name: Contao
+categories: [cms]
+types: [cms]
+kind: software
+operator: contao-association
+website: https://contao.org
+description: Open-source content management system for websites, developed by the Contao Association.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+notes: "The licence is not stated on a primary page. The association's legal notice gives a Swiss address."
+sources:
+  - url: https://www.contao.org/en/legal-notice.html
+    updated_at: 2026-12-01

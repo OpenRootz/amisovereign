@@ -1,0 +1,27 @@
+id: lolyo
+name: LOLYO
+brands: [LOLYO 2go]
+categories: [knowledge]
+types: [employee-app]
+kind: service
+operator: cycoders-gmbh
+website: https://www.lolyo.net
+description: Employee app for communication and employee recruiting in tourism and other businesses.
+hosting: [DE]
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.lolyo.at/datensicherheit-datenschutz-dsgvo/", updated_at: 2026-12-01 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy statement names All-Inkl.com (Germany) for website hosting only. Operator is cycoders GmbH (Austria) per the privacy statement. The imprint gives cycoders GmbH, Parkring 2, 8074 Raaba, Austria, registration 488901y, while the privacy statement gives Grambach as seat, so the exact seat village is unresolved. The data security page says data is stored and processed in a data centre in Frankfurt, using Microsoft Azure Frankfurt."
+sources:
+  - url: https://www.lolyo.net/privacy-statement-2/
+    updated_at: 2026-11-30
+  - url: https://www.lolyo.net/imprint/
+    updated_at: 2026-11-30
+  - url: "https://www.lolyo.at/datensicherheit-datenschutz-dsgvo/"
+    updated_at: 2026-12-01

@@ -1,0 +1,18 @@
+id: aparat
+name: Aparat
+categories: [video, social]
+types: [video-platform, social-network]
+kind: service
+operator: saba-idea
+website: https://www.aparat.com
+description: Iranian video-sharing and social media platform, established in 2011 and headquartered in Tehran.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator's legal name and owners are not confirmed (Wikipedia names Saba Idea as the establishing entity). No sub-processor list is published and no hosting location is named, so hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/Aparat
+    updated_at: 2026-12-01

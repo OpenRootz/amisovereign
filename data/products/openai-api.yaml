@@ -1,0 +1,20 @@
+id: openai-api
+name: OpenAI API
+brands: [OpenAI Platform]
+categories: [ai]
+types: [ai-models]
+kind: service
+operator: openai
+website: https://openai.com/api
+description: Developer API for OpenAI language and multimodal models.
+hosting: [US, GB, CA, SG, KR, JP, IN, AU, AE]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Data residency is for eligible organisations who contact sales. Storage is listed for the regions shown; processing is limited for some regions and models. Europe (EEA plus Switzerland) is also a storage region but no member country is named, so it is omitted. Default is global with no residency constraint. Sub-processor list not confirmed."
+sources:
+  - url: https://developers.openai.com/api/docs/guides/data-residency
+    updated_at: 2026-11-25

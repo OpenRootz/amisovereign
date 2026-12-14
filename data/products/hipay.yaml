@@ -1,0 +1,21 @@
+id: hipay
+name: "HiPay"
+brands: ["HiPay Group"]
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: hipay-group
+website: https://www.hipay.com
+description: "French payment service provider for online and omnichannel merchants, listed on Euronext Paris."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "No controlling shareholder (BJ Invest about 29.8%). The homepage names no storage location and no sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://www.hipay.com/en/
+    updated_at: 2026-12-02
+  - url: https://en.wikipedia.org/wiki/HiPay
+    updated_at: 2026-12-01

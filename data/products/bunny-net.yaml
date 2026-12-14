@@ -1,0 +1,31 @@
+id: bunny-net
+name: Bunny.net
+brands: [BunnyCDN]
+categories: [hosting]
+types: [cdn]
+kind: service
+operator: bunnyway
+website: https://bunny.net
+description: CDN, edge storage and streaming services for websites and apps.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://docs.bunny.com/guide/legal/subprocessors, updated_at: 2026-12-02 }]
+  - org: twilio
+    role: email-delivery
+    data: content
+    sources: [{ url: https://docs.bunny.com/guide/legal/subprocessors, updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The network page lists edge points of presence in many European and North American cities. These are CDN sites, not a statement of customer data storage, and storage-zone regions are not documented, so hosting is not recorded. The current sub-processor list (docs.bunny.com) names AWS for hosting and Twilio for email; its only column is Country, reading United States, which is the provider's country and not a storage location. AWS and Twilio are recorded as dependencies. The trust FAQ says customers 'can restrict traffic and storage to EU locations' through routing and storage controls, with no list of regions. 'Pull Zone logs are stored and processed in Germany' covers one data category only."
+sources:
+  - url: https://bunny.net/network/
+    updated_at: 2026-12-01
+  - url: https://bunny.net/privacy/
+    updated_at: 2026-12-01
+  - url: https://docs.bunny.com/guide/legal/subprocessors
+    updated_at: 2026-12-02

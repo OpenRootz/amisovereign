@@ -1,0 +1,20 @@
+id: gopay
+name: GoPay
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: worldline-nv
+website: https://www.gopay.com
+description: "Czech payment gateway and GoPay account for online shops."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Contracting entity per the help-centre terms: GoPay Czech, odštěpný závod (branch) of Worldline NV (Belgium), IČO 22177469, supervised by the Czech National Bank. Country is set to BE for the legal entity; the branch operates in CZ. The homepage, the archiving-payment-data help article and the privacy policy (effective 1 April 2025) name no data storage country, data centre or hosting provider; the controller is GoPay Czech, a branch of Worldline NV. No GoPay sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://help.gopay.com/en/knowledge-base/prices-terms-conditions/current-terms-and-conditions/terms-of-the-gopay-payment-gateway-and-gopay-account/claims-complaints-effective-from-1-april-2025
+    updated_at: 2026-12-02
+  - url: https://www.gopay.com/en/
+    updated_at: 2026-12-02

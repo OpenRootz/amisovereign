@@ -1,0 +1,18 @@
+id: layouthub
+name: "LayoutHub"
+categories: [ecommerce]
+types: [shop-page-builder]
+kind: service
+operator: layouthub
+website: https://layouthub.com
+description: "Page builder for Shopify."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://apps.shopify.com/layout-hub
+    updated_at: 2026-12-14

@@ -1,0 +1,24 @@
+id: deel
+name: Deel
+categories: [hr]
+types: [employer-of-record]
+kind: service
+operator: deel
+website: https://www.deel.com
+description: Global payroll, employer-of-record and contractor payments platform.
+hosting: [IE, FR]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.deel.com/de/security/, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Deel security pages state fully AWS-hosted with primary operations in Ireland and disaster recovery in France."
+sources:
+  - url: https://www.deel.com/de/security/
+    updated_at: 2026-11-25
+  - url: https://deel.com/privacy/data-subprocessors
+    updated_at: 2026-11-25

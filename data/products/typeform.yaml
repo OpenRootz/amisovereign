@@ -1,0 +1,28 @@
+id: typeform
+name: Typeform
+categories: [forms]
+types: [form-builder, survey]
+kind: service
+operator: typeform-sl
+website: https://www.typeform.com
+description: Online form and survey builder.
+hosting: [US, EU]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Privacy policy documents AWS RDS and KMS for Google Calendar scheduler data. Other hosting providers are described only by category, not named.
+    sources: [{ url: https://www.typeform.com/legal/privacy-policy/, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: Operator is TYPEFORM, S.L. (Spain). Developer docs describe a US responses data centre by default and an EU Responses Data Center for Enterprise customers; the EU country is not stated, so the region is recorded as EU. Privacy policy says data may be processed and stored outside the EEA without naming countries. Responses export as CSV or XLSX.
+sources:
+  - url: https://www.typeform.com/legal/privacy-policy/
+    updated_at: 2026-11-25
+  - url: https://www.typeform.com/developers/get-started/responses-data-center/
+    updated_at: 2026-11-26
+  - url: https://help.typeform.com/hc/en-us/articles/360029253572
+    updated_at: 2026-11-26

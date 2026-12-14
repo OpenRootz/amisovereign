@@ -1,0 +1,20 @@
+id: messagegears
+name: "MessageGears"
+categories: [marketing, email-sending]
+types: [customer-engagement, newsletter]
+kind: service
+operator: messagegears
+website: https://messagegears.com
+description: "Customer engagement and messaging platform for large companies."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://www.hypepotamus.com/messagegears-atlanta-62-million/
+    updated_at: 2026-12-14
+  - url: https://techcrunch.com/2022/12/12/messagegears-a-cloud-customer-engagement-platform-raises-62m/
+    updated_at: 2026-12-14

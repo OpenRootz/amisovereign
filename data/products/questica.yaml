@@ -1,0 +1,32 @@
+id: questica
+name: Questica
+categories: [government]
+types: [public-budgeting]
+kind: service
+operator: euna-solutions
+website: https://eunasolutions.com/solutions/budget/
+description: Public-sector budgeting software now sold as part of Euna's budget line.
+hosting: [US, CA]
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources:
+      - url: "https://web.archive.org/web/20261108020930/https://eunasolutions.com/privacy-policy/"
+        updated_at: 2026-11-08
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: "https://web.archive.org/web/20261108020930/https://eunasolutions.com/privacy-policy/"
+        updated_at: 2026-11-08
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Questica was bought by Euna (then GTY Technology) in 2018 and now appears under Euna's budget product line. Which Euna product Questica maps to is not confirmed. Euna's privacy policy (effective 22 October 2026) has a sub-processor table with a 'Hosting Country' column: AWS (US, CA) for Budget Enterprise, Budget Pro and others, and Microsoft Azure (US, CA) for Budget Pro. It does not name Questica, so no hosting is recorded for Questica itself. An archived version of the policy says personal information may be stored in the United States or Canada, a general statement. Every Euna product in the table is hosted in US, CA, so those countries would hold whichever product Questica maps to. Both providers are listed."
+sources:
+  - url: https://eunasolutions.com/solutions/budget/
+    updated_at: 2026-11-25
+  - url: https://www.eunasolutions.com/privacy-policy/
+    updated_at: 2026-11-26

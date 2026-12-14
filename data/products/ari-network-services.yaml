@@ -1,0 +1,17 @@
+id: ari-network-services
+name: "ARI Network Services"
+categories: [automotive, ecommerce]
+kind: service
+operator: leadventure
+website: https://www.arinet.com
+description: "Websites, parts catalogues and lead tools for dealers."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://www.arinet.com/
+    updated_at: 2026-12-14

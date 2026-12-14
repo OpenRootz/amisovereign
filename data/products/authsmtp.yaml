@@ -1,0 +1,32 @@
+id: authsmtp
+name: AuthSMTP
+categories: [email-sending]
+types: [transactional-email]
+kind: service
+operator: getonline-ltd
+website: https://www.authsmtp.com
+description: Authenticated SMTP relay service for sending outgoing email from applications and mail servers.
+hosting: []
+dependencies:
+  - org: cloudflare
+    role: other
+    data: metadata
+    sources: [{ url: "https://www.authsmtp.com/documentation/gdpr-subprocessors", updated_at: 2026-12-02 }]
+  - org: google
+    role: analytics
+    data: metadata
+    sources: [{ url: "https://www.authsmtp.com/documentation/gdpr-subprocessors", updated_at: 2026-12-02 }]
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is GetOnline Ltd (UK) per the terms and privacy pages; trading name AuthSMTP. The privacy page describes UK-hosted support email and Cloudflare R2 storage in Western Europe for contact-form copies, which covers the website and contact forms only, not relayed customer email. The relay service policy is separate and not published. The GDPR sub-processor page (dated 1 December 2026) lists Cloudflare as CDN and DDoS protection with location Global including US, EU and UK data centres, PayPal for payments, and Google Ireland for analytics (Google Analytics). None is a hosting provider for relayed email, so hosting is not recorded. Cloudflare is recorded as a dependency."
+sources:
+  - url: https://www.authsmtp.com/documentation/terms-of-service
+    updated_at: 2026-12-01
+  - url: https://www.authsmtp.com/documentation/privacy.html
+    updated_at: 2026-12-02
+  - url: https://www.authsmtp.com/
+    updated_at: 2026-12-01
+  - url: https://www.authsmtp.com/documentation/gdpr-subprocessors
+    updated_at: 2026-12-02

@@ -1,0 +1,20 @@
+id: dominocad
+name: DominoCAD
+categories: [construction]
+types: [cad]
+kind: software
+operator: e-disti
+website: https://dominocad.com
+description: Desktop CAD application for 2D drafting, 3D modelling and BIM workflows with native DWG support, sold as a perpetual licence.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: open-format
+notes: "Desktop software installed locally; no customer hosting. The vendor website is hosted in the EU. Vendor privacy policy names E-DISTI d.o.o. (Ljubljana) as controller."
+sources:
+  - url: https://dominocad.com/privacy-policy/
+    updated_at: 2026-11-30
+  - url: https://dominocad.com/
+    updated_at: 2026-11-30

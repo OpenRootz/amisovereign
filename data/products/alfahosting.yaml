@@ -1,0 +1,24 @@
+id: alfahosting
+name: Alfahosting
+categories: [hosting]
+types: [web-hosting]
+kind: service
+operator: alfahosting-gmbh
+website: https://www.alfahosting.de
+description: German web hosting provider offering shared, cloud, reseller and DNS hosting.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Datenschutz page names no data centre location and refers to a separate Rechenzentrum page. The homepage says 'Alle unsere Server stehen in Deutschland.' (all our servers are in Germany) and the Rechenzentrum page places the data centre in Leipzig, so hosting is DE. Operator is a German company. The Microsoft Office 365 transfer wording says data may be stored in the USA; this is a transfer clause, not a hosting location. No sub-processor list is published."
+sources:
+  - url: https://www.alfahosting.de/impressum
+    updated_at: 2026-12-01
+  - url: https://www.alfahosting.de/datenschutz
+    updated_at: 2026-12-02
+  - url: "https://alfahosting.de/"
+    updated_at: 2026-12-05
+  - url: "https://alfahosting.de/rechenzentrum/"
+    updated_at: 2026-12-05

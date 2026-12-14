@@ -1,0 +1,26 @@
+id: buildium
+name: Buildium
+categories: [real-estate]
+types: [property-management, landlord-software]
+kind: service
+operator: realpage
+website: https://www.buildium.com
+description: Cloud property management software for small landlords, owned by RealPage since December 2019.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.buildium.com/security-policy/", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operated as a RealPage brand. The security policy says customer data is stored on Amazon Web Services with RDS encryption; no region is named. The sub-processor list (buildium.com/privacy-policy/sub-processor-list, last updated 2018, Location column 'USA' on every row) names Amazon Web Services for cloud hosting but gives no storage region, so hosting is not recorded."
+sources:
+  - url: https://www.buildium.com/privacy-policy/sub-processor-list
+    updated_at: 2026-12-02
+  - url: "https://en.wikipedia.org/wiki/RealPage"
+    updated_at: 2026-11-25
+  - url: "https://www.buildium.com/security-policy/"
+    updated_at: 2026-11-26

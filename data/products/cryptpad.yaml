@@ -1,0 +1,22 @@
+id: cryptpad
+name: CryptPad
+categories: [office, cloud-storage]
+types: [office-suite, cloud-storage]
+kind: software
+operator: xwiki-sas
+website: https://cryptpad.org
+description: End-to-end encrypted collaboration suite (documents, sheets, drive) that you can host yourself.
+hosting: []
+dependencies: []
+encryption: e2e
+open_source: full
+license: AGPL-3.0
+self_hostable: true
+data_export: open-format
+related: [cryptpad-fr]
+notes: Project page states it is made at XWiki; the hosted cryptpad.fr service is a separate product (cryptpad-fr).
+sources:
+  - url: https://cryptpad.org/about/
+    updated_at: 2026-11-30
+  - url: https://github.com/cryptpad/cryptpad
+    updated_at: 2026-11-30

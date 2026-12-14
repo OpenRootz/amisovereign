@@ -1,0 +1,20 @@
+id: unisender
+name: Unisender
+categories: [email-sending]
+types: [transactional-email, newsletter]
+kind: service
+operator: yuni-platforma-llc
+website: https://www.unisender.com
+description: Email and SMS marketing and transactional email service, operated from Russia.
+hosting: [RU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is named as ООО «Юни Платформа» with a Moscow address on the company's accounts page; the company says it is listed in the Russian domestic software registry. A third-party source names the privacy-policy issuer as LLC Unisender Smart, which differs from the operator recorded here. The Russian security page (unisender.com/ru/about/secured/) says data is stored in Russia, on servers of the company itself in a Tier III data centre in Moscow; no third-party hosting provider is named, so no dependency is recorded. That page names a different company from the recorded operator, so the operator is unconfirmed. A third-party profile claims Russia and Belarus, unconfirmed. Owners are not confirmed."
+sources:
+  - url: https://www.unisender.com/ru/accounts/
+    updated_at: 2026-12-01
+  - url: https://www.unisender.com/ru/about/secured/
+    updated_at: 2026-12-02

@@ -1,0 +1,21 @@
+id: oracle-eloqua
+name: Oracle Eloqua
+brands: [Eloqua, Oracle Marketing Cloud Eloqua]
+categories: [marketing, email-sending]
+types: [marketing-automation, newsletter]
+kind: service
+operator: oracle
+website: https://www.oracle.com/marketingcloud/
+description: Oracle marketing automation and email platform, now hosted on Oracle Cloud Infrastructure.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Oracle moved Eloqua pods to OCI (2023), but region locations per pod are not documented. The Eloqua data-privacy page says it is hosted by Oracle in Oracle Cloud Services, with no region named. Public sources give only Oracle's general DPA text (2019 version) and third-party customer disclosures, not an Eloqua sub-processor list. Hosting is not recorded. Responsys (also Oracle, email-sending) is a separate product and not included."
+sources:
+  - url: https://docs.oracle.com/en/cloud/saas/marketing/eloqua-user/Help/SecurityOverview/DataPrivacyandSecurityFeatures.htm
+    updated_at: 2026-12-01
+  - url: https://community.oracle.com/topliners/discussion/4345402/eloquas-move-to-oci-data-centers-updated-with-details-for-pod-1-and-2-march-2023
+    updated_at: 2026-12-01

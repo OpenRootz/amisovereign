@@ -1,0 +1,18 @@
+id: cms-made-simple
+name: CMS Made Simple
+categories: [cms]
+types: [cms]
+kind: software
+operator: cms-made-simple-foundation
+website: https://www.cmsmadesimple.org
+description: Open-source content management system maintained by the CMS Made Simple Foundation.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+notes: "Open-source status is taken from the site's own description. The licence is not confirmed."
+sources:
+  - url: https://www.cmsmadesimple.org/
+    updated_at: 2026-12-02

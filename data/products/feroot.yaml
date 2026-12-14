@@ -1,0 +1,17 @@
+id: feroot
+name: Feroot
+categories: [security]
+kind: service
+operator: feroot-security-inc
+website: https://www.feroot.com
+description: Client-side security platform that detects and blocks malicious or unauthorised third-party scripts on websites.
+hosting: [CA, US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says personal information may be maintained and processed in the US and Canada by Feroot and its service providers. Sub-processors not named."
+sources:
+  - url: https://feroot.com/privacy-policy/
+    updated_at: 2026-12-01

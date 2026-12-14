@@ -1,0 +1,28 @@
+id: getcourse
+name: GetCourse
+categories: [education]
+types: [online-courses]
+kind: service
+operator: system-getcourse-llc
+website: https://getcourse.ru
+description: Russian online course and sales platform for online schools, run by ООО «Система Геткурс».
+hosting: [RU]
+dependencies:
+  - org: selectel
+    role: hosting
+    data: content
+    sources: [{ url: "https://getcourse.ru/privacy_policy", updated_at: 2026-12-02 }]
+  - org: yandex-llc
+    role: analytics
+    data: metadata
+    sources: [{ url: "https://getcourse.ru/privacy_policy", updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy names АО «Селектел» (St Petersburg) for storage of personal data and hosting of the site and the GetCourse 2.0 software; Yandex metrics for analytics. The product is listed in Russia's unified register of domestic software."
+sources:
+  - url: https://getcourse.ru/privacy_policy
+    updated_at: 2026-12-02
+  - url: https://getcourse.ru/
+    updated_at: 2026-12-02

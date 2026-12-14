@@ -1,0 +1,20 @@
+id: cch-ifirm-taxprep
+name: CCH iFirm Taxprep
+categories: [accounting]
+types: [tax-preparation]
+kind: service
+operator: wolters-kluwer
+website: https://www.wolterskluwer.com/en/solutions/cch-ifirm-taxprep
+description: Cloud-based Canadian tax preparation software for accounting firms.
+hosting: [CA]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Product page says all data is hosted in Canadian data centres (two geographically diverse facilities, per the Canadian product pages). Provider and facility names are not stated, and no sub-processor list is documented. Wolters Kluwer also sells Taxprep as on-premise software in Canada. Source is vendor marketing, not a privacy or DPA document."
+sources:
+  - url: https://shoptax.wolterskluwer.com/en-ca/cch-ifirm-taxprep-t1-advanced.html
+    updated_at: 2026-11-26
+  - url: https://www.wolterskluwer.com/en/solutions/cch-ifirm-taxprep
+    updated_at: 2026-11-26

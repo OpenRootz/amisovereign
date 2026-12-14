@@ -1,0 +1,26 @@
+id: ironclad
+name: Ironclad
+categories: [e-signature]
+types: [contract-management]
+kind: service
+operator: ironclad
+website: https://ironcladapp.com
+description: Contract lifecycle management platform for creating, storing, signing and managing contracts.
+hosting: [US, BE, DE]
+hosting_mode: customer-choice
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    notes: Ironclad says production servers run on Google Cloud Platform (US, multiple zones); its EU data center is in Belgium with a backup in Germany, per Ironclad legal materials. Sub-processor list names Google Cloud for EU processing.
+    sources: [{ url: "https://ironcladapp.com/security", updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Each tenant's data is encrypted with a unique key. Data is destroyed within 90 days of contract termination (30 days on request). Ironclad's own pages are inconsistent on whether the EU region's backup in Germany is customer-visible for all plans, and whether HYOK is available in the EU. Legal entity name is not confirmed."
+sources:
+  - url: https://ironcladapp.com/security
+    updated_at: 2026-11-25
+  - url: https://ironcladapp.com/subprocessors
+    updated_at: 2026-11-25

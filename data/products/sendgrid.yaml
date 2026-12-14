@@ -1,0 +1,29 @@
+id: sendgrid
+name: Twilio SendGrid
+categories: [email-sending]
+types: [transactional-email, newsletter]
+kind: service
+operator: twilio
+website: https://sendgrid.com
+description: Transactional and marketing email delivery API owned by Twilio.
+hosting: [US, DE, IE, NL]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.twilio.com/en-us/legal/sub-processors
+        updated_at: 2026-11-25
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "EU data residency (launched 2025-07-15) stores data in Frankfurt (EU-Central-1), Dublin (EU-West-1, DUB1) and Amsterdam (AMS1). It only applies to an EU subuser using api.eu.sendgrid.com and an EU dedicated IP. Sending through a parent or global subuser defaults to the global endpoint, which is not EU-resident. Exceptions: support and engineering access, and deletion (up to 24h outside the EU), and anonymized data can leave the EU. Twilio's sub-processor page lists AWS (USA, EU, AU) for email routing and storage. Twilio BCRs do not cover SendGrid. Hosting lists the EU and US options. Data export is not confirmed. Owned by Twilio."
+sources:
+  - url: https://www.klaviyo.com/legal/subprocessors
+    updated_at: 2026-11-25
+  - url: https://www.twilio.com/docs/sendgrid/data-residency/locations-eu
+    updated_at: 2026-11-25
+  - url: https://www.twilio.com/docs/sendgrid/data-residency/faq
+    updated_at: 2026-11-25

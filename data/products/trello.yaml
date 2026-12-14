@@ -1,0 +1,26 @@
+id: trello
+name: Trello
+categories: [project-management]
+types: [project-management]
+kind: service
+operator: atlassian
+website: https://www.atlassian.com
+description: Kanban-style boards for organising tasks and projects.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.atlassian.com/legal/sub-processors, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Trello is not covered by Atlassian's data residency program (the support.atlassian.com page lists Jira and Confluence only). The Atlassian sub-processor list names AWS as Trello's cloud hosting provider, but its 'Location of Processing' column is shared across all Atlassian products and is not Trello-specific. Trello's own GDPR help page (Atlassian support) states that Trello currently stores data in data centres provided by AWS located in the US; hosting is recorded as US. Encryption and export are not documented here."
+sources:
+  - url: https://www.atlassian.com/legal/sub-processors
+    updated_at: 2026-11-25
+  - url: https://support.atlassian.com/security-and-access-policies/docs/understand-data-residency/
+    updated_at: 2026-11-26
+  - url: https://support.atlassian.com/trello/docs/trello-and-gdpr-our-commitment-to-data-privacy/
+    updated_at: 2026-11-26

@@ -1,0 +1,17 @@
+id: jobber
+name: "Jobber"
+categories: [project-management, scheduling, crm]
+kind: service
+operator: octopusapp
+website: https://www.getjobber.com
+description: "Field service management for home service businesses."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://apps.apple.com/us/app/jobber-field-service-software/id1014146758
+    updated_at: 2026-12-14

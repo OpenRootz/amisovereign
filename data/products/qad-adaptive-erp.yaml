@@ -1,0 +1,31 @@
+id: qad-adaptive-erp
+name: QAD Adaptive ERP
+categories: [erp]
+types: [erp]
+kind: service
+operator: qad-inc
+website: https://www.qad.com
+description: Cloud ERP for product-centric manufacturers, marketed as SaaS.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "AWS Marketplace listing for QAD Adaptive ERP says it is deployed on AWS; regions are not documented. QAD also says the product runs in the QAD Cloud or a certified partner cloud, and a third-party host (ESDS) offers it on its own cloud."
+    sources: [{ url: "https://aws.amazon.com/marketplace/pp/prodview-7wty224xgv5lg", updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Owned by Thoma Bravo since 2021. One third-party source lists cloud, on-premise and hybrid models; QAD does not confirm this, so self-hosting is not recorded. The QAD trust centre lists Hosting and Subprocessors items only behind an access request. The QAD Cloud page and privacy page name no hosting countries, providers or storage location. The Subprocessor Overview PDF linked from the legal page (connect.qad.com/documents/legal/subprocessor-overview.pdf) is not covered by the cited sources. Hosting is not recorded."
+sources:
+  - url: https://trust.qad.com/
+    updated_at: 2026-12-02
+  - url: https://en.wikipedia.com/wiki/QAD_Inc
+    updated_at: 2026-11-25
+  - url: https://www.thomabravo.com/press-releases/thoma-bravo-completes-acquisition-of-qad
+    updated_at: 2026-11-25
+  - url: https://www.qad.com/solutions/qad-cloud
+    updated_at: 2026-11-25
+  - url: https://www.qad.com/trust-center
+    updated_at: 2026-11-26

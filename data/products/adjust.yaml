@@ -1,0 +1,21 @@
+id: adjust
+name: Adjust
+categories: [analytics]
+types: [mobile-attribution]
+kind: service
+operator: adjust-gmbh
+website: https://www.adjust.com
+description: Mobile app measurement and attribution platform for app marketers.
+hosting: [DE, NL]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Adjust's GDPR page says servers for European clients are in Frankfurt and Amsterdam, and its help centre describes an EU endpoint and data residency chosen per app (permanent once set). These are Adjust's own statements, not independently audited. Owned by AppLovin."
+sources:
+  - url: https://www.adjust.com/blog/a-look-at-the-gdpr
+    updated_at: 2026-12-01
+  - url: https://help.adjust.com/en/article/data-residency
+    updated_at: 2026-12-01

@@ -1,0 +1,18 @@
+id: marcaria
+name: "Marcaria.com"
+categories: [dns]
+types: [domain-registrar]
+kind: service
+operator: marcaria-com-international
+website: https://www.marcaria.com
+description: "International domain registration."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://archive.icann.org/en/registrars/html/registrars/registrar-1086.html
+    updated_at: 2026-12-14

@@ -1,0 +1,19 @@
+id: slack
+name: Slack
+categories: [messaging]
+types: [team-chat]
+kind: service
+operator: salesforce
+website: https://slack.com
+description: Team messaging and collaboration platform owned by Salesforce.
+hosting: [US, DE, FR, SE, CH, JP, IN, SG, KR, AU, GB, CA, BR]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Default storage is the US. Data residency lets the customer choose one region (12 listed, each with a backup region); profiles, membership and flagged content may be stored outside the region.
+sources:
+  - url: https://slack.com/help/articles/360035633934
+    updated_at: 2026-11-25

@@ -1,0 +1,21 @@
+id: springshare
+name: Springshare LibApps
+brands: [LibGuides, LibAnswers, LibCal, LibWizard]
+categories: [education]
+types: [library-systems]
+kind: service
+operator: springshare-llc
+website: https://www.springshare.com
+description: Cloud library software suite (LibGuides, LibAnswers, LibCal) from Springshare.
+hosting: [US, CA, AU]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says services are hosted in four regions: United States, Canada, Australia and European Union; the EU region's country is not named, so it is left out of hosting. Regions are independent per customer home region."
+dependencies: []
+sources:
+  - url: https://springshare.com/privacy
+    updated_at: 2026-12-02
+  - url: https://www.springshare.com/company
+    updated_at: 2026-12-02

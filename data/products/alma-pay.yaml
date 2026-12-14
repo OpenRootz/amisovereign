@@ -1,0 +1,23 @@
+id: alma-pay
+name: Alma
+brands: [Alma Pay]
+categories: [payments]
+types: [buy-now-pay-later]
+kind: service
+operator: alma-sas
+website: https://almapay.com
+description: "Instalment payment and pay-later service for merchants and consumers in several European countries."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is Alma SAS, Neuilly-sur-Seine (RCS Nanterre 839 100 575), per the impressum. Not the alma-sis product (Alma Technologies, Portland). The impressum has a Hosting heading, but no product storage location is documented. The French legal notice says 'Ce site est hébergé par la société Google ... via sa solution Google Cloud Platform', which covers the marketing website only, not the product's data. The German privacy policy says 'Alma beschränkt die Auswahl von Auftragsverarbeitern ... so weit wie möglich' and that data may be transferred to non-EU countries, with no storage location stated. No sub-processor list is published, so hosting is not recorded. Owner is not stated."
+sources:
+  - url: https://almapay.com/de-DE/gesetzlich/impressum
+    updated_at: 2026-12-02
+  - url: https://almapay.com/de-DE/kontakt
+    updated_at: 2026-12-02
+  - url: https://almapay.com/de-DE/gesetzlich/datenschutz
+    updated_at: 2026-12-05

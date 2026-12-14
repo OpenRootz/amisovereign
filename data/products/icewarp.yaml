@@ -1,0 +1,18 @@
+id: icewarp
+name: IceWarp
+categories: [mailbox]
+types: [mail-server]
+kind: software
+operator: icewarp-limited
+website: https://www.icewarp.com
+description: Mail and collaboration server software sold as self-hosted installs and as a cloud service.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "A cloud service exists (datacentres page), but the cloud data locations are not stated clearly, so hosting is not recorded. The privacy policy lists Amazon Web Services (US, Recordings micro-service) and AppToCloud Services s.r.o. (CZ, IaaS provisioning) as processors; they are not recorded as dependencies because the cloud architecture is not documented."
+sources:
+  - url: https://www.icewarp.com/privacy/
+    updated_at: 2026-11-30

@@ -1,0 +1,18 @@
+id: scayle
+name: "SCAYLE"
+categories: [ecommerce]
+types: [enterprise-shop]
+kind: service
+operator: scayle-gmbh
+website: https://www.scayle.com
+description: "Enterprise commerce platform."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://www.scayle.com/imprint/
+    updated_at: 2026-12-14

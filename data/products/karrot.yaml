@@ -1,0 +1,23 @@
+id: karrot
+name: Karrot
+brands: [Daangn Market, 당근, 당근마켓]
+categories: [ecommerce]
+types: [marketplace]
+kind: service
+operator: danggeun-market-inc
+website: https://www.karrotmarket.com
+description: Karrot (Daangn Market) is a Korean neighbourhood marketplace app and website for buying and selling used goods.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator from the Korean App Store provider field (주식회사 당근마켓). The karrotmarket.com footer names Karrot Canada Corp. for the Canadian site only. The US privacy policy says 'Personal information of our North American users is stored in Canada' and that some providers process data in the United States; this covers North American users only, not the product as a whole, so hosting is not recorded. No sub-processor list is published. Owner not recorded."
+sources:
+  - url: https://apps.apple.com/kr/app/%EB%8B%B9%EA%B7%BC/id1018769995
+    updated_at: 2026-12-02
+  - url: https://www.karrotmarket.com/
+    updated_at: 2026-12-02
+  - url: https://us.karrotmarket.com/policy/privacy
+    updated_at: 2026-12-05

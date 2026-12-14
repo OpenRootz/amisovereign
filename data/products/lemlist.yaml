@@ -1,0 +1,19 @@
+id: lemlist
+name: lemlist
+categories: [crm]
+kind: service
+operator: lempire-sas
+website: https://www.lemlist.com
+description: Sales outreach and cold email platform operated from Paris.
+hosting: [EU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Only the contracting entity is taken from the terms; sub-processors and owner are not documented. The lemlist privacy policy says 'the host servers on which lemlist processes and stores its platform databases are located exclusively within the European Union' (no country named). Vercel is named for website hosting only."
+sources:
+  - url: https://www.lemlist.com/terms
+    updated_at: 2026-12-01
+  - url: https://www.lemlist.com/privacy-policy
+    updated_at: 2026-12-02

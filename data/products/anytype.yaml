@@ -1,0 +1,21 @@
+id: anytype
+name: "Anytype"
+categories: [knowledge]
+types: [notes]
+kind: software
+operator: any-association
+website: https://anytype.io
+description: "Local-first notes and knowledge app with peer-to-peer sync."
+hosting: []
+dependencies: []
+encryption: e2e
+open_source: open-core
+license: "MIT (protocols); source-available (apps)"
+self_hostable: true
+data_export: unknown
+notes: "Protocols, including the any-sync sync layer, are MIT-licensed; the apps use a source-available licence (FAQ). The sync network can be self-hosted."
+sources:
+  - url: https://anytype.io/faq
+    updated_at: 2026-12-02
+  - url: https://github.com/anyproto/any-sync
+    updated_at: 2026-12-02

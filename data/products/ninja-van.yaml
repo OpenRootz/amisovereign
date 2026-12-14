@@ -1,0 +1,21 @@
+id: ninja-van
+name: "Ninja Van"
+brands: [Ninja Logistics]
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: ninja-logistics
+website: https://www.ninjavan.co
+description: "Southeast Asian last-mile delivery and logistics service headquartered in Singapore."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Singapore privacy policy names no hosting location, storage country, provider or sub-processor, and only gives the DPO address for questions. No sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://www.ninjavan.co/en-sg/privacy-policy
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Ninja_Van
+    updated_at: 2026-12-01

@@ -1,0 +1,24 @@
+id: hcaptcha
+name: hCaptcha
+categories: [security]
+types: [captcha]
+kind: service
+operator: intuition-machines
+website: https://www.hcaptcha.com
+description: Privacy-focused CAPTCHA and bot-protection service.
+hosting: [US]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says the service is controlled and operated from the United States and that EU/UK/Swiss personal data is transferred to, processed and stored in the United States. Other processing 'in any country where we have facilities' is not counted as hosting."
+dependencies:
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    sources:
+      - url: https://www.hcaptcha.com/privacy
+        updated_at: 2026-12-01
+sources:
+  - url: https://www.hcaptcha.com/privacy
+    updated_at: 2026-12-01

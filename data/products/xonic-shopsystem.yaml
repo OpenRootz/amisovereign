@@ -1,0 +1,27 @@
+id: xonic-shopsystem
+name: XONIC Shopsystem
+brands: [XONIC, XoniC Shopsoftware]
+categories: [ecommerce]
+types: [online-shop]
+kind: service
+operator: xonic-solutions
+website: https://www.xonic-solutions.de
+description: German shop system for B2C and B2B online shops, sold with fixed monthly pricing and developer support.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting is not stated on the operator's general pages; a third-party review site claims hosting in Germany, which is not a vendor statement. The xonic-solutions.de homepage states German data-centre hosting for the vendor's own website only, not for customer data. The XONIC FAQ says 'Wir betreiben Shop und Server für Sie in einem Rechenzentrum in Deutschland' for the XONIC packages (hosting in Germany included), and the hosting page lists 'Rechenzentrum Deutschland'; hosting is DE. The privacy policy's 'our own server in a data centre in Germany' wording concerns only the password-link tool."
+sources:
+  - url: https://www.it-recht-kanzlei.de/Partner/XONIC_Solutions_GmbH.php
+    updated_at: 2026-12-01
+  - url: https://omr.com/de/reviews/product/xonic-shopsystem
+    updated_at: 2026-12-01
+  - url: https://www.xonic-solutions.de/
+    updated_at: 2026-12-02
+  - url: https://www.xonic-solutions.de/faq.htm
+    updated_at: 2026-12-05
+  - url: https://www.xonic-solutions.de/leistungen/hosting/
+    updated_at: 2026-12-05

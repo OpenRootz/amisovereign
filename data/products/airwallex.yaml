@@ -1,0 +1,18 @@
+id: airwallex
+name: Airwallex
+categories: [payments]
+types: [business-fx, payment-gateway]
+kind: service
+operator: airwallex
+website: https://www.airwallex.com
+description: Global business payments, accounts and cross-border payment services.
+hosting: [SG, BE, NL, JP, AU, MY, US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy section 5 says Airwallex primarily hosts personal information in Singapore, Belgium, the Netherlands, Japan, Australia, Malaysia and the United States. The policy's introduction lists a slightly different set (Mexico and the UAE instead of Belgium and Australia), so the list is taken from section 5."
+sources:
+  - url: https://www.airwallex.com/legal/privacy-policy
+    updated_at: 2026-12-01

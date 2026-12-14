@@ -1,0 +1,26 @@
+id: proofpoint
+name: Proofpoint
+brands: [Proofpoint Email Protection, Proofpoint Essentials]
+categories: [security]
+types: [email-security]
+kind: service
+operator: proofpoint
+website: https://www.proofpoint.com
+description: Enterprise email security, threat protection, data loss prevention and security awareness platform.
+hosting: [US, DE, AU, CA, IN, JP, SE, AE, SG]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.proofpoint.com/us/legal/trust/subprocessors, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting differs per product in the sub-processor table, so the country list is the union of the listed locations (approximate). Core Email Protection API assigns the tenant to an EU or US data centre by location or customer choice. The per-product rows in the table are unclear and may differ."
+sources:
+  - url: https://www.proofpoint.com/us/legal/trust/subprocessors
+    updated_at: 2026-11-25
+  - url: https://www.proofpoint.com/us/legal/privacy-policy
+    updated_at: 2026-11-25

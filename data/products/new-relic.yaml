@@ -1,0 +1,21 @@
+id: new-relic
+name: New Relic
+categories: [monitoring]
+types: [observability]
+kind: service
+operator: new-relic
+website: https://newrelic.com
+description: Observability platform for application performance, infrastructure and logs.
+hosting: [US, EU]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Customers choose one region per organization: US (default), EU, or Japan (Japan is a preview offering via sales). Customer data is stored in the selected region; some account, billing and operational data is kept in the US, and some features may process data outside the chosen region. The EU data-center country and the cloud provider were not stated in the cited sources, so it is recorded as EU. Japan (preview, via sales) is not listed. A French DORA page lists US and EU storage. Taken private by Francisco Partners and TPG in 2023; the sub-processor page is not covered by the cited sources."
+sources:
+  - url: https://newrelic.com/press-release/20231108
+    updated_at: 2026-11-25
+  - url: https://docs.newrelic.com/docs/using-new-relic/welcome-new-relic/get-started/our-eu-us-region-data-centers
+    updated_at: 2026-11-26

@@ -1,0 +1,19 @@
+id: tray
+name: Tray
+brands: [Tray Commerce, Tray E-commerce]
+categories: [ecommerce]
+types: [online-shop]
+kind: service
+operator: tray-tecnologia-em-ecommerce
+website: https://www.tray.com.br
+description: Brazilian e-commerce platform for online shops, operated by Tray Tecnologia em E-commerce LTDA.
+hosting: [BR]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting country from the plan comparison on the pricing page: Servidores no Brasil. Tray is not the same company as Tray.ai. Owner not stated; footer shows LWSA logo without an ownership statement."
+sources:
+  - url: https://www.tray.com.br/
+    updated_at: 2026-12-01

@@ -1,0 +1,29 @@
+id: solarwinds
+name: SolarWinds
+categories: [monitoring, it-management]
+types: [observability, it-service-management]
+kind: service
+operator: solarwinds
+website: https://www.solarwinds.com
+description: IT monitoring, observability and service management software and SaaS.
+hosting: [DE, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://documentation.solarwinds.com/en/success_center/observability/content/system_requirements/endpoints.htm", updated_at: 2026-11-26 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://documentation.solarwinds.com/en/success_center/observability/content/system_requirements/endpoints.htm", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Company-level product; the SaaS product lines differ in hosting. Owned by Turn/River Capital since April 2025. SolarWinds Observability SaaS: when creating an organisation the customer picks a data centre: na-01 and na-02 (North America, country not stated), eu-01 (AWS Frankfurt) or ap-01 (AWS, Australia). The endpoints page shows na-02 is Azure, eu-01 Frankfurt is AWS and ap-01 Australia is AWS. Sub-processors are not confirmed. Only the named countries are listed in hosting; the North American sites are presumably in the US but this is not stated. On-premises SolarWinds products are self-hosted."
+sources:
+  - url: "https://www.sec.gov/Archives/edgar/data/1739942/000119312525082231/d938698dex991.htm"
+    updated_at: 2026-11-25
+  - url: "https://documentation.solarwinds.com/en/success_center/observability/content/system_requirements/endpoints.htm"
+    updated_at: 2026-11-26

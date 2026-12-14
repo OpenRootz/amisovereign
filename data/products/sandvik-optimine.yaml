@@ -1,0 +1,20 @@
+id: sandvik-optimine
+name: Sandvik OptiMine
+categories: [mining]
+types: [mine-operations]
+kind: software
+operator: sandvik
+website: https://www.mining.com/web/sandvik-optimine-visualizes-the-mining-process/
+description: Digital software suite for underground mining covering production monitoring, location tracking, scheduling, drill-plan visualisation and analytics, from Sandvik AB.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The current module list and hosting model are not documented; most sources are press releases from 2017-2019 (Analytics, Newtrax integration). Analytics predictive models were developed with IBM per a 2017 press release. The listed website is a press article rather than a vendor product page."
+sources:
+  - url: https://www.mining.com/web/sandvik-optimine-visualizes-the-mining-process/
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Sandvik
+    updated_at: 2026-11-25

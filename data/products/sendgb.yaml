@@ -1,0 +1,38 @@
+id: sendgb
+name: SendGB
+categories: [cloud-storage]
+types: [file-transfer]
+kind: service
+operator: sendgb-ou
+website: https://www.sendgb.com
+description: Free large-file transfer service with links that expire.
+hosting: []
+dependencies:
+  - org: cloudflare
+    role: hosting
+    data: content
+    sources: [{ url: https://www.sendgb.com/privacy-policy, updated_at: 2026-11-30 }]
+  - org: scaleway
+    role: hosting
+    data: metadata
+    sources: [{ url: https://www.sendgb.com/privacy-policy, updated_at: 2026-11-30 }]
+  - org: aws
+    role: email-delivery
+    data: metadata
+    sources: [{ url: https://www.sendgb.com/privacy-policy, updated_at: 2026-11-30 }]
+  - org: oracle
+    role: email-delivery
+    data: metadata
+    sources: [{ url: https://www.sendgb.com/privacy-policy, updated_at: 2026-11-30 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: 'The site says servers are in 6 regions without naming them. The privacy policy says user files sit on Cloudflare storage in up to five unnamed regions worldwide, and that "user files may be stored or transmitted via servers located across multiple countries and continents, potentially outside the EEA"; this is a ''may'' statement with no country. Scaleway provides servers and databases but not user files; AWS and Oracle send notification emails. The terms give no storage location. Hosting is not recorded.'
+sources:
+  - url: https://www.sendgb.com/privacy-policy
+    updated_at: 2026-11-30
+  - url: https://www.sendgb.com/en/privacy-policy
+    updated_at: 2026-12-05
+  - url: https://www.sendgb.com/terms
+    updated_at: 2026-12-02

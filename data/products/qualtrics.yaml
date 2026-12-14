@@ -1,0 +1,36 @@
+id: qualtrics
+name: Qualtrics
+categories: [forms]
+types: [survey]
+kind: service
+operator: qualtrics
+website: https://www.qualtrics.com
+description: Experience-management and survey platform for research and customer feedback.
+hosting: [US, GB, DE, AU, CA]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Qualtrics names AWS as its preferred cloud provider and runs applications in AWS regions in London (live 2022) and Frankfurt, plus regions across the US, Europe, Asia Pacific and Japan."
+    sources:
+      - { url: "https://www.qualtrics.com/news/qualtrics-expands-investment-uk-datacentre/", updated_at: 2026-11-26 }
+      - { url: "https://en.wikipedia.org/wiki/Qualtrics", updated_at: 2026-11-25 }
+  - org: ibm
+    role: hosting
+    data: content
+    notes: "Qualtrics subprocessor list: IBM Cloud provides data hosting facilities, mandatory only for XM Discover and Qualtrics Connect."
+    sources: [{ url: "https://www.qualtrics.com/subprocessor-list/", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: "Hosting countries: US, UK (London), Germany (Frankfurt) from Qualtrics' 2022 AWS announcement; Canada and Australia from the Data center location(s) field of Qualtrics' Slack marketplace listing (a secondary source, not matched by Qualtrics' own docs). Qualtrics' security page and subprocessor list do not name countries and point to the Trust Center. Whether customers can pick a region is not confirmed, so the region is treated as fixed. The subprocessor list gives no location for AWS or IBM Cloud. Export: CSV, TSV, SPSS (.sav) and Excel options under Export Data."
+sources:
+  - url: https://www.qualtrics.com/privacy-statement/
+    updated_at: 2026-11-25
+  - url: https://www.qualtrics.com/security-statement/
+    updated_at: 2026-11-26
+  - url: https://www.qualtrics.com/support/survey-platform/data-and-analysis-module/data/download-data/export-formats/
+    updated_at: 2026-11-26
+  - url: https://slack.com/marketplace/AN0G1JK36-qualtrics
+    updated_at: 2026-11-26

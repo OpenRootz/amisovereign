@@ -1,0 +1,20 @@
+id: midtrans
+name: Midtrans
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: pt-midtrans
+website: https://midtrans.com
+description: Indonesian payment gateway for online merchants, run by PT Midtrans.
+hosting: [ID]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy (section 7) says personal data, including transaction data, is stored and processed in Indonesia but may also be processed abroad; hosting is recorded as ID. The parent GoTo Financial is shown on the site but not recorded as owner."
+sources:
+  - url: https://midtrans.com/about-us
+    updated_at: 2026-12-02
+  - url: https://midtrans.com/privacy-policy
+    updated_at: 2026-12-02

@@ -1,0 +1,27 @@
+id: goto-meeting
+name: GoTo Meeting
+brands: [GoToMeeting]
+categories: [video]
+types: [video-meetings, webinars]
+kind: service
+operator: goto-group
+website: https://www.goto.com
+description: Online meeting and webinar service from GoTo.
+hosting: [US, DE, AU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.goto.com/blog/online-meeting-security-questions-answered", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The 2026 subprocessor list is said to name Oracle Cloud Infrastructure hosting and US log storage, but this is not confirmed, so hosting is not recorded. The GoTo Meeting firewall page lists data centres in the US (Nevada, Virginia, Michigan), Germany and Australia plus public cloud regions; cloud recordings are stored in AWS S3. No customer choice of storage region is documented. Sub-processor locations are on GoTo's Trust Center."
+sources:
+  - url: "https://www.goto.com/-/media/PDFs/trust-resource-center/Central-Pro-Hamachi-Subprocessor-List-pdf"
+    updated_at: 2026-11-25
+  - url: "https://support.goto.com/meeting/help/allowlisting-and-firewall-configuration"
+    updated_at: 2026-11-26
+  - url: "https://www.goto.com/blog/online-meeting-security-questions-answered"
+    updated_at: 2026-11-26

@@ -1,0 +1,26 @@
+id: amplience
+name: Amplience
+categories: [marketing, cms]
+types: [digital-assets, headless-cms]
+kind: service
+operator: amplience-uk-limited
+website: https://www.amplience.com
+description: Commerce content and digital experience platform for managing product content, digital assets and storefront media.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://amplience.com/legal/", updated_at: 2026-12-05 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is Amplience UK Limited per the legal page; Amplience Inc. (Delaware) is the contracting entity for the Americas. Owner is not stated: the about and legal pages name no investor, and board affiliations on the about page are not stated as ownership. The legal page (amplience.com/legal/) has a sub-processor table listing AWS for 'Cloud Hosting' with 'Processing Location: Ireland, Germany'. The column is headed Processing Location, which may also describe storage, but processing is not treated as storage, so hosting is not recorded. AWS is recorded as hosting provider."
+sources:
+  - url: https://www.amplience.com/legal
+    updated_at: 2026-12-01
+  - url: https://www.amplience.com/about-us
+    updated_at: 2026-12-01
+  - url: https://amplience.com/legal/
+    updated_at: 2026-12-05

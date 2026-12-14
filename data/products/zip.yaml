@@ -1,0 +1,37 @@
+id: zip
+name: Zip
+brands: [ZipHQ]
+categories: [accounting]
+types: [procurement]
+kind: service
+operator: zip
+website: https://www.zip.com
+description: AI procurement platform for enterprises, covering intake, approvals and purchasing.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://ziphq.com/subprocessors
+        updated_at: 2026-11-26
+  - org: anthropic
+    role: ai
+    data: content
+    sources:
+      - url: https://ziphq.com/subprocessors
+        updated_at: 2026-11-26
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Zip's sub-processor page (zip.com/subprocessors) says AWS is its cloud service provider for cloud, data processing and storage, and Anthropic processes customer data only for customers who enable AI features. The AWS region is not stated, so hosting is not recorded. The page lists AWS entity countries USA, Germany and Australia, which are entity seats and not storage locations. Status components carry no regions. The trust page (ziphq.com/trust) describes AES-256 at rest, TLS 1.2+ in transit, SOC 2 Type 2 and EU-US DPF participation. The earlier privacy URL zip.com/legal/privacy no longer exists; the trust pages are on ziphq.com."
+sources:
+  - url: https://zip.com/subprocessors
+    updated_at: 2026-12-02
+  - url: https://ziphq.com/subprocessors
+    updated_at: 2026-11-26
+  - url: https://ziphq.com/trust
+    updated_at: 2026-11-26
+  - url: https://www.zip.com/about
+    updated_at: 2026-11-25

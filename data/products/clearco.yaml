@@ -1,0 +1,24 @@
+id: clearco
+name: Clearco
+categories: [banking]
+types: [business-funding]
+kind: service
+operator: clearco
+website: https://www.clearco.com
+description: Revenue-based and inventory funding platform for e-commerce and SaaS businesses.
+hosting: []
+dependencies:
+  - org: gocardless
+    role: payments
+    data: content
+    sources: [{ url: https://clear.co/privacy, updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy (now at clear.co/privacy) says data may go to Clearco's offices and servers without naming locations, so hosting is not recorded. It names Toronto only as the controller address and the US only as a complaints authority. It names LexisNexis for identity and fraud checks and GoCardless for Direct Debit payments. No sub-processor list is published, and no public source names a storage region."
+sources:
+  - url: https://www.clearco.com/privacy
+    updated_at: 2026-11-25
+  - url: https://clear.co/privacy
+    updated_at: 2026-11-26

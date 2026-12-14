@@ -1,0 +1,27 @@
+id: sparklayer
+name: SparkLayer
+categories: [ecommerce]
+kind: service
+operator: spark-layer-limited
+website: https://sparklayer.io
+description: B2B wholesale ordering layer that adds a wholesale storefront to an existing online store.
+hosting: [GB]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.sparklayer.io/trust/security/
+        updated_at: 2026-12-05
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator Spark Layer Limited (Companies House 12881913, England and Wales). No SparkLayer sub-processor list is published. The security page says 'Our production database runs in the europe-west2 (London) region, so customer data is held in the United Kingdom.' Hosting is set to GB (UK); Google Cloud is recorded as hosting dependency."
+sources:
+  - url: https://sparklayer.io/
+    updated_at: 2026-12-01
+  - url: https://find-and-update.company-information.service.gov.uk/company/12881913
+    updated_at: 2026-12-01
+  - url: https://www.sparklayer.io/trust/security/
+    updated_at: 2026-12-05

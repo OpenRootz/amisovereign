@@ -1,0 +1,17 @@
+id: soundcloud
+name: SoundCloud
+categories: [social]
+kind: service
+operator: soundcloud-global
+website: https://soundcloud.com
+description: Audio streaming and upload platform for music and podcasts.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy not confirmed, so no storage locations are recorded. Operating entity named per Wikipedia. No SoundCloud sub-processor list is available, so hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/SoundCloud
+    updated_at: 2026-12-01

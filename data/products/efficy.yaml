@@ -1,0 +1,19 @@
+id: efficy
+name: Efficy CRM
+brands: [Efficy]
+categories: [crm]
+types: [crm]
+kind: service
+operator: efficy-sa
+website: https://www.efficy.com
+description: Belgian CRM platform for sales, marketing and customer service, offered as SaaS, on-premises or dedicated server.
+hosting: [EU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting EU is taken from the vendor's digital sovereignty page; the wording is not quoted here. The vendor offers on-premises deployment, which is not treated as self-hostable software here; the data-centre operator is not named, so no dependencies are listed."
+sources:
+  - url: https://www.efficy.com/features/digital-sovereignty/
+    updated_at: 2026-11-30

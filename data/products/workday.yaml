@@ -1,0 +1,39 @@
+id: workday
+name: Workday
+brands: [Workday Financial Management, Workday HCM]
+categories: [hr, erp]
+types: [hr-suite, erp]
+kind: service
+operator: workday
+website: https://www.workday.com
+description: Cloud enterprise applications for finance and HR, sold as a single-tenant-style SaaS run by Workday.
+hosting: [US, AU, CA, SG, GB, IE, BE, DE, IN]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Hosting countries combine the Nov 2026 sub-processor list (AWS data centres in the EEA, UK, US, Australia, Canada, Singapore; Google in the EEA and US; MongoDB for Workday HiredScore) with Workday's blog naming own European centres in Belgium, Germany and Ireland, and a 2025 India data centre on AWS. The list gives 'EEA' without countries, so only the blog-named EU countries are recorded. Which provider and location applies to a given customer depends on the product line and tenant (Workday points customers to a per-tenant lookup); no customer region choice is documented. Customers can limit access to staff in Europe or adequacy countries. Export formats are not documented. Scope is the financial-management ERP product; HCM is not covered here."
+    sources: [{ url: https://www.workday.com/content/dam/web/en-us/documents/legal/workday-subprocessors.pdf, updated_at: 2026-11-26 }]
+  - org: google
+    role: hosting
+    data: content
+    notes: Hosting for several product lines (EEA and United States).
+    sources: [{ url: https://www.workday.com/content/dam/web/en-us/documents/legal/workday-subprocessors.pdf, updated_at: 2026-11-26 }]
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    sources: [{ url: https://www.workday.com/content/dam/web/en-us/documents/legal/workday-subprocessors.pdf, updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting countries are not confirmed, so hosting is not recorded. Workday's blog names European hosting centres in Belgium, Germany and Ireland (examples, not a full list) and says core data for EU-headquartered customers resides within the region; customers can limit access to staff in Europe or adequacy countries. A 2025 Workday newsroom release announces an India data center run on AWS. The enterprise sub-processor list (PDF at workday.com/content/dam/web/en-us/documents/legal/workday-subprocessors.pdf) is not covered by the cited sources, so no dependencies are recorded. Scope is the financial-management ERP product; HCM is not covered here."
+sources:
+  - url: https://www.workday.com/content/dam/web/en-us/documents/legal/workday-subprocessors.pdf
+    updated_at: 2026-11-26
+  - url: https://www.workday.com/en-us/legal/subprocessors.html
+    updated_at: 2026-11-25
+  - url: https://blog.workday.com/en-us/our-commitment-to-our-european-customers.html
+    updated_at: 2026-11-25
+  - url: https://en-sg.newsroom.workday.com/2025-07-03-Workday-Deepens-India-Commitment-with-New-Local-Data-Center-and-Expanded-Team?asPDF=1
+    updated_at: 2026-11-25

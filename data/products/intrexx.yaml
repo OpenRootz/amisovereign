@@ -1,0 +1,34 @@
+id: intrexx
+name: Intrexx
+categories: [developer]
+types: [low-code]
+kind: service
+operator: intrexx-gmbh
+website: https://www.intrexx.com
+description: Low-code platform for building business applications.
+hosting: [DE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://info.intrexx.com/hubfs/Legal/Legal-September-2026/Intrexx%20GmbH_Subauftragsverarbeiter_06_11_2026.pdf", updated_at: 2026-12-01 }]
+  - org: sinch
+    role: email-delivery
+    data: metadata
+    sources: [{ url: "https://info.intrexx.com/hubfs/Legal/Legal-September-2026/Intrexx%20GmbH_Subauftragsverarbeiter_06_11_2026.pdf", updated_at: 2026-12-01 }]
+  - org: hetzner
+    role: hosting
+    data: content
+    sources: [{ url: "https://info.intrexx.com/hubfs/Legal/Legal-September-2026/Intrexx%20GmbH_Subauftragsverarbeiter_06_11_2026.pdf", updated_at: 2026-12-01 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The home page says hosting is within the European Union, GDPR-compliant and ISO 27001 certified. Kind and self-hosting are not confirmed; the privacy page covers the website only. The sub-processor list (6 Nov 2026) names AWS in the EU Frankfurt region for Intrexx Cloud compute, storage and backup (support access from the USA possible) and Mailjet (Sinch) for system emails. Dedicated customer portals are hosted in Germany by badenIT, Hetzner, netcup, STRATO and Continum."
+sources:
+  - url: https://www.intrexx.com/imprint
+    updated_at: 2026-11-30
+  - url: https://intrexx.com/
+    updated_at: 2026-11-30
+  - url: "https://info.intrexx.com/hubfs/Legal/Legal-September-2026/Intrexx%20GmbH_Subauftragsverarbeiter_06_11_2026.pdf"
+    updated_at: 2026-12-01

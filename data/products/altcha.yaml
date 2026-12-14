@@ -1,0 +1,19 @@
+id: altcha
+name: ALTCHA
+categories: [security]
+types: [captcha]
+kind: software
+operator: bau-software
+website: https://altcha.org
+description: Proof-of-work CAPTCHA alternative; a free MIT-licensed open-source widget plus paid cloud and sentinel products.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: MIT
+self_hostable: true
+data_export: unknown
+notes: "Open-source widget is MIT licensed; Cloud and Sentinel products are paid and not described as open source. Operator is BAU Software s.r.o. (Czechia), 'made and operated in Europe'. Hosting of the cloud product not stated."
+sources:
+  - url: https://altcha.org/
+    updated_at: 2026-12-01

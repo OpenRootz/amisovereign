@@ -1,0 +1,30 @@
+id: cryptee
+name: Cryptee
+categories: [cloud-storage, knowledge]
+types: [cloud-storage, notes]
+kind: service
+operator: svartlab-ou
+website: https://crypt.ee
+description: Encrypted cloud storage for documents, photos and notes.
+hosting: [EU]
+dependencies:
+  - org: google
+    role: hosting
+    data: metadata
+    sources: [{ url: "https://crypt.ee/privacy", updated_at: 2026-11-30 }]
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    sources: [{ url: "https://crypt.ee/privacy", updated_at: 2026-11-30 }]
+encryption: e2e
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says contents are always stored encrypted and the company cannot access them. The current sub-processor list names Google Cloud Platform (with a Google Ireland entity address, not a storage location) and Cloudflare, with no storage country. An older statement lists Google Cloud Platform for pre-2021 paid users only. The homepage says encrypted photos, videos, documents and notes are stored in 'our european cloud'; no country is named, so 'European' is recorded as EU. This is bloc wording from marketing copy."
+sources:
+  - url: "https://crypt.ee"
+    updated_at: 2026-12-05
+  - url: https://crypt.ee/privacy
+    updated_at: 2026-11-30
+  - url: https://crypt.ee/imprint
+    updated_at: 2026-11-30

@@ -1,0 +1,28 @@
+id: eventbrite
+name: Eventbrite
+categories: [hospitality]
+types: [ticketing]
+kind: service
+operator: eventbrite
+website: https://www.eventbrite.com
+description: Online ticketing and event management platform.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.eventbrite.com/security/", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting locations and sub-processors are not documented. Operator acquired by Bending Spoons, closed 2026-03-10. Privacy policy: data is sent to the United States where Eventbrite's servers are located; the security guide says production runs on Amazon EC2."
+sources:
+  - url: "https://www.sec.gov/Archives/edgar/data/1475115/000147511526000005/eb-20251231.htm"
+    updated_at: 2026-11-25
+  - url: "https://www.eventbrite.com/help/en-us/articles/460838/eventbrite-privacy-policy/"
+    updated_at: 2026-11-26
+  - url: "https://www.eventbrite.com/help/en-us/articles/891292/eventbrite-subprocessors/"
+    updated_at: 2026-11-26
+  - url: "https://www.eventbrite.com/security/"
+    updated_at: 2026-11-26

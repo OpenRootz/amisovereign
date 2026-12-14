@@ -1,0 +1,21 @@
+id: google-pay
+name: Google Pay
+brands: [Google Wallet, Android Pay]
+categories: [payments]
+types: [payment-method]
+kind: service
+operator: google
+website: https://pay.google.com
+description: Google's mobile and online payment method for in-app, web and contactless purchases.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operated by Google LLC (Alphabet). Offered in 111 countries as of 2026 per Wikipedia. The pay.google.com about page names processors (Google Payment Corp for US payments, Wise US for international transfers) but no data location, so hosting is not recorded. Google Wallet and Android Pay are earlier or sibling names."
+sources:
+  - url: https://pay.google.com/intl/en_us/about/
+    updated_at: 2026-12-02
+  - url: https://en.wikipedia.org/wiki/Google_Pay_(payment_method)
+    updated_at: 2026-12-01

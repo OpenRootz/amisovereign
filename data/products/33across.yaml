@@ -1,0 +1,21 @@
+id: 33across
+name: 33Across
+categories: [marketing]
+types: [ad-tech]
+kind: service
+operator: 33across
+website: https://www.33across.com
+description: Digital advertising and audience-targeting company for publishers and advertisers.
+brands: [Tynt]
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Tynt is a publisher content-sharing and analytics tool acquired in 2012. No hosting location is documented in public sources, so hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/33Across
+    updated_at: 2026-12-01
+  - url: https://www.adweek.com/digital/33across-acquires-publishing-data-gold-mine-tynt-137705/
+    updated_at: 2026-12-01

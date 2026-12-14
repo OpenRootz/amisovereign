@@ -1,0 +1,18 @@
+id: 7shifts
+name: 7shifts
+categories: [hr, scheduling]
+types: [shift-planning, time-tracking]
+kind: service
+operator: 7shifts
+website: https://www.7shifts.com
+description: Employee scheduling, time clock and labour tools for restaurants and hospitality.
+hosting: [US, CA]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says primary encrypted data storage is in the United States with encrypted backups in Canada, so hosting is US and CA. It names no hosting provider, and no sub-processor list is published. The help centre and security page state no storage location, and no marketplace or third-party assessment names one."
+sources:
+  - url: https://www.7shifts.com/privacy-policy
+    updated_at: 2026-11-25

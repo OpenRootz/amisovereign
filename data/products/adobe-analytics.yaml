@@ -1,0 +1,23 @@
+id: adobe-analytics
+name: Adobe Analytics
+brands: [Omniture, SiteCatalyst]
+categories: [analytics]
+types: [web-analytics]
+kind: service
+operator: adobe
+website: https://business.adobe.com/products/analytics/adobe-analytics.html
+description: Enterprise web and app analytics platform from Adobe, formerly Omniture SiteCatalyst.
+hosting: [US, GB, SG]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Adobe's Analytics privacy overview says its three data processing locations, which receive raw data and hold the report suites, are Oregon (US), London (UK) and Singapore. Adobe's hosting page says most solutions run in leading cloud providers' data centers and that locations are provisioned at contract signing; its map is an image. Adobe's privacy policy says main processing locations are the US and India, which is not Analytics-specific and is not recorded as hosting. Use in mainland China needs a regional exception."
+sources:
+  - url: https://www.adobe.com/trust/experience-cloud-hosting-locations
+    updated_at: 2026-12-01
+  - url: https://www.adobe.com/privacy/policy.html
+    updated_at: 2026-12-01
+  - url: https://experienceleague.adobe.com/en/docs/analytics/technotes/privacy/privacy-overview
+    updated_at: 2026-12-02

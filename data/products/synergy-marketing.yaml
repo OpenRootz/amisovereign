@@ -1,0 +1,20 @@
+id: synergy-marketing
+name: Synergy!
+categories: [email-sending]
+types: [newsletter]
+kind: service
+operator: synergy-marketing-co-ltd
+website: https://www.synergy.co.jp
+description: Japanese marketing SaaS for lead capture and email delivery, run by Synergy Marketing Co., Ltd. in Osaka.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The official site is not covered by the cited sources; facts come from listing sites (BOXIL, ASPIC). Data location unknown and no Synergy! sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://boxil.jp/service/6907/
+    updated_at: 2026-12-01
+  - url: https://www.aspicjapan.org/asu/service/38595
+    updated_at: 2026-12-01

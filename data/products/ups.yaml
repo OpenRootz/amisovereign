@@ -1,0 +1,19 @@
+id: ups
+name: UPS
+brands: [United Parcel Service]
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: united-parcel-service
+website: https://www.ups.com
+description: "Parcel and freight shipping and tracking service of United Parcel Service, Inc. (US)."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting locations are not documented in public sources. No UPS sub-processor list is published."
+sources:
+  - url: https://en.wikipedia.org/wiki/United_Parcel_Service
+    updated_at: 2026-12-01

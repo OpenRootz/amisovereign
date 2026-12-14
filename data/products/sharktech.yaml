@@ -1,0 +1,18 @@
+id: sharktech
+name: Sharktech
+categories: [hosting]
+types: [servers, colocation]
+kind: service
+operator: sharktech-inc
+website: https://www.sharktech.net
+description: "Dedicated servers, VPS and DDoS-protected hosting from five data centres."
+hosting: [US, NL]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Data centres listed as Las Vegas, Los Angeles, Denver, Chicago and Amsterdam. Sub-processors not stated in the cited sources."
+sources:
+  - url: https://www.sharktech.net/
+    updated_at: 2026-12-01

@@ -1,0 +1,18 @@
+id: lodgify
+name: Lodgify
+categories: [hospitality]
+types: [vacation-rental]
+kind: service
+operator: codebay-solutions
+website: https://www.lodgify.com
+description: Vacation-rental management software with website builder, channel manager and booking engine.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Development support by Codebay Solutions S.L.U. (Spain, subsidiary of the operator). The only DPA pages available are dated 2018. A sub-processor description says they 'process and store personal data outside the EEA' with no country named. Hosting is not recorded."
+sources:
+  - url: https://www.lodgify.com/privacy
+    updated_at: 2026-11-25

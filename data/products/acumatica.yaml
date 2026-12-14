@@ -1,0 +1,27 @@
+id: acumatica
+name: Acumatica Cloud ERP
+brands: [Acumatica]
+categories: [erp]
+types: [erp]
+kind: service
+operator: acumatica-inc
+website: https://www.acumatica.com
+description: Cloud ERP offered as SaaS or private cloud on a hosting provider of the customer's choice, with on-premise deployment also possible.
+hosting: [US, CA, GB]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.acumatica.com/faq/", updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: true
+data_export: proprietary
+notes: "Acumatica SaaS runs on AWS per its SaaS FAQ, which publishes no region list. Canadian customers can be hosted in an AWS facility in Canada (PIPEDA). Private-cloud data location is chosen by the customer (private cloud datasheet). The privacy policy says service data is hosted in the US, Canada and the UK, with backups in other locations (not named); whether customers choose the country is not stated. No complete country list is published, so hosting is not recorded. Export: backups restore to a SQL Server database, copies are provided for a fee, and backup access is via SFTP (proprietary backup formats)."
+sources:
+  - url: "https://www.acumatica.com/faq/"
+    updated_at: 2026-11-25
+  - url: "https://www.acumatica.com/blog/acumatica-difference-flexible-deployment"
+    updated_at: 2026-11-25
+  - url: "https://www.acumatica.com/privacy-policy/"
+    updated_at: 2026-11-26

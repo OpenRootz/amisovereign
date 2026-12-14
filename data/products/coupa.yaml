@@ -1,0 +1,31 @@
+id: coupa
+name: Coupa
+categories: [accounting]
+types: [procurement, expense-management]
+kind: service
+operator: coupa-software
+website: https://www.coupa.com
+description: Business spend management software covering procurement, invoicing and expenses.
+hosting: [US, DE, IE, SG, AU, AE]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://get.coupa.com/rs/950-OLU-185/images/CoupaPlatformSecurityArchitectureWhitePaper-July2024.pdf?version=0", updated_at: 2026-11-26 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://compass.coupa.com/en-us/trust/data-privacy/quick-guide-subprocessors", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting regions and sub-processors are not documented on Coupa's own privacy, trust and home pages. Ownership is taken from the Thoma Bravo acquisition announcement (December 2022). Security whitepaper (July 2024): customers pick a Coupa Region at provisioning, each on AWS: USA (US East, US West), EU (Germany, Ireland), APAC (Singapore), AU (Sydney) and UAE; backups are copied between paired regions, APAC/AU/UAE are unpaired. InvoiceSmash and OpenAI-based features run on Microsoft Azure in the same region. Personnel outside the region may access data."
+sources:
+  - url: "https://en.wikipedia.org/wiki/Thoma_Bravo"
+    updated_at: 2026-11-25
+  - url: "https://get.coupa.com/rs/950-OLU-185/images/CoupaPlatformSecurityArchitectureWhitePaper-July2024.pdf?version=0"
+    updated_at: 2026-11-26
+  - url: "https://compass.coupa.com/en-us/trust/data-privacy/quick-guide-subprocessors"
+    updated_at: 2026-11-26

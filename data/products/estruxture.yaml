@@ -1,0 +1,20 @@
+id: estruxture
+name: eStruxture
+categories: [hosting]
+types: [colocation]
+kind: service
+operator: estruxture
+website: https://www.estruxture.com
+description: Canadian colocation and cloud data-centre provider with facilities in Montreal, Toronto, Vancouver and Calgary.
+hosting: [CA]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "Colocation: customers run their own systems in facilities in Montreal, Toronto, Vancouver and Calgary. Named as facility provider for the Canadian sovereign government cloud with ThinkOn, Hypertec and Aptum. Investors include CDPQ and Fengate Asset Management."
+sources:
+  - url: https://www.estruxture.com/press-releases/thinkon-hypertec-aptum-and-estruxture-launch-canadas-first-end-to-end-sovereign-ai-ready-government-cloud
+    updated_at: 2026-11-25
+  - url: https://www.lacaisse.com/en/node/8806
+    updated_at: 2026-11-25

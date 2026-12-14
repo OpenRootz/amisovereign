@@ -1,0 +1,26 @@
+id: toast
+name: Toast
+brands: [Toast POS]
+categories: [hospitality]
+types: [restaurant-pos]
+kind: service
+operator: toast
+website: https://pos.toasttab.com
+description: Cloud point-of-sale, payments and restaurant management platform for restaurants, operated by Toast, Inc. of Boston.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Listed as third-party data hosting for the Toast platform, location United States, on Toast's sub-processor list (lists differ between locale versions).
+    sources: [{ url: https://pos.toasttab.com/sub-processor-list, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Hosting country from the sub-processor list; older locale versions differ (one named Google for email storage). Support call centres abroad (e.g. Mexico, Nicaragua) may access data per the same list. The hosting country is therefore not fully certain.
+sources:
+  - url: https://pos.toasttab.com/sub-processor-list
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Toast,_Inc.
+    updated_at: 2026-11-25

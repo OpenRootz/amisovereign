@@ -1,0 +1,26 @@
+id: trustly
+name: Trustly
+categories: [payments]
+types: [payment-method]
+kind: service
+operator: trustly-group-ab
+website: https://www.trustly.com
+description: Open-banking pay-by-bank payment service.
+hosting: [EU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Nordic Capital acquired Trustly in 2018; the stake is not stated. Trustly acquired Ecospend (2022) and SlimPay (2023). The privacy policy says personal data is stored on servers in the United States only for the Manually Enter Data Service (one feature), and that data 'may' be transferred to the US for processing and storage; this is not treated as hosting. Section 7 says 'We typically store your personal data on servers located within the EU/EEA', with exceptions for merchants and third parties outside it. The security page lists 'EU-based hosting on our own servers and cloud services'; this is bloc wording, so hosting is set to EU. No cloud provider is named; the providers given as examples (e.g. AWS, GCP) are not recorded as dependencies."
+sources:
+  - url: "https://www.trustly.com/security"
+    updated_at: 2026-12-05
+  - url: https://en.wikipedia.org/wiki/Trustly
+    updated_at: 2026-12-01
+  - url: https://thepaypers.com/online-payments/nordic-capital-to-acquire-majority-of-trustly--772322
+    updated_at: 2026-12-01
+  - url: https://www.trustly.com/privacy-policy
+    updated_at: 2026-12-02
+  - url: https://trustly.com/about-us/privacy-policy
+    updated_at: 2026-12-02

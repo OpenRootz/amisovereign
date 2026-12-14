@@ -1,0 +1,20 @@
+id: openstreetmap
+name: OpenStreetMap
+categories: [maps]
+types: [maps-api]
+kind: service
+operator: osmf
+website: https://www.openstreetmap.org
+description: Free, community-edited map of the world, shown on openstreetmap.org with open ODbL data.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "Map data is licensed under ODbL by the OpenStreetMap Foundation. The Foundation's copyright page says it cannot provide a free map API or tiles for third parties and does not name who operates the openstreetmap.org tile servers, so the operator named here is not confirmed. Its privacy policy says 'Personal data other than any associated with a tile request (for instance, IP addresses and request details) is stored in the United Kingdom and the Netherlands.' That covers osmfoundation.org services, not tile data. Tile requests go through an unnamed CDN. No location or provider is named for openstreetmap.org tile storage, so hosting is not recorded."
+sources:
+  - url: https://www.openstreetmap.org/copyright
+    updated_at: 2026-12-01
+  - url: https://osmfoundation.org/wiki/Privacy_Policy
+    updated_at: 2026-12-01

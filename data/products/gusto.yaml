@@ -1,0 +1,28 @@
+id: gusto
+name: Gusto
+brands: [Gusto Benefits]
+categories: [hr]
+types: [hr-suite]
+kind: service
+operator: gusto
+website: https://gusto.com
+description: Cloud payroll, benefits and HR platform for small businesses.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://slack.com/marketplace/A0ANKEQTV0Q-gusto, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Gusto's security page (archived copy of 2026-11-13) says production servers run on AWS, principal region US-West-2 (Oregon) with backup in US-East-1 (Virginia). The Slack marketplace listing also says customer data is stored on AWS in the US."
+sources:
+  - url: https://web.archive.org/web/20261113181936/https://gusto.com/security
+    updated_at: 2026-11-13
+    note: archived snapshot
+  - url: https://gusto.com/legal/terms/employer-dpa
+    updated_at: 2026-11-25
+  - url: https://slack.com/marketplace/A0ANKEQTV0Q-gusto
+    updated_at: 2026-11-25

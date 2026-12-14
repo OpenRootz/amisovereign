@@ -1,0 +1,20 @@
+id: barion
+name: Barion
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: barion-payment-zrt
+website: https://www.barion.com
+description: Hungarian online payment platform for merchants accepting card and wallet payments.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The legal notice says the servers are run by Sense / Net Zrt.; that company's location is not confirmed, so hosting is not recorded and it is not recorded as a dependency. The privacy notice and the sub-processor page (docs.barion.com/Dataprocessors) state no storage location. A statement about card payments handled by Barion Payment Inc. names no storage location either."
+sources:
+  - url: https://www.barion.com/en/legal-information
+    updated_at: 2026-12-01
+  - url: https://www.barion.com
+    updated_at: 2026-12-01

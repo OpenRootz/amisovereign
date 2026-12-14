@@ -1,0 +1,34 @@
+id: n-able-mail-assure
+name: N-able Mail Assure
+categories: [security]
+types: [email-security]
+kind: service
+operator: n-able
+website: https://www.n-able.com
+description: Email security and continuity service for MSPs, sold by N-able under the Mail Assure name (formerly SpamExperts).
+hosting: []
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    sources: [{ url: https://www.n-able.com/legal/subprocessors.pdf, updated_at: 2026-12-02 }]
+  - org: leaseweb
+    role: hosting
+    data: content
+    sources: [{ url: https://www.n-able.com/legal/subprocessors.pdf, updated_at: 2026-12-02 }]
+  - org: ignitetech
+    role: hosting
+    data: content
+    sources: [{ url: https://www.n-able.com/legal/subprocessors.pdf, updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "N-able's privacy notice says information may be processed in other jurisdictions such as the United States; this is a general statement, not a Mail Assure hosting claim. The notice names no hosting country, data centre or provider for Mail Assure and refers customer data to customer agreements and a Trust Center. The N-able sub-processor list (DPA Annex III) names Mail Assure hosted-service providers Hetzner (Germany), Leaseweb (Netherlands), InterXion (Netherlands) and IgniteTech (South Africa), but the country column is each sub-processor's own country, not a storage location, so hosting is not recorded. The sub-processors are recorded as dependencies. The SpamExperts-to-Mail Assure naming is not confirmed by a source."
+sources:
+  - url: https://www.n-able.com/legal/subprocessors.pdf
+    updated_at: 2026-12-02
+  - url: https://www.n-able.com/legal/privacy
+    updated_at: 2026-12-01
+  - url: https://www.n-able.com/cyber-encyclopedia/what-is-a-data-center
+    updated_at: 2026-12-05

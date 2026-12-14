@@ -1,0 +1,20 @@
+id: rambler-top100
+name: "Rambler Top 100"
+categories: [analytics]
+types: [web-analytics]
+kind: service
+operator: rambler-internet-holding
+website: https://top100.rambler.ru
+description: "Russian website visitor counter and ranking."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://top100.rambler.ru/
+    updated_at: 2026-12-14
+  - url: https://help.rambler.ru/legal/1430/
+    updated_at: 2026-12-14

@@ -1,0 +1,37 @@
+id: urllo
+name: Urllo
+categories: [dns]
+kind: service
+operator: easyredir-inc
+website: https://www.urllo.com
+description: Domain redirect and URL forwarding service run by EasyRedir Inc. in Calgary.
+hosting: [US, CA, DE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://trust.urllo.com/
+        updated_at: 2026-12-02
+  - org: intercom
+    role: support
+    data: content
+    sources:
+      - url: https://trust.urllo.com/
+        updated_at: 2026-12-02
+  - org: datadog
+    role: other
+    data: metadata
+    sources:
+      - url: https://trust.urllo.com/
+        updated_at: 2026-12-02
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "trust.urllo.com states that dashboard user data is stored in the USA, Canada and Germany for disaster recovery and protection, and that visitor IP addresses are stored only in the USA. It names AWS as platform infrastructure (US), Intercom for support (Ireland) and Datadog for observability (US). The category is a redirect service rather than authoritative DNS."
+sources:
+  - url: https://www.urllo.com/
+    updated_at: 2026-12-01
+  - url: https://trust.urllo.com/
+    updated_at: 2026-12-02

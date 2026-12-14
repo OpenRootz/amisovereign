@@ -1,0 +1,18 @@
+id: mailigen
+name: Mailigen
+categories: [email-sending, marketing]
+types: [newsletter, marketing-automation]
+kind: service
+operator: mailigen-sia
+website: https://mailigen.com
+description: "Email marketing automation platform, sold to Pipedrive in 2020."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Ownership is taken from the deal report. Hosting locations are not documented in public sources; no Mailigen sub-processor list is published."
+sources:
+  - url: https://ceelegalmatters.com/latvia/16027-tgs-baltic-advises-on-sale-of-mailigen-sia-to-pipedrive-ireland-limited
+    updated_at: 2026-12-01

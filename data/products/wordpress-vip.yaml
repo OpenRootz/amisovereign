@@ -1,0 +1,35 @@
+id: wordpress-vip
+name: WordPress VIP
+brands: [VIP]
+categories: [hosting]
+types: [managed-wordpress]
+kind: service
+operator: automattic
+website: https://wpvip.com
+description: Enterprise managed hosting and platform for WordPress sites, run by Automattic.
+hosting: [NL, US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://wpvip.com/subprocessors/
+        updated_at: 2026-12-02
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://wpvip.com/subprocessors/
+        updated_at: 2026-12-02
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy names Automattic as parent company. The policy says data may be stored or accessed outside the EEA but lists no hosting regions. The sub-processor page (wpvip.com/subprocessors, last updated 2022-11-15) lists Amazon Web Services (cloud infrastructure and encrypted off-site backups), Google Cloud Platform (cloud infrastructure) and Automattic, with no location. The FAQ answers 'What are the physical locations of VIP data centers?' with 'The origin data centers are in Amsterdam; Ashburn, VA; Los Angeles, CA; and Richardson, TX', so hosting is NL and US."
+sources:
+  - url: https://www.wpvip.com/privacy-policy/
+    updated_at: 2026-12-01
+  - url: https://wpvip.com/subprocessors/
+    updated_at: 2026-12-02
+  - url: https://wpvip.com/faq/
+    updated_at: 2026-12-05

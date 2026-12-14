@@ -1,0 +1,18 @@
+id: mercado-pago
+name: "Mercado Pago"
+categories: [payments]
+types: [payment-method, payment-gateway]
+kind: service
+operator: mercadolibre
+website: https://www.mercadopago.com
+description: "Payment and digital wallet service of the MercadoLibre group, active in Latin America."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is MercadoLibre (Delaware, HQ Montevideo) per Wikipedia. The local operating entity per country is not recorded. Hosting is not stated in public sources; no Mercado Pago sub-processor list is published, and integrations such as dLocal and Ebanx are not hosting."
+sources:
+  - url: https://en.wikipedia.org/wiki/MercadoLibre
+    updated_at: 2026-12-01

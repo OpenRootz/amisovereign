@@ -1,0 +1,20 @@
+id: cnservers
+name: "CNSERVERS"
+categories: [hosting]
+types: [servers]
+kind: service
+operator: cnservers-llc
+website: https://www.cnservers.com
+description: "Dedicated server and network infrastructure provider."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://billing.cnservers.com/aboutus.html
+    updated_at: 2026-12-14
+  - url: https://billing.cnservers.com/tos.html
+    updated_at: 2026-12-14

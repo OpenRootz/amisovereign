@@ -1,0 +1,31 @@
+id: adobe-acrobat-sign
+name: Adobe Acrobat Sign
+brands: [Adobe Sign]
+categories: [e-signature]
+types: [e-signature]
+kind: service
+operator: adobe
+website: https://www.adobe.com
+description: E-signature service within Adobe Acrobat, hosted on AWS and Microsoft Azure.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Adobe says Acrobat Sign runs on AWS, storing documents and metadata in S3 and EBS.
+    sources: [{ url: "https://helpx.adobe.com/sign/using/adobesign-data-centers.html", updated_at: 2026-11-25 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: Adobe says Acrobat Sign also runs on Microsoft Azure, with data in Azure storage.
+    sources: [{ url: "https://helpx.adobe.com/sign/using/adobesign-data-centers.html", updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Adobe says the data center location depends on the customer's settings and deployment preferences, and points to a shard map that is an image. The Adobe Document Cloud hosting page says Acrobat Sign runs on AWS and Azure data-centre configurations, with locations only in an image; Document Cloud is listed by region (North America, Europe, APAC) without countries. Acrobat analyzer and knowledge-base data sit in US and Germany infrastructure per Adobe's hosting page; that is a different service. The Microsoft 365 app certification index and SDPC registry name no storage location for Acrobat Sign. The Adobe sub-processor page lists Acrobat Sign-relevant third parties (LexisNexis, Mitek, Telesign) for identity and messaging with US/EU locations, which are not hosting. No storage location for Sign itself is given, so hosting is not recorded."
+sources:
+  - url: https://helpx.adobe.com/sign/using/adobesign-data-centers.html
+    updated_at: 2026-11-25
+  - url: https://www.adobe.com/trust/document-cloud-hosting-locations
+    updated_at: 2026-11-25

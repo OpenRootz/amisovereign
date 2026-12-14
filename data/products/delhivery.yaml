@@ -1,0 +1,23 @@
+id: delhivery
+name: "Delhivery"
+categories: [shipping]
+types: [parcel-carrier, fulfilment]
+kind: service
+operator: delhivery
+website: https://www.delhivery.com
+description: "Listed Indian logistics company offering parcel delivery, tracking and fulfilment for e-commerce shippers."
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - { url: https://www.delhivery.com/wp-content/uploads/2022/11/Information-Security-Management-System-ISMS-Policy.pdf, updated_at: 2026-12-02 }
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting locations are not confirmed. A 2022 ISMS policy PDF says its IT infrastructure runs on AWS, recorded as a dependency without region. No storage country is documented and no sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/Delhivery
+    updated_at: 2026-12-01

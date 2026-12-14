@@ -1,0 +1,20 @@
+id: cdnetworks
+name: CDNetworks
+categories: [hosting, security]
+types: [cdn, ddos-protection]
+kind: service
+operator: cdnetworks
+website: https://www.cdnetworks.com
+description: Global CDN, DDoS protection and cloud services provider with points of presence on five continents.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Customer data storage countries are not stated, so hosting is not recorded. Owned by Wangsu Science & Technology (China) since 2017 per Wikipedia. Wangsu is recorded as a separate product. CDNetworks publishes no sub-processor list; the Chinafy and Scaleflex lists name CDNetworks only as their own sub-processor, which does not apply."
+sources:
+  - url: https://www.cdnetworks.com/
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/CDNetworks
+    updated_at: 2026-12-01

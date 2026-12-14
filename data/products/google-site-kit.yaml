@@ -1,0 +1,18 @@
+id: google-site-kit
+name: Site Kit by Google
+categories: [analytics]
+types: [wp-analytics]
+kind: software
+operator: google
+website: https://sitekit.withgoogle.com
+description: Free WordPress plugin from Google that connects the site to Google's own analytics and search tools.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+notes: "WordPress.org says the plugin is free and open source; the licence is not stated on the page. Data goes to Google services it connects to."
+sources:
+  - url: https://wordpress.org/plugins/google-site-kit/
+    updated_at: 2026-12-01

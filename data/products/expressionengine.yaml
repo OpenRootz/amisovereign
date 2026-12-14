@@ -1,0 +1,19 @@
+id: expressionengine
+name: ExpressionEngine
+categories: [cms]
+types: [cms]
+kind: software
+operator: packet-tide
+website: https://expressionengine.com
+description: Self-hosted PHP content management system for building websites and custom content models.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: Apache-2.0
+self_hostable: true
+data_export: open-format
+notes: "Relicensed to Apache 2.0 in Nov 2018. A paid Pro licence applies to installs with several control panel users. Packet Tide acquired it from EllisLab in Oct 2019."
+sources:
+  - url: https://en.wikipedia.org/wiki/ExpressionEngine
+    updated_at: 2026-12-01

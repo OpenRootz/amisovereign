@@ -1,0 +1,25 @@
+id: lone-wolf
+name: Lone Wolf
+brands: [Lone Wolf Transactions, Lone Wolf Back Office]
+categories: [real-estate]
+types: [real-estate-transactions]
+kind: service
+operator: lone-wolf-technologies
+website: https://lwolf.com
+description: Real-estate brokerage software suite (transaction management, back office, agent tools).
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Owner is not confirmed; Stone Point Capital is lead institutional investor, stake not stated. The privacy policy says client-processed data is governed by the client's policy. The terms of service mention third-party hosting facilities without naming a provider. Lone Wolf's own hybrid-hosting claim mentions primary and secondary data centres and work with Azure and AWS, with no regions named. The privacy policy names no storage location or hosting provider. Hosting is not recorded."
+sources:
+  - url: https://lwolf.com/
+    updated_at: 2026-11-25
+  - url: https://www.lwolf.com/privacy-policy
+    updated_at: 2026-11-26
+  - url: https://www.lwolf.com/terms-of-use
+    updated_at: 2026-11-26
+  - url: https://lwolf.com/privacy-policy
+    updated_at: 2026-12-02

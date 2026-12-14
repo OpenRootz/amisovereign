@@ -1,0 +1,28 @@
+id: celigo
+name: Celigo
+categories: [automation]
+types: [integration-platform]
+kind: service
+operator: celigo
+website: https://www.celigo.com
+description: Integration platform as a service (iPaaS) for business applications.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - { url: https://www.celigo.com/privacy, updated_at: 2026-11-26 }
+      - { url: https://www.celigo.com/subprocessors, updated_at: 2026-11-26 }
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says the Integrator.io or Cloud Extend production environment used for US processing is in AWS East (Virginia). The FAQ on AWS regions and EU hosting is not documented, so other regions are not listed. The sub-processor page also lists Salesforce, Snowflake and Microsoft Dynamics 365 (locations not stated). Hosting is set to US only; EU data location is not confirmed."
+sources:
+  - url: https://www.celigo.com/privacy
+    updated_at: 2026-11-25
+  - url: https://www.celigo.com/subprocessors
+    updated_at: 2026-11-26
+  - url: https://celigo.com/about
+    updated_at: 2026-11-25

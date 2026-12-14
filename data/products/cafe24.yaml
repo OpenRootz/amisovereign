@@ -1,0 +1,20 @@
+id: cafe24
+name: Cafe24
+categories: [ecommerce]
+types: [online-shop]
+kind: service
+website: https://stockanalysis.com/quote/kosdaq/042000/company
+operator: cafe24-corp
+description: Korean hosted e-commerce platform for online shops, headquartered in Seoul.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "No data-location statement is published on cafe24.com. The Seoul headquarters is not a storage location, so hosting is not recorded. Cafe24's hosting pages describe its own Korean data centre (IDC) colocation and server rental, which is a different product. Naver Cloud facilities in Korea belong to Naver Cloud, not Cafe24. The Cafe24 developer terms name only the operator. Largest shareholder reported as Naver (minority). Dependencies are not identified."
+sources:
+  - url: https://www.asiae.co.kr/en/article/2025061909281407288
+    updated_at: 2026-11-25
+  - url: https://www.cafe24.com/privacy
+    updated_at: 2026-11-26

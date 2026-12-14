@@ -1,0 +1,30 @@
+id: todoist
+name: Todoist
+categories: [project-management]
+types: [project-management]
+kind: service
+operator: doist
+website: https://todoist.com
+description: "Task and project management app by Doist."
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.doist.com/privacy, updated_at: 2026-11-25 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://www.doist.com/privacy, updated_at: 2026-11-25 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://www.doist.com/privacy, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy states data is processed in the U.S. and names Microsoft Azure, AWS and Google Cloud for storage."
+sources:
+  - url: https://www.doist.com/privacy
+    updated_at: 2026-11-25

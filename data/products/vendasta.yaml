@@ -1,0 +1,27 @@
+id: vendasta
+name: Vendasta
+categories: [marketing]
+kind: service
+operator: vendasta-technologies
+website: https://www.vendasta.com
+description: Platform for agencies and channel partners to sell and manage marketing services for small businesses.
+hosting: [US]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.vendasta.com/privacy/third-party-subprocessors/
+        updated_at: 2026-11-26
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting US is a weak statement from Vendasta's security page ('All Vendasta data is stored in the cloud within the United States across multiple geographically isolated regions'). Google is listed as cloud service provider (US) on the sub-processor page, dated May 2022, so it may be out of date. Vendasta's Website Pro product is described as running on Google Cloud. Operating companies: Vendasta Technologies Inc. (Saskatoon) and Vendasta USA, Inc."
+sources:
+  - url: https://vendasta.com/security
+    updated_at: 2026-11-26
+  - url: https://www.vendasta.com/privacy/third-party-subprocessors/
+    updated_at: 2026-11-26
+  - url: https://www.vendasta.com/vendasta-officially-opens-saskatoon-headquarters/
+    updated_at: 2026-11-25

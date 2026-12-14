@@ -1,0 +1,22 @@
+id: nextgen-healthcare
+name: NextGen Healthcare
+categories: [healthcare]
+types: [medical-records]
+kind: service
+operator: nextgen-healthcare
+website: https://www.nextgen.com
+description: Cloud EHR, practice management and population health software for ambulatory care providers.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.nextgen.com/trust, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosted on AWS, which the trust page names; the regions and countries are not stated. The trust page says NextGen 'design, deploy, and manage our hosted environment' on AWS infrastructure and mentions multiple geographic regions, but names no country or region. Other sub-processors are not named. Hosting is not recorded."
+sources:
+  - url: https://www.nextgen.com/trust
+    updated_at: 2026-11-25

@@ -1,0 +1,21 @@
+id: google-cmp
+name: Google CMP
+brands: [Funding Choices]
+categories: [consent]
+types: [consent-management]
+kind: service
+operator: google
+website: https://support.google.com/fundingchoices
+description: Google's consent message and privacy messaging tool for publishers using Google ad products (Funding Choices, now in Ad Manager and AdSense).
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Funding Choices now sits under the Privacy & messaging tab in AdMob, Ad Manager and AdSense. Google's support page names no contracting entity and no data location for this product, so hosting and dependencies are unknown. The operator legal name (Google LLC or Google Ireland) is not confirmed. The business.safety.google sub-processor page covers RCS services only; no Funding Choices or CMP list is published."
+sources:
+  - url: https://support.google.com/adsense/answer/16918505
+    updated_at: 2026-11-25
+  - url: https://support.google.com/fundingchoices/answer/9180084
+    updated_at: 2026-11-25

@@ -1,0 +1,26 @@
+id: survs
+name: Survs
+categories: [forms]
+types: [survey]
+kind: service
+operator: enough-pepper
+website: https://survs.com/
+description: Online survey tool from Portugal.
+hosting: [DE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://survs.com/privacy/", updated_at: 2026-11-30 }]
+  - org: google
+    role: support
+    data: content
+    sources: [{ url: "https://survs.com/privacy/", updated_at: 2026-11-30 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says core service data is stored and processed exclusively in the EU, on AWS data centres in Frankfurt, Germany. Customer support runs on Google Workspace. Operator named in privacy policy (Enough Pepper, Lda.)."
+sources:
+  - url: https://survs.com/privacy/
+    updated_at: 2026-11-30

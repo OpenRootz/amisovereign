@@ -1,0 +1,25 @@
+id: pennylane
+name: "Pennylane"
+categories: [accounting]
+types: [bookkeeping]
+kind: service
+operator: pennylane
+website: https://www.pennylane.com
+description: "French accounting and financial management platform for SMEs and accountants."
+hosting: [EU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Amazon Web Services EMEA SARL, EU"
+    sources: [{ url: https://www.pennylane.com/fr/legal/subcontractors, updated_at: 2026-12-02 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Sub-processor list (updated 16 Dec 2025): customer data hosted by AWS in the EU; e-invoicing platform data hosted in France (Outscale, S3NS, Scalingo)."
+sources:
+  - url: https://www.pennylane.com/fr/legal/mentions-legales
+    updated_at: 2026-12-02
+  - url: https://www.pennylane.com/fr/legal/subcontractors
+    updated_at: 2026-12-02

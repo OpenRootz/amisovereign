@@ -1,0 +1,33 @@
+id: ivanti-neurons
+name: Ivanti Neurons
+brands: [Ivanti Neurons for MDM, Ivanti Neurons for ITSM]
+categories: [it-management]
+types: [device-management, it-service-management]
+kind: service
+operator: ivanti
+website: https://www.ivanti.com
+description: Cloud platform of Ivanti IT management, endpoint management and security modules.
+hosting: [US, CA, DE, GB, AU, JP, SG, IE, NL, AE, IN]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.ivanti.com/company/legal/ivanti-subprocessors, updated_at: 2026-11-25 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://www.ivanti.com/company/legal/ivanti-subprocessors, updated_at: 2026-11-25 }]
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    sources: [{ url: https://www.ivanti.com/company/legal/ivanti-subprocessors, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Hosting list is the union of countries across Neurons modules in Ivanti's subprocessor list; each module uses a different subset (AWS or Azure, depending on product). Ivanti also launched a German sovereign cloud option for Neurons for MDM in 2026, operated by a third party (sector27), not covered here.
+sources:
+  - url: https://www.ivanti.com/company/legal/ivanti-subprocessors
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Ivanti
+    updated_at: 2026-11-25

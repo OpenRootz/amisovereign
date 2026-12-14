@@ -1,0 +1,20 @@
+id: twint
+name: TWINT
+categories: [payments]
+types: [payment-method]
+kind: service
+operator: twint-ag
+website: https://www.twint.ch
+description: Swiss mobile payment app used in stores and online, operated by a bank-owned company.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Originally developed by Monexio, a PostFinance subsidiary, from 2014. Owned by Swiss banks, SIX and Worldline per TWINT's own site; the board-of-directors page names BCV, PostFinance, Raiffeisen, UBS, Zürcher Kantonalbank, SIX and Worldline without percentages. The TWINT Acquiring DPA on twint.ch names Swisscom (Switzerland) Ltd and sumIT AG as sub-processors with no storage location and only generic IaaS data-centre wording; it covers merchant acquiring rather than the TWINT app, so no dependencies are recorded. The TWINT ID data privacy statement (UBS) says 'We shall store your personal data on secure servers in Switzerland', but it covers the TWINT ID in-app solution for UBS clients, a sub-part of the app. It may not apply to the whole TWINT app, so it is only mentioned here and hosting is not recorded."
+sources:
+  - url: https://www.twint.ch/en/company/board-of-directors/
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/TWINT
+    updated_at: 2026-12-01

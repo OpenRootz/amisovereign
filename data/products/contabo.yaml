@@ -1,0 +1,26 @@
+id: contabo
+name: Contabo
+categories: [hosting]
+types: [servers, web-hosting]
+kind: service
+operator: contabo
+website: https://contabo.com
+description: Low-cost virtual private servers, dedicated servers and cloud storage run from data centres in several regions.
+hosting: [EU, GB, US, SG, JP, IN, AU]
+hosting_mode: customer-choice
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies:
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    notes: "Server log files processed by Cloudflare; locations not stated"
+    sources: [{ url: https://contabo.com/en/legal/privacy/, updated_at: 2026-12-02 }]
+notes: "The homepage says 'From the USA to the UK, from Europe to Asia and Australia, choose your ideal hosting location for low latency worldwide' and lists 'ALL REGIONS European Union United Kingdom United States Singapore Japan India Australia'. The customer picks the region, so hosting lists those countries as customer choice (EU as a bloc, no country list for the EU regions). The privacy statement names MaxMind (US), Cloudflare (log files) and possible transfers to the USA, but gives no storage location for Contabo's own servers; Cloudflare is recorded as a dependency. No sub-processor list is published."
+sources:
+  - url: https://contabo.com/en/
+    updated_at: 2026-12-05
+  - url: https://contabo.com/en/legal/privacy/
+    updated_at: 2026-12-01

@@ -1,0 +1,24 @@
+id: paycom
+name: Paycom
+categories: [hr]
+types: [hr-suite]
+kind: service
+operator: paycom
+website: https://www.paycom.com
+description: Cloud HCM platform combining payroll, HR, time and talent management in one database.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Paycom says it owns and operates its own data centres (paycom.com/about/security), and its CSR report (paycom.com/about/press-room/csr) names data centres in Phoenix and Oklahoma City, recorded as US. Sources differ on Tier IV certification counts, which are not recorded."
+sources:
+  - url: https://www.paycom.com/about
+    updated_at: 2026-11-25
+  - url: https://www.paycom.com/
+    updated_at: 2026-11-26
+  - url: https://www.paycom.com/about/security/
+    updated_at: 2026-11-26
+  - url: https://www.paycom.com/about/press-room/csr/
+    updated_at: 2026-11-26

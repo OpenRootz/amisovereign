@@ -1,0 +1,22 @@
+id: telpay-bill-payment
+name: Telpay
+categories: [accounting]
+types: [accounts-payable]
+kind: service
+operator: telpay
+website: https://www.telpay.ca
+description: Canadian business payment and cash-flow platform (bill payments, EFT).
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+notes: "The security and privacy page names no storage location, Canadian residency or hosting provider; it refers only to unnamed 'hired facilities' and says data exchanges use SSL, SFTP and VPN. No sub-processor list is published. Hosting is not recorded."
+data_export: unknown
+self_hostable: false
+sources:
+  - url: https://www.telpay.ca/?p=172
+    updated_at: 2026-11-25
+  - url: https://www.telpay.ca/security-privacy/
+    updated_at: 2026-11-26
+  - url: https://www.telpay.ca/security
+    updated_at: 2026-12-02

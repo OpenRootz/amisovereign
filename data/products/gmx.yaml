@@ -1,0 +1,23 @@
+id: gmx
+name: GMX
+brands: [WEB.DE]
+categories: [mailbox]
+types: [email-provider]
+kind: service
+operator: one-and-one-mail-media
+website: https://www.gmx.net
+description: German consumer email service; GMX and WEB.DE are run by the same operator.
+hosting: [DE]
+dependencies: []
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting DE is based on WEB.DE's 'E-Mail made in Germany' statements: email exchange on servers in German data centres and storage in Germany. GMX is named as a member of that network but is not named in the storage sentence, so this is a provider claim, not a sub-processor list. No sub-processors are documented. Operator is part of the United Internet group. Data export is not documented."
+sources:
+  - url: https://web.de/impressum/
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/WEB.DE
+    updated_at: 2026-11-25
+  - url: https://web.de/e-mail-made-in-germany
+    updated_at: 2026-11-25

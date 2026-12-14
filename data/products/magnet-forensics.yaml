@@ -1,0 +1,20 @@
+id: magnet-forensics
+name: Magnet AXIOM
+brands: [Magnet Forensics, Magnet AXIOM, Magnet Verify]
+categories: [security]
+kind: service
+operator: magnet-forensics
+website: https://www.magnetforensics.com
+description: Digital forensics and investigation software for collecting and analysing evidence from devices and cloud sources.
+hosting: [CA, US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says personal data is processed, hosted and stored in Canada and the United States by cloud vendors located in those countries, but names no providers. Installed-software options for AXIOM are not documented, so it is not recorded as self-hostable. Owned by Thoma Bravo since 2023."
+sources:
+  - url: https://www.magnetforensics.com/privacy-policy/
+    updated_at: 2026-11-25
+  - url: https://techcrunch.com/2023/01/20/thoma-bravo-agrees-to-acquire-digital-forensics-firm-magnet-forensics-for-over-1b
+    updated_at: 2026-11-25

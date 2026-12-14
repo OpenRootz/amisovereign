@@ -1,0 +1,24 @@
+id: seeweb
+name: Seeweb
+categories: [hosting]
+types: [cloud-platform, servers]
+kind: service
+operator: seeweb-srl
+website: https://www.seeweb.it
+description: Italian cloud and hosting provider with virtual private cloud and server services.
+hosting: [IT]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Seeweb's archived about-us page lists four proprietary data centres in Milan and Frosinone (Italy). Other sites mentioned elsewhere are not included."
+sources:
+  - url: "https://web.archive.org/web/20260718001740/https://www.seeweb.it/en/company/about-us"
+    updated_at: 2026-07-18
+  - url: https://www.seeweb.it/en/data-center/our-data-centers
+    updated_at: 2026-11-30
+  - url: https://www.seeweb.it/en/company/the-dhh-group
+    updated_at: 2026-11-30
+  - url: https://www.seeweb.it/en/company/our-contacts
+    updated_at: 2026-11-30

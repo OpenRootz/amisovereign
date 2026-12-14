@@ -1,0 +1,21 @@
+id: team-blue
+name: team.blue
+brands: [Combell, TransIP, Register.it]
+categories: [hosting, dns]
+types: [web-hosting, domain-registrar]
+kind: service
+operator: team-blue
+website: https://team.blue
+description: European web hosting and domain group formed from Combell, TransIP and Register.
+hosting: [NL]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Only the TransIP VPS location is documented (Amsterdam AMS0 and Delft RTM0, both NL). A report says Simply.com, a team.blue brand, runs servers in Denmark, so DK is not listed until confirmed by a team.blue source. The Combell and Register.it locations (possibly Belgium) are not documented. No sub-processor list is published. Hg Capital is the largest single investor; CPP Investments holds about 20% (2024)."
+sources:
+  - url: https://hgcapital.com/insights/team-blue-welcomes-new-investment-from-cpp/
+    updated_at: 2026-11-25
+  - url: https://transip.eu/vps/netwerk
+    updated_at: 2026-11-25

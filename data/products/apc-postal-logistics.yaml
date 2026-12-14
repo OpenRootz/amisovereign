@@ -1,0 +1,18 @@
+id: apc-postal-logistics
+name: "APC Postal Logistics"
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: apc-postal-logistics-llc
+website: https://www.apc-pli.com
+description: "International parcel and mail delivery."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://www.apc-pli.com/terms-of-service
+    updated_at: 2026-12-14

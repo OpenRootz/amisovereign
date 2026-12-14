@@ -1,0 +1,28 @@
+id: amazon-route-53
+name: Amazon Route 53
+categories: [dns]
+types: [dns-hosting, domain-registrar]
+kind: service
+operator: aws
+website: https://aws.amazon.com/route53/
+description: Amazon's authoritative DNS, domain registration and health-check service.
+hosting: []
+dependencies:
+  - org: aws
+    role: dns
+    data: metadata
+    sources: [{ url: "https://aws.amazon.com/compliance/sub-processors/", updated_at: 2026-12-02 }]
+  - org: key-systems-gmbh
+    role: other
+    data: metadata
+    sources: [{ url: "https://aws.amazon.com/compliance/sub-processors/", updated_at: 2026-12-02 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Route 53 is a global service without a customer-selectable region for DNS zone data. The Route 53 FAQ says DNS and domain services are global and names no storage location for hosted zone data. The AWS sub-processor page lists Key-Systems GmbH (Germany) for Route 53 domain registration, which is a registrar, not a storage location. Its 'AWS Region' rows give processing regions for AWS entities across services, not a Route 53 zone location. AWS and Key-Systems are recorded as dependencies. Hosting is not recorded."
+sources:
+  - url: https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/Welcome.html
+    updated_at: 2026-11-25
+  - url: https://aws.amazon.com/compliance/sub-processors/
+    updated_at: 2026-12-02

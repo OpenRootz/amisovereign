@@ -1,0 +1,17 @@
+id: plusgrade
+name: Plusgrade
+categories: [hospitality]
+kind: service
+operator: plusgrade
+website: https://www.plusgrade.com
+description: Ancillary revenue and upgrade platform for airlines, hotels, cruise lines and rail operators.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting locations are not documented in public sources. A Plusgrade hospitality sub-processor page exists for a different product scope."
+sources:
+  - url: https://www.plusgrade.com/
+    updated_at: 2026-11-25

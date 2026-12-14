@@ -1,0 +1,26 @@
+id: imweb
+name: Imweb
+categories: [ecommerce, cms]
+types: [online-shop, site-builder]
+kind: service
+operator: imweb-corp
+website: https://www.imweb.me
+description: Korean website and online-shop builder for small businesses.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.imweb.me/privacy, updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator legal name and address from the imweb.me terms and home page. The privacy page says infrastructure and stored authentication tokens run on Amazon Web Services servers without a region, so AWS is a dependency. No sub-processor list is published and hosting is not recorded."
+sources:
+  - url: https://www.imweb.me/privacy
+    updated_at: 2026-12-02
+  - url: https://www.imweb.me/terms
+    updated_at: 2026-12-02
+  - url: https://www.imweb.me/
+    updated_at: 2026-12-02

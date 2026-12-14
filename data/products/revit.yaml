@@ -1,0 +1,18 @@
+id: revit
+name: Revit
+categories: [construction]
+types: [cad]
+kind: software
+operator: autodesk
+website: https://www.autodesk.com/products/revit
+description: Desktop building information modeling (BIM) software for architecture, structure and MEP design.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: "Proprietary desktop software; project files are stored locally or in Autodesk cloud services, depending on configuration. Exports to open formats such as IFC are supported."
+sources:
+  - url: https://www.autodesk.com/products/revit
+    updated_at: 2026-11-25

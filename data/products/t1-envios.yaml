@@ -1,0 +1,18 @@
+id: t1-envios
+name: "T1 Envíos"
+categories: [shipping]
+types: [shipping-platform]
+kind: service
+operator: t1-com
+website: https://t1.com/mx/envios
+description: "Multi-carrier shipping platform for Mexican online shops."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://t1.com/mx/legal/terminos-t1envios
+    updated_at: 2026-12-14

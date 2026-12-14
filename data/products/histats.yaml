@@ -1,0 +1,20 @@
+id: histats
+name: Histats
+categories: [analytics]
+types: [web-analytics]
+kind: service
+operator: wisecode
+website: https://www.histats.com
+description: Free web analytics and visitor counter service for websites.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is uncertain: the Histats footer names Wisecode S.r.l. Unipersonale only, and no register confirms it. Italy is from the footer form and secondary sources. The privacy policy (at /?act=102) names no storage location for Histats data, only that Google Analytics data goes to a Google server in the USA. No Histats sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://www.histats.com/?act=102
+    updated_at: 2026-12-02
+  - url: https://www.histats.com/
+    updated_at: 2026-12-01

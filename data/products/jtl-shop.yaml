@@ -1,0 +1,20 @@
+id: jtl-shop
+name: JTL-Shop
+categories: [ecommerce]
+types: [online-shop]
+kind: software
+website: https://guide.jtl-software.com/en/jtl-shop/system-administration/faq-about-jtl-shop/
+operator: jtl-software-gmbh
+description: German online store system from JTL Software, commonly used with JTL-Wawi for ERP integration.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Not open source as far as the sources show (commercial licence; details not confirmed). Installed on the merchant's own web server."
+sources:
+  - url: https://guide.jtl-software.com/en/jtl-shop/system-administration/faq-about-jtl-shop/
+    updated_at: 2026-11-25
+  - url: https://ecommercegermany.com/company/jtl-software/
+    updated_at: 2026-11-25

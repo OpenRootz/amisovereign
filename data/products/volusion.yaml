@@ -1,0 +1,20 @@
+id: volusion
+name: Volusion
+categories: [ecommerce]
+types: [online-shop]
+kind: service
+operator: volusion-llc
+website: https://www.volusion.com
+description: Hosted e-commerce platform for small and mid-sized online merchants.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Austin, Texas company. Hosting location is not stated. The privacy policy (volusion.com/privacy-policy/) says operations are located primarily in the United States, which describes operations rather than storage; it names no sub-processors, hosting provider or data centres. No Volusion sub-processor list is published. The Mozu enterprise platform was sold to Kibo in 2016 and is not part of this product."
+sources:
+  - url: https://volusion.com/about/
+    updated_at: 2026-12-01
+  - url: https://www.volusion.com/privacy-policy/
+    updated_at: 2026-12-02

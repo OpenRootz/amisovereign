@@ -1,0 +1,18 @@
+id: drake-tax
+name: Drake Tax
+categories: [accounting]
+types: [tax-preparation]
+kind: software
+operator: drake-software
+website: https://www.drakesoftware.com
+description: "Tax preparation software for tax professionals, sold as a desktop product and as Drake Tax Online."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting location for the Online edition and any hosted data is not stated on the vendor site."
+sources:
+  - url: https://www.drakesoftware.com/
+    updated_at: 2026-11-25

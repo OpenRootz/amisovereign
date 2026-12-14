@@ -1,0 +1,20 @@
+id: dnsimple
+name: DNSimple
+categories: [dns]
+types: [dns-hosting, domain-registrar]
+kind: service
+operator: dnsimple-corporation
+website: https://dnsimple.com
+description: "DNS hosting and domain registration service."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator name taken from DNSimple's own terms and trustee agreement. Owners are not documented. The privacy and security pages and the trustee services agreement name no data storage location; the only location data is anycast points of presence for answering queries, not customer-data storage. No sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://dnsimple.com/terms
+    updated_at: 2026-12-01
+  - url: https://dnsimple.com/trustee-services-agreement
+    updated_at: 2026-12-01

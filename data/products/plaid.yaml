@@ -1,0 +1,22 @@
+id: plaid
+name: Plaid
+categories: [banking]
+kind: service
+operator: plaid
+website: https://plaid.com
+description: Developer API that connects apps to users' bank accounts for account linking, balances and payments.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://plaid.com/legal/, updated_at: 2026-11-25 }]
+    notes: Privacy policy says data is stored in AWS regions located in the United States.
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Data from the EEA and UK is transferred to the US. Google reCAPTCHA is also used for bot detection when users link accounts (not listed as a dependency).
+sources:
+  - url: https://plaid.com/legal/
+    updated_at: 2026-11-25

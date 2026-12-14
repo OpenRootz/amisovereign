@@ -1,0 +1,22 @@
+id: affirm
+name: Affirm
+categories: [payments]
+types: [buy-now-pay-later]
+kind: service
+operator: affirm
+website: https://www.affirm.com
+description: Buy-now-pay-later financing at checkout.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is Affirm Holdings, Inc., listed on Nasdaq with no controlling shareholder named. The privacy and security pages and the Help Center privacy FAQ name no storage location, and no sub-processor list is published. The Global DPA has no sub-processor section. Status-page component regions (US, Canada, UK) and the app.uk regional host are not storage statements. Hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/Affirm_Holdings
+    updated_at: 2026-12-01
+  - url: https://www.affirm.com/privacy
+    updated_at: 2026-12-02
+  - url: https://www.affirm.com/security
+    updated_at: 2026-12-02

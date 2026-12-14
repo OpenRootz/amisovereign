@@ -1,0 +1,20 @@
+id: lazada
+name: Lazada
+categories: [ecommerce]
+types: [marketplace]
+kind: service
+operator: lazada-singapore-pte-ltd
+website: https://www.lazada.sg
+description: Southeast Asian online marketplace operated by Lazada, owned by Alibaba.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting locations are not documented in the terms and engagement-tools page. No Lazada sub-processor list is published."
+sources:
+  - url: https://pages.lazada.sg/wow/i/sg/corp/termsandconditions-platform-engagement-tools
+    updated_at: 2026-12-02
+  - url: https://en.wikipedia.org/wiki/Lazada
+    updated_at: 2026-12-02

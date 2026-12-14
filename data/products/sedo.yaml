@@ -1,0 +1,18 @@
+id: sedo
+name: Sedo
+categories: [dns]
+types: [domain-market]
+kind: service
+operator: sedo-gmbh
+website: https://www.sedo.com
+description: Domain marketplace, parking and aftermarket service run by Sedo, a United Internet group company.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Sedo's privacy policy names Akamai and Cloudflare as CDN processors and says personal data 'may be stored on servers of Facebook Inc. based in the USA'. Neither is a statement of where Sedo customer data is stored, so hosting is not recorded. No sub-processor list is published."
+sources:
+  - url: https://en.wikipedia.org/wiki/Sedo
+    updated_at: 2026-12-01

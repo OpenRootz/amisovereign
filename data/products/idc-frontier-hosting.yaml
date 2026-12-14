@@ -1,0 +1,21 @@
+id: idc-frontier-hosting
+name: IDC Frontier
+brands: [IDCF]
+categories: [hosting]
+types: [colocation, managed-cloud]
+kind: service
+operator: idc-frontier
+website: https://www.idcf.jp/en/
+description: Japanese data-centre colocation, managed hosting and cloud services.
+hosting: [JP]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Facilities listed in Tokyo, Fukushima, Osaka and Fukuoka per the company profile. The data centre business was moved to SoftBank Corp. from April 2026 per the company's history page, so the operator may change for colocation customers. Hosting in JP is based on the locations of its facilities."
+sources:
+  - url: https://www.idcf.jp/en/company/about/company_profile/
+    updated_at: 2026-12-01
+  - url: https://www.idcf.jp/en/company/about/history/
+    updated_at: 2026-12-01

@@ -1,0 +1,23 @@
+id: proof
+name: Proof
+brands: [Notarize]
+categories: [identity, e-signature]
+types: [identity-verification, e-signature]
+kind: service
+operator: notarize-inc
+website: https://www.proof.com
+description: Online notarization and digital identity verification platform, formerly branded Notarize.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Notarize rebranded to Proof per company docs; Notarize remains a child brand for the notary network. The privacy policy (proof.com/privacy-policy) names no sub-processors and says services are meant for US transactions. Its list of service providers says 'we store personal information in the United States', so hosting is US; no provider or region is named, so no dependency is recorded. A claim attributing AWS and US object storage to a 2021 security page is not recorded, because the cited domain belongs to a different company. Owners are not documented, so no owners are recorded."
+sources:
+  - url: https://proof.com/blog/platform-rebrand
+    updated_at: 2026-11-25
+  - url: https://techcrunch.com/2023/06/21/notarize-launches-proof/
+    updated_at: 2026-11-25
+  - url: https://www.proof.com/privacy-policy
+    updated_at: 2026-11-26

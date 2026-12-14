@@ -1,0 +1,17 @@
+id: elevenlabs
+name: ElevenLabs
+categories: [ai]
+kind: service
+operator: elevenlabs
+website: https://elevenlabs.io
+description: AI voice generation, speech-to-text and voice agent platform.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says personal information is transferred to the United States for storage. Sub-processors and cloud providers are not named."
+sources:
+  - url: https://elevenlabs.io/privacy-policy
+    updated_at: 2026-11-25

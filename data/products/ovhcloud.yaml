@@ -1,0 +1,21 @@
+id: ovhcloud
+name: OVHcloud
+categories: [hosting, dns]
+types: [web-hosting, cloud-platform, servers, domain-registrar]
+kind: service
+operator: ovhcloud
+website: https://www.ovhcloud.com
+description: European cloud, web hosting and domain provider with its own data centers.
+hosting: [FR, PL, DE, CA, GB, US]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Region list is partial: Gravelines and Roubaix (France) and Warsaw (Poland) confirmed in the region table; Beauharnois (Canada) and Frankfurt (Germany) mentioned. Singapore and Australia omitted because operating status was unclear in the cited sources."
+sources:
+  - url: https://www.ovhcloud.com/en-ie/about-us/global-infrastructure/regions/
+    updated_at: 2026-11-25
+  - url: https://corporate.ovhcloud.com/en/investor-relations/shareholders-and-governance/
+    updated_at: 2026-11-25

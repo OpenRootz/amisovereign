@@ -1,0 +1,20 @@
+id: hover
+name: Hover
+categories: [dns]
+types: [domain-registrar]
+kind: service
+operator: tucows-inc
+website: https://www.hover.com
+description: "Domain registrar and DNS service powered by Tucows Domains."
+hosting: [CA]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hover is a Tucows brand (Tucows Domains). The Hover privacy page says account and registration data are collected and processed in Ontario, Canada, recorded as CA. This is a weak basis: it is processing wording, and the page says data may also be processed elsewhere."
+sources:
+  - url: https://www.hover.com/privacy
+    updated_at: 2026-12-02
+  - url: https://en.wikipedia.org/wiki/Tucows
+    updated_at: 2026-12-01

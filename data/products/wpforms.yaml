@@ -1,0 +1,21 @@
+id: wpforms
+name: WPForms
+brands: [WPForms Lite]
+categories: [forms]
+types: [wp-forms]
+kind: software
+operator: awesome-motive
+website: https://wpforms.com
+description: WordPress form builder plugin installed on the site; free WPForms Lite is listed on WordPress.org.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+self_hostable: true
+data_export: unknown
+notes: "Plugin author line on WordPress.org names Syed Balkhi; the company behind it is Awesome Motive. Licence is not documented."
+sources:
+  - url: https://wordpress.org/plugins/wpforms-lite/
+    updated_at: 2026-12-01
+  - url: https://wordpress.org/five-for-the-future/pledge/awesome-motive/
+    updated_at: 2026-12-01

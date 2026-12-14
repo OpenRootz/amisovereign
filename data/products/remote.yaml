@@ -1,0 +1,29 @@
+id: remote
+name: Remote
+brands: [Remote.com]
+categories: [hr]
+types: [employer-of-record]
+kind: service
+operator: remote-technologies-inc
+website: https://remote.com
+description: Employer of record and global payroll platform for hiring and paying international workers.
+hosting: [IE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.remote.com/privacy-policy, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Contracting entities per Terms of Service: Remote Technology Services, Inc. (US customers) and Remote Europe Holding B.V. (Netherlands, non-US customers). A Remote help article on the physical location of its data centre says the platform is now physically stored in the AWS Ireland data centre (eu-west-1), so hosting is set to IE. This current help article supersedes an older data-security blog statement that the infrastructure is in AWS us-east-1 (Northern Virginia). A 'data protection guard' page also says data is stored in Ireland. The privacy policy says the Platform is hosted on Amazon Web Services without a region. The Trust Center and data protection pages name no region; the processor list is available on request or behind login."
+sources:
+  - url: https://support.remote.com/platform/platform-security-and-access/what-are-the-physical-access-locations-of-remotes-data-centre
+    updated_at: 2026-12-05
+  - url: https://www.remote.com/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://remote.com/policy/data-protection
+    updated_at: 2026-11-26
+  - url: https://trust.remote.com/
+    updated_at: 2026-11-26

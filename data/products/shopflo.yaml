@@ -1,0 +1,20 @@
+id: shopflo
+name: Shopflo
+categories: [ecommerce]
+types: [shop-checkout]
+kind: service
+operator: shopflo-technologies
+website: https://shopflo.com
+description: Checkout optimisation platform for e-commerce brands, now owned by Pine Labs per its announcement.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is Shopflo Technologies Private Limited per the Pine Labs privacy list on shopflo.com. Pine Labs completed the acquisition of 100% in June 2026. The privacy policy says data is stored in India 'Where Applicable Law requires storage in India', a conditional legal requirement with no stated location for the product. Hosting providers are unnamed, so hosting is not recorded."
+sources:
+  - url: https://shopflo.com/privacy-policy
+    updated_at: 2026-12-02
+  - url: https://www.pinelabs.com/media-analyst/pine-labs-acquires-shopflo-to-build-indias-leading-unified-commerce-and-payments-platform
+    updated_at: 2026-12-02

@@ -1,0 +1,24 @@
+id: knack
+name: Knack
+categories: [developer, project-management]
+types: [low-code, nocode-database]
+kind: service
+operator: evenly-odd-inc
+website: https://www.knack.com
+description: "No-code database and app builder."
+hosting: [US, DE, AU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.knack.com/gdpr/, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Subprocessor table lists AWS with processing in US, Germany and Australia; HIPAA apps run on AWS GovCloud. Whether customers choose the region is not stated."
+sources:
+  - url: https://www.knack.com/gdpr/
+    updated_at: 2026-11-25
+  - url: https://www.knack.com/privacy/
+    updated_at: 2026-11-25

@@ -1,0 +1,24 @@
+id: zenkit
+name: Zenkit
+categories: [project-management]
+types: [project-management, nocode-database]
+kind: service
+operator: axonic-gmbh
+website: https://zenkit.com
+description: Work and project management with lists, boards and databases.
+hosting: [DE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://zenkit.com/en/?p=22522", updated_at: 2026-11-30 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Security page says the web app runs on AWS in Frankfurt, with servers and daily backups in Germany, under a DPA with AWS Luxembourg as contractual partner."
+sources:
+  - url: https://zenkit.com/en/?p=22522
+    updated_at: 2026-11-30
+  - url: https://zenkit.com/en/legal-notice
+    updated_at: 2026-11-30

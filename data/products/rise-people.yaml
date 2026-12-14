@@ -1,0 +1,18 @@
+id: rise-people
+name: Rise People
+categories: [hr]
+types: [hr-suite]
+kind: service
+operator: rise-people
+website: https://risepeople.com
+description: HR, payroll and benefits platform.
+hosting: [CA, US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says Rise stores information in Canada and/or the US and/or the EU on servers Rise manages; the EU country and the per-customer choice are not stated."
+sources:
+  - url: https://risepeople.com/privacy-policy/
+    updated_at: 2026-11-26

@@ -1,0 +1,20 @@
+id: monk-commerce
+name: "Monk Commerce"
+categories: [ecommerce]
+types: [shop-upsell]
+kind: service
+operator: eminar-commerce
+website: https://monkcommerce.com
+description: "Upsell and wishlist apps for Shopify."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://monkcommerce.com/terms-of-service
+    updated_at: 2026-12-14
+  - url: https://monkcommerce.com/
+    updated_at: 2026-12-14

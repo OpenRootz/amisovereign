@@ -1,0 +1,20 @@
+id: bilibili
+name: Bilibili
+categories: [video, social]
+types: [video-platform, social-network]
+kind: service
+operator: bilibili-inc
+website: https://www.bilibili.com
+description: Chinese video-sharing and social platform based in Shanghai.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Bilibili privacy policy has no storage statement and no sub-processor list is published. No storage locations are recorded. Sony holds a 4.98% minority stake per Wikipedia; no controlling owner is identified. Hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/Bilibili
+    updated_at: 2026-12-01
+  - url: https://www.bilibili.com/blackboard/privacy-policy.html
+    updated_at: 2026-12-02

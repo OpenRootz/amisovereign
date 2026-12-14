@@ -1,0 +1,25 @@
+id: absorb-lms
+name: Absorb LMS
+categories: [education]
+types: [corporate-training]
+kind: service
+operator: absorb-software
+website: https://www.absorblms.com
+description: Cloud learning management system.
+hosting: [CA, US, IE, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://support.absorblms.com/hc/en-us/articles/53677872546323-Data-Hosting-Locations-and-AWS-Regions", updated_at: 2026-11-26 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Absorb help centre says the LMS runs on AWS and clients pick a region at onboarding: Canada Central (Montreal), US East (N. Virginia), Ireland (Dublin) or Australia (Sydney). The same article also mentions AWS China as a fifth region. It is not hosted in GovCloud."
+sources:
+  - url: "https://prnewswire.com/news-releases/welsh-carson-anderson--stowe-completes-acquisition-of-absorb-software-301302081.html"
+    updated_at: 2026-11-25
+  - url: "https://support.absorblms.com/hc/en-us/articles/53677872546323-Data-Hosting-Locations-and-AWS-Regions"
+    updated_at: 2026-11-26

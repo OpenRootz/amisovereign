@@ -1,0 +1,33 @@
+id: heidi-health
+name: Heidi Health
+categories: [healthcare]
+types: [medical-scribe]
+kind: service
+operator: heidi-health
+website: https://www.heidihealth.com
+description: AI medical scribe and clinical documentation assistant for clinicians.
+hosting: [AU, CA, GB, US]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://trust.heidihealth.com/subprocessors, updated_at: 2026-11-25 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://trust.heidihealth.com/subprocessors, updated_at: 2026-11-25 }]
+  - org: google
+    role: ai
+    data: content
+    sources: [{ url: https://trust.heidihealth.com/subprocessors, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Data localisation offered for customers in the EU, Australia, Canada, the US and the UK; the EU region is not an ISO country code and is not listed in hosting. AWS and Azure regions named in the sub-processor list include Switzerland and Japan for some services; these are not listed as customer storage locations.
+sources:
+  - url: https://www.heidihealth.com/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://trust.heidihealth.com/subprocessors
+    updated_at: 2026-11-25

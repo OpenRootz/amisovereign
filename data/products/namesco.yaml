@@ -1,0 +1,23 @@
+id: namesco
+name: Namesco
+brands: [names.co.uk]
+categories: [dns, hosting]
+types: [domain-registrar, web-hosting]
+kind: service
+operator: team-blue-internet-services-uk-limited
+website: https://www.names.co.uk
+description: UK domain registrar and web hosting provider trading as names.co.uk.
+hosting: [GB]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Ownership: names.co.uk is described as part of team.blue (team.blue has no controlling shareholder, so no controlling owner is recorded above it). The names.co.uk infrastructure page says 'Give your data a safe home' under 'UK data centres' (main data centre in the Thames Valley), and the data-protection page refers to the names.co.uk Data Centre; hosting is set to GB. Domain and DNS data location is not separately stated. No sub-processor list is documented; NameDrop is a different company."
+sources:
+  - url: https://www.names.co.uk/servers/infrastructure
+    updated_at: 2026-12-05
+  - url: https://www.names.co.uk/info/terms/data-protection
+    updated_at: 2026-12-05
+  - url: https://www.names.co.uk/info/company/about-us
+    updated_at: 2026-12-01

@@ -1,0 +1,18 @@
+id: payflex
+name: Payflex
+categories: [payments]
+types: [buy-now-pay-later]
+kind: service
+operator: payflex-proprietary-limited
+website: https://www.payflex.co.za
+description: Buy-now-pay-later service for online shoppers in South Africa.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says information 'may be transferred to and maintained on servers located outside of South Africa' without naming countries; the 'may' wording is not treated as a hosting statement. No sub-processor list is published. Owner not named. Hosting is not recorded."
+sources:
+  - url: https://www.payflex.co.za/privacy-policy/
+    updated_at: 2026-12-01

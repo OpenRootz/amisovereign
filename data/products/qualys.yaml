@@ -1,0 +1,22 @@
+id: qualys
+name: Qualys
+brands: [Qualys Cloud Platform, QualysGuard, VMDR]
+categories: [security]
+types: [vulnerability-management]
+kind: service
+operator: qualys
+website: https://www.qualys.com
+description: Cloud-based vulnerability management, compliance and security analytics platform with regional platforms.
+hosting: [US, CA, IN, AE, GB, AU, SA]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Platform list shows US, CA, EU, IN, AE, UK, AU and KSA regions; the EU platforms are not tied to one country and are not listed. Platform names only, not a data-location statement. Privacy policy and sub-processor page is not covered by the cited sources."
+sources:
+  - url: https://www.qualys.com/subprocessors/
+    updated_at: 2026-11-25
+  - url: https://www.qualys.com/privacy/
+    updated_at: 2026-11-25

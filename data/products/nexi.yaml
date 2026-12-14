@@ -1,0 +1,21 @@
+id: nexi
+name: Nexi
+brands: [Nets]
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: nexi
+website: https://www.nexi.it
+description: European payment processing and merchant services provider.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Listed in Milan with no controlling shareholder per Wikipedia. Nets is recorded as a brand. The Nexi group privacy index names no storage location. Hosting locations are not documented in public sources, so hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/Nexi
+    updated_at: 2026-12-01
+  - url: https://www.nexigroup.com/en/privacy-policy/
+    updated_at: 2026-12-02

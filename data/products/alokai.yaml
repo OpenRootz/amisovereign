@@ -1,0 +1,20 @@
+id: alokai
+name: Alokai
+brands: [Vue Storefront]
+categories: [ecommerce]
+kind: service
+operator: alokai-sp-z-o-o
+website: https://alokai.com
+description: Frontend-as-a-service for composable commerce storefronts, formerly Vue Storefront.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is taken from the Alokai privacy policy. The policy names no hosting provider or region for the platform. It names Netlify (website hosting) and Microsoft Clarity (analytics; data may be stored in the USA), and the console privacy page says the company may store data in the United States. None of these is a hosting statement for the platform, so hosting is not recorded. No sub-processor list is published."
+sources:
+  - url: https://alokai.com/privacy-policy
+    updated_at: 2026-12-02
+  - url: https://www.alokai.com/privacy-policy
+    updated_at: 2026-12-02

@@ -1,0 +1,21 @@
+id: cpanel
+name: cPanel
+brands: [cPanel & WHM, WebHost Manager]
+categories: [hosting]
+types: [hosting-panel]
+kind: software
+operator: webpros
+website: https://cpanel.net
+description: Web hosting control panel (cPanel and WHM) for installing on hosting servers.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Part of the WebPros group (CVC-owned since the Dec 2019 deal). cPanel LLC is the US subsidiary name; the operator is recorded as the group parent because the legal entity is not confirmed."
+sources:
+  - url: https://oakleycapital.com/insights/building-a-business-the-webpros-story/
+    updated_at: 2026-12-01
+  - url: https://cvc.com/media/news/2019/2019-12-12-oakley-capital-agrees-sale-of-webpros-to-cvc-fund-vii
+    updated_at: 2026-12-01

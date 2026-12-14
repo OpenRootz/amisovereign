@@ -1,0 +1,19 @@
+id: wenco
+name: Wenco
+brands: [Wenco Mining Systems]
+categories: [mining]
+types: [mine-operations]
+kind: software
+operator: wenco
+website: https://wencomine.com
+description: Mine fleet and dispatch management systems.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: Wholly owned by Hitachi Construction Machinery per the vendor site.
+sources:
+  - url: https://wencomine.com/about
+    updated_at: 2026-11-25

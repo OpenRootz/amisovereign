@@ -1,0 +1,21 @@
+id: geotab
+name: Geotab
+categories: [construction]
+types: [fleet-telematics]
+kind: service
+operator: geotab
+website: https://www.geotab.com
+description: Telematics and fleet-management platform (MyGeotab).
+hosting: [US, CA, EU, AU, BR, SG]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting lists the storage regions customers can choose (Geotab data-residency page, archived 2025 snapshot): USA, Continental USA (for public and federal agencies), Canada, European Union, Australia, Brazil, Singapore. Scope is telematics data at rest in Gateway, MyGeotab and the Data Warehouse only; data in transit and G06-and-older devices are excluded, and the location cannot be changed after registration. The privacy policy separately says personal data is primarily stored in North America, Europe and Asia. The sub-processor list is available on request only, so dependencies are unknown."
+sources:
+  - url: https://www.geotab.com/privacy-policy/
+    updated_at: 2026-11-25
+  - url: https://web.archive.org/web/20250418074245/https://support.geotab.com/mygeotab/doc/data-residency
+    updated_at: 2025-04-18

@@ -1,0 +1,22 @@
+id: nearpod
+name: Nearpod
+categories: [education]
+types: [classroom-tools]
+kind: service
+operator: renaissance
+website: https://nearpod.com
+description: Interactive lesson and presentation platform for K-12 classrooms.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Renaissance-run Nearpod website privacy notice (nearpod.com/privacy-notice, archived 2026 copy) says most of the databases holding personal information are stored on servers located in the United States; some third-party storage providers may be outside the US and are not named. No AWS or region is named. The sub-processor list is not documented. Owned by Renaissance (acquired February 2021), in turn owned by Francisco Partners."
+sources:
+  - url: https://en.wikipedia.org/wiki/Nearpod
+    updated_at: 2026-11-25
+  - url: https://education.nt.gov.au/__data/assets/pdf_file/0009/1550376/privacy-information-statement-pis-nearpod.pdf
+    updated_at: 2026-11-26
+  - url: https://web.archive.org/web/20261208141923/https://nearpod.com/privacy-notice
+    updated_at: 2026-12-08

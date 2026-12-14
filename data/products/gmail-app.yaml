@@ -1,0 +1,24 @@
+id: gmail-app
+name: Gmail app
+categories: [email-client]
+types: [email-client]
+kind: software
+operator: google
+website: https://support.google.com/mail/answer/10079967
+description: Google's official mail app for Android and iOS; default mail app on most Android phones.
+hosting: []
+dependencies:
+  - org: google
+    role: sync
+    data: content
+    notes: Gmail accounts and Gmailify-linked outside accounts sync through Google services.
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Gmailify (Android) links Yahoo and Outlook accounts to Gmail spam filtering; it is set up in the app and then shows on the web too. Mail for linked accounts is still held by those providers.
+sources:
+  - url: https://apps.apple.com/gb/app/gmail/id422689480
+    updated_at: 2026-11-25
+  - url: https://9to5google.com/2016/02/17/gmailify-third-party-email/
+    updated_at: 2026-11-25

@@ -1,0 +1,24 @@
+id: framer
+name: Framer
+categories: [cms]
+types: [site-builder]
+kind: service
+operator: framer
+website: https://www.framer.com
+description: Website design and publishing platform with a visual canvas and hosting.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.framer.com/legal/privacy/
+        updated_at: 2026-11-25
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Privacy statement says personal data is transferred to the US, where Framer's servers are located, and that Amazon Web Services hosts its environment. Transfer countries are listed in Framer's Trust Center (not covered by the cited sources).
+sources:
+  - url: https://www.framer.com/legal/privacy/
+    updated_at: 2026-11-25

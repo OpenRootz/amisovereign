@@ -1,0 +1,21 @@
+id: autodns
+name: AutoDNS
+brands: [InterNetX]
+categories: [dns]
+types: [domain-reseller]
+kind: service
+operator: internetx-gmbh
+website: https://www.internetx.com
+description: Domain management platform from InterNetX for registrars and resellers, marketed to businesses.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Reseller-facing platform: end customers usually deal with the reseller. The InterNetX privacy page shows a 'Hosted in Germany' certificate logo, which is not a storage statement, and says data may go to unnamed countries outside the EU. No sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://www.internetx.com/
+    updated_at: 2026-12-01
+  - url: https://www.internetx.com/datenschutz
+    updated_at: 2026-12-02

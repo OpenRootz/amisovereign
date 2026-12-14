@@ -1,0 +1,22 @@
+id: login-master
+name: Login-Master
+categories: [identity]
+types: [login-sso]
+kind: service
+operator: intension
+website: https://login-master.com/en/
+description: Customer identity solution for web portals and internet applications, from Germany.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Operator is intension GmbH, Ostfildern, per the imprint. The privacy policy names no hosting provider or location, and no sub-processor list is published, so hosting is not recorded. The delivery page offers on-premises and self-hosted operation (Keycloak-based) besides the hosted service. The heylogin sub-processor list belongs to a different product."
+sources:
+  - url: https://login-master.com/impressum
+    updated_at: 2026-11-30
+  - url: https://login-master.com/privacy
+    updated_at: 2026-11-30
+  - url: "https://login-master.com/lieferumfang/"
+    updated_at: 2026-11-30

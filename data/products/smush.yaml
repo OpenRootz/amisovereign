@@ -1,0 +1,20 @@
+id: smush
+name: Smush
+categories: [fonts-media]
+types: [wp-images]
+kind: software
+operator: incsub
+website: https://wpmudev.com
+description: WordPress image compression plugin that optimises images on the site; free version listed on WordPress.org.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+self_hostable: true
+data_export: unknown
+notes: "WordPress.org author line is WPMU DEV; operator is Incsub, LLC per WPMU DEV terms. Image processing through the vendor API is mentioned in the terms; data flows are not documented, so no dependencies are listed. Licence is not documented."
+sources:
+  - url: https://wordpress.org/plugins/wp-smushit/
+    updated_at: 2026-12-01
+  - url: https://wpmudev.com/terms-of-service/
+    updated_at: 2026-12-01

@@ -1,0 +1,20 @@
+id: inbox-eu
+name: inbox.eu
+categories: [mailbox]
+types: [email-provider]
+kind: service
+operator: sia-inbokss
+website: https://www.inbox.eu
+description: Latvian email provider offering personal inbox.eu addresses and business mail on its own domains.
+hosting: [LV]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site states all data is hosted on the company's own servers in Latvia, in a Riga data centre (per an archived copy of the page). The data-centre operator is not named, so there are no dependencies."
+sources:
+  - url: https://www.inbox.eu/de/our-story/#infrastructure
+    updated_at: 2026-11-30
+  - url: https://web.archive.org/web/20260905141955/https://www.inbox.eu/de/our-story/
+    updated_at: 2026-09-05

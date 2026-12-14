@@ -1,0 +1,20 @@
+id: mobirise
+name: Mobirise
+categories: [cms]
+types: [site-builder]
+kind: software
+operator: mobirise
+website: https://mobirise.com
+description: Website builder app for Windows, Mac and Linux that exports static HTML, CSS and JavaScript, with optional Mobirise hosting.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: "Free app; sites can be published to your own hosting, GitHub Pages or mobirisesite.com. Hosting location for mobirisesite.com and the Mobirise AI feature not stated. Operator name and country from the privacy notice."
+sources:
+  - url: https://mobirise.com/
+    updated_at: 2026-12-02
+  - url: https://mobirise.com/privacy.html
+    updated_at: 2026-12-02

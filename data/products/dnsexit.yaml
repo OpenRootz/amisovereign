@@ -1,0 +1,18 @@
+id: dnsexit
+name: DNSExit
+categories: [dns]
+types: [dns-hosting, domain-registrar]
+kind: service
+operator: netdorm-inc
+website: https://www.dnsexit.com
+description: ICANN-accredited registrar and DNS service, a subsidiary of NetDorm, Inc. in Cincinnati, Ohio.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy page says the company has 10 data centres across 4 countries without naming the countries or provider, so hosting is not recorded. The Mail Relay DPA says no third-party sub-processors perform the relay and relay data is processed on DNS Exit servers in the United States only, but that covers the Mail Relay side service and not the product as a whole."
+sources:
+  - url: https://www.dnsexit.com/
+    updated_at: 2026-12-01

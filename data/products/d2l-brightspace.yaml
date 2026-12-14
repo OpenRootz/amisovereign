@@ -1,0 +1,27 @@
+id: d2l-brightspace
+name: D2L Brightspace
+brands: [Brightspace]
+categories: [education]
+types: [learning-management, corporate-training]
+kind: service
+operator: d2l
+website: https://www.d2l.com
+description: Cloud learning platform (LMS) for K-12, higher education and corporate training.
+hosting: [CA]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.d2l.com/legal/privacy/, updated_at: 2026-11-25 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://www.d2l.com/legal/privacy/, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy notice calls Canada D2L's headquarters and primary data processing location; it also lists Azure data centres in Canada, EU, US, India, Ireland, Australia and Singapore without saying which hold a given customer's data. Dependencies are AWS and Microsoft Azure per notice."
+sources:
+  - url: https://www.d2l.com/legal/privacy/
+    updated_at: 2026-11-25

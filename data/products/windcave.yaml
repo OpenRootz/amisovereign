@@ -1,0 +1,19 @@
+id: windcave
+name: Windcave
+brands: [Windcave Payment Gateway]
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: windcave-limited
+website: https://www.windcave.com
+description: Payment terminal and online payment gateway company for merchants in New Zealand, Australia and other markets.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator Windcave Limited (NZ) per the LINZ overseas investment decision (2025). The 2025 restructure moved ownership to Windcave LLC (US), which is wholly owned by a person. Windcave LLC is not recorded as owner because the chain ends at a person. Hosting locations are not documented in public sources."
+sources:
+  - url: https://www.linz.govt.nz/our-work/overseas-investment-regulation/decisions/2025-04/202500214
+    updated_at: 2026-12-02

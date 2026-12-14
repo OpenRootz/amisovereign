@@ -1,0 +1,21 @@
+id: uberblick
+name: Überblick
+brands: [Uberblick]
+categories: [knowledge]
+types: [employee-app]
+kind: service
+operator: bonpland-software
+website: https://uberblick.io
+description: Team app for communication, tasks and knowledge, from Germany.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is confirmed by the imprint. The privacy page states no hosting location; the homepage FAQ says Überblick runs on servers in Germany, with no provider named."
+sources:
+  - url: https://uberblick.io/impressum
+    updated_at: 2026-11-30
+  - url: "https://uberblick.io/"
+    updated_at: 2026-11-30

@@ -1,0 +1,19 @@
+id: breeze-intelligence
+name: Breeze Intelligence
+brands: [Clearbit]
+categories: [crm]
+types: [sales-intelligence]
+kind: service
+operator: hubspot
+website: https://www.hubspot.com
+description: Company and contact data enrichment inside HubSpot, the successor to the Clearbit data tools.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Clearbit was acquired by HubSpot in December 2023 and its standalone free tools and APIs were retired in 2025. Breeze Intelligence runs only inside paid HubSpot accounts, so it is not a separate host. HubSpot-wide platform data-centre statements (trust and migration help pages: US East, EU, AU, CA regions) apply to HubSpot as a whole, not to Breeze Intelligence. No Breeze Intelligence sub-processor list exists. Hosting is therefore not recorded here."
+sources:
+  - url: https://www.hubspot.com/company-news/hubspot-completes-acquisition-of-b2b-intelligence-leader-clearbit
+    updated_at: 2026-12-01

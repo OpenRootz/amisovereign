@@ -1,0 +1,18 @@
+id: sitelutions
+name: "Sitelutions"
+categories: [hosting, dns]
+types: [web-hosting, domain-registrar, dns-hosting]
+kind: service
+operator: williams-media-group-of-buffalo
+website: https://sitelutions.com
+description: "Web hosting, domain and DNS services."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://sitelutions.com/legal/acceptable-use-policy
+    updated_at: 2026-12-14

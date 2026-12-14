@@ -1,0 +1,26 @@
+id: stackhero-mattermost
+name: Stackhero Mattermost
+brands: [Mattermost hosting by Stackhero]
+categories: [messaging]
+types: [team-chat]
+kind: service
+operator: stackhero
+website: https://www.stackhero.io
+description: Hosted Mattermost team messaging instances run by Stackhero, a French company.
+hosting: [EU, US]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Terms say the customer selects a datacenter location. The homepage says: 'You choose where your servers are located: in the European Union or in the USA.' and 'You pick the region when you order, and your data stays there.' The GDPR page applies the same choice to each service ('You choose the region when you create a service, and that choice determines where its data is hosted'). Hosting is EU and US, customer choice. Stackhero describes itself as a European company. No Stackhero sub-processor list is published; the Mattermost sub-processor page belongs to another vendor."
+sources:
+  - url: https://www.stackhero.io/en-US/stackhero/terms
+    updated_at: 2026-11-30
+  - url: https://www.stackhero.io/en-US/stackhero/privacy
+    updated_at: 2026-11-30
+  - url: https://www.stackhero.io/en-US
+    updated_at: 2026-12-05
+  - url: https://www.stackhero.io/en-US/stackhero/gdpr
+    updated_at: 2026-12-05

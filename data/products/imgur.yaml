@@ -1,0 +1,17 @@
+id: imgur
+name: Imgur
+categories: [social, fonts-media]
+kind: service
+operator: medialab-ai-inc
+website: https://imgur.com
+description: Image hosting and sharing community.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Acquired by MediaLab AI, Inc. on 27 September 2021 per Wikipedia. Storage locations are not documented, and no sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/Imgur
+    updated_at: 2026-12-01

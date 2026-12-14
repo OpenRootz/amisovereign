@@ -1,0 +1,18 @@
+id: masterhost
+name: Masterhost
+categories: [hosting, dns]
+types: [web-hosting, domain-registrar]
+kind: service
+operator: masterhost-llc
+website: https://masterhost.ru
+description: Russian web hosting and domain registration provider run by LLC MASTERHOST in Moscow.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Data centre location and customer data storage are not stated by a primary source. The home page and cookie policy say servers are kept in a fault-tolerant data centre without naming a country or city. Operator is confirmed by the RIPE member record. Owners are not confirmed. No Masterhost sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://www.ripe.net/membership/member-support/list-of-members/ru/masterhost/
+    updated_at: 2026-12-01

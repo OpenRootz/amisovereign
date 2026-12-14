@@ -1,0 +1,20 @@
+id: corso
+name: Corso
+categories: [shipping]
+types: [shipping-protection]
+kind: service
+operator: corso-commerce-llc
+website: https://www.corso.com
+description: Shipping protection and post-purchase platform for online merchants, offered as a Shopify app.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says all personal data is stored in the United States. Shopify is named as a third-party processor without a storage location, so it is not recorded as a dependency."
+sources:
+  - url: https://www.corso.com/terms
+    updated_at: 2026-12-01
+  - url: https://www.corso.com/privacy-policy
+    updated_at: 2026-12-02

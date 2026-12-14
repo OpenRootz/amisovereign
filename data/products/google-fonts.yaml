@@ -1,0 +1,22 @@
+id: google-fonts
+name: Google Fonts
+categories: [fonts-media]
+types: [web-fonts]
+kind: service
+operator: google
+website: https://fonts.google.com
+description: Free web font library and API for embedding fonts on websites.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: none
+notes: "Font files can be loaded from Google's servers; Google's privacy policy says it keeps servers around the world and does not name locations for this service. The Google Fonts privacy FAQ and general privacy statements name no storage location or sub-processor, so hosting is not recorded. How fonts are served and what IP data is sent is not documented here. Operator is Google LLC."
+sources:
+  - url: https://fonts.google.com/knowledge
+    updated_at: 2026-12-02
+  - url: https://policies.google.com/privacy
+    updated_at: 2026-12-01
+  - url: https://fonts.google.com/faq
+    updated_at: 2026-12-01

@@ -1,0 +1,22 @@
+id: paytr
+name: PayTR
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: paytr-odeme-elektronik-para
+website: https://www.paytr.com
+description: Turkish payment provider offering virtual POS and online payment collection for merchants.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operated by a licensed e-money institution per the privacy page. The privacy page and KVKK page name no storage country or provider, and no sub-processor list is published. Storage location is not stated."
+sources:
+  - url: https://www.paytr.com/gizlilik
+    updated_at: 2026-12-02
+  - url: https://www.paytr.com/hakkimizda
+    updated_at: 2026-12-02
+  - url: https://www.paytr.com/kvkk
+    updated_at: 2026-12-02

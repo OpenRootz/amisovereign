@@ -1,0 +1,24 @@
+id: ckeditor
+name: CKEditor
+categories: [developer]
+types: [rich-text-editor]
+kind: software
+operator: cksource
+website: https://ckeditor.com
+description: Rich-text editor framework for web applications (CKEditor 5) with a commercial cloud option.
+hosting: []
+encryption: unknown
+open_source: open-core
+self_hostable: true
+data_export: unknown
+notes: "Operator is CKSource Holding sp. z o.o. (Warsaw). The privacy policy says its services run on AWS (region not named) and some data may go to the USA under SCCs/DPF. The open-core licence is not confirmed."
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://ckeditor.com/legal/privacy-policy/
+        updated_at: 2026-12-01
+sources:
+  - url: https://ckeditor.com/legal/privacy-policy/
+    updated_at: 2026-12-01

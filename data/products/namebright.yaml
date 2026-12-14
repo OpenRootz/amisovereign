@@ -1,0 +1,20 @@
+id: namebright
+name: NameBright
+categories: [dns]
+types: [domain-registrar]
+kind: service
+operator: turncommerce-inc
+website: https://www.namebright.com
+description: ICANN-accredited domain registrar in Denver, Colorado, run by TurnCommerce.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says NameBright 'securely holds on to personal data internally' without naming a country, and names its payment gateway and other recipients only by category. Hosting is not recorded. Sister brands are DropCatch and HugeDomains. Secondary sources mention account access complaints."
+sources:
+  - url: https://www.namebright.com/privacy
+    updated_at: 2026-12-01
+  - url: https://www.namebright.com/
+    updated_at: 2026-12-01

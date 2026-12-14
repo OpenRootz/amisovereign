@@ -1,0 +1,21 @@
+id: gmo-internet
+name: GMO Internet (Onamae.com)
+brands: [お名前.com, Onamae.com]
+categories: [dns, hosting]
+types: [domain-registrar, web-hosting]
+kind: service
+operator: gmo-internet
+website: https://internet.gmo
+description: Japanese domain registrar and hosting provider sold as Onamae.com.
+hosting: [JP]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting: the onamae.com rental-server page says servers are managed in a major domestic (国内, Japan) data centre with fire, power and access controls. No city or operator is named. This covers the rental-server service only; domain registration data and other GMO brands (ConoHa etc.) are out of scope. No sub-processor list is published. Part of GMO Internet Group (TSE 9449)."
+sources:
+  - url: https://internet.gmo/en/ir/pdf/irlibrary/gmointernet_e_disclose_20260327.pdf
+    updated_at: 2026-11-25
+  - url: https://www.onamae.com/server/rs/facility/
+    updated_at: 2026-11-26

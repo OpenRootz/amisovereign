@@ -1,0 +1,25 @@
+id: hubspot-content-hub
+name: HubSpot Content Hub
+brands: [HubSpot CMS]
+categories: [cms]
+types: [site-builder, cms]
+kind: service
+operator: hubspot
+website: https://www.hubspot.com
+description: CMS module of the HubSpot marketing platform for hosting websites and blogs.
+hosting: [US, DE]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: HubSpot says product infrastructure runs on AWS. Community posts suggest some EU data on Google Cloud; not confirmed by HubSpot.
+    sources: [{ url: "https://knowledge.hubspot.com/account-security/hubspot-cloud-infrastructure-and-data-hosting-frequently-asked-questions", updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: EU hosting location is Germany (Frankfurt). Some storage and processing may occur in the USA regardless of hosting location.
+sources:
+  - url: https://knowledge.hubspot.com/account-security/hubspot-cloud-infrastructure-and-data-hosting-frequently-asked-questions
+    updated_at: 2026-11-25

@@ -1,0 +1,19 @@
+id: aramex
+name: Aramex
+brands: [Fastway (Australia and New Zealand)]
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: aramex
+website: https://www.aramex.com
+description: "Logistics and parcel delivery company Aramex PJSC, listed on the Dubai Financial Market and majority-owned by ADQ since July 2025."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Fastway brand was rebranded to Aramex in 2019 per Wikipedia. No hosting statement is documented. The Aramex Binding Corporate Rules pages give no storage locations, and regional pages name no data centre location. Hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/Aramex
+    updated_at: 2026-12-01

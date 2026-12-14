@@ -1,0 +1,27 @@
+id: vlex
+name: vLex
+brands: [Vincent AI]
+categories: [legal]
+types: [legal-research, legal-ai]
+kind: service
+operator: clio
+website: https://vlex.com
+description: Legal research platform with the Vincent AI assistant, part of Clio since November 2025.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://vlex.com/privacy
+        updated_at: 2026-11-25
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Storage countries are not specified: the privacy notice says data may be stored in the EU, the US or other countries where vLex or its providers operate. The privacy notice predates the Clio acquisition and lists AWS as hosting provider without a region. This wording is a partial list, not a storage statement. The Clio trust page (trust.clio.com) lists Clio US, CA, EU and AU instances for Clio's own products; vLex is not named there, so nothing is applied. The Clio sub-processor list names vLex entities only, with no hosting, and covers Clio products. The Vincent help page 'reviewing-our-core-security-measures' says data can be hosted 'in a specific geographic region of your choice, including the US, AU, or EU' on request; this is a partial list with no fixed country set, so hosting is not recorded. Encryption level is not documented."
+sources:
+  - url: https://vlex.com/privacy
+    updated_at: 2026-11-25
+  - url: https://www.lawnext.com/2025/11/clio-completes-historic-1-billion-vlex-acqui
+    updated_at: 2026-11-25

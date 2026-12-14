@@ -1,0 +1,21 @@
+id: tipimail
+name: Tipimail
+brands: [Sarbacane Sendkit]
+categories: [email-sending]
+types: [transactional-email]
+kind: service
+operator: positive-group-france
+website: https://www.tipimail.com
+description: "SMTP relay and email API for transactional and marketing email, now branded Sarbacane Sendkit."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Tipimail page names Positive Group France as publisher and gives no storage location or hosting provider. No sub-processor list is published. The parent group is not documented."
+sources:
+  - url: https://www.tipimail.com/
+    updated_at: 2026-12-01
+  - url: https://sarbacane.com/en/legal-information
+    updated_at: 2026-12-01

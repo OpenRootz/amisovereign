@@ -1,0 +1,22 @@
+id: google-cloud
+name: Google Cloud
+brands: [Google Cloud Platform, GCP]
+categories: [hosting]
+types: [cloud-platform]
+kind: service
+operator: google
+website: https://cloud.google.com
+description: Google's cloud platform for compute, storage, databases and managed services, offered in regions worldwide.
+hosting: [US, CA, BR, CL, MX, GB, BE, FI, FR, DE, IT, NL, PL, ES, SE, CH, IL, QA, SA, AE, ZA, IN, JP, KR, SG, ID, MY, TW, HK, AU, TH]
+hosting_mode: customer-choice
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Google's locations page lists 43 regions and 130 zones (March 2026). The country list is approximate. Products such as Cloud DNS are global and have no location choice."
+sources:
+  - url: https://cloud.google.com/about/locations
+    updated_at: 2026-11-25
+  - url: https://docs.cloud.google.com/docs/geography-and-regions
+    updated_at: 2026-11-25

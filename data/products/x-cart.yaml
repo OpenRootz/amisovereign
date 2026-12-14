@@ -1,0 +1,18 @@
+id: x-cart
+name: X-Cart
+categories: [ecommerce]
+types: [online-shop]
+kind: software
+operator: x-cart-holdings
+website: https://www.x-cart.com
+description: Self-hosted shop software sold with a hosted eCommerce Hosting option.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Hosted option is listed on the site but its data location is not stated. Operator address and copyright line are from the site footer."
+sources:
+  - url: https://www.x-cart.com/
+    updated_at: 2026-12-01

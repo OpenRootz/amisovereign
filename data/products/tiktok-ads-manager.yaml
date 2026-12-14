@@ -1,0 +1,25 @@
+id: tiktok-ads-manager
+name: TikTok Ads Manager
+brands: [TikTok Ads, TikTok Pixel, TikTok for Business]
+categories: [marketing]
+types: [ad-platform]
+kind: service
+operator: tiktok-ltd
+website: https://ads.tiktok.com
+description: Advertising platform and conversion tracking (TikTok Pixel) for TikTok ads.
+hosting: [US, MY, SG]
+dependencies:
+  - org: oracle
+    role: hosting
+    data: content
+    sources: [{ url: "https://en.wikipedia.org/wiki/TikTok", updated_at: 2026-12-01 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting from TikTok's general privacy policy (servers in the United States, Malaysia and Singapore); it does not name advertising-specific storage. Oracle's cloud role is reported by Wikipedia for US user traffic; TikTok USDS Joint Venture (2026) owns the US business with Oracle holding 15%. EEA and UK controllers are TikTok Technology Limited (Ireland) and TikTok Information Technologies UK Limited."
+sources:
+  - url: https://www.tiktok.com/legal/page/global/privacy-policy/en
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/TikTok
+    updated_at: 2026-12-01

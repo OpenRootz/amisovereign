@@ -1,0 +1,29 @@
+id: certn
+name: Certn
+categories: [recruiting, identity]
+types: [background-checks, identity-verification]
+kind: service
+operator: certn
+website: https://certn.co
+description: Background screening and identity verification platform for employers and landlords.
+hosting: [CA, US, GB, AU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://trust.certn.co/, updated_at: 2026-11-25 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: Microsoft Azure hosts infrastructure per the Certn trust page.
+    sources: [{ url: https://trust.certn.co/, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Privacy policy says data is stored in Canada, the US, the UK and Australia; the trust page says client data is processed in the region matching the client location, so customers do not choose. Data may cross borders for checks such as employment or education verification.
+sources:
+  - url: http://certn.co/privacy-policy/
+    updated_at: 2026-11-25
+  - url: https://trust.certn.co/
+    updated_at: 2026-11-25

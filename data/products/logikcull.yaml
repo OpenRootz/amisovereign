@@ -1,0 +1,26 @@
+id: logikcull
+name: Logikcull
+categories: [legal]
+types: [e-discovery]
+kind: service
+operator: reveal-data
+website: https://www.logikcull.com
+description: Self-service eDiscovery platform for document collection, review and production, owned by Reveal.
+hosting: [US, EU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.logikcull.com/security
+        updated_at: 2026-11-25
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Security page says files are stored in US and EU AWS data centres; EU countries not named, so the region is recorded as EU. Acquired by Reveal in August 2023 alongside IPRO."
+sources:
+  - url: https://www.logikcull.com/security
+    updated_at: 2026-11-25
+  - url: https://www.businesswire.com/news/home/20230829922415/en
+    updated_at: 2026-11-25

@@ -1,0 +1,23 @@
+id: ontrac
+name: "OnTrac"
+brands: [OnTrac Final Mile, LaserShip]
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: lasership-inc
+website: https://www.ontrac.com
+description: "US final-mile parcel delivery network formed from LaserShip and OnTrac Logistics (merger October 2021)."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy pages (/privacy and /privacy-policy) name no storage location, and no OnTrac sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://www.ontrac.com/privacy
+    updated_at: 2026-12-02
+  - url: https://en.wikipedia.org/wiki/OnTrac
+    updated_at: 2026-12-01
+  - url: https://www.ontrac.com/
+    updated_at: 2026-12-01

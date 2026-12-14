@@ -1,0 +1,20 @@
+id: loopia
+name: Loopia
+categories: [hosting, dns]
+types: [web-hosting, domain-registrar]
+kind: service
+operator: loopia-ab
+website: https://www.loopia.se
+description: Swedish domain, web hosting and DNS provider, part of team.blue.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Data-centre location is not stated on the Loopia pages (including the about page and the personal data page), so hosting is not recorded. Says its services run on renewable energy. Part of team.blue per site and structured data. Active24 in the Czech Republic stores Sitebuilder websites, a single feature."
+sources:
+  - url: https://www.loopia.se/
+    updated_at: 2026-12-01
+  - url: https://www.loopia.se/om-loopia/
+    updated_at: 2026-12-02

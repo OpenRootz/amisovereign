@@ -1,0 +1,32 @@
+id: digital-samba
+name: Digital Samba
+categories: [video]
+types: [video-meetings]
+kind: service
+operator: digital-samba
+website: https://www.digitalsamba.com
+description: Embeddable video conferencing platform from Spain.
+hosting: [NL, EU]
+dependencies:
+  - org: leaseweb
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.digitalsamba.com/hubfs/legal-and-compliance/Digital-Samba-Security-White-Paper.pdf", updated_at: 2026-12-01 }]
+  - org: scaleway
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.digitalsamba.com/hubfs/legal-and-compliance/Digital-Samba-Security-White-Paper.pdf", updated_at: 2026-12-01 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The data-privacy and legal pages say the service is EU-hosted, with no application or session data stored outside the EU/EEA and no US sub-processors. Operator confirmed by the legal information page (Digital Samba, S.L.). The security white paper says production infrastructure is at Leaseweb Netherlands B.V. (Amsterdam) and Scaleway SAS (multiple EU countries, not named), so NL plus EU is listed."
+sources:
+  - url: https://www.digitalsamba.com/legal-information
+    updated_at: 2026-11-30
+  - url: https://www.digitalsamba.com/data-privacy
+    updated_at: 2026-11-30
+  - url: https://www.digitalsamba.com/legal
+    updated_at: 2026-11-30
+  - url: "https://www.digitalsamba.com/hubfs/legal-and-compliance/Digital-Samba-Security-White-Paper.pdf"
+    updated_at: 2026-12-01

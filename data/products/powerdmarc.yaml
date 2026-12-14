@@ -1,0 +1,18 @@
+id: powerdmarc
+name: PowerDMARC
+categories: [security]
+types: [dmarc]
+kind: service
+operator: menainfosec-inc
+website: https://powerdmarc.com
+description: Hosted DMARC analyser and email authentication (SPF, DKIM, DMARC) platform.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Terms say the platform is owned and operated by MENAINFOSEC, Inc., one of its flagship products. PowerDMARC's Spanish EU page is reported to say EU customers get a dedicated cloud in the AWS Ireland region, but this is not confirmed on the vendor's own pages, so it is a note only. The PowerDMARC security, privacy and hosted DKIM pages name no storage location. Some storage statements come from the uptimia.com privacy policy, a different product of the same operator family. Hosting is not recorded."
+sources:
+  - url: https://powerdmarc.com/terms-and-conditions/
+    updated_at: 2026-12-02

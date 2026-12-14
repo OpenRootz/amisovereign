@@ -1,0 +1,20 @@
+id: paystone
+name: Paystone
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: paystone
+website: https://www.paystone.com
+description: Canadian payment processing and customer engagement provider for small businesses.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+data_export: unknown
+self_hostable: false
+notes: "Operator Paystone Inc. also runs the DataCandy and NiceJob divisions. The privacy policy at paystone.com/legal is known only in part (collection scope, no storage location). No hosting statement or sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://betakit.com/marking-its-sixth-acquisition-paystone-acquires-canadian-payment-services/
+    updated_at: 2026-11-25
+  - url: https://paystone.com/legal
+    updated_at: 2026-11-26

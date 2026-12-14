@@ -1,0 +1,33 @@
+id: carrot-fertility
+name: Carrot Fertility
+categories: [hr]
+kind: service
+operator: carrot-fertility
+website: https://get-carrot.com
+description: Fertility and family-building benefits platform for employers.
+hosting: [US]
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://get-carrot.com/trust-center, updated_at: 2026-11-26 }]
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://get-carrot.com/trust-center/subprocessors, updated_at: 2026-11-26 }]
+  - org: snowflake
+    role: other
+    data: content
+    sources: [{ url: https://get-carrot.com/trust-center/subprocessors, updated_at: 2026-11-26 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The trust centre says the app is hosted on Microsoft Azure; the region is not named. The sub-processor page lists AWS, Microsoft and Snowflake (Snowflake for data warehousing; no purpose is given for AWS). Its Location column gives each vendor's head office (for example Seattle for AWS), not where Carrot data is stored. The same page describes Action Verb LLC's secure file storage as supporting the transfer of member data to Carrot's systems in the United States, so hosting is set to US on that single third-party statement; no region is named. AWS is recorded as a cloud infrastructure provider per the same list."
+sources:
+  - url: https://get-carrot.com/trust-center/customer-faqs
+    updated_at: 2026-11-25
+  - url: https://get-carrot.com/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://get-carrot.com/trust-center/subprocessors
+    updated_at: 2026-11-26

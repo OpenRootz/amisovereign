@@ -1,0 +1,22 @@
+id: whereby
+name: Whereby
+categories: [video]
+types: [video-meetings]
+kind: service
+operator: whereby-as
+website: https://whereby.com
+description: Browser-based video meetings from a Norwegian company.
+hosting: [IE, US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy: hosting facilities for account information are in Ireland; for usage information in Ireland and the United States. Infrastructure providers are not named (the security page says globally distributed infrastructure from major providers). Cloud recordings can be stored in the customer's own S3 bucket or Whereby storage. Data export is not documented."
+sources:
+  - url: https://www.whereby.com/information/tos/privacy-policy
+    updated_at: 2026-11-26
+  - url: https://www.whereby.com/information/security
+    updated_at: 2026-11-26
+  - url: https://whereby.com/information/brand
+    updated_at: 2026-11-25

@@ -1,0 +1,24 @@
+id: appfolio
+name: AppFolio
+categories: [real-estate]
+types: [property-management]
+kind: service
+operator: appfolio
+website: https://www.appfolio.com
+description: Cloud property management software for residential landlords and property managers.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.appfolio.com/newsroom/appfolio-names-amazon-web-services-its-preferred-cloud-provider", updated_at: 2026-11-26 }]
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy notice mentions encryption in transit and names no sub-processors or hosting locations. Encryption at rest is not stated. AppFolio named AWS its preferred cloud provider (August 2026), and the Performance Platform runs on AWS. No storage region is stated in the help page, security section, newsroom release or AWS press release, so AWS is recorded as a dependency only and hosting is not recorded."
+sources:
+  - url: "https://www.appfolio.com/privacy-policy"
+    updated_at: 2026-11-25
+  - url: "https://www.appfolio.com/newsroom/appfolio-names-amazon-web-services-its-preferred-cloud-provider"
+    updated_at: 2026-11-26

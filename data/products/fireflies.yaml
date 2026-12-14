@@ -1,0 +1,32 @@
+id: fireflies
+name: Fireflies.ai
+categories: [ai]
+types: [ai-notetaker]
+kind: service
+operator: fireflies-ai
+website: https://fireflies.ai
+description: AI notetaker that records, transcribes and summarises meetings and calls.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://trust.fireflies.ai/subprocessors, updated_at: 2026-11-25 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://trust.fireflies.ai/subprocessors, updated_at: 2026-11-25 }]
+  - org: openai
+    role: ai
+    data: content
+    sources: [{ url: https://trust.fireflies.ai/subprocessors, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Sub-processor list (AssemblyAI, OpenAI, Anthropic, MongoDB Atlas, GCP, AWS, Groq, ElevenLabs and others) lists every vendor as US-based. The privacy policy says data is stored on servers in the US and other countries. Business customer content is governed by a separate DPA not confirmed here, so hosting may differ."
+sources:
+  - url: https://fireflies.ai/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://trust.fireflies.ai/subprocessors
+    updated_at: 2026-11-25

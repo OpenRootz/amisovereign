@@ -1,0 +1,22 @@
+id: cidaas
+name: cidaas
+categories: [identity]
+types: [login-sso]
+kind: service
+operator: widas-id
+website: https://www.cidaas.com
+description: Customer identity and access management platform from Germany.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy page says cidaas is made and hosted in Germany; security page says it relies on European data centres and infrastructure partners, which are not named."
+sources:
+  - url: https://www.cidaas.com/security/
+    updated_at: 2026-11-30
+  - url: https://www.cidaas.com/legal/
+    updated_at: 2026-11-30
+  - url: https://cidaas.com/impressum
+    updated_at: 2026-11-30

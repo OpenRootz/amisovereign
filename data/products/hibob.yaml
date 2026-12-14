@@ -1,0 +1,19 @@
+id: hibob
+name: HiBob
+brands: [Bob]
+categories: [hr]
+types: [hr-suite]
+kind: service
+operator: hi-bob-limited
+website: https://www.hibob.com
+description: Cloud HR and people management platform (Bob) for mid-sized companies, headquartered in London.
+hosting: [US, GB, AU, CA, IL]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: 'Privacy policy says data is "maintained, processed and stored" in US, EU, UK, Australia, Canada and Israel; EU is not a country code and the specific EU country was not stated. The policy names hosting providers only by category, so no dependency is recorded.'
+sources:
+  - url: https://www.hibob.com/privacy-policy/
+    updated_at: 2026-11-25

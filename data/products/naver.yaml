@@ -1,0 +1,20 @@
+id: naver
+name: NAVER
+brands: [Naver Blog, Naver Cafe, Naver Portal]
+categories: [social]
+kind: service
+operator: naver-corp
+website: https://www.naver.com
+description: South Korean search portal with blogs, cafes and community services. Naver Maps is a separate product.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is NAVER Corp., Seongnam, Korea. The navercorp.com policy pages name no entrusted processors or storage location. The recruitment privacy notice says only that NAVER installs its systems in areas where access from outside is controlled. A navercorp.com privacy page mentioning AWS US East is a cross-border transfer notice for a recruitment coding-test vendor, not about Naver service data. Hosting is not recorded."
+sources:
+  - url: https://www.navercorp.com/en/
+    updated_at: 2026-12-01
+  - url: "https://navercorp.com/en/policy/privacyDetail?seq=10034692"
+    updated_at: 2026-12-02

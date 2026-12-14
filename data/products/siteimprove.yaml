@@ -1,0 +1,23 @@
+id: siteimprove
+name: Siteimprove
+categories: [accessibility, marketing]
+types: [accessibility-tools, seo-tools]
+kind: service
+operator: siteimprove
+website: https://www.siteimprove.com
+description: Cloud SaaS for website governance, accessibility, SEO and content quality monitoring.
+hosting: [EU, US]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The trust centre page says data is hosted on cloud infrastructure in the EU or the US, the location is assigned at account creation based on the organisation's location, and a different location can be requested subject to approval. Sub-processors are only referred to the DPA, so no hosting provider is named."
+sources:
+  - url: https://www.siteimprove.com/trust-center/
+    updated_at: 2026-12-02
+  - url: https://en.wikipedia.org/wiki/Siteimprove
+    updated_at: 2026-12-01
+  - url: https://www.siteimprove.com/privacy/
+    updated_at: 2026-12-01

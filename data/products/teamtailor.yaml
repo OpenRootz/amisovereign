@@ -1,0 +1,41 @@
+id: teamtailor
+name: Teamtailor
+categories: [recruiting]
+types: [applicant-tracking]
+kind: service
+operator: teamtailor-ab
+website: https://www.teamtailor.com
+description: Applicant tracking and employer branding software from Stockholm, Sweden.
+hosting: [IE, DE, FI, US, AU]
+hosting_mode: customer-choice
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says the company 'always strives' to process data within the EU/EEA, with exceptions for suppliers and subcontractors outside it; the cloud providers are not named. The trust centre lists Hosting Regions and an EU-region sub-processor list. The EU-region list names AWS EMEA SARL (storage and cloud computing, Ireland), Crunchy Data (storage, Ireland), Hetzner (supplementary infrastructure hosting, Germany and Finland) and Clickhouse (storage, Germany). Hosting is set to these EU countries, and OpenAI Ireland is added for resume parsing. The North America and Asia-Pacific region lists give AWS and Crunchy Data storage in the USA and in Australia, so hosting is customer choice across the EU, US and AU regions."
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://support.teamtailor.com/en/articles/4723968-sub-processors-used-for-the-service, updated_at: 2026-12-02 }]
+  - org: hetzner
+    role: hosting
+    data: content
+    sources: [{ url: https://support.teamtailor.com/en/articles/4723968-sub-processors-used-for-the-service, updated_at: 2026-12-02 }]
+  - org: openai
+    role: ai
+    data: content
+    sources: [{ url: https://support.teamtailor.com/en/articles/4723968-sub-processors-used-for-the-service, updated_at: 2026-12-02 }]
+sources:
+  - url: https://trust.teamtailor.com/
+    updated_at: 2026-12-01
+  - url: https://www.teamtailor.com/en/about/
+    updated_at: 2026-12-01
+  - url: https://www.teamtailor.com/privacy-policy/
+    updated_at: 2026-12-02
+  - url: https://support.teamtailor.com/en/articles/13370884-list-of-subprocessors-for-customers-using-teamtailor-s-north-america-na-region
+    updated_at: 2026-12-02
+  - url: https://support.teamtailor.com/en/articles/14817527-list-of-subprocessors-for-customers-using-teamtailor-s-asia-pacific-apac-region
+    updated_at: 2026-12-02
+  - url: https://support.teamtailor.com/en/articles/4723968-sub-processors-used-for-the-service
+    updated_at: 2026-12-02

@@ -1,0 +1,18 @@
+id: xpressengine
+name: "XpressEngine"
+categories: [cms]
+types: [cms]
+kind: software
+operator: xehub
+website: https://www.xpressengine.com
+description: "Self-hosted content management system from South Korea, based on Laravel."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+notes: "The repository describes XpressEngine 3 as free software."
+sources:
+  - url: https://github.com/xpressengine/xpressengine
+    updated_at: 2026-12-14

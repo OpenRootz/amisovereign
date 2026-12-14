@@ -1,0 +1,27 @@
+id: f5-distributed-cloud
+name: F5 Distributed Cloud Services
+brands: [F5 Distributed Cloud]
+categories: [hosting]
+types: [cdn]
+kind: service
+operator: f5-inc
+website: https://www.f5.com/cloud
+description: Multi-cloud application delivery, security and networking service with a SaaS control plane and regional edge.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://docs.cloud.f5.com/docs/reference/data-residency-locations", updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "No data residency or PoP countries are stated in the cited sources; FedRAMP Moderate was in process. Customer Edge software can run in customer environments. The F5 privacy notice says recipients are in the US and elsewhere and names no storage location or hosting provider. The F5 data residency reference (docs.cloud.f5.com) lists persistent storage tenant regions India, EU, US and Canada and AWS as cloud hosting for DDoS, CDN and WAAP services; persistent storage locations differ per service (Bot Defense, for example, lists the US, Canada, the EU, Sydney and São Paulo) and the region choice is not explained. The trust-center compliance page names AWS, Equinix, Google Cloud and Azure as providers without regions. Because residency differs per service, hosting is not recorded for this umbrella entry."
+sources:
+  - url: https://www.f5.com/cloud
+    updated_at: 2026-12-01
+  - url: https://www.f5.com/company/policies/privacy-notice
+    updated_at: 2026-12-01
+  - url: https://docs.cloud.f5.com/docs/reference/data-residency-locations
+    updated_at: 2026-12-02

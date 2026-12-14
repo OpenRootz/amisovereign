@@ -1,0 +1,22 @@
+id: functionfox
+name: FunctionFox
+categories: [project-management]
+types: [agency-management]
+kind: service
+operator: functionfox-system
+website: https://www.functionfox.com
+description: Professional services automation and project management for agencies and consultancies.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting location and cloud provider are not documented. The security page says servers run in a professional, secure facility with OC-48 fiber, with no city, country or provider named. The privacy page gives an address for FunctionFox Systems Inc. in Victoria, BC, Canada (company location, not a hosting statement). The help centre and an archived security page (Dec 2025) also name no city, country or provider. No FunctionFox sub-processor list is published."
+sources:
+  - url: https://www.functionfox.com
+    updated_at: 2026-11-25
+  - url: https://www.functionfox.com/security
+    updated_at: 2026-11-26
+  - url: https://www.functionfox.com/privacy
+    updated_at: 2026-11-26

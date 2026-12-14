@@ -1,0 +1,18 @@
+id: xendit
+name: Xendit
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: pt-sinar-digital-terdepan
+website: https://www.xendit.co
+description: "Payment gateway for Indonesia, the Philippines and other Southeast Asian markets."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Indonesian operator PT Sinar Digital Terdepan; Philippine customers contract with Xendit Philippines, Inc. Xendit publishes no hosting location in its privacy, security or sub-processor documentation, so hosting is not recorded. An Alibaba Cloud customer story (IaaS, no region) is a third-party page."
+sources:
+  - url: https://www.xendit.co/en/
+    updated_at: 2026-12-02

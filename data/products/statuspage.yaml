@@ -1,0 +1,25 @@
+id: statuspage
+name: Statuspage
+categories: [monitoring]
+kind: service
+operator: atlassian
+website: https://www.statuspage.io
+description: Hosted status page and incident communication tool, owned by Atlassian.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.atlassian.com/legal/sub-processors, updated_at: 2026-12-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Atlassian sub-processor list shows Statuspage hosted by Amazon Web Services. Statuspage sits in the AWS row, whose 'Location of Processing' is a multi-country list shared by about two dozen Atlassian products (EEA, UK, Canada, USA, India, Japan, Brazil and others). That is a sub-processor location column, not a stated Statuspage storage location. The Statuspage product page does not state storage either, so hosting is not recorded."
+sources:
+  - url: https://www.statuspage.io/privacy
+    updated_at: 2026-12-01
+  - url: https://www.atlassian.com/legal/sub-processors
+    updated_at: 2026-12-01
+  - url: https://www.atlassian.com/software/statuspage
+    updated_at: 2026-12-02

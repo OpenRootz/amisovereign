@@ -1,0 +1,26 @@
+id: postmark
+name: Postmark
+categories: [email-sending]
+types: [transactional-email]
+kind: service
+operator: activecampaign
+website: https://postmarkapp.com
+description: Transactional email delivery service run by ActiveCampaign.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://postmarkapp.com/euprivacy", updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Terms name AC PM, LLC (Chicago) as the contracting entity and link to ActiveCampaign's privacy policy. AC PM ownership is not stated. The ActiveCampaign privacy policy (AC PM LLC is the Postmark controller) lists transfer locations in the US, Australia, Ireland, Brazil and Costa Rica without saying where Postmark data is stored. postmarkapp.com/euprivacy says primary data and servers are hosted at Deft's data center located outside of Chicago and that all data is stored in AWS data centers without a region. The US is derived from the Chicago location. The page says there are no current plans to add EU servers."
+sources:
+  - url: https://www.activecampaign.com/legal/privacy-policy
+    updated_at: 2026-12-02
+  - url: https://postmarkapp.com/terms-of-service
+    updated_at: 2026-12-01
+  - url: https://postmarkapp.com/euprivacy
+    updated_at: 2026-12-02

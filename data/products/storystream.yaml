@@ -1,0 +1,17 @@
+id: storystream
+name: "StoryStream"
+categories: [ecommerce, marketing]
+kind: service
+operator: qubeeo-ltd
+website: https://storystream.ai
+description: "Visual inspiration and product discovery platform for online shops."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://storystream.ai/legal-pages/legal
+    updated_at: 2026-12-14

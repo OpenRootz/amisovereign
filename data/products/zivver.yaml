@@ -1,0 +1,24 @@
+id: zivver
+name: Zivver
+categories: [security, cloud-storage]
+types: [email-encryption, file-transfer]
+kind: service
+operator: zivver
+website: https://www.zivver.com
+description: Secure email and file-exchange service for regulated organisations, now part of Kiteworks.
+hosting: [IE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.zivver.com/security, updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Zivver joined Kiteworks (announced on the Zivver site). zivver.com/security says user data is stored in EU data centres on AWS eu-west-1 (Ireland), so hosting is IE. The privacy page names no storage location."
+sources:
+  - url: https://www.zivver.com/privacy-statement
+    updated_at: 2026-12-01
+  - url: https://www.zivver.com/security
+    updated_at: 2026-12-02

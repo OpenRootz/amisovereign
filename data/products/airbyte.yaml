@@ -1,0 +1,20 @@
+id: airbyte
+name: Airbyte (self-hosted)
+brands: [Airbyte Open Source]
+categories: [data]
+types: [data-integration]
+kind: software
+operator: airbyte
+website: https://airbyte.com
+description: Open-source data integration engine you run on your own infrastructure.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+related: [airbyte-cloud]
+notes: The security page describes Airbyte as open-source but does not name the licence, so no licence is recorded.
+sources:
+  - url: https://airbyte.com/security
+    updated_at: 2026-11-25

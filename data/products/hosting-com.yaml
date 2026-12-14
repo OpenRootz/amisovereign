@@ -1,0 +1,23 @@
+id: hosting-com
+name: hosting.com
+brands: [A2 Hosting]
+categories: [hosting]
+types: [web-hosting, servers]
+kind: service
+operator: a2-hosting-llc
+website: https://hosting.com
+description: Shared, VPS, reseller and cloud web hosting, renamed from A2 Hosting in April 2025.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Data-centre countries are not stated on the terms or homepage. Owned by World Host Group since January 2025 per press. Operator is A2 Hosting LLC (Delaware) per the terms. The privacy policy (terms.hosting.com/privacy-policy) names Cloudflare as a CDN and DNS provider for the website and gives no data-centre location for customer hosting. No sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://hosting.com/
+    updated_at: 2026-12-02
+  - url: https://terms.hosting.com/
+    updated_at: 2026-12-01
+  - url: https://terms.hosting.com/privacy-policy
+    updated_at: 2026-12-05

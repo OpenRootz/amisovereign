@@ -1,0 +1,22 @@
+id: amazon-ses
+name: Amazon SES
+brands: [Amazon Simple Email Service]
+categories: [email-sending]
+types: [transactional-email]
+kind: service
+operator: aws
+website: https://aws.amazon.com/ses/
+description: AWS's email sending and receiving service for transactional and marketing email, used through its API or SMTP.
+hosting: [US, CA, MX, BR, IL, DE, IE, GB, FR, SE, IT, ES, CH, BH, AE, ZA, IN, ID, MY, AU, NZ, JP, KR, SG, TW, TH]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Country list is based on the SES regional endpoints table (GovCloud excluded). The customer picks the sending region, and the data location follows that choice.
+sources:
+  - url: https://docs.aws.amazon.com/general/latest/gr/ses.html
+    updated_at: 2026-11-25
+  - url: https://docs.aws.amazon.com/ses/latest/dg/regions.html
+    updated_at: 2026-11-25

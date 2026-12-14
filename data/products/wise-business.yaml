@@ -1,0 +1,21 @@
+id: wise-business
+name: Wise Business
+brands: [Wise, TransferWise]
+categories: [payments, banking]
+types: [business-fx, business-banking]
+kind: service
+operator: wise
+website: https://wise.com
+description: Multi-currency business account and international money transfer service from Wise.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is Wise Payments Limited (UK), regulated by the FCA as an e-money issuer. The privacy page only links notices, and the regulated entity pages name entities but no storage locations. Wise help centre and status components name no hosting region. Data storage locations and sub-processors are not documented in public sources, so hosting is not recorded."
+sources:
+  - url: https://wise.com/gb/legal/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Wise_(company)
+    updated_at: 2026-11-25

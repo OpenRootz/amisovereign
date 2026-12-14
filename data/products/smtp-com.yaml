@@ -1,0 +1,23 @@
+id: smtp-com
+name: SMTP.com
+brands: [SMTP]
+categories: [email-sending]
+types: [transactional-email]
+kind: service
+operator: j2-global-canada
+website: https://www.smtp.com
+description: Transactional and marketing email delivery service, part of the Ziff Davis email marketing group.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says the email marketing businesses are based in the United States or Canada and operate globally. Its only storage sentence covers personal data of EEA users (stored within the EEA), which is not a full storage location. It also says third-party processors such as data centers are 'located anywhere in the world' and that information 'may need to' be transferred. Customers get their own dedicated instance (about-us / home page). A linked NTT article is a customer DNS/SPF setup guide, not a hosting statement. Hosting is not recorded."
+sources:
+  - url: https://www.smtp.com/policies/terms-and-conditions/
+    updated_at: 2026-12-02
+  - url: https://www.smtp.com/policies/privacy-policy/
+    updated_at: 2026-12-05
+  - url: https://www.smtp.com/about-us/
+    updated_at: 2026-12-02

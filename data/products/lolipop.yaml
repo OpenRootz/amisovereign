@@ -1,0 +1,21 @@
+id: lolipop
+name: Lolipop! Rental Server
+brands: [Lolipop]
+categories: [hosting]
+types: [web-hosting]
+kind: service
+operator: gmo-pepabo
+website: https://lolipop.jp
+description: Japanese shared rental web hosting service.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Server locations are not stated on the top page, and the server-specification page gives no installation location. The lolipop.jp/subprocessors page is a marketing page naming no processors. Parent company is GMO Internet, per TSE disclosures. Hosting is not recorded."
+sources:
+  - url: https://lolipop.jp/
+    updated_at: 2026-12-01
+  - url: https://www2.jpx.co.jp/disc/36330/140120250321597580.pdf
+    updated_at: 2026-12-01

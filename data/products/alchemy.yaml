@@ -1,0 +1,37 @@
+id: alchemy
+name: Alchemy
+categories: [developer]
+kind: service
+operator: alchemy-insights-inc
+website: https://www.alchemy.com
+description: Blockchain developer platform offering node APIs, SDKs and tooling for Web3 apps.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.alchemy.com/security", updated_at: 2026-12-02 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.alchemy.com/security", updated_at: 2026-12-02 }]
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources: [{ url: "https://www.alchemy.com/security", updated_at: 2026-12-02 }]
+  - org: ovhcloud
+    role: hosting
+    data: content
+    sources: [{ url: "https://alchemy.com/policies/subprocessors", updated_at: 2026-12-02 }]
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is Alchemy Insights, Inc., a Delaware corporation per its terms. The security page names AWS, Google Cloud and Cloudflare as providers without a data region. The sub-processor list names AWS, Google Cloud, OVHcloud and others; its location column is each company's address, not storage. OVHcloud is recorded as hosting provider. The legal centre says 'All information processed by us may be transferred, processed, and stored anywhere in the world', which names no region. Hosting is not recorded."
+sources:
+  - url: https://legal.alchemy.com/
+    updated_at: 2026-12-01
+  - url: https://www.alchemy.com/security
+    updated_at: 2026-12-02
+  - url: https://alchemy.com/policies/subprocessors
+    updated_at: 2026-12-02

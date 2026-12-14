@@ -1,0 +1,20 @@
+id: etranslation
+name: "eTranslation"
+categories: [ai]
+types: [translation]
+kind: service
+operator: european-commission
+website: https://commission.europa.eu/resources-partners/machine-translation-public-administrations-etranslation_en
+description: "Machine translation service of the European Commission for public administrations and SMEs."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Run by the European Commission; the responsible directorate-general (DG DIGIT or DG CNECT) is not confirmed. The Commission page (which redirects to the translation tools page) gives no statement of where text is processed or stored, and no sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://commission.europa.eu/resources-partners/machine-translation-public-administrations-etranslation_en
+    updated_at: 2026-12-02
+  - url: https://translation.ec.europa.eu/tools-and-resources/ai-translation-and-language-tools_en
+    updated_at: 2026-12-02

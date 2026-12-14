@@ -1,0 +1,25 @@
+id: salesflare
+name: Salesflare
+categories: [crm]
+types: [crm]
+kind: service
+operator: salesflare-bvba
+website: https://salesflare.com
+description: CRM for sales teams that syncs with email and calendar.
+hosting: []
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    notes: Google Cloud Storage listed under Hosting and backend infrastructure in the privacy policy; storage region not stated.
+    sources: [{ url: "https://salesflare.com/privacy", updated_at: 2026-12-05 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator taken from the terms. The privacy policy is an iubenda embed and lists Google Cloud Storage under 'Hosting and backend infrastructure', saying 'Some of these services work through geographically distributed servers, making it difficult to determine the actual location where the Personal Data are stored.' The 'Place of processing: US' line is a processing place for that tool, not a storage statement, so hosting is not recorded. Google is recorded as a hosting dependency. No sub-processor list is published."
+sources:
+  - url: https://salesflare.com/privacy
+    updated_at: 2026-12-05
+  - url: https://salesflare.com/terms/
+    updated_at: 2026-11-30

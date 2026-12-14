@@ -1,0 +1,23 @@
+id: onlyoffice-docs
+name: ONLYOFFICE Docs
+brands: [ONLYOFFICE Document Server]
+categories: [office]
+types: [office-suite]
+kind: software
+operator: ascensio-system-sia
+website: https://www.onlyoffice.com
+description: Office document editors (word processor, spreadsheets, presentations) that run on your own server and integrate into other apps.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: open-core
+license: AGPL-3.0
+self_hostable: true
+data_export: open-format
+related: [onlyoffice-docspace]
+notes: "Community edition under AGPL-3.0; enterprise editions add proprietary features. Self-hosted, so data location is set by the installer. Licence and edition split are not confirmed against the repository."
+sources:
+  - url: https://en.wikipedia.org/wiki/OnlyOffice
+    updated_at: 2026-11-25
+  - url: https://onlyoffice.com/blog/2026/04/onlyfacts-about-onlyoffice
+    updated_at: 2026-11-25

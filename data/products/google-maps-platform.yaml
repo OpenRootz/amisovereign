@@ -1,0 +1,23 @@
+id: google-maps-platform
+name: Google Maps Platform
+brands: [Google Maps API]
+categories: [maps]
+types: [maps-api]
+kind: service
+operator: google
+website: https://mapsplatform.google.com
+description: Google's developer APIs for maps, places, routes and geocoding, launched as the Google Maps API in 2005.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting is not recorded: the Maps Platform terms (cloud.google.com/maps-platform/terms/maps-service-terms) name no storage location, and the Google Cloud sub-processor page has no Maps Platform entry or location. The only storage-type sentence is a customer testimonial (7NOW, Japan) about Google Cloud handling location data, which does not state where Maps Platform data is stored. The contracting entity is not confirmed (Google LLC or a regional Google entity may apply)."
+sources:
+  - url: https://cloud.google.com/maps-platform/terms/maps-service-terms
+    updated_at: 2026-12-05
+  - url: https://cloud.google.com/maps-platform/terms
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Google_Maps
+    updated_at: 2026-12-01

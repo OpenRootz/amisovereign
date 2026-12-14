@@ -1,0 +1,24 @@
+id: absencesoft
+name: AbsenceSoft
+categories: [hr]
+kind: service
+operator: absencesoft
+website: https://www.absencesoft.com
+description: Leave and absence management software for employers, headquartered in Denver.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Only listed sub-processor; infrastructure in AWS United States data centers.
+    sources:
+      - url: https://www.absencesoft.com/privacy-policy
+        updated_at: 2026-11-25
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Policy says data is processed only in the United States.
+sources:
+  - url: https://www.absencesoft.com/privacy-policy
+    updated_at: 2026-11-25

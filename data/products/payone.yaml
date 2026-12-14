@@ -1,0 +1,20 @@
+id: payone
+name: PAYONE
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: payone-gmbh
+website: https://www.payone.com
+description: German payment service provider for merchants and banks.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Joint venture of Worldline and the DSV Group (Sparkassen-Finanzgruppe). Worldline holds 60 percent and the DSV Group 40 percent. The Datenschutz page names 'Hosting-Dienstleister, Rechenzentrums-Betreiber' only by category and states no storage country. The GDPR notices (payone.com/DE-en/gdpr, DE-de/dsgvo) name recipient categories only. 'Card data (data which is stored on your card)' is cardholder data, not storage. No PAYONE sub-processor list is published; the Worldline list covers another company. Hosting is not recorded."
+sources:
+  - url: https://www.payone.com/DE-de/ueber-uns/presse
+    updated_at: 2026-12-01
+  - url: https://www.payone.com/DE-de/datenschutz
+    updated_at: 2026-12-02

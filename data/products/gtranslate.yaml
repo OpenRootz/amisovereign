@@ -1,0 +1,20 @@
+id: gtranslate
+name: GTranslate
+categories: [cms]
+types: [site-translation]
+kind: service
+operator: gtranslate-inc
+website: https://gtranslate.io
+description: Website translation service that serves translated copies of sites under language-specific URLs.
+hosting: [US, EU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Paid versions host translated site copies on GTranslate's cloud network (terms); the terms state no country. Terms: 'The Service operates on shared server infrastructure'. The privacy policy (section 9) says personal data is processed and maintained on web servers and internal systems located within the United States and EU, recorded as US and EU. This is a weak basis: the policy does not mention translated-site copies."
+sources:
+  - url: https://gtranslate.io/privacy-policy
+    updated_at: 2026-12-02
+  - url: https://gtranslate.io/terms
+    updated_at: 2026-12-02

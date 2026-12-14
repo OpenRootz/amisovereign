@@ -1,0 +1,18 @@
+id: aplazame
+name: Aplazame
+categories: [payments]
+types: [buy-now-pay-later]
+kind: service
+operator: wizink-bank
+website: https://www.aplazame.com
+description: Spanish buy-now-pay-later (deferred payment) service for online shops.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Aplazame is a brand of WiZink Bank S.A.U. per the copyright line and the customer privacy policy. No sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://aplazame.com/legal/privacidad-clientes/
+    updated_at: 2026-12-02

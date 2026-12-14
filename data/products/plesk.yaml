@@ -1,0 +1,19 @@
+id: plesk
+name: Plesk
+categories: [hosting]
+types: [hosting-panel]
+kind: software
+operator: webpros
+website: https://www.plesk.com
+description: Web hosting control panel and server management software, installed on your own servers.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+related: []
+notes: "Operated by WebPros International GmbH (formerly Plesk International GmbH). Sold in a hosting-provider edition too; the vendor runs no hosted Plesk service on the customer's data."
+sources:
+  - url: https://www.plesk.com/legal/
+    updated_at: 2026-12-01

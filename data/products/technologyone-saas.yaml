@@ -1,0 +1,21 @@
+id: technologyone-saas
+name: TechnologyOne SaaS
+brands: [TechnologyOne Cloud, OneCloud]
+categories: [erp]
+types: [erp]
+kind: service
+operator: technologyone
+website: https://www.technologyone.com
+description: Enterprise ERP software delivered as a cloud service by TechnologyOne Limited of Brisbane.
+hosting: [AU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Sub-processor page reportedly lists processing in Australia and the UK, and a Computerworld NZ report says NZ customer data is stored in Australia. Hosting kept to AU; UK unconfirmed. Data centre names not published in the cited sources."
+sources:
+  - url: https://www.technology1.com/privacy-policy/technologyone-sub-processors
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/TechnologyOne
+    updated_at: 2026-11-25

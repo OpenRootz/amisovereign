@@ -1,0 +1,20 @@
+id: threatmetrix
+name: ThreatMetrix
+categories: [payments]
+types: [fraud-prevention]
+kind: service
+operator: lexisnexis-risk-solutions
+website: https://risk.lexisnexis.com
+description: Digital identity and fraud-prevention service for online transactions, part of LexisNexis Risk Solutions.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Acquired by LexisNexis Risk Solutions (RELX) in January 2018 for about GBP 580M per Wikipedia. The lexisnexisrisk.com privacy policy says data 'may be stored and processed in your region or another country' without a list. The LexisNexis processing notice (April 2026) says processing takes place where LNRS, its affiliates and service providers maintain servers, including in Iceland, India, the Netherlands, the UAE, the UK and the US; this is a partial list covering the group. The sub-processor page (November 2026) lists ThreatMetrix Data Warehouse colocation storage in the Netherlands with backup in Iceland for EEA and UK customers only, provided by the group's own affiliate, so no hosting is recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/ThreatMetrix
+    updated_at: 2026-12-01
+  - url: https://www.lexisnexisrisk.com/privacy-policy
+    updated_at: 2026-12-02

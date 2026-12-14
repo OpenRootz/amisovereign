@@ -1,0 +1,22 @@
+id: clickdimensions
+name: ClickDimensions
+categories: [marketing, email-sending]
+types: [marketing-automation, newsletter]
+kind: service
+operator: clickdimensions-llc
+website: https://www.clickdimensions.com
+description: Marketing automation and email marketing software sold by ClickDimensions, LLC, part of Volaris Group.
+hosting: [US, CA, EU, AU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Volaris bought it from Accel-KKR in January 2023. The privacy policy states that application hosting and data storage are offered in the US, Canada, EU and Australia. Which region a customer gets is not stated."
+sources:
+  - url: https://clickdimensions.com/legal/
+    updated_at: 2026-12-01
+  - url: https://www.volarisgroup.com/?p=11370
+    updated_at: 2026-12-01
+  - url: https://clickdimensions.com/legal/privacy-policy/
+    updated_at: 2026-12-02

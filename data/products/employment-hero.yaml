@@ -1,0 +1,18 @@
+id: employment-hero
+name: Employment Hero
+categories: [hr]
+types: [hr-suite]
+kind: service
+operator: employment-hero
+website: https://employmenthero.com
+description: HR, payroll and benefits platform for employers in Australia, the UK and other markets.
+hosting: [AU, IE, CA]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Privacy policy says personal data is stored in secure data centres in Australia, Ireland and Canada by a third-party storage provider, which is not named there.
+sources:
+  - url: https://employmenthero.com/privacy-policy/
+    updated_at: 2026-11-25

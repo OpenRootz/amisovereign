@@ -1,0 +1,18 @@
+id: flodesk
+name: Flodesk
+categories: [email-sending]
+types: [newsletter]
+kind: service
+operator: flodesk-inc
+website: https://flodesk.com
+description: Email marketing platform for newsletters and e-commerce, based in San Francisco.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "No privacy policy or sub-processor list is published, and no data location is documented. Hosting is not recorded."
+sources:
+  - url: https://builtin.com/company/flodesk
+    updated_at: 2026-12-01

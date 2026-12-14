@@ -1,0 +1,29 @@
+id: prodigy
+name: Prodigy
+brands: [Prodigy Math, Prodigy English, Prodigy Game]
+categories: [education]
+kind: service
+operator: prodigy-education
+website: https://www.prodigygame.com
+description: Game-based math and English learning platform for students in grades 1-8, used in schools and at home.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Prodigy Trust Center subprocessor list names AWS; no region named."
+    sources:
+      - url: https://trust.prodigygame.com/
+        updated_at: 2026-11-26
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says information 'may be transferred, stored, and processed in Canada and the United States' (generic wording, so not recorded as hosting). Hosting services and web hosting providers are named only by category. The list of service providers is linked separately but is not published at the linked path. Monetised with memberships and in-game advertising. The Prodigy Trust Center lists AWS among subprocessors (with Databricks, Sentry, Datadog, MongoDB) and 'Major Cloud Provider' hosting, but gives no region, so the AWS dependency stays. The student data privacy agreements say Student Data 'shall be stored within the United States' only where required by applicable law, which is conditional. The students sub-processor list shows 'United States' in the Location column for every sub-processor (AWS, MongoDB, Snowflake and others), a column that does not vary per vendor. Hosting is not recorded."
+sources:
+  - url: https://trust.prodigygame.com/
+    updated_at: 2026-11-26
+  - url: https://www.prodigygame.com/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Prodigy_Education
+    updated_at: 2026-11-25

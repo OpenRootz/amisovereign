@@ -1,0 +1,20 @@
+id: acronis
+name: Acronis Cyber Protect Cloud
+brands: [Acronis Cyber Protect, Acronis Cyber Cloud]
+categories: [security]
+types: [backup]
+kind: service
+operator: acronis
+website: https://www.acronis.com
+description: Backup, disaster recovery and cybersecurity platform for MSPs and businesses, delivered from Acronis-run and cloud data centres.
+hosting: [US, CA, BR, MX, GB, DE, CH, FR, AU, JP, SG, IN]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Data centres are in 34 countries per the Acronis data-centres page (list approximate). Customers choose the region. Google Cloud and Azure are also used, adding NL and IE."
+sources:
+  - url: https://www.acronis.com/en/data-centers
+    updated_at: 2026-11-25

@@ -1,0 +1,22 @@
+id: alexi
+name: Alexi
+categories: [legal]
+types: [legal-ai]
+kind: service
+operator: alexi
+website: https://www.alexi.ai
+description: Toronto-based generative AI platform for litigation research and memo drafting, with a self-hosted Alexi Containers option for large firms.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Press releases say Alexi Private Cloud offers regional data residency and Alexi Containers is self-hosted for large firms, but no country or hosting provider is named. The privacy pages and /security page state no storage location, and no sub-processor list is published. Azure and AWS appear only as integration partners in a secondary source. Hosting is not recorded."
+sources:
+  - url: https://www.businesswire.com/news/home/20241022919279/en
+    updated_at: 2026-11-25
+  - url: https://www.businesswire.com/news/home/20250624222599/en
+    updated_at: 2026-11-26
+  - url: https://www.businesswire.com/news/home/20250114034843/en
+    updated_at: 2026-11-26

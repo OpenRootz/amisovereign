@@ -1,0 +1,18 @@
+id: tamara
+name: Tamara
+categories: [payments]
+types: [buy-now-pay-later]
+kind: service
+operator: tamara-finance-company
+website: https://tamara.co
+description: Saudi buy-now-pay-later service, sharia-compliant, for online and in-store purchases.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator Tamara Finance Company (Riyadh) per the Saudi terms. No Tamara sub-processor list is published. Hosting locations are not documented in public sources."
+sources:
+  - url: https://tamara.co/en-sa/terms-and-conditions
+    updated_at: 2026-12-02

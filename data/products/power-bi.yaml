@@ -1,0 +1,20 @@
+id: power-bi
+name: Power BI
+categories: [data]
+types: [business-intelligence]
+kind: service
+operator: microsoft
+website: https://www.microsoft.com/en-us/power-platform/products/power-bi
+description: Business intelligence platform for connecting to data and building visuals, part of Microsoft Fabric.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Home region is the Azure region chosen when the Fabric/Power BI tenant was created (Microsoft Learn 'Find your Fabric home region'); customers can also use capacities in other regions. The region is set per tenant and no country list is published, so hosting is not recorded. Microsoft's general Online Services subprocessor PDF names no Power BI storage countries. Power BI Report Server is an on-premises product, not recorded here."
+dependencies: []
+sources:
+  - url: https://www.microsoft.com/en-us/power-platform/products/power-bi
+    updated_at: 2026-11-25
+  - url: https://learn.microsoft.com/en-us/power-bi/admin/service-admin-where-is-my-tenant-located
+    updated_at: 2026-11-26

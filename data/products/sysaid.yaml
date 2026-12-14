@@ -1,0 +1,24 @@
+id: sysaid
+name: SysAid
+categories: [it-management, support]
+types: [it-service-management, help-desk]
+kind: service
+operator: sysaid
+website: https://www.sysaid.com
+description: IT service management and help desk software.
+hosting: [US, EU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.sysaid.com/support/sysaid-documentation/data-storage-location", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "SysAid's data-storage-location article (vendor help-centre) says storage depends on where the customer is located: US customers' data is stored in an AWS data centre in the US, EU customers' in an AWS data centre in the EU (bloc code EU). Australia is mentioned only in an instance-suffix context, so it is not recorded. Privacy policy: servers are on AWS in multiple locations according to customer preference. The DPA sub-processor list gives no locations."
+sources:
+  - url: https://www.sysaid.com/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://www.sysaid.com/support/sysaid-documentation/data-storage-location
+    updated_at: 2026-11-26

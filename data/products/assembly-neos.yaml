@@ -1,0 +1,21 @@
+id: assembly-neos
+name: Neos
+brands: [Assembly Neos]
+categories: [legal]
+types: [law-practice]
+kind: service
+operator: assembly-software
+website: https://www.assemblysoftware.com
+description: Cloud case and practice management platform for personal injury and plaintiff law firms, with AI add-ons.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The operator's privacy policy says the company is based in the United States and that data 'may be transferred to, collected, processed, and stored in the United States and other locations'; storage countries are not named. The Trust Centre sub-processor page lists Microsoft Azure with 'Redmond, WA' (the vendor's seat) and no storage region. The neos-cloud domains show where the app runs, not where customer data is stored. No sub-processor list with locations is published, so hosting is not recorded."
+sources:
+  - url: https://www.assemblysoftware.com/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://trust.assemblysoftware.com/subprocessors
+    updated_at: 2026-12-05

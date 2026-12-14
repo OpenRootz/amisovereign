@@ -1,0 +1,27 @@
+id: jotform
+name: Jotform
+categories: [forms]
+types: [form-builder]
+kind: service
+operator: jotform-inc
+website: https://www.jotform.com
+description: Online form builder with payments, workflows and AI form features.
+hosting: [US]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.jotform.com/privacy/, updated_at: 2026-11-25 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://www.jotform.com/privacy/, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Form data is stored in the United States by default, and customers can choose EU storage (EU country not specified in the source). Privacy policy names AWS and Google Cloud as server providers. The sub-processor list is not covered by the cited sources, so other AI and analytics providers are not listed."
+sources:
+  - url: https://www.jotform.com/privacy/
+    updated_at: 2026-11-25

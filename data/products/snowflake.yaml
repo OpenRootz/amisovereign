@@ -1,0 +1,36 @@
+id: snowflake
+name: Snowflake
+categories: [data]
+kind: service
+operator: snowflake
+website: https://www.snowflake.com
+description: Cloud data platform for warehousing, sharing and analytics.
+hosting: [US, CA, BR, MX, ZA, DE, CH, SE, IE, GB, FR, NL, AE, SA, JP, KR, IN, SG, AU, ID, MY, NZ, TH, HK, CN]
+hosting_mode: customer-choice
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting list is the regions offered (approximate, from the regions page); the customer picks a region per account. China region is operated separately by Digital China Cloud Technology. Runs on AWS, Google Cloud and Azure."
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://docs.snowflake.com/en/user-guide/intro-regions
+        updated_at: 2026-11-25
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://docs.snowflake.com/en/user-guide/intro-regions
+        updated_at: 2026-11-25
+  - org: microsoft
+    role: hosting
+    data: content
+    sources:
+      - url: https://docs.snowflake.com/en/user-guide/intro-regions
+        updated_at: 2026-11-25
+sources:
+  - url: https://docs.snowflake.com/en/user-guide/intro-regions
+    updated_at: 2026-11-25

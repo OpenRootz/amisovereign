@@ -1,0 +1,25 @@
+id: dropbox-sign
+name: Dropbox Sign
+brands: [HelloSign]
+categories: [e-signature]
+types: [e-signature]
+kind: service
+operator: dropbox
+website: https://www.dropbox.com
+description: E-signature product formerly known as HelloSign, owned by Dropbox.
+hosting: [US, AU, EU, JP, CA, GB]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Dropbox says regional document storage is kept in AWS data centers through Amazon S3.
+    sources: [{ url: "https://help.dropbox.com/security/dropbox-sign-data-residency?fallback=true", updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Regional storage (US default, AU, EU, JP, CA, UK; the EU country is not named, so it is recorded as EU) is available only on Premium UI and API plans. While a document is edited, sent or signed, a temporary copy is processed on US servers. The organisation admin sets the storage region."
+sources:
+  - url: https://help.dropbox.com/security/dropbox-sign-data-residency?fallback=true
+    updated_at: 2026-11-25

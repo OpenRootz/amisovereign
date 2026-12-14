@@ -1,0 +1,28 @@
+id: coda
+name: Coda
+categories: [knowledge, project-management]
+types: [wiki, nocode-database]
+kind: service
+operator: grammarly
+website: https://coda.io
+description: Document platform that combines docs, tables and automations; now part of Superhuman (formerly Grammarly).
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://coda.io/trust/securityannex, updated_at: 2026-11-26 }, { url: https://coda.io/trust/security, updated_at: 2026-12-02 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Acquired by Grammarly in December 2024; Grammarly rebranded as Superhuman in October 2025. The Superhuman sub-processor page lists Coda Project, LLC (USA) as a group entity. The Coda Security Annex (last modified May 2024) and coda.io/trust/security say the platform is hosted on AWS, with production data replicated across AZs and to a second geographical location, but name no AWS region or country, so hosting is not recorded. The Superhuman sub-processor table lists AWS with a USA location column, which is the provider's location, not a storage statement. The coda.io sub-processor URL redirects to the Superhuman sub-processor page, which covers a different product set. Status-page component names reference AWS us-west-2 but are not a storage statement. No per-doc region choice is documented."
+sources:
+  - url: https://en.wikipedia.org/wiki/Coda_(document_editor)
+    updated_at: 2026-11-25
+  - url: https://techcrunch.com/2024/12/17/grammarly-acquires-productivity-startup-coda-brings-on-new-ceo/
+    updated_at: 2026-11-25
+  - url: https://www.superhuman.com/legal/subprocessors
+    updated_at: 2026-11-26
+  - url: https://coda.io/trust/securityannex
+    updated_at: 2026-11-26

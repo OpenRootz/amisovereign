@@ -1,0 +1,21 @@
+id: payzen
+name: PayZen
+brands: [Lyra PayZen]
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: financiere-lyra
+website: https://www.payzen.eu
+description: Online payment platform of Lyra Network for merchants, used to accept card and other payments.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator Financière Lyra SAS, Labège, France; this is only partly confirmed and hosting is not stated. No sub-processor list is published; the only mention is Flywire's list, where PayZen is itself a sub-processor. A third-party claim of European servers is not confirmed. Hosting is not recorded."
+sources:
+  - url: https://app.hubfinance.com/en/company/financiere-lyra-fintech-france-labege
+    updated_at: 2026-12-02
+  - url: https://www.pappers.fr/entreprise/434075719
+    updated_at: 2026-12-02

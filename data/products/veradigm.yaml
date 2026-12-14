@@ -1,0 +1,21 @@
+id: veradigm
+name: Veradigm
+brands: [Allscripts]
+categories: [healthcare]
+types: [medical-records]
+kind: service
+website: https://www.veradigm.com
+operator: veradigm
+description: Electronic health record and healthcare IT company formerly known as Allscripts, with EHR and clinical software products.
+hosting: []
+dependencies: []
+notes: "The privacy notice says personal data 'may be transferred, accessed, and stored globally as necessary' and names no locations, hosting providers or sub-processors, so hosting is not recorded. The archived privacy notice (Jan 2026) names no storage location either. Name change from Allscripts to Veradigm in Jan 2023. Remote hosting terms refer to a 'Data Center' and a disaster-recovery site without naming locations. Datavant notes that Veradigm EHR servers are installed onsite or at a third-party hosting company. Veradigm status components and trust pages name no regions. No Veradigm sub-processor list is published."
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://en.wikipedia.org/wiki/Veradigm
+    updated_at: 2026-11-25
+  - url: https://veradigm.com/legal/privacy-notice/
+    updated_at: 2026-11-26

@@ -1,0 +1,22 @@
+id: vautron
+name: Vautron
+categories: [dns]
+types: [domain-registrar]
+kind: service
+operator: vautron-rechenzentrum-ag
+website: https://www.vautron.de
+description: "German domain and DNS service from a data-centre company in Regensburg."
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The vautron.de home page says 'Wir sind stolz darauf, unseren hochmodernen Serverstandort in Regensburg zu haben' and calls its server locations in Regensburg energy-efficient, so DE is recorded; the page says the company runs four data centres but names only Regensburg. Operator from the Impressum; Germany implied by the address. Its privacy information names non-EU transfers only for analytics and marketing cookies without naming countries."
+sources:
+  - url: https://www.vautron.de/impressum
+    updated_at: 2026-12-01
+  - url: https://www.vautron.de/
+    updated_at: 2026-12-02
+  - url: https://www.vautron.de/datenschutz
+    updated_at: 2026-12-02

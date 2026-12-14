@@ -1,0 +1,27 @@
+id: liberapay
+name: Liberapay
+categories: [payments]
+types: [creator-support]
+kind: service
+operator: association-liberapay
+website: https://liberapay.com
+description: Recurring donation and payment platform run by a French non-profit association.
+hosting: [IE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://liberapay.com/about/legal
+        updated_at: 2026-12-01
+encryption: unknown
+open_source: full
+license: CC0-1.0
+self_hostable: false
+data_export: unknown
+notes: "Legal page says the site is hosted on AWS in Ireland (Amazon Data Services Ireland Ltd). The platform's source code is public under CC0 (README of github.com/liberapay/liberapay.com). Encryption is not documented."
+sources:
+  - url: https://liberapay.com/about/legal
+    updated_at: 2026-12-01
+  - url: https://github.com/liberapay/liberapay.com
+    updated_at: 2026-12-01

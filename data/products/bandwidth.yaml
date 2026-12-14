@@ -1,0 +1,20 @@
+id: bandwidth
+name: Bandwidth
+categories: [telephony]
+types: [communication-api]
+kind: service
+operator: bandwidth-inc
+website: https://www.bandwidth.com
+description: Communications platform (CPaaS) APIs for voice calling, messaging and emergency services on Bandwidth's own IP voice network.
+hosting: [US, BE, DE, IE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Per Bandwidth's transfer-impact FAQ, customer data is stored in the EU (Belgium, Germany, Ireland) for global services and in the US for domestic/North American services; the FAQ does not state that customers can choose. Staff in several countries (including Singapore) may access data for support. Canadian storage is not confirmed. No sub-processor list is available."
+sources:
+  - url: https://www.bandwidth.com/legal/bandwidth-transfer-impact-assessment-faqs/
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Bandwidth_Inc.
+    updated_at: 2026-11-25

@@ -1,0 +1,19 @@
+id: tencent-cloud
+name: Tencent Cloud
+categories: [hosting]
+types: [cloud-platform]
+kind: service
+operator: tencent-holdings
+website: https://intl.cloud.tencent.com
+description: Cloud computing and hosting platform of Tencent, with regions across Asia, the Americas and Europe.
+hosting: [CN, HK, SG, TH, KR, JP, MY, US, MX, DE, BR]
+hosting_mode: customer-choice
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "Partial list of countries from Tencent Cloud's global-infrastructure page and documentation. The page says 25 regions in total, so this list is incomplete."
+sources:
+  - url: https://intl.cloud.tencent.com/global-infrastructure
+    updated_at: 2026-12-01

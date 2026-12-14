@@ -1,0 +1,19 @@
+id: mouseflow
+name: Mouseflow
+categories: [analytics]
+types: [behaviour-analytics]
+kind: service
+operator: mouseflow-aps
+website: https://mouseflow.com
+description: Heatmap, session recording and conversion analytics service for websites.
+hosting: [BE, US]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says data centres are in Belgium (EU) and Iowa, US; the region follows where the customer signs up, and data is never stored outside those areas. Ownership by Offspring Capital is reported but not confirmed."
+sources:
+  - url: https://mouseflow.com/legal/privacy/
+    updated_at: 2026-12-01

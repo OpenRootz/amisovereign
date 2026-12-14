@@ -1,0 +1,26 @@
+id: givecampus
+name: GiveCampus
+categories: [nonprofit]
+types: [donations]
+kind: service
+operator: givecampus-inc
+website: https://www.givecampus.com
+description: Online giving and fundraising software for higher education and K-12 schools.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://go.givecampus.com/capabilities/security-reliability/, updated_at: 2026-12-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The platform states it runs on Amazon Web Services, but no AWS region or country is named, so hosting is not recorded. The privacy policy says data may be held by GiveCampus or by affiliates, agents or service providers, and names no providers or storage location. No full sub-processor list is published. Payments are handled by Stripe and PayPal per its security blog; these are integrations only."
+sources:
+  - url: https://trust.givecampus.com/subprocessors
+    updated_at: 2026-12-02
+  - url: https://go.givecampus.com/privacy/
+    updated_at: 2026-12-01
+  - url: https://go.givecampus.com/capabilities/security-reliability/
+    updated_at: 2026-12-01

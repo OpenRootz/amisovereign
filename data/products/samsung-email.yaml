@@ -1,0 +1,18 @@
+id: samsung-email
+name: Samsung Email
+categories: [email-client]
+types: [email-client]
+kind: software
+operator: samsung-electronics
+website: https://www.samsung.com
+description: Built-in email app on Samsung Galaxy phones and tablets; connects to providers over IMAP, POP and Exchange ActiveSync.
+hosting: []
+dependencies: []
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Not pre-installed on every model or region; Microsoft Outlook is often used instead. No vendor cloud relay documented for mail.
+sources:
+  - url: https://docs.samsungknox.com/admin/fundamentals/whitepaper/samsung-knox-mobile-security/service-security/samsung-email/
+    updated_at: 2026-11-25

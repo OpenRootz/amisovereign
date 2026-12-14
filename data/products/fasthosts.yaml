@@ -1,0 +1,22 @@
+id: fasthosts
+name: Fasthosts
+categories: [hosting, dns]
+types: [web-hosting, domain-registrar]
+kind: service
+operator: fasthosts-internet-limited
+website: https://www.fasthosts.co.uk
+description: UK web hosting, domain and cloud provider, part of the United Internet / IONOS group.
+hosting: [GB]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "United Internet's 2022 annual report lists Fasthosts among the IONOS subsidiaries. The Fasthosts data centres page says its own UK data centres are in Worcester and London, so hosting is GB."
+sources:
+  - url: https://www.fasthosts.co.uk/about/data-centres
+    updated_at: 2026-12-02
+  - url: https://www.fasthosts.co.uk/terms/tax-strategy
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Fasthosts
+    updated_at: 2026-12-01

@@ -1,0 +1,25 @@
+id: cosmolex
+name: CosmoLex
+categories: [legal]
+types: [law-practice]
+kind: service
+operator: cosmolex-cloud
+website: https://www.cosmolex.com
+description: Cloud legal practice management and accounting software for law firms.
+hosting: [US]
+dependencies:
+  - org: plaid
+    role: other
+    data: content
+    notes: Gathers end-user financial account data from financial institutions for trust accounting features.
+    sources:
+      - url: https://www.cosmolex.com/privacy-policy/
+        updated_at: 2026-11-25
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Privacy policy says personal information is stored and processed on servers located only in the United States. Hosting provider not named.
+sources:
+  - url: https://www.cosmolex.com/privacy-policy/
+    updated_at: 2026-11-25

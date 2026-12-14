@@ -1,0 +1,17 @@
+id: smartzer
+name: "Smartzer"
+categories: [ecommerce, video]
+kind: service
+operator: smartzer-ltd
+website: https://www.smartzer.com
+description: "Interactive and shoppable video platform."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://www.smartzer.com/terms-and-conditions
+    updated_at: 2026-12-14

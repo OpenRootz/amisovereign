@@ -1,0 +1,20 @@
+id: studio
+name: STUDIO
+categories: [cms]
+types: [site-builder]
+kind: service
+operator: studio-inc
+website: https://studio.inc
+description: No-code website builder with design, publishing and hosting in one tool, from Tokyo.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Formerly studio.design. The studio.inc homepage and privacy page name no storage or hosting location, and no sub-processor list is published (lists exist only for other products such as Nebius Studio and Synthesia STUDIO), so hosting is not recorded."
+sources:
+  - url: https://prtimes.jp/main/html/rd/p/000000072.000025503.html
+    updated_at: 2026-12-01
+  - url: https://studio.inc/privacy
+    updated_at: 2026-12-02

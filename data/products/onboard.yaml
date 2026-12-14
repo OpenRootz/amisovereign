@@ -1,0 +1,26 @@
+id: onboard
+name: OnBoard
+brands: [OnBoard Meetings]
+categories: [legal]
+types: [board-portal]
+kind: service
+operator: passageways
+website: https://www.onboardmeetings.com
+description: Board portal for meetings, documents and governance.
+hosting: [US, GB, CA, AU, EU]
+hosting_mode: customer-choice
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.onboardmeetings.com/wp-content/themes/passageways/assets/pdf/understanding-ai-security-onboard.pdf", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "OnBoard's security document says the platform is hosted on Microsoft Azure and can be hosted in the US, UK, Canada, EU or Australia; the customer picks the region. Which region a given customer gets is not documented. Parent company Passageways, Inc. Acquired eSCRIBE (2021) and Govenda (2024). Encryption at rest is not confirmed."
+sources:
+  - url: https://www.onboardmeetings.com/onboard-acquires-govenda/
+    updated_at: 2026-11-25
+  - url: https://www.onboardmeetings.com/wp-content/themes/passageways/assets/pdf/understanding-ai-security-onboard.pdf
+    updated_at: 2026-11-26

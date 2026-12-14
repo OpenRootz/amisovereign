@@ -1,0 +1,20 @@
+id: couriers-please
+name: "CouriersPlease"
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: couriers-please
+website: https://www.couriersplease.com.au
+description: "Australian small-parcel delivery service with a franchise network."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Part of the FMH Group, which SingPost sold to Pacific Equity Partners in March 2025. The homepage names no storage location and no sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://www.couriersplease.com.au/
+    updated_at: 2026-12-01
+  - url: https://postandparcel.info/63514/news/singpost-group-makes-moves-to-become-regional-leader-in-ecommerce-logistics
+    updated_at: 2026-12-01

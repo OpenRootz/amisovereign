@@ -1,0 +1,39 @@
+id: boomi
+name: Boomi
+categories: [automation]
+types: [integration-platform]
+kind: service
+operator: boomi
+website: https://boomi.com
+description: Integration platform as a service (iPaaS) and API management.
+hosting: [US]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.boomi.com/legal/sub-processors
+        updated_at: 2026-11-25
+  - org: google
+    role: hosting
+    data: content
+    notes: Runtime hosting as the customer specifies.
+    sources:
+      - url: https://www.boomi.com/legal/sub-processors
+        updated_at: 2026-11-25
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: Runtime hosting as the customer specifies.
+    sources:
+      - url: https://www.boomi.com/legal/sub-processors
+        updated_at: 2026-11-25
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Account data is processed in the US. Some managed runtimes offer regional options, with exceptions for support. Data Integration and Managed File Transfer have separate sub-processor pages not confirmed."
+sources:
+  - url: https://boomi.com/privacy/
+    updated_at: 2026-11-25

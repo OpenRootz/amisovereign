@@ -1,0 +1,28 @@
+id: sentinelone
+name: SentinelOne Singularity
+brands: [SentinelOne]
+categories: [security]
+types: [endpoint-security]
+kind: service
+operator: sentinelone
+website: https://www.sentinelone.com
+description: Cloud-delivered endpoint and cloud security platform (Singularity).
+hosting: [SG]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "SentinelOne's Singapore data centre is described as built on the AWS platform."
+    sources:
+      - url: https://www.sentinelone.com/press/sentinelone-launches-singaporean-data-center/
+        updated_at: 2026-11-25
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Only the Singapore data centre is documented (customers can keep data in Singapore). Other regions (US, Germany) are not confirmed; a third-party blog claims EU telemetry in AWS Frankfurt or Dublin, which is not confirmed. On-premises deployment is available."
+sources:
+  - url: https://www.sentinelone.com/press/sentinelone-launches-singaporean-data-center/
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/SentinelOne
+    updated_at: 2026-11-25

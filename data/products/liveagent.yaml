@@ -1,0 +1,29 @@
+id: liveagent
+name: LiveAgent
+categories: [support]
+types: [help-desk, live-chat]
+kind: service
+operator: quality-unit
+website: https://www.liveagent.com
+description: Help desk and live chat software for customer support teams.
+hosting: [DE, IE, US, SG, GB]
+hosting_mode: customer-choice
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is Quality Unit of Bratislava (Slovakia). Privacy policy lists Quality Unit, LLC as a sub-processor. The sub-processor page names AWS as hosting provider with the region chosen by the customer at sign-up: Frankfurt and Ireland for Europe and Africa, Northern Virginia and Northern California for the Americas, Singapore for Asia Pacific, and London only for older data of some UK accounts. Quality Unit Ukraine, Twilio and Makara are given by country only."
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.liveagent.com/gdpr/subprocessors, updated_at: 2026-12-02 }]
+  - org: twilio
+    role: support
+    data: content
+    sources: [{ url: https://www.liveagent.com/gdpr/subprocessors, updated_at: 2026-12-02 }]
+sources:
+  - url: https://www.liveagent.com/privacy-policy/
+    updated_at: 2026-12-01
+  - url: https://www.liveagent.com/gdpr/subprocessors
+    updated_at: 2026-12-02

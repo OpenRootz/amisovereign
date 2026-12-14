@@ -1,0 +1,18 @@
+id: malomo
+name: "Malomo"
+categories: [shipping]
+types: [parcel-tracking]
+kind: service
+operator: malomo
+website: https://gomalomo.com
+description: "Order tracking pages and messages for Shopify shops."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://apps.shopify.com/malomo
+    updated_at: 2026-12-14

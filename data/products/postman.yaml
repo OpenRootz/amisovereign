@@ -1,0 +1,32 @@
+id: postman
+name: Postman
+categories: [developer]
+kind: service
+operator: postman
+website: https://www.postman.com
+description: API development platform for designing, testing, documenting and monitoring APIs.
+hosting: [US, DE]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://learning.postman.com/v11/docs/administration/enterprise/about-eu-data-residency
+        updated_at: 2026-11-26
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: "Main platform is hosted in AWS us-east-1 (Virginia, US). Enterprise customers can buy an EU Data Residency plan that uses an AWS eu-central-1 (Frankfurt) instance; the EU home region keeps control-plane data, logs and data at rest, but Postman Echo is US-based and some features are unavailable in the EU. The hosting list is the two documented regions only. Export: collections export as Collection Format v2.1 JSON, and a bulk data dump of collections and environments is available (JSON files plus archive.json); the dump does not include history."
+sources:
+  - url: https://en.wikipedia.org/wiki/Postman_(software)
+    updated_at: 2026-11-25
+  - url: https://www.postman.com/company/about-us/
+    updated_at: 2026-11-25
+  - url: https://learning.postman.com/v11/docs/administration/enterprise/about-eu-data-residency
+    updated_at: 2026-11-26
+  - url: https://learning.postman.com/docs/administration/enterprise/about-eu-data-residency
+    updated_at: 2026-11-26
+  - url: https://learning.postman.com/docs/getting-started/importing-and-exporting/exporting-data
+    updated_at: 2026-11-26

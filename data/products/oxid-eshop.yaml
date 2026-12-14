@@ -1,0 +1,21 @@
+id: oxid-eshop
+name: OXID eShop
+categories: [ecommerce]
+types: [online-shop, enterprise-shop]
+kind: software
+operator: oxid-esales-ag
+website: https://oxid-esales.com
+description: German e-commerce software from OXID eSales, sold as Community and commercial editions.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+self_hostable: true
+data_export: unknown
+notes: "Open-core, with a free Community Edition alongside commercial editions; the Community licence is believed to be GPL-3.0 but is not confirmed, so no license is recorded. Owner Marondo Capital (majority, 2019 source)."
+sources:
+  - url: https://oxid-esales.com/en/company
+    updated_at: 2026-11-25
+  - url: https://www.heuking.de/en/lawyers/projects/marondo-capital-acquires-majority-stake-in-oxid-esales-ag.html
+    note: page no longer available
+    updated_at: 2026-11-25

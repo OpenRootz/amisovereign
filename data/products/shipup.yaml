@@ -1,0 +1,18 @@
+id: shipup
+name: Shipup
+categories: [shipping]
+types: [parcel-tracking]
+kind: service
+operator: shipup-sas
+website: https://www.shipup.co
+description: Post-purchase shipping notification and tracking-page software for ecommerce shops.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator named in the legal notice (Shipup SAS, RCS Nanterre 822 856 068). The legal notice says the site is hosted on Amazon Simple Storage Service (website hosting, not a statement about customer data). The privacy policy says data 'may be transferred to service providers located outside the European Economic Area' and names no storage location. Customer data location is not documented, so hosting is not recorded."
+sources:
+  - url: https://www.shipup.co/en/legal/legal-notice
+    updated_at: 2026-12-02

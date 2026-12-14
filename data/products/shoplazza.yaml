@@ -1,0 +1,18 @@
+id: shoplazza
+name: Shoplazza
+categories: [ecommerce]
+types: [online-shop]
+kind: service
+operator: shoplazza-corp
+website: https://www.shoplazza.com
+description: Cross-border e-commerce SaaS for merchants, with Shoplazza Corp. and Shoplazza Hongkong Limited as the contracting entities by region.
+hosting: [US]
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says personal information is generally stored in the United States and may be transferred to Canada or China. The sub-processor list is on the help centre; no providers from it are listed."
+sources:
+  - url: https://www.shoplazza.com/pages/privacy
+    updated_at: 2026-12-01

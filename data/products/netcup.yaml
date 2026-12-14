@@ -1,0 +1,23 @@
+id: netcup
+name: netcup
+categories: [hosting, dns]
+types: [web-hosting, servers, domain-registrar]
+kind: service
+operator: netcup
+website: https://www.netcup.eu
+description: German web hosting, virtual and root servers, and domain services.
+hosting: [DE, AT, NL, US, SG]
+hosting_mode: customer-choice
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "Part of the Anexia group (Austria). The netcup server-locations page (netcup.com/en/about-netcup/server-locations) says 'netcup offers you the choice of ... data center locations' and lists Nuremberg (Germany), Vienna (Austria), Amsterdam (Netherlands), Manassas (USA) and Singapore. Hosting is set to DE, AT, NL, US, SG with customer choice; the page's text says 'four' but lists five locations. The netcup DPA help page names no sub-processor and no data-centre location."
+sources:
+  - url: https://netcup.com/en/about-netcup
+    updated_at: 2026-12-01
+  - url: https://www.netcup.com/en/helpcenter/documentation/general/dpa
+    updated_at: 2026-12-02
+  - url: https://www.netcup.com/en/about-netcup/server-locations
+    updated_at: 2026-12-05

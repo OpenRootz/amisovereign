@@ -1,0 +1,26 @@
+id: jamf-pro
+name: Jamf Pro
+brands: [Jamf Pro Cloud, Casper Suite]
+categories: [it-management]
+types: [device-management]
+kind: service
+operator: jamf
+website: https://www.jamf.com/products/jamf-pro/
+description: Apple device management (MDM) platform for macOS, iOS and iPadOS, offered as Jamf Cloud or self-hosted.
+hosting: [US, DE, GB, JP, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.jamf.com/trust-center/jamf-cloud-hosting-locations/, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting regions for Jamf Pro (US, Germany, UK, Japan, Australia on AWS; some tiers US only) come from Jamf cloud documents; the Trust Center hosting page does not list Jamf Pro regions. Jamf Pro also has an on-premise option, not covered here."
+sources:
+  - url: https://www.jamf.com/trust-center/jamf-cloud-hosting-locations/
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Jamf
+    updated_at: 2026-11-25

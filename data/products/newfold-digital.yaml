@@ -1,0 +1,22 @@
+id: newfold-digital
+name: Newfold Digital
+brands: [Bluehost, HostGator, Network Solutions, Web.com]
+categories: [hosting, dns]
+types: [web-hosting, domain-registrar]
+kind: service
+operator: newfold-digital
+website: https://www.newfold.com
+description: Web hosting and domain brands (Bluehost, HostGator, Network Solutions) under one holding company.
+hosting: [US, NL]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting shows the Bluehost Cloud and Agency primary locations (Los Angeles, Dallas, Ashburn, Amsterdam). The customer picks one at site creation and it cannot be changed directly afterwards, per a Bluehost help article updated 4 Sep 2026. Locations for other brands and plans (HostGator, Network Solutions, Bluehost shared) are not confirmed; a third-party guide lists further Bluehost shared-plan locations (Arizona, Virginia, Toronto, Frankfurt, Paris, Madrid) that are unconfirmed. No sub-processor list is published. Owned jointly by Clearlake Capital and Siris Capital. MarkMonitor domain business sold to Com Laude (closed 31 Dec 2025)."
+sources:
+  - url: https://clearlake.com/news/newfold-digital-completes-sale-of-markmonitor-to-com-laude/
+    updated_at: 2026-11-25
+  - url: https://www.bluehost.com/help/article/bh-agency-hosting-data-centers
+    updated_at: 2026-11-25

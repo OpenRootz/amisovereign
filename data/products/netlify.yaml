@@ -1,0 +1,25 @@
+id: netlify
+name: Netlify
+categories: [hosting]
+types: [app-platform]
+kind: service
+operator: netlify
+website: https://www.netlify.com
+description: Hosting and deployment platform for websites, front-end apps and serverless functions.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Netlify sub-processor list names AWS for cloud infrastructure (compute, storage, backup), location United States.
+    sources: [{ url: "https://trust.netlify.com/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting set to US from the sub-processor list (trust centre), where all 26 sub-processors and the hosting providers AWS and Google Cloud Platform (via Zencore) are listed with US location. The Netlify privacy statement says personal data may be processed outside the user's country, including the US; EU or other regional hosting is not stated, so the list may be incomplete. Netlify's sub-processors also include NS1 (DNS, global/US) and Neon (database extension, US), not listed."
+sources:
+  - url: https://www.netlify.com/privacy
+    updated_at: 2026-11-25
+  - url: https://trust.netlify.com/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57
+    updated_at: 2026-11-26

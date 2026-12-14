@@ -1,0 +1,20 @@
+id: biteship
+name: Biteship
+categories: [shipping]
+types: [shipping-platform, fulfilment]
+kind: service
+operator: berbagi-inovasi-teknologi
+website: https://www.biteship.com
+description: Indonesian e-commerce logistics platform that aggregates courier providers and offers shipping and fulfilment through a dashboard, plugin and API.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The terms describe Biteship as a logistic aggregator and say Indonesian law governs. Hosting locations, parent company and sub-processors are not stated on the about-us, terms, privacy and cookie pages. No sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://biteship.com/en/terms-and-condition
+    updated_at: 2026-12-02
+  - url: https://biteship.com/en/about-us
+    updated_at: 2026-12-02

@@ -1,0 +1,18 @@
+id: gomag
+name: Gomag
+categories: [ecommerce]
+types: [online-shop]
+kind: service
+operator: silkweb-sa
+website: https://www.gomag.ro
+description: "Romanian hosted e-commerce platform for online stores."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator per press (SC SilkWeb SA). No hosting statement or sub-processor list is published in public sources, so hosting is not recorded."
+sources:
+  - url: https://www.zf.ro/business-hi-tech/platforma-comert-electronic-gomag-incheiem-2025-afaceri-5-milioane-22982613
+    updated_at: 2026-12-02

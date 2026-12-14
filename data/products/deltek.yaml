@@ -1,0 +1,38 @@
+id: deltek
+name: Deltek
+categories: [erp]
+types: [erp]
+kind: service
+operator: deltek-inc
+website: https://www.deltek.com
+description: Project-based ERP and accounting for government contractors and professional services firms (Costpoint, Maconomy and related products).
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://learning.deltek.com/bundle/Costpoint_GCC_OCI_FAQs/page/Costpoint_GCC_OCI_FAQs.html", updated_at: 2026-11-26 }]
+  - org: oracle
+    role: hosting
+    data: content
+    sources: [{ url: "https://learning.deltek.com/bundle/Costpoint_GCC_OCI_FAQs/page/Costpoint_GCC_OCI_FAQs.html", updated_at: 2026-11-26 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://deltek.com/en/deltek-contracts/general-privacy-terms/subprocessors, updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Product scope is loosely defined; the operator and owner are the confirmed part. Deltek GovCon Cloud (GCC / GCCM) is Deltek-run SaaS including hosting. A customer case study claims GCCM uses US-only data centers and personnel for ITAR data; no Deltek hosting document confirms this. Costpoint can also run on-premises, on a commercial cloud (self-managed) or with a managed-service partner. Costpoint GCC is moving from AWS to Oracle Cloud Infrastructure with data centres in Virginia and Arizona (US); Costpoint GCCM stays on AWS. The Deltek sub-processor list (dated 8 July 2026) names AWS, Microsoft Azure and Oracle OCI as hosting providers with US, EU and ANZ regions, but the regions differ per product (Costpoint, Vantagepoint, Maconomy and others). The trust centre FAQ says 'Customer data is stored and processed in the AWS US East (N. Virginia) region', but that answer is about Deltek Replicon (a FedRAMP-authorised product), a different product. Hosting for Vantagepoint and other Deltek cloud products is not stated. No single hosting set applies to this umbrella entry, so hosting is not recorded. Encryption and data export are not documented."
+sources:
+  - url: "https://www.deltek.com/en/about/roper-technologies"
+    updated_at: 2026-11-25
+  - url: "https://thomabravo.com/media/thoma-bravo-completes-sale-of-portfolio-company-deltek-to-roper-technologies"
+    updated_at: 2026-11-25
+  - url: "https://www.deltek.com/en/blog/unique-value-of-costpoint-in-delteks-cloud"
+    updated_at: 2026-11-25
+  - url: "https://learning.deltek.com/bundle/Costpoint_GCC_OCI_FAQs/page/Costpoint_GCC_OCI_FAQs.html"
+    updated_at: 2026-11-26
+  - url: https://deltek.com/en/deltek-contracts/general-privacy-terms/subprocessors
+    updated_at: 2026-12-02

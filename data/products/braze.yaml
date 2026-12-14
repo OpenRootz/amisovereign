@@ -1,0 +1,30 @@
+id: braze
+name: Braze
+categories: [marketing, email-sending]
+types: [customer-engagement, newsletter]
+kind: service
+operator: braze
+website: https://www.braze.com
+description: Customer engagement platform for email, push, SMS and in-app messaging.
+hosting: [US, DE, IE, AU, ID, JP, KR]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Braze's GDPR FAQ names AWS as hosting provider for its US and EU hosting options.
+    sources:
+      - url: https://marketing-assets.braze.com/production/hero/GDPR-Compliance-FAQ-2.pdf
+        updated_at: 2026-11-26
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Headquartered in New York per its privacy policy. Braze's data centre page lists US (iad-01 to iad-08, us-10), EU (fra-01, fra-02), Australia (au-01), Indonesia (id-01), Japan (jp-01) and South Korea (kr-01) data centres, and says customers pick a region-specific data centre when they set up the account. Its GDPR FAQ says the EU hosting location is Frankfurt, Germany, with backups in Ireland. Backup locations for other regions and the current sub-processor list (braze.com/subprocessors; the May 2024 version named AWS as US-processing) were not confirmed. Older list versions named AWS entities in Germany and Ireland, so the list changes over time. The policy defers processor data to customer agreements."
+sources:
+  - url: https://www.braze.com/privacy
+    updated_at: 2026-11-25
+  - url: https://www.braze.com/docs/user_guide/data/infrastructure/data_centers/
+    updated_at: 2026-11-26
+  - url: https://marketing-assets.braze.com/production/hero/GDPR-Compliance-FAQ-2.pdf
+    updated_at: 2026-11-26

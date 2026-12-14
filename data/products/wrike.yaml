@@ -1,0 +1,28 @@
+id: wrike
+name: Wrike
+categories: [project-management]
+types: [project-management]
+kind: service
+operator: wrike
+website: https://www.wrike.com
+description: Cloud work management and project management platform for teams.
+hosting: [US, NL, AU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.wrike.com/legal/subprocessors-list/, updated_at: 2026-11-25 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://www.wrike.com/legal/subprocessors-list/, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Account region is assigned by registration address (EU accounts to Amsterdam); moving regions needs the account manager. Core services run on AWS and Google Cloud per the sub-processor list. Encryption is not documented beyond the at-rest default."
+sources:
+  - url: https://www.wrike.com/legal/subprocessors-list/
+    updated_at: 2026-11-25
+  - url: https://help.wrike.com/hc/en-us/articles/115004562769-European-Data-Center
+    updated_at: 2026-11-25

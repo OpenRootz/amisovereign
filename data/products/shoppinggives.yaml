@@ -1,0 +1,20 @@
+id: shoppinggives
+name: ShoppingGives
+categories: [nonprofit]
+types: [checkout-giving]
+kind: service
+operator: cpgio-llc
+website: https://www.shoppinggives.com
+description: Giving-at-checkout platform that lets online shoppers donate to charities during purchase.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Homepage says ShoppingGives is now part of CPGIO's platform. The privacy policy names only an unspecified web-hosting vendor and a Chicago contact address. The data processing addendum says the current sub-processor list is provided to merchants only on request and names no hosting provider or storage location. Hosting is not recorded."
+sources:
+  - url: https://www.shoppinggives.com/
+    updated_at: 2026-12-02
+  - url: https://www.shoppinggives.com/privacy-policy-individual
+    updated_at: 2026-12-02

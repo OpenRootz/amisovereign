@@ -1,0 +1,20 @@
+id: sender
+name: Sender
+categories: [email-sending]
+types: [newsletter, transactional-email]
+kind: service
+operator: uab-sender
+website: https://www.sender.net
+description: Email marketing and transactional email platform based in Lithuania.
+hosting: [EU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says data is stored primarily in data centres in the EEA, without naming countries. Some processors (payments, support, CRM, analytics, security) access data from the US, Canada and India. The gdpr-compliance page says all Sender subscriber data is hosted in the European Union by default, so hosting is EU; this is consistent with the privacy policy. The sub-processor annex in the Data Processing Addendum is not published separately."
+sources:
+  - url: https://sender.net/privacy-policy
+    updated_at: 2026-12-02
+  - url: https://www.sender.net/gdpr-compliance/
+    updated_at: 2026-12-05

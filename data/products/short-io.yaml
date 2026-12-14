@@ -1,0 +1,31 @@
+id: short-io
+name: Short.io
+categories: [marketing]
+types: [link-shortener]
+kind: service
+operator: short-cm-inc
+website: https://short.io
+description: Link shortener and branded short-link platform.
+brands: [Short.cm]
+hosting: [US, DE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://short.io/privacy
+        updated_at: 2026-12-01
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    sources:
+      - url: https://short.io/privacy
+        updated_at: 2026-12-01
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy: US cluster on bare-metal servers in the Dallas area (operated by Hivelocity, Limestone Networks and Interserver) during a migration from AWS, and an EU cluster on AWS Frankfurt. Backups are at Wasabi. Policy lists 29 sub-processors; only two are recorded as dependencies."
+sources:
+  - url: https://short.io/privacy
+    updated_at: 2026-12-01

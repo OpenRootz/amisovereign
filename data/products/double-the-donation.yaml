@@ -1,0 +1,28 @@
+id: double-the-donation
+name: Double the Donation
+categories: [nonprofit]
+types: [workplace-giving]
+kind: service
+operator: impact-ventures-llc
+website: https://doublethedonation.com
+description: Workplace giving and matching-gift software for nonprofits and schools, run by Impact Ventures, LLC.
+hosting: [US]
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://doublethedonation.com/ipss/, updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator Impact Ventures, LLC (d/b/a Double the Donation). The privacy policy says data is processed and transferred to the U.S. and other countries, without naming storage locations. The security FAQ says: 'Double the Donation's database and platform are hosted on Microsoft Azure servers in the Virginia location.' Virginia is in the US, so hosting is US. The Information Protection and Security Standards Addendum says the provider relies on Microsoft Azure, so Microsoft is recorded as a dependency."
+sources:
+  - url: https://doublethedonation.com/master-terms-and-conditions/
+    updated_at: 2026-12-02
+  - url: https://doublethedonation.com/privacy-policy-2/
+    updated_at: 2026-12-02
+  - url: https://doublethedonation.com/ipss/
+    updated_at: 2026-12-02
+  - url: https://security.doublethedonation.com/faq
+    updated_at: 2026-12-05

@@ -1,0 +1,22 @@
+id: justworks
+name: Justworks
+categories: [hr]
+types: [hr-suite]
+kind: service
+operator: justworks
+website: https://www.justworks.com
+description: PEO and HR/payroll platform for small businesses.
+hosting: [US]
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Data location not stated in privacy policies; help article says encryption at rest with cloud security services. Privacy policy: Justworks is located in the US and information is transmitted to and processed in the United States."
+sources:
+  - url: "https://www.justworks.com/platform-privacy-policy"
+    updated_at: 2026-11-25
+  - url: "https://help.justworks.com/hc/en-us/articles/360004430652-Security-Operational-Controls-at-Justworks"
+    updated_at: 2026-11-25
+  - url: "https://www.justworks.com/privacy-policy"
+    updated_at: 2026-11-26

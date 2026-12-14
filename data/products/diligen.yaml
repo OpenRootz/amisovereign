@@ -1,0 +1,25 @@
+id: diligen
+name: Diligen
+categories: [legal]
+types: [contract-review]
+kind: service
+operator: diligen
+website: https://www.diligen.com
+description: Toronto-based machine-learning contract analysis platform for due diligence and contract review.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "DNS check: app.diligen.com resolves to AWS IP ranges (ca-central-1). This shows where the web app is served from, not where data is stored."
+    sources:
+      - url: https://ip-ranges.amazonaws.com/ip-ranges.json
+        updated_at: 2026-11-26
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting, sub-processors and legal entity are not documented in public sources, so hosting is not recorded. Diligent Corporation is a different company."
+sources:
+  - url: https://www.diligen.com/
+    updated_at: 2026-11-25

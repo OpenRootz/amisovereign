@@ -1,0 +1,23 @@
+id: celoxis
+name: Celoxis
+categories: [project-management]
+types: [project-management]
+kind: service
+operator: celoxis-technologies
+website: https://www.celoxis.com
+description: Project portfolio and project management software for mid-size and large organisations.
+hosting: [US, IE]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://celoxis.com/security, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Servers on AWS in the US and Ireland; a US or EU data center is selected at login. AWS regions not named. Whether the choice is per account was not confirmed.
+sources:
+  - url: https://celoxis.com/security
+    updated_at: 2026-11-25

@@ -1,0 +1,26 @@
+id: whatsapp
+name: WhatsApp
+brands: [WhatsApp Messenger, WhatsApp Business]
+categories: [messaging]
+types: [messenger]
+kind: service
+operator: whatsapp-llc
+website: https://www.whatsapp.com
+description: Messaging app owned by Meta; WhatsApp Business is the business account and API variant.
+hosting: [US]
+dependencies:
+  - org: meta-platforms
+    role: hosting
+    data: content
+    notes: "Privacy policy says WhatsApp uses Meta's global infrastructure and data centers."
+    sources:
+      - url: https://whatsapp.com/legal/privacy-policy
+        updated_at: 2026-12-01
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy: WhatsApp 'uses Meta's global infrastructure and data centers, including in the United States'; other storage countries not named. EEA users are served by WhatsApp Ireland Limited."
+sources:
+  - url: https://whatsapp.com/legal/privacy-policy
+    updated_at: 2026-12-01

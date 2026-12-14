@@ -1,0 +1,26 @@
+id: horizoniq
+name: HorizonIQ
+brands: [INAP, Internap, SingleHop]
+categories: [hosting]
+types: [managed-cloud, servers]
+kind: service
+operator: internap-holding-llc
+website: https://www.horizoniq.com
+description: Managed private cloud, bare-metal and network services; formerly INAP (Internap), rebranded in January 2024.
+hosting: [US, CA, GB, NL, DE, RO, SG, AU, JP]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Data-centre locations were not stated on the terms or homepage (Wikipedia says data centres in North America, EMEA and Asia-Pacific). Summit announced its acquisition of HorizonIQ on 1 Dec 2025. The terms name Internap Holding LLC as the contracting entity; the operating entity may differ by service. The data-centre page lists regions San Jose/Santa Clara, Phoenix, Dallas/Plano and Chicago (US), Toronto (CA), London (GB), Amsterdam (NL), Frankfurt (DE), Bucharest (RO), Singapore, Sydney (AU) and Tokyo (JP); customers pick the region. The privacy policy says personal data is processed in the United States. The processors list on horizoniq.com is dated December 2021 and names INAP as the service provider with no storage location, so it is not treated as current."
+sources:
+  - url: https://www.horizoniq.com/data-centers/
+    updated_at: 2026-12-02
+  - url: https://www.horizoniq.com/legal/privacy-policy/
+    updated_at: 2026-12-02
+  - url: https://www.horizoniq.com/legal/terms-of-use/
+    updated_at: 2026-12-02
+  - url: https://www.globenewswire.com/news-release/2025/12/01/3197172/0/en/Summit-Expands-Data-Center-and-Cloud-Scale-with-Acquisition-of-HorizonIQ.html
+    updated_at: 2026-12-02

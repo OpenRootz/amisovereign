@@ -1,0 +1,44 @@
+id: signifyd
+name: "Signifyd"
+categories: [payments]
+types: [fraud-prevention]
+kind: service
+operator: signifyd-inc
+website: https://www.signifyd.com
+description: "Fraud prevention and chargeback guarantee service for online retailers."
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://signifyd.com/privacy", updated_at: 2026-12-02 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://signifyd.com/privacy", updated_at: 2026-12-02 }]
+  - org: anthropic
+    role: ai
+    data: content
+    sources: [{ url: "https://www.signifyd.com/legalcenter/data-processing-addendum", updated_at: 2026-12-02 }]
+  - org: salesforce
+    role: support
+    data: content
+    sources: [{ url: "https://www.signifyd.com/legalcenter/data-processing-addendum", updated_at: 2026-12-02 }]
+  - org: zendesk
+    role: support
+    data: content
+    sources: [{ url: "https://www.signifyd.com/legalcenter/data-processing-addendum", updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Venture-backed, no controlling owner identified. The privacy page names transfers to the United States and other countries and says Amazon Web Services and Google Cloud are example infrastructure providers; both are listed as dependencies. Appendix 2 of the data processing addendum lists Amazon Web Services and Google Cloud as cloud hosting providers with location of processing United States, so hosting is set to US (from the column of the sub-processor table, not a privacy-page statement). Anthropic, Salesforce and Zendesk are recorded as dependencies. The transaction-review outsourcers in Brazil, Mexico, the Philippines and Malaysia are not recorded."
+sources:
+  - url: https://www.signifyd.com/legalcenter/data-processing-addendum
+    updated_at: 2026-12-02
+  - url: https://signifyd.com/privacy
+    updated_at: 2026-12-02
+  - url: https://signifyd.com/about
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Signifyd
+    updated_at: 2026-12-01

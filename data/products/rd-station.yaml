@@ -1,0 +1,46 @@
+id: rd-station
+name: RD Station
+categories: [marketing, crm]
+types: [marketing-automation, crm]
+kind: service
+operator: rd-station
+website: https://www.rdstation.com
+description: Marketing automation and CRM platform for small and mid-sized companies, mainly in Brazil.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.rdstation.com/legal-e-privacidade/lista-de-suboperadores/", updated_at: 2026-12-02 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.rdstation.com/legal-e-privacidade/lista-de-suboperadores/", updated_at: 2026-12-02 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.rdstation.com/legal-e-privacidade/lista-de-suboperadores/", updated_at: 2026-12-02 }]
+  - org: twilio
+    role: email-delivery
+    data: content
+    sources: [{ url: "https://www.rdstation.com/legal-e-privacidade/lista-de-suboperadores/", updated_at: 2026-12-02 }]
+  - org: salesforce
+    role: other
+    data: content
+    sources: [{ url: "https://www.rdstation.com/legal-e-privacidade/lista-de-suboperadores/", updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Business unit of TOTVS since 2021; TOTVS holds 100% since May 2024 per press. The sub-processor list (updated 23 July 2026) names 30 providers including AWS, Google, Microsoft and MongoDB Atlas; its country column is each provider's listed country, not a data-centre or storage location. Dependencies are recorded for AWS, Google, Microsoft, Twilio and Salesforce. The privacy policy (legal.rdstation.com/pt/privacy-policy/, section 9.2 'Armazenamento em nuvem') says 'Os dados provenientes dos Serviços disponíveis na Plataforma são armazenados nos serviços Google Cloud Platform (GCP) e/ou Amazon Web Services (AWS)' and 'Os data centers estão localizados, especificamente nos estados da Califórnia e Iowa, nos Estados Unidos.' Hosting is therefore set to US. Section 7.1 of the policy says personal data may be stored in Brazil or abroad, which is only a possibility. Google and AWS are recorded as hosting providers."
+sources:
+  - url: https://www.rdstation.com/legal-e-privacidade/lista-de-suboperadores/
+    updated_at: 2026-12-02
+  - url: https://www.rdstation.com/legal-e-privacidade/
+    updated_at: 2026-12-02
+  - url: https://www.totvs.com/rd-station/
+    updated_at: 2026-12-01
+  - url: https://www.suno.com.br/noticias/?p=551936
+    updated_at: 2026-12-01
+  - url: https://legal.rdstation.com/pt/privacy-policy/
+    updated_at: 2026-12-05

@@ -1,0 +1,20 @@
+id: ccbill
+name: CCBill
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: ccbill-llc
+website: https://www.ccbill.com
+description: Payment processing service for online merchants, including adult and high-risk businesses.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operating entity CCBill LLC (Tempe, Arizona) per its policies page; Irish, UK and Maltese affiliates are separate payment institutions or contracting entities. The policies page does not state where customer data is stored or hosted, and no sub-processors are named. No sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://www.ccbill.com/policies.php
+    updated_at: 2026-12-01
+  - url: https://ccbill.com/about
+    updated_at: 2026-12-01

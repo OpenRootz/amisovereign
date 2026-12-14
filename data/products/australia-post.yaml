@@ -1,0 +1,21 @@
+id: australia-post
+name: Australia Post
+brands: [StarTrack]
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: australia-post
+website: https://auspost.com.au
+description: "Shipping and tracking service of the Australian Postal Corporation (Australia Post), wholly owned by the Australian Government."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The StarTrack courier brand is owned by Australia Post per Wikipedia. The privacy page says some suppliers may use cloud and hosting outside Australia and lists countries used by service providers, without stating where customer data is stored. No sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/Australia_Post
+    updated_at: 2026-12-01
+  - url: https://www.auspost.com.au/privacy
+    updated_at: 2026-12-02

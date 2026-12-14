@@ -1,0 +1,23 @@
+id: j-t-express
+name: J&T Express
+brands: [J&T Express, J&T Global Express]
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: j-t-global-express
+website: https://www.jtexpress.com
+description: Express parcel delivery network used by online shops, operated by J&T Global Express Limited.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Copyright on the site names J&T Global Express Limited. Chinese ICP filings on the site show China links; the Indonesian operating heritage is from a third-party profile. The privacy page names no storage country or provider (only service coverage countries), and jtexpress.com/subprocessors has no list. Hosting is not recorded."
+sources:
+  - url: https://www.jtexpress.com/privacy-policy
+    updated_at: 2026-12-02
+  - url: https://www.jtexpress.com/
+    updated_at: 2026-12-01
+  - url: https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0305/2025030500532.pdf
+    updated_at: 2026-12-01

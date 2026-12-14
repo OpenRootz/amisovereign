@@ -1,0 +1,18 @@
+id: newspack
+name: Newspack
+categories: [cms]
+kind: software
+operator: automattic
+website: https://newspack.com
+description: Open-source WordPress plugin suite and themes for news publishers, built by Automattic.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: GPL-2.0
+self_hostable: true
+data_export: open-format
+notes: "The newspack-plugin repository is archived; development moved to the newspack-workspace monorepo. The hosted publishing service that Automattic also offers is not covered here."
+sources:
+  - url: https://github.com/Automattic/newspack-plugin
+    updated_at: 2026-12-01

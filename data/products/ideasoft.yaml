@@ -1,0 +1,21 @@
+id: ideasoft
+name: IdeaSoft
+brands: [ideasoft, IDEASOFT Akıllı E-Ticaret Sistemi]
+categories: [ecommerce]
+types: [online-shop]
+kind: service
+operator: ideasoft-yazilim
+website: https://www.ideasoft.com.tr
+description: Turkish hosted e-commerce system for online shops, sold on yearly contracts.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The 2026 contract text says the software is hosted on the company's own servers, but no country is named, so hosting is not recorded. No sub-processor list is published."
+sources:
+  - url: https://www.ideasoft.com.tr/sayfa/about-us/
+    updated_at: 2026-12-01
+  - url: https://www.ideasoft.com.tr/wp-content/uploads/2026/07/2026-Standart-Paket-Sozlesmesi.pdf
+    updated_at: 2026-12-01

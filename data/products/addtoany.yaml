@@ -1,0 +1,22 @@
+id: addtoany
+name: AddToAny
+categories: [social]
+types: [share-buttons]
+kind: service
+operator: addtoany
+website: https://www.addtoany.com
+description: Share buttons, share bars and share counters for websites.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Also offered as a WordPress plugin. The privacy page and buttons FAQ name no storage location, and no sub-processor list is published. The FAQ only says the service is designed for GDPR and CCPA. Hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/AddToAny
+    updated_at: 2026-12-01
+  - url: https://www.addtoany.com/buttons/faq/
+    updated_at: 2026-12-01
+  - url: https://www.addtoany.com/privacy
+    updated_at: 2026-12-02

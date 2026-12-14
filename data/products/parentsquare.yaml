@@ -1,0 +1,30 @@
+id: parentsquare
+name: ParentSquare
+categories: [education]
+types: [school-communication]
+kind: service
+operator: parentsquare
+website: https://www.parentsquare.com
+description: Unified school-to-home communication platform for K-12 districts (messaging, alerts, payments).
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://trust.parentsquare.com/subprocessors", updated_at: 2026-11-26 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://trust.parentsquare.com/subprocessors", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The sub-processor list (trust.parentsquare.com/subprocessors, 41 vendors) names Amazon Web Services and Google Cloud Platform for core application hosting, but has no location column and gives no hosting countries. The security and compliance page, the data privacy agreements page and the privacy policy name no storage or hosting country for the platform. The privacy policy only says Remind Hub transfers data to the US under the Data Privacy Framework (generic, not recorded as hosting). A third-party providers page names Apple, Asana, Blitline, Gainsight and Sinch. Hosting is not recorded."
+sources:
+  - url: https://www.parentsquare.com/privacy
+    updated_at: 2026-11-26
+  - url: https://trust.parentsquare.com/subprocessors
+    updated_at: 2026-11-26
+  - url: https://www.parentsquare.com/about
+    updated_at: 2026-11-25

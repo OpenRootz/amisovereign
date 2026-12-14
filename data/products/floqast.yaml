@@ -1,0 +1,18 @@
+id: floqast
+name: FloQast
+categories: [accounting]
+types: [financial-close]
+kind: service
+operator: floqast
+website: https://www.floqast.com
+description: Accounting close management and reconciliation software for finance teams.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says data may be stored in the United States and other countries; the other countries are not listed. Sub-processors not named."
+sources:
+  - url: https://www.floqast.com/privacy-policy
+    updated_at: 2026-11-25

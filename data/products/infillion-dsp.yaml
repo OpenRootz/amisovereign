@@ -1,0 +1,21 @@
+id: infillion-dsp
+name: "Infillion DSP (MediaMath)"
+brands: ["MediaMath"]
+categories: [marketing]
+types: [ad-tech]
+kind: service
+operator: paedae
+website: https://infillion.com/products/dsp/
+description: "Advertising demand-side platform; mediamath.com leads here."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://infillion.com/terms-of-use/
+    updated_at: 2026-12-14
+  - url: https://infillion.com/products/dsp/
+    updated_at: 2026-12-14

@@ -1,0 +1,18 @@
+id: attentive
+name: Attentive
+categories: [marketing, email-sending]
+types: [shop-marketing, newsletter]
+kind: service
+operator: attentive
+website: https://www.attentive.com
+description: SMS and email marketing platform for retail brands.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says EU/UK/Swiss data is transferred to Attentive in the US; this is a transfer statement, not a storage location. It names no hosting region or cloud provider, only transfer and EU-U.S. Data Privacy Framework statements. The security page names no hosting location and no sub-processor list is published. Attentive is the former parent of Privy (2021-2023). Hosting is not recorded."
+sources:
+  - url: https://www.attentive.com/privacy
+    updated_at: 2026-11-25

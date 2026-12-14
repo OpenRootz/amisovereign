@@ -1,0 +1,19 @@
+id: oracle-peoplesoft
+name: Oracle PeopleSoft
+categories: [erp, hr]
+types: [erp, hr-suite]
+kind: software
+operator: oracle
+website: https://www.oracle.com/applications/peoplesoft/
+description: Enterprise ERP and human capital management suite from Oracle, deployable on premises or on Oracle Cloud Infrastructure.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+license: proprietary
+self_hostable: true
+data_export: unknown
+notes: 'Oracle''s product page says PeopleSoft runs on premises or in the cloud and "runs best in Oracle Cloud". Hosting is not recorded because the deployer chooses.'
+sources:
+  - url: https://www.oracle.com/applications/peoplesoft/
+    updated_at: 2026-11-25

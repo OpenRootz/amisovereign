@@ -1,0 +1,22 @@
+id: silverstripe-cms
+name: Silverstripe CMS
+brands: [Silverstripe]
+categories: [cms]
+types: [cms]
+kind: software
+operator: silverstripe-ltd
+website: https://www.silverstripe.org
+description: Open-source content management system built on the Silverstripe framework, installed and run by the site owner.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: BSD-3-Clause
+self_hostable: true
+data_export: open-format
+notes: "Framework repository is licensed BSD-3-Clause. Data export format is not documented."
+sources:
+  - url: https://github.com/silverstripe/silverstripe-framework
+    updated_at: 2026-12-01
+  - url: https://demo.silverstripe.org/about/silverstripe-ltd
+    updated_at: 2026-12-01

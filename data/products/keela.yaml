@@ -1,0 +1,18 @@
+id: keela
+name: Keela
+categories: [nonprofit]
+types: [donor-management]
+kind: service
+operator: networks-for-change
+website: https://www.keela.co
+description: Fundraising and donor CRM for nonprofits, now sold alongside Aplos and Raisely products.
+hosting: [CA, US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Keela FAQ says data is hosted locally: Canadian data in Canada, US data in the US; the cloud provider is not named. An Aplos acquisition is reported by a third party but not confirmed on a source page."
+sources:
+  - url: https://www.keela.co/
+    updated_at: 2026-11-25

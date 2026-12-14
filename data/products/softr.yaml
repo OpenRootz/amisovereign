@@ -1,0 +1,20 @@
+id: softr
+name: Softr
+categories: [developer]
+types: [low-code]
+kind: service
+operator: softr
+website: https://www.softr.io
+description: No-code platform for building client portals, internal tools and apps on top of existing databases such as Airtable and Notion.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "A secondary source says EU hosting is available and AWS hosts the platform; neither is confirmed on Softr's own pages, so hosting is not recorded from it. Softr's security page says all user data, including Softr Databases, is stored and hosted in Germany; the page also mentions 'EU or US data residency' without detail on a US option."
+sources:
+  - url: "https://europeanstack.pages.dev/software/softr"
+    updated_at: 2026-11-25
+  - url: "https://www.softr.io/security"
+    updated_at: 2026-11-26

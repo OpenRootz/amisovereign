@@ -1,0 +1,19 @@
+id: brevo
+name: Brevo
+brands: [Sendinblue]
+categories: [email-sending, crm]
+types: [transactional-email, newsletter, crm]
+kind: service
+operator: brevo
+website: https://www.brevo.com
+description: Email, SMS and CRM marketing platform from Paris, formerly Sendinblue.
+hosting: [FR, DE, BE]
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: "Brevo help-centre article says primary hosting is in France and Germany with backups on Google Cloud in Belgium. A third-party vendor list names IONOS in Germany instead; conflict unresolved."
+sources:
+  - url: https://help.brevo.com/hc/en-us/articles/360001005510-Data-storage-location
+    updated_at: 2026-11-25

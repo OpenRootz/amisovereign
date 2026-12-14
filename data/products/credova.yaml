@@ -1,0 +1,22 @@
+id: credova
+name: Credova
+categories: [payments]
+types: [buy-now-pay-later]
+kind: service
+operator: credova-financial
+website: https://www.credova.com
+description: Pay-over-time consumer financing offered to shoppers at participating online merchant checkouts.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator legal name is from the terms of service. Storage locations and sub-processors are not documented. The privacy policy says only 'Some of our service providers may be located outside the United States', a transfer statement without a storage location, so hosting is not recorded. Owner not recorded (the PublicSquare acquisition is reported only by secondary sources)."
+sources:
+  - url: https://credova.com/tos
+    updated_at: 2026-12-02
+  - url: https://www.credova.com/
+    updated_at: 2026-12-02
+  - url: https://www.credova.com/legal/privacy-policy
+    updated_at: 2026-12-05

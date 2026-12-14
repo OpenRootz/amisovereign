@@ -1,0 +1,18 @@
+id: vshosting
+name: vshosting
+categories: [hosting]
+types: [managed-cloud]
+kind: service
+operator: vshosting-sro
+website: https://www.vshosting.cz
+description: Czech cloud and managed hosting provider with data centres across Europe, the US and Asia-Pacific, part of the Contabo Group.
+hosting: [CZ, DE, FR, JP, IN, US, SG, AU]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "Data centre list from the site: Prague, Duesseldorf, Wuppertal, Nuremberg, Munich, Lauterbourg, Tokyo, Mumbai, New York, Seattle, St. Louis, Portsmouth, Singapore and Sydney. Whether customers can choose the region is not documented, so no customer choice is recorded. Contabo Group membership per the site."
+sources:
+  - url: https://www.vshosting.cz/
+    updated_at: 2026-12-01

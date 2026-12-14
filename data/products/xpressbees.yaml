@@ -1,0 +1,19 @@
+id: xpressbees
+name: "Xpressbees"
+brands: [Busybees Logistics]
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: busybees-logistics
+website: https://www.xpressbees.com
+description: "Indian logistics company offering courier, last-mile delivery and tracking for e-commerce shippers."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names no hosting region. The terms of use say data is stored on systems of solution partners which at present is situated outside India, without naming a country; hosting is not recorded. No sub-processor list is published."
+sources:
+  - url: https://en.wikipedia.org/wiki/Xpressbees
+    updated_at: 2026-12-01

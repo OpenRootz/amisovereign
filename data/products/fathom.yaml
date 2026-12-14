@@ -1,0 +1,18 @@
+id: fathom
+name: Fathom
+categories: [ai]
+types: [ai-notetaker]
+kind: service
+operator: fathom-video
+website: https://fathom.ai
+description: AI notetaker that records, transcribes and summarises video meetings.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Privacy policy says the service is hosted in the United States and names no cloud provider. It says meeting content goes to unnamed service providers, and names OpenAI, Anthropic and Google only to say they are not authorised to train on user data. Google Analytics, HubSpot and Stripe are named but are not documented as receiving meeting content.
+sources:
+  - url: https://fathom.ai/privacy
+    updated_at: 2026-11-25

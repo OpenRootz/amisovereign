@@ -1,0 +1,26 @@
+id: selzy
+name: Selzy
+categories: [email-sending]
+types: [newsletter]
+kind: service
+operator: ecomz-holding-limited
+website: https://selzy.com
+description: "Email marketing and newsletter service."
+hosting: [DE, LV]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://selzy.com/es/legal/data-processing-agreement/", updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Owner is not documented. The Selzy data processing agreement (Spanish, selzy.com/es/legal/data-processing-agreement/) says customer data is hosted within the EU in Germany or Latvia by Amazon Web Services or TET data centres, so hosting is DE and LV. Section 10.3 says data may be hosted in the US for US customers and in a Russian data centre for Russian customers (notes only). The current sub-processor list is said to be in the privacy policy."
+sources:
+  - url: https://selzy.com/en/legal/privacy-notice/
+    updated_at: 2026-12-01
+  - url: https://selzy.com/en/
+    updated_at: 2026-12-01
+  - url: https://selzy.com/es/legal/data-processing-agreement/
+    updated_at: 2026-12-02

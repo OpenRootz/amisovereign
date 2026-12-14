@@ -1,0 +1,23 @@
+id: make
+name: Make
+brands: [Integromat, make.com]
+categories: [automation]
+types: [workflow-automation]
+kind: service
+operator: celonis-inc
+website: https://www.make.com
+description: Visual no-code automation platform for building multi-step workflows across apps.
+hosting: [DE, IE, US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operated by Celonis, Inc. (New York, the contracting entity named in the privacy notice), a subsidiary of Celonis SE (Munich). The privacy notice names no hosting regions. Make's published sub-processor list (a PDF) is reported to give hosting for European customers as Ireland (Dublin) or Germany (Frankfurt) and for non-European customers as Ireland or US (North Virginia); whether customers choose is not stated and the cloud provider is not confirmed."
+sources:
+  - url: https://make.com/sub-processors.pdf
+    updated_at: 2026-11-26
+  - url: https://www.make.com/en/privacy-notice
+    updated_at: 2026-11-25
+  - url: https://www.celonis.com/legal/
+    updated_at: 2026-11-25

@@ -1,0 +1,29 @@
+id: buffer
+name: Buffer
+categories: [marketing]
+types: [social-media-management]
+kind: service
+operator: buffer
+website: https://buffer.com
+description: Social media scheduling and publishing tool.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://buffer.com/privacy, updated_at: 2026-11-25 }]
+  - org: google
+    role: hosting
+    data: content
+    notes: Listed as data storage and processing provider.
+    sources: [{ url: https://buffer.com/privacy, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "US hosting is derived from the sub-processor list and the privacy statement that data may be stored in the US; there is no single explicit hosting statement. Buffer's terms mention AI models provided by OpenAI."
+sources:
+  - url: https://buffer.com/privacy
+    updated_at: 2026-11-25
+  - url: https://buffer.com/legal
+    updated_at: 2026-11-25

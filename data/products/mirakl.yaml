@@ -1,0 +1,34 @@
+id: mirakl
+name: Mirakl
+categories: [ecommerce]
+types: [marketplace-software]
+kind: service
+operator: mirakl
+website: https://www.mirakl.com
+description: Marketplace platform software for B2B and B2C operators, sold as a hosted service by Mirakl SAS.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.mirakl.com/company/technology/, updated_at: 2026-12-02 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://www.mirakl.com/company/technology/, updated_at: 2026-12-02 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://www.mirakl.com/company/technology/, updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting regions are not stated on the homepage. No controlling owner is stated (investors Permira and Silver Lake). The technology page says the platform is built on AWS, GCP and Azure and mentions data sovereignty across 8 regions without naming countries; the three clouds are recorded as dependencies. The legal-mentions page places the Netlify origin server in the US, but that is the mirakl.com website host, not the Mirakl platform. The recruitment privacy policy covers candidate data only. No platform storage region is documented, so hosting is not recorded."
+sources:
+  - url: https://www.mirakl.com/
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Mirakl
+    updated_at: 2026-12-01
+  - url: https://www.mirakl.com/company/technology/
+    updated_at: 2026-12-02

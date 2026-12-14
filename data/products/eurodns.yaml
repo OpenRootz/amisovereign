@@ -1,0 +1,22 @@
+id: eurodns
+name: EuroDNS
+categories: [dns]
+types: [domain-registrar, dns-hosting]
+kind: service
+operator: eurodns-sa
+website: https://www.eurodns.com
+description: Domain registrar and professional DNS provider headquartered in Luxembourg.
+hosting: [LU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Says it is part of the Namespace group; not confirmed. The privacy policy (section 10) says Account Data is stored in data centres located in Luxembourg, so Luxembourg is recorded as hosting; this covers Account Data only. It also names hosting.de GmbH (Germany) as a web-hosting affiliate with no storage location, which is not recorded."
+sources:
+  - url: https://www.eurodns.com/about
+    updated_at: 2026-12-01
+  - url: https://www.eurodns.com/terms-and-conditions
+    updated_at: 2026-12-01
+  - url: "https://eurodns.com/privacy-policy"
+    updated_at: 2026-12-02

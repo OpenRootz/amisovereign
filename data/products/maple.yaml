@@ -1,0 +1,29 @@
+id: maple
+name: Maple
+categories: [healthcare]
+types: [telehealth]
+kind: service
+operator: maple-health
+website: https://www.getmaple.ca
+description: Canadian virtual care platform offering video visits with licensed practitioners.
+hosting: [CA]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Security page says the Maple platform is hosted in Canada by Amazon Web Services."
+    sources: [{ url: https://www.getmaple.ca/security/, updated_at: 2026-11-26 }]
+notes: "States it follows PIPEDA and PHIPA. The security page says the platform is hosted in Canada on AWS. The privacy policy notes that information may be subject to foreign laws when accessed from outside Canada. Minority investment from Shoppers Drug Mart (Loblaw), no controlling owner documented."
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://www.getmaple.ca/
+    updated_at: 2026-11-25
+  - url: https://betakit.com/maple-expands-virtual-mental-health-care-through-beyond-adhd-acquisition/
+    updated_at: 2026-11-25
+  - url: https://www.getmaple.ca/security/
+    updated_at: 2026-11-26
+  - url: https://www.getmaple.ca/privacy
+    updated_at: 2026-11-26

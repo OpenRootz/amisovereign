@@ -1,0 +1,20 @@
+id: yandex-maps
+name: Yandex Maps
+categories: [maps]
+types: [maps-api]
+kind: service
+operator: yandex-llc
+website: https://yandex.com/maps
+description: Russian web mapping service with routing, search and transit by Yandex.
+hosting: [RU]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "Privacy policy: for Russian citizens, Yandex uses databases located on Russian territory. Data may also be transferred to and processed in other jurisdictions, not named. Hosting listed as RU on that basis. Current owner of Yandex LLC not confirmed after the 2024 sale of Russian assets."
+sources:
+  - url: https://yandex.com/legal/privacy/
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Yandex_Maps
+    updated_at: 2026-12-01

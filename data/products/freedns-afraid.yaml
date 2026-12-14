@@ -1,0 +1,17 @@
+id: freedns-afraid
+name: "FreeDNS (afraid.org)"
+categories: [dns]
+types: [dns-hosting]
+kind: service
+website: https://freedns.afraid.org
+description: "Free static and dynamic DNS hosting."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The copyright line names an individual rather than a company, so no operator is recorded. The cited sources do not say where customer data is stored."
+sources:
+  - url: https://freedns.afraid.org/
+    updated_at: 2026-12-14

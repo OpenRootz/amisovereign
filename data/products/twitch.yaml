@@ -1,0 +1,22 @@
+id: twitch
+name: Twitch
+categories: [video]
+types: [video-platform]
+kind: service
+operator: twitch-interactive
+website: https://www.twitch.tv
+description: Live-streaming video platform for live broadcasts and chat, owned by Amazon.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Ownership by Amazon per Wikipedia (acquired 2014). The Twitch privacy notice (twitch.tv redirects to legal.twitch.com) and the Twitch DPA page name no storage location or hosting provider, and Twitch publishes no sub-processor list, so hosting is not recorded."
+sources:
+  - url: https://legal.twitch.com/en/legal/msa/dpa
+    updated_at: 2026-12-02
+  - url: https://en.wikipedia.org/wiki/Twitch_(service)
+    updated_at: 2026-12-01
+  - url: https://legal.twitch.com/en/legal/privacy-notice/
+    updated_at: 2026-12-02

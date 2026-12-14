@@ -1,0 +1,18 @@
+id: 51-la
+name: 51.la
+categories: [analytics]
+types: [web-analytics]
+kind: service
+operator: guangdong-aliang-data-technology
+website: https://www.51.la
+description: "Chinese website visitor statistics service (counter and analytics script)."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator taken from the 51.la site. The site states no hosting location and no sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://www.51.la/news/review/pm2Z721582092253/
+    updated_at: 2026-12-02

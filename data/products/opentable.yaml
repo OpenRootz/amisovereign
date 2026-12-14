@@ -1,0 +1,20 @@
+id: opentable
+name: OpenTable
+categories: [hospitality]
+types: [restaurant-reservations]
+kind: service
+operator: opentable
+website: https://en.wikipedia.org/wiki/OpenTable
+description: Online restaurant reservation and guest-management platform, a Booking Holdings brand headquartered in San Francisco.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The vendor site is not documented here, so the website listed is Wikipedia. Hosting countries and sub-processors are not documented in public sources, so hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/OpenTable
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Booking_Holdings
+    updated_at: 2026-11-25

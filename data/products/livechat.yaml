@@ -1,0 +1,26 @@
+id: livechat
+name: LiveChat
+brands: [LiveChat Software]
+categories: [support]
+types: [live-chat, help-desk]
+kind: service
+operator: text-sa
+website: https://www.livechat.com
+description: Live chat and help desk software for customer support, operated by Text S.A.
+hosting: [EU, US]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy names Text, Inc. (Boston) as the controller entity for controller processing and Text S.A. as EU representative. It names no hosting countries, no sub-processors and does not say whether a data region can be chosen; the DPA is referenced but is not covered by the cited sources. LiveChat runs data centres in two regions, the EEA/EU and the USA, and customers pick where data is stored (EU country not named); some data may still be hosted outside the EU. An older help article named SoftLayer in Texas."
+sources:
+  - url: "https://www.livechat.com/legal/privacy-policy/"
+    updated_at: 2026-11-25
+  - url: "https://en.wikipedia.org/wiki/Text_(company)"
+    updated_at: 2026-11-25
+  - url: "https://www.livechat.com/features/data-center-in-europe/"
+    updated_at: 2026-11-26
+  - url: "https://www.livechat.com/help/livechat-security-and-data-storage/"
+    updated_at: 2026-11-26

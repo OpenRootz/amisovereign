@@ -1,0 +1,33 @@
+id: freshdesk
+name: Freshdesk
+categories: [support]
+types: [help-desk]
+kind: service
+operator: freshworks
+website: https://www.freshworks.com
+description: Cloud help desk and customer support ticketing software from Freshworks.
+hosting: [US, AU, IN]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.freshworks.com/privacy/sub-processor/, updated_at: 2026-11-25 }]
+  - org: microsoft
+    role: ai
+    data: content
+    notes: AI features using Microsoft models and Azure OpenAI models, in US, EU, India and Australia.
+    sources: [{ url: https://www.freshworks.com/privacy/sub-processor/, updated_at: 2026-11-25 }]
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    notes: Firewall, DDoS protection and CDN.
+    sources: [{ url: https://www.freshworks.com/privacy/sub-processor/, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Hosted data sits on AWS in the US, EU, Australia, India and the Middle East (EU and ME not listed as country codes); the customer region follows their location or plan, and other arrangements can be agreed. The Middle East region is not mapped to a country code here.
+sources:
+  - url: https://www.freshworks.com/privacy/sub-processor/
+    updated_at: 2026-11-25

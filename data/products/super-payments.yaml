@@ -1,0 +1,24 @@
+id: super-payments
+name: Super Payments
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: super-payments-ltd
+website: https://www.superpayments.com
+description: UK merchant payments platform offering card, open banking and pay-later checkout.
+hosting: []
+dependencies:
+  - org: stripe
+    role: payments
+    data: content
+    sources: [{ url: https://www.superpayments.com/gb/about, updated_at: 2026-12-02 }, { url: https://www.superpayments.com/gb/privacy-policy, updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says card payments and business accounts are powered by Adyen N.V. (UK Branch) or Stripe Payments UK Limited, which confirms the Stripe dependency for payments; Adyen is not recorded as a dependency. The UK privacy policy names no storage location. The site names Adyen, Stripe, Yapily and Modulr only as payment and open-banking providers, not as sub-processors, so hosting is not recorded."
+sources:
+  - url: https://www.superpayments.com/gb/about
+    updated_at: 2026-12-02
+  - url: https://www.superpayments.com/gb/privacy-policy
+    updated_at: 2026-12-02

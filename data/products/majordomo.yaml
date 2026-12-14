@@ -1,0 +1,18 @@
+id: majordomo
+name: Majordomo
+categories: [hosting, dns]
+types: [web-hosting, domain-registrar]
+kind: service
+operator: ooo-khosting
+website: https://majordomo.ru
+description: Russian web hosting and domain registration provider operating since 2000.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is ООО «Хостинг» (St Petersburg) per the site legal notice. No data-location statement is documented. Ownership is not stated on the site; sources conflict on whether IHC or Timeweb is involved, so no owner is recorded. Hosting is not recorded."
+sources:
+  - url: https://majordomo.ru/
+    updated_at: 2026-12-02

@@ -1,0 +1,26 @@
+id: augure
+name: Augure
+categories: [marketing]
+types: [public-relations]
+kind: service
+operator: argus-data-insights
+website: https://www.augure.com
+description: "PR and communications software (media relations, monitoring)."
+hosting: [FR]
+dependencies:
+  - org: ovhcloud
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.augure.com/securite-hebergement", updated_at: 2026-12-05 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Not part of Launchmetrics: Augure merged into Launchmetrics in 2016 but was sold to ARGUS Data Insights in 2020. The operating entity (e.g. Augure SAS) is not confirmed. The privacy policy names Augure Corporate France (Paris) as data controller and names Matomo as analytics provider. The security page (augure.com/securite-hebergement) says 'Hébergement des données en France' and that the platform runs on 'une infrastructure de centres serveurs en France' dedicated to Augure and hosted by OVHCLOUD. Hosting is FR, with OVHcloud recorded as hosting provider. This supersedes the privacy policy's wording of servers in unspecified locations."
+sources:
+  - url: https://www.argusdatainsights.ch/wp-content/uploads/2020/07/2020-07-21_ARGUS-DATA-INSIGHTS_media-release_acquisition-Augure_english.pdf
+    updated_at: 2026-11-25
+  - url: https://techcrunch.com/2016/01/27/with-augure-merger-fashion-gps-launches-another-season
+    updated_at: 2026-11-25
+  - url: https://www.augure.com/securite-hebergement
+    updated_at: 2026-12-05

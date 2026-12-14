@@ -1,0 +1,21 @@
+id: logiwa
+name: Logiwa IO
+brands: [Logiwa WMS]
+categories: [shipping]
+types: [warehouse]
+kind: service
+operator: logiwa
+website: https://www.logiwa.com
+description: Cloud warehouse management system (Logiwa IO) for high-volume fulfilment and logistics operations.
+hosting: [US, TR]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy states: our servers are located in the United States and Turkey. Cloud and storage providers are not named. Turkish subsidiary LA Yazilim ve Danismanlik A.S. appears in the older policy."
+sources:
+  - url: https://www.logiwa.com/privacy-policy
+    updated_at: 2026-12-02
+  - url: https://www.logiwa.com/
+    updated_at: 2026-12-02

@@ -1,0 +1,23 @@
+id: poczta-polska
+name: Poczta Polska
+brands: [Polish Post, Poczta Polska S.A.]
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: poczta-polska
+website: https://www.poczta-polska.pl
+description: "Polish national postal and parcel service, wholly owned by the State Treasury of Poland."
+hosting: [PL]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Polish national postal and parcel service, wholly owned by the State Treasury of Poland. The Poczta Polska security FAQ says customer data is processed only within Poland at its own Primary and Backup Data Processing Centers, so hosting is set to PL. The privacy policy mentions the company's own servers without naming a location. The GDPR section mentions unnamed cloud transfers, which name no country or provider."
+sources:
+  - url: https://www.poczta-polska.pl/en/en-faq/bezpieczenstwo/
+    updated_at: 2026-12-02
+  - url: https://en.wikipedia.org/wiki/Poczta_Polska
+    updated_at: 2026-12-01
+  - url: https://www.poczta-polska.pl/polityka-prywatnosci/
+    updated_at: 2026-12-02

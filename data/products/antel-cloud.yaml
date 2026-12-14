@@ -1,0 +1,21 @@
+id: antel-cloud
+name: Antel Nube Empresarial
+brands: [Antel Cloud, Antel Data Center]
+categories: [hosting]
+types: [cloud-platform]
+kind: service
+operator: antel
+website: https://www.antel.com.uy/web/datacenter
+description: Virtualised cloud and virtual data-centre hosting (IaaS) run in ANTEL's own data centres in Uruguay.
+hosting: [UY]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Antel's enterprise cloud page states the service is hosted in ANTEL's Data Centers. Pando and Montevideo are the locations named by the operator's data-centre pages. Antel's government cloud (Plataforma Nube Gobierno) is a separate offer and is not covered here."
+sources:
+  - url: https://antel.com.uy/web/datacenter/w/nube-empresarial
+    updated_at: 2026-12-02
+  - url: https://antel.com.uy/web/datacenter
+    updated_at: 2026-12-02

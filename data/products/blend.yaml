@@ -1,0 +1,24 @@
+id: blend
+name: Blend
+brands: [Blend Labs]
+categories: [banking]
+kind: service
+operator: blend-labs
+website: https://www.blend.com
+description: Cloud lending and banking software platform for banks and credit unions.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The company describes lending and banking software for financial institutions. The privacy policy, security-and-compliance page and sub-processor page state no customer data storage location or hosting provider. Hosting is not recorded."
+sources:
+  - url: https://blend.com/
+    updated_at: 2026-12-02
+  - url: https://blend.com/policies/privacy-policy/
+    updated_at: 2026-12-02
+  - url: https://www.blend.com/privacy-policy
+    updated_at: 2026-12-02
+  - url: https://blend.com/security-and-compliance/
+    updated_at: 2026-12-05

@@ -1,0 +1,18 @@
+id: orderprotect
+name: "OrderProtect"
+categories: [shipping]
+types: [shipping-protection]
+kind: service
+operator: orderprotect
+website: https://www.orderprotect.com
+description: "Order protection for online shops."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://www.orderprotect.com/pages/terms-and-conditions/
+    updated_at: 2026-12-14

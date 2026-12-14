@@ -1,0 +1,30 @@
+id: dialpad
+name: Dialpad
+categories: [telephony]
+types: [business-phone, contact-centre]
+kind: service
+operator: dialpad
+website: https://www.dialpad.com
+description: AI-powered business phone system and contact centre.
+hosting: [US]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    notes: Listed for telephony infrastructure and analytics; processing country US. Storage region not stated.
+    sources: [{ url: https://www.dialpad.com/au/subprocessors/, updated_at: 2026-11-25 }]
+  - org: aws
+    role: other
+    data: content
+    notes: Listed for telephony infrastructure; processing country US.
+    sources: [{ url: https://www.dialpad.com/au/subprocessors/, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The sub-processor list gives processing countries (mostly US, some EU and Canada entries for telephony) but no statement of where customer data is stored. The trust page says all permanent customer data (contacts, call records, recordings, transcripts) is stored in the US on Google Cloud Platform; transient data in Dialpad's data centres is kept up to 72 hours."
+sources:
+  - url: "https://www.dialpad.com/au/subprocessors/"
+    updated_at: 2026-11-25
+  - url: "https://www.dialpad.com/trust/"
+    updated_at: 2026-11-26

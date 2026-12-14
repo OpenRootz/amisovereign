@@ -1,0 +1,18 @@
+id: datamine
+name: Datamine
+categories: [mining]
+types: [mine-planning, geological-modelling]
+kind: software
+operator: datamine
+website: https://www.dataminesoftware.com
+description: Mining software suite covering exploration data management, resource modelling, mine planning and operations.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Vendor describes solutions for over 2,000 sites. Parent group is not confirmed on a primary source."
+sources:
+  - url: https://www.dataminesoftware.com/
+    updated_at: 2026-11-25

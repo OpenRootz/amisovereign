@@ -1,0 +1,21 @@
+id: crossware-mail-signature
+name: Crossware Mail Signature
+brands: [Crossware Email Signature]
+categories: [mailbox]
+types: [email-signature]
+kind: software
+operator: crossware-limited-nz
+website: https://www.crossware365.com
+description: "Email signature management software for Microsoft 365, Google Workspace, Exchange and HCL Domino."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Vendor (operator) is Crossware Limited per the site and privacy policy. The product is installed or deployed into the customer's mail system; cloud deployment options are not documented. No storage statement exists, so hosting is not recorded."
+sources:
+  - url: https://www.crossware365.com/
+    updated_at: 2026-12-02
+  - url: https://www.crossware365.com/privacy-policy
+    updated_at: 2026-12-02

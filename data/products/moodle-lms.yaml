@@ -1,0 +1,20 @@
+id: moodle-lms
+name: Moodle LMS
+brands: [Moodle]
+categories: [education]
+types: [learning-management]
+kind: software
+operator: moodle-pty-ltd
+website: https://moodle.com
+description: Open-source learning management system that you install and run on your own servers.
+hosting: []
+encryption: unknown
+open_source: full
+license: GPL-3.0-or-later
+self_hostable: true
+data_export: open-format
+dependencies: []
+related: [moodlecloud]
+sources:
+  - url: https://en.wikipedia.org/wiki/Moodle
+    updated_at: 2026-11-25

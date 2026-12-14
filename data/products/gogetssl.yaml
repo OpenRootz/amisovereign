@@ -1,0 +1,18 @@
+id: gogetssl
+name: GoGetSSL
+categories: [certificates]
+types: [tls-certificates]
+kind: service
+operator: digicert
+website: https://www.gogetssl.com
+description: Online reseller of TLS/SSL certificates from several certificate authorities.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site footer reads '© 2009-2026 Copyright Digicert Ireland Limited', so the storefront is run by the DigiCert group. The operating entity in the footer is DigiCert Ireland Limited (not separately recorded). The DigiCert privacy centre notice, reached from the GoGetSSL privacy policy, gives no storage location or sub-processors. AWS, Azure and others are named only on a GeoTrust Automate page (a different product) with no storage location. Hosting is not recorded."
+sources:
+  - url: https://www.gogetssl.com/
+    updated_at: 2026-12-01

@@ -1,0 +1,29 @@
+id: wealthsimple
+name: "Wealthsimple"
+categories: [banking]
+types: [consumer-banking]
+kind: service
+operator: wealthsimple
+website: https://www.wealthsimple.com
+description: "Canadian consumer app for investing, chequing, tax filing and crypto, run by Wealthsimple Inc."
+hosting: [US]
+dependencies:
+  - org: plaid
+    role: other
+    data: content
+    sources: [{ url: https://www.wealthsimple.com/en-ca/legal/privacy, updated_at: 2026-11-25 }]
+    notes: Bank account linking; Plaid may access account information and balances.
+  - org: google
+    role: analytics
+    data: metadata
+    sources: [{ url: https://www.wealthsimple.com/en-ca/legal/privacy, updated_at: 2026-11-25 }]
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: 'The privacy policy says data is processed by affiliates "outside of Canada, including Quebec, in the US or other jurisdictions"; Canadian storage is not stated explicitly and other jurisdictions are not named. Hosting provider not named.'
+sources:
+  - url: https://www.wealthsimple.com/en-ca/legal/privacy
+    updated_at: 2026-11-25
+  - url: https://www.wealthsimple.com/en-ca/security
+    updated_at: 2026-11-25

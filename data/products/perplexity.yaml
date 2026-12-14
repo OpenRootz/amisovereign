@@ -1,0 +1,39 @@
+id: perplexity
+name: Perplexity
+brands: [Perplexity AI]
+categories: [ai]
+types: [ai-assistant]
+kind: service
+operator: perplexity-ai
+website: https://www.perplexity.ai
+description: AI answer engine that searches the web and cites sources.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Listed as cloud provider (Amazon Bedrock and AWS) with US location on the Perplexity Trust Center sub-processor list.
+    sources:
+      - url: https://trust.perplexity.ai
+        updated_at: 2026-11-26
+  - org: anthropic
+    role: ai
+    data: content
+    notes: Listed as AI model provider with US location on the Trust Center sub-processor list.
+    sources:
+      - url: https://trust.perplexity.ai
+        updated_at: 2026-11-26
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Trust Center sub-processor list names Airbyte, Amazon Bedrock/AWS and Anthropic, all located in the US. It does not state where customer data is stored, and the privacy notice names no storage countries or regions (processing 'outside your country'). Storage region choice is not documented, and the Trust Center's data management policy is behind a request gate. Perplexity AI's listing on the Slack Marketplace states data center location United States and 'We store our data on AWS servers'; hosting is set to US but this is uncertain because this is a third-party marketplace listing for the Slack app, not the web product. The same listing says customer data resides within the U.S. and E.U. for LLM processing (processing, not storage)."
+sources:
+  - url: https://www.perplexity.ai/hub/legal/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Perplexity_AI
+    updated_at: 2026-11-25
+  - url: https://trust.perplexity.ai
+    updated_at: 2026-11-26
+  - url: https://slack.com/marketplace/A07NV1D07QT
+    updated_at: 2026-11-26

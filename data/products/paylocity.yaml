@@ -1,0 +1,24 @@
+id: paylocity
+name: Paylocity
+categories: [hr]
+types: [hr-suite]
+kind: service
+operator: paylocity
+website: https://www.paylocity.com
+description: Cloud HR and payroll platform.
+hosting: [US]
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Security pages say client data runs in primary and secondary colocation data centres that are geographically separated, and that the colocation providers supply physical security. Facility locations and provider names are not stated. The privacy policy names no hosting providers. Paylocity's FY2026 10-K reportedly says it leases smaller facilities across the US that serve as data centres; this is a weak indication of US and is not recorded, and facility cities are not named. Hosting is not recorded."
+sources:
+  - url: https://paylocity.com/why/security
+    updated_at: 2026-11-25
+  - url: https://www.paylocity.com/privacy-policy/
+    updated_at: 2026-11-25
+  - url: https://www.paylocity.com/about/security
+    updated_at: 2026-11-26
+  - url: https://www.sec.gov/Archives/edgar/data/0001591698/000159169826000069/pcty-20260630.htm
+    updated_at: 2026-11-26

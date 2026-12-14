@@ -1,0 +1,21 @@
+id: umeng-cnzz
+name: Umeng+ (CNZZ)
+brands: [CNZZ, Umeng, 友盟]
+categories: [analytics]
+types: [web-analytics]
+kind: service
+operator: alibaba-group
+website: https://www.umeng.com
+description: Chinese website traffic statistics service, formerly CNZZ, now part of Umeng+.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Umeng says it was acquired by Alibaba and runs as a subsidiary (TechCrunch, undated). Alibaba Group is recorded as operator without a separate operating entity being identified. Umeng merged CNZZ in 2016 per Crunchbase. Storage location is not documented: no Umeng+ sub-processor list is published."
+sources:
+  - url: https://techcrunch.com/?p=918041
+    updated_at: 2026-12-01
+  - url: https://www.crunchbase.com/organization/cnzz
+    updated_at: 2026-12-01

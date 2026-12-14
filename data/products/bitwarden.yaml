@@ -1,0 +1,30 @@
+id: bitwarden
+name: Bitwarden
+categories: [identity]
+types: [password-manager]
+kind: service
+operator: bitwarden
+website: https://bitwarden.com
+description: Open-source password manager offered as a hosted cloud service; also available self-hosted.
+hosting: [US, EU]
+hosting_mode: customer-choice
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: "Bitwarden states vault data is stored in Microsoft Azure in the US or EU."
+    sources:
+      - url: https://bitwarden.com/help/data-storage/
+        updated_at: 2026-11-25
+encryption: unknown
+open_source: open-core
+license: AGPL-3.0
+self_hostable: false
+data_export: unknown
+related: [bitwarden-self-hosted]
+notes: "Vault data is stored on Azure in the US or EU; the EU country is not named, so it is recorded as EU. The region is chosen when the account is created. Client and server code is open source; some modules are proprietary (Wikipedia). Self-hosted edition is a separate product."
+sources:
+  - url: https://bitwarden.com/help/data-storage/
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Bitwarden
+    updated_at: 2026-11-25

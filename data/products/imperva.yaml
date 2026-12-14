@@ -1,0 +1,35 @@
+id: imperva
+name: Imperva
+brands: [Incapsula]
+categories: [security]
+types: [ddos-protection, captcha]
+kind: service
+operator: imperva
+website: https://www.imperva.com
+description: Cloud web application and API security, DDoS protection and bot management, sold under the Imperva and Incapsula names.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.imperva.com/trust-center/sub-processors/
+        updated_at: 2026-12-02
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.imperva.com/trust-center/sub-processors/
+        updated_at: 2026-12-02
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Owned by Thales since December 2023. The privacy statement says personal data may be transferred to the United States and other countries. The trust-centre sub-processor list names AWS and Google as cloud providers without a storage location, so both are listed as dependencies. No Imperva statement on where customer traffic is stored is published, so hosting is not recorded."
+sources:
+  - url: https://www.imperva.com/trust-center/sub-processors/
+    updated_at: 2026-12-02
+  - url: https://www.imperva.com/legal/privacy-policy/
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Imperva
+    updated_at: 2026-12-01

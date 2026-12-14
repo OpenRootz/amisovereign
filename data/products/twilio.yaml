@@ -1,0 +1,26 @@
+id: twilio
+name: Twilio
+categories: [telephony]
+types: [communication-api]
+kind: service
+operator: twilio
+website: https://www.twilio.com
+description: Cloud communications APIs for voice, SMS, messaging and video.
+hosting: [US, IE, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Twilio sub-processor list: AWS for cloud hosting and data storage, locations USA, EU and AU."
+    sources:
+      - url: https://www.twilio.com/en-us/legal/sub-processors
+        updated_at: 2026-11-25
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Regional Twilio for supported products stores customer content in the selected region (Ireland or Australia); other account data is processed in the US. AI products (OpenAI, Anthropic, Microsoft Azure, Amazon Bedrock) are listed as US-processed. Sendgrid is a separate product."
+sources:
+  - url: https://www.twilio.com/en-us/legal/sub-processors
+    updated_at: 2026-11-25

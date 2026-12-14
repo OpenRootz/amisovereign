@@ -1,0 +1,20 @@
+id: dnn-platform
+name: DNN Platform
+brands: [DNN, DotNetNuke]
+categories: [cms]
+types: [cms]
+kind: software
+operator: net-foundation
+website: https://www.dnnsoftware.com
+description: Open-source web content management system and application framework built on .NET, formerly DotNetNuke.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT
+self_hostable: true
+data_export: unknown
+notes: "Per Wikipedia, the open-source community edition is maintained under the .NET Foundation, while DNN Corp (acquired by ESW Capital in 2017) focuses on the commercial Evoq product, which is not recorded here. The dnnsoftware.com URL is not confirmed."
+sources:
+  - url: https://en.wikipedia.org/wiki/DNN_(software)
+    updated_at: 2026-12-01

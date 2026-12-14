@@ -1,0 +1,20 @@
+id: blogger
+name: Blogger
+categories: [cms]
+types: [publishing]
+kind: service
+operator: google
+website: https://www.blogger.com
+description: Free blogging platform run by Google.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: "Storage locations are not documented in Blogger-specific sources. Google's general privacy policy does not name Blogger's data centers, and Google's general Cloud sub-processor list is not specific to Blogger. The Blogger about page says only that content is stored with Google and names no location. Export: Blogger's backup feature produces an Atom XML file per blog that can be re-imported (Blogger help page). Google Takeout support for Blogger was reported in 2013; the current Takeout layout is not confirmed. Hosting is not recorded."
+sources:
+  - url: https://policies.google.com/privacy
+    updated_at: 2026-11-25
+  - url: https://support.google.com/blogger/answer/41387
+    updated_at: 2026-11-25

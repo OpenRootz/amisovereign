@@ -1,0 +1,19 @@
+id: buildout
+name: Buildout
+categories: [real-estate]
+kind: service
+operator: buildout
+website: https://www.buildout.com
+description: AI-powered brokerage operating system for commercial real estate brokerages.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting and sub-processors are not stated on the company site. A data-pledge page states no hosting. Hosting locations are not documented in public sources."
+sources:
+  - url: https://www.buildout.com/
+    updated_at: 2026-11-25
+  - url: https://www.buildout.com/data-pledge
+    updated_at: 2026-11-26

@@ -1,0 +1,21 @@
+id: prestashop
+name: PrestaShop
+categories: [ecommerce]
+types: [online-shop]
+kind: software
+operator: prestashop-sa
+website: https://www.prestashop-project.org
+description: Open-source e-commerce software for building online shops, run as a community project.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: OSL-3.0
+self_hostable: true
+data_export: unknown
+notes: "Core under OSL 3.0; native modules and Classic theme under AFL 3.0. SourceForge mirror lists Non-Profit OSL 3.0 (unexplained). Operator ownership is contested in sources."
+sources:
+  - url: https://www.prestashop-project.org/maintainers-guide/general-guidelines/license/
+    updated_at: 2026-11-25
+  - url: https://prestashop-project.org/about
+    updated_at: 2026-11-25

@@ -1,0 +1,18 @@
+id: yampi
+name: Yampi
+categories: [ecommerce]
+types: [shop-checkout, online-shop]
+kind: service
+operator: yampi
+website: https://www.yampi.com.br
+description: "Brazilian e-commerce platform and transparent checkout."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "No sub-processor list is published. Yampi's privacy policy says personal data is stored in Yampi's database and that Yampi 'poderá armazenar ... em um servidor localizado no Brasil ou no exterior' (may be in Brazil or abroad); no storage country is stated, so hosting is not recorded."
+sources:
+  - url: https://www.yampi.com.br/termos-de-uso
+    updated_at: 2026-12-02

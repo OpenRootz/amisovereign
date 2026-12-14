@@ -1,0 +1,21 @@
+id: sectigo
+name: Sectigo
+brands: [Comodo, USERTrust, SSL247, Xolphin]
+categories: [certificates]
+types: [tls-certificates]
+kind: service
+operator: sectigo
+website: https://www.sectigo.com
+description: Commercial certificate authority (formerly Comodo CA) for TLS, S/MIME and code signing.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Acquired Entrust's public certificate business in Jan 2025; Entrust customers migrated by Sept 2025. The privacy policy says data 'may be accessed by or transferred to servers located outside of Europe' in the UK, US, Canada and India. This uses 'may' wording and is not a stated storage location, so hosting is not recorded. No Sectigo sub-processor list is published."
+sources:
+  - url: https://www.sectigo.com/privacy-policy
+    updated_at: 2026-12-02
+  - url: https://en.wikipedia.org/wiki/Sectigo
+    updated_at: 2026-12-01

@@ -1,0 +1,26 @@
+id: trustmate
+name: TrustMate
+categories: [marketing]
+types: [customer-reviews]
+kind: service
+operator: trustmate-sa
+website: https://trustmate.io
+description: Customer review collection service for online shops; operator based in Wroclaw, Poland.
+hosting: [EU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://trustmate.io/privacy-policy
+        updated_at: 2026-12-01
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy provider table lists Amazon Web Services for 'Hosting and backup' and says 'Data processing only takes place in Amazon Web Services data centers located in Europe'; no country is named, so hosting is set to EU (bloc). The AWS dependency is recorded. No sub-processor list is published."
+sources:
+  - url: https://trustmate.io/en/privacy-policy
+    updated_at: 2026-12-05
+  - url: https://trustmate.io/privacy-policy
+    updated_at: 2026-12-01

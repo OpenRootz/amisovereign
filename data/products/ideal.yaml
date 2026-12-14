@@ -1,0 +1,18 @@
+id: ideal
+name: iDEAL
+categories: [payments]
+types: [payment-method]
+kind: service
+operator: epi-company-se
+website: https://www.ideal.nl
+description: Dutch online bank-transfer payment method.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operated by Currence iDEAL B.V., acquired by EPI Company SE in October 2023, so the operator is recorded as EPI Company SE. This comes from secondary sources, not a primary page. No iDEAL sub-processor list is published and hosting is not documented."
+sources:
+  - url: https://epicompany.eu/
+    updated_at: 2026-12-01

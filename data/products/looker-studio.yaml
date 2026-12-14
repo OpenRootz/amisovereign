@@ -1,0 +1,19 @@
+id: looker-studio
+name: Looker Studio
+brands: [Google Data Studio]
+categories: [data]
+types: [business-intelligence]
+kind: service
+operator: google
+website: https://lookerstudio.google.com
+description: Browser-based dashboard and reporting tool from Google, connecting to many data sources.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Formerly Google Data Studio. Data location is not documented in public sources, so hosting is not recorded. The only Google sub-processor list is for Looker (original), a different product."
+dependencies: []
+sources:
+  - url: https://lookerstudio.google.com
+    updated_at: 2026-11-25

@@ -1,0 +1,20 @@
+id: mailchannels
+name: MailChannels
+categories: [email-sending]
+types: [transactional-email]
+kind: service
+operator: mailchannels-corporation
+website: https://www.mailchannels.com
+description: Email sending service and SMTP relay for transactional and marketing email, with a free tier for hosting providers.
+hosting: []
+dependencies: []
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy states no data hosting locations and lists no sub-processors. Operator registered office is Vancouver, BC. Owner not stated. The GDPR FAQ says 'With customers and data centers based in the EU, MailChannels transfers information internationally' and the GDPR docs say it transfers data between its data centers and cloud regions; no storage location is stated for the service, so hosting is not recorded."
+sources:
+  - url: https://www.mailchannels.com/terms-of-service/
+    updated_at: 2026-12-01
+  - url: https://www.mailchannels.com/privacy-policy/
+    updated_at: 2026-12-02

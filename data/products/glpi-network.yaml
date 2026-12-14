@@ -1,0 +1,22 @@
+id: glpi-network
+name: GLPI Network
+categories: [it-management]
+types: [it-service-management]
+kind: service
+operator: teclib
+website: https://www.glpi-project.org
+description: Commercial hosted and support offering around GLPI, including a public cloud option.
+hosting: [IN, SG, CA, US, FR, MA, ES, IT, CH, AT, DE, PL, NL, SE, BE, GB, IE, LU, AU, CZ]
+hosting_mode: customer-choice
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [glpi]
+notes: "Hosted GLPI offering from Teclib'. The GLPI Cloud locations announcement of 12 February 2025 lists the regions customers choose from: India, Singapore, Canada, USA, France (Public and Private Cloud) plus Morocco, Spain, Italy, Switzerland, Austria, Germany, Poland, Netherlands, Sweden, Belgium, UK, Ireland, Luxembourg, Australia and Czech Republic (Private Cloud). Hosting is set to these countries as customer-choice."
+dependencies: []
+sources:
+  - url: https://www.glpi-project.org/en/glpi-cloud-new-locations-now-available/
+    updated_at: 2026-12-02
+  - url: https://www.glpi-project.org/en/about-us/
+    updated_at: 2026-12-01

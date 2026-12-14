@@ -1,0 +1,20 @@
+id: mautic
+name: Mautic
+categories: [marketing, email-sending]
+types: [marketing-automation, newsletter]
+kind: software
+operator: open-source-collective
+website: https://www.mautic.org
+description: Open source marketing automation platform for email campaigns, lead scoring and customer journeys.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+notes: "Trademarks and project are held by Open Source Collective as fiscal host, after Acquia transferred them in 2023. Acquia (Mautic Inc, bought 2019) continues to run its own hosted service. The licence is not named on the project page, so it is not recorded."
+sources:
+  - url: https://mautic.org/
+    updated_at: 2026-12-01
+  - url: https://mautic.org/governance
+    updated_at: 2026-12-01

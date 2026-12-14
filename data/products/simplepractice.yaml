@@ -1,0 +1,20 @@
+id: simplepractice
+name: SimplePractice
+categories: [healthcare]
+types: [therapy-practice]
+kind: service
+operator: simplepractice
+website: https://www.simplepractice.com
+description: Practice management and electronic health records platform for independent mental health and therapy practices.
+hosting: [US]
+dependencies: []
+notes: "Hosting locations and cloud providers are not documented in public sources. Support article: all data servers are located and backed up in the United States; the main host is an unnamed Tier 1 healthcare hosting provider, while Note Taker uses AWS Bedrock and Anthropic."
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: "https://www.simplepractice.com/"
+    updated_at: 2026-11-25
+  - url: "https://support.simplepractice.com/hc/en-us/articles/360040932652-Using-SimplePractice-from-Canada"
+    updated_at: 2026-11-26

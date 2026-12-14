@@ -1,0 +1,24 @@
+id: birdeye
+name: "Birdeye"
+categories: [marketing]
+types: [local-reputation]
+kind: service
+operator: birdeye
+website: https://birdeye.com
+description: "Reputation management, reviews and local marketing platform for multi-location businesses."
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.birdeye.com/security/
+        updated_at: 2026-11-25
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Platform is hosted on AWS in the United States per its security page."
+sources:
+  - url: https://www.birdeye.com/security/
+    updated_at: 2026-11-25

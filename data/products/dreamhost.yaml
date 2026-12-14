@@ -1,0 +1,18 @@
+id: dreamhost
+name: DreamHost
+categories: [hosting]
+types: [web-hosting, servers, managed-wordpress]
+kind: service
+operator: dreamhost
+website: https://www.dreamhost.com
+description: Web hosting, VPS and managed WordPress hosting for websites and domains.
+hosting: [US, SG, NL]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "The privacy policy says the website servers are in the United States, Singapore and the Netherlands. It does not say customers can choose a region, so no customer-choice flag is set."
+sources:
+  - url: https://www.dreamhost.com/legal/privacy-policy/
+    updated_at: 2026-12-01

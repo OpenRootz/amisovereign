@@ -1,0 +1,32 @@
+id: haiilo
+name: Haiilo
+categories: [knowledge]
+types: [employee-app]
+kind: service
+operator: haiilo-gmbh
+website: https://haiilo.com
+description: German employee communication and intranet platform.
+hosting: [EU]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://trust.haiilo.com/subprocessors", updated_at: 2026-12-01 }]
+  - org: zendesk
+    role: support
+    data: content
+    sources: [{ url: "https://trust.haiilo.com/subprocessors", updated_at: 2026-12-01 }]
+  - org: twilio
+    role: email-delivery
+    data: content
+    sources: [{ url: "https://trust.haiilo.com/subprocessors", updated_at: 2026-12-01 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The sub-processor list names Google Cloud (Google Cloud EMEA) as hosting provider with location EU (USA for US customers), and T-Systems (Germany) for external key management when Haiilo Engage runs on the EU Sovereign Cloud. It also names Zendesk (EEA) for support tickets and Twilio and Mailchimp (USA) for email in Haiilo Align and Amplify."
+sources:
+  - url: https://haiilo.com/de/platform/security
+    updated_at: 2026-11-30
+  - url: https://trust.haiilo.com/subprocessors
+    updated_at: 2026-11-30

@@ -1,0 +1,20 @@
+id: trustasia
+name: TrustAsia
+categories: [certificates]
+types: [tls-certificates]
+kind: service
+operator: yashu-information-technology-shanghai
+website: https://www.trustasia.com
+description: Chinese certificate authority that issues TLS/SSL and other digital certificates.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is from the trustasia.com copyright line. The CPS and about-us pages name the operator (亚数信息科技（上海）有限公司) in the copyright line only; no parent, shareholder or storage location is stated, and no vendor sub-processor list is published. Owner is not recorded and hosting is not recorded."
+sources:
+  - url: https://www.trustasia.com/repository/cps
+    updated_at: 2026-12-01
+  - url: https://www.trustasia.com/about-us
+    updated_at: 2026-12-02

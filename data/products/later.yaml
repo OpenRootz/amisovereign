@@ -1,0 +1,18 @@
+id: later
+name: Later
+categories: [marketing]
+types: [social-media-management]
+kind: service
+operator: mavrck
+website: https://later.com
+description: Social media scheduling and influencer marketing platform.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Privacy notice says personal information is stored in the USA and processed where Later operates; no cloud provider or sub-processor is named. Group companies named in the notice include MyFavoriteThings, Inc. (Mavely). Later acquired Mavely in January 2025.
+sources:
+  - url: https://later.com/privacy/
+    updated_at: 2026-11-25

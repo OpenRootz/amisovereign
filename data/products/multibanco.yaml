@@ -1,0 +1,20 @@
+id: multibanco
+name: Multibanco
+categories: [payments]
+types: [payment-method]
+kind: service
+operator: sibs
+website: https://www.multibanco.pt
+description: Portuguese interbank ATM and payment reference network.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operated by SIBS, which Wikipedia says is controlled by its bank members. No controlling bank is recorded. The Multibanco privacy policy (multibanco.pt/politica-de-privacidade) says personal data is processed within the EU/EEA, with transfers outside only under GDPR Chapter V and processing by unnamed SIBS Group or third-party entities. No country or provider is named, and processing is not a storage statement, so hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/Multibanco
+    updated_at: 2026-12-01
+  - url: https://www.multibanco.pt/politica-de-privacidade/
+    updated_at: 2026-12-02

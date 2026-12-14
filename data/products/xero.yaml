@@ -1,0 +1,28 @@
+id: xero
+name: Xero
+categories: [accounting]
+types: [bookkeeping]
+kind: service
+operator: xero
+website: https://www.xero.com
+description: Cloud accounting software for small and medium businesses, with bank feeds, invoicing and payroll.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.xero.com/us/data/xero-and-gdpr/, updated_at: 2026-11-26 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: Xero's GDPR page says it uses Amazon Web Services with servers located in the US to host its online and mobile services, and that it has no short-term plans to store data in the EU; some EU customer data is processed in New Zealand. The sub-processor list also names Google Cloud Platform, Microsoft Azure, Snowflake, Confluent and Fivetran as US cloud infrastructure providers (not recorded). An older news report mentions the move to AWS in Australia and New Zealand, so Australian regions may also be used; not confirmed by Xero sources. Reports, contacts and lists can be exported as Excel/CSV.
+sources:
+  - url: https://www.xero.com/legal/privacy/
+    updated_at: 2026-11-25
+  - url: https://www.xero.com/us/data/xero-and-gdpr/
+    updated_at: 2026-11-26
+  - url: https://www.xero.com/us/about/legal/xero-subprocessors/
+    updated_at: 2026-11-26
+  - url: https://www.caseware.com/docs/en/cloud/caseware-cloud/engagement-management/data-export-from-third-party-tools/export-data-via-xero
+    updated_at: 2026-11-26

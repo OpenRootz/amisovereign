@@ -1,0 +1,24 @@
+id: drip
+name: Drip
+categories: [marketing, email-sending]
+types: [shop-marketing, newsletter]
+kind: service
+operator: drip-global
+website: https://www.drip.com
+description: Email and SMS marketing automation platform for e-commerce brands.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Acquired by the WPBeginner Growth Fund (Awesome Motive-backed), reported 2026-11-05 together with Sleeknote. The privacy policy says personal information may be transferred to and stored in countries outside the user's jurisdiction, including the United States, and names no storage location or provider. The help article 'Where are Drip's Servers?' says 'Our servers are also located in the United States'. Hosting is set to US; the 'may be transferred' sentence does not change this. No sub-processor list is published; a DPA or sub-processor list would be needed to name providers."
+sources:
+  - url: "https://help.drip.com/hc/en-us/articles/4424710416397-The-General-Data-Protection-Regulation-GDPR-FAQ"
+    updated_at: 2026-12-05
+  - url: https://www.mediapost.com/publications/article/419258/team-drip-growth-fund-acquires-emailsms-service.html
+    updated_at: 2026-11-26
+  - url: https://www.drip.com/privacy
+    updated_at: 2026-11-26
+  - url: https://web.archive.org/web/20261128011221/https://www.drip.com/privacy
+    updated_at: 2026-11-28

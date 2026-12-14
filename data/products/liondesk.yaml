@@ -1,0 +1,18 @@
+id: liondesk
+name: LionDesk
+categories: [real-estate]
+types: [real-estate-crm]
+kind: service
+operator: lone-wolf-technologies
+website: https://www.liondesk.com
+description: Real-estate agent CRM for lead management, email and marketing, owned by Lone Wolf Technologies since 2021.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting locations are not documented in public sources. No hosting provider, data centre or residency statement is published."
+sources:
+  - url: https://lwolf.com/press-releases/lone-wolf-acquires-liondesk-and-homespotter-expanding-real-estates-leading-end-to-end-technology-suite
+    updated_at: 2026-11-25

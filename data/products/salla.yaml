@@ -1,0 +1,18 @@
+id: salla
+name: Salla
+categories: [ecommerce]
+types: [online-shop]
+kind: service
+operator: salla-app-it
+website: https://salla.com
+description: "Saudi e-commerce platform for building and running online stores."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting is not documented in public sources. No Salla sub-processor list is published."
+sources:
+  - url: https://salla.com/privacy
+    updated_at: 2026-12-02

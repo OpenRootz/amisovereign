@@ -1,0 +1,21 @@
+id: copper-crm
+name: Copper CRM
+brands: [ProsperWorks]
+categories: [crm]
+types: [crm]
+kind: service
+operator: copper
+website: https://www.copper.com
+description: CRM built for Google Workspace users, formerly ProsperWorks.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says the CRM is hosted by unnamed third-party cloud providers on servers in the United States; Copper cannot store data in other locations. Sub-processors and encryption are not documented."
+sources:
+  - url: "https://www.copper.com/about"
+    updated_at: 2026-11-25
+  - url: "https://www.copper.com/privacy"
+    updated_at: 2026-11-26

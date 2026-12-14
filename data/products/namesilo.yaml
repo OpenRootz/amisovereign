@@ -1,0 +1,18 @@
+id: namesilo
+name: NameSilo
+categories: [dns, hosting]
+types: [domain-registrar, web-hosting]
+kind: service
+operator: namesilo-llc
+website: https://www.namesilo.com
+description: US domain registrar and web host headquartered in Phoenix, Arizona.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Ownership by NameSilo Technologies Corp. (Canadian Securities Exchange) is from Wikipedia. No storage location or sub-processor list is documented in public sources, so hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/NameSilo
+    updated_at: 2026-12-01

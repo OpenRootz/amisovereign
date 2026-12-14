@@ -1,0 +1,20 @@
+id: zuora
+name: "Zuora"
+categories: [payments]
+types: [subscription-billing]
+kind: service
+operator: zuora-inc
+website: https://www.zuora.com
+description: "Subscription billing and revenue management software for subscription businesses."
+hosting: [US, EU, JP]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Take-private by Silver Lake with GIC completed February 2025 per Wikipedia. The docs.zuora.com data-centre page names a US Cloud Data Center, an EU Cloud Data Center and an APAC data center located in Japan; assignment follows customer location and provisioning, not an explicit customer choice. Hosting is US, EU, JP."
+sources:
+  - url: https://en.wikipedia.org/wiki/Zuora
+    updated_at: 2026-12-01
+  - url: https://docs.zuora.com/basics/environments/zuora-data-centers
+    updated_at: 2026-12-02

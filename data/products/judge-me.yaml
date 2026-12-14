@@ -1,0 +1,36 @@
+id: judge-me
+name: Judge.me
+categories: [marketing]
+types: [customer-reviews]
+kind: service
+operator: judge-me-ltd
+website: https://judge.me
+description: Product review and email app for Shopify stores.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://judge.me/help/en/articles/8390001-list-of-judge-me-s-sub-processors", updated_at: 2026-12-02 }]
+  - org: mongodb
+    role: hosting
+    data: content
+    sources: [{ url: "https://judge.me/help/en/articles/8390001-list-of-judge-me-s-sub-processors", updated_at: 2026-12-02 }]
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources: [{ url: "https://judge.me/help/en/articles/8390001-list-of-judge-me-s-sub-processors", updated_at: 2026-12-02 }]
+  - org: intercom
+    role: support
+    data: content
+    sources: [{ url: "https://judge.me/help/en/articles/8390001-list-of-judge-me-s-sub-processors", updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Judge.me says its servers run on Heroku and AWS technology, with no region named. Its sub-processor list (help article 8390001, no revision date given) shows storage per vendor: Amazon Web Services hosts data stores and app hosting with stated storage location United States, and MongoDB Cloud hosts user-generated content in the United States."
+sources:
+  - url: https://apps.shopify.com/judgeme
+    updated_at: 2026-12-01
+  - url: https://judge.me/help/en/articles/8390001-list-of-judge-me-s-sub-processors
+    updated_at: 2026-12-02

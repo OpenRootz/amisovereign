@@ -1,0 +1,18 @@
+id: fortimail-cloud
+name: FortiMail Cloud
+categories: [security]
+types: [email-security]
+kind: service
+operator: fortinet
+website: https://www.fortinet.com
+description: Cloud-hosted FortiMail email security gateway from Fortinet.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Fortinet privacy page says its data centres for processor data are located primarily in Canada, but it does not say that FortiMail Cloud stores customer mail there. 'Primarily' is a partial statement. No FortiMail Cloud sub-processor list is published. Hosting is not recorded; FortiCloud offers region options."
+sources:
+  - url: https://www.fortinet.com/corporate/about-us/privacy
+    updated_at: 2026-12-01

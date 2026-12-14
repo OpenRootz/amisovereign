@@ -1,0 +1,20 @@
+id: smokeball
+name: Smokeball
+categories: [legal]
+types: [law-practice]
+kind: service
+operator: smokeball
+website: https://smokeball.com
+description: Legal practice management software for law firms with document automation and time tracking.
+hosting: [GB, US, AU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy (international transfers section): 'Our servers and the Smokeball Group companies are located in the United Kingdom, the United States, and Australia.' Third-party providers operate in the UK, US, Australia and Japan. Per-customer region choice and cloud provider are not stated; add-on sub-processors are listed only in product documentation."
+sources:
+  - url: https://smokeball.com/about
+    updated_at: 2026-11-25
+  - url: https://smokeball.com/privacy
+    updated_at: 2026-11-26

@@ -1,0 +1,19 @@
+id: correos
+name: Correos
+brands: [Correos Express]
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: correos
+website: https://www.correos.es
+description: "Spanish national postal service and parcel delivery (Correos Express subsidiary), wholly state-owned through SEPI."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The web privacy and data protection policy pages name only the Madrid controller address and no storage location. No sub-processor list is published; the only related document is a 2020 regulatory one. Hosting locations are not documented in public sources."
+sources:
+  - url: https://en.wikipedia.org/wiki/Correos
+    updated_at: 2026-12-01

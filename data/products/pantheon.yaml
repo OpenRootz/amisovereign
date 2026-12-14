@@ -1,0 +1,28 @@
+id: pantheon
+name: Pantheon
+brands: [Pantheon WebOps]
+categories: [hosting]
+types: [managed-wordpress]
+kind: service
+operator: pantheon-systems
+website: https://pantheon.io
+description: WebOps hosting platform for websites built on Drupal, WordPress and other content management systems, running on Google Cloud.
+hosting: [CA, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://pantheon.io/blog/announcing-general-availability-australia-canada-and-european-union-regions
+        updated_at: 2026-12-01
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The 2019 announcement says customers can choose European, Canadian or Australian regions for data storage. The EU country is not named, so it is left out. Current region availability (and US regions) is not confirmed."
+sources:
+  - url: https://pantheon.io/blog/announcing-general-availability-australia-canada-and-european-union-regions
+    updated_at: 2026-12-01
+  - url: https://pantheon.io/product/global-regions
+    updated_at: 2026-12-01

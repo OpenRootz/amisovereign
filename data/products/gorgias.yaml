@@ -1,0 +1,22 @@
+id: gorgias
+name: Gorgias
+categories: [support]
+types: [help-desk]
+kind: service
+operator: gorgias-inc
+website: https://www.gorgias.com
+description: "Help desk for e-commerce merchants."
+hosting: [US, EU, AU]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://www.gorgias.com/legal/list-of-data-subprocessors, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Sub-processor page lists Google Cloud Platform in the US, EU and Australia; the EU country is not named."
+sources:
+  - url: https://www.gorgias.com/legal/list-of-data-subprocessors
+    updated_at: 2026-11-25

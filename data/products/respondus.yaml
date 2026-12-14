@@ -1,0 +1,19 @@
+id: respondus
+name: Respondus
+brands: [Respondus LockDown Browser, Respondus Monitor]
+categories: [education]
+types: [exam-proctoring]
+kind: software
+operator: respondus-inc
+website: https://web.respondus.com
+description: Exam authoring tool and LockDown Browser for locked-down online testing.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Treated as software because LockDown Browser is installed on student devices; the cloud-hosted monitoring component is not documented separately. Redmond, Washington."
+sources:
+  - url: https://web.respondus.com/legal/
+    updated_at: 2026-11-25

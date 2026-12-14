@@ -1,0 +1,27 @@
+id: cargowise
+name: CargoWise
+categories: [shipping]
+types: [freight-software]
+kind: service
+operator: wisetech-global
+website: https://www.wisetechglobal.com
+description: Cloud logistics and freight-forwarding software suite (customs, booking, accounting) run by WiseTech Global.
+hosting: [DE, US, AU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "The FY25 SOC 3 report names AWS for client data storage. Third-party analysis also lists Microsoft Azure, Equinix and Alibaba Cloud (China, Saudi Arabia instances); this is not confirmed in primary text."
+    sources:
+      - url: https://www.wisetechglobal.com/media/ihvndig3/fy25-wtg-cargowise-soc-3-type-2-report.pdf
+        updated_at: 2026-11-25
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy help centre says WiseTech has data centres in Germany, the United States and Australia. The SOC 3 report reportedly also names Sydney, Chicago, Hamburg and China/Saudi Arabia customer-domain hosting, so the hosting list is approximate."
+sources:
+  - url: https://www.wisetechglobal.com/legal/privacy-help-center/
+    updated_at: 2026-11-25
+  - url: https://www.wisetechglobal.com/media/ihvndig3/fy25-wtg-cargowise-soc-3-type-2-report.pdf
+    updated_at: 2026-11-25

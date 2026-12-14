@@ -1,0 +1,28 @@
+id: jivochat
+name: JivoChat
+categories: [support]
+types: [live-chat]
+kind: service
+operator: llc-tecnology-distribution-ltda
+website: https://www.jivochat.com
+description: Business live chat and messenger for websites and social channels.
+hosting: []
+dependencies:
+  - org: ovhcloud
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.jivochat.com/terms/", updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The terms list OVHCloud for web hosting and Voximplant for telephony; Google (Translate) is also named. The terms give no country or region for data storage. The security page says JivoChat uses OVHCloud data centres in the US, South-East Asia and the EU and that 'Service Data may be stored in any region', and the privacy policy says EEA residents' data is stored in the EEA. Both are 'may' or per-group wording, so hosting is not recorded. OVHCloud is a hosting dependency. The App Store developer name (JivoSite Inc.) differs from the operator named in the terms. No sub-processor list is published."
+sources:
+  - url: https://www.jivochat.com/terms/
+    updated_at: 2026-12-02
+  - url: https://www.jivochat.com/
+    updated_at: 2026-12-02
+  - url: https://www.jivochat.com/security/
+    updated_at: 2026-12-05
+  - url: https://www.jivochat.com/files/privacy_policy.pdf
+    updated_at: 2026-12-05

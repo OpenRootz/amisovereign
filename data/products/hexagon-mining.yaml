@@ -1,0 +1,21 @@
+id: hexagon-mining
+name: Hexagon Mining
+brands: [HxGN MinePlan, Hexagon MinePlan]
+categories: [mining]
+types: [mine-planning]
+kind: software
+operator: hexagon
+website: https://hexagon.com/products/product-groups/hxgn-mineplan
+description: HxGN MinePlan mine planning software suite (3D design, scheduling, block modelling, evaluation) from Hexagon's Mining division.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Product line name is HxGN MinePlan; the Mining division is part of Hexagon AB. Deployment model is not documented."
+sources:
+  - url: https://hexagon.com/products/product-groups/hxgn-mineplan
+    updated_at: 2026-11-25
+  - url: https://hexagon.com/products/hxgn-mineplan-quarry-pro
+    updated_at: 2026-11-25

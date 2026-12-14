@@ -1,0 +1,41 @@
+id: lumapps
+name: "LumApps"
+brands: [Beekeeper]
+categories: [knowledge]
+types: [employee-app]
+kind: service
+operator: lumapps
+website: https://www.lumapps.com
+description: "Employee intranet and communication platform; includes the Beekeeper frontline worker app since the 2025 merger."
+hosting: [EU, US, CH]
+hosting_mode: customer-choice
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    notes: "Google Cloud (Google Ireland Limited); EU or US"
+    sources: [{ url: "https://legal.lumapps.com/legal/lumapps-subcontractors-and-sub-processors?lang=en", updated_at: 2026-12-02 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: "Azure option, EU"
+    sources: [{ url: "https://legal.lumapps.com/legal/lumapps-subcontractors-and-sub-processors?lang=en", updated_at: 2026-12-02 }]
+  - org: datadog
+    role: other
+    data: metadata
+    notes: "Monitoring (logs), EU"
+    sources: [{ url: "https://legal.lumapps.com/legal/lumapps-subcontractors-and-sub-processors?lang=en", updated_at: 2026-12-02 }]
+  - org: zendesk
+    role: support
+    data: metadata
+    sources: [{ url: "https://legal.lumapps.com/legal/lumapps-subcontractors-and-sub-processors?lang=en", updated_at: 2026-12-02 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Customers choose Google Cloud (EU or US) or Microsoft Azure (EU). Beekeeper frontline customers: data centres in the EU, US or Switzerland. LumApps and Beekeeper announced an agreement to combine in July 2025."
+sources:
+  - url: https://legal.lumapps.com/legal/lumapps-subcontractors-and-sub-processors?lang=en
+    updated_at: 2026-12-02
+  - url: https://www.lumapps.com/insights/news/lumapps-and-beekeeper-to-join-forces-creating-the-leading-employee-experience-platform-for-the-future-of-work
+    updated_at: 2026-12-02

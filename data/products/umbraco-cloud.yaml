@@ -1,0 +1,37 @@
+id: umbraco-cloud
+name: Umbraco Cloud
+brands: [Umbraco Cloud]
+categories: [cms]
+types: [cms]
+kind: service
+operator: umbraco-as
+website: https://umbraco.com
+description: Managed hosting and deployment service for the Umbraco content management system, run by Umbraco A/S.
+hosting: [NL, SE, US, GB, AU, CA]
+hosting_mode: customer-choice
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://umbraco.com/trust-center/privacy-and-umbraco/gdpr-and-umbraco/third-party-suppliers/, updated_at: 2026-11-25 }]
+  - org: cloudflare
+    role: cdn
+    data: content
+    notes: CDN caching of public site traffic.
+    sources: [{ url: https://umbraco.com/trust-center/privacy-and-umbraco/gdpr-and-umbraco/third-party-suppliers/, updated_at: 2026-11-25 }]
+  - org: twilio
+    role: email-delivery
+    data: metadata
+    notes: Email delivery via SendGrid, US data centre.
+    sources: [{ url: https://umbraco.com/trust-center/privacy-and-umbraco/gdpr-and-umbraco/third-party-suppliers/, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [umbraco-cms]
+notes: Azure regions per Umbraco supplier table - EU West (Netherlands), US East, UK South, plus Australia East and Canada options added later. Overflow regions stay within the same jurisdiction. Sub-processor table lists Azure data centre location as "USA" in one column, which conflicts with the regional setup; treated as regional.
+sources:
+  - url: https://umbraco.com/trust-center/privacy-and-umbraco/gdpr-and-umbraco/third-party-suppliers/
+    updated_at: 2026-11-25
+  - url: https://umbraco.com/blog/umbraco-cloud-expands-with-us-regional-hosting/
+    updated_at: 2026-11-25

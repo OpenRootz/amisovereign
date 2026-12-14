@@ -1,0 +1,21 @@
+id: bandcamp
+name: Bandcamp
+categories: [social]
+kind: service
+operator: songtradr
+website: https://bandcamp.com
+description: Online music store and artist platform, owned by Songtradr since September 2023.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Sold by Epic Games to Songtradr in September 2023 per Wikipedia and press reports. Storage locations and Songtradr's legal seat and owners are not confirmed. The privacy policy (bandcamp.com/privacy_shield; the Data Transfers section of bandcamp.com/privacy repeats it) says data 'may be transferred to or stored in the United States or other countries'. This is a may-statement, and no hosting provider or sub-processor list is named, so hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/Bandcamp
+    updated_at: 2026-12-01
+  - url: https://www.musicradar.com/news/bandcamp-epic-games-songtradr
+    updated_at: 2026-12-01
+  - url: https://www.bandcamp.com/privacy
+    updated_at: 2026-12-02

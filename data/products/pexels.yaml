@@ -1,0 +1,22 @@
+id: pexels
+name: Pexels
+categories: [fonts-media]
+types: [stock-media]
+kind: service
+operator: canva-germany-gmbh
+website: https://www.pexels.com
+description: Free stock photo and video library.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: none
+notes: "Terms state Pexels is 'a Canva Germany GmbH brand' and German law governs. The privacy policy says information 'will be stored and processed in the United States, Australia, Singapore, the European Union, United Kingdom, Philippines and New Zealand and any other country', with no provider named. The list is open-ended, so hosting is not recorded."
+sources:
+  - url: https://www.pexels.com/terms-of-service/
+    updated_at: 2026-12-01
+  - url: https://www.pexels.com/imprint/
+    updated_at: 2026-12-01
+  - url: https://www.pexels.com/privacy-policy/
+    updated_at: 2026-12-02

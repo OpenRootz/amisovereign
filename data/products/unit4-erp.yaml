@@ -1,0 +1,29 @@
+id: unit4-erp
+name: Unit4 ERP
+brands: [Unit4 Business World]
+categories: [erp]
+types: [erp]
+kind: service
+operator: unit4-group
+website: https://www.unit4.com
+description: People-centric ERP for professional services, public sector and mid-market, marketed as cloud.
+hosting: [IE, NL, US, CA, GB, SG, HK, AU, NO, SE]
+hosting_mode: customer-choice
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: "Unit4 ERP CR cloud service description (2026 Q1) says Unit4 SaaS is deployed on Microsoft Azure or a Nordic data centre operated by Conapto AB. Stated for the ERP CR product; Business World not confirmed."
+    sources: [{ url: "https://info.unit4.com/rs/400-HYB-295/images/Unit4-ERP-CR-Cloud-Service-Description-V.2026.Q1.pdf", updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "On-premise availability is not confirmed. Owner TA Associates is reportedly exploring a sale (2025). Unit4 service descriptions for related products place customer data in a geopolitical zone (examples: Norway, Sweden, EU with Dublin, UK, US, Australia, Canada); zone assignment is at Unit4's discretion and may change. Business World zones are not confirmed, so hosting is not recorded. The cloud service description (ERP CR, 2026 Q2) says Unit4 SaaS runs on Microsoft Azure (or the Nordic Conapto AB facility in Sweden). Data stays in the customer's geopolitical zone, with primary/DR sites: EU (Dublin/Amsterdam), USA (Texas/Illinois), Canada (Quebec City/Toronto), UK (London/Cardiff), Asia (Singapore/Hong Kong), Australia, Norway and Sweden; Unit4 picks the site within a zone. Conapto AB is not listed as a dependency."
+sources:
+  - url: "https://en.wikipedia.org/wiki/Unit4"
+    updated_at: 2026-11-25
+  - url: "https://news.bloomberglaw.com/private-equity/ta-is-said-to-consider-4-billion-sale-of-software-firm-unit4"
+    updated_at: 2026-11-25
+  - url: "https://info.unit4.com/rs/400-HYB-295/images/Unit4-ERP-CR-Cloud-Service%20Description-V.2026.Q2.pdf"
+    updated_at: 2026-11-26

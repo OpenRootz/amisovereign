@@ -1,0 +1,21 @@
+id: toll
+name: "Toll"
+brands: [Toll Group, Toll Express]
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: toll-group
+website: https://www.toll.com.au
+description: "Australian-headquartered transport and parcel company, a subsidiary of Japan Post since 2015."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The company website domain is not confirmed on the page. The tollgroup.com privacy page states no storage country or hosting provider. No Toll sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/Toll_Group
+    updated_at: 2026-12-01
+  - url: https://www.tollgroup.com/privacy
+    updated_at: 2026-12-02

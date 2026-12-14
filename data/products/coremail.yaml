@@ -1,0 +1,18 @@
+id: coremail
+name: Coremail
+categories: [mailbox]
+types: [mail-server]
+kind: software
+operator: guangdong-yingshi-computer
+website: https://www.coremail.cn
+description: Chinese enterprise mail system (XT6 and cloud enterprise mailbox) sold as deployable software and cloud service.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Product page describes containerised deployment. Cloud hosting locations not stated; ownership of the operator not stated."
+sources:
+  - url: https://www.coremail.cn/
+    updated_at: 2026-12-02

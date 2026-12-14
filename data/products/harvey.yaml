@@ -1,0 +1,30 @@
+id: harvey
+name: Harvey
+brands: [Harvey AI]
+categories: [legal]
+types: [legal-ai]
+kind: service
+operator: harvey
+website: https://www.harvey.ai
+description: Generative AI assistant and workflow platform for law firms and legal departments.
+hosting: [US, EU, CH, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.harvey.ai/security", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says personal data may be transferred to servers in the US or other countries, and points to a Trust Center sub-processor list (not confirmed). Customer data storage locations not confirmed. Harvey hosts on Microsoft Azure; customers select a processing location in the US, the EU and Switzerland, or Australia (EU country not named), and sub-processors follow the selected location."
+sources:
+  - url: "https://www.harvey.ai/privacy"
+    updated_at: 2026-11-25
+  - url: "https://www.harvey.ai/trust"
+    updated_at: 2026-11-25
+  - url: "https://www.harvey.ai/legal/subprocessors"
+    updated_at: 2026-11-26
+  - url: "https://www.harvey.ai/security"
+    updated_at: 2026-11-26

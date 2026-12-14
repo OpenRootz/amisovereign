@@ -1,0 +1,20 @@
+id: processwire
+name: "ProcessWire"
+categories: [cms]
+types: [cms]
+kind: software
+website: https://processwire.com
+description: "Self-hosted content management system with an API."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MPL-2.0
+self_hostable: true
+data_export: unknown
+notes: "Open-source project; no legal entity is named."
+sources:
+  - url: https://processwire.com/about/license/
+    updated_at: 2026-12-14
+  - url: https://processwire.com/
+    updated_at: 2026-12-14

@@ -1,0 +1,26 @@
+id: gmail
+name: Gmail
+categories: [mailbox]
+types: [email-provider]
+kind: service
+operator: google
+website: https://mail.google.com
+description: Google's email service.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: "Export: Google Takeout includes Email; archive types zip or tgz; labels are kept in X-Gmail-Labels headers in the export; partial date-range export is not supported. Google operates data centres in about 19 countries (datacenters.google), but Gmail-specific storage locations for consumer accounts are not documented. The Google Workspace data regions help page (support.google.com/a/answer/9223653) lets Workspace admins choose United States or Europe for data at rest, covering Gmail subject line, body, senders, recipients and attachments. This applies to organisation accounts on eligible editions, not to consumer Gmail, and processing location is narrower (Enterprise Plus only). Google's Workspace sub-processor list (Core Services) names Google data-centre operations but gives no storage country. Hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/Gmail
+    updated_at: 2026-11-25
+  - url: https://datacenters.google/locations/
+    updated_at: 2026-11-25
+  - url: https://support.google.com/accounts/answer/3024190
+    updated_at: 2026-11-25
+  - url: https://support.google.com/a/answer/9223653
+    updated_at: 2026-11-26
+  - url: https://workspace.google.com/terms/subprocessors/
+    updated_at: 2026-12-02

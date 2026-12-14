@@ -1,0 +1,20 @@
+id: newsman
+name: NewsMAN
+categories: [email-sending, marketing]
+types: [newsletter, marketing-automation]
+kind: service
+operator: dazoot-software
+website: https://www.newsman.com
+description: Email newsletter and marketing automation SaaS run by a Bucharest company.
+hosting: [EU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Terms and privacy policy name SC Dazoot Software SRL as the provider and Romanian/EU law as governing. The privacy policy says data is kept on protected servers and that hosting is outsourced to specialised companies in the European Union (none named), so hosting is EU. Payment processors named in the privacy policy (Netopia MobilPay, Stripe) are not listed as dependencies because they do not handle newsletter content."
+sources:
+  - url: https://www.newsman.com/terms
+    updated_at: 2026-12-02
+  - url: https://www.newsman.com/privacy
+    updated_at: 2026-12-02

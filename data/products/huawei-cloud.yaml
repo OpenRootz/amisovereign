@@ -1,0 +1,21 @@
+id: huawei-cloud
+name: Huawei Cloud
+categories: [hosting]
+types: [cloud-platform]
+kind: service
+operator: huawei-technologies
+website: https://www.huaweicloud.com
+description: Cloud computing platform of Huawei, operated in many regions worldwide.
+hosting: [HK, SG, ZA, SA, TR]
+hosting_mode: customer-choice
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "Partial list from Huawei Cloud's supported-regions pages (Hong Kong, Singapore, Johannesburg, Riyadh, Istanbul). Mainland China and other regions are not covered, and a Dubai region is not confirmed."
+sources:
+  - url: https://support.huaweicloud.com/intl/en-us/productdesc-cc/cc_01_0004.html
+    updated_at: 2026-12-01
+  - url: https://www.huaweicloud.com/intl/en-us/global/
+    updated_at: 2026-12-01

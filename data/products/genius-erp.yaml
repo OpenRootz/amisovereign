@@ -1,0 +1,23 @@
+id: genius-erp
+name: Genius ERP
+brands: [Cogismaq Genius ERP]
+categories: [erp]
+types: [erp]
+kind: service
+operator: genius-solutions
+website: https://www.geniuserp.com
+description: Manufacturing-focused ERP software for build-to-order manufacturers, developed by Genius Solutions in Quebec.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Deployment model (cloud vs on-premise) and data hosting locations are not stated in the vendor's public documents; a Cloud ERP page exists on the vendor site (geniuserp.com/cloud-erp) and names no hosting location, so it is treated as a service on that basis. The vendor privacy policy names no hosting location or sub-processors; the French version names no storage country, data centre or hosting provider, only that data transferred outside Quebec is Genius's responsibility. Third-party listings say the vendor handles cloud hosting for its GearUP product, without a location. No Genius ERP sub-processor list is published."
+sources:
+  - url: https://www.geniuserp.com/?p=505
+    updated_at: 2026-11-25
+  - url: https://www.geniuserp.com/politique-de-confidentialite/
+    updated_at: 2026-11-25
+  - url: https://en.everybodywiki.com/Genius_Solutions
+    updated_at: 2026-11-25

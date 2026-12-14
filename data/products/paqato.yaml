@@ -1,0 +1,18 @@
+id: paqato
+name: PAQATO
+categories: [shipping]
+types: [parcel-tracking, returns]
+kind: service
+operator: paqato-gmbh
+website: https://www.paqato.com
+description: Post-purchase software for online shops that sends shipping notifications, hosts tracking pages, monitors shipments and runs a returns portal, connected to over 140 shipping providers.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Site states that hosting is in Germany. Part of the easybill group per the site; easybill ownership is not confirmed. Sub-processors are not documented."
+sources:
+  - url: https://www.paqato.com/
+    updated_at: 2026-12-01

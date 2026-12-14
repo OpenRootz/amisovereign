@@ -1,0 +1,23 @@
+id: evisit
+name: eVisit
+categories: [healthcare]
+types: [telehealth]
+kind: service
+operator: evisit
+website: https://www.evisit.com
+description: Virtual care and telehealth platform for providers and health systems.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "eVisit's newsroom says its Virtual Care Platform resides on AWS. No region is stated."
+    sources: [{ url: "https://evisit.com/?p=12294", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names no hosting location or sub-processors. The AWS region is not stated in any source. An archived privacy policy also names no hosting location or sub-processor. No sub-processor list is published; the only related material is older contract terms with no list, and a help article on geoblocking is not a storage statement. Use with providers requires a HIPAA business associate agreement with eVisit, per its terms. Hosting is not recorded."
+sources:
+  - url: https://www.evisit.com/privacy-policy
+    updated_at: 2026-11-25

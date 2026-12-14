@@ -1,0 +1,17 @@
+id: argus-enterprise
+name: ARGUS Enterprise
+categories: [real-estate]
+kind: software
+operator: altus-group
+website: https://www.altusgroup.com
+description: Commercial real estate valuation, cash-flow and investment analysis software, also offered in a cloud-supported version.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Desktop application; data stays with the installing customer unless the cloud-supported version is used. Cloud hosting regions are not documented."
+sources:
+  - url: https://en.wikipedia.org/wiki/Altus_Group
+    updated_at: 2026-11-25

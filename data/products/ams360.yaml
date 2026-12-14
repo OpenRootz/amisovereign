@@ -1,0 +1,21 @@
+id: ams360
+name: AMS360
+brands: [Vertafore AMS360]
+categories: [insurance]
+types: [insurance-broker]
+kind: service
+operator: vertafore
+website: https://www.vertafore.com
+description: Agency management system for insurance agencies, made by Vertafore.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Vertafore privacy notice does not cover data processed for customers as a service provider, so AMS360 data locations are not confirmed. Its statement 'Data entered on our website are transferred to a server in the U.S.' concerns the vendor website, not AMS360 customer data. Vertafore says it is moving its products to AWS, and an AMS360 datasheet mentions a secure data centre without naming a provider or location. AWS for AMS360 itself is not confirmed. A 2025 trade article on Vertafore's Sircon platform moving to AWS does not mention AMS360 and names no region, and a 2019 AWS press item says Vertafore chose AWS as preferred provider; neither is relied on. No sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://www.vertafore.com/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://www.vertafore.com/resources/blog/vertafore-and-amazon-web-services
+    updated_at: 2026-11-26

@@ -1,0 +1,17 @@
+id: jetpack
+name: Jetpack
+categories: [cms]
+kind: software
+operator: automattic
+website: https://jetpack.com
+description: WordPress plugin from Automattic that adds features to the site and connects it to Automattic services.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+self_hostable: true
+data_export: unknown
+notes: "WordPress.org author line is Automattic. Data flows of the hosted service are not documented, so no dependencies are listed. Licence not documented."
+sources:
+  - url: https://wordpress.org/plugins/jetpack/
+    updated_at: 2026-12-01

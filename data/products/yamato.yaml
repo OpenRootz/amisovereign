@@ -1,0 +1,21 @@
+id: yamato
+name: Yamato Transport
+brands: [Kuroneko Yamato, Kuroneko Yamato Takkyubin]
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: yamato-transport
+website: https://www.kuronekoyamato.co.jp
+description: "Parcel delivery service (Kuroneko Yamato) of Yamato Transport Co., Ltd., operating subsidiary of listed Yamato Holdings."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "No controlling shareholder is identified. The kuronekoyamato.co.jp English privacy page names only the Tokyo operator address, and the Yamato Holdings GDPR policy names no storage location, so hosting is not recorded. No Yamato Transport sub-processor list is published."
+sources:
+  - url: https://en.wikipedia.org/wiki/Yamato_Transport
+    updated_at: 2026-12-01
+  - url: https://www.kuronekoyamato.co.jp/en/privacy/
+    updated_at: 2026-12-02

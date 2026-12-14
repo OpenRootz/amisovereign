@@ -1,0 +1,20 @@
+id: xenforo
+name: XenForo
+categories: [cms]
+types: [forum]
+kind: software
+operator: xenforo-limited
+website: https://xenforo.com
+description: Commercial forum and community software, installed and run by the forum owner (XenForo Cloud is also offered by the vendor).
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Developed by XENFORO LIMITED (England). Proprietary licence. Hosting for XenForo Cloud (operated by the vendor) is not documented in public sources."
+sources:
+  - url: https://find-and-update.company-information.service.gov.uk/company/07294282
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/XenForo
+    updated_at: 2026-12-01

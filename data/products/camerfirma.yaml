@@ -1,0 +1,18 @@
+id: camerfirma
+name: Camerfirma
+categories: [certificates]
+types: [tls-certificates]
+kind: service
+operator: camerfirma
+website: https://www.camerfirma.com
+description: Spanish eIDAS-qualified certificate authority issuing company, personal and server certificates.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site says the Chambers of Commerce take part in the company; stakes are not stated, so no owner is recorded. Camerfirma publishes no sub-processor list, so hosting is not recorded. A third-party list naming Camerfirma for another vendor does not apply."
+sources:
+  - url: https://www.camerfirma.com/
+    updated_at: 2026-12-01

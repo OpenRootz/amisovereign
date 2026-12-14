@@ -1,0 +1,26 @@
+id: humi
+name: Humi
+categories: [hr]
+types: [hr-suite]
+kind: service
+operator: employment-hero
+website: https://www.humi.ca
+description: Canadian HR and payroll software, now part of Employment Hero.
+hosting: [CA]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.humi.ca/about-us
+        updated_at: 2026-11-25
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Site states Humi customer data is stored on AWS servers in Canada. Acquired by Employment Hero (announced 8 January 2025, expected to close January 2025) and continuing as a Canadian-operated brand."
+sources:
+  - url: https://www.humi.ca/about-us
+    updated_at: 2026-11-25
+  - url: https://www.businesswire.com/news/home/20250108513763/en/Humi-Acquired-by-Employment-Hero-to-Provide-a-Comprehensive-and-Localized-Solution-for-Canadian-Businesses
+    updated_at: 2026-11-26

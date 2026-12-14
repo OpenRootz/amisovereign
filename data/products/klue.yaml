@@ -1,0 +1,17 @@
+id: klue
+name: Klue
+categories: [marketing]
+kind: service
+operator: klue
+website: https://klue.com
+description: Competitive intelligence and enablement platform for B2B revenue teams.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Sprout Social's trust portal reports a 2026 incident in which Klue exposed data in Sprout's Salesforce CRM. The privacy page says 'Your information is maintained and processed by us and our third-party service providers in Canada, the United States, and elsewhere' and that information 'may be ... stored in other jurisdictions'. This is a partial list with 'elsewhere' and may-wording, so it is only mentioned here. The DPA at klue.com/terms approves sub-processors only by a link to a sub-processor page that shows no list. The sub-processor notifications page names no region. Hosting is not recorded."
+sources:
+  - url: https://klue.com/llm-info
+    updated_at: 2026-11-25

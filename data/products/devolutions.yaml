@@ -1,0 +1,20 @@
+id: devolutions
+name: Remote Desktop Manager
+brands: [Devolutions Remote Desktop Manager, RDM]
+categories: [identity]
+kind: software
+operator: devolutions
+website: https://devolutions.net
+description: Desktop application for managing remote connections and shared credentials, from Devolutions.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Installed desktop app. Devolutions Hub Business is a cloud-hosted data source for shared credentials, not covered here; its hosting locations are not confirmed."
+sources:
+  - url: https://devolutions.net/company/about
+    updated_at: 2026-11-25
+  - url: https://devolutions.net/remote-desktop-manager/
+    updated_at: 2026-12-14

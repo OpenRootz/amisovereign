@@ -1,0 +1,24 @@
+id: braintree
+name: Braintree
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: braintree
+website: https://www.braintreepayments.com
+description: Payment gateway and processing platform owned by PayPal.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://en.wikipedia.org/wiki/Braintree_(company)
+    updated_at: 2026-11-25
+  - url: https://braintree.gitbook.io/in-person/reference/paypal-braintree-sub-processors
+    updated_at: 2026-11-26
+  - url: https://www.paypal.com/us/legalhub/braintree/braintree-privacy-policy
+    updated_at: 2026-11-26
+  - url: https://developer.paypal.com/braintree/in-person/reference/paypal-braintree-sub-processors/
+    updated_at: 2026-12-02
+notes: "Braintree is a PayPal service. Its privacy, data-protection and product pages name no storage countries, regions or sub-processors; the Braintree sub-processor URL redirects to the PayPal product page. PayPal's sub-processor list for the Braintree In-Person feature (not the whole service) names AWS and Splunk, both with US location and no region. Hosting is not recorded. Export is not confirmed."

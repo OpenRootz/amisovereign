@@ -1,0 +1,23 @@
+id: passbolt
+name: Passbolt
+brands: [Passbolt Community Edition]
+categories: [identity]
+types: [password-manager]
+kind: software
+operator: passbolt-sa
+website: https://www.passbolt.com
+description: Open-source team password manager that you host yourself.
+hosting: []
+dependencies: []
+encryption: e2e
+open_source: open-core
+license: AGPL-3.0
+self_hostable: true
+related: [passbolt-cloud]
+data_export: open-format
+notes: Open-core; the Pro and Cloud editions are commercial. Hosted service is a separate product (passbolt-cloud).
+sources:
+  - url: https://www.passbolt.com/privacy
+    updated_at: 2026-11-30
+  - url: https://www.passbolt.com/terms
+    updated_at: 2026-11-30

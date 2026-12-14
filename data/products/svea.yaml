@@ -1,0 +1,20 @@
+id: svea
+name: Svea
+categories: [payments]
+types: [buy-now-pay-later]
+kind: service
+operator: svea-bank-ab
+website: https://www.svea.com
+description: Swedish bank offering invoice and instalment payment solutions for online merchants and consumers.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Ownership of Svea Bank AB not confirmed. The German privacy page says the bank strives to process data within the EU/EEA but may use group companies or providers outside it, with no storage location stated, so hosting is not recorded. The Impressum (Svea Bank AB, Solna, Sweden) is the operator source. No Svea sub-processor list is published."
+sources:
+  - url: https://www.svea.com/de-de/uber-uns/impressum
+    updated_at: 2026-12-01
+  - url: https://www.svea.com/de-de/uber-uns/datenschutz
+    updated_at: 2026-12-02

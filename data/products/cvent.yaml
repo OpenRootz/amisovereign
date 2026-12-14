@@ -1,0 +1,21 @@
+id: cvent
+name: Cvent
+categories: [hospitality]
+kind: service
+operator: cvent
+website: https://www.cvent.com
+description: Event management and meeting planning software, including event registration and venue sourcing.
+hosting: [US, DE, IE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.cvent.com/en/trust, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Trust FAQ says customer data is stored in AWS US-East and US-West for North American customers and AWS Frankfurt and Dublin for EU and other customers (region by customer location, not chosen).
+sources:
+  - url: https://www.cvent.com/en/trust
+    updated_at: 2026-11-25

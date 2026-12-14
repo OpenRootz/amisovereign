@@ -1,0 +1,20 @@
+id: translatepress
+name: TranslatePress
+categories: [cms]
+types: [site-translation]
+kind: software
+operator: cozmoslabs-dev-srl
+website: https://translatepress.com
+description: WordPress multilingual translation plugin installed on the site; free version listed on WordPress.org.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+self_hostable: true
+data_export: unknown
+notes: "Vendor is Cozmoslabs; operator is the Romanian company Cozmoslabs Dev SRL, matched by register name only. The licence is not recorded."
+sources:
+  - url: https://wordpress.org/plugins/translatepress-multilingual/
+    updated_at: 2026-12-01
+  - url: https://translatepress.com/
+    updated_at: 2026-12-01

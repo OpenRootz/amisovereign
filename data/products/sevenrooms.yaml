@@ -1,0 +1,26 @@
+id: sevenrooms
+name: SevenRooms
+categories: [hospitality]
+types: [restaurant-reservations]
+kind: service
+operator: sevenrooms
+website: https://sevenrooms.com
+description: Restaurant and hospitality guest-data, reservations and CRM platform, a DoorDash company since June 2025.
+hosting: [US]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://sevenrooms.com/subprocessors/", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says servers are located around the world and that EU/UK/Swiss personal data is accessed and processed in the US; no storage regions or named hosting providers stated. Google reCAPTCHA is the only named third party. Sub-processor list (revised 2026-03-09): Google hosts servers and customer data (App Engine, Datastore, Cloud Storage, Firestore, BigQuery and others) in the United States; Anthropic and OpenAI are listed for AI."
+sources:
+  - url: "https://sevenrooms.com/privacy-policy"
+    updated_at: 2026-11-25
+  - url: "https://en.wikipedia.org/wiki/SevenRooms"
+    updated_at: 2026-11-25
+  - url: "https://sevenrooms.com/subprocessors/"
+    updated_at: 2026-11-26

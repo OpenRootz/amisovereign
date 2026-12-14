@@ -1,0 +1,21 @@
+id: kt-cloud
+name: KT Cloud
+brands: [kt cloud, 케이티클라우드]
+categories: [hosting]
+types: [cloud-platform, colocation]
+kind: service
+operator: kt-cloud-corp
+website: https://www.ktcloud.com
+description: KT Cloud is a Korean cloud, data centre and network services provider, a subsidiary of KT Corporation.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Secondary sources list Korean data centres (Gumi, Bucheon, Gimhae and others), but KT Cloud makes no statement that customer data is stored in Korea, so hosting is not recorded. The KT Corporation parent privacy policy has no location statement. No sub-processor list is published. Owner is not recorded (subsidiary per secondary sources, stake not documented)."
+sources:
+  - url: https://www.ktcloud.com/company
+    updated_at: 2026-12-02
+  - url: https://www.ddaily.co.kr/page/view/2025050215445631847
+    updated_at: 2026-12-02

@@ -1,0 +1,50 @@
+id: lawmatics
+name: Lawmatics
+categories: [legal, marketing]
+kind: service
+operator: lawmatics
+website: https://www.lawmatics.com
+description: Legal CRM and marketing automation platform for law firms (client intake, marketing, reporting).
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Cloud infrastructure and hosting, PHI and PII. Sub-processor list location: USA."
+    sources:
+      - url: https://www.lawmatics.com/subprocessors
+        updated_at: 2026-11-26
+  - org: twilio
+    role: email-delivery
+    data: content
+    notes: "SendGrid (Twilio) transactional email; sub-processor list location: USA."
+    sources:
+      - url: https://www.lawmatics.com/subprocessors
+        updated_at: 2026-11-26
+  - org: intercom
+    role: support
+    data: content
+    notes: "Customer support chat, onboarding and CRM; end-user names, emails and support messages. Sub-processor list location: USA."
+    sources:
+      - url: https://www.lawmatics.com/subprocessors
+        updated_at: 2026-11-26
+  - org: openai
+    role: ai
+    data: content
+    sources:
+      - url: https://www.lawmatics.com/subprocessors
+        updated_at: 2026-12-02
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: 'Sub-processor list (updated 17 June 2026) gives USA as the location for AWS, SendGrid and Intercom, but every row in that generic Location column reads USA (also GitHub and Slack), so it is not a stated storage location. The security page says Lawmatics is hosted on AWS with servers at ''nondescript locations'' on AWS EC2 with S3 backups, naming no country or region. The privacy policy names no regions. The terms of use (section 13) say "The Site and Services are hosted in the United States"; this covers the Services, so hosting is set to US. The sub-processor location column does not state storage locations. AWS is a dependency. OpenAI is an AI dependency.'
+sources:
+  - url: https://www.lawmatics.com/terms-of-use
+    updated_at: 2026-12-05
+  - url: https://www.lawmatics.com/subprocessors
+    updated_at: 2026-12-02
+  - url: https://www.lawmatics.com/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://www.lawmatics.com/security
+    updated_at: 2026-11-26

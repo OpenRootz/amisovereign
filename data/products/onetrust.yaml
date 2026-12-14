@@ -1,0 +1,26 @@
+id: onetrust
+name: OneTrust
+categories: [consent]
+types: [consent-management]
+kind: service
+operator: onetrust
+website: https://www.onetrust.com
+description: Privacy, consent and data governance platform, including a cookie consent module.
+hosting: [US, DE, GB, FR, CH, CA, BR, AU, SG, JP, IN, AE]
+hosting_mode: customer-choice
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: OneTrust cloud hosting is provided by Microsoft Azure, with a primary and disaster-recovery site per region.
+    sources: [{ url: "https://my.onetrust.com/articles/en_US/Knowledge/UUID-21f6bff2-1b12-8c67-e8b0-d852e36f37af", updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting region is chosen per tenant environment (US, Germany, UK, France, Switzerland, Australia, Singapore, Japan, India, UAE, Canada, Brazil); the cloud is Azure, with disaster recovery in a second site in the same country. No sub-processor list is available. Security page names OneTrust, LLC and OneTrust Technology Limited for SOC 2. Ownership is not confirmed beyond investor reports."
+sources:
+  - url: https://www.onetrust.com/news/onetrust-insight-series-a-200m/
+    updated_at: 2026-11-25
+  - url: https://my.onetrust.com/articles/en_US/Knowledge/UUID-21f6bff2-1b12-8c67-e8b0-d852e36f37af
+    updated_at: 2026-11-25

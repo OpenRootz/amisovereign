@@ -1,0 +1,40 @@
+id: odoo-online
+name: Odoo Online
+categories: [erp, crm, ecommerce]
+types: [erp, crm, online-shop]
+kind: service
+operator: odoo-sa
+website: https://www.odoo.com
+description: Odoo hosted as a SaaS service by Odoo S.A., built on the open-core Odoo platform.
+hosting: [FR, BE, NL, SE, US, CA, SG, TW, IN, SA, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    notes: Named for production and backups of Odoo Online databases in all hosting regions.
+    sources: [{ url: https://www.odoo.com/privacy, updated_at: 2026-11-26 }]
+  - org: ovhcloud
+    role: hosting
+    data: content
+    notes: Named for production and backups of Odoo Online databases.
+    sources: [{ url: https://www.odoo.com/privacy, updated_at: 2026-11-26 }]
+  - org: aws
+    role: hosting
+    data: content
+    notes: Hosts production for non-EU hosting regions only.
+    sources: [{ url: https://www.odoo.com/privacy, updated_at: 2026-11-26 }]
+encryption: at-rest
+open_source: open-core
+license: LGPL-3.0
+self_hostable: false
+data_export: unknown
+related: [odoo]
+notes: "Privacy policy table of hosting regions: Europe (production FR, BE; backups FR, NL, SE), Americas (US, Canada), Asia & Pacific (Singapore, Taiwan), Middle East & Southern Asia (India, Saudi Arabia), Oceania (Australia). Backups for non-European regions are in FR, NL and Canada, and customers cannot choose or restrict backup locations; EU customers on Odoo 19+ get EU-only backups, older EU customers still have an extra Canada backup until about Q4 2026. The region is assigned closest to the customer and a change can be requested, subject to availability. Customers can download manual backups, but export formats are not confirmed. Online hosting requires the Enterprise subscription."
+sources:
+  - url: https://www.odoo.com/privacy
+    updated_at: 2026-11-26
+  - url: https://www.odoo.com/page/odoo-online-sla
+    updated_at: 2026-11-25
+  - url: https://odoo.com/page/hosting-types
+    updated_at: 2026-11-25

@@ -1,0 +1,24 @@
+id: x
+name: X
+brands: [Twitter]
+categories: [social]
+types: [social-network]
+kind: service
+operator: x-corp
+website: https://x.com
+description: Microblogging social network formerly known as Twitter.
+hosting: [US]
+hosting_mode: fixed
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "No storage countries are recorded for X. Operator is X Corp. The xAI sub-processor list belongs to a different vendor. X Corp operates its own servers in leased data-centre space, including QTS Atlanta (1025/1033 Jefferson Street NW, Georgia; a USD 700 million AI hardware deployment) and Digital Realty in Hillsboro, Oregon, and has largely moved off AWS, Google Cloud and Oracle Cloud; no non-US storage is reported. Sources are secondary (data-centre trackers and trade press)."
+sources:
+  - url: https://en.wikipedia.org/wiki/X_(social_network)
+    updated_at: 2026-12-01
+  - url: "https://epoch.ai/data/ai-data-centers/directory/xai-qts-atlanta"
+    updated_at: 2026-12-02
+  - url: "https://www.datacenterknowledge.com/archives/2014/09/18/report-twitter-servers-get-more-data-center-space-in-atlanta"
+    updated_at: 2026-12-02

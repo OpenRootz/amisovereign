@@ -1,0 +1,20 @@
+id: oscommerce
+name: osCommerce
+categories: [ecommerce]
+types: [online-shop]
+kind: software
+operator: oscommerce-ltd
+website: https://www.oscommerce.com
+description: Long-running open-source PHP e-commerce software, now maintained by osCommerce Ltd.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+notes: "Licence is not confirmed (historically GPL), so no licence is recorded. Owner reportedly Holbi (UK), not confirmed, so no parent operator is recorded."
+sources:
+  - url: https://ecommercenews.eu/?p=28394
+    updated_at: 2026-11-25
+  - url: https://www.oscommerce.com/blog/oscommerce-as-a-free-shopping-cart
+    updated_at: 2026-11-25

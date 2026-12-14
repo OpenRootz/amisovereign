@@ -1,0 +1,20 @@
+id: claritas
+name: Claritas
+categories: [marketing]
+types: [audience-data]
+kind: service
+operator: claritas
+website: https://claritas.com
+description: Consumer segmentation and marketing data company.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Carlyle-led owners since 2017 (presumed majority). Nielsen still supplies data feeds. A third-party Acxiom list places the former Claritas entity under Nielsen. The privacy notice says 'Your personal information may be collected, used, stored, and transferred in these countries or other locations outside of your home country'. This is 'may' wording with no named storage country, so hosting is not recorded. No Claritas sub-processor list is published."
+sources:
+  - url: https://claritas.com/about/
+    updated_at: 2026-12-01
+  - url: https://www.research-live.com/article/news/carlyle-group-completes-claritas-purchase-from-nielsen/id/5016822
+    updated_at: 2026-12-01

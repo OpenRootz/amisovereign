@@ -1,0 +1,25 @@
+id: lastpass
+name: LastPass
+categories: [identity]
+types: [password-manager]
+kind: service
+operator: lastpass
+website: https://www.lastpass.com
+description: Password manager and identity service; vault data hosted on AWS in the US by default.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Vault hosting provider per LastPass community post citing a Dec 2023 hosting document: AWS us-east-1."
+    sources:
+      - url: https://community.lastpass.com/discussion/4049/i-see-one-of-the-lastpass-web-pages-that-states-the-the-password-vault-is-in-appdata-and-another-page-that-says-it-is-kept-in-the-united-states-which-is-it-where-is-the-vault-actually-kept
+        updated_at: 2026-11-25
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Spun off from GoTo in May 2024; controlled by Francisco Partners and Elliott per Wikipedia. Reported regional storage for enterprise customers (India, Australia) is not confirmed and not listed. Suffered breaches in 2011 to 2022, including a late-2022 vault breach (Wikipedia)."
+sources:
+  - url: https://en.wikipedia.org/wiki/LastPass
+    updated_at: 2026-11-25

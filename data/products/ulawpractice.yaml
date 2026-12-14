@@ -1,0 +1,31 @@
+id: ulawpractice
+name: uLawPractice
+categories: [legal]
+types: [law-practice]
+kind: service
+operator: superfluid-software
+website: https://www.ulaw.io
+description: Cloud practice management software for sole practitioners and small law firms (case, time, billing and trust accounting).
+hosting: [CA]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "DNS check: api.ulaw.io resolves to AWS IP ranges (ca-central-1). This shows where the web app is served from, not where data is stored."
+    sources:
+      - url: https://ip-ranges.amazonaws.com/ip-ranges.json
+        updated_at: 2026-11-26
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is Superfluid Software Inc. (Ottawa; founding year 2010 in one listing and 2012 in another). The privacy policy is dated 2014 and does not name hosting locations. Third-party descriptions call it cloud-based but give no data centre, hosting provider or residency location. Superfluid's own 2015 slide deck says uLawPractice.com is hosted on Canadian soil with main servers in Ottawa and backups in Montreal and Toronto. The deck is the only source, is older than 2023 and is undated on the vendor site, so hosting is set to CA as a weak statement."
+sources:
+  - url: https://www.ulaw.io/privacy
+    updated_at: 2026-11-25
+  - url: https://www.ulaw.io/
+    updated_at: 2026-11-25
+  - url: https://www.capterra.ca/software/150100/ulaw-practice
+    updated_at: 2026-11-26
+  - url: https://www.slideshare.net/ulawpractice/u-law-datasecurity
+    updated_at: 2026-11-26

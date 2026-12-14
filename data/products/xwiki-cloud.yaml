@@ -1,0 +1,26 @@
+id: xwiki-cloud
+name: XWiki Cloud
+brands: [XWiki Cloud, XWiki hosted wiki]
+categories: [knowledge]
+types: [wiki]
+kind: service
+operator: xwiki-sas
+website: https://xwiki.com
+description: Hosted XWiki wiki service run by XWiki SAS in France.
+hosting: [FR]
+dependencies:
+  - org: ovhcloud
+    role: hosting
+    data: content
+    sources: [{ url: "https://xwiki.com/en/choose-your-hosting-wiki", updated_at: 2026-11-30 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [xwiki]
+notes: "Hosting-choice page: 'Instances are hosted in France through OVHcloud-certified infrastructure.' No region or data centre named. The underlying XWiki platform is open source (LGPL-2.1)."
+sources:
+  - url: https://xwiki.com/en/choose-your-hosting-wiki
+    updated_at: 2026-11-30
+  - url: https://xwiki.com/en/legal-notice
+    updated_at: 2026-11-30

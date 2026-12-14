@@ -1,0 +1,23 @@
+id: idosell
+name: IdoSell
+brands: [IdoBooking]
+categories: [ecommerce]
+types: [online-shop]
+kind: service
+operator: iai-sa
+website: https://www.idosell.com
+description: Polish e-commerce platform for online shops and marketplaces, operated by IAI S.A.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting location is not stated on the homepage. The IdoSell privacy policy names no storage location or hosting provider, and the GDPR notice on iai-sa.com lists no recipients or storage. The GDPR FAQ (pl/faq-rodo) says data of EU customers is stored in the EU, 'currently in Poland'; this covers EU-origin shop-customer data only, not all product data, so it is only mentioned here and hosting is not recorded. Ownership by MCI Capital is per secondary sources and presumed."
+sources:
+  - url: https://www.idosell.com/en/privacy-policy/
+    updated_at: 2026-12-02
+  - url: https://www.idosell.com/
+    updated_at: 2026-12-01
+  - url: https://app.dealroom.co/companies/idosell
+    updated_at: 2026-12-01

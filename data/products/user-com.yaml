@@ -1,0 +1,22 @@
+id: user-com
+name: "User.com"
+categories: [marketing, crm]
+types: [marketing-automation, crm]
+kind: service
+operator: positive-group-france
+website: https://user.com
+description: "Marketing automation and CRM platform from Positive Group."
+hosting: [EU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The user.com legal page names no storage location, data centre, hosting provider or sub-processor; no sub-processor list is published. Contracting entity depends on the customer: Positive Group Deutschland GmbH (Germany), Positive Group Polska sp. z o.o. (Poland), Positive Group Italia S.r.l. (Italy), Positive Group France SAS in all other cases. The GDPR help article (help.user.com/en/articles/178) says under 'Regional Data Storage': 'Positive User utilizes servers located within Europe. This ensures that data collected from contacts in the European Economic Area (EEA) stays within that region.' Hosting is set to EU as a general product statement about the servers. It says 'Europe' and refers to EEA contacts, so the exact scope is unclear. The privacy policy is not covered by the cited sources."
+sources:
+  - url: https://assets.positivegroup-cdn.com/legal/user/EN_PrivacyPolicy.pdf
+    updated_at: 2026-12-02
+  - url: https://www.user.com/legal
+    updated_at: 2026-12-02
+  - url: https://help.user.com/en/articles/178-staying-gdpr-compliant-with-positive-user
+    updated_at: 2026-12-05

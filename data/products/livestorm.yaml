@@ -1,0 +1,22 @@
+id: livestorm
+name: Livestorm
+categories: [video]
+types: [webinars]
+kind: service
+operator: livestorm
+website: https://livestorm.co
+description: Webinar and online event platform, plus async video.
+hosting: [IE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://livestorm.co/legal-notice", updated_at: 2026-11-30 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Legal notice: data storage is provided by Amazon Web Services in Ireland. Sub-processor list not stated in the cited sources."
+sources:
+  - url: https://livestorm.co/legal-notice
+    updated_at: 2026-11-30

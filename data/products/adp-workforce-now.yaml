@@ -1,0 +1,20 @@
+id: adp-workforce-now
+name: ADP Workforce Now
+categories: [hr]
+types: [hr-suite]
+kind: service
+operator: adp
+website: https://www.adp.com
+description: Cloud HR, payroll and time platform for mid-sized employers.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting locations are not documented in public sources. No sub-processor list for Workforce Now is published (the ADP marketplace and insurance lists cover other products). The regional API host name api.eu.adp.com is not a storage statement. Hosting is not recorded."
+sources:
+  - url: https://www.adp.com/privacy
+    updated_at: 2026-11-25
+  - url: https://enterprisehr.us.adp.com/v4f01p/privacystatement.html
+    updated_at: 2026-11-25

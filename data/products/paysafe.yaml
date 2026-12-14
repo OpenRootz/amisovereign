@@ -1,0 +1,20 @@
+id: paysafe
+name: Paysafe
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: paysafe
+website: https://www.paysafe.com
+description: Payment processing and digital wallet services for merchants and consumers.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy (paysafe.com/en/privacy-policy) says service providers may process personal data in territories outside the EEA, without naming countries, hosting providers or a sub-processor list. The 'List of entities processing personal information' gives jurisdictions per entity, which is not a storage statement. A regional API host is the only location-like detail and is not a storage statement. Tilled's list naming Paysafe is not a Paysafe statement. Hosting is not recorded."
+sources:
+  - url: https://en.wikipedia.org/wiki/Paysafe
+    updated_at: 2026-11-25
+  - url: https://www.paysafe.com/en/privacy-policy/
+    updated_at: 2026-11-26

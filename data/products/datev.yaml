@@ -1,0 +1,20 @@
+id: datev
+name: DATEV
+categories: [accounting]
+types: [bookkeeping]
+kind: service
+operator: datev-eg
+website: https://www.datev.de
+description: German cooperative providing accounting, payroll and business software for tax advisers and businesses, with cloud platform services.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "DATEV's privacy page says customer data is held only in certified data centres in Germany. Data centres are in Nuernberg (classic and cloud-native private cloud). Public cloud is described as limited to justified exceptions (DATEV magazine, 2022). No sub-processors named. A figure of four sites (2024) conflicts with an undated CIO interview naming two data centres in Nuernberg, so the count is unresolved. Cooperative owned by its members."
+sources:
+  - url: https://www.datev.de/web/de/berufsgruppenuebergreifend/ueber-datev/das-unternehmen
+    updated_at: 2026-11-25
+  - url: https://www.datev.de/web/de/berufsgruppenuebergreifend/ueber-datev/datenschutz-und-compliance
+    updated_at: 2026-11-25

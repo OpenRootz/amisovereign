@@ -1,0 +1,22 @@
+id: discourse
+name: Discourse
+categories: [cms]
+types: [forum]
+kind: software
+operator: civilized-discourse-construction-kit
+website: https://www.discourse.org
+description: Open-source discussion forum software that you install and run on your own server.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: GPL-2.0
+self_hostable: true
+data_export: unknown
+related: [discourse-hosting]
+notes: "Hosted version run by the same company: discourse-hosting."
+sources:
+  - url: https://github.com/discourse/discourse/blob/main/LICENSE.txt
+    updated_at: 2026-12-01
+  - url: https://discourse.org/privacy
+    updated_at: 2026-12-01

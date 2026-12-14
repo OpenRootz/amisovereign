@@ -1,0 +1,24 @@
+id: vercel
+name: Vercel
+categories: [hosting]
+types: [app-platform]
+kind: service
+operator: vercel
+website: https://vercel.com
+description: Hosting platform for web frontends and serverless functions, with a global CDN.
+hosting: [SE, IN, FR, US, ZA, IE, DE, BR, HK, JP, KR, GB, SG, AU, CA]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Listed under infrastructure in Vercel's trust center sub-processor list. Vercel's full list with purposes is gated and was not confirmed."
+    sources: [{ url: "https://security.vercel.com/?itemName=legal&itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57", updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "19 compute regions (Vercel Functions default to Washington D.C.). Mainland China is not served. The DNS category relies on Vercel's own DNS product."
+sources:
+  - url: https://vercel.com/docs/regions
+    updated_at: 2026-11-25

@@ -1,0 +1,23 @@
+id: bench
+name: Bench
+brands: [Bench Accounting]
+categories: [accounting]
+types: [bookkeeping, tax-preparation]
+kind: service
+operator: bench-accounting
+website: https://www.bench.co
+description: Online bookkeeping and tax preparation service for small businesses.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy statement says the services are hosted in the United States. Sub-processors not confirmed."
+sources:
+  - url: https://www.bench.co/press-release
+    updated_at: 2026-11-26
+  - url: https://en.wikipedia.org/wiki/Bench_Accounting
+    updated_at: 2026-11-26
+  - url: https://www.bench.co/privacy
+    updated_at: 2026-11-26

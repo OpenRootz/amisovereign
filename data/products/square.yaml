@@ -1,0 +1,19 @@
+id: square
+name: Square
+brands: [Square Point of Sale]
+categories: [payments]
+types: [point-of-sale, payment-gateway]
+kind: service
+operator: block
+website: https://squareup.com
+description: Payment processing and point-of-sale software.
+hosting: [US, JP, GB]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy notice says third-party service providers process and store information in the US, Japan, the UK, the EU and other countries (EU not listed as a hosting code); no cloud provider named. Operating entity depends on country (Block, Inc. for US)."
+sources:
+  - url: https://squareup.com/us/en/legal/general/privacy
+    updated_at: 2026-11-25

@@ -1,0 +1,23 @@
+id: microsoft-outlook
+name: Microsoft Outlook
+brands: [Outlook for Windows, Outlook for Mac, Outlook mobile]
+categories: [email-client]
+types: [email-client]
+kind: software
+operator: microsoft
+website: https://support.microsoft.com/outlook/getstarted/feature-comparison-between-new-outlook-and-classic-outlook
+description: Microsoft's email client for desktop and mobile, sold as classic and new Outlook.
+hosting: []
+dependencies:
+  - org: microsoft
+    role: sync
+    data: content
+    notes: New Outlook for Windows syncs mailboxes through Microsoft services (reported; not confirmed in official docs). Classic Outlook differs.
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Two Windows clients exist. Classic Outlook (Office/MAPI) has more features; new Outlook is the rebuilt client and lacks some classic-only features such as VBA macros and PST support. Check the version in use.
+sources:
+  - url: https://support.microsoft.com/outlook/getstarted/feature-comparison-between-new-outlook-and-classic-outlook
+    updated_at: 2026-11-25

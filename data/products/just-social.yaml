@@ -1,0 +1,23 @@
+id: just-social
+name: just.social
+brands: [Just Social]
+categories: [knowledge]
+types: [employee-app]
+kind: service
+operator: just-software-ag
+website: https://www.just.social/en
+description: Employee social intranet and app for companies.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Security page says all customer systems are hosted exclusively in a German ISO 27001 data centre near Nuremberg. The privacy page names Google Workspace for company mail only."
+sources:
+  - url: https://www.just.social/en/security
+    updated_at: 2026-11-30
+  - url: https://www.just.social/en/impressum
+    updated_at: 2026-11-30
+  - url: https://www.just.social/en/datenschutz
+    updated_at: 2026-11-30

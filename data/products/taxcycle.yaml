@@ -1,0 +1,19 @@
+id: taxcycle
+name: TaxCycle
+brands: [DoxCycle, TaxFolder, ProTaxCommunity]
+categories: [accounting]
+types: [tax-preparation]
+kind: software
+operator: xero-software-canada
+website: https://www.taxcycle.com
+description: "Canadian tax preparation software for professional tax preparers, owned by Xero since 2021."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operated by Xero Software (Canada) Ltd. in Calgary. Vendor page does not state data hosting location. Kind (installed vs hosted) not confirmed."
+sources:
+  - url: https://www.taxcycle.com/
+    updated_at: 2026-11-25

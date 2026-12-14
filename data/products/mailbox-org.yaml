@@ -1,0 +1,21 @@
+id: mailbox-org
+name: mailbox.org
+brands: [mailbox]
+categories: [mailbox]
+types: [email-provider]
+kind: service
+operator: heinlein-hosting
+website: https://mailbox.org
+description: German email provider run from Berlin data centres.
+hosting: [DE]
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "FAQ says the mailbox servers are at two separate locations in Berlin and selected for German jurisdiction. Operator per legal information is Heinlein Hosting GmbH. Sub-processors are not stated in the cited sources."
+sources:
+  - url: https://kb.mailbox.org/en/private/faq/where-are-the-servers-located/
+    updated_at: 2026-11-30
+  - url: https://mailbox.org/en/legal-information/
+    updated_at: 2026-11-30

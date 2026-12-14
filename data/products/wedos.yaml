@@ -1,0 +1,20 @@
+id: wedos
+name: WEDOS
+categories: [hosting, dns]
+types: [web-hosting, dns-hosting]
+kind: service
+operator: wedos-internet
+website: https://wedos.com
+description: Czech web hosting and DNS provider that runs its own data centre; the group presents itself as EU-governed with Luxembourg headquarters.
+hosting: [CZ]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Site says all data processing is in WEDOS-owned European data centres and the company built its own data centre in the Czech Republic. Other locations are not listed, so only CZ is recorded. Operating company WEDOS Internet a.s.; parent WEDOS Group SA registered in Luxembourg."
+sources:
+  - url: https://wedos.com/about-us/
+    updated_at: 2026-12-01
+  - url: https://www.wedos.com/en/terms-of-service.html
+    updated_at: 2026-12-01

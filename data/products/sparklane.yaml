@@ -1,0 +1,22 @@
+id: sparklane
+name: "Sparklane"
+categories: [crm]
+types: [sales-intelligence]
+kind: service
+operator: infotrade
+website: https://www.sparklane-group.com
+description: "French B2B sales-intelligence platform for prospect data and lead scoring."
+hosting: [FR]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "No sub-processor list is published; the French legal notice and homepage do not state where data is stored. The French homepage (sparklane-group.com/fr/) says Sparklane 'héberge et maintient ses solutions en France'. Hosting is set to FR. The statement is the company's own wording about its solutions, not a separate sub-processor."
+sources:
+  - url: https://www.sparklane-group.com/fr/mentions-legales/
+    updated_at: 2026-12-02
+  - url: https://www.sparklane-group.com/
+    updated_at: 2026-12-02
+  - url: https://www.sparklane-group.com/fr/
+    updated_at: 2026-12-05

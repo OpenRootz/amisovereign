@@ -1,0 +1,21 @@
+id: nshift
+name: nShift
+brands: [Unifaun, Consignor, Returnado]
+categories: [shipping]
+types: [shipping-platform]
+kind: service
+operator: nshift
+website: https://www.nshift.com
+description: Delivery management and multi-carrier shipping software for retailers, brands and logistics providers, formed from Unifaun and Consignor in 2021.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting regions and sub-processors are not named on the privacy page (only Google Analytics, for cookies). The privacy policy names no storage location, country or cloud provider and points to a DPA. No sub-processor list is published. Webshipper is a separate product owned by nShift. Hosting is not recorded."
+sources:
+  - url: https://www.nshift.com/privacy-policy
+    updated_at: 2026-12-01
+  - url: https://www.nshift.com/about-us
+    updated_at: 2026-12-01

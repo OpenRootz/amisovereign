@@ -1,0 +1,25 @@
+id: coconut-software
+name: Coconut Software
+brands: [Coconut Calendar]
+categories: [scheduling]
+types: [appointment-booking]
+kind: service
+operator: coconut-software
+website: https://www.coconutsoftware.com
+description: Appointment scheduling and lobby management software, mainly for financial institutions.
+hosting: [CA, US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://coconutsoftware.com/privacy-policy, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy notice says service providers in Canada and the United States process and store personal information, and that AWS hosts the services. Exact regions not stated."
+sources:
+  - url: https://coconutsoftware.com/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://www.coconutsoftware.com/about
+    updated_at: 2026-11-25

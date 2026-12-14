@@ -1,0 +1,28 @@
+id: officevibe
+name: Officevibe
+categories: [hr]
+types: [performance-management]
+kind: service
+operator: workleap
+website: https://workleap.com/officevibe
+description: Employee engagement product for pulse surveys, anonymous feedback and recognition, now part of Workleap.
+hosting: [CA, US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://workleap.com/trust-center/workleap-sub-processors", updated_at: 2026-11-26 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://workleap.com/trust-center/workleap-sub-processors", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting and dependencies come from Workleap's group-wide sub-processor list (AWS cloud hosting in US and Canada; Google Cloud in US). Officevibe is not named on that list, so this is group-level, not confirmed for this product alone. The All Products rows give Canada as data storage and processing for FusionAuth, Intercom and Rockset, and USA and Canada for MongoDB, which supports the CA and US values at group level only. The AWS and Google rows are scoped to Workleap LMS and other named Workleap products, not Officevibe. Encryption and export format are unknown."
+sources:
+  - url: https://workleap.com/officevibe
+    updated_at: 2026-11-25
+  - url: https://workleap.com/trust-center
+    updated_at: 2026-11-26

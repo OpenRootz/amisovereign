@@ -1,0 +1,40 @@
+id: wp-engine
+name: WP Engine
+categories: [hosting]
+types: [managed-wordpress]
+kind: service
+operator: wp-engine
+website: https://wpengine.com
+description: Managed WordPress hosting platform, with WordPress-specific tools and a CDN.
+hosting: [US]
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: Microsoft Azure, listed for data hosting. WP Engine launched its platform on Azure in 2022.
+    sources: [{ url: "https://wpengine.com/legal/sub-processor-list/", updated_at: 2026-11-25 }]
+  - org: aws
+    role: hosting
+    data: content
+    notes: Data hosting and backups.
+    sources: [{ url: "https://wpengine.com/legal/sub-processor-list/", updated_at: 2026-11-25 }]
+  - org: google
+    role: hosting
+    data: content
+    notes: Data hosting and site analytics.
+    sources: [{ url: "https://wpengine.com/legal/sub-processor-list/", updated_at: 2026-11-25 }]
+  - org: cloudflare
+    role: cdn
+    data: content
+    notes: Content distribution, security and DNS.
+    sources: [{ url: "https://wpengine.com/legal/sub-processor-list/", updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting is US per the sub-processor table (all hosting vendors marked USA). Other regions are not documented. Owned by Silver Lake; sources conflict on stake size and date. No link to EQT is documented."
+sources:
+  - url: https://en.wikipedia.org/wiki/WP_Engine
+    updated_at: 2026-11-25
+  - url: https://wpengine.com/legal/sub-processor-list/
+    updated_at: 2026-11-25

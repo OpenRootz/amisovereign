@@ -1,0 +1,18 @@
+id: craft-commerce
+name: "Craft Commerce"
+categories: [ecommerce]
+types: [online-shop]
+kind: software
+operator: pixel-and-tonic
+website: https://craftcms.com/commerce
+description: "E-commerce extension for Craft CMS."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Runs on a self-hosted Craft CMS installation. Commercial licence."
+sources:
+  - url: https://craftcms.com/commerce
+    updated_at: 2026-12-14

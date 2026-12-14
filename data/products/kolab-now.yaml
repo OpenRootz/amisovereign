@@ -1,0 +1,21 @@
+id: kolab-now
+name: Kolab Now
+brands: [Kolab]
+categories: [mailbox]
+types: [email-provider]
+kind: service
+operator: apheleia-it-ag
+website: https://kolabnow.com
+description: Hosted groupware with email, calendar and contacts, based on open-source Kolab.
+hosting: [CH]
+dependencies: []
+encryption: at-rest
+open_source: clients
+self_hostable: false
+data_export: open-format
+notes: "Operator name is taken from the Kolab site footer. The homepage says data is hosted in Switzerland on Kolab Now's own hardware in its own data-centre rack. No sub-processor list is published."
+sources:
+  - url: https://kolabnow.com/
+    updated_at: 2026-11-30
+  - url: https://kolab.org/
+    updated_at: 2026-11-30

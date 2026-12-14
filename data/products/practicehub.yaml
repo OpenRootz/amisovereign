@@ -1,0 +1,24 @@
+id: practicehub
+name: PracticeHub
+categories: [healthcare]
+types: [therapy-practice]
+kind: service
+operator: zyricon-limited
+website: https://practicehub.io
+description: Cloud practice management platform, built for chiropractic and allied health clinics.
+hosting: [GB, IE, FR, US, AU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://go.practicehub.io/v3/trust-centre/security, updated_at: 2026-12-05 }]
+notes: "Operator Zyricon Limited (Cyprus) per website footer. The trust-centre security page says 'PracticeHub accounts are hosted on Amazon Web Services datacentres located in London, Ireland, Paris, Ohio & Sydney'; the page does not say whether customers choose a location. Hosting is set to GB, IE, FR, US and AU, with customer choice unclear; AWS is recorded as hosting provider. No PracticeHub sub-processor list is published (a PracticPro list is a different product). The Microsoft 365 app certification index and Microsoft Learn have no entry for this product."
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://practicehub.io/about-us
+    updated_at: 2026-11-25
+  - url: https://go.practicehub.io/v3/trust-centre/security
+    updated_at: 2026-12-05

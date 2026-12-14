@@ -1,0 +1,18 @@
+id: yandex-360
+name: Yandex 360 Mail
+categories: [mailbox]
+types: [email-provider]
+kind: service
+operator: yandex-llc
+website: https://yandex.com/mail
+description: Yandex email for personal and business accounts, part of the Yandex 360 suite.
+hosting: [RU]
+dependencies: []
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy (section 7.3) says personal information of Russian citizens is kept in databases on the territory of the Russian Federation, and that processing also happens in other jurisdictions including Russia, with transfers to other countries possible. Named sub-processors and data centres are not listed. The operator is taken from the privacy policy."
+sources:
+  - url: https://yandex.com/legal/privacy/
+    updated_at: 2026-12-01

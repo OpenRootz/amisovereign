@@ -1,0 +1,30 @@
+id: conceptboard
+name: Conceptboard
+categories: [design]
+types: [whiteboard]
+kind: service
+operator: conceptboard-cloud-service-gmbh
+website: https://conceptboard.com
+description: Online whiteboard and visual collaboration tool.
+hosting: [DE]
+dependencies:
+  - org: ionos
+    role: hosting
+    data: content
+    sources: [{ url: https://conceptboard.com/cloud-hosting/, updated_at: 2026-11-30 }]
+  - org: stackit
+    role: hosting
+    data: content
+    sources: [{ url: https://conceptboard.com/cloud-hosting/, updated_at: 2026-11-30 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Cloud hosting page says the cloud environment runs on IONOS Cloud or STACKIT at the customer's choice and is hosted in Germany. The privacy policy lists ALL-INKL for website hosting, which is not the product."
+sources:
+  - url: https://conceptboard.com/cloud-hosting/
+    updated_at: 2026-11-30
+  - url: https://conceptboard.com/imprint/
+    updated_at: 2026-11-30
+  - url: https://conceptboard.com/privacy-policy/
+    updated_at: 2026-11-30

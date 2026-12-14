@@ -1,0 +1,22 @@
+id: selly
+name: Selly
+categories: [ecommerce]
+types: [digital-products]
+kind: service
+operator: selly-llc
+website: https://selly.io
+description: Online store builder for selling digital goods such as serial codes, license keys, accounts and downloadable files.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Not a gaming-only tool per the product site. Operator legal name from the terms and footer copyright. The privacy page describes backups as encrypted and stored offline, without a location, and names only Google as an ad and analytics vendor. Hosting is not recorded. Sellfy's sub-processor list belongs to a different company and does not apply."
+sources:
+  - url: https://selly.io/terms
+    updated_at: 2026-12-02
+  - url: https://selly.io/
+    updated_at: 2026-12-02
+  - url: https://selly.io/privacy
+    updated_at: 2026-12-02

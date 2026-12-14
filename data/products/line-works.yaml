@@ -1,0 +1,19 @@
+id: line-works
+name: LINE WORKS
+brands: [WORKS MOBILE]
+categories: [messaging, mailbox]
+types: [team-chat, email-provider]
+kind: service
+operator: line-works-corporation
+website: https://line-works.com
+description: "Business messaging, email and collaboration service from LINE WORKS (Japan)."
+hosting: [JP]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "LINE WORKS says data is stored in a data centre in Japan, with the region withheld. Development and maintenance are outsourced to NAVER Cloud (Korea); whether that vendor can access customer data is not confirmed."
+sources:
+  - url: https://line-works.com/privacycenter/faq/
+    updated_at: 2026-12-01

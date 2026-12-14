@@ -1,0 +1,19 @@
+id: glpi
+name: GLPI
+categories: [it-management]
+types: [it-service-management]
+kind: software
+operator: teclib
+website: https://www.glpi-project.org
+description: Open source IT asset and service management software, developed by Teclib'.
+hosting: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: open-format
+related: [glpi-network]
+notes: "Open source. Teclib' is the developer and also runs GLPI Network."
+dependencies: []
+sources:
+  - url: https://www.glpi-project.org/en/about-us/
+    updated_at: 2026-12-01

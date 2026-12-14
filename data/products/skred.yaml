@@ -1,0 +1,18 @@
+id: skred
+name: "SKRED"
+categories: [messaging]
+types: [messenger]
+kind: service
+operator: france-en-ligne
+website: https://www.skred.app
+description: "French private messaging app."
+hosting: [EU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says the required components are hosted exclusively on servers located in Europe, under French jurisdiction, with no country named, so hosting is recorded as EU. Push-notification tokens may be processed by Apple or Google outside the EU. Operator France En Ligne is in Paris."
+sources:
+  - url: https://www.skred.app/privacy-policy/
+    updated_at: 2026-12-02

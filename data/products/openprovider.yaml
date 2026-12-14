@@ -1,0 +1,19 @@
+id: openprovider
+name: Openprovider
+brands: [Hosting Concepts B.V.]
+categories: [dns]
+types: [domain-reseller, domain-registrar]
+kind: service
+operator: hosting-concepts-bv
+website: https://www.openprovider.com
+description: Domain registrar and reseller platform trading as Openprovider, run by Hosting Concepts B.V. in the Netherlands.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy describes Openprovider as controller and processor for customer data. It names hosting and cloud providers only generically and gives no storage location. No sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://www.openprovider.com/legal/privacy-policy
+    updated_at: 2026-12-01

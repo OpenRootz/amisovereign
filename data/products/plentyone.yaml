@@ -1,0 +1,21 @@
+id: plentyone
+name: PlentyONE
+brands: [plentymarkets]
+categories: [ecommerce, erp]
+types: [order-management, online-shop, erp]
+kind: service
+operator: plentyone-gmbh
+website: https://www.plentyone.com
+description: Multichannel e-commerce and ERP platform for online retailers, formerly sold as plentymarkets.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator from the PlentyONE legal disclosure page. The product was formerly named plentymarkets. The register extract for plentymarkets GmbH (Kassel HRB 14064) is marked as deleted. Privacy policy section '§ 8a Hosting' names no provider or location. The Mixpanel analytics section says 'Data processing takes place by default on servers located in the Netherlands (EU)' under its EU residency programme; this concerns an analytics tool, not PlentyONE customer data, so it is not recorded as hosting. The March 2025 privacy policy PDF shows no sub-processor section. Hosting is not recorded."
+sources:
+  - url: https://www.plentyone.com/legal-disclosure
+    updated_at: 2026-12-02
+  - url: https://www.plentyone.com/privacy-policy
+    updated_at: 2026-12-02

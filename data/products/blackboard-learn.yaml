@@ -1,0 +1,35 @@
+id: blackboard-learn
+name: Blackboard Learn
+brands: [Blackboard, Blackboard Ultra]
+categories: [education]
+types: [learning-management]
+kind: service
+operator: anthology
+website: https://www.blackboard.com
+description: Learning management system used by universities and schools.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.blackboard.com/privacy-policy, updated_at: 2026-11-25 }, { url: "https://www.blackboard.com/trust-center/sub-processors", updated_at: 2026-11-26 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://www.blackboard.com/privacy-policy, updated_at: 2026-11-25 }, { url: "https://www.blackboard.com/trust-center/sub-processors", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy statement says Blackboard uses regional hosting but names no countries; AWS and Microsoft are named as hosting providers. The hosting-and-data-transfers page says many products are regionally hosted and that processing may occur outside the usual hosting location. Support access may occur from the US and the Netherlands; the trust-centre privacy statement names these only as places support may access data, not as hosting locations. The trust-centre sub-processor list names AWS for hosting of cloud products and Microsoft Azure for O365 and AI features, plus Cloudflare (content delivery), each with 'United States' beside it. That column is the sub-processor's seat, not a storage statement. Whether an on-premise option still exists is not confirmed. Hosting is not recorded."
+sources:
+  - url: https://www.blackboard.com/trust-center/sub-processors
+    updated_at: 2026-12-02
+  - url: "https://www.blackboard.com/privacy-policy"
+    updated_at: 2026-11-25
+  - url: "https://www.blackboard.com/trust-center/privacy-statement"
+    updated_at: 2026-11-26
+  - url: https://www.blackboard.com/legal/privacy-statement
+    updated_at: 2026-12-02
+  - url: https://www.blackboard.com/trust-center/hosting-and-data-transfers
+    updated_at: 2026-12-02

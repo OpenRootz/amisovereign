@@ -1,0 +1,27 @@
+id: tulip
+name: Tulip
+categories: [erp]
+kind: service
+operator: tulip-interfaces
+website: https://tulip.co
+description: Frontline operations platform (no-code apps for manufacturing and operations); not Tulip Retail.
+hosting: [US, DE, CN, JP, SG, FR, NL]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://tulip.co/legal/subprocessors/", updated_at: 2026-11-26 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://tulip.co/legal/subprocessors/", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Sub-processor list names AWS (USA, Germany, China, Japan, Singapore), Azure (USA, China, France, Japan, Netherlands) and MongoDB (Germany, USA); whether customers choose the region is not confirmed on that page."
+sources:
+  - url: https://tulip.co/legal/subprocessors/
+    updated_at: 2026-11-26
+  - url: https://tulip.co/privacy-policy/
+    updated_at: 2026-11-26

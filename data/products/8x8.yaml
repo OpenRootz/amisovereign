@@ -1,0 +1,25 @@
+id: 8x8
+name: 8x8
+categories: [telephony]
+types: [business-phone, contact-centre]
+kind: service
+operator: 8x8
+website: https://www.8x8.com
+description: Cloud contact centre and business voice service.
+hosting: [US, CA, GB, FR, AU, HK, BR, IN]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Vendor pages do not give a complete list of data-centre locations or sub-processors. A French data-centre press release from 8x8 (2025-09-03) confirms FR. 8x8 says businesses can select regions for data storage. The X Series technical requirements list data centres in Santa Clara, Virginia, Phoenix, Cardiff, Brazil, Hong Kong, India and Paris (France added in 2025), and an older datasheet names the US, Canada, UK, Australia and Hong Kong. Which of these store 8x8 Work content for a given customer is not stated; the list comes from network pages and is approximate."
+sources:
+  - url: "https://en.wikipedia.org/wiki/8x8"
+    updated_at: 2026-11-25
+  - url: "https://help.8x8.com/support/docs/x-series-technical-requirements"
+    updated_at: 2026-11-26
+  - url: "https://www.8x8.com/s/data-sovereignty"
+    updated_at: 2026-11-26
+  - url: "https://www.investors.8x8.com/news-releases/news-release-details/french-businesses-gain-performance-compliance-and-control-8x8s"
+    updated_at: 2026-11-26

@@ -1,0 +1,26 @@
+id: demandbase
+name: Demandbase
+categories: [marketing]
+types: [account-based-marketing]
+kind: service
+operator: demandbase-inc
+website: https://www.demandbase.com
+description: Account-based marketing and advertising platform for B2B companies.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://support.demandbase.com/hc/en-us/articles/360000384823-Demandbase-Sub-Processor-List
+        updated_at: 2026-12-05
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting is not recorded. The privacy notice says data may be transferred or stored outside the user's jurisdiction, including the United States, and may be stored or processed in the United States and other countries where the company has personnel or facilities, without naming storage locations or providers. The sub-processor list (Zendesk article) names Amazon Web Services for 'Hosting, Storage, global CDN/AI Support and Services' with 'Primary Location(s)' 'Ireland, USA'. That column is not labelled as a storage location, so no hosting country is recorded; AWS is a hosting dependency."
+sources:
+  - url: https://www.demandbase.com/privacy-policy/
+    updated_at: 2026-12-01
+  - url: https://support.demandbase.com/hc/en-us/articles/360000384823-Demandbase-Sub-Processor-List
+    updated_at: 2026-12-05

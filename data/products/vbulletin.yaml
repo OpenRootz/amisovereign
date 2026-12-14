@@ -1,0 +1,20 @@
+id: vbulletin
+name: vBulletin
+categories: [cms]
+types: [forum]
+kind: software
+operator: mh-sub-i
+website: https://www.vbulletin.com
+description: Proprietary internet forum software that you install and run on your own server.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Sold by MH Sub I, LLC d/b/a Internet Brands (Wikipedia). The vbulletin.com URL is not confirmed. The parent chain above Internet Brands is not confirmed."
+sources:
+  - url: https://en.wikipedia.org/wiki/VBulletin
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Internet_Brands
+    updated_at: 2026-12-01

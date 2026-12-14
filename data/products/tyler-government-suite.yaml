@@ -1,0 +1,22 @@
+id: tyler-government-suite
+name: Tyler Technologies government suite
+categories: [government]
+types: [permitting]
+kind: service
+operator: tyler-technologies
+website: https://www.tylertech.com
+description: Public-sector software suite from Tyler Technologies covering courts, public safety, permitting, finance and records for US governments.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Covers many Tyler products; hosting is not confirmed. Tyler's privacy notice says it may disclose data to sub-processors or service providers but names none, and the EU/EEA/UK section gives no storage location. The data-processor privacy page names no sub-processors or storage locations. Tyler's annual report and cloud pages say Tyler is moving hosting from its own data centres to AWS, with an expanded AWS collaboration agreement, but name no region or product-level confirmation, so no AWS dependency is recorded. The Tyler cloud page (tylertech.com/cloud) mentions AWS GovCloud and AWS Standard only in a webinar teaser, not as Tyler's own hosting. No third-party source gives a hosting region, and the Microsoft 365 app certification index and Microsoft Learn have no entry for this product. The entry covers a family of products. Hosting is not recorded."
+sources:
+  - url: https://www.tylertech.com/privacy
+    updated_at: 2026-11-26
+  - url: https://www.tylertech.com/cloud
+    updated_at: 2026-11-26
+  - url: https://en.wikipedia.org/wiki/Tyler_Technologies
+    updated_at: 2026-11-25

@@ -1,0 +1,21 @@
+id: brokerbay
+name: Supra One
+brands: [BrokerBay]
+categories: [real-estate]
+types: [showing-scheduling]
+kind: service
+operator: brokerbay
+website: https://brokerbay.com
+description: Real-estate showing, scheduling and brokerage ecosystem software for Canadian brokerages.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Renamed from BrokerBay to Supra One effective 27 Jan 2026 (Honeywell's Supra; branding update only). The privacy policy says: 'We may use a variety of service providers, contractors, servers (and other hardware) or employees in locations both inside and outside of Canada'. It gives no country list and no residency commitment, so hosting is not recorded. Supra's own privacy policy (supra.com) is a different US-style policy. No Supra One sub-processor list is published (the One Systems page belongs to another company)."
+sources:
+  - url: https://www.ncrmls.com/Supra-BrokerBay-Brand-Member-Comm_FAQ.pdf
+    updated_at: 2026-11-26
+  - url: https://brokerbay.com/privacy-policy
+    updated_at: 2026-11-26

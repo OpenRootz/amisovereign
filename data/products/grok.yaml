@@ -1,0 +1,34 @@
+id: grok
+name: Grok
+categories: [ai]
+types: [ai-assistant]
+kind: service
+operator: xai
+website: https://grok.com
+description: Generative AI chatbot developed by xAI and integrated into the X platform.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://web.archive.org/web/20261105204204/https://x.ai/legal/subprocessor-list", updated_at: 2026-11-05 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://web.archive.org/web/20261105204204/https://x.ai/legal/subprocessor-list", updated_at: 2026-11-05 }]
+  - org: oracle
+    role: hosting
+    data: content
+    sources: [{ url: "https://web.archive.org/web/20261105204204/https://x.ai/legal/subprocessor-list", updated_at: 2026-11-05 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting US and the three cloud dependencies come from an archived copy (2026) of xAI's subprocessor list, whose Location column lists US for cloud infrastructure; the archived page is branded SpaceXSI. Wikipedia says Grok is developed by SpaceXAI, a SpaceX subsidiary since 2026. Consumer data storage regions are not stated in any source."
+sources:
+  - url: https://en.wikipedia.org/wiki/Grok
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/SpaceX
+    updated_at: 2026-11-25
+  - url: "https://web.archive.org/web/20261105204204/https://x.ai/legal/subprocessor-list"
+    updated_at: 2026-11-05

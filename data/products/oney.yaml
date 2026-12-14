@@ -1,0 +1,19 @@
+id: oney
+name: "Oney"
+brands: ["Oney Bank"]
+categories: [payments]
+types: [buy-now-pay-later]
+kind: service
+operator: oney-bank-sa
+website: https://www.oney.fr
+description: "French consumer credit and instalment payment provider for merchants, majority-owned by BPCE (50.1%)."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "ELO (formerly Auchan Holding) holds 49.9%. Hosting locations are not documented in public sources, so hosting is not recorded."
+sources:
+  - url: https://newsroom-en.groupebpce.fr/news/groupe-bpce-completes-the-acquisition-of-a-50-1-interest-in-oney-bank-in-partnership-with-auchan-holding-4274-53927.html
+    updated_at: 2026-12-01

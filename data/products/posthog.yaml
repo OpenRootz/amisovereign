@@ -1,0 +1,25 @@
+id: posthog
+name: PostHog
+categories: [analytics, developer]
+types: [product-analytics, behaviour-analytics, feature-flags]
+kind: service
+operator: posthog-inc
+website: https://posthog.com
+description: "Product analytics, session replay and feature flags (cloud edition)."
+hosting: [US, DE]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://posthog.com/subprocessors, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "US Cloud and EU Cloud (Frankfurt). Self-hosted open-source edition exists but is not recorded here."
+sources:
+  - url: https://posthog.com/subprocessors
+    updated_at: 2026-11-25
+  - url: https://archive.posthog.com/docs/privacy
+    updated_at: 2026-11-25

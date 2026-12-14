@@ -1,0 +1,23 @@
+id: opayo
+name: "Opayo"
+brands: ["Sage Pay"]
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: elavon
+website: https://www.opayo.co.uk
+description: "Payment gateway for UK and Irish merchants, formerly Sage Pay, operated by Elavon."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Elavon acquired Sage Pay (agreement November 2019) and rebranded it Opayo. Legal entity is not confirmed. The Opayo privacy policy (U.S. Bank Europe DAC, trading as Elavon) says data may be transferred and stored in countries outside the UK and EEA but names none. The sub-processor path redirects to the operator home page elavon.co.uk. Hosting is not recorded."
+sources:
+  - url: https://www.opayo.co.uk/legal/privacy
+    updated_at: 2026-12-02
+  - url: https://www.elavon.com/company-news/2025/elavon-jumps-two-spots-in-2025-nilson-report-ratings.html
+    updated_at: 2026-12-01
+  - url: https://www.usbank.com/about-us-bank/news-and-stories/article-library/elavon-renews-partnership-with-sage-to-simplify-payments-for-growing-businesses.html
+    updated_at: 2026-12-01

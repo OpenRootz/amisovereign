@@ -1,0 +1,22 @@
+id: piensa-solutions
+name: Piensa Solutions
+categories: [hosting, dns]
+types: [web-hosting, domain-registrar]
+kind: service
+operator: tesys-internet
+website: https://www.piensasolutions.com
+description: Spanish web hosting, domain and online presence provider for small businesses.
+hosting: [ES]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator Tesys Internet S.L.U. (Logrono). Site says it is an IONOS company; it is not stated whether IONOS holds all or part of the stake. The IONOS mention is only a footer ('An IONOS company') and adds no dependency. The hosting page says 'los servidores están alojados en España' (the servers are hosted in Spain) and 'centros de datos ubicados en territorio nacional' for its hosting plans, so hosting is ES. Another page says services run in an 'IDC de ultima generacion' on IBM and HP servers without naming a city or country. The legal page names no data-centre location. No sub-processor list is published."
+sources:
+  - url: https://www.piensasolutions.com/hosting
+    updated_at: 2026-12-05
+  - url: https://www.piensasolutions.com/legal
+    updated_at: 2026-12-01
+  - url: https://www.piensasolutions.com/
+    updated_at: 2026-12-01

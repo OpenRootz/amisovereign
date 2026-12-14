@@ -1,0 +1,21 @@
+id: statamic
+name: Statamic
+categories: [cms]
+types: [cms]
+kind: software
+operator: statamic-llc
+website: https://statamic.com
+description: Flat-file and database content management system built on Laravel that you install on your own server.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+license: Statamic proprietary licence
+self_hostable: true
+data_export: unknown
+notes: "Licence file is proprietary (copyright Statamic, LLC; not for reuse). The privacy policy describes self-hosted software and says the company is located in the United States."
+sources:
+  - url: https://github.com/statamic/cms/blob/6.x/LICENSE.md
+    updated_at: 2026-12-01
+  - url: https://statamic.com/privacy
+    updated_at: 2026-12-01

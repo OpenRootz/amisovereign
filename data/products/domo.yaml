@@ -1,0 +1,27 @@
+id: domo
+name: Domo
+categories: [data]
+types: [business-intelligence, data-integration]
+kind: service
+operator: progress-software
+website: https://www.domo.com
+description: Cloud business intelligence and data platform with dashboards and data integration.
+hosting: [US, AU, IE, CA, JP, IN]
+hosting_mode: customer-choice
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Progress Software completed the acquisition of Domo's AI and data platform business on 22 September 2026 (USD 400M); operations and staff moved to Progress, so Progress is now the operator. The former Domo, Inc. was renamed Huckleberry.ai. The sub-processor list names AWS with locations US (East), Australia, Ireland, Canada, Japan and India; each instance is hosted in one region (most likely US East, per Domo's IP allowlist doc). Hosting is not confirmed."
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.domo.com/company/subprocessors", updated_at: 2026-11-26 }]
+sources:
+  - url: "https://en.wikipedia.org/wiki/Domo,_Inc."
+    updated_at: 2026-11-25
+  - url: "https://www.domo.com/news/press/progress-software-completes-acquisition-of-domos-ai-and-data-platform-business"
+    updated_at: 2026-11-26
+  - url: "https://www.domo.com/company/subprocessors"
+    updated_at: 2026-11-26

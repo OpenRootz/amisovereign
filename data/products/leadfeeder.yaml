@@ -1,0 +1,37 @@
+id: leadfeeder
+name: Leadfeeder
+brands: [Dealfront]
+categories: [crm]
+types: [sales-intelligence]
+kind: service
+operator: dealfront-group
+website: https://www.leadfeeder.com
+description: Website visitor identification and sales intelligence that shows which companies visit a site.
+hosting: [EU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.leadfeeder.com/privacy/sub-processor-list-leadfeeder/, updated_at: 2026-12-02 }]
+  - org: google
+    role: ai
+    data: content
+    sources: [{ url: https://www.leadfeeder.com/privacy/sub-processor-list-leadfeeder/, updated_at: 2026-12-02 }]
+  - org: openai
+    role: ai
+    data: content
+    sources: [{ url: https://www.leadfeeder.com/privacy/sub-processor-list-leadfeeder/, updated_at: 2026-12-02 }]
+  - org: perplexity-ai
+    role: ai
+    data: content
+    sources: [{ url: https://www.leadfeeder.com/privacy/sub-processor-list-leadfeeder/, updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Dealfront rebranded as Leadfeeder on 24 March 2026; the operating entities are Dealfront Group GmbH and affiliates. The company page says 'Hosted in the EU'. The sub-processor list (updated 14 November 2025) names Amazon Web Services as Hosting / Cloud Service Provider with location 'EU/EEA' and no data centre named. Together with the company page statement, hosting is set to EU. Google Cloud EMEA, OpenAI Ireland and Perplexity AI are listed for LLM services with 'USA (covered by Standard Contractual Clauses)' and are recorded as dependencies."
+sources:
+  - url: https://www.leadfeeder.com/dealfront/
+    updated_at: 2026-12-01
+  - url: https://www.leadfeeder.com/privacy/sub-processor-list-leadfeeder/
+    updated_at: 2026-12-02

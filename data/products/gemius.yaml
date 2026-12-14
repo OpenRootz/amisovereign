@@ -1,0 +1,20 @@
+id: gemius
+name: Gemius
+categories: [analytics]
+types: [audience-measurement]
+kind: service
+operator: gemius
+website: https://www.gemius.com
+description: Audience measurement and digital analytics for websites and cross-media research.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operated by Gemius S.A. in Warsaw. The privacy page names only Gemius Group and gives no hosting location, storage country, data centre, hosting or cloud provider, or sub-processor. No Gemius sub-processor list is published; the privacy policies name only Gemius Group entities and advisers. The product is mainly a measurement service for publishers; the specific hosted analytics product is not described further."
+sources:
+  - url: https://www.gemius.com/privacy-policy.html
+    updated_at: 2026-12-01
+  - url: https://aleo.com/int/company/gemius-spolka-akcyjna
+    updated_at: 2026-12-01

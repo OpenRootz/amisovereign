@@ -1,0 +1,21 @@
+id: hivelocity
+name: Hivelocity
+categories: [hosting]
+types: [servers]
+kind: service
+operator: hivelocity
+website: https://www.hivelocity.net
+description: US hosting provider offering dedicated servers, VPS and GPU servers from 40+ data centres across six continents.
+hosting: [US, CA, NL, DE, GB, HK, IN, SG, AU, JP]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Data centre list from the site: US (Albany, Ashburn, Atlanta, Chicago, Colorado Springs, Dallas, Los Angeles, Miami, New York, San Jose, Seattle, Tampa), Toronto and Vancouver, Amsterdam, Frankfurt, London, Hong Kong, Mumbai, Singapore, Sydney and Tokyo. Owned by Colohouse since April 2024; Digital Realty bought part of its colocation business."
+sources:
+  - url: https://www.hivelocity.net/
+    updated_at: 2026-12-01
+  - url: https://www.hivelocity.net/blog/hivelocity-acquired-by-colohouse-to-create-next-generation-service-provider/
+    updated_at: 2026-12-01

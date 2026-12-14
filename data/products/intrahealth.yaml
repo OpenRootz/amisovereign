@@ -1,0 +1,22 @@
+id: intrahealth
+name: Intrahealth
+categories: [healthcare]
+types: [medical-records]
+kind: service
+operator: intrahealth-systems-limited
+website: https://www.intrahealth.com
+description: Healthcare software and services for clinics and health providers in Canada, New Zealand and Australia.
+hosting: []
+dependencies: []
+notes: "Operated by country entities (Intrahealth Canada Limited, Intrahealth New Zealand Limited, Intrahealth Australia Solutions Pty Limited); WELL Health acquired Intrahealth Systems in 2021 and sold it to HEALWELL AI in Feb 2024. The privacy policy names no storage country. No sub-processor list is published. The terms (intrahealth.com/termsandconditions, clause 17.9 in Part 2) say 'Intrahealth will use data centres located in Canada to store and back up data contained within the EMR Solution'. That clause sits in the New Brunswick EHR part and defines the EMR Solution as the system connected to the provincial EHR, so it is treated as one contract scope, not the product's general rule. Hosting is not recorded."
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://www.intrahealth.com/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/WELL_Health_Technologies
+    updated_at: 2026-11-25
+  - url: https://www.intrahealth.com/termsandconditions
+    updated_at: 2026-12-05

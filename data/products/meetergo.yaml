@@ -1,0 +1,24 @@
+id: meetergo
+name: meetergo
+categories: [scheduling]
+types: [appointment-booking]
+kind: service
+operator: meetergo
+website: https://meetergo.com/en/
+description: Appointment scheduling software made in Germany.
+hosting: [DE]
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    sources: [{ url: "https://meetergo.com/security", updated_at: 2026-11-30 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Security page says meetergo runs at Hetzner in Nuremberg, Germany, with a DPA and no US parent. Operator confirmed by imprint."
+sources:
+  - url: https://meetergo.com/security
+    updated_at: 2026-11-30
+  - url: https://meetergo.com/imprint
+    updated_at: 2026-11-30

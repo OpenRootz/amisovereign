@@ -1,0 +1,21 @@
+id: rudderstack
+name: RudderStack
+categories: [analytics]
+types: [customer-data]
+kind: service
+operator: rudderstack-inc
+website: https://www.rudderstack.com
+description: Customer data pipeline that routes event data from websites and apps to warehouses and other tools.
+hosting: [US]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: open-core
+self_hostable: true
+data_export: unknown
+notes: "Cloud has separate US and EU data-plane regions; the DPA refers to an AWS region chosen for the customer's account. The EU region country is not named in sources, so only US is listed. A third-party review says RudderStack does not store customer data, which conflicts with its terms (retention in s.6.3). Open-core status and licence are not confirmed."
+sources:
+  - url: https://www.rudderstack.com/master-service-agreement/2023-02-06/
+    updated_at: 2026-12-01
+  - url: https://rudderstack.com/privacy-policy
+    updated_at: 2026-12-01

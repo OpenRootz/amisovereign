@@ -1,0 +1,21 @@
+id: webex
+name: Webex
+categories: [video, telephony, messaging]
+types: [video-meetings, webinars, business-phone, team-chat]
+kind: service
+operator: cisco
+website: https://www.webex.com
+description: Meetings, calling and messaging platform from Cisco.
+hosting: [DE, NL, CA]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Partial list. Full EU residency stores data in Frankfurt and Amsterdam; Canadian residency for meetings and profiles. Other regions offered (North America, Asia) are not enumerated in the cited sources."
+sources:
+  - url: https://blogs.cisco.com/news/webex-offers-full-data-residency-in-the-eu
+    updated_at: 2026-11-25
+  - url: https://help.webex.com/en-us/article/oybc4fb/Data-residency-in-Webex
+    updated_at: 2026-11-25

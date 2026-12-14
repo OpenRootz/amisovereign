@@ -1,0 +1,26 @@
+id: trengo
+name: Trengo
+categories: [support]
+types: [help-desk]
+kind: service
+operator: trengo-bv
+website: https://trengo.com
+description: Customer engagement platform combining messaging channels in one inbox.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://trengo.com/security, updated_at: 2026-11-30 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The security page says the application is hosted on Amazon Web Services, with no region stated; the AWS dependency is recorded. The privacy statement mentions transfers to AI suppliers outside the EEA and names no storage country. The NL label is confirmed via the terms. No sub-processor list is published; a secondary source names Google Workspace and Cloudflare without locations. Hosting is not recorded."
+sources:
+  - url: https://trengo.com/terms-and-conditions
+    updated_at: 2026-11-30
+  - url: https://trengo.com/privacy-statement
+    updated_at: 2026-11-30
+  - url: https://trengo.com/security
+    updated_at: 2026-11-30

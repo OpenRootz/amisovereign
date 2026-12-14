@@ -1,0 +1,23 @@
+id: gitlab-self-managed
+name: GitLab (self-managed)
+brands: [GitLab Community Edition, GitLab Enterprise Edition]
+categories: [developer]
+types: [code-hosting, ci-cd]
+kind: software
+operator: gitlab
+website: https://gitlab.com/gitlab-org/gitlab
+description: GitLab software forge installed and run by the customer on their own infrastructure.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: MIT
+self_hostable: true
+data_export: unknown
+related: [gitlab-com]
+notes: The repository is MIT-licensed for the core (Community Edition). Directories marked as enterprise (ee/) are under a proprietary licence, so the Enterprise Edition is not fully open source.
+sources:
+  - url: https://gitlab.com/gitlab-org/gitlab/-/raw/master/LICENSE
+    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/GitLab
+    updated_at: 2026-11-25

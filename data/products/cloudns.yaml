@@ -1,0 +1,18 @@
+id: cloudns
+name: ClouDNS
+categories: [dns]
+types: [dns-hosting, domain-registrar]
+kind: service
+operator: cloud-dns-ltd
+website: https://www.cloudns.net
+description: DNS hosting and domain registration service run by Cloud DNS Ltd. in Sofia, Bulgaria.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy states no storage location. It names DENIC Services GmbH & Co. KG as data escrow provider for domain registration data where escrow applies; not listed as a dependency. The data-centres page maps POP and data-centre cities in many countries but does not say where customer data is stored, so hosting is not recorded. No sub-processor list is published."
+sources:
+  - url: https://www.cloudns.net/privacy-policy
+    updated_at: 2026-12-01

@@ -1,0 +1,27 @@
+id: deputy
+name: Deputy
+categories: [hr, scheduling]
+types: [shift-planning, time-tracking]
+kind: service
+operator: deputechnologies
+website: https://www.deputy.com
+description: Workforce scheduling, timesheets and labour management for shift-based businesses.
+hosting: [AU, GB, US]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.deputy.com/security", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The sub-processor list is in Deputy's Privacy Centre. The security page says services are hosted in one of the AWS regions in Australia, the UK or the United States to support customers' data sovereignty needs."
+sources:
+  - url: "https://www.deputy.com/about"
+    updated_at: 2026-11-25
+  - url: "https://www.deputy.com/privacy"
+    updated_at: 2026-11-25
+  - url: "https://www.deputy.com/security"
+    updated_at: 2026-11-26

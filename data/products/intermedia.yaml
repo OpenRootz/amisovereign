@@ -1,0 +1,18 @@
+id: intermedia
+name: Intermedia
+categories: [mailbox, telephony]
+types: [email-provider, business-phone]
+kind: service
+operator: intermedia
+website: https://www.intermedia.com
+description: "Hosted business email and unified communications."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Owned by 26North Partners since the 2026 acquisition. The privacy policy says 'Your contact and financial information is submitted via a secure (HTTPS) connection and stored in the Company database protected by a firewall', with no country. A 2016 release mentions an Australian data centre. No sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://www.intermedia.com/press-release/26north-completes-acquisition-of-ai-powered-intermedia-intelligent-communications
+    updated_at: 2026-12-01

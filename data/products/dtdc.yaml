@@ -1,0 +1,21 @@
+id: dtdc
+name: "DTDC"
+brands: [DTDC Express, My DTDC]
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: dtdc-express
+website: https://www.dtdc.com
+description: "Indian courier and express parcel company with domestic and cross-border shipping and tracking."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Owner split is unresolved: Wikipedia gives conflicting figures for the Chakraborty family and Geopost. The privacy page lists country networks but no data storage location or provider, and no sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://www.dtdc.com/
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/DTDC
+    updated_at: 2026-12-01

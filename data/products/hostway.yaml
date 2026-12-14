@@ -1,0 +1,18 @@
+id: hostway
+name: Hostway
+categories: [hosting]
+types: [web-hosting]
+kind: service
+operator: hostway-services-inc
+website: https://www.hostway.com
+description: Web hosting and managed hosting provider with offices in Chicago.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says data may be stored at any office location or outside the collection jurisdiction, without listing countries. It says Hostway complies with laws on 'the collection and storage of personally identifying information' but states no storage location. No sub-processor list is published, so hosting is not recorded. DNS category is not documented."
+sources:
+  - url: https://www.hostway.com/legal/privacy-policy/
+    updated_at: 2026-12-01

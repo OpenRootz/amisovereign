@@ -1,0 +1,20 @@
+id: reflected-networks
+name: Reflected Networks
+categories: [hosting]
+types: [servers, cdn]
+kind: service
+operator: reflected-networks
+website: https://www.reflectednetworks.com
+description: Cloud, CDN and managed hosting provider run by Reflected Networks, LLC.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says data is stored primarily in the US and the EEA, and may be stored in data centres worldwide. Only US is listed because no EEA country is named. Sub-processors not documented."
+sources:
+  - url: https://www.reflectednetworks.com/privacy_policy.php
+    updated_at: 2026-12-01
+  - url: https://www.reflectednetworks.com/
+    updated_at: 2026-12-01

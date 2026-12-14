@@ -1,0 +1,17 @@
+id: capterra
+name: Capterra
+categories: [marketing]
+kind: service
+operator: capterra-inc
+website: https://www.capterra.com
+description: Software review and comparison marketplace where vendors buy listings and buyers compare tools.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Sold by Gartner to G2 (closed 5 Feb 2026 per Wikipedia); owner recorded as presumed. The Capterra DPA points to G2's list at legal.g2.com, which redirects to trust.g2.com; the list itself is not covered by the cited sources. Hosting locations are not documented in public sources. Software Advice and GetApp are separate sites."
+sources:
+  - url: https://en.wikipedia.org/wiki/Capterra
+    updated_at: 2026-12-01

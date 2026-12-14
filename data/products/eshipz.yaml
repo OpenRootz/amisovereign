@@ -1,0 +1,20 @@
+id: eshipz
+name: eShipz
+categories: [shipping]
+types: [shipping-platform, parcel-tracking]
+kind: service
+operator: logiq-labs
+website: https://www.eshipz.com
+description: Logistics automation SaaS for merchants covering courier booking, tracking, NDR and cash-on-delivery management.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy describes the company as a GDPR data processor with SCC-based transfers but does not name where data is stored. No sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://www.eshipz.com/eshipz-global-privacy-policy/
+    updated_at: 2026-12-02
+  - url: https://www.eshipz.com/about-us/
+    updated_at: 2026-12-02

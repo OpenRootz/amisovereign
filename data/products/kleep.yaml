@@ -1,0 +1,19 @@
+id: kleep
+name: "Kleep"
+categories: [ecommerce, ai]
+kind: service
+operator: kleep
+website: https://www.kleep.ai
+description: "AI size recommendation, try-on and search for fashion shops."
+hosting: [EU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: 'The website says the service is "hosted in the EU" without naming a country, so hosting is EU.'
+sources:
+  - url: https://www.kleep.ai/
+    updated_at: 2026-12-14
+  - url: https://www.kleep.ai/website-privacy
+    updated_at: 2026-12-14

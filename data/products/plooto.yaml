@@ -1,0 +1,28 @@
+id: plooto
+name: Plooto
+categories: [accounting]
+types: [accounts-payable]
+kind: service
+operator: plooto
+website: https://plooto.com
+description: Accounts-payable and receivable payment platform for businesses, with bill payments by bank transfer and cheque.
+hosting: []
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.plooto.com/security", updated_at: 2026-11-26 }]
+  - org: google
+    role: analytics
+    data: metadata
+    sources: [{ url: https://plooto.com/privacy-policy, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Security page: 'Microsoft Azure hosts our cloud-based infrastructure'. No Azure region or country is given, so hosting is not recorded; Microsoft is recorded as a dependency. Privacy policy says service providers may be located in the US, Canada, the Netherlands or elsewhere, without a list (generic, not recorded). Google Analytics is named as an analytics tool; Microsoft Clarity and Segment are also named there but are not recorded as dependencies. No sub-processor list is published."
+sources:
+  - url: https://plooto.com/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://www.plooto.com/security
+    updated_at: 2026-11-26

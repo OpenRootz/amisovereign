@@ -1,0 +1,18 @@
+id: melhor-rastreio
+name: "Melhor Rastreio"
+categories: [shipping]
+types: [parcel-tracking]
+kind: service
+operator: melhor-envio
+website: https://www.melhorrastreio.com.br
+description: "Parcel tracking across Brazilian carriers, linked to Melhor Envio."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://www.melhorenvio.com.br/
+    updated_at: 2026-12-14

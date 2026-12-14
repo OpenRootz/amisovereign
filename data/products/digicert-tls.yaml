@@ -1,0 +1,24 @@
+id: digicert-tls
+name: DigiCert
+brands: [GeoTrust, RapidSSL, Thawte, Symantec, VeriSign, QuoVadis]
+categories: [certificates]
+types: [tls-certificates]
+kind: service
+operator: digicert
+website: https://www.digicert.com
+description: Commercial certificate authority for TLS/SSL, code signing and PKI, with brands acquired from Symantec and others.
+hosting: [US, NL, CH]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Brands from the 2017 Symantec TLS/PKI purchase and 2018 QuoVadis purchase. The sub-processor page (August 2026 change history) names sub-processors per product group but no storage countries. A storage-locations PDF (effective October 2025) says personal information 'may be stored in any of the available locations listed in the table below, depending on the product you purchase and your preferences'. It lists CertCentral (TLS/SSL) as United States and CertCentral EU as Netherlands and Switzerland. Hosting is recorded as US, NL, CH as customer choice. The 'may be stored' wording is hedged, but the table is product-specific."
+sources:
+  - url: https://en.wikipedia.org/wiki/DigiCert
+    updated_at: 2026-12-01
+  - url: https://www.digicert.com/subprocessors
+    updated_at: 2026-12-02
+  - url: https://www.digicert.com/content/dam/digicert/pdfs/legal/digicert-customer-data-storage.pdf
+    updated_at: 2026-12-05

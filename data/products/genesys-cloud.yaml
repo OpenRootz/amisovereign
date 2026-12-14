@@ -1,0 +1,28 @@
+id: genesys-cloud
+name: Genesys Cloud
+brands: [Genesys Cloud CX]
+categories: [telephony]
+types: [contact-centre]
+kind: service
+operator: genesys
+website: https://www.genesys.com
+description: Cloud contact centre platform for voice, digital channels and AI agents.
+hosting: [US, CA, BR, MX, DE, IE, GB, CH, AE, IN, JP, KR, SG, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://help.mypurecloud.com/?p=162751", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Genesys Cloud runs in AWS regions chosen per subscription; customer data stays in the selected region (access from elsewhere for support is allowed). Core regions: US East/West, Canada, São Paulo, Mexico, Frankfurt, Ireland, London, Zurich, UAE, Mumbai, Tokyo, Seoul, Osaka, Singapore, Sydney, plus a European Sovereign Region (Brandenburg, limited availability) and US East 2 for US public sector. Cape Town, Paris, Jakarta and Hong Kong are media-only. The vendor operates in multiple core and satellite regions (AWS-based per vendor announcements), but the country list is not confirmed by the vendor's global availability page, so hosting is not recorded."
+sources:
+  - url: "https://en.wikipedia.org/wiki/Genesys_(company)"
+    updated_at: 2026-11-25
+  - url: "https://help.mypurecloud.com/wp-content/uploads/2025/09/Genesys-Cloud-Services-EUA-with-Regional-Clauses-Online-Sept-12-2025.pdf"
+    updated_at: 2026-11-26
+  - url: "https://help.mypurecloud.com/?p=162751"
+    updated_at: 2026-11-26

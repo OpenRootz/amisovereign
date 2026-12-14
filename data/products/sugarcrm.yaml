@@ -1,0 +1,32 @@
+id: sugarcrm
+name: SugarCRM
+brands: [SugarAI, Sugar Sell, SugarCloud]
+categories: [crm]
+types: [crm]
+kind: service
+operator: sugarai-software
+website: https://www.sugarai.com
+description: Cloud sales CRM, now marketed as SugarAI.
+hosting: [US, CA, GB, DE, AU, SG]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.sugarcrm.com/wp-content/uploads/overviews/sugarcloud-cloud-platform-aws-overview.pdf", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting regions and sub-processors are not confirmed. The SugarCloud datasheet also lists AWS. Sugar also historically offered a self-hosted Data Center Edition (not confirmed). SugarCloud runs on AWS; customers choose the region and data and backups stay there. The security page lists Australia, Germany, UK and USA; the Australian version names Sydney, Montreal, Frankfurt, Singapore, London and Portland (Oregon). An older FAQ also listed Ireland."
+sources:
+  - url: "https://www.sugarai.com/"
+    updated_at: 2026-11-25
+  - url: "https://www.accel-kkr.com/portfolio-company/sugarai/"
+    updated_at: 2026-11-25
+  - url: "https://www.sugarcrm.com/why-sugar/trust/security/"
+    updated_at: 2026-11-26
+  - url: "https://www.sugarcrm.com/au/why-sugar/trust/security/"
+    updated_at: 2026-11-26
+  - url: "https://www.sugarcrm.com/wp-content/uploads/overviews/sugarcloud-cloud-platform-aws-overview.pdf"
+    updated_at: 2026-11-26

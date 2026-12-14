@@ -1,0 +1,25 @@
+id: modmed
+name: ModMed
+brands: [Modernizing Medicine]
+categories: [healthcare]
+types: [medical-records]
+kind: service
+operator: modernizing-medicine
+website: https://www.modmed.com
+description: Specialty-focused cloud EHR and practice management software for medical specialties such as dermatology and ophthalmology.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.modmed.com/press-release/modmed-selects-aws-as-the-cloud-provider-for-the-ai-powered-practice/, updated_at: 2026-11-26 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "ModMed's April 2026 press release names AWS as its cloud provider and says the platform has run on AWS since the start. No AWS region or country is named, so hosting is not recorded. A third-party review says ModMed signs a BAA and uses AES-256 at rest; that is secondary and not recorded. An archived copy of the privacy policy says the Services are for US use and information is transferred to the United States; that is a transfer statement, not a storage statement. A third-party report naming AWS as ModMed's cloud is not a vendor statement. No ModMed sub-processor list is documented."
+sources:
+  - url: https://www.modmed.com/privacy-policy/
+    updated_at: 2026-11-25
+  - url: https://www.modmed.com/press-release/modmed-selects-aws-as-the-cloud-provider-for-the-ai-powered-practice/
+    updated_at: 2026-11-26

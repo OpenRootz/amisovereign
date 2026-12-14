@@ -1,0 +1,22 @@
+id: craft-cms
+name: Craft CMS
+categories: [cms]
+types: [cms]
+kind: software
+operator: pixel-and-tonic
+website: https://craftcms.com
+description: Content management system that you install and run on your own server, with a control panel for editors and developers.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+license: Craft License (proprietary)
+self_hostable: true
+data_export: unknown
+related: [craft-cloud]
+notes: "Source code is published on GitHub under the Craft License, a proprietary source-available licence rather than an OSI open-source licence. Hosted option: Craft Cloud."
+sources:
+  - url: https://github.com/craftcms/cms/blob/5.x/LICENSE.md
+    updated_at: 2026-12-01
+  - url: https://craftcms.com/about
+    updated_at: 2026-12-01

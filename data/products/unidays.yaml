@@ -1,0 +1,22 @@
+id: unidays
+name: UNiDAYS
+categories: [marketing]
+kind: service
+operator: myunidays-ltd
+website: https://www.myunidays.com
+description: Student and young-adult verification and discount platform that brands use for offers.
+hosting: [IE, GB, US]
+hosting_mode: fixed
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says 'Our servers are primarily located in Ireland but we store and replicate your personal data on servers in other places' (places not named). It also says data is generally processed in the UK, Ireland and the US; the other primary jurisdictions where personal data are processed are the United States and the United Kingdom. Hosting is recorded as IE, GB and US. Its AWS mention covers only the search-query AI feature and is not recorded as a dependency. No sub-processor list is published. Operating company MYUNIDAYS LTD (England and Wales). Acquired Student Identify in 2022."
+sources:
+  - url: https://www.myunidays.com/GB/en-GB/privacy-policy
+    updated_at: 2026-12-01
+  - url: https://www.myunidays.com/US/en-CA/privacy-policy
+    updated_at: 2026-12-02
+  - url: "https://www.myunidays.com/US/en-US/privacy-policy"
+    updated_at: 2026-12-02

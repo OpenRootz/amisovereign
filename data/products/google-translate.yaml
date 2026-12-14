@@ -1,0 +1,20 @@
+id: google-translate
+name: Google Translate
+categories: [ai]
+types: [translation]
+kind: service
+operator: google
+website: https://translate.google.com
+description: Google translation service for text, documents, speech, camera input and whole web pages.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The About page lists features (website translation by URL) and links a privacy policy. Google's general privacy frameworks page makes only generic global-server statements, and no Google Translate sub-processor list is published on Google pages (other vendors' lists that name Google Translate are not Google statements), so hosting is not recorded. No embeddable widget is described on this page."
+sources:
+  - url: https://policies.google.com/privacy/frameworks
+    updated_at: 2026-12-02
+  - url: https://translate.google.com/intl/en/about/
+    updated_at: 2026-12-01

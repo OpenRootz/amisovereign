@@ -1,0 +1,20 @@
+id: pexip
+name: Pexip
+categories: [video]
+types: [video-meetings]
+kind: software
+operator: pexip
+website: https://www.pexip.com
+description: Video conferencing platform deployable on public cloud, private cloud or own datacentre.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Vendor offers hyperscaler, Pexip-hosted managed service and on-premise deployment. Pexip's privacy notice says data may be stored in any country where Pexip and its sub-processors have facilities, so no country is listed."
+sources:
+  - url: https://www.pexip.com/privacy
+    updated_at: 2026-11-30
+  - url: https://www.pexip.com/legal
+    updated_at: 2026-11-30

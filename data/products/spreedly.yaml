@@ -1,0 +1,25 @@
+id: spreedly
+name: Spreedly
+categories: [payments]
+kind: service
+operator: spreedly-inc
+website: https://www.spreedly.com
+description: Payment orchestration platform that connects merchants to many payment gateways through one API vault.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Trust center: Spreedly operates in a cloud based environment via AWS; the card data environment spans multiple AWS regions, none named."
+    sources:
+      - { url: "https://www.spreedly.com/trust-center", updated_at: 2026-12-05 }
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: 'Operator Spreedly, Inc. (Durham, North Carolina). The terms refer to a Data Processing Addendum and security policies for hosting locations and sub-processors, so hosting is not recorded from the terms. Encryption level is an assumption from the vault model and is not confirmed. The sub-processor table at spreedly.com/gdpr-subprocessors (current as of September 17, 2024) is not covered by the cited sources. The privacy policy (legal.spreedly.com, section D) says "We securely store your European Personal Information in distributed locations in the United States" and the website is hosted in the US; this is scoped to European users'' personal information, so it is only mentioned here and could also be read as the general US storage rule. The trust center names AWS hosting in multiple unnamed regions, so AWS is recorded as hosting dependency and hosting is not recorded.'
+sources:
+  - url: https://legal.spreedly.com/
+    updated_at: 2026-12-01
+  - url: https://www.spreedly.com/trust-center
+    updated_at: 2026-12-05

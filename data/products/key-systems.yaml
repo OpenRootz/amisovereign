@@ -1,0 +1,21 @@
+id: key-systems
+name: Key-Systems
+brands: [domaindiscount24]
+categories: [dns]
+types: [domain-reseller, domain-registrar]
+kind: service
+operator: key-systems-gmbh
+website: https://www.key-systems.net
+description: German domain registrar and reseller platform (domaindiscount24 portal) owned by Team Internet.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Key-Systems says it is part of Team Internet Group PLC; the stake is not stated. No Key-Systems sub-processor list is published. The privacy policy covers traffic-data retention and transfers that 'may require' servers outside the EU; no storage location is stated, so hosting is not recorded."
+sources:
+  - url: https://www.key-systems.net/impressum
+    updated_at: 2026-12-01
+  - url: https://www.key-systems.net/?p=190
+    updated_at: 2026-12-01

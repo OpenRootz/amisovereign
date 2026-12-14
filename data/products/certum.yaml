@@ -1,0 +1,20 @@
+id: certum
+name: Certum
+categories: [certificates]
+types: [tls-certificates]
+kind: service
+operator: asseco-data-systems
+website: https://www.certum.eu/en/
+description: Polish certificate authority for TLS, code signing and qualified electronic signatures, run within the Asseco group.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site footer says 'Certum by Asseco', with rights held by Asseco Data Systems S.A.; the parent stake is not confirmed. The homepage says technical infrastructure is located in the EU; this is not tied to stated customer data storage, so hosting is not recorded. Certum publishes no sub-processor list."
+sources:
+  - url: https://www.certum.eu/en/
+    updated_at: 2026-12-01
+  - url: https://www.certum.pl/pl/
+    updated_at: 2026-12-01

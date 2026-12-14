@@ -1,0 +1,26 @@
+id: templafy
+name: Templafy
+categories: [office]
+kind: service
+operator: templafy
+website: https://www.templafy.com
+description: Document automation and branded templates for Microsoft Office and Google Workspace.
+hosting: [IE, NL, US, CA, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.templafy.com/subprocessors/
+        updated_at: 2026-11-25
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Runs on Microsoft Azure, with storage region chosen by the customer. The sub-processor page lists EU/EEA (Microsoft Ireland) by default, with US, Australia or Canada as options. IE and NL come from the whitepaper. A 2025 whitepaper gives Netherlands and Ireland as default data locations, which conflicts with the sub-processor page."
+sources:
+  - url: https://www.templafy.com/subprocessors/
+    updated_at: 2026-11-25
+  - url: https://www.templafy.com/security-privacy-faq
+    updated_at: 2026-11-25

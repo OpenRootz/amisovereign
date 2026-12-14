@@ -1,0 +1,39 @@
+id: adyen
+name: Adyen
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: adyen
+website: https://www.adyen.com
+description: Global payment processing platform for enterprises.
+hosting: [EU, IN]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Listed for cloud services (infrastructure, storage, compute, networking); added to the list on 1 July 2026, effective 1 September 2026.
+    sources: [{ url: https://www.adyen.com/legal/list-of-adyen-subprocessors, updated_at: 2026-11-26 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://www.adyen.com/legal/list-of-adyen-subprocessors, updated_at: 2026-11-26 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://www.adyen.com/legal/list-of-adyen-subprocessors, updated_at: 2026-11-26 }]
+  - org: oracle
+    role: hosting
+    data: content
+    sources: [{ url: https://www.adyen.com/legal/list-of-adyen-subprocessors, updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The sub-processor list names AWS, Google, Microsoft and Oracle for cloud infrastructure but no regions or countries, so hosting is not recorded (an Adyen FAQ reportedly says the update does not change processing locations). adyen.com/infrastructure says 'All payments processed are stored in Europe and our isolated India environment'; main systems also run in the US, Singapore, Japan and Australia (not recorded as storage)."
+sources:
+  - url: https://en.wikipedia.org/wiki/Adyen
+    updated_at: 2026-11-25
+  - url: https://www.adyen.com/legal/list-of-adyen-subprocessors
+    updated_at: 2026-11-26
+  - url: https://www.adyen.com/infrastructure
+    updated_at: 2026-11-26

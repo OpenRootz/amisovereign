@@ -1,0 +1,18 @@
+id: promine
+name: Promine
+categories: [mining]
+types: [mine-planning]
+kind: software
+operator: promine-inc
+website: https://promine.com
+description: Mining and surveying CAD tools (AutoCAD and BricsCAD add-ons) for mine planning, surveying and geology.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: Add-on for AutoCAD and BricsCAD; desktop software with no hosting described.
+sources:
+  - url: https://promine.com/about-us
+    updated_at: 2026-11-25

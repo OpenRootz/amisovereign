@@ -1,0 +1,28 @@
+id: autodesk-construction-cloud
+name: Autodesk Construction Cloud
+brands: [Autodesk Docs, Autodesk Build, PlanGrid]
+categories: [construction]
+types: [construction-management]
+kind: service
+operator: autodesk
+website: https://www.autodesk.com/construction-cloud
+description: Autodesk's cloud platform for construction project documents, field management (Build, formerly PlanGrid) and BIM collaboration.
+hosting: [US, AU, CA, DE, GB, IN, JP]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.autodesk.com/blogs/construction/?p=20789
+        updated_at: 2026-11-25
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Regional storage options (US, EU, Australia, UK, Germany, Canada, India, Japan; some products fewer). Personal and identity data stay in the US. PlanGrid was acquired by Autodesk in 2018 and sold as Autodesk Build."
+sources:
+  - url: https://help.autodesk.com/cloudhelp/ENG/Docs-About-ACC/files/Regional_Data_Storage.html
+    updated_at: 2026-11-25
+  - url: https://www.autodesk.com/blogs/construction/?p=20789
+    updated_at: 2026-11-25

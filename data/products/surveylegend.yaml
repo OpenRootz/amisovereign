@@ -1,0 +1,34 @@
+id: surveylegend
+name: SurveyLegend
+categories: [forms]
+types: [survey]
+kind: service
+operator: surveylegend-ab
+website: https://www.surveylegend.com
+description: Survey builder for online research and feedback.
+hosting: [DE]
+dependencies:
+  - org: digitalocean
+    role: hosting
+    data: content
+    notes: "Live security page: 'All data is hosted and stored on our servers hosted by DigitalOcean in Europ[e], Frankfurt Germany'; backups also stored in Frankfurt."
+    sources:
+      - url: https://www.surveylegend.com/security/
+        updated_at: 2026-11-30
+  - org: google
+    role: hosting
+    data: content
+    notes: "Live security page: 'SurveyLegend tool uses Firebase SimpleLogin for user authentication and Firebase for storage.' Firebase is a Google service; no region named."
+    sources:
+      - url: https://www.surveylegend.com/security/
+        updated_at: 2026-11-30
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operated by SurveyLegend AB (Sweden). The homepage names no hosting location. An archived security page (2026-08-12) says all data is 'hosted and stored on our servers hosted by DigitalOcean in Europ[e], Frankfurt Germany'. The live security page confirms DigitalOcean Frankfurt and also says Firebase (Google) is used for authentication and storage, which conflicts with 'all data' on DigitalOcean; both are recorded and hosting stays DE. No sub-processor list is published. An archived 2013 privacy page names no location."
+sources:
+  - url: https://www.surveylegend.com/security/
+    updated_at: 2026-11-30
+  - url: https://www.surveylegend.com/
+    updated_at: 2026-11-25

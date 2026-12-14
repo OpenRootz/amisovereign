@@ -1,0 +1,35 @@
+id: bringg
+name: Bringg
+brands: [Zenkraft]
+categories: [shipping]
+types: [last-mile]
+kind: service
+operator: bringg-delivery-technologies
+website: https://bringg.com
+description: Delivery orchestration and last-mile software for retailers and logistics providers, which acquired Zenkraft's parcel delivery business in 2022.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Named in the privacy policy as a hosting and storage provider; regions not stated.
+    sources:
+      - url: https://bringg.com/privacy-policy/
+        updated_at: 2026-12-01
+  - org: google
+    role: hosting
+    data: content
+    notes: Google Cloud Platform named in the privacy policy as a hosting and storage provider; regions not stated.
+    sources:
+      - url: https://bringg.com/privacy-policy/
+        updated_at: 2026-12-01
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names AWS and Google Cloud as hosting and storage providers without regions; both are listed as dependencies. The sub-processor page lists AWS and Google Cloud as cloud hosting with location 'Virginia, USA, and Germany' in a column headed 'Entity Country / Location', which is the provider's entity location, not a stated storage location. It also names Twilio, Mapbox, Vonage, Sendbird and others, and CDNs marked Global. Hosting regions are not stated, so hosting is not recorded."
+sources:
+  - url: https://www.bringg.com/sub-processors/
+    updated_at: 2026-12-02
+  - url: https://bringg.com/privacy-policy/
+    updated_at: 2026-12-01

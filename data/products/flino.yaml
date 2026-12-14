@@ -1,0 +1,22 @@
+id: flino
+name: Flino
+categories: [crm]
+types: [crm]
+kind: service
+operator: flino-gmbh
+website: https://flino.com
+description: German SaaS for sending quotes, follow-up e-mails and sales pipeline tracking for small businesses.
+hosting: [DE]
+dependencies:
+  - org: supabase
+    role: hosting
+    data: content
+    sources: [{ url: https://flino.com/datenschutz, updated_at: 2026-11-30 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says the application database and file storage are in Frankfurt am Main via Supabase; the support system is in Ireland and Supabase support access can come from Singapore and the US. Website served via Cloudflare (US). Product description is from the vendor site and is not documented in detail."
+sources:
+  - url: https://flino.com/datenschutz
+    updated_at: 2026-11-30

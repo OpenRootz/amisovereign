@@ -1,0 +1,22 @@
+id: inputkit
+name: InputKit
+categories: [forms]
+types: [survey, form-builder]
+kind: service
+operator: bf-softwares
+website: https://inputkit.io
+description: Customer feedback and form software from a Quebec company, hosted on DigitalOcean in Toronto according to its privacy policy.
+hosting: [CA]
+dependencies:
+  - org: digitalocean
+    role: hosting
+    data: content
+    sources: [{ url: https://inputkit.io/privacy, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Identity matched from the inputkit.io privacy policy and third-party listings; listings describe it as customer feedback software. Privacy policy states hosting in Toronto but does not say all customer data is stored there."
+sources:
+  - url: https://inputkit.io/privacy
+    updated_at: 2026-11-25

@@ -1,0 +1,23 @@
+id: billease
+name: BillEase
+brands: [FDFC, Billease]
+categories: [payments]
+types: [buy-now-pay-later]
+kind: service
+operator: first-digital-finance-corporation
+website: https://billease.ph
+description: Card-free buy-now-pay-later service in the Philippines, run by First Digital Finance Corporation.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is First Digital Finance Corporation, which does business as FDFC and Billease. Shareholders are not confirmed, so no owner is recorded. The billease.ph privacy policy says data is stored in secure data centers without naming a country or provider. No sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://billease.ph
+    updated_at: 2026-12-01
+  - url: https://billease.ph/about-us
+    updated_at: 2026-12-01
+  - url: https://billease.ph/privacy
+    updated_at: 2026-12-02

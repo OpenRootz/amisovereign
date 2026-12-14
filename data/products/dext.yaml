@@ -1,0 +1,37 @@
+id: dext
+name: Dext
+categories: [accounting]
+kind: service
+operator: dext-software
+website: https://dext.com
+description: Cloud bookkeeping automation tool that extracts data from receipts and invoices (formerly Receipt Bank).
+hosting: [IE, DE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://dext.com/data-processor-agreement", updated_at: 2026-12-02 }]
+  - org: google
+    role: ai
+    data: content
+    sources: [{ url: "https://dext.com/data-processor-agreement", updated_at: 2026-12-02 }]
+  - org: microsoft
+    role: ai
+    data: content
+    sources: [{ url: "https://dext.com/data-processor-agreement", updated_at: 2026-12-02 }]
+  - org: intercom
+    role: support
+    data: content
+    sources: [{ url: "https://dext.com/data-processor-agreement", updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+data_export: unknown
+self_hostable: false
+notes: "The information security page says data is hosted on AWS across availability zones with backups copied to another region; regions are not named. Its country selector (APAC, Canada, UK, USA, South Africa) is a market list, not hosting. Appendix 1 of the Dext data processor agreement (sub-processor list, last updated 18 February 2025) names AWS for cloud database storage and app hosting, with active location AWS Ireland and backup location AWS Germany Frankfurt. The list covers Dext products generally and supersedes the earlier region-less information-security statement for hosting. AWS is recorded as a dependency."
+sources:
+  - url: "https://dext.com/uk/ai-instructions"
+    updated_at: 2026-11-25
+  - url: "https://dext.com/en/information-security"
+    updated_at: 2026-11-26
+  - url: https://dext.com/data-processor-agreement
+    updated_at: 2026-12-02

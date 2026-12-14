@@ -1,0 +1,25 @@
+id: titan-email
+name: Titan Email
+categories: [mailbox]
+types: [email-provider]
+kind: service
+operator: titan-solution-ltd-sezc
+website: https://www.titan.email
+description: Business email hosting service from Titan Solution Ltd SEZC (Cayman Islands registered office).
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Sub-processor list names Amazon Web Services as the infrastructure sub-processor that may host Customer Data; no region given"
+    sources: [{ url: "https://support.titan.email/hc/en-us/articles/900000761823-List-of-Sub-processors", updated_at: 2026-12-05 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy links a sub-processor list and says non-EU transfers have safeguards and that EU data may go to providers 'located outside the EU' without naming countries. The sub-processor list (support.titan.email/hc/en-us/articles/900000761823) names Amazon Web Services as the infrastructure sub-processor that 'may' host Customer Data; its only location is the entity country (USA), which is a seat, not a storage location. AWS is recorded as a hosting dependency; hosting is not recorded. The Thunderbird help article says partner-provisioned accounts (Blacknight, MonoVM etc.) are on EU servers; that is one provisioning route, not the product as a whole, so hosting is not based on it."
+sources:
+  - url: https://www.titan.email/privacy-policy
+    updated_at: 2026-12-01
+  - url: "https://support.titan.email/hc/en-us/articles/900000761823-List-of-Sub-processors"
+    updated_at: 2026-12-05

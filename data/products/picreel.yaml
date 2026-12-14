@@ -1,0 +1,18 @@
+id: picreel
+name: "Picreel"
+categories: [marketing]
+types: [popups]
+kind: service
+operator: proprofs
+website: https://www.picreel.com
+description: "Popup and lead capture builder."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://www.picreel.com/
+    updated_at: 2026-12-14

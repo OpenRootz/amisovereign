@@ -1,0 +1,20 @@
+id: dbt
+name: "dbt"
+brands: ["dbt Cloud"]
+categories: [data]
+kind: service
+operator: dbt-labs
+website: https://www.getdbt.com
+description: "Data transformation platform and framework."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "This entry covers the commercial dbt platform. The cited sources do not say where customer data is stored."
+sources:
+  - url: https://www.getdbt.com/terms-of-use
+    updated_at: 2026-12-14
+  - url: https://www.fivetran.com/press/fivetran-dbt-labs-complete-merger-to-create-the-data-infrastructure-for-trusted-ai-agents
+    updated_at: 2026-12-14

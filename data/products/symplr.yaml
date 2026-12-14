@@ -1,0 +1,33 @@
+id: symplr
+name: symplr
+categories: [healthcare]
+kind: service
+operator: symplr
+website: https://www.symplr.com
+description: Healthcare operations software for provider credentialing, workforce and supply chain management.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://trust.symplr.com/subprocessors, updated_at: 2026-12-05 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://trust.symplr.com/subprocessors, updated_at: 2026-12-05 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy notice says symplr and its service providers 'may process information in the United States and other locations', without a list; this is generic wording and is not recorded as hosting. The symplr security page names no storage locations. The current sub-processor page (last updated October 2026) lists AWS (cloud provider), Microsoft Azure (cloud provider) and TierPoint (colocation hosting provider), each with 'Location of Processing: United States'. The column is uniform across all rows and describes processing, so it is not counted as a storage statement and hosting is not recorded. AWS and Azure are recorded as hosting providers."
+sources:
+  - url: https://www.symplr.com/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://www.symplr.com/privacy
+    updated_at: 2026-11-26
+  - url: https://web.archive.org/web/20260501070618/https://www.symplr.com/privacy-policy
+    updated_at: 2026-05-01
+  - url: https://www.symplr.com/security
+    updated_at: 2026-12-02
+  - url: https://trust.symplr.com/subprocessors
+    updated_at: 2026-12-05

@@ -1,0 +1,20 @@
+id: xcover
+name: "XCover"
+categories: [shipping]
+types: [shipping-protection]
+kind: service
+operator: cover-genius
+website: https://www.xcover.com
+description: "Embedded protection and shipping insurance platform."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://www.insurancejournal.com/news/international/2021/09/28/634035.htm
+    updated_at: 2026-12-14
+  - url: https://covergenius.com/company/about/
+    updated_at: 2026-12-14

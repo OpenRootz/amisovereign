@@ -1,0 +1,25 @@
+id: google-analytics
+name: Google Analytics
+brands: [GA4]
+categories: [analytics]
+types: [web-analytics]
+kind: service
+operator: google
+website: https://analytics.google.com
+description: Web and app analytics service from Google.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Google's regional data collection page says EU, Swiss and UK traffic is collected on local servers in those regions and then forwarded to Analytics processing servers, and that IP addresses are used only to derive location. It does not state where processing or storage happens, and points to Google's general data center list. The Google Ads and Analytics sub-processor page (business.safety.google/adssubprocessors) gives support-vendor locations, which are not storage locations. Google's Data Processing Terms sub-processor page names no Analytics storage countries and points to the Workspace lists. Storage countries are not recorded. Encryption level is assumed to be typical SaaS at-rest and is not documented."
+sources:
+  - url: https://policies.google.com/privacy/frameworks
+    updated_at: 2026-12-02
+  - url: https://support.google.com/analytics/answer/12017362
+    updated_at: 2026-11-25
+  - url: https://support.google.com/analytics/answer/11598602
+    updated_at: 2026-11-26
+  - url: https://business.safety.google/subprocessors/
+    updated_at: 2026-12-02

@@ -1,0 +1,34 @@
+id: tanium
+name: Tanium
+brands: [Tanium Cloud, Tanium Endpoint Management, Tanium Threat Response]
+categories: [it-management, security]
+types: [device-management, endpoint-security]
+kind: service
+operator: tanium
+website: https://www.tanium.com
+description: Endpoint management, security and IT operations platform, offered as Tanium Cloud or on-premise.
+hosting: [US, DE, JP, CA, GB, AU, BR]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.tanium.com/subprocessors, updated_at: 2026-11-25 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://www.tanium.com/subprocessors, updated_at: 2026-11-25 }]
+  - org: anthropic
+    role: ai
+    data: content
+    sources: [{ url: https://www.tanium.com/subprocessors, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The sub-processor list refers to 'Global Data Regions' in the Tanium trust centre. Customer region choice is assumed from that wording, not confirmed. Anthropic provides AI features on Microsoft Azure. An on-premise option is not confirmed, so it is not recorded as self-hostable. Tanium Cloud overview: customer data is stored only in the single hosting region the customer selects: Americas (US), EMEA (Germany), Asia Pacific (Japan), Canada, Northwest Europe (England), Oceania (Australia), South America (Brazil); per-tenant keys stay in that region. AWS provides hosting and storage."
+sources:
+  - url: "https://www.tanium.com/subprocessors"
+    updated_at: 2026-11-25
+  - url: "https://docs.tanium.com/cloud/cloud/overview.html"
+    updated_at: 2026-11-26

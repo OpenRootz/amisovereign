@@ -1,0 +1,38 @@
+id: trustwave-mailmarshal
+name: Trustwave MailMarshal
+brands: [MailMarshal Cloud, Trustwave Secure Email Gateway]
+categories: [security]
+types: [email-security]
+kind: service
+operator: trustwave-holdings
+website: https://www.trustwave.com
+description: "Email security gateway (on-premises or cloud) from Trustwave, now sold under LevelBlue."
+hosting: [US, EU, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://levelblue.com/hubfs/Web/Library/Legal_PDF/Trustwave_Subprocessors_List.pdf, updated_at: 2026-12-02 }]
+  - org: sophos
+    role: other
+    data: content
+    sources: [{ url: https://levelblue.com/hubfs/Web/Library/Legal_PDF/Trustwave_Subprocessors_List.pdf, updated_at: 2026-12-02 }]
+  - org: google
+    role: other
+    data: content
+    sources: [{ url: https://levelblue.com/hubfs/Web/Library/Legal_PDF/Trustwave_Subprocessors_List.pdf, updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Trustwave no longer sells public TLS certificates; its email product is the MailMarshal email gateway (LevelBlue's site links a MailMarshal Cloud login). The MailMarshal Cloud service description (Trustwave PDF dated 7 November 2023) says the client may have the service provisioned on a US, EU or Australia instance and that the location of hosting is that instance, so hosting is customer-choice. The Trustwave sub-processor list (LevelBlue-hosted PDF, 2025) names Microsoft Azure, Sophos and Google Cloud without regions; these are recorded as dependencies. Google Cloud is listed for the global blended threat infrastructure with no region. A Singtel FAQ (undated) says the regional instances run on Azure; this is only mentioned here."
+sources:
+  - url: https://en.wikipedia.org/wiki/Trustwave
+    updated_at: 2026-12-02
+  - url: https://levelblue.com/about-us
+    updated_at: 2026-12-02
+  - url: https://www.trustwave.com/hubfs/Web/Library/Legal_PDF/MailMarshal_Cloud-Service_Description_7_November_2023.pdf
+    updated_at: 2026-12-02
+  - url: https://levelblue.com/hubfs/Web/Library/Legal_PDF/Trustwave_Subprocessors_List.pdf
+    updated_at: 2026-12-02

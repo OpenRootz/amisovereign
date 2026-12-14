@@ -1,0 +1,24 @@
+id: swell-commerce
+name: Swell
+brands: [Swell Commerce]
+categories: [ecommerce]
+types: [online-shop]
+kind: service
+operator: swell-commerce-corp
+website: https://www.swell.is
+description: Hosted headless ecommerce platform with subscriptions and B2B pricing, run by Swell Commerce Corp.
+hosting: [US]
+dependencies:
+  - org: twilio
+    role: other
+    data: metadata
+    notes: SMS messaging service provider named in the privacy policy.
+    sources: [{ url: https://www.swell.is/privacy, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Privacy policy says personal data is transferred to and processed in the United States; no regions or cloud provider named.
+sources:
+  - url: https://www.swell.is/privacy
+    updated_at: 2026-11-25

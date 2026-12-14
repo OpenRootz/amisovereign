@@ -1,0 +1,18 @@
+id: ochanoko
+name: "Ochanoko-net"
+categories: [ecommerce]
+types: [online-shop]
+kind: service
+operator: ochanoko-net
+website: https://www.ocnk.net
+description: "Japanese hosted online shop builder."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://www.ocnk.net/company/
+    updated_at: 2026-12-14

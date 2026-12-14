@@ -1,0 +1,19 @@
+id: smsa-express
+name: "SMSA Express"
+brands: [SMSA Express Transportation]
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: smsa-express-transportation
+website: https://www.smsaexpress.com
+description: "Saudi courier and express parcel company."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting locations are not documented in public sources. Details from the company website are unconfirmed."
+sources:
+  - url: https://www.zawya.com/company/5040957244/smsa-express-tra
+    updated_at: 2026-12-01

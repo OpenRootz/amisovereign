@@ -1,0 +1,20 @@
+id: splio
+name: Splio
+categories: [marketing, email-sending]
+types: [marketing-automation, newsletter]
+kind: service
+operator: splio
+website: https://www.splio.com
+description: French marketing automation and email/SMS platform.
+hosting: [EU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Legal notice names Splio SAS, Paris. No parent or shareholder stated. The privacy page (donnees-personnelles) says the servers on which Splio processes and stores data are located exclusively in the European Union, with some data possibly transiting or stored outside the EU via sub-processors; recorded as EU. The website itself is hosted in France by WP Serveur. The sub-processor list (a PDF) is not covered by the cited sources, so no dependencies are recorded."
+sources:
+  - url: https://splio.com/mentions-legales/
+    updated_at: 2026-12-01
+  - url: https://splio.com/donnees-personnelles/
+    updated_at: 2026-12-02

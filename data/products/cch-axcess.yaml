@@ -1,0 +1,20 @@
+id: cch-axcess
+name: CCH Axcess
+categories: [accounting]
+types: [tax-preparation, accounting-practice]
+kind: service
+operator: wolters-kluwer
+website: https://www.wolterskluwer.com/en/solutions/cch-axcess
+description: Cloud-based tax and accounting platform for accounting firms.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+data_export: unknown
+self_hostable: false
+notes: "A Wolters Kluwer page says CCH Integrator runs on Microsoft Azure; that is a different product and does not apply here. A 2020 press release says Axcess data is stored in a data centre without naming the location. The archived Wolters Kluwer product page names no hosting location or provider. Only CCH OneClick and tax.com sub-processor lists exist, which are different products. Hosting locations are not documented in public sources."
+sources:
+  - url: https://wolterskluwer.com/en/solutions/cch-axcess
+    updated_at: 2026-11-25
+  - url: https://www.wolterskluwer.com/en/news/wolters-kluwer-cch-axcess-with-quick-start-helps-small-accounting-firms-embrace-the-cloud
+    updated_at: 2026-11-26

@@ -1,0 +1,24 @@
+id: paddle
+name: Paddle
+categories: [payments]
+types: [merchant-of-record]
+kind: service
+operator: paddle
+website: https://www.paddle.com
+description: Merchant of record that handles payments, tax and billing for software companies selling online.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://trust.paddle.com/subprocessors, updated_at: 2026-12-05 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy notice names entity locations (London, New York, Dublin, Toronto) and possible transfers, but no hosting countries, storage location or named sub-processors. The Paddle sub-processor list describes Amazon Web Services as 'Cloud hosting provider for the Paddle SaaS platform' with 'United States of America' as its location (the sub-processor's seat). No storage location for Paddle data is stated, so hosting is not recorded and AWS is recorded as hosting provider. Software Mansion's own sub-processor list names Paddle but says nothing about Paddle's hosting. The status page names no hosting region. It is not confirmed whether Paddle is a merchant of record for every product line."
+sources:
+  - url: https://trust.paddle.com/subprocessors
+    updated_at: 2026-12-05
+  - url: https://www.paddle.com/legal/privacy
+    updated_at: 2026-11-25

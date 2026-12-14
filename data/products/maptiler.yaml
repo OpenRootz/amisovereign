@@ -1,0 +1,22 @@
+id: maptiler
+name: MapTiler
+categories: [maps]
+types: [maps-api]
+kind: service
+operator: maptiler-ag
+website: https://www.maptiler.com
+description: Map styles, vector tiles, geocoding and map SDKs as a hosted service.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies:
+  - org: google
+    role: other
+    data: content
+    sources: [{ url: https://www.maptiler.com/privacy-policy/, updated_at: 2026-12-02 }]
+notes: "The privacy policy says some suppliers are outside the EU and Switzerland and that infrastructure providers are ISO 27001 certified, but names no countries or cloud regions and does not name the hosting provider, so hosting is not recorded. It names Google Firebase for stored login credentials, so Google is a dependency. A homepage news headline, 'EU Data Residency for Your Maps: User IPs Never Leave the EU', covers user IP addresses only, not the product's customer data."
+sources:
+  - url: https://www.maptiler.com/privacy-policy/
+    updated_at: 2026-12-02

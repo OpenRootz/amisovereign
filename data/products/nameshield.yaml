@@ -1,0 +1,18 @@
+id: nameshield
+name: Nameshield
+categories: [dns]
+types: [corporate-domains]
+kind: service
+operator: nameshield-group
+website: https://www.nameshield.com
+description: French domain name management and brand-protection service with its head office in Paris.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Legal entity and owner are not confirmed. Storage locations and sub-processors are not documented in public sources, so hosting is not recorded."
+sources:
+  - url: https://www.nameshield.com/contact-nameshield/
+    updated_at: 2026-12-01

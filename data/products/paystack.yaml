@@ -1,0 +1,24 @@
+id: paystack
+name: "Paystack"
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: paystack
+website: https://paystack.com
+description: "Nigerian payment gateway for online and in-store payments in Africa, owned by Stripe since 2020."
+hosting: [IE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://support.paystack.com/hc/en-us/articles/11330515418780-Data-privacy-FAQs", updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Legal name is not confirmed. Ownership from Wikipedia. The data privacy FAQ says data is stored on a private AWS cloud with servers located in Ireland, recorded as IE with AWS as hosting dependency."
+sources:
+  - url: https://en.wikipedia.org/wiki/Paystack
+    updated_at: 2026-12-01
+  - url: https://support.paystack.com/hc/en-us/articles/11330515418780-Data-privacy-FAQs
+    updated_at: 2026-12-02

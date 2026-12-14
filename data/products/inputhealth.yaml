@@ -1,0 +1,18 @@
+id: inputhealth
+name: InputHealth
+categories: [healthcare]
+types: [medical-records]
+kind: service
+operator: inputhealth
+website: https://www.inputhealth.com
+description: Collaborative health record platform for clinics and health providers in Canada.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Founding details conflict across sources (2010 vs 2011). The website redirects to the TELUS Collaborative Health Record page, which names TELUS as the product owner; no source confirms a TELUS acquisition of InputHealth, so InputHealth is kept as operator. The TELUS privacy PDF names no storage location, and the privacy page and inputhealth.com/subprocessors only redirect to a TELUS product page, not a sub-processor list. Hosting is not recorded."
+dependencies: []
+sources:
+  - url: https://www.canhealth.com/2020/05/27/input-health-releases-new-app-for-patients/
+    updated_at: 2026-11-25

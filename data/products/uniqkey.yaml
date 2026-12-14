@@ -1,0 +1,20 @@
+id: uniqkey
+name: Uniqkey
+categories: [identity]
+types: [password-manager]
+kind: service
+operator: uniqkey-as
+website: https://www.uniqkey.eu
+description: Password manager for businesses from Denmark.
+hosting: [EU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: 'Privacy policy says service providers handle hosting and system maintenance and that exceptional transfers outside the EU follow legal requirements; no hosting location or provider is named. The homepage says data is "Hosted and operated in Europe" in an ISO 27001 certified data centre, without a country. Company details from the privacy policy (Uniqkey A/S, Denmark).'
+sources:
+  - url: https://www.uniqkey.eu/
+    updated_at: 2026-11-30
+  - url: https://www.uniqkey.eu/privacy-policy
+    updated_at: 2026-11-30

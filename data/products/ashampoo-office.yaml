@@ -1,0 +1,18 @@
+id: ashampoo-office
+name: Ashampoo Office
+categories: [office]
+types: [office-suite]
+kind: software
+operator: ashampoo-gmbh
+website: https://www.ashampoo.com/en-ca/office-9
+description: Desktop office suite for documents, spreadsheets and presentations.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator from the Ashampoo imprint. File formats and telemetry are not covered by the cited sources."
+sources:
+  - url: https://www.ashampoo.com/de-de/impressum
+    updated_at: 2026-11-30

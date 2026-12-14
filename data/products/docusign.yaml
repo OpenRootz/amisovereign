@@ -1,0 +1,27 @@
+id: docusign
+name: DocuSign
+brands: [DocuSign eSignature]
+categories: [e-signature]
+types: [e-signature]
+kind: service
+operator: docusign
+website: https://www.docusign.com
+description: Electronic signature and agreement platform run by Docusign, Inc.
+hosting: [US, CA, EU, AU, JP]
+hosting_mode: customer-choice
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: DocuSign says it moved its on-premise servers to Microsoft Azure without changing data residency.
+    sources: [{ url: "https://www.docusign.com/content/data-residency", updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Five regions: US, Canada, Europe, Australia, Japan. The European region's country is not named in the sources, so it is recorded as EU. Customers working with a sales rep choose the region at setup; web sign-ups are placed automatically by location. Agreement data cannot be moved between regions after provisioning. Limited transaction data (names, emails, audit metadata) may be replicated across regions. Sub-processor lists not confirmed in full."
+sources:
+  - url: https://www.docusign.com/content/data-residency
+    updated_at: 2026-11-25
+  - url: https://www.docusign.com/trust/privacy/esignature-subprocessors
+    updated_at: 2026-11-25

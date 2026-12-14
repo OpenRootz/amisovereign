@@ -1,0 +1,28 @@
+id: exact-online
+name: Exact Online
+categories: [accounting, erp]
+types: [bookkeeping, erp]
+kind: service
+operator: exact
+website: https://www.exact.com
+description: Cloud accounting and ERP software for small and mid-sized businesses, mainly in the Benelux.
+hosting: [IE, DE]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator Exact B.V. (Delft, NL), majority owned by KKR. Privacy statement says personal data may be processed outside the EEA. The current sub-processor list (last updated 1 Sep 2025) says Exact Online storage is with AWS (Dublin for NL, BE and US customers, Frankfurt for DE, FR and UK) and Microsoft Ireland (North Europe for NL and BE Premium, Frankfurt for DE Premium), so hosting is IE and DE. Exact Cloud/Private Cloud (CloudX) is a different product and is in Amsterdam."
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.exact.com/sub-processors-business-data, updated_at: 2026-12-02 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://www.exact.com/sub-processors-business-data, updated_at: 2026-12-02 }]
+sources:
+  - url: https://www.exact.com/sub-processors-business-data
+    updated_at: 2026-12-02
+  - url: https://www.exact.com/privacy-statement
+    updated_at: 2026-12-01

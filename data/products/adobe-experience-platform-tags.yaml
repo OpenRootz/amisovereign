@@ -1,0 +1,19 @@
+id: adobe-experience-platform-tags
+name: Adobe Experience Platform Tags
+brands: [Adobe Launch, Dynamic Tag Management]
+categories: [analytics]
+types: [tag-management]
+kind: service
+operator: adobe
+website: https://business.adobe.com/products/experience-platform/data-collection.html
+description: Tag management and data collection from Adobe, used to deploy analytics and marketing tags on websites.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting is not stated per tag product; Adobe's Experience Cloud hosting page gives locations only on a map, provisioned at contract. The product was renamed from Adobe Launch; the website URL is not confirmed. Adobe's sub-processor page has no entry naming Adobe Experience Platform Tags (only Real-Time CDP storage entries), so no hosting or dependency is recorded."
+sources:
+  - url: https://www.adobe.com/trust/experience-cloud-hosting-locations
+    updated_at: 2026-12-01

@@ -1,0 +1,22 @@
+id: synapse
+name: Synapse
+brands: [Matrix Synapse]
+categories: [messaging]
+types: [chat-server]
+kind: software
+operator: element-creations-ltd
+website: https://element-hq.github.io/synapse/latest/index.html
+description: Reference Matrix homeserver for running your own encrypted chat server.
+hosting: []
+dependencies: []
+encryption: e2e
+open_source: full
+license: AGPL-3.0
+self_hostable: true
+data_export: open-format
+notes: "AGPL-3.0, or a commercial licence from Element Creations Ltd (README). Developed by Element; the Matrix.org Foundation is a separate body and is not listed as operator here."
+sources:
+  - url: https://github.com/element-hq/synapse
+    updated_at: 2026-11-30
+  - url: https://element.io/legal/company-information
+    updated_at: 2026-11-30

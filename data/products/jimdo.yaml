@@ -1,0 +1,26 @@
+id: jimdo
+name: Jimdo
+categories: [cms]
+types: [site-builder]
+kind: service
+operator: jimdo
+website: https://www.jimdo.com
+description: Hosted website builder for small businesses and personal sites, based in Germany.
+hosting: [IE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://support.jimdo.com/hc/de/articles/51491571716113-Wie-h%C3%A4lt-Jimdo-die-Plattform-sicher", updated_at: 2026-12-05 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The help article 'Wie hält Jimdo die Plattform sicher?' answers 'Wo werden meine Daten gespeichert? In AWS-Cloud-Rechenzentren in Irland' (where is my data stored: in AWS cloud data centres in Ireland), and the sub-processor list names AWS for web hosting. Hosting is set to IE and AWS is the hosting provider. Third-party sites claim AWS Ireland, Germany or Frankfurt, and Wikipedia mentions data centres in Germany and Japan; these are not Jimdo statements."
+sources:
+  - url: https://en.wikipedia.org/wiki/Jimdo
+    updated_at: 2026-12-01
+  - url: "https://support.jimdo.com/hc/de/articles/51491571716113-Wie-h%C3%A4lt-Jimdo-die-Plattform-sicher"
+    updated_at: 2026-12-05
+  - url: "https://legal.jimdo.com/hc/en-us/articles/4414660225172-Jimdo-Information-about-sub-processors"
+    updated_at: 2026-12-05

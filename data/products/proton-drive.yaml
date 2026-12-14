@@ -1,0 +1,21 @@
+id: proton-drive
+name: Proton Drive
+categories: [cloud-storage]
+types: [cloud-storage]
+kind: service
+operator: proton-ag
+website: https://proton.me/drive
+description: End-to-end encrypted cloud storage and file sync from Proton, based in Switzerland.
+hosting: [CH, DE, NO]
+encryption: zero-access
+open_source: clients
+license: GPL-3.0 (clients)
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "Privacy policy states servers are exclusively in Switzerland, Germany or Norway. Encryption is vendor-claimed; independent verification not stated in the cited sources. Backups kept up to 30 days, location not stated."
+sources:
+  - url: https://proton.me/drive/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://proton.me/drive/file-storage/file-sync
+    updated_at: 2026-11-25

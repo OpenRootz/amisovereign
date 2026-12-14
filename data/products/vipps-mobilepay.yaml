@@ -1,0 +1,23 @@
+id: vipps-mobilepay
+name: Vipps MobilePay
+brands: [Vipps, MobilePay]
+categories: [payments]
+types: [payment-method]
+kind: service
+operator: vipps-mobilepay-as
+website: https://vippsmobilepay.com
+description: Mobile payment app for Norway, Denmark and Finland, formed by merging Vipps and MobilePay in 2022.
+hosting: [EEA]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator Vipps MobilePay AS (Norway) is majority-held by Vipps Holding AS, which is owned by banks (DNB and others). The 72.22% stake is from registry listings and the European Commission describes control by Vipps Holding. The Norwegian privacy page (vipps.no/personvern) says Vipps as a rule processes and stores personal data within the EU/EEA, with transfers outside possible for some provider support. No country, data centre or cloud provider is named, so the bloc code EEA is recorded."
+sources:
+  - url: https://vippsmobilepay.com/about
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Vipps
+    updated_at: 2026-12-01
+  - url: https://www.vipps.no/personvern/
+    updated_at: 2026-12-02

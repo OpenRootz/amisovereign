@@ -1,0 +1,34 @@
+id: desktime
+name: DeskTime
+categories: [scheduling]
+types: [time-tracking]
+kind: service
+operator: sia-desktime
+website: https://desktime.com
+description: Automatic time tracking and productivity analytics for teams.
+hosting: [DE, IE]
+dependencies:
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    sources: [{ url: https://desktime.com/security, updated_at: 2026-11-30 }]
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://desktime.com/storage/policies/DeskTime_Third_Party_Sub_processors.pdf", updated_at: 2026-11-30 }]
+  - org: hetzner
+    role: hosting
+    data: content
+    sources: [{ url: "https://desktime.com/storage/policies/DeskTime_Third_Party_Sub_processors.pdf", updated_at: 2026-11-30 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy page names no hosting locations and no named sub-processors with locations; it mentions categories and transfers outside the EEA without naming providers. The security page says data is stored across multiple data centre locations without naming them, and that Cloudflare protects the service. A third-party sub-processor list names AWS, SIA TET, Hetzner and Pusher for providing the service, with processing location EU and UK; no storage country is stated. The security page section 'How we store, protect, and secure your data' says 'Our primary data center is located in Germany, with additional services hosted on Amazon Web Services (AWS) in Ireland.' Hosting is DE and IE (IE covers the additional AWS services)."
+sources:
+  - url: https://desktime.com/privacy
+    updated_at: 2026-11-30
+  - url: "https://desktime.com/security"
+    updated_at: 2026-12-05
+  - url: "https://desktime.com/storage/policies/DeskTime_Third_Party_Sub_processors.pdf"
+    updated_at: 2026-11-30

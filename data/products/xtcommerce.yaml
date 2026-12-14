@@ -1,0 +1,19 @@
+id: xtcommerce
+name: xt:Commerce
+brands: [xtcommerce, xt:Commerce]
+categories: [ecommerce]
+types: [online-shop]
+kind: software
+operator: xt-commerce-gmbh
+website: https://www.xt-commerce.com
+description: Shop software for online stores, developed and distributed by XT Commerce GmbH in Austria.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "The company register extract shows an Austrian GmbH seated in Innsbruck (not Germany)."
+sources:
+  - url: https://www.evi.gv.at/f/294353y
+    updated_at: 2026-12-01

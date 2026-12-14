@@ -1,0 +1,24 @@
+id: discourse-hosting
+name: Discourse Hosting
+brands: [Discourse hosted forums]
+categories: [cms]
+types: [forum]
+kind: service
+operator: civilized-discourse-construction-kit
+website: https://www.discourse.org
+description: Hosted Discourse forums run by the Discourse company on its own infrastructure.
+hosting: [US, CA]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://discourse.org/privacy, updated_at: 2026-12-01 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [discourse]
+notes: "Privacy policy: most hosted forums store data in CDCK data centers and AWS S3 in the United States; some are stored in other jurisdictions, such as Canada and the European Union (EU location not specified, so only US and CA are listed)."
+sources:
+  - url: https://discourse.org/privacy
+    updated_at: 2026-12-01

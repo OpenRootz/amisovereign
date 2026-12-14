@@ -1,0 +1,21 @@
+id: arteria
+name: ARTERIA Networks
+brands: [ARTERIA, VECTANT]
+categories: [hosting]
+types: [servers, colocation]
+kind: service
+operator: arteria-networks
+website: https://www.arteria-net.com
+description: Japanese telecom and data centre company offering server hosting, dedicated servers, VPS and colocation in Tokyo and Osaka.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Data centres (ComSpace Toranomon in Tokyo, ComSpace West in Osaka) are listed, and the data-centre page says 'We operate data centers in Tokyo and Osaka', but no page states that customer data is stored there. The privacy page gives no storage location and no sub-processor list is published. Hosting services are per secondary sources and the company's data centre page; the former name VECTANT appears in secondary sources. Not to be confused with Arteris Inc. or Arista. Hosting is not recorded."
+sources:
+  - url: https://www.arteria-net.com/en/company/history/
+    updated_at: 2026-12-01
+  - url: https://www.arteria-net.com/en/business/service/datacenter/comspace/
+    updated_at: 2026-12-01

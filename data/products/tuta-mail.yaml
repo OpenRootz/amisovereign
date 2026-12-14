@@ -1,0 +1,17 @@
+id: tuta-mail
+name: Tuta Mail
+categories: [mailbox]
+types: [email-provider]
+kind: service
+operator: tutao
+website: https://tuta.com
+description: End-to-end encrypted email from Germany.
+hosting: [DE]
+dependencies: []
+encryption: e2e
+open_source: clients
+license: GPL-3.0 (clients)
+self_hostable: false
+data_export: open-format
+sources:
+  - url: https://tuta.com

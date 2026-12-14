@@ -1,0 +1,29 @@
+id: n8n-cloud
+name: n8n Cloud
+brands: [n8n]
+categories: [automation]
+types: [workflow-automation]
+kind: service
+operator: n8n-gmbh
+website: https://n8n.io
+description: Hosted version of the n8n workflow automation platform.
+hosting: [DE, SE]
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: Sub-processor table (updated 22 September 2026) lists Microsoft Azure as cloud service provider with processing location EU (e.g., Germany, Sweden).
+    sources:
+      - url: https://n8n.io/legal/sub-processors/
+        updated_at: 2026-11-25
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [n8n]
+notes: "Hosting countries DE and SE come from the sub-processor table (Azure, EU e.g. Germany, Sweden); the table does not say explicitly that these are the n8n Cloud regions, and no region choice is documented. Hetzner (Germany) is listed only for the community forum. The privacy policy notes some recipients may be outside the EU, mainly in the US; the list also names AI providers (OpenAI, Anthropic, US). Data export is not documented."
+sources:
+  - url: https://n8n.io/privacy/
+    updated_at: 2026-11-25
+  - url: https://n8n.io/legal/sub-processors/
+    updated_at: 2026-11-25

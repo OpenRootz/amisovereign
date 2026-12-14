@@ -1,0 +1,19 @@
+id: atome
+name: Atome
+brands: [Atome Financial]
+categories: [payments]
+types: [buy-now-pay-later]
+kind: service
+operator: apaylater-financials
+website: https://www.atome.sg
+description: Singapore-based buy-now-pay-later and payment app used by online merchants in Southeast Asia.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is Apaylater Financials Pte. Ltd. per the Atome site footer (licensed as a Major Payment Institution). No sub-processor list is published, so hosting is not recorded. Not to be confused with Atomic, a different company."
+sources:
+  - url: https://www.atome.sg/
+    updated_at: 2026-12-02

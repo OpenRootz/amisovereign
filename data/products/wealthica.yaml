@@ -1,0 +1,77 @@
+id: wealthica
+name: Wealthica
+categories: [banking]
+kind: service
+operator: wealthica
+website: https://wealthica.com
+description: Canadian investment aggregator that consolidates accounts across brokerages and banks into one dashboard.
+hosting: [CA, US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Sub-processor list (updated 29 May 2026): primary cloud provider, hosts all production services and stores and processes end-user personal data; location Canada and United States."
+    sources:
+      - url: https://wealthica.com/sub-processors/
+        updated_at: 2026-11-30
+  - org: mongodb
+    role: hosting
+    data: content
+    notes: "Sub-processor list: MongoDB Atlas stores all application data including financial account and transaction records (Investment API); location Canada."
+    sources:
+      - url: https://wealthica.com/sub-processors/
+        updated_at: 2026-11-30
+  - org: ovhcloud
+    role: hosting
+    data: metadata
+    notes: "Sub-processor list: OVH SAS hosts self-managed observability tooling (IP addresses, session data, API request metadata, error logs); location Canada."
+    sources:
+      - url: https://wealthica.com/sub-processors/
+        updated_at: 2026-11-30
+  - org: plaid
+    role: other
+    data: content
+    notes: "Sub-processor list: financial data aggregation for the Financial Overview Platform (account and transaction data); location United States."
+    sources:
+      - url: https://wealthica.com/sub-processors/
+        updated_at: 2026-11-30
+  - org: functional-software
+    role: development
+    data: metadata
+    notes: "Sub-processor list: Sentry error tracking for the Investment API (IP addresses, session data, user IDs); location United States."
+    sources:
+      - url: https://wealthica.com/sub-processors/
+        updated_at: 2026-11-30
+  - org: google
+    role: analytics
+    data: metadata
+    notes: "Sub-processor list: web analytics in the dashboard (IP, geolocation, activity events); location United States."
+    sources:
+      - url: https://wealthica.com/sub-processors/
+        updated_at: 2026-11-30
+  - org: mixpanel
+    role: analytics
+    data: metadata
+    notes: "Sub-processor list: event analytics for the Investment API; location United States."
+    sources:
+      - url: https://wealthica.com/sub-processors/
+        updated_at: 2026-11-30
+  - org: twilio
+    role: email-delivery
+    data: metadata
+    notes: "Sub-processor list: SendGrid transactional email (email addresses, names); location United States."
+    sources:
+      - url: https://wealthica.com/sub-processors/
+        updated_at: 2026-11-30
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting and sub-processors are not fully documented in the public pages. The archived privacy policy names no storage location. The archived security page says Wealthica 'uses cloud services from Amazon Web Services (AWS) located within the Canadian region (Montreal)' and 'Your personal data is stored in Canada.' It adds: 'we still use some services provided by AWS in the US to process some of your data'. The current sub-processor list (updated 29 May 2026, B2B services only) lists AWS in Canada and the United States, MongoDB Atlas (Canada) for all application data, OVH (Canada), and US sub-processors Sentry, Google, MaxMind, Mixpanel, OneSignal, Plaid, Pusher (US/EU), Twilio SendGrid and Yodlee (US). The DPA says some sub-processors are outside Canada, including the US. Hosting is CA, US, following the AWS row. The help centre gives no hosting statement; its status components list partner brokerages, not regions."
+sources:
+  - url: https://wealthica.com/sub-processors/
+    updated_at: 2026-11-30
+  - url: https://ised-isde.canada.ca/cipo/trademark-search/1742856
+    updated_at: 2026-11-25
+  - url: https://wealthica.com/privacy-policy
+    updated_at: 2026-11-26

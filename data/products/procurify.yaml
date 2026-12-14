@@ -1,0 +1,18 @@
+id: procurify
+name: Procurify
+categories: [accounting]
+types: [procurement]
+kind: service
+operator: procurify
+website: https://www.procurify.com
+description: Procurement and spend management software for purchase requests, approvals and payments.
+hosting: [US, CA]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says Procurify maintains servers in the United States and may store or process personal information in Canada or elsewhere. Stripe is named as a partner for Bill Pay and Spending Card products and is not listed as a dependency here."
+sources:
+  - url: https://www.procurify.com/privacy-policy/
+    updated_at: 2026-11-25

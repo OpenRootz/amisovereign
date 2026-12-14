@@ -1,0 +1,18 @@
+id: cloudie-networks
+name: "Cloudie Networks"
+categories: [hosting]
+types: [servers]
+kind: service
+operator: cloudie-networks
+website: https://cloudie.sh
+description: "Hosting and network provider."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://cloudie.sh/
+    updated_at: 2026-12-14

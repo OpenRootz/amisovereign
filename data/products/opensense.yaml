@@ -1,0 +1,35 @@
+id: opensense
+name: Opensense
+brands: [SenderGen]
+categories: [mailbox]
+types: [email-signature]
+kind: service
+operator: opensense-inc
+website: https://www.opensense.com
+description: Email signature and email marketing software, formerly sold as SenderGen.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://opensense.com/dpa, updated_at: 2026-12-02 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://opensense.com/dpa, updated_at: 2026-12-02 }]
+  - org: ovhcloud
+    role: hosting
+    data: content
+    sources: [{ url: https://opensense.com/dpa, updated_at: 2026-12-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator Opensense, Inc., a Delaware corporation per its MSA. Its Data Processing Agreement describes it as independent controller of platform data. DPA Schedule 5 lists AWS, Google Cloud and OVH (bare metal hosting) with US entity addresses and no data-centre location. Hosting is not recorded. Not the same company as OpenSense Labs (Drupal agency); a privacy policy on a related domain (opensend.com) is not confirmed as Opensense's."
+sources:
+  - url: https://opensense.com/dpa
+    updated_at: 2026-12-02
+  - url: https://www.opensense.com/legal/msa
+    updated_at: 2026-12-01
+  - url: https://www.opensense.com/blog/its-official-sendergen-is-now-opensense
+    updated_at: 2026-12-01

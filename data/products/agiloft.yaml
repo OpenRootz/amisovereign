@@ -1,0 +1,26 @@
+id: agiloft
+name: Agiloft
+categories: [e-signature]
+types: [contract-management]
+kind: service
+operator: agiloft
+website: https://www.agiloft.com
+description: "Contract lifecycle management and no-code agreement platform."
+hosting: [US, EU, AU, GB, CA]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.agiloft.com/terms-policies/security", updated_at: 2026-11-26 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says data is stored in the US or, for certain customers, the EU, Australia, the UK or Canada (EU country not named). The security page says it is hosted on AWS. Hosting regions are not otherwise documented."
+sources:
+  - url: "https://en.wikipedia.org/wiki/Agiloft"
+    updated_at: 2026-11-25
+  - url: "https://www.agiloft.com/privacy-policy"
+    updated_at: 2026-11-26
+  - url: "https://www.agiloft.com/terms-policies/security"
+    updated_at: 2026-11-26

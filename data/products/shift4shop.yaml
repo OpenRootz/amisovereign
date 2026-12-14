@@ -1,0 +1,27 @@
+id: shift4shop
+name: Shift4Shop
+brands: [3dcart]
+categories: [ecommerce, payments]
+types: [online-shop, point-of-sale]
+kind: service
+operator: shift4-payments
+website: https://www.shift4shop.com
+description: Hosted e-commerce platform for online stores and retail point-of-sale, formerly 3dcart.
+hosting: []
+dependencies:
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources: [{ url: "https://www.shift4shop.com/ecommerce-hosting.html", updated_at: 2026-12-05 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Acquired by Shift4 Payments on 5 Nov 2020; the acquired legal entity was Infomart2000 Corp., doing business as 3dcart (Shift4 SEC filings). Operator recorded as Shift4 Payments, Inc.; the Infomart2000 entity is not separately recorded. The hosting page says 'With multiple data centers and points of access across the country' without naming the country, and 'All Shift4Shop Stores: Powered by Cloudflare ... Cloudflare's CDN', so Cloudflare is recorded as a CDN dependency and hosting is not recorded. Shift4's sub-processor list covers acquiring services, a different product, and does not apply."
+sources:
+  - url: https://www.businesswire.com/news/home/20201105005242/en/Shift4-Payments-Acquires-3dcart-Ecommerce-Platform
+    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Shift4Shop
+    updated_at: 2026-12-01
+  - url: https://www.shift4shop.com/ecommerce-hosting.html
+    updated_at: 2026-12-05

@@ -1,0 +1,31 @@
+id: kustomer
+name: Kustomer
+categories: [support]
+types: [help-desk]
+kind: service
+operator: kustomer
+website: https://www.kustomer.com
+description: Customer relationship and service platform for support teams.
+hosting: [US, IE, IN]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Cloud hosting and Amazon Bedrock AI services; hosting location set at customer onboarding.
+    sources: [{ url: https://trust.kustomer.com/subprocessors, updated_at: 2026-11-25 }]
+  - org: openai
+    role: ai
+    data: content
+    notes: AI features in the Kustomer app.
+    sources: [{ url: https://trust.kustomer.com/subprocessors, updated_at: 2026-11-25 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Customer data hosted in the United States, Ireland and India. Region selection at onboarding for AWS and MongoDB Atlas; the Snowflake location is not explained. Sub-processor list has 15 entries.
+sources:
+  - url: https://trust.kustomer.com/subprocessors
+    updated_at: 2026-11-25
+  - url: https://www.kustomer.com/privacy-policy/
+    updated_at: 2026-11-25

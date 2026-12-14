@@ -1,0 +1,18 @@
+id: edrone
+name: "edrone"
+categories: [marketing, email-sending]
+types: [shop-marketing, newsletter]
+kind: service
+operator: edrone-sp-z-oo
+website: https://edrone.me
+description: "CRM and marketing automation for online shops."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://edrone.me/terms/
+    updated_at: 2026-12-14

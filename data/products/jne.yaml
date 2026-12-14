@@ -1,0 +1,19 @@
+id: jne
+name: JNE
+brands: [JNE Express]
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: pt-tiki-jalur-nugraha-ekakurir
+website: https://www.jne.co.id
+description: Indonesian express courier and parcel delivery service used by online shops.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator per Wikipedia. Data location and tracking data handling are not documented in public sources, and no sub-processor list is published."
+sources:
+  - url: https://en.wikipedia.org/wiki/JNE_Express
+    updated_at: 2026-12-01

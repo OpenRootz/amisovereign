@@ -1,0 +1,21 @@
+id: ordermentum
+name: Ordermentum
+categories: [hospitality]
+kind: service
+operator: ordermentum
+website: https://www.ordermentum.com
+description: Australian B2B ordering platform connecting food and drink suppliers with hospitality venues.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Terms name Ordermentum Pty Ltd as the contracting entity and defer data handling to a privacy policy. The privacy policy says data may be stored or transferred to countries outside Australia, including the US, with no named hosting location. No sub-processor list is published. Hosting is not recorded. Category is hospitality because shipping does not describe the ordering platform."
+sources:
+  - url: https://www.ordermentum.com/privacy-policy
+    updated_at: 2026-12-02
+  - url: https://www.ordermentum.com/terms-conditions
+    updated_at: 2026-12-02
+  - url: https://www.ordermentum.com/
+    updated_at: 2026-12-02

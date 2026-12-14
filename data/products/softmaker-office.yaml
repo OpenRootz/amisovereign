@@ -1,0 +1,19 @@
+id: softmaker-office
+name: SoftMaker Office NX
+brands: [SoftMaker Office]
+categories: [office]
+types: [office-suite]
+kind: software
+operator: softmaker-software
+website: https://www.softmaker.com/en/
+description: Office suite for word processing, spreadsheets and presentations, developed in Germany.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: open-format
+notes: "Installed desktop software. Operator confirmed by imprint. Export format claim not confirmed."
+sources:
+  - url: https://www.softmaker.com/impressum
+    updated_at: 2026-11-30

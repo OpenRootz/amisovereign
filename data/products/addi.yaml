@@ -1,0 +1,20 @@
+id: addi
+name: Addi
+categories: [payments]
+types: [buy-now-pay-later]
+kind: service
+operator: addi-tecnologia-sas
+website: https://co.addi.com
+description: Colombian buy-now-pay-later credit for online and in-store purchases at partner merchants.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is Addi Tecnología S.A.S. (Bogota) per its privacy policy and terms. Adelante Soluciones Financieras S.A.S. is a second company named on the same pages and gives some 0% credit terms; the split of roles is not fully explained. No sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://co.addi.com/pp-addi-tecnologia
+    updated_at: 2026-12-02
+  - url: https://co.addi.com/tyc-0-interes
+    updated_at: 2026-12-02

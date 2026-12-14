@@ -1,0 +1,21 @@
+id: tencent-location-service
+name: Tencent Location Service
+brands: [Tencent LBS, 腾讯位置服务]
+categories: [maps]
+types: [maps-api]
+kind: service
+operator: shenzhen-tencent-computer-systems
+website: https://lbs.qq.com
+description: Map, geocoding and location API service of Tencent for developers in China and abroad.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Operator is named in the service terms. Owner is presumed. lbs.qq.com and the privacy page name no storage country, so hosting is not recorded. The Tencent Cloud sub-processor page (tencentcloud.com/document/product/1033/32281) covers Tencent Cloud generally and names data-centre operators per country, but it is not specific to Location Service. A regional host name (us.qq.com) gives no storage statement."
+sources:
+  - url: https://lbs.qq.com/
+    updated_at: 2026-12-02
+  - url: https://privacy.qq.com/document/preview/4cf61fd47f584dae83758bb0f11c1533
+    updated_at: 2026-12-02

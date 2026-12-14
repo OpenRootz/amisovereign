@@ -1,0 +1,30 @@
+id: superoffice
+name: SuperOffice
+categories: [crm]
+types: [crm]
+kind: service
+operator: superoffice-as
+website: https://www.superoffice.com
+description: CRM platform for sales, service and marketing teams.
+hosting: [NO, EU]
+dependencies:
+  - org: visma
+    role: hosting
+    data: content
+    sources: [{ url: https://trust.superoffice.com/, updated_at: 2026-11-30 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://trust.superoffice.com/, updated_at: 2026-11-30 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Trust centre sub-processor list for CRM Online names Visma IT & Communications AS for hosting and operation of all servers (data location EU/EULA, Norway) and Microsoft for hosting of servers and infrastructure (data location EU/EULA). Owned by Axcel funds since 2020 and continued in 2025 via a continuation fund, per company and exchange releases."
+sources:
+  - url: https://www.superoffice.com/company/privacy/
+    updated_at: 2026-11-30
+  - url: https://www.superoffice.com/news/press-release/accelerate-european-growth/
+    updated_at: 2026-11-30
+  - url: https://trust.superoffice.com/
+    updated_at: 2026-11-30

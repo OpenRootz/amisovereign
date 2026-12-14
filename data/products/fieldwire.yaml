@@ -1,0 +1,27 @@
+id: fieldwire
+name: Fieldwire
+categories: [construction]
+types: [construction-management]
+kind: service
+operator: fieldwire
+website: https://www.fieldwire.com
+description: Jobsite management app for construction teams covering plans, tasks, checklists and field reporting.
+hosting: [US, FR, CA]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.fieldwire.com/blog/fieldwire-hosted-on-amazon-web-services/", updated_at: 2026-11-26 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Owned by Hilti since late 2021. Hosting locations not stated in the cited sources. Data regionalisation help article: project data (plans, photos, tasks, forms, RFIs) is stored in the project's region, US (Virginia), EU (France) or Canada (Montreal); sign-ups from European IPs get the EU region; regions cannot be changed later. Profiles, billing and payment data always stay in the US. Hosted on AWS."
+sources:
+  - url: "https://www.fieldwire.com/blog/fieldwire-hilti-one-year-acquisition-anniversary/"
+    updated_at: 2026-11-25
+  - url: "https://help.fieldwire.com/hc/en-us/articles/18799416373531-Data-Regionalization"
+    updated_at: 2026-11-26
+  - url: "https://www.fieldwire.com/blog/fieldwire-hosted-on-amazon-web-services/"
+    updated_at: 2026-11-26

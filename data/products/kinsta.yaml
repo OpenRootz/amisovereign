@@ -1,0 +1,30 @@
+id: kinsta
+name: Kinsta
+brands: [MyKinsta, Sevalla]
+categories: [hosting]
+types: [managed-wordpress, app-platform]
+kind: service
+operator: kinsta
+website: https://kinsta.com
+description: Managed WordPress and application hosting that runs on Google Cloud infrastructure.
+hosting: [ZA, ID, AU, IN, JP, KR, SG, CA, NL, DE, ES, IT, FR, SE, CH, IL, AE, SA, MX, CO, CL, BR, GB, US]
+hosting_mode: customer-choice
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://kinsta.com/changelog/google-cloud-platform-locations/
+        updated_at: 2026-12-01
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Customers pick a data centre when creating a site. The knowledge-base page lists 30 Managed WordPress data centres in 24 countries that customers choose from, so hosting lists those countries with customer choice. Older changelog counts differ."
+sources:
+  - url: https://kinsta.com/knowledgebase/data-center-locations/
+    updated_at: 2026-12-02
+  - url: https://kinsta.com/privacy-policy/
+    updated_at: 2026-12-01
+  - url: https://kinsta.com/changelog/google-cloud-platform-locations/
+    updated_at: 2026-12-01

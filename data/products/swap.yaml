@@ -1,0 +1,27 @@
+id: swap
+name: "Swap"
+brands: [Swap Commerce, Swap Returns & Exchanges]
+categories: [shipping]
+types: [returns, shipping-platform]
+kind: service
+operator: swap-commerce
+website: https://swap-commerce.com
+description: "London-based shipping, returns and exchanges platform for Shopify merchants."
+hosting: [EU]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.swap-commerce.com/sub-processor-list", updated_at: 2026-12-05 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says the site is hosted electronically and some data may be shared outside the UK and EEA (including the US), but names no storage location. The GDPR FAQ (swap-commerce.com/faq/compliance-regulations/data-privacy-consumer-rights) says 'Swap stores and manages data in full compliance with GDPR, with all servers in Europe and signed DPAs'. Hosting is set to EU (bloc wording, no country named); it is unclear whether 'Europe' includes UK servers. Google Cloud Platform is recorded as hosting provider from the sub-processor list ('Cloud infrastructure')."
+sources:
+  - url: https://www.swap-commerce.com/privacy-policy
+    updated_at: 2026-12-01
+  - url: https://www.swap-commerce.com/faq/compliance-regulations/data-privacy-consumer-rights
+    updated_at: 2026-12-05
+  - url: https://www.swap-commerce.com/sub-processor-list
+    updated_at: 2026-12-05

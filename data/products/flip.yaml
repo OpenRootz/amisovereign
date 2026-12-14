@@ -1,0 +1,27 @@
+id: flip
+name: Flip
+brands: [Flip AI]
+categories: [knowledge]
+types: [employee-app]
+kind: service
+operator: flip
+website: https://www.getflip.com
+description: Mobile app for frontline workers with company news, knowledge, HR self-service and workflows.
+hosting: [EU]
+dependencies:
+  - org: microsoft
+    role: ai
+    data: content
+    sources: [{ url: "https://www.getflip.com/legal/dpa-eu/", updated_at: 2026-11-30 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "EU DPA says the provider hosts the service in a data centre in Europe by default; the sub-processor annex is in the Trust Center and is not public, so no hosting providers are named. The DPA says LLM inference runs via Microsoft Azure AI and that core platform and identity data sit in EU data centres, mainly Germany."
+sources:
+  - url: https://www.getflip.com/legal/dpa-eu/
+    updated_at: 2026-11-30
+  - url: https://www.getflip.com/
+    updated_at: 2026-11-30
+  - url: https://www.getflip.com/legal/legal-notice/
+    updated_at: 2026-11-30

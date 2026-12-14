@@ -1,0 +1,19 @@
+id: kit
+name: Kit
+brands: [ConvertKit]
+categories: [email-sending]
+types: [newsletter]
+kind: service
+operator: kit-inc
+website: https://kit.com
+description: Email marketing platform for creators, formerly ConvertKit.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy: Kit and its service providers process and store data on servers in the United States and other countries (unnamed). Sub-processors are listed by category only; the DPA at kit.com/dpa is not documented further."
+sources:
+  - url: https://kit.com/privacy
+    updated_at: 2026-11-25

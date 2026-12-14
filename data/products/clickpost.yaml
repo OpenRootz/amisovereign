@@ -1,0 +1,20 @@
+id: clickpost
+name: ClickPost
+categories: [shipping]
+types: [shipping-platform, parcel-tracking]
+kind: service
+operator: felurian-technology
+website: https://www.clickpost.ai
+description: Shipping and delivery-tracking platform for e-commerce, operated by Felurian Technology in India; the former clickpost.in site now redirects to clickpost.ai.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy and terms of service name no hosting location or sub-processor (only Google Analytics). No sub-processor list is published, so hosting is not recorded."
+sources:
+  - url: https://www.clickpost.ai/privacy-policy
+    updated_at: 2026-12-01
+  - url: https://www.clickpost.in/privacy-policy
+    updated_at: 2026-12-01

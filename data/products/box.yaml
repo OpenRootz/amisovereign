@@ -1,0 +1,21 @@
+id: box
+name: Box
+categories: [cloud-storage]
+types: [document-management, cloud-storage]
+kind: service
+operator: box
+website: https://www.box.com
+description: Enterprise cloud content management with file storage, sharing and governance.
+hosting: [CA, CH, FR, IL, SG]
+hosting_mode: customer-choice
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: "Box Zones lets enterprise customers pick one or more regions, with a total of about ten. Only the countries named in Box's support announcement are listed here, so the list is incomplete. Processing is not yet fully in-region for France and Canada."
+sources:
+  - url: https://www.box.com/zones
+    updated_at: 2026-11-25
+  - url: https://support.box.com/hc/en-us/articles/53326544662291-New-Box-Zones-in-Switzerland-Singapore-and-Israel-with-expanded-in-region-processing-for-France-and-Canada
+    updated_at: 2026-11-25

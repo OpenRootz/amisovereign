@@ -1,0 +1,20 @@
+id: survio
+name: Survio
+categories: [forms]
+types: [survey]
+kind: service
+operator: survio
+website: https://www.survio.com
+description: Online survey and questionnaire platform.
+hosting: [CZ]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "FAQ says all data is stored on servers within the EU, with secondary storage in the Czech Republic. Only CZ is listed because it is the one named country. Owner ABUGO Group SE is presumed, not recorded."
+sources:
+  - url: https://www.survio.com/en/
+    updated_at: 2026-11-30
+  - url: https://www.survio.com/en/terms-and-conditions
+    updated_at: 2026-11-30

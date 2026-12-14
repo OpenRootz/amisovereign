@@ -1,0 +1,20 @@
+id: mailinblack
+name: Mailinblack
+categories: [security]
+types: [email-security]
+kind: service
+operator: mailinblack
+website: https://www.mailinblack.com
+description: French email security and human-risk platform protecting Microsoft 365 and Google Workspace mailboxes.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Mailinblack markets a sovereign offering for French and European customers, but no hosting country statement is documented, so hosting is not recorded. Apax Partners is presumed majority owner. The privacy policy says hosting providers are among recipients and subcontractors may transfer data outside the EU, but names no country. The homepage says solutions for healthcare establishments are 'hébergées en France, certifiées HDS'; this is a sector-marketing claim, not a general product statement, and the mentions-légales OVH entry is the website host."
+sources:
+  - url: https://www.mailinblack.com/mentions-legales/
+    updated_at: 2026-12-01
+  - url: https://www.mailinblack.com/en/privacy-policy/
+    updated_at: 2026-12-02

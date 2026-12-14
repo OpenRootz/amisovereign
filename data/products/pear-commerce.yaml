@@ -1,0 +1,17 @@
+id: pear-commerce
+name: "Pear Commerce"
+categories: [ecommerce, marketing]
+kind: service
+operator: pear-commerce-inc
+website: https://www.pearcommerce.com
+description: "Shoppable media and retail enablement for consumer brands."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://www.pearcommerce.com/privacy-policy
+    updated_at: 2026-12-14

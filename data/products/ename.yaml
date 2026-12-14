@@ -1,0 +1,20 @@
+id: ename
+name: eName
+categories: [dns]
+types: [domain-registrar]
+kind: service
+operator: xiamen-ename-technology
+website: https://www.ename.net
+description: Chinese domain registrar and DNS service run by Xiamen eName Technology.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Data storage locations are not stated on the site. The privacy page has almost no content. Parent company is not documented. No sub-processor list is published. Hosting is not recorded."
+sources:
+  - url: https://www.ename.net/
+    updated_at: 2026-12-01
+  - url: https://www.ename.net/manage/batchprivacy
+    updated_at: 2026-12-02

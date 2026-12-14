@@ -1,0 +1,18 @@
+id: applied-epic
+name: Applied Epic
+categories: [insurance]
+types: [insurance-broker]
+kind: service
+operator: applied-systems
+website: https://www.appliedsystems.com
+description: Agency management platform for insurance agencies and brokers covering P&C and benefits, from Applied Systems.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting regions and sub-processors are not documented in public sources. Do not confuse with Epic EHR (Epic Systems, healthcare), a different product. Only a regional host (us.appliedsystems.com) appears, with no storage statement. Hosting is not recorded."
+sources:
+  - url: https://www1.appliedsystems.com/en-us/solutions/for-agents/agency-management-system/applied-epic
+    updated_at: 2026-11-25

@@ -1,0 +1,18 @@
+id: wpbakery
+name: WPBakery Page Builder
+categories: [cms]
+types: [wp-page-builder]
+kind: software
+operator: rain-task-ltd
+website: https://wpbakery.com
+description: "Drag-and-drop page builder plugin for WordPress, bundled with many commercial themes."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "WordPress plugin running on the customer's own site, so hosting follows the site. Proprietary licence sold through wpbakery.com and CodeCanyon."
+sources:
+  - url: https://wpbakery.com/
+    updated_at: 2026-12-02

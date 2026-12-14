@@ -1,0 +1,20 @@
+id: xing
+name: XING
+categories: [social]
+types: [social-network]
+kind: service
+operator: new-work-se
+website: https://www.xing.com
+description: Professional networking platform for business contacts, focused on German-speaking markets.
+hosting: [EU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Wikipedia says XING is operated by New Work SE and owned mainly by Hubert Burda Media. The trust centre FAQ says 'Der Großteil unserer Datenverarbeitung findet auf unseren eigenen Servern in Rechenzentren innerhalb der EU statt.' and 'Darüber hinaus werden auch bei unseren Cloud-Providern ausschließlich die Rechenzentren bzw. Regionen innerhalb der EU genutzt.' Hosting is the EU (bloc). The wording is 'Großteil' (majority) and concerns data processing, and the cloud providers are not named."
+sources:
+  - url: https://en.wikipedia.org/wiki/XING
+    updated_at: 2026-12-01
+  - url: https://trust.xing.com/faq
+    updated_at: 2026-12-05

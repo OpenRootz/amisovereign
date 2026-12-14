@@ -1,0 +1,26 @@
+id: snaplogic
+name: SnapLogic
+categories: [automation]
+types: [integration-platform]
+kind: service
+operator: snaplogic
+website: https://www.snaplogic.com
+description: Integration platform (iPaaS).
+hosting: [US, SG, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.snaplogic.com/privacy-subprocessors
+        updated_at: 2026-11-25
+    notes: "Listed as cloud hosting with processing in USA, EEA, Singapore or Australia at customer's choice. The source page's reliability is uncertain."
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Privacy policy says data may be processed outside the customer's country, including the US. An EU storage option is listed without a country. The regions come from the sub-processor page, whose reliability is uncertain."
+sources:
+  - url: https://www.snaplogic.com/privacy-policy
+    updated_at: 2026-11-25

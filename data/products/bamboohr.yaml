@@ -1,0 +1,21 @@
+id: bamboohr
+name: BambooHR
+categories: [hr]
+types: [hr-suite]
+kind: service
+operator: bamboohr
+website: https://www.bamboohr.com
+description: Cloud HR information system for small and mid-size employers.
+hosting: [US, CA, IE]
+hosting_mode: customer-choice
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Security page says customer data is hosted in US, Canada or Ireland depending on customer location and needs. Sub-processor list is not covered by the cited sources."
+sources:
+  - url: https://www.bamboohr.com/security
+    updated_at: 2026-11-25
+  - url: https://www.bamboohr.com/legal/privacy-policy
+    updated_at: 2026-11-25

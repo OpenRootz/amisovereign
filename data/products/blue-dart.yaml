@@ -1,0 +1,20 @@
+id: blue-dart
+name: "Blue Dart"
+categories: [shipping]
+types: [parcel-carrier]
+kind: service
+operator: blue-dart-express
+website: https://www.bluedart.com
+description: "Indian express courier."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources do not say where customer data is stored."
+sources:
+  - url: https://en.wikipedia.org/wiki/Blue_Dart_Express
+    updated_at: 2026-12-14
+  - url: https://www.bluedart.com/webterms
+    updated_at: 2026-12-14

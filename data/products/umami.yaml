@@ -1,0 +1,21 @@
+id: umami
+name: Umami
+brands: [Umami Cloud]
+categories: [analytics]
+types: [web-analytics]
+kind: software
+operator: umami-software-inc
+website: https://umami.is
+description: Open-source, privacy-focused web analytics that can be self-hosted or used as the Umami Cloud service.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+notes: "Umami says the software is open source and can be self-hosted. Umami Cloud data regions are US and EU, chosen at setup; the countries behind these regions are not named, so hosting is not recorded. Umami Cloud sub-processors are listed on umami.is/subprocessors. The licence is not confirmed."
+sources:
+  - url: https://docs.umami.is/docs/faq
+    updated_at: 2026-12-01
+  - url: https://umami.is/umami-dpa.pdf
+    updated_at: 2026-12-01

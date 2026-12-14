@@ -1,0 +1,18 @@
+id: videojs
+name: Video.js
+categories: [developer, video]
+kind: software
+operator: mux-inc
+website: https://videojs.org
+description: Open-source HTML5 video player library for embedding and customising web video players.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: Apache-2.0
+self_hostable: true
+data_export: unknown
+notes: "Community open-source project. Brightcove was the corporate shepherd from 2013 to 2025; Mux, Inc. has been the corporate shepherd since 2025 per its blog post. Mux's ownership is not stated in the cited sources, so no owner is recorded for Mux."
+sources:
+  - url: https://www.mux.com/blog/videojs
+    updated_at: 2026-12-02

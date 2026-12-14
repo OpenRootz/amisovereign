@@ -1,0 +1,20 @@
+id: epages
+name: ePages
+categories: [ecommerce]
+types: [online-shop]
+kind: service
+operator: epages-gmbh
+website: https://www.epages.com
+description: German hosted e-commerce platform for online shops, operated by ePages GmbH in Hamburg.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosting location and parent company are not stated on the homepage. The German privacy page names only website hosting and a CDN provider, not shop data locations. The German and English privacy text says 'For the hosting of our website and the display of page content ... exclusively on servers within the European Union'; this covers the vendor's own website, not shop data. No ePages sub-processor list is published. Not to be confused with ePlatform, a different company. Hosting is not recorded."
+sources:
+  - url: https://www.epages.com/
+    updated_at: 2026-12-01
+  - url: https://www.epages.com/de/datenschutz/
+    updated_at: 2026-12-02

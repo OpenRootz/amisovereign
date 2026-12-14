@@ -1,0 +1,31 @@
+id: knowbe4
+name: KnowBe4
+brands: [KnowBe4 Security Awareness Training, Kai]
+categories: [security]
+kind: service
+operator: knowbe4
+website: https://www.knowbe4.com
+description: Security awareness training, simulated phishing and security culture platform.
+hosting: [US, CA, GB, IE, DE]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.knowbe4.com/privacy-policy, updated_at: 2026-11-25 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://www.knowbe4.com/security, updated_at: 2026-11-25 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "KnowBe4's data storage article says customers can select their storage location. Production storage for security awareness training and PhishER is in US East (Virginia), Canada (Montreal), UK (London), EU (Dublin) and EU (Frankfurt), with DR copies elsewhere. KCM GRC uses Northern Virginia or London. Defend uses AWS in US, UK, EU and Australia. Prevent, Protect and Secure Workspace use Azure in Virginia, London, the Netherlands and New South Wales. The FAQ maps console hosts to regions (training=US-East, eu=Ireland, uk=London, de=Frankfurt). Older documents differ on details. Hosting above is the storage options for the core training product. Owned by Vista Equity Partners since 2023."
+sources:
+  - url: https://www.knowbe4.com/privacy-policy
+    updated_at: 2026-11-25
+  - url: https://www.knowbe4.com/security
+    updated_at: 2026-11-25
+  - url: https://support.knowbe4.com/hc/en-us/articles/45880984844179-KnowBe4-Data-Storage-Locations
+    updated_at: 2026-11-26
