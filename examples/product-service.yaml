@@ -1,0 +1,34 @@
+# Template for a service (someone runs it for you). For software you run yourself, use product-software.yaml.
+# Copy to data/products/<id>.yaml, replace every value and delete the comments.
+# Everything here is fictional. Delete optional fields you have no source for.
+id: example-notes-cloud # must equal the file name; lowercase kebab-case
+name: Example Notes Cloud
+brands: [Example Notes Pro] # optional: other names it is sold under
+categories: [knowledge] # one or more ids from data/categories.yaml
+types: [notes] # optional: ids from data/types.yaml; tools of the same type are shown as alternatives
+kind: service
+operator: example-software-gmbh # org that runs it (data/orgs/); if unknown, omit and explain in notes
+website: https://example.org/notes
+description: Shared notes for teams.
+hosting: [DE, EU] # where user data is stored: countries, or a bloc if only the region is named; [] if unknown
+# hosting_mode: customer-choice # only if the customer picks the region; hosting then lists the countries on offer
+dependencies: # infrastructure and sub-processors; [] if none are documented
+  - org: example-hosting
+    role: hosting # hosting, cdn, dns, email-delivery, payments, analytics, support, ai, sync, development or other
+    data: content # what it can access in the clear: content, metadata or none
+    notes: Runs the servers. # optional
+    sources: # optional: if the product's own sources do not cover it
+      - url: https://example.org/sub-processors
+        updated_at: 2026-12-14
+  - org: example-payments
+    role: payments
+    data: none # never sees user content
+encryption: at-rest # e2e, zero-access, at-rest, transport or unknown
+open_source: none # full, open-core, clients (only the apps) or none
+self_hostable: false # true if customers can run it on their own infrastructure
+data_export: open-format # open-format, proprietary, none or unknown
+related: [example-notes] # optional: the self-hosted edition; link back from there
+notes: Short facts and caveats from the sources. Shown on the site. # optional
+sources: # at least one
+  - url: https://example.org/privacy
+    updated_at: 2026-12-14 # day you last looked at the source

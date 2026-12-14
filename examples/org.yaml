@@ -1,0 +1,26 @@
+# Template for an organisation. Copy to data/orgs/<id>.yaml, replace every value and delete the comments.
+# Everything here is fictional. Delete optional fields you have no source for.
+id: example-software-gmbh # must equal the file name; lowercase kebab-case
+name: Example Software GmbH # full legal name
+aliases: [Example Soft] # optional: other names and spellings, used for sanctions screening
+country: DE # country of incorporation (ISO 3166-1 alpha-2, Norway as "NO"); if unknown, omit and explain in notes
+kind: company # company, foundation, nonprofit, public-body, cooperative or individual
+owners: # direct owners; omit for an ultimate owner (no controlling shareholder)
+  - org: example-holding # id of another file in data/orgs/
+    share: "75%"
+  - org: example-investor
+    share: "25%"
+    control: false # minority stake: shown, passes on no legal reach
+  # Not sure who controls it? Mark the link as presumed and cite who makes the claim:
+  # - org: example-buyer
+  #   share: "presumed 100% (deal announced 2026; closing not confirmed)"
+  #   certainty: presumed
+  #   sources:
+  #     - url: https://example.org/deal
+website: https://example.org
+# wikidata: Q12345 # optional: Wikidata item of this organisation
+notes: Short facts and caveats from the sources. Shown on the site. # optional
+# Rare: sanctions, restrictions and screening_cleared, see "Sanctions" in CONTRIBUTING.md.
+sources: # at least one
+  - url: https://example.org/legal-notice
+    updated_at: 2026-12-14 # day you last looked at the source

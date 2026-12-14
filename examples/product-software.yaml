@@ -1,0 +1,25 @@
+# Template for software (you run it yourself). For a hosted service, use product-service.yaml, which explains every field.
+# Copy to data/products/<id>.yaml, replace every value and delete the comments.
+# Everything here is fictional. Delete optional fields you have no source for.
+id: example-notes # must equal the file name; lowercase kebab-case
+name: Example Notes
+categories: [knowledge]
+types: [notes] # optional: ids from data/types.yaml; tools of the same type are shown as alternatives
+kind: software
+operator: example-software-gmbh # org that develops it
+website: https://example.org/notes/self-hosted
+description: Self-hosted shared notes for teams.
+hosting: [] # always empty for software: the user decides where it runs
+dependencies:
+  - org: example-contractor
+    role: development # contracted developer: can affect updates even without access to data
+    data: none
+encryption: transport
+open_source: full
+license: AGPL-3.0 # only if a source states it
+self_hostable: true
+data_export: open-format
+related: [example-notes-cloud] # the hosted edition
+sources:
+  - url: https://example.org/notes/licence
+    updated_at: 2026-12-14

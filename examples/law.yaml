@@ -1,0 +1,17 @@
+# Template for a law that lets a government compel access to data.
+# Copy to data/laws/<id>.yaml, replace every value and delete the comments. Everything here is fictional.
+id: de-example-access-act # must equal the file name; starts with the jurisdiction
+name: Example Data Access Act 2020 # full official name
+short: DE Example Access Act # label for compact displays
+jurisdiction: DE # ISO 3166-1 alpha-2 code, or a bloc id from data/jurisdictions.yaml
+year: 2020
+citation: Section 1 Example Act # optional
+url: https://example.org/law # official legal text
+triggers: [control, location] # control: orgs incorporated in or owned from there; location: data stored there
+covers: both # content, metadata or both
+summary: >-
+  One or two neutral sentences: who can demand which data, from whom, and under what conditions.
+notes: Limits or open legal questions stated by the sources. # optional
+sources: # at least one
+  - url: https://example.org/law
+    updated_at: 2026-12-14 # day you last looked at the source

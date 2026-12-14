@@ -1,0 +1,58 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "sanctions",
+  "title": "Sanctions regimes",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["regimes"],
+  "properties": {
+    "regimes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "url"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "name": {
+            "type": "string"
+          },
+          "short": {
+            "type": "string",
+            "description": "Short label for compact displays"
+          },
+          "kind": {
+            "enum": ["sanctions", "restriction"],
+            "description": "restriction: export-control, procurement or investment list (recorded under `restrictions:` on orgs). Default: sanctions."
+          },
+          "jurisdiction": {
+            "type": "string",
+            "pattern": "^[A-Z][A-Z0-9_]{1,15}$"
+          },
+          "global": {
+            "type": "boolean"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "screening": {
+            "enum": ["un-xml", "ofac-sdn", "eu-fsf", "uk", "ch-seco", "opensanctions"]
+          },
+          "dataset": {
+            "type": "string",
+            "pattern": "^[a-z0-9_]+$",
+            "description": "OpenSanctions dataset name, for screening: opensanctions"
+          },
+          "filter": {
+            "type": "string",
+            "description": "Keep only entries whose program text contains this"
+          }
+        }
+      }
+    }
+  }
+}

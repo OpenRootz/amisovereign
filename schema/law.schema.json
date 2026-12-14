@@ -1,0 +1,81 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "law",
+  "title": "Law",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "short", "jurisdiction", "year", "url", "triggers", "covers", "summary", "sources"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "name": {
+      "type": "string"
+    },
+    "short": {
+      "type": "string"
+    },
+    "jurisdiction": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9_]{1,15}$",
+      "description": "ISO 3166-1 alpha-2 country code or bloc id"
+    },
+    "year": {
+      "type": "integer",
+      "minimum": 1900
+    },
+    "citation": {
+      "type": "string"
+    },
+    "url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "triggers": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "enum": ["control", "location"]
+      }
+    },
+    "covers": {
+      "enum": ["content", "metadata", "both"]
+    },
+    "summary": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/source"
+      },
+      "minItems": 1
+    }
+  },
+  "definitions": {
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["url"],
+      "properties": {
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date",
+          "description": "Date this source was last looked up"
+        },
+        "note": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

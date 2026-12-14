@@ -1,0 +1,44 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "perspectives",
+  "title": "Perspectives",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["perspectives"],
+  "properties": {
+    "perspectives": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "label", "trust"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "label": {
+            "type": "string"
+          },
+          "trust": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[A-Z][A-Z0-9_]{1,15}$",
+              "description": "ISO 3166-1 alpha-2 country code or bloc id"
+            },
+            "minItems": 1
+          },
+          "default_for": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[A-Z][A-Z0-9_]{1,15}$",
+              "description": "ISO 3166-1 alpha-2 country code or bloc id"
+            }
+          }
+        }
+      }
+    }
+  }
+}

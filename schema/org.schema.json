@@ -1,0 +1,190 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "org",
+  "title": "Organization",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "sources"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "name": {
+      "type": "string"
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true,
+      "description": "Other names, incl. non-Latin spellings; used for sanctions screening"
+    },
+    "country": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9_]{1,15}$",
+      "description": "ISO 3166-1 alpha-2 country code or bloc id; omit if no source states it (shown and scored as unknown)"
+    },
+    "kind": {
+      "enum": ["company", "foundation", "nonprofit", "public-body", "cooperative", "individual"]
+    },
+    "owners": {
+      "type": "array",
+      "description": "Direct owners; omit for an ultimate owner",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["org"],
+        "properties": {
+          "org": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "share": {
+            "type": "string"
+          },
+          "control": {
+            "type": "boolean",
+            "description": "Controls the company alone or jointly (default true). false = minority stake, shown but no legal reach passed on"
+          },
+          "certainty": {
+            "enum": ["confirmed", "presumed"],
+            "description": "confirmed (default): sources state this ownership as fact. presumed: sources point to it but it is not confirmed (deal only announced, aggregator data, conflicting reports); needs its own sources and is never shown or scored as certain"
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "$ref": "#/definitions/source"
+            }
+          }
+        }
+      }
+    },
+    "sanctions": {
+      "type": "array",
+      "description": "Sanctions listings of this org",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["regime", "sources"],
+        "properties": {
+          "regime": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "since": {
+            "type": "string",
+            "format": "date"
+          },
+          "program": {
+            "type": "string"
+          },
+          "reference": {
+            "type": "string",
+            "description": "Listing id on the official list"
+          },
+          "sources": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "$ref": "#/definitions/source"
+            }
+          }
+        }
+      }
+    },
+    "restrictions": {
+      "type": "array",
+      "description": "Listings on export-control, procurement or investment lists (regimes with kind: restriction in data/sanctions.yaml)",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["regime", "sources"],
+        "properties": {
+          "regime": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "since": {
+            "type": "string",
+            "format": "date"
+          },
+          "program": {
+            "type": "string"
+          },
+          "reference": {
+            "type": "string",
+            "description": "Listing id on the official list"
+          },
+          "sources": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "$ref": "#/definitions/source"
+            }
+          }
+        }
+      }
+    },
+    "screening_cleared": {
+      "type": "array",
+      "description": "Sanctions- or restriction-list entries reviewed and found to be a different entity",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["regime", "reference", "note"],
+        "properties": {
+          "regime": {
+            "type": "string"
+          },
+          "reference": {
+            "type": "string"
+          },
+          "note": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "website": {
+      "type": "string",
+      "format": "uri"
+    },
+    "wikidata": {
+      "type": "string",
+      "pattern": "^Q[0-9]+$"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/source"
+      },
+      "minItems": 1
+    }
+  },
+  "definitions": {
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["url"],
+      "properties": {
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date",
+          "description": "Date this source was last looked up"
+        },
+        "note": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}
