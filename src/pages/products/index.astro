@@ -1,0 +1,39 @@
+---
+// Every tool A–Z as plain links: the fallback when the directory cannot load more cards, and a full index for crawlers.
+import Base from '../../layouts/Base.astro';
+import { loadDataset } from '../../lib/load.ts';
+
+const ds = loadDataset();
+const products = Object.values(ds.products).sort((a, b) => a.name.localeCompare(b.name));
+const groups = new Map<string, typeof products>();
+for (const p of products) {
+  const first = p.name.charAt(0).toUpperCase();
+  const key = /[A-Z]/.test(first) ? first : '#';
+  groups.set(key, [...(groups.get(key) ?? []), p]);
+}
+---
+
+<Base title="All tools A–Z" description="Every tool in the directory, A–Z.">
+  <h1>All tools A–Z</h1>
+  <p class="lead">
+    {products.length} tools. To filter them and see verdicts for your perspective, use{' '}
+    <a href="/#directory">the directory</a>.
+  </p>
+  <nav class="az-index" aria-label="Letters">
+    {[...groups.keys()].map((k) => (
+      <a href={`#letter-${k === '#' ? 'other' : k}`}>{k}</a>
+    ))}
+  </nav>
+  {[...groups].map(([k, ps]) => (
+    <section class="az-group" id={`letter-${k === '#' ? 'other' : k}`}>
+      <h2>{k}</h2>
+      <ul class="az-list">
+        {ps.map((p) => (
+          <li>
+            <a href={`/products/${p.id}/`}>{p.name}</a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+</Base>

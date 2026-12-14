@@ -1,0 +1,285 @@
+---
+import Base from '../layouts/Base.astro';
+import PerspectiveBar from '../components/PerspectiveBar.astro';
+import { loadDataset } from '../lib/load.ts';
+import { allViews } from '../lib/views.ts';
+import { confirmedUltimate } from '../lib/graph.ts';
+import { cardData } from '../lib/directory-data.ts';
+import { cardHtml, type CardContext } from '../lib/card.ts';
+import { PAGE_SIZE } from '../lib/directory.ts';
+
+const ds = loadDataset();
+const views = allViews();
+const all = Object.values(views).sort((a, b) => a.product.name.localeCompare(b.product.name));
+const categories = ds.categories
+  .map((c) => ({ ...c, count: all.filter((v) => v.product.categories.includes(c.id)).length }))
+  .filter((c) => c.count > 0);
+// Category tree: groups with the number of distinct tools in any of their categories.
+const categoryGroups = ds.categoryGroups
+  .map((g) => {
+    const items = categories.filter((c) => c.group === g.id);
+    const ids = new Set(items.map((c) => c.id));
+    return { ...g, items, count: all.filter((v) => v.product.categories.some((c) => ids.has(c))).length };
+  })
+  .filter((g) => g.items.length > 0);
+// Countries that appear as operator seat, confirmed ultimate owner or data location, with product counts.
+const countryCounts = new Map<string, number>();
+for (const v of all) {
+  const codes = new Set([
+    v.chain[0]?.country,
+    ...confirmedUltimate(v.chain, v.presumed).map((o) => o.country),
+    ...v.product.hosting,
+  ]);
+  for (const c of codes) if (c && ds.countries[c]) countryCounts.set(c, (countryCounts.get(c) ?? 0) + 1);
+}
+const countries = [...countryCounts]
+  .map(([code, count]) => ({ code, count, name: ds.countries[code] ?? code }))
+  .sort((a, b) => a.name.localeCompare(b.name));
+// Only the first page of cards ships in the HTML; the browser loads /directory.json for filtering and the rest.
+const catNames = new Map(ds.categories.map((c) => [c.id, c.name]));
+const ctx: CardContext = {
+  countryName: (c) => ds.countries[c] ?? ds.blocs[c]?.name ?? c,
+  categoryName: (id) => catNames.get(id) ?? id,
+};
+const firstPage = all
+  .slice(0, PAGE_SIZE)
+  .map((v) => cardHtml(cardData(v), ctx))
+  .join('');
+const stats = [
+  { n: all.length, label: 'tools' },
+  { n: Object.keys(ds.orgs).length, label: 'organisations' },
+  { n: Object.keys(ds.laws).length, label: 'laws' },
+  { n: Object.keys(ds.sanctionRegimes).length, label: 'sanctions and restriction lists' },
+];
+---
+
+<Base>
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Who controls the tools you use?</h1>
+      <p class="lead">
+        Who runs your tools, who owns them, where your data lives, and which governments can compel access.
+        <span class="lead-more">
+          The facts are the same for everyone. The verdicts follow the perspective you pick below.
+        </span>
+      </p>
+      <p class="provenance">
+        Compiled to the best of our knowledge from public sources, each dated on its entry ·{' '}
+        <a href="/about/#accuracy">how we research</a>
+      </p>
+    </div>
+    <ul class="stats" aria-label="Directory size">
+      {stats.map((s) => (
+        <li>
+          <strong>{s.n}</strong>
+          <span>{s.label}</span>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <div class="directory" id="directory">
+    <PerspectiveBar />
+    <div class="dir-toolbar">
+      <div class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="m20 20-3.5-3.5"></path>
+        </svg>
+        <label class="sr-only" for="q">
+          Search tools, brands or owners
+        </label>
+        <input id="q" type="search" placeholder="Search tools, brands or owners…" autocomplete="off" />
+      </div>
+      <div class="dir-toolbar-right">
+        <button type="button" class="btn filter-toggle" aria-expanded="false" aria-controls="filters">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 6h16M7 12h10M10 18h4"></path>
+          </svg>
+          Filters <span class="filter-count" hidden></span>
+        </button>
+        <label class="sr-only" for="sort">
+          Sort
+        </label>
+        <div class="select-wrap">
+          <select id="sort">
+            <option value="name">Name A–Z</option>
+            <option value="fit">Best fit for my perspective</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <p class="active-cats" hidden></p>
+
+    <div class="dir-body">
+      <aside class="filters" id="filters" aria-label="Filters">
+        <div class="filters-head">
+          <h2>Filters</h2>
+          <button type="button" class="icon-btn filters-close" aria-label="Close filters">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M6 6l12 12M18 6 6 18"></path>
+            </svg>
+          </button>
+        </div>
+        <fieldset class="cat-tree">
+          <legend>Category</legend>
+          <ul>
+            {categoryGroups.map((g) => (
+              <li class="cat-group" data-group={g.id}>
+                <div class="cat-row">
+                  <button
+                    type="button"
+                    class="cat-expand"
+                    aria-expanded="false"
+                    aria-controls={`cat-${g.id}`}
+                    aria-label={`Show categories in ${g.name}`}
+                  >
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="m9 6 6 6-6 6"></path>
+                    </svg>
+                  </button>
+                  <label class="opt">
+                    <input type="checkbox" data-group-box={g.id} />
+                    <span class="opt-name">{g.name}</span>
+                    <span class="opt-count">{g.count}</span>
+                  </label>
+                </div>
+                <ul id={`cat-${g.id}`} class="cat-items" hidden>
+                  {g.items.map((c) => (
+                    <li>
+                      <label class="opt" title={c.description}>
+                        <input type="checkbox" name="cat" value={c.id} data-name={c.name} />
+                        <span class="opt-name">{c.name}</span>
+                        <span class="opt-count">{c.count}</span>
+                      </label>
+                    </li>
+                  ))}
+                </ul>
+              </li>
+            ))}
+          </ul>
+        </fieldset>
+        <fieldset>
+          <legend>Type</legend>
+          <label class="opt">
+            <input type="radio" name="kind" value="" checked /> Everything
+          </label>
+          <label class="opt">
+            <input type="radio" name="kind" value="service" /> Services
+          </label>
+          <label class="opt">
+            <input type="radio" name="kind" value="software" /> Self-hosted software
+          </label>
+        </fieldset>
+        <fieldset>
+          <legend>Openness</legend>
+          <label class="opt">
+            <input type="checkbox" name="open" /> Fully open source
+          </label>
+          <label class="opt">
+            <input type="checkbox" name="selfhost" /> Self-hostable
+          </label>
+        </fieldset>
+        <fieldset class="perspective-checks">
+          <legend>For my perspective</legend>
+          <label class="opt">
+            <input type="checkbox" name="owned" /> Owned within my trust
+          </label>
+          <label class="opt">
+            <input type="checkbox" name="reach" /> No foreign access to content
+          </label>
+          <label class="opt">
+            <input type="checkbox" name="data" /> Data stays within my trust
+          </label>
+          <label class="opt">
+            <input type="checkbox" name="nosanction" /> Not sanctioned or restricted
+          </label>
+          <p class="filters-note">These follow the perspective you picked above.</p>
+        </fieldset>
+        <fieldset>
+          <legend>Country</legend>
+          <label class="sr-only" for="country">
+            Country
+          </label>
+          <div class="select-wrap">
+            <select id="country" name="country">
+              <option value="">Any country</option>
+              {countries.map((c) => (
+                <option value={c.code}>
+                  {c.name} ({c.count})
+                </option>
+              ))}
+            </select>
+          </div>
+          <label class="opt">
+            <input type="radio" name="in" value="" checked /> Anywhere in the chain
+          </label>
+          <label class="opt">
+            <input type="radio" name="in" value="operator" /> Operator based there
+          </label>
+          <label class="opt">
+            <input type="radio" name="in" value="owner" /> Ultimate owner there
+          </label>
+          <label class="opt">
+            <input type="radio" name="in" value="data" /> Data stored there
+          </label>
+          <p class="filters-note">Owners count only when confirmed; presumed owners are left out.</p>
+        </fieldset>
+        <button type="button" class="btn btn-ghost reset" hidden>
+          Reset filters
+        </button>
+        <div class="filters-foot">
+          <button type="button" class="btn btn-primary filters-done">
+            Show results
+          </button>
+        </div>
+      </aside>
+
+      <section class="results" aria-labelledby="result-count">
+        <h2 class="sr-only">Tools</h2>
+        <p class="result-count" id="result-count" aria-live="polite">
+          {all.length} tools
+        </p>
+        <div class="load-error" role="alert" hidden>
+          <p>
+            <strong>The full list could not be loaded.</strong>
+          </p>
+          <p class="muted">
+            Search, filters, sorting and verdicts do not work without it. You can still browse{' '}
+            <a href="/products/">all tools A–Z</a>.
+          </p>
+          <button type="button" class="btn">
+            Try again
+          </button>
+        </div>
+        <ul class="cards" set:html={firstPage} />
+        <div class="more">
+          <p class="more-status">
+            Showing {Math.min(PAGE_SIZE, all.length)} of {all.length.toLocaleString('en')} tools
+          </p>
+          <div class="more-bar" aria-hidden="true">
+            <span style={`width: ${(Math.min(PAGE_SIZE, all.length) / all.length) * 100}%`}></span>
+          </div>
+          <a class="btn more-btn" href="/products/">
+            All tools A–Z
+          </a>
+        </div>
+        <div class="empty" hidden>
+          <p>
+            <strong>No tools match.</strong>
+          </p>
+          <p class="muted">Try fewer filters or other categories.</p>
+          <button type="button" class="btn reset">
+            Reset filters
+          </button>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script>
+    import { initDirectory } from '../lib/directory.ts';
+    initDirectory();
+  </script>
+</Base>
