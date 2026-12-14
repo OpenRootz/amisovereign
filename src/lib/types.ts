@@ -1,0 +1,257 @@
+/** ISO 3166-1 alpha-2 country code (e.g. "DE") or a bloc id from data/jurisdictions.yaml (e.g. "EU"). */
+export type Code = string;
+
+export interface Source {
+  url: string;
+  /** ISO date (YYYY-MM-DD) when the source was last looked up. */
+  updated_at?: string;
+  note?: string;
+}
+
+export interface Ownership {
+  org: string;
+  /** Free text, e.g. "100%", "majority", "joint control with Hg", "41%". */
+  share?: string;
+  /**
+   * Whether this owner controls (alone or jointly) the company. Controlling owners pass on legal reach;
+   * minority stakes (control: false) are shown but do not. Default: true.
+   */
+  control?: boolean;
+  /**
+   * confirmed (default): sources state this ownership as fact.
+   * presumed: sources point to it but do not confirm it. Needs its own `sources`; shown and scored as uncertain.
+   */
+  certainty?: 'confirmed' | 'presumed';
+  sources?: Source[];
+}
+
+export interface SanctionListing {
+  /** Regime id from data/sanctions.yaml (a `kind: restriction` list for `restrictions:`). */
+  regime: string;
+  since?: string;
+  program?: string;
+  /** Listing id on the official list. */
+  reference?: string;
+  sources: Source[];
+}
+
+export interface SanctionRegime {
+  id: string;
+  name: string;
+  /** Short label for compact displays. */
+  short?: string;
+  /** `restriction`: an export-control, procurement or investment list, not a sanctions regime. Default: sanctions. */
+  kind?: 'sanctions' | 'restriction';
+  /** Whose law makes the listing binding. */
+  jurisdiction?: Code;
+  /** Binding on every UN member state. */
+  global?: boolean;
+  url: string;
+  screening?: 'un-xml' | 'ofac-sdn' | 'eu-fsf' | 'uk' | 'ch-seco' | 'opensanctions';
+  /** For `screening: opensanctions`: the OpenSanctions dataset name (screening input only, never published). */
+  dataset?: string;
+  /** For `screening: opensanctions`: keep only entries whose program text contains this (e.g. one list of a combined export). */
+  filter?: string;
+}
+
+export interface Org {
+  id: string;
+  name: string;
+  /** Other names, including non-Latin spellings; used for sanctions screening. */
+  aliases?: string[];
+  /** Country of incorporation / legal seat. Omitted when no source states it: shown and scored as unknown. */
+  country?: Code;
+  kind?: 'company' | 'foundation' | 'nonprofit' | 'public-body' | 'cooperative' | 'individual';
+  /** Direct owners. Omit or leave empty for an ultimate owner (no controlling shareholder). */
+  owners?: Ownership[];
+  sanctions?: SanctionListing[];
+  /** Listings on export-control, procurement or investment lists (regimes with `kind: restriction`). */
+  restrictions?: SanctionListing[];
+  /** Sanctions-list entries a person reviewed and found to be a different entity (silences the screener). */
+  screening_cleared?: Array<{ regime: string; reference: string; note: string }>;
+  website?: string;
+  wikidata?: string;
+  notes?: string;
+  sources: Source[];
+}
+
+export type DataAccess = 'content' | 'metadata' | 'none';
+
+export interface Dependency {
+  org: string;
+  role:
+    | 'hosting'
+    | 'cdn'
+    | 'dns'
+    | 'email-delivery'
+    | 'payments'
+    | 'analytics'
+    | 'support'
+    | 'ai'
+    | 'sync'
+    | 'development'
+    | 'other';
+  /** What user data this dependency can access in the clear (before considering product encryption). */
+  data: DataAccess;
+  notes?: string;
+  sources?: Source[];
+}
+
+export type Encryption = 'e2e' | 'zero-access' | 'at-rest' | 'transport' | 'unknown';
+
+export interface Product {
+  id: string;
+  name: string;
+  /** Other names the product is known or sold under (searchable), e.g. brands of a hosting group. */
+  brands?: string[];
+  categories: string[];
+  /** What it is for, narrower than the category: tools that share a type are alternatives. Most important first. */
+  types?: string[];
+  /** "service": someone operates it for you. "software": you run it yourself. */
+  kind: 'service' | 'software';
+  /** Org that runs or develops it. Omitted when no source names one: shown and scored as unknown. */
+  operator?: string;
+  website: string;
+  description?: string;
+  /** Countries where user data is stored. Empty = unknown (services) or "wherever you host it" (software). */
+  hosting: Code[];
+  /**
+   * fixed: the provider decides where data is stored (default).
+   * customer-choice: the customer picks a region; `hosting` lists the countries on offer.
+   */
+  hosting_mode?: 'fixed' | 'customer-choice';
+  dependencies: Dependency[];
+  encryption: Encryption;
+  /** full: everything needed to run it is open source. open-core: a functional open edition plus proprietary parts. */
+  open_source: 'full' | 'open-core' | 'clients' | 'none';
+  license?: string;
+  self_hostable: boolean;
+  data_export: 'open-format' | 'proprietary' | 'none' | 'unknown';
+  /** Hosted/self-hosted counterparts or closely related products (e.g. wordpress <-> wordpress-com). */
+  related?: string[];
+  notes?: string;
+  sources: Source[];
+}
+
+export interface Law {
+  id: string;
+  name: string;
+  short: string;
+  jurisdiction: Code;
+  year: number;
+  citation?: string;
+  url: string;
+  /**
+   * control:  applies to organisations incorporated in (or controlled from) the jurisdiction, wherever the data is.
+   * location: applies to data stored in the jurisdiction, whoever operates it.
+   */
+  triggers: Array<'control' | 'location'>;
+  covers: 'content' | 'metadata' | 'both';
+  summary: string;
+  notes?: string;
+  sources: Source[];
+}
+
+export interface Bloc {
+  id: Code;
+  name: string;
+  members: Code[];
+}
+
+export interface Perspective {
+  id: string;
+  label: string;
+  /** Jurisdictions this perspective trusts (countries or blocs). */
+  trust: Code[];
+  /** Visitors whose guessed country is in this list get this perspective by default. Blocs allowed. */
+  default_for?: Code[];
+}
+
+export interface CategoryGroup {
+  id: string;
+  name: string;
+}
+
+export interface Category {
+  id: string;
+  /** Parent group, used for the category tree in the directory filters. */
+  group: string;
+  name: string;
+  description?: string;
+}
+
+export interface ToolType {
+  id: string;
+  category: string;
+  name: string;
+}
+
+export interface Dataset {
+  orgs: Record<string, Org>;
+  products: Record<string, Product>;
+  laws: Record<string, Law>;
+  blocs: Record<string, Bloc>;
+  perspectives: Perspective[];
+  categoryGroups: CategoryGroup[];
+  categories: Category[];
+  toolTypes: ToolType[];
+  countries: Record<Code, string>;
+  sanctionRegimes: Record<string, SanctionRegime>;
+}
+
+// ---------- derived (perspective-independent, computed at build time) ----------
+
+export interface Step {
+  kind: 'product' | 'org' | 'country' | 'law';
+  id: string;
+  label: string;
+  /** Relation from the previous step, e.g. "operated by", "owned by", "hosted on", "stores data in". */
+  rel?: string;
+}
+
+export interface Reach {
+  law: string;
+  lawShort: string;
+  jurisdiction: Code;
+  via: 'operator' | 'hosting' | 'dependency' | 'vendor';
+  strength: 'direct' | 'indirect';
+  /** What the compelled party could actually hand over. */
+  exposes: 'content' | 'metadata' | 'software-supply';
+  path: Step[];
+  /** The path relies on at least one presumed (unconfirmed) ownership link. */
+  presumed?: boolean;
+}
+
+export interface ProductView {
+  product: Product;
+  operator: Org | undefined;
+  /** Operator and every org that controls it (directly or indirectly), operator first, breadth-first. */
+  chain: Org[];
+  /** Controllers with no controlling owner of their own. */
+  ultimate: Org[];
+  /** Non-controlling stakes anywhere in the chain. */
+  minority: Array<{ owner: Org; of: Org; share?: string }>;
+  /** Ids of chain orgs reached only through a presumed (unconfirmed) ownership link. */
+  presumed: string[];
+  /** Sanctions and restriction listings of the operator, its controlling owners and data-holding dependencies. */
+  sanctions: SanctionHit[];
+  /** Ownership chain of each dependency, aligned with product.dependencies. */
+  dependencyChains: Org[][];
+  /** Ids reached only through a presumed ownership link, per dependency chain. */
+  dependencyPresumed: string[][];
+  reaches: Reach[];
+}
+
+export interface SanctionHit {
+  kind: 'sanctions' | 'restriction';
+  org: { id: string; name: string; country?: Code };
+  role: 'operator' | 'owner' | 'dependency';
+  regime: string;
+  regimeName: string;
+  jurisdiction?: Code;
+  global: boolean;
+  program?: string;
+  since?: string;
+  /** The listed org is reached only through a presumed ownership link. */
+  presumed?: boolean;
+}

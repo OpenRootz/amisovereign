@@ -1,0 +1,107 @@
+// Directory card markup, shared by the server (first page of results) and the browser (the rest, on demand).
+import { DIMENSIONS, type Dimension } from './evaluate.ts';
+import { flagUrl } from './flags.ts';
+import type { Code, ProductView } from './types.ts';
+
+/** Perspective-independent facts a directory card shows and filters on. */
+export interface CardData {
+  id: string;
+  name: string;
+  brands?: string[];
+  kind: 'service' | 'software';
+  open: string;
+  selfhost: boolean;
+  operator?: { name: string; country?: Code };
+  /** Ultimate owners other than the operator; presumed ones flagged. */
+  owners: Array<{ name: string; country?: Code; presumed?: true }>;
+  hosting: Code[];
+  choice?: true;
+  categories: string[];
+  types?: string[];
+  /** Lower-case text the search box matches against. */
+  search: string;
+  /** Country filter: operator seat, confirmed ultimate owners, data locations. */
+  cOperator?: Code;
+  cOwner: Code[];
+}
+
+/** One directory entry: card facts plus the trimmed view the browser evaluates per perspective. */
+export interface DirectoryEntry {
+  card: CardData;
+  view: ProductView;
+}
+
+export interface CardContext {
+  countryName: (code: Code) => string;
+  categoryName: (id: string) => string;
+}
+
+const SHORT: Record<Dimension, string> = {
+  ownership: 'Owner',
+  operations: 'Operator',
+  data: 'Data',
+  legal: 'Legal',
+  sanctions: 'Sanctions',
+  exit: 'Exit',
+};
+const MAX_FLAGS = 5;
+
+export const esc = (s: string) =>
+  s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+export const flag = (code: Code | undefined, ctx: Pick<CardContext, 'countryName'>) => {
+  if (!code) return '';
+  const name = esc(ctx.countryName(code));
+  const src = flagUrl(code);
+  return src
+    ? `<img class="flag flag-sm" src="${esc(src)}" alt="${name}" title="${name}" width="20" height="15" loading="lazy" decoding="async">`
+    : `<abbr class="cc" title="${name}">${esc(code)}</abbr>`;
+};
+
+const light = (d: Dimension) =>
+  `<div class="light" role="listitem" data-dim="${d}" data-light="pending"><span class="icon" aria-hidden="true">·</span><span class="label">${SHORT[d]}</span><span class="sr-only word"></span><span class="sr-only reason"></span></div>`;
+
+/** The six verdicts, filled in by paintVerdicts (client.ts). */
+export const lights = () =>
+  `<div class="lights" role="list" aria-label="Verdicts" data-md="skip">${DIMENSIONS.map(light).join('')}</div>`;
+
+export function cardHtml(c: CardData, ctx: CardContext): string {
+  const software = c.kind === 'software';
+  const facts = [
+    `<div><dt>${software ? 'By' : 'Run by'}</dt><dd>${flag(c.operator?.country, ctx)}${c.operator ? esc(c.operator.name) : '<span class="muted">not documented</span>'}</dd></div>`,
+  ];
+  if (c.owners.length > 0)
+    facts.push(
+      `<div><dt>Owner</dt><dd>${c.owners
+        .map(
+          (o) =>
+            `${flag(o.country, ctx)}${esc(o.name)}${o.presumed ? '<span class="presumed-tag" title="Sources point to this owner but do not confirm it"> (presumed)</span>' : ''}`,
+        )
+        .join(', ')}</dd></div>`,
+    );
+  if (!software) {
+    const hosting =
+      c.hosting.length === 0
+        ? '<span class="muted">not documented</span>'
+        : `<span title="${esc(c.hosting.map(ctx.countryName).join(', '))}">${c.hosting
+            .slice(0, MAX_FLAGS)
+            .map((h) => flag(h, ctx))
+            .join(
+              '',
+            )}${c.hosting.length > MAX_FLAGS ? `<span class="muted"> +${c.hosting.length - MAX_FLAGS}</span>` : ''}${
+            c.choice ? '<span class="muted"> · your choice</span>' : ''
+          }</span>`;
+    facts.push(`<div><dt>Data in</dt><dd>${hosting}</dd></div>`);
+  }
+  return (
+    `<li class="card" data-product="${esc(c.id)}">` +
+    `<div class="card-top"><h3 class="card-title"><a href="/products/${esc(c.id)}/">${esc(c.name)}</a></h3>` +
+    `<div class="card-badges"><span class="tag ${software ? 'tag-software' : 'tag-service'}">${software ? 'Self-hosted' : 'Service'}</span>` +
+    `${c.open === 'full' ? '<span class="tag tag-open">Open source</span>' : ''}</div></div>` +
+    (c.brands?.length ? `<p class="card-brands">${esc(c.brands.join(' · '))}</p>` : '') +
+    `<dl class="card-facts">${facts.join('')}</dl>` +
+    lights() +
+    `<p class="card-cats">${c.categories.map((id) => `<span>${esc(ctx.categoryName(id))}</span>`).join('')}</p>` +
+    `</li>`
+  );
+}

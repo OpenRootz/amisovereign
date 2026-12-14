@@ -1,0 +1,142 @@
+import type { Dataset, Source } from './types.ts';
+
+export interface Issue {
+  level: 'error' | 'warning';
+  where: string;
+  message: string;
+}
+
+const STALE_DAYS = 365;
+
+/** Referential and semantic checks that JSON Schema cannot express. */
+export function checkDataset(ds: Dataset, today = new Date()): Issue[] {
+  const issues: Issue[] = [];
+  const err = (where: string, message: string) => issues.push({ level: 'error', where, message });
+  const warn = (where: string, message: string) => issues.push({ level: 'warning', where, message });
+
+  const isCountry = (c: string) => c in ds.countries;
+  const isCode = (c: string) => isCountry(c) || c in ds.blocs;
+  const categories = new Set(ds.categories.map((c) => c.id));
+  const groups = new Set(ds.categoryGroups.map((g) => g.id));
+  for (const c of ds.categories)
+    if (!groups.has(c.group)) err(`categories/${c.id}`, `unknown category group "${c.group}"`);
+
+  const types = new Map(ds.toolTypes.map((t) => [t.id, t]));
+  for (const t of ds.toolTypes) {
+    if (!categories.has(t.category)) err(`types/${t.id}`, `unknown category "${t.category}"`);
+  }
+
+  const checkSources = (where: string, sources: Source[] | undefined) => {
+    for (const s of sources ?? []) {
+      if (!s.updated_at) continue;
+      const age = (today.getTime() - new Date(s.updated_at).getTime()) / 86_400_000;
+      if (Number.isNaN(age)) err(where, `invalid updated_at date "${s.updated_at}"`);
+      else if (age < 0) err(where, `updated_at date ${s.updated_at} is in the future`);
+      else if (age > STALE_DAYS)
+        warn(where, `source ${s.url} last updated ${s.updated_at} (older than ${STALE_DAYS} days)`);
+    }
+  };
+
+  for (const bloc of Object.values(ds.blocs)) {
+    for (const m of bloc.members) if (!isCountry(m)) err(`bloc ${bloc.id}`, `unknown country code "${m}"`);
+  }
+
+  for (const p of ds.perspectives) {
+    for (const c of [...p.trust, ...(p.default_for ?? [])])
+      if (!isCode(c)) err(`perspective ${p.id}`, `unknown code "${c}"`);
+  }
+
+  for (const org of Object.values(ds.orgs)) {
+    const where = `orgs/${org.id}`;
+    if (org.country !== undefined && !isCountry(org.country)) err(where, `unknown country "${org.country}"`);
+    for (const o of org.owners ?? []) {
+      if (!ds.orgs[o.org]) err(where, `owner "${o.org}" does not exist`);
+      if (o.org === org.id) err(where, 'an org cannot own itself');
+      const share = o.share ?? '';
+      if (o.certainty === 'presumed' && !(o.sources ?? []).length)
+        err(where, `presumed owner "${o.org}" needs its own sources that make the claim`);
+      if (/\bunclear\b/i.test(share))
+        err(
+          where,
+          `owner "${o.org}" is marked unclear: without a source claiming ownership, drop it and explain in notes`,
+        );
+      if (/\bpresum/i.test(share) && o.certainty !== 'presumed')
+        err(where, `owner "${o.org}" share says presumed: set certainty: presumed`);
+      checkSources(where, o.sources);
+    }
+    for (const l of org.sanctions ?? []) {
+      const r = ds.sanctionRegimes[l.regime];
+      if (!r) err(where, `unknown sanctions regime "${l.regime}"`);
+      else if (r.kind === 'restriction')
+        err(where, `"${l.regime}" is a restriction list: record it under restrictions`);
+      checkSources(where, l.sources);
+    }
+    for (const l of org.restrictions ?? []) {
+      const r = ds.sanctionRegimes[l.regime];
+      if (!r) err(where, `unknown restriction list "${l.regime}"`);
+      else if (r.kind !== 'restriction') err(where, `"${l.regime}" is a sanctions regime: record it under sanctions`);
+      checkSources(where, l.sources);
+    }
+    if (org.country === undefined && !org.notes)
+      err(where, 'an org without a country needs notes saying what is documented');
+    checkSources(where, org.sources);
+  }
+
+  for (const r of Object.values(ds.sanctionRegimes)) {
+    if (!r.global && !r.jurisdiction) err(`sanctions ${r.id}`, 'needs a jurisdiction or global: true');
+    if (r.jurisdiction && !isCode(r.jurisdiction)) err(`sanctions ${r.id}`, `unknown jurisdiction "${r.jurisdiction}"`);
+    if ((r.screening === 'opensanctions') !== Boolean(r.dataset))
+      err(`sanctions ${r.id}`, 'screening: opensanctions needs a dataset, and dataset needs screening: opensanctions');
+  }
+
+  // Ownership cycles along controlling links.
+  const state = new Map<string, 'visiting' | 'done'>();
+  const visit = (id: string, stack: string[]) => {
+    if (state.get(id) === 'done' || !ds.orgs[id]) return;
+    if (state.get(id) === 'visiting') {
+      err(`orgs/${id}`, `ownership cycle: ${[...stack.slice(stack.indexOf(id)), id].join(' -> ')}`);
+      return;
+    }
+    state.set(id, 'visiting');
+    for (const o of ds.orgs[id].owners ?? []) if (o.control !== false) visit(o.org, [...stack, id]);
+    state.set(id, 'done');
+  };
+  for (const id of Object.keys(ds.orgs)) visit(id, []);
+
+  for (const law of Object.values(ds.laws)) {
+    if (!isCode(law.jurisdiction)) err(`laws/${law.id}`, `unknown jurisdiction "${law.jurisdiction}"`);
+    checkSources(`laws/${law.id}`, law.sources);
+  }
+
+  for (const p of Object.values(ds.products)) {
+    const where = `products/${p.id}`;
+    if (p.operator !== undefined && !ds.orgs[p.operator]) err(where, `operator "${p.operator}" does not exist`);
+    for (const c of p.categories) if (!categories.has(c)) err(where, `unknown category "${c}"`);
+    for (const t of p.types ?? []) if (!types.has(t)) err(where, `unknown type "${t}"`);
+    // The types decide the categories, so that a tool is never filed where its page offers no alternatives.
+    if (p.types?.every((t) => types.has(t))) {
+      const expected = [...new Set(p.types.map((t) => types.get(t)!.category))].join(', ');
+      if (p.categories.join(', ') !== expected)
+        err(where, `categories must be those of its types, in the same order: [${expected}]`);
+    }
+    for (const r of p.related ?? []) {
+      if (!ds.products[r]) err(where, `related product "${r}" does not exist`);
+      else if (!(ds.products[r].related ?? []).includes(p.id)) warn(where, `related product "${r}" does not link back`);
+    }
+    if (p.hosting_mode === 'customer-choice' && p.hosting.length === 0)
+      warn(where, 'customer-choice hosting should list the countries on offer');
+    // A bloc (e.g. EU) is allowed when the vendor names only the region, not the country.
+    for (const h of p.hosting) if (!isCode(h)) err(where, `unknown hosting country or bloc "${h}"`);
+    if (p.kind === 'software' && p.hosting.length > 0)
+      warn(where, 'software entries usually have no hosting (users host it)');
+    for (const d of p.dependencies) {
+      if (!ds.orgs[d.org]) err(where, `dependency "${d.org}" does not exist`);
+      checkSources(where, d.sources);
+    }
+    if (p.operator === undefined && !p.notes)
+      err(where, 'a product without an operator needs notes saying what is documented');
+    checkSources(where, p.sources);
+  }
+
+  return issues;
+}
