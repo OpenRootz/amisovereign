@@ -1,0 +1,15 @@
+id: us-fisa-702
+name: Foreign Intelligence Surveillance Act, Section 702
+short: US FISA 702
+jurisdiction: US
+year: 2008
+citation: 50 U.S.C. § 1881a
+url: https://www.law.cornell.edu/uscode/text/50/1881a
+triggers: [control, location]
+covers: both
+summary: >-
+  Allows US intelligence agencies to compel US electronic communication service providers to assist in
+  targeting non-US persons outside the United States, without individual warrants.
+notes: Subject to periodic reauthorization; check the current status.
+sources:
+  - url: https://www.law.cornell.edu/uscode/text/50/1881a

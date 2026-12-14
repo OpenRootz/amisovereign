@@ -1,0 +1,15 @@
+id: eu-e-evidence
+name: Regulation (EU) 2023/1543 on European Production and Preservation Orders (e-Evidence)
+short: EU e-Evidence Regulation
+jurisdiction: EU
+year: 2023
+citation: Regulation (EU) 2023/1543
+url: https://eur-lex.europa.eu/eli/reg/2023/1543/oj
+triggers: [control, location]
+covers: both
+summary: >-
+  Lets authorities of one EU member state order service providers offering services in the EU to produce or
+  preserve electronic evidence, regardless of where the data is stored. Applies from 18 August 2026.
+notes: "Also reaches non-EU providers that offer services in the EU (via their legal representative); that trigger is not covered here."
+sources:
+  - url: https://eur-lex.europa.eu/eli/reg/2023/1543/oj

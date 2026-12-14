@@ -1,0 +1,14 @@
+id: gb-ipa
+name: Investigatory Powers Act 2016
+short: UK IPA
+jurisdiction: GB
+year: 2016
+citation: 2016 c. 25
+url: https://www.legislation.gov.uk/ukpga/2016/25/contents
+triggers: [control, location]
+covers: both
+summary: >-
+  Provides for interception, bulk data acquisition and technical capability notices, which can require
+  providers to keep the ability to hand over data, including providers outside the UK.
+sources:
+  - url: https://www.legislation.gov.uk/ukpga/2016/25/contents

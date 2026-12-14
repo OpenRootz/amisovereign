@@ -1,0 +1,13 @@
+id: ru-yarovaya
+name: Federal Laws No. 374-FZ and 375-FZ ("Yarovaya law")
+short: RU Yarovaya law
+jurisdiction: RU
+year: 2016
+url: https://en.wikipedia.org/wiki/Yarovaya_law
+triggers: [control, location]
+covers: both
+summary: >-
+  Requires telecom and internet providers to store communications and metadata and hand them, along with
+  decryption keys, to Russian authorities on request.
+sources:
+  - url: https://en.wikipedia.org/wiki/Yarovaya_law

@@ -1,0 +1,18 @@
+id: us-cloud-act
+name: Clarifying Lawful Overseas Use of Data Act
+short: US CLOUD Act
+jurisdiction: US
+year: 2018
+citation: 18 U.S.C. § 2713
+url: https://www.law.cornell.edu/uscode/text/18/2713
+triggers: [control]
+covers: both
+summary: >-
+  US providers must disclose data in their "possession, custody, or control" when served with a US warrant or
+  order, regardless of whether the data is stored inside or outside the United States.
+notes: >-
+  Reach over non-US subsidiaries of US companies and over non-US companies with significant US presence is
+  argued to exist via "control"; only ownership chains are modelled so far.
+sources:
+  - url: https://www.law.cornell.edu/uscode/text/18/2713
+  - url: https://www.justice.gov/criminal/cloud-act-resources
