@@ -1,0 +1,5 @@
+dist/
+.*/
+!.github/
+public/
+pnpm-lock.yaml

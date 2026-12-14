@@ -1,0 +1,57 @@
+{
+  "name": "amisovereign",
+  "type": "module",
+  "version": "0.0.1",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "validate": "node scripts/validate.ts",
+    "test": "vitest run",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "astro check",
+    "check": "pnpm format:check && pnpm lint && pnpm typecheck && pnpm validate && pnpm test && pnpm build",
+    "astro": "astro",
+    "screen-sanctions": "node scripts/screen-sanctions.ts"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.7.8",
+    "@fontsource/ibm-plex-sans": "5.3.0",
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
+    "astro": "^7.4.13",
+    "countries-and-timezones": "^3.11.0",
+    "flag-icons": "^7.6.0",
+    "js-yaml": "^5.5.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^22.20.8",
+    "eslint": "^10.17.0",
+    "eslint-plugin-astro": "^3.2.3",
+    "fast-xml-parser": "^5.12.1",
+    "hast-util-select": "^7.0.0",
+    "prettier": "^3.10.2",
+    "prettier-plugin-astro": "^1.1.2",
+    "rehype-parse": "^9.0.1",
+    "rehype-remark": "^10.0.1",
+    "remark-gfm": "^4.0.1",
+    "remark-stringify": "^11.0.0",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.75.0",
+    "unified": "^11.0.5",
+    "unist-util-visit": "^5.2.0",
+    "vitest": "^5.1.2"
+  },
+  "private": true,
+  "description": "Who can reach your tools? An open directory of digital services, their owners, where they run and which laws apply, from your perspective.",
+  "license": "MIT",
+  "packageManager": "pnpm@12.23.0+sha512.02da94ffaf133f46074322afe552f90d40b5f71ae259aefbccdacc5085b1d617e98d65e0131f5748b9b67445978ee5055d7d59a473f1eef0d504854fefcd5975"
+}
