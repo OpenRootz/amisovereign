@@ -1,0 +1,352 @@
+---
+import Base from '../layouts/Base.astro';
+import PerspectiveBar from '../components/PerspectiveBar.astro';
+import Cc from '../components/Cc.astro';
+import { loadDataset } from '../lib/load.ts';
+import { allViews } from '../lib/views.ts';
+import { SITE } from '../site.ts';
+import { formatDate } from '../lib/freshness.ts';
+import type { Org, SanctionListing, SanctionRegime } from '../lib/types.ts';
+
+const ds = loadDataset();
+const views = Object.values(allViews());
+const all = Object.values(ds.sanctionRegimes);
+const regimes = all.filter((r) => r.kind !== 'restriction');
+const lists = all.filter((r) => r.kind === 'restriction');
+
+// Which tools each listed org reaches, and in what role, as the verdict engine sees it (operator, controlling
+// owners, data-holding dependencies). Position in the hit list keeps chain order: operator, owners upward, deps.
+const reach = new Map<
+  string,
+  { tools: Map<string, { id: string; name: string }>; roles: Map<string, Set<string>>; order: number }
+>();
+for (const v of views)
+  v.sanctions.forEach((h, i) => {
+    const r = reach.get(h.org.id) ?? { tools: new Map(), roles: new Map<string, Set<string>>(), order: i };
+    r.tools.set(v.product.id, { id: v.product.id, name: v.product.name });
+    const role = h.presumed ? `presumed-${h.role}` : h.role;
+    r.roles.set(role, (r.roles.get(role) ?? new Set<string>()).add(v.product.name));
+    r.order = Math.min(r.order, i);
+    reach.set(h.org.id, r);
+  });
+const listed = Object.values(ds.orgs).filter((o) => (o.sanctions?.length ?? 0) + (o.restrictions?.length ?? 0) > 0);
+const sanctionedCount = listed.filter((o) => o.sanctions?.length).length;
+const restrictedCount = listed.filter((o) => o.restrictions?.length).length;
+// Tools that a listing reaches only through a presumed owner are counted apart.
+const affected = views.filter((v) => v.sanctions.some((h) => !h.presumed)).length;
+const possiblyAffected = views.filter((v) => v.sanctions.length > 0).length - affected;
+
+// One card per group of listed orgs that reach the same tools (connected through shared tools).
+const parent = new Map(listed.map((o) => [o.id, o.id]));
+const find = (x: string): string => (parent.get(x) === x ? x : find(parent.get(x)!));
+const byTool = new Map<string, string>();
+for (const o of listed)
+  for (const tool of reach.get(o.id)?.tools.keys() ?? []) {
+    const other = byTool.get(tool);
+    if (other) parent.set(find(o.id), find(other));
+    else byTool.set(tool, o.id);
+  }
+const groupsById = new Map<string, Org[]>();
+for (const o of listed) groupsById.set(find(o.id), [...(groupsById.get(find(o.id)) ?? []), o]);
+const groups = [...groupsById.values()]
+  .map((orgs) => {
+    orgs.sort(
+      (a, b) => (reach.get(a.id)?.order ?? 99) - (reach.get(b.id)?.order ?? 99) || a.name.localeCompare(b.name),
+    );
+    const toolMap = new Map(orgs.flatMap((o) => [...(reach.get(o.id)?.tools ?? new Map()).entries()]));
+    const tools = [...toolMap.values()].sort((a, b) => a.name.localeCompare(b.name));
+    const sanctioned = orgs.some((o) => o.sanctions?.length);
+    const listings = orgs.reduce((n, o) => n + (o.sanctions?.length ?? 0) + (o.restrictions?.length ?? 0), 0);
+    const { id, name } = orgs[0]!; // a group is never empty
+    return { id, name, orgs, tools, sanctioned, listings };
+  })
+  .sort((a, b) => b.tools.length - a.tools.length || b.listings - a.listings || a.name.localeCompare(b.name));
+
+const ROLE: Record<string, [string, string]> = {
+  operator: ['Operator', 'of'],
+  owner: ['Owner', 'of'],
+  dependency: ['Infrastructure', 'for'],
+  'presumed-owner': ['Presumed owner (not confirmed)', 'of'],
+  'presumed-dependency': ['Presumed owner of infrastructure (not confirmed)', 'for'],
+};
+const ROLE_ORDER = Object.keys(ROLE);
+/** "Operator · Infrastructure for GetCourse": names the tools only where a role covers part of the card. */
+const roles = (o: Org, groupTools: number) =>
+  [...(reach.get(o.id)?.roles ?? new Map<string, Set<string>>())]
+    .sort(([a], [b]) => ROLE_ORDER.indexOf(a) - ROLE_ORDER.indexOf(b))
+    .map(([role, names]) => {
+      const [noun, prep] = ROLE[role] ?? [role, 'of'];
+      if (names.size >= groupTools) return noun;
+      const list = [...names].sort();
+      return `${noun} ${prep} ${list.slice(0, 3).join(', ')}${list.length > 3 ? ` +${list.length - 3}` : ''}`;
+    })
+    .join(' · ');
+const listingsOf = (o: Org) => [
+  ...(o.sanctions ?? []).map((l) => ({ l, kind: 'sanction' })),
+  ...(o.restrictions ?? []).map((l) => ({ l, kind: 'restriction' })),
+];
+const recordedOn = (r: SanctionRegime) => listed.filter((o) => listingsOf(o).some(({ l }) => l.regime === r.id)).length;
+
+const regimeOf = (l: SanctionListing) => ds.sanctionRegimes[l.regime];
+const label = (r?: SanctionRegime) => r?.short ?? r?.name ?? '';
+const jur = (r?: SanctionRegime) => (r?.global ? 'UN' : r?.jurisdiction);
+const where = (r: SanctionRegime) =>
+  r.global
+    ? 'All UN member states'
+    : (ds.blocs[r.jurisdiction!]?.name ?? ds.countries[r.jurisdiction!] ?? r.jurisdiction);
+const year = (d?: string) => d?.slice(0, 4);
+const host = (u: string) => new URL(u).hostname.replace(/^www\./, '');
+const screened = (r: SanctionRegime) =>
+  !r.screening ? 'By hand' : r.screening === 'opensanctions' ? 'OpenSanctions copy' : 'Official file';
+const SHOWN = 8;
+
+const sections = [
+  {
+    id: 'sanctioned',
+    title: 'Sanctioned',
+    groups: groups.filter((g) => g.sanctioned),
+    intro:
+      'At least one organisation behind these tools is under sanctions: asset freezes and bans on dealings. In the jurisdiction that issued them (UN listings everywhere) paying or using the provider can be unlawful.',
+  },
+  {
+    id: 'restricted',
+    title: 'Restricted only',
+    groups: groups.filter((g) => !g.sanctioned),
+    intro:
+      'Export-control, procurement and investment lists, no sanctions. Using the service stays lawful, but supplies, updates, public contracts or investment can be cut off, so these count as partial at most.',
+  },
+];
+---
+
+<Base
+  title="Sanctions"
+  description="Sanctions and restriction listings of tool operators, their owners and infrastructure providers."
+>
+  <h1>Sanctions &amp; restrictions</h1>
+  <p class="lead">
+    Which operators, owners and infrastructure providers are on a sanctions or restriction list, and which tools that
+    touches. Whether a listing binds you depends on the perspective you pick below.
+  </p>
+  <PerspectiveBar />
+
+  <ul class="stats sx-stats">
+    <li>
+      <strong>{sanctionedCount}</strong>
+      <span>sanctioned organisations</span>
+    </li>
+    <li>
+      <strong>{restrictedCount}</strong>
+      <span>restricted organisations</span>
+    </li>
+    <li>
+      <strong>{affected}</strong>
+      <span>tools affected{possiblyAffected > 0 && `, ${possiblyAffected} more through presumed owners`}</span>
+    </li>
+    <li>
+      <strong>{all.length}</strong>
+      <span>lists covered</span>
+    </li>
+  </ul>
+
+  <nav class="sx-nav" aria-label="On this page">
+    {sections.map((s) => (
+      <a href={`#${s.id}`}>
+        {s.title} <span class="sx-count">{s.groups.length}</span>
+      </a>
+    ))}
+    <a href="#lists">
+      Lists covered <span class="sx-count">{all.length}</span>
+    </a>
+    <a href="#method">How listings get here</a>
+  </nav>
+
+  <p class="sx-legend small muted" data-md="skip">
+    <span class="sx-chip sx-chip-demo" data-trust="foreign">
+      Binding on you
+    </span>
+    <span class="sx-chip sx-chip-demo" data-trust="elsewhere">
+      Foreign listing
+    </span>
+    <span class="sx-chip sx-chip-demo">No perspective chosen</span>
+    <span class="sx-chip sx-chip-demo" data-kind="restriction">
+      Dashed: restriction list
+    </span>
+  </p>
+
+  {sections.map((s) => (
+    <section class="sx-section" aria-labelledby={s.id}>
+      <div class="block-head">
+        <h2 id={s.id}>{s.title}</h2>
+        <p class="muted">
+          {s.groups.length} groups · {s.groups.reduce((n, g) => n + g.orgs.length, 0)} organisations
+        </p>
+      </div>
+      <p class="sx-intro">{s.intro}</p>
+      {s.groups.length === 0 && <p>None recorded.</p>}
+      <ul class="sx-orgs">
+        {s.groups.map((g) => (
+          <li class="sx-org" id={`group-${g.id}`}>
+            <div class="sx-tools-head">
+              <span class="sx-label">
+                {g.tools.length === 0
+                  ? 'No tool in the directory'
+                  : g.tools.length === 1
+                    ? 'Tool'
+                    : `${g.tools.length} tools`}
+              </span>
+              <p class="sx-toolnames">
+                {g.tools.slice(0, SHOWN).map((p, i) => (
+                  <>
+                    {i > 0 && <span class="sx-sep">·</span>}
+                    <a href={`/products/${p.id}/`}>{p.name}</a>
+                  </>
+                ))}
+                {g.tools.length > SHOWN && <span class="muted small"> +{g.tools.length - SHOWN} more</span>}
+              </p>
+            </div>
+            <ul class="sx-members">
+              {g.orgs.map((o) => (
+                <li class="sx-member" id={`org-${o.id}`}>
+                  <div class="sx-org-head">
+                    <Cc code={o.country} size="lg" />
+                    <div class="sx-org-name">
+                      <h3>{o.name}</h3>
+                      <span class="small muted">
+                        {[roles(o, g.tools.length), o.country && (ds.countries[o.country] ?? o.country)]
+                          .filter(Boolean)
+                          .join(' · ')}
+                      </span>
+                    </div>
+                  </div>
+                  <ul class="sx-chips" aria-label="Listed on">
+                    {listingsOf(o).map(({ l, kind }) => {
+                      const r = regimeOf(l);
+                      return (
+                        <li
+                          class="sx-chip"
+                          data-reach-jurisdiction={jur(r)}
+                          data-global={r?.global ? 'true' : undefined}
+                          data-kind={kind}
+                          title={r?.name}
+                        >
+                          <Cc code={jur(r)} />
+                          <a href={`#${l.regime}`}>{label(r)}</a>
+                          {l.since && <span class="sx-since">{year(l.since)}</span>}
+                          <span class="trust-tag sr-only" />
+                        </li>
+                      );
+                    })}
+                  </ul>
+                </li>
+              ))}
+            </ul>
+            <details class="sx-details">
+              <summary>Listing details and sources</summary>
+              <table class="sx-table">
+                <thead>
+                  <tr>
+                    <th>Organisation</th>
+                    <th>List</th>
+                    <th>Since</th>
+                    <th>Programme / reference</th>
+                    <th>Source</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {g.orgs.flatMap((o) =>
+                    listingsOf(o).map(({ l }) => (
+                      <tr>
+                        <td>{o.name}</td>
+                        <td>{label(regimeOf(l))}</td>
+                        <td class="sx-nowrap">{l.since ?? '—'}</td>
+                        <td>
+                          {l.program ?? '—'}
+                          {l.reference && <span class="muted"> · ref. {l.reference}</span>}
+                        </td>
+                        <td>
+                          {l.sources.map((src, i) => (
+                            <>
+                              {i > 0 && <br />}
+                              <a href={src.url}>{host(src.url)}</a>
+                              {src.updated_at && <span class="muted"> ({formatDate(src.updated_at)})</span>}
+                            </>
+                          ))}
+                        </td>
+                      </tr>
+                    )),
+                  )}
+                </tbody>
+              </table>
+              {g.tools.length > SHOWN && (
+                <p class="small">
+                  All affected tools:{' '}
+                  {g.tools.map((p, i) => (
+                    <>
+                      {i > 0 && ', '}
+                      <a href={`/products/${p.id}/`}>{p.name}</a>
+                    </>
+                  ))}
+                </p>
+              )}
+            </details>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+
+  <section class="sx-section" aria-labelledby="lists">
+    <div class="block-head">
+      <h2 id="lists">Lists covered</h2>
+      <p class="muted">
+        {regimes.length} sanctions regimes · {lists.length} restriction lists
+      </p>
+    </div>
+    <div class="sx-scroll">
+      <table class="sx-table sx-lists">
+        <thead>
+          <tr>
+            <th>List</th>
+            <th>Binding on</th>
+            <th>Screened against</th>
+            <th class="sx-num">Recorded</th>
+          </tr>
+        </thead>
+        {[
+          { title: 'Sanctions', rows: regimes },
+          { title: 'Restrictions', rows: lists },
+        ].map((g) => (
+          <tbody>
+            <tr class="sx-group">
+              <th colspan="4">{g.title}</th>
+            </tr>
+            {g.rows.map((r) => (
+              <tr id={r.id}>
+                <td>
+                  <a href={r.url}>{r.name}</a>
+                </td>
+                <td class="sx-nowrap">
+                  <Cc code={jur(r)} /> {where(r)}
+                </td>
+                <td class="sx-nowrap">{screened(r)}</td>
+                <td class="sx-num">{recordedOn(r)}</td>
+              </tr>
+            ))}
+          </tbody>
+        ))}
+      </table>
+    </div>
+  </section>
+
+  <section class="sx-section" aria-labelledby="method">
+    <h2 id="method">How listings get here</h2>
+    <p>
+      A screening script compares every organisation and its aliases against each list above marked automatic: the
+      official UN, US, EU, UK and Swiss downloads, and for the other lists the{' '}
+      <a href="https://www.opensanctions.org/">OpenSanctions</a> copies of the official lists, used for screening only.
+      A person reviews every match and records a listing only for the exact legal entity named, citing the official
+      source. Look-alikes (e.g. the Russian JSC Proton vs. the Swiss Proton AG) are recorded as cleared. See{' '}
+      <a href={`${SITE.repo}/blob/main/CONTRIBUTING.md`}>CONTRIBUTING.md</a>.
+    </p>
+  </section>
+</Base>
