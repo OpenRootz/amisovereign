@@ -1,0 +1,154 @@
+---
+import '../styles/global.css';
+import plex400 from '@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-400-normal.woff2?url';
+import plex500 from '@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-500-normal.woff2?url';
+import plex600 from '@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-600-normal.woff2?url';
+import MenuToggle from '../components/MenuToggle.astro';
+import ThemeToggle from '../components/ThemeToggle.astro';
+import { markdownPath } from '../lib/markdown.ts';
+import { SITE } from '../site.ts';
+
+interface Props {
+  title?: string;
+  description?: string;
+  /** Keep the page out of search engines (error page). */
+  noindex?: boolean;
+}
+const { title, description = SITE.tagline, noindex = false } = Astro.props;
+const nav = [
+  { href: '/', label: 'Directory' },
+  { href: '/dependencies/', label: 'Dependencies' },
+  { href: '/laws/', label: 'Laws' },
+  { href: '/sanctions/', label: 'Sanctions' },
+  { href: '/about/', label: 'How it works' },
+];
+const path = Astro.url.pathname;
+const pageTitle = title ? `${title} · ${SITE.name}` : `${SITE.name} — ${SITE.tagline}`;
+// Without the query string: the perspective and filters in the address do not make it another page.
+const canonical = new URL(path, SITE.url).href;
+const socialImage = new URL('/social.png', SITE.url).href;
+const current = (href: string) =>
+  href === '/' ? path === '/' || path.startsWith('/products/') : path.startsWith(href);
+---
+
+<!doctype html>
+<html lang="en" data-page={path}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={description} />
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    {!noindex && <link rel="alternate" type="text/markdown" href={markdownPath(path)} />}
+    <meta name="is-agentic-site-type" content="content" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={SITE.name} />
+    <meta property="og:title" content={title ?? SITE.name} />
+    <meta property="og:description" content={description} />
+    {!noindex && <meta property="og:url" content={canonical} />}
+    <meta property="og:image" content={socialImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={`${SITE.name} ${SITE.tagline}`} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="color-scheme" content="light dark" />
+    {[plex400, plex500, plex600].map((href) => (
+      <link rel="preload" as="font" type="font/woff2" href={href} crossorigin />
+    ))}
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script is:inline>
+      document.documentElement.dataset.js = '';
+      // Apply a saved theme before first paint (no flash). No cookies; see /privacy/.
+      try {
+        const t = localStorage.getItem('amisovereign.theme');
+        if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+      } catch {}
+      // Which form the "Viewing as" box will take, so its space is kept until the page script fills it (client.ts).
+      try {
+        const own = /[?&](view|trust)=/.exec(location.search)?.[1];
+        const saved = own ? '' : (localStorage.getItem('amisovereign.perspective') ?? '');
+        const asked = localStorage.getItem('amisovereign.suggestion-dismissed') === '1';
+        document.documentElement.dataset.hint =
+          own === 'trust' || saved.startsWith('trust=') ? 'custom' : own || saved ? 'set' : asked ? 'line' : 'suggest';
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">
+      Skip to content
+    </a>
+    <header class="site-header">
+      <div class="wrap header-row">
+        <a class="brand" href="/" aria-label={`${SITE.name} home`}>
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+            <path d="M16 1.8 27.6 6v9.2c0 7.3-4.9 12.8-11.6 15.2C9.3 28 4.4 22.5 4.4 15.2V6Z" fill="#2f5e45"></path>
+            <path d="M16 1.8 27.6 6v9.2c0 7.3-4.9 12.8-11.6 15.2Z" fill="#264d39"></path>
+            <path
+              d="M16 5.4 24.4 8.4v6.8c0 5.3-3.4 9.4-8.4 11.5-5-2.1-8.4-6.2-8.4-11.5V8.4Z"
+              fill="none"
+              stroke="#fff"
+              stroke-opacity=".38"
+              stroke-width="1.3"
+              stroke-linejoin="round"
+            ></path>
+          </svg>
+          <span class="brand-name">
+            Am I sovereign<span class="brand-q">?</span>
+          </span>
+        </a>
+        <MenuToggle />
+        <nav aria-label="Main" class="main-nav" id="main-nav">
+          {nav.map((n) => (
+            <a href={n.href} data-label={n.label} aria-current={current(n.href) ? 'page' : undefined}>
+              {n.label}
+            </a>
+          ))}
+          <a class="nav-repo" href={SITE.repo} data-label="Source code and data">
+            Source code and data
+          </a>
+        </nav>
+        <div class="header-actions">
+          <a class="icon-btn repo-btn" href={SITE.repo} aria-label="Source code and data" title="Source code and data">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M9 19c-4 1.5-4-2-6-2.5m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 0 0-6 0C6.8 3.3 5.8 3.6 5.8 3.6a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.4 10c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2v3.5"></path>
+            </svg>
+          </a>
+          <ThemeToggle />
+        </div>
+      </div>
+    </header>
+    <main id="main" class="wrap">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div>
+          <p class="footer-brand">{SITE.name}</p>
+          <p class="muted">Facts are the same for everyone. Verdicts depend on whom you trust.</p>
+          <p class="muted">
+            Compiled to the best of our knowledge from public sources, listed and dated on every entry. Not legal
+            advice.
+          </p>
+        </div>
+        <nav aria-label="Footer" class="footer-links">
+          <a href="/about/">How it works</a>
+          <a href={SITE.repo}>Source &amp; contributions</a>
+          <a href="/legal-notice/">Legal notice</a>
+          <a href="/privacy/">Privacy</a>
+        </nav>
+        <p class="muted footer-license">
+          Data <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Code MIT · No cookies, no
+          third-party requests.
+        </p>
+      </div>
+    </footer>
+    <slot name="data" />
+    <script>
+      import { countVisit } from '../lib/analytics.ts';
+      import { init } from '../lib/client.ts';
+      init();
+      countVisit();
+    </script>
+  </body>
+</html>

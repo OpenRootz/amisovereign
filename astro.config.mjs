@@ -1,6 +1,7 @@
 // @ts-check
 import sitemap from '@astrojs/sitemap';
 import { defineConfig } from 'astro/config';
+import { markdownPages } from './src/integrations/markdown-pages.ts';
 import { siteConfig } from './src/lib/site-config.ts';
 import { SITE } from './src/site.ts';
 
@@ -21,6 +22,6 @@ export default defineConfig({
   site: SITE.url,
   // Load a page when its link is hovered or focused, so it opens at once.
   prefetch: { prefetchAll: true, defaultStrategy: 'hover' },
-  integrations: [sitemap()],
+  integrations: [sitemap(), markdownPages()],
   vite: { plugins: [siteConfigModule] },
 });

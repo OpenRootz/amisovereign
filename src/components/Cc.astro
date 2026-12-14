@@ -1,0 +1,37 @@
+---
+// Country flag (SVG from flag-icons, so it renders on every OS) with the country name as tooltip.
+import { loadDataset } from '../lib/load.ts';
+import { flagUrl } from '../lib/flags.ts';
+
+interface Props {
+  code?: string;
+  size?: 'sm' | 'lg';
+  label?: boolean;
+}
+const { code, size = 'sm', label = false } = Astro.props;
+const name = code ? (loadDataset().countries[code] ?? loadDataset().blocs[code]?.name ?? code) : '';
+const src = code ? flagUrl(code) : undefined;
+---
+
+{code &&
+  (src && label ? (
+    <span class="flag-chip" title={name}>
+      <img class="flag" src={src} alt="" width="20" height="15" loading="lazy" decoding="async" />
+      {code}
+    </span>
+  ) : src ? (
+    <img
+      class:list={['flag', `flag-${size}`]}
+      src={src}
+      alt={name}
+      title={name}
+      width="20"
+      height="15"
+      loading="lazy"
+      decoding="async"
+    />
+  ) : (
+    <abbr class="cc" title={name}>
+      {code}
+    </abbr>
+  ))}

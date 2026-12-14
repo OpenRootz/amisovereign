@@ -1,0 +1,39 @@
+---
+import { DIMENSION_LABELS, type Dimension } from '../lib/evaluate.ts';
+interface Props {
+  dim: Dimension;
+  full?: boolean;
+  short?: boolean;
+}
+const SHORT: Record<Dimension, string> = {
+  ownership: 'Owner',
+  operations: 'Operator',
+  data: 'Data',
+  legal: 'Legal',
+  sanctions: 'Sanctions',
+  exit: 'Exit',
+};
+const { dim, full = false, short = false } = Astro.props;
+---
+
+{full ? (
+  <div class="verdict" data-dim={dim} data-light="pending" data-md="skip">
+    <div class="verdict-head">
+      <span class="icon" aria-hidden="true">
+        ·
+      </span>
+      <span class="label">{DIMENSION_LABELS[dim]}</span>
+      <span class="word" />
+    </div>
+    <p class="reason" />
+  </div>
+) : (
+  <div class="light" role="listitem" data-dim={dim} data-light="pending" data-md="skip">
+    <span class="icon" aria-hidden="true">
+      ·
+    </span>
+    <span class="label">{short ? SHORT[dim] : DIMENSION_LABELS[dim]}</span>
+    <span class="sr-only word" />
+    <span class="sr-only reason" />
+  </div>
+)}

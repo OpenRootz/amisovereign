@@ -1,0 +1,33 @@
+---
+/** Opens the main menu on small screens. Hidden on wide ones, and without JavaScript, where the links are always shown. */
+---
+
+<button class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Menu">
+  <svg class="i-open" viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M4 7h16M4 12h16M4 17h16"></path>
+  </svg>
+  <svg class="i-close" viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M6 6l12 12M18 6 6 18"></path>
+  </svg>
+</button>
+
+<script>
+  const btn = document.querySelector<HTMLButtonElement>('.menu-toggle')!;
+  const nav = document.querySelector<HTMLElement>('#main-nav')!;
+  const isOpen = () => btn.getAttribute('aria-expanded') === 'true';
+  const setOpen = (open: boolean) => {
+    btn.setAttribute('aria-expanded', String(open));
+    nav.classList.toggle('open', open);
+  };
+  btn.addEventListener('click', () => setOpen(!isOpen()));
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape' || !isOpen()) return;
+    setOpen(false);
+    btn.focus();
+  });
+  document.addEventListener('click', (e) => {
+    if (isOpen() && !(e.target as Element).closest('#main-nav, .menu-toggle')) setOpen(false);
+  });
+  // Going back must not show the page with its menu still open.
+  addEventListener('pagehide', () => setOpen(false));
+</script>

@@ -1,0 +1,75 @@
+---
+import { loadDataset } from '../lib/load.ts';
+const { perspectives, blocs } = loadDataset();
+const PINNED = ['eu', 'eea', 'us'];
+const pinned = PINNED.map((id) => perspectives.find((p) => p.id === id)).filter((p) => p !== undefined);
+const others = perspectives.filter((p) => !PINNED.includes(p.id)).sort((a, b) => a.label.localeCompare(b.label, 'en'));
+---
+
+<div class="perspective" data-md="skip">
+  <div class="perspective-row">
+    <div class="perspective-pick">
+      <label for="perspective-select" class="perspective-label">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="9"></circle>
+          <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"></path>
+        </svg>
+        Viewing as
+      </label>
+      <div class="select-wrap">
+        <select id="perspective-select">
+          <option value="" disabled selected>
+            Choose one…
+          </option>
+          <optgroup label="Blocs &amp; major markets">
+            {pinned.map((p) => (
+              <option value={p.id}>{p.label}</option>
+            ))}
+          </optgroup>
+          <optgroup label="Countries">
+            {others.map((p) => (
+              <option value={p.id}>{p.label}</option>
+            ))}
+          </optgroup>
+          <optgroup label="Other">
+            <option value="custom">Custom trust list…</option>
+          </optgroup>
+        </select>
+      </div>
+    </div>
+    <p id="perspective-hint" class="perspective-hint" aria-live="polite">
+      <noscript>Verdicts need JavaScript; all facts are still shown.</noscript>
+    </p>
+    <form id="perspective-custom" class="perspective-custom" hidden>
+      <p class="perspective-custom-help" id="perspective-custom-help">
+        List the countries whose governments you are fine with having legal access to your data. Products whose owners,
+        hosting or legal reach fall outside this list are flagged. Use two-letter country codes (<code>DE</code>,{' '}
+        <code>CH</code>, <code>JP</code>) or a bloc, separated by commas or spaces.
+      </p>
+      <div class="perspective-custom-row">
+        <label for="perspective-trust" class="sr-only">
+          Trusted countries or blocs
+        </label>
+        <input
+          id="perspective-trust"
+          placeholder="e.g. EU, CH, NO"
+          autocomplete="off"
+          spellcheck="false"
+          aria-describedby="perspective-custom-help perspective-preview"
+        />
+        <button type="submit" class="btn btn-small">
+          Apply
+        </button>
+        <span class="perspective-quick" aria-label="Add a bloc">
+          Add:
+          {Object.values(blocs).map((b) => (
+            <button type="button" class="perspective-add" data-code={b.id} title={`${b.name}: ${b.members.join(', ')}`}>
+              + {b.name}
+            </button>
+          ))}
+        </span>
+      </div>
+      <p id="perspective-preview" class="perspective-preview" aria-live="polite"></p>
+    </form>
+  </div>
+</div>
