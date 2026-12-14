@@ -1,0 +1,24 @@
+---
+import Base from '../layouts/Base.astro';
+import { issueUrl, mailUrl, SITE } from '../site.ts';
+---
+
+<Base title="Page not found" noindex>
+  <article class="prose">
+    <h1>Page not found</h1>
+    <p>There is no page at this address. It may have moved, or the link may have a typo.</p>
+    <ul>
+      <li>
+        <a href="/">Search the directory</a>
+      </li>
+      <li>
+        <a href="/products/">Browse all tools A–Z</a>
+      </li>
+    </ul>
+    <h2>Is a tool missing?</h2>
+    <p>
+      <a href={issueUrl('add-tool.yml', 'Add tool: ')}>Suggest it on GitHub</a> or email{' '}
+      <a href={mailUrl('Missing tool')}>{SITE.email}</a>.
+    </p>
+  </article>
+</Base>

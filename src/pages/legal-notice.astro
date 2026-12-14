@@ -1,0 +1,40 @@
+---
+import Base from '../layouts/Base.astro';
+const operator = {
+  name: 'Julian Jocham',
+  business: 'openrootz',
+  address: ['c/o POSTFLEX PFX-983-662', 'Emsdettener Straße 10', '48268 Greven', 'Germany'],
+  email: 'amisovereign@openrootz.de',
+};
+---
+
+<Base title="Legal notice">
+  <article class="prose">
+    <h1>Legal notice</h1>
+    <h2>Information according to § 5 DDG</h2>
+    <p>
+      {operator.name}
+      <br />
+      {operator.business}
+      <br />
+      {operator.address.map((line) => (
+        <>
+          {line}
+          <br />
+        </>
+      ))}
+    </p>
+    <p>Place of business: Munich. The address above is the postal and delivery address.</p>
+    <h2>Contact</h2>
+    <p>
+      Email: <a href={`mailto:${operator.email}`}>{operator.email}</a>
+    </p>
+    <h2>Responsible for content according to § 18 (2) MStV</h2>
+    <p>{operator.name}, address as above.</p>
+    <h2>Consumer dispute resolution</h2>
+    <p>
+      We are neither willing nor obliged to take part in dispute resolution proceedings before a consumer arbitration
+      board.
+    </p>
+  </article>
+</Base>

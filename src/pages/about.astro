@@ -1,0 +1,124 @@
+---
+import Base from '../layouts/Base.astro';
+import { mailUrl, SITE } from '../site.ts';
+---
+
+<Base title="How it works">
+  <article class="prose">
+    <h1>How it works</h1>
+    <p>
+      "Sovereign" means different things depending on where you stand. A German company on a US cloud is European from
+      one point of view and exposed to the US CLOUD Act from another. A US company is sovereign for a US agency and
+      foreign for a Swiss one. This site keeps the facts and the judgement apart.
+    </p>
+
+    <h2>Facts</h2>
+    <p>Each entry records, with sources:</p>
+    <ul>
+      <li>the operator and every company that owns it, up to the ultimate owner,</li>
+      <li>the countries where user data is stored,</li>
+      <li>infrastructure providers and sub-processors that can access data,</li>
+      <li>encryption, licence, self-hosting and export options.</li>
+    </ul>
+    <p>
+      Laws are recorded with what triggers them: <em>control</em> (the law binds organisations based in or owned from
+      its jurisdiction, wherever the data is) or <em>location</em> (it binds data stored there). The site derives every
+      path by which a law reaches a product, for example: product → hosted by a cloud provider → owned by a US parent →
+      US CLOUD Act. End-to-end or zero-access encryption limits such a path to metadata.
+    </p>
+    <p>
+      An owner is only recorded when a source says so. When sources point to an owner without confirming it (a deal that
+      was announced but not seen to close, database entries only, or conflicting reports), it is marked{' '}
+      <em>presumed</em> and linked to those sources. Presumed owners are never treated as fact: they cannot make the
+      ownership verdict good or bad, and legal reach through them is shown as possible only. If not even that much is
+      sourced, no owner is recorded.
+    </p>
+
+    <h2>Perspective</h2>
+    <p>
+      You choose which jurisdictions you trust: a preset such as the EU or the US, or any list of countries and blocs.
+      Your choice is kept in the address (so links show the same view) and, if you change it, in your browser's local
+      storage. Without a choice the site suggests one from your timezone or browser language and applies it once you
+      confirm. This happens in your browser. There are no cookies, and the <a href="/privacy/#visits">visit count</a>{' '}
+      leaves your perspective out.
+    </p>
+
+    <h2>The six verdicts</h2>
+    <dl>
+      <dt>Ownership</dt>
+      <dd>
+        Is everyone in the ownership chain within your trust? Bad if the ultimate owner is outside. Unknown if only a
+        presumed owner is outside.
+      </dd>
+      <dt>Operator</dt>
+      <dd>Is the company that runs the service (or develops the software) based within your trust?</dd>
+      <dt>Data location</dt>
+      <dd>
+        Is your data stored only within your trust? For self-hosted software, that is your decision, unless the software
+        sends data to its vendor's cloud. For clouds where you pick the region, it is good when a region within your
+        trust is offered, but laws that bind the provider through its ownership still apply.
+      </dd>
+      <dt>Legal reach</dt>
+      <dd>
+        Can a law from outside your trust compel anyone in the chain? Bad if content is reachable, partial if only
+        metadata or software updates are.
+      </dd>
+      <dt>Sanctions</dt>
+      <dd>
+        Is the operator, an owner or an infrastructure provider on a sanctions list? Bad if the listing is binding in a
+        jurisdiction you trust (UN listings bind everyone), partial if only other jurisdictions list it. Restriction
+        lists (export controls such as the US Entity List, procurement bans such as the FCC Covered List) are at most
+        partial: they do not make using a service unlawful, but they can cut off supplies, updates or public contracts.
+        Listings are screened against the official lists and reviewed by hand; see <a href="/sanctions/">Sanctions</a>.
+      </dd>
+      <dt>Exit</dt>
+      <dd>
+        Can you leave or run it yourself? Self-hosting beats a hosted service, but only fully open source software you
+        host yourself is independent of its vendor. Self-hostable but proprietary or open-core software, and open source
+        offered only as a service, are partial.
+      </dd>
+    </dl>
+    <p>
+      The vendor and owner of open source software are always shown. When software is fully open source and
+      self-hostable, a vendor outside your trust counts as partial rather than bad, since it can be run without them.
+    </p>
+    <p>There is deliberately no overall score: what matters most depends on your situation.</p>
+
+    <h2 id="accuracy">Accuracy and sources</h2>
+    <p>
+      Everything here is compiled to the best of our knowledge from public sources: company websites, trust centres,
+      sub-processor lists, data processing agreements, registries, official sanctions lists and press reports. Every
+      entry lists its sources with the date each was last updated.
+    </p>
+    <p>
+      Ownership, hosting and sub-processors change, sometimes without notice. Information can be incomplete or out of
+      date, and verdicts are a simplification of the facts. Please verify anything you rely on and{' '}
+      <a href={`${SITE.repo}/issues`}>report errors on GitHub</a> or by email to{' '}
+      <a href={mailUrl('Correction')}>{SITE.email}</a>. Say which entry is wrong and, if you can, link a source for the
+      correct information.
+    </p>
+
+    <h2>Limits</h2>
+    <ul>
+      <li>Some legal mechanisms (e.g. reach via business presence rather than ownership) are not modelled yet.</li>
+      <li>This is documentation, not legal advice.</li>
+    </ul>
+
+    <h2>This site, from its own perspective</h2>
+    <ul>
+      <li>
+        Domain: <code>{SITE.domain}</code>, .org registry operated by Public Interest Registry (US), registered through
+        INWX (DE).
+      </li>
+      <li>Source code and data: hosted on GitHub (US, owned by Microsoft).</li>
+      <li>Website: hosted by Hetzner (DE).</li>
+      <li>Visit counts: Plausible Community Edition, open source, run by us on the same server.</li>
+    </ul>
+
+    <h2>Contribute</h2>
+    <p>
+      All data lives as plain files in the <a href={SITE.repo}>repository</a>. Corrections, new tools and ownership
+      changes are welcome as issues, pull requests or by email.
+    </p>
+  </article>
+</Base>
