@@ -1,0 +1,94 @@
+# Am I sovereign?
+
+**Sovereign for whom?** An open directory of digital tools that shows who operates them, who owns the
+operator, where your data is stored, which infrastructure providers are involved, and which laws (such as the
+US CLOUD Act) can force any of them to hand over data. All of this is judged from the perspective **you**
+choose.
+
+A German service hosted on a US cloud counts as European from one point of view and is exposed to the CLOUD
+Act from another. A US company is sovereign for a US agency and foreign for a Swiss one. This project keeps the
+**facts** (sourced, versioned, in this repository) apart from the **judgement** (computed in your browser from
+the jurisdictions you trust).
+
+Website: [amisovereign.org](https://amisovereign.org)
+
+## How it works
+
+```
+product ──operated by──▶ org ──owned by──▶ org ──▶ … ultimate owner
+   │                                         │
+   ├──stores data in──▶ country or bloc      └── incorporated in a jurisdiction
+   │                                                    │
+   └──hosting / sub-processor──▶ org ──owned by──▶ …     ▼
+                                                  laws with "control" or "location" triggers
+```
+
+At build time, every path by which a law reaches a product is derived from the data. In the browser, the
+visitor's trust list (e.g. `EU`, `US`, or `DE,CH,NO`) turns those facts into six verdicts: **Ownership,
+Operator, Data location, Legal reach, Sanctions, Exit**. There is deliberately no overall score.
+
+The site suggests a perspective from the visitor's timezone or browser language and applies it once they confirm.
+This happens entirely in the browser: no cookies, no requests to third parties. Page views are counted with a
+self-hosted Plausible, anonymously and without the perspective (`src/lib/analytics.ts`). A chosen perspective is
+kept in the URL (`?view=eu`, `?trust=DE,CH`), so shared links show the same view, and in the browser's local storage.
+
+What no source documents (an operator, a country, a storage location) is shown as unknown, never as good. Owners that
+sources only point to are marked as presumed and never count as fact.
+
+## Pages
+
+- **Directory** (home page): every tool, A–Z, with its verdicts from your perspective; one page per tool with the
+  full ownership chain, hosting, dependencies and the legal paths that reach it.
+- **Laws**: the laws that let a government compel access to data, whom they reach (`control` or `location`
+  triggers) and whether they count as foreign from your perspective.
+- **Sanctions**: organisations on sanctions and restriction lists, grouped by the tools they affect.
+- **Dependencies**: the providers most tools rely on, split into infrastructure the tools run on (hosting, CDN,
+  DNS, email delivery, …) and back-office sub-processors (support, analytics, development), plus the companies that
+  own the most tools. Shares of hosted tools are minimums, since many vendors publish no provider list.
+- **About**: how the verdicts work, their limits and the site's own providers.
+
+For AI agents and other tools that read text, every page also exists as markdown, with the facts and without the
+verdicts: `/about/` at `/about.md`, a tool at `/products/<id>.md`, and the whole directory at `/index.md`.
+[`/llms.txt`](https://amisovereign.org/llms.txt) lists them, and `/directory.json` holds the directory's data. The
+build writes the markdown from the finished HTML (`src/lib/markdown.ts`), and the web server returns it for
+`Accept: text/markdown`.
+
+## Data
+
+Everything lives in [`data/`](data/) as YAML, validated against [`schema/`](schema/):
+
+| Path                      | Contents                                                                                                                                                          |
+| ------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `data/products/*.yaml`    | Services and software: operator, hosting countries, dependencies, encryption, licence, exit options                                                               |
+| `data/orgs/*.yaml`        | Companies, foundations and public bodies: country of incorporation, owners, sanctions and restriction listings                                                    |
+| `data/laws/*.yaml`        | Laws that compel data access, with their jurisdiction and triggers                                                                                                |
+| `data/jurisdictions.yaml` | Blocs such as EU, EEA, Five Eyes                                                                                                                                  |
+| `data/perspectives.yaml`  | Perspective presets offered in the picker                                                                                                                         |
+| `data/categories.yaml`    | Product categories                                                                                                                                                |
+| `data/types.yaml`         | Types within a category; tools of the same type are shown as alternatives to each other                                                                           |
+| `data/sanctions.yaml`     | Sanctions regimes (UN, US, EU, UK, CH, UA, CA, AU, JP, NZ) and restriction lists (US Entity List, OFAC non-SDN, FCC Covered List, DoD 1260H, Japan End User List) |
+
+To add an entry, copy a template from [`examples/`](examples/) and follow [CONTRIBUTING.md](CONTRIBUTING.md).
+
+The data is licensed under [CC BY-SA 4.0](data/LICENSE), the code under [MIT](LICENSE).
+
+## Development
+
+Requires Node.js 22.18+ (TypeScript scripts run natively) and pnpm (`corepack enable` picks the pinned version).
+
+```sh
+pnpm install
+pnpm dev        # local site at http://localhost:4321
+pnpm validate   # schema + reference checks for data/
+pnpm test       # engine tests
+pnpm format     # format data, code and docs with Prettier
+pnpm lint       # ESLint (pnpm lint:fix also fixes what it can)
+pnpm typecheck  # type checks, including .astro files
+pnpm check      # everything CI runs: format check, lint, types, validate, test, build
+pnpm screen-sanctions   # match all orgs against the sanctions and restriction lists (needs network)
+```
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). The most valuable contributions are **sourced facts**: ownership
+changes, sub-processor lists and hosting locations.
