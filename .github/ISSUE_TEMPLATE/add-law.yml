@@ -1,0 +1,21 @@
+name: Add or correct a law
+description: A law that lets a government compel access to data, or a correction to one.
+labels: [data, law]
+body:
+  - type: input
+    id: law
+    attributes: { label: Law, placeholder: e.g. Swiss BÜPF }
+    validations: { required: true }
+  - type: input
+    id: jurisdiction
+    attributes: { label: Jurisdiction }
+    validations: { required: true }
+  - type: textarea
+    id: reach
+    attributes:
+      label: Whom does it reach?
+      description: Organisations based in / owned from the jurisdiction (control), data stored there (location), or both?
+  - type: textarea
+    id: sources
+    attributes: { label: Sources }
+    validations: { required: true }

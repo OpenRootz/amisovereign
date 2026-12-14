@@ -1,0 +1,16 @@
+name: Correction or ownership change
+description: Something in an entry is wrong, outdated or has changed (e.g. an acquisition).
+labels: [data, correction]
+body:
+  - type: input
+    id: entry
+    attributes: { label: Entry, placeholder: e.g. products/proton-mail or orgs/proton-ag }
+    validations: { required: true }
+  - type: textarea
+    id: wrong
+    attributes: { label: What is wrong or changed? }
+    validations: { required: true }
+  - type: textarea
+    id: sources
+    attributes: { label: Sources }
+    validations: { required: true }

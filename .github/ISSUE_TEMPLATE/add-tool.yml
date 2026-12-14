@@ -1,0 +1,31 @@
+name: Add a tool
+description: Suggest a service or software for the directory.
+labels: [data, new-tool]
+body:
+  - type: input
+    id: name
+    attributes: { label: Name, placeholder: e.g. Proton Drive }
+    validations: { required: true }
+  - type: input
+    id: website
+    attributes: { label: Website }
+    validations: { required: true }
+  - type: input
+    id: category
+    attributes: { label: Category, placeholder: e.g. cloud storage }
+  - type: textarea
+    id: operator
+    attributes:
+      label: Operator and owners
+      description: Company that runs it, its country, and who owns it (up to the ultimate owner) if you know.
+  - type: textarea
+    id: hosting
+    attributes:
+      label: Hosting and infrastructure
+      description: Where is user data stored? Which cloud providers or sub-processors are used?
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Links that back up the facts above (privacy policy, sub-processor list, company register, news).
+    validations: { required: true }
