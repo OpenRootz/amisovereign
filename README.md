@@ -12,6 +12,8 @@ the jurisdictions you trust).
 
 Website: [amisovereign.org](https://amisovereign.org)
 
+Licence: data in [`data/`](data/) under [CC BY-SA 4.0](data/LICENSE), code under [MIT](LICENSE).
+
 ## How it works
 
 ```
@@ -92,3 +94,15 @@ pnpm screen-sanctions   # match all orgs against the sanctions and restriction l
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). The most valuable contributions are **sourced facts**: ownership
 changes, sub-processor lists and hosting locations.
+
+## Licence
+
+This repository holds two kinds of work under two licences:
+
+| What                         | Licence                      |
+| ---------------------------- | ---------------------------- |
+| The data in [`data/`](data/) | [CC BY-SA 4.0](data/LICENSE) |
+| Everything else (code, site) | [MIT](LICENSE)               |
+
+If you reuse the data, credit "amisovereign contributors" with a link to [amisovereign.org](https://amisovereign.org)
+and share adapted data under CC BY-SA 4.0.
