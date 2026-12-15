@@ -22,8 +22,6 @@
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.8",
-    "ajv": "^8.20.0",
-    "ajv-formats": "^3.0.1",
     "astro": "^7.4.13",
     "countries-and-timezones": "^3.11.0",
     "flag-icons": "^7.6.0",
@@ -33,6 +31,8 @@
     "@astrojs/check": "^0.9.12",
     "@eslint/js": "^10.0.1",
     "@types/node": "^22.20.8",
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
     "eslint": "^10.17.0",
     "eslint-plugin-astro": "^3.2.3",
     "fast-xml-parser": "^5.12.1",
