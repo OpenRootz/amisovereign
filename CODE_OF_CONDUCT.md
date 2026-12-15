@@ -1,7 +1,7 @@
 # Code of conduct
 
 amisovereign is about facts, and people disagree about what those facts mean. That is fine. How we disagree is
-what this code is about. It applies to issues, pull requests, reviews and any other project space.
+what this code is about. It applies to issues, comments and any other project space.
 
 ## Expected
 
@@ -20,5 +20,5 @@ what this code is about. It applies to issues, pull requests, reviews and any ot
 ## Enforcement
 
 Report problems to [amisovereign@openrootz.de](mailto:amisovereign@openrootz.de). Reports are handled
-confidentially. Maintainers may edit or remove contributions, lock discussions, and block people who break this code,
+confidentially. openrootz may edit or remove contributions, lock discussions, and block people who break this code,
 temporarily or for good.

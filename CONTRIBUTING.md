@@ -3,22 +3,28 @@
 Thanks for helping. This project is only as good as its facts, so the main rule is: **every claim needs a
 source.**
 
-## Reporting
+## How to contribute
 
-Not comfortable editing YAML? [Open an issue](../../issues/new/choose) using one of the templates (add a tool,
-correction or ownership change, add a law).
+Contributions come in as issues. openrootz maintains the repository and makes every change to it itself, so pull
+requests are not accepted.
 
-## Editing data
+- **Facts:** [open an issue](../../issues/new/choose) with one of the templates (add a tool, correction or
+  ownership change, add a law) and include your sources.
+- **Security problems:** report them privately, never in an issue; see [SECURITY.md](SECURITY.md).
 
-1. Add or edit a file in `data/`. For a new one, copy a template from [`examples/`](examples/) and replace every
+## How entries are written
+
+This section describes how the data is kept. It helps you see what an issue needs to contain (an exact entry id, the
+field that is wrong, a source per fact).
+
+1. Each entry is a file in `data/`. For a new one, copy a template from [`examples/`](examples/) and replace every
    value: [service](examples/product-service.yaml), [software](examples/product-software.yaml),
    [organization](examples/org.yaml) or [law](examples/law.yaml). The file name must equal
    the `id` (`data/orgs/proton-ag.yaml` → `id: proton-ag`).
 2. Use ids in lowercase kebab-case. Countries are ISO 3166-1 alpha-2 codes (`DE`, `US`). Write Norway as `"NO"`
    in quotes to be safe.
-3. Run `pnpm validate` (`pnpm check` also runs the code checks, the tests and the production build). Run
-   `pnpm format` first: it tidies the layout of data files, code and docs.
-4. Open a pull request.
+3. `pnpm validate` checks every file against the schemas and references (`pnpm check` also runs the code checks,
+   the tests and the production build).
 
 The schemas in [`schema/`](schema/) list every field and its allowed values.
 
@@ -145,5 +151,5 @@ through their perspective. Please keep descriptions factual. Discussions follow 
 
 ## Licence of contributions
 
-By contributing, you agree that your changes to the data (`data/`) are licensed under
-[CC BY-SA 4.0](data/LICENSE) and your changes to everything else under [MIT](LICENSE).
+By opening an issue, you agree that what you submit may be used in the data (`data/`) under
+[CC BY-SA 4.0](data/LICENSE) and in everything else under [MIT](LICENSE).
