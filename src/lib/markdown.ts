@@ -9,13 +9,17 @@ import remarkStringify from 'remark-stringify';
 import { unified } from 'unified';
 import { SITE } from '../site.ts';
 
+/** Most characters of one markdown page (~25K tokens); the build fails above it (src/integrations/markdown-pages.ts). */
+export const MARKDOWN_LIMIT = 100_000;
+
 /** Address of the markdown version of a page path: `/` → `/index.md`, `/about/` → `/about.md`. */
 export const markdownPath = (pagePath: string) =>
   pagePath === '/' || pagePath === '' ? '/index.md' : `${pagePath.replace(/\/$/, '')}.md`;
 
 /**
  * Left out: controls, decoration and what only the browser fills in. `[data-md="skip"]` marks such parts in the
- * templates. Hidden tab panels hold content and stay.
+ * templates. Hidden tab panels hold content and stay. `[data-md="text"]` marks long lists of links whose text is
+ * enough: their links become plain text, which keeps the page short.
  */
 const DROP = [
   'script',
@@ -65,6 +69,14 @@ function rewriteHref(href: string, base: URL): string {
   return url.href;
 }
 
+/** The text of a `[data-md="text"]` part: links replaced by their content. */
+function unlink(node: HastNode): HastNode[] {
+  if (!isElement(node)) return [node];
+  if (node.tagName === 'a') return node.children.flatMap(unlink);
+  node.children = node.children.flatMap(unlink);
+  return [node];
+}
+
 function clean(node: HastNode, base: URL): HastNode[] {
   if (!isElement(node)) {
     if (node.children) node.children = node.children.flatMap((c) => clean(c, base));
@@ -75,6 +87,10 @@ function clean(node: HastNode, base: URL): HastNode[] {
   if (node.tagName === 'img') {
     const alt = String(node.properties.alt ?? '').trim();
     return alt ? [{ type: 'text', value: alt }] : [];
+  }
+  if (matches('[data-md="text"]', node as never)) {
+    node.children = node.children.flatMap(unlink);
+    return [node];
   }
   if (node.tagName === 'a' && typeof node.properties.href === 'string')
     node.properties.href = rewriteHref(node.properties.href, base);

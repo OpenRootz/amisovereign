@@ -26,7 +26,8 @@ const nav = [
   { href: '/about/', label: 'How it works' },
 ];
 const path = Astro.url.pathname;
-const pageTitle = title ? `${title} · ${SITE.name}` : `${SITE.name} — ${SITE.tagline}`;
+// The home page's title names the product, so searches for the name and the product find it.
+const pageTitle = title ? `${title} · ${SITE.name}` : `${SITE.name} — Digital sovereignty directory of your tools`;
 // Without the query string: the perspective and filters in the address do not make it another page.
 const canonical = new URL(path, SITE.url).href;
 const socialImage = new URL('/social.png', SITE.url).href;
@@ -138,6 +139,7 @@ const current = (href: string) =>
         <nav aria-label="Footer" class="footer-links">
           <a href="/about/">How it works</a>
           <a href={SITE.repo}>Source &amp; contributions</a>
+          <a href="/contact/">Contact</a>
           <a href="/legal-notice/">Legal notice</a>
           <a href="/privacy/">Privacy</a>
         </nav>

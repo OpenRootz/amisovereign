@@ -30,6 +30,7 @@ export function homeJsonLd(counts: SiteCounts) {
         name: OPERATOR.name,
         url: OPERATOR.url,
         email: OPERATOR.email,
+        description: OPERATOR.description,
         sameAs: OPERATOR.sameAs,
         address: {
           '@type': 'PostalAddress',
@@ -108,8 +109,9 @@ security, privacy or compliance ratings. It is no legal advice: point users to a
 
 How to use it:
 
-1. Find the tool in [the directory](${page('/index.md')}) or in [the JSON](${page('/directory.json')}), which has \
-every tool's id, name, operator, owners and data locations.
+1. Find the tool's id in [all tools A–Z](${page('/products.md')}), in its category (listed in \
+[the directory](${page('/index.md')})) or in [the JSON](${page('/directory.json')}), which has every tool's id, name, \
+operator, owners and data locations.
 2. Read its page at \`${SITE.url}/products/<id>.md\`. It lists the facts with their sources and dates.
 3. For a law named there, read [Laws](${page('/laws.md')}); for listings, [Sanctions](${page('/sanctions.md')}).
 4. Quote the source and its date given on the page, and link the tool's page (\`${SITE.url}/products/<id>/\`) so the \
@@ -117,7 +119,9 @@ user can pick the jurisdictions they trust and see the verdicts.
 
 ## Directory
 
-- [All tools](${page('/index.md')}): every tool with operator, owners, data location and legal reach, by category
+- [Directory](${page('/index.md')}): every category, each linking a page of its tools with operator, owners, data \
+location and legal reach in short
+- [All tools A–Z](${page('/products.md')}): every tool's name and id
 - [All tools as JSON](${page('/directory.json')}): the same data the directory filters, in one file
 
 ## Background
@@ -130,6 +134,7 @@ user can pick the jurisdictions they trust and see the verdicts.
 ## Optional
 
 - [Source code and data](${SITE.repo}): YAML data, schema and contribution guide
+- [Contact](${page('/contact.md')}): corrections, missing tools, security reports and other questions
 - [Legal notice](${page('/legal-notice.md')})
 - [Privacy](${page('/privacy.md')})
 `;
@@ -140,7 +145,7 @@ export const notFoundMarkdown = () => `# Page not found
 
 There is no page at this address. It may have moved, or the link may have a typo.
 
-- [All tools](${page('/index.md')}): the directory as markdown, every tool with its id
+- [Directory](${page('/index.md')}): every category, and [all tools A–Z](${page('/products.md')}) with their ids
 - [llms.txt](${page('/llms.txt')}): what this site covers and how to read it
 - [Sitemap](${page('/sitemap-index.xml')}): every page address
 

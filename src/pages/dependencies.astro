@@ -213,7 +213,7 @@ const toolsOf = (ids: Set<string>) =>
               <summary>
                 Show the {c.tools.size} {v.unit}
               </summary>
-              <p class="dep-tools small">
+              <p class="dep-tools small" data-md="text">
                 {toolsOf(c.tools).map((p, j) => (
                   <>
                     {j > 0 && ', '}

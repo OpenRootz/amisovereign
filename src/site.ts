@@ -15,6 +15,10 @@ export const mailUrl = (subject: string) => `mailto:${SITE.email}?subject=${enco
 /** The operator as the legal notice names it, without the responsible person; also in the home page's JSON-LD. */
 export const OPERATOR = {
   name: 'openrootz',
+  description:
+    'openrootz from Munich builds websites and web applications on open standards, hosted in the name of the ' +
+    'companies and organisations that own them. It runs Am I sovereign?, an open directory of who owns, hosts and ' +
+    'can reach digital tools.',
   url: 'https://openrootz.de',
   sameAs: ['https://github.com/openrootz'],
   email: SITE.email,

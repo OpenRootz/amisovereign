@@ -19,6 +19,7 @@ describe('home page JSON-LD', () => {
   it('describes the operator with contact details and a postal address', () => {
     const org = graph().Organization;
     expect(org).toMatchObject({ name: OPERATOR.name, url: OPERATOR.url, email: SITE.email });
+    expect(String(org.description).length).toBeGreaterThan(50);
     expect(org.address).toMatchObject({
       '@type': 'PostalAddress',
       postalCode: '48268',
@@ -58,7 +59,9 @@ describe('llms.txt', () => {
   it('follows the llms.txt format: title, summary, sections of links', () => {
     expect(text).toMatch(/^# Am I sovereign\?\n\n> /);
     expect(text).toMatch(/^## Optional$/m);
-    expect(text).toContain(`[All tools](${SITE.url}/index.md)`);
+    expect(text).toContain(`(${SITE.url}/index.md)`);
+    expect(text).toContain(`[All tools A–Z](${SITE.url}/products.md)`);
+    expect(text).toContain(`[Contact](${SITE.url}/contact.md)`);
   });
 
   it('says when and how an agent should use the site', () => {

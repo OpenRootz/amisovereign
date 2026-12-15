@@ -45,6 +45,14 @@ describe('htmlToMarkdown', () => {
     expect(md).toContain('(https://amisovereign.org/?cat=cms)');
   });
 
+  it('writes links in long lists marked as text as their text only', () => {
+    const md = htmlToMarkdown(
+      page('<p data-md="text"><a href="/products/a/">A</a>, <a href="/products/b/"><span>B</span></a></p>'),
+    )!;
+    expect(md).toContain('A, B');
+    expect(md).not.toContain('/products/a');
+  });
+
   it('skips pages kept out of search engines', () => {
     expect(htmlToMarkdown(page('<h1>404</h1>', '<meta name="robots" content="noindex">'))).toBeUndefined();
   });
