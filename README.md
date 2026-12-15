@@ -70,7 +70,7 @@ Everything lives in [`data/`](data/) as YAML, validated against [`schema/`](sche
 | `data/types.yaml`         | Types within a category; tools of the same type are shown as alternatives to each other                                                                           |
 | `data/sanctions.yaml`     | Sanctions regimes (UN, US, EU, UK, CH, UA, CA, AU, JP, NZ) and restriction lists (US Entity List, OFAC non-SDN, FCC Covered List, DoD 1260H, Japan End User List) |
 
-To add an entry, copy a template from [`examples/`](examples/) and follow [CONTRIBUTING.md](CONTRIBUTING.md).
+To suggest an entry, open an issue; [CONTRIBUTING.md](CONTRIBUTING.md) describes how entries are written, and [`examples/`](examples/) holds the templates.
 
 The data is licensed under [CC BY-SA 4.0](data/LICENSE), the code under [MIT](LICENSE).
 
@@ -92,8 +92,10 @@ pnpm screen-sanctions   # match all orgs against the sanctions and restriction l
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). The most valuable contributions are **sourced facts**: ownership
-changes, sub-processor lists and hosting locations.
+Contributions come in as [issues](../../issues/new/choose); openrootz makes all changes to the repository itself,
+so pull requests are not accepted. The most valuable contributions are **sourced facts**: ownership changes,
+sub-processor lists and hosting locations. See [CONTRIBUTING.md](CONTRIBUTING.md). Report security problems privately
+([SECURITY.md](SECURITY.md)).
 
 ## Licence
 
@@ -104,5 +106,5 @@ This repository holds two kinds of work under two licences:
 | The data in [`data/`](data/) | [CC BY-SA 4.0](data/LICENSE) |
 | Everything else (code, site) | [MIT](LICENSE)               |
 
-If you reuse the data, credit "amisovereign contributors" with a link to [amisovereign.org](https://amisovereign.org)
+If you reuse the data, credit "openrootz / amisovereign.org" with a link to [amisovereign.org](https://amisovereign.org)
 and share adapted data under CC BY-SA 4.0.
