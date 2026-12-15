@@ -22,6 +22,9 @@ export default defineConfig({
   site: SITE.url,
   // Load a page when its link is hovered or focused, so it opens at once.
   prefetch: { prefetchAll: true, defaultStrategy: 'hover' },
+  // A content security policy in every page: scripts only from this site or with the hash of an inline script
+  // Astro wrote, styles only from this site. The server adds the rest (openrootz-infra/sites/amisovereign/site.caddy).
+  security: { csp: true },
   integrations: [sitemap(), markdownPages()],
   vite: { plugins: [siteConfigModule] },
 });

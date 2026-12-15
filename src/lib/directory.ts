@@ -60,11 +60,12 @@ export function initDirectory() {
   const more = root.querySelector<HTMLElement>('.more')!;
   const moreBtn = more.querySelector<HTMLAnchorElement>('.more-btn')!;
   const moreStatus = more.querySelector<HTMLElement>('.more-status')!;
-  const moreBar = more.querySelector<HTMLElement>('.more-bar span')!;
+  const moreBar = more.querySelector<SVGRectElement>('.more-bar rect')!;
   // Card elements by product id: the server-rendered first page, then the ones built on demand.
   const elements = new Map([...list.querySelectorAll<HTMLElement>('.card')].map((el) => [el.dataset.product!, el]));
   let entries: Entry[] | null = null;
-  let typeNames: Record<string, string> = {};
+  // A Map, not an object: `?type=constructor` must not find Object's own properties.
+  let typeNames = new Map<string, string>();
   let limit = PAGE_SIZE;
   let trustKey = '';
   const catBoxes = [...root.querySelectorAll<HTMLInputElement>('input[name="cat"]')];
@@ -114,7 +115,7 @@ export function initDirectory() {
     });
     const tags = [...state.cats].map((id) => ({ id, name: catName.get(id) ?? id, type: false }));
     // The name of a type comes with the data.
-    const typeName = typeNames[state.type];
+    const typeName = typeNames.get(state.type);
     if (typeName) tags.push({ id: state.type, name: typeName, type: true });
     activeCats.replaceChildren(
       ...tags.map(({ id, name, type }) => {
@@ -221,7 +222,7 @@ export function initDirectory() {
     const visible = Math.min(limit, shown);
     more.hidden = visible === shown;
     moreStatus.textContent = `Showing ${visible} of ${shown.toLocaleString('en')} tools`;
-    moreBar.style.width = `${(visible / Math.max(shown, 1)) * 100}%`;
+    moreBar.setAttribute('width', String((visible / Math.max(shown, 1)) * 100));
     if (!moreBtn.dataset.ready) {
       moreBtn.dataset.ready = 'true';
       moreBtn.innerHTML =
@@ -229,7 +230,7 @@ export function initDirectory() {
     }
     const [firstCat] = state.cats;
     const where = state.type
-      ? ` in ${typeNames[state.type]}`
+      ? ` in ${typeNames.get(state.type)}`
       : firstCat && state.cats.size === 1
         ? ` in ${catName.get(firstCat)}`
         : state.cats.size > 1
@@ -391,7 +392,7 @@ export function initDirectory() {
       const r = await fetch('/directory.json');
       if (!r.ok) throw new Error(String(r.status));
       const data = (await r.json()) as { types: Record<string, string>; entries: DirectoryEntry[] };
-      typeNames = data.types;
+      typeNames = new Map(Object.entries(data.types));
       entries = data.entries.map((d) => ({ ...d, result: null, score: 0 }));
     } catch {
       // Keep the first page; "Show more" still leads to the A–Z list.
@@ -402,7 +403,7 @@ export function initDirectory() {
     }
     setFailed(false);
     // An old or mistyped link.
-    if (!typeNames[state.type]) state.type = '';
+    if (!typeNames.has(state.type)) state.type = '';
     sync();
     evaluateAll();
     apply();
