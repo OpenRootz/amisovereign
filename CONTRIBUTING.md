@@ -140,7 +140,8 @@ about sources older than a year.
 ## Neutrality
 
 The data describes facts. It does not judge which jurisdiction is good or bad: that is the visitor's choice
-through their perspective. Please keep descriptions factual.
+through their perspective. Please keep descriptions factual. Discussions follow the
+[code of conduct](CODE_OF_CONDUCT.md).
 
 ## Licence of contributions
 
