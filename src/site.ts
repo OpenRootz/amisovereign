@@ -11,3 +11,18 @@ export const issueUrl = (template: string, title: string) =>
   `${SITE.repo}/issues/new?template=${template}&title=${encodeURIComponent(title)}`;
 
 export const mailUrl = (subject: string) => `mailto:${SITE.email}?subject=${encodeURIComponent(subject)}`;
+
+/** The operator as the legal notice names it, without the responsible person; also in the home page's JSON-LD. */
+export const OPERATOR = {
+  name: 'openrootz',
+  url: 'https://openrootz.de',
+  sameAs: ['https://github.com/openrootz'],
+  email: SITE.email,
+  address: {
+    street: ['c/o POSTFLEX PFX-983-662', 'Emsdettener Straße 10'],
+    postalCode: '48268',
+    locality: 'Greven',
+    country: 'DE',
+    countryName: 'Germany',
+  },
+};

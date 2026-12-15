@@ -5,6 +5,7 @@ import plex500 from '../assets/fonts/ibm-plex-sans-latin-500-normal.woff2?url';
 import plex600 from '../assets/fonts/ibm-plex-sans-latin-600-normal.woff2?url';
 import MenuToggle from '../components/MenuToggle.astro';
 import ThemeToggle from '../components/ThemeToggle.astro';
+import { jsonLdScript } from '../lib/agents.ts';
 import { markdownPath } from '../lib/markdown.ts';
 import { SITE } from '../site.ts';
 
@@ -13,8 +14,10 @@ interface Props {
   description?: string;
   /** Keep the page out of search engines (error page). */
   noindex?: boolean;
+  /** Structured data (schema.org) for the page head. */
+  jsonLd?: unknown;
 }
-const { title, description = SITE.tagline, noindex = false } = Astro.props;
+const { title, description = SITE.tagline, noindex = false, jsonLd } = Astro.props;
 const nav = [
   { href: '/', label: 'Directory' },
   { href: '/dependencies/', label: 'Dependencies' },
@@ -57,6 +60,7 @@ const current = (href: string) =>
       <link rel="preload" as="font" type="font/woff2" href={href} crossorigin />
     ))}
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    {jsonLd !== undefined && <script is:inline type="application/ld+json" set:html={jsonLdScript(jsonLd)} />}
     <script is:inline>
       document.documentElement.dataset.js = '';
       // Apply a saved theme before first paint (no flash). No cookies; see /privacy/.

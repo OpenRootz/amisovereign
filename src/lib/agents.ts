@@ -1,0 +1,149 @@
+// What the site tells AI agents and other programs about itself: /llms.txt, the markdown 404 page and the home page's
+// JSON-LD (schema.org).
+import { OPERATOR, SITE } from '../site.ts';
+
+export interface SiteCounts {
+  products: number;
+  orgs: number;
+  laws: number;
+}
+
+const page = (path: string) => new URL(path, SITE.url).href;
+
+/** Product terms of the home page, for search engines and agents. Each one must appear in the home page text. */
+export const KEYWORDS = ['digital sovereignty directory', 'digital sovereignty'];
+
+const DATA_LICENSE = 'https://creativecommons.org/licenses/by-sa/4.0/';
+
+/** JSON-LD of the home page: the operator, the website and the dataset behind it. */
+export function homeJsonLd(counts: SiteCounts) {
+  const org = `${OPERATOR.url}/#organization`;
+  const description =
+    `An open directory of ${counts.products} digital tools: who runs and owns them, where their data lives, which ` +
+    'providers they depend on and which laws can compel access. Facts from public sources, dated on each entry.';
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'Organization',
+        '@id': org,
+        name: OPERATOR.name,
+        url: OPERATOR.url,
+        email: OPERATOR.email,
+        sameAs: OPERATOR.sameAs,
+        address: {
+          '@type': 'PostalAddress',
+          streetAddress: OPERATOR.address.street.join(', '),
+          postalCode: OPERATOR.address.postalCode,
+          addressLocality: OPERATOR.address.locality,
+          addressCountry: OPERATOR.address.country,
+        },
+        contactPoint: {
+          '@type': 'ContactPoint',
+          contactType: 'customer support',
+          email: OPERATOR.email,
+          availableLanguage: ['English', 'German'],
+        },
+      },
+      {
+        '@type': 'WebSite',
+        '@id': `${SITE.url}/#website`,
+        name: SITE.name,
+        url: `${SITE.url}/`,
+        description: SITE.tagline,
+        inLanguage: 'en',
+        keywords: KEYWORDS.join(', '),
+        publisher: { '@id': org },
+      },
+      {
+        '@type': 'Dataset',
+        '@id': `${SITE.url}/#dataset`,
+        name: `${SITE.name} directory`,
+        description,
+        url: `${SITE.url}/`,
+        keywords: KEYWORDS,
+        license: DATA_LICENSE,
+        isAccessibleForFree: true,
+        creator: { '@id': org },
+        publisher: { '@id': org },
+        sameAs: SITE.repo,
+        distribution: [
+          { '@type': 'DataDownload', encodingFormat: 'application/json', contentUrl: page('/directory.json') },
+          { '@type': 'DataDownload', encodingFormat: 'text/markdown', contentUrl: page('/index.md') },
+        ],
+      },
+    ],
+  };
+}
+
+/** JSON for a `<script type="application/ld+json">`: `<` escaped, so no text in it can close the element. */
+export const jsonLdScript = (data: unknown) => JSON.stringify(data).replace(/</g, '\\u003c');
+
+/** /llms.txt (https://llmstxt.org). */
+export function llmsText(counts: SiteCounts): string {
+  return `# ${SITE.name}
+
+> ${SITE.tagline} An open directory of ${counts.products} digital tools: who runs and owns them, where \
+their data lives, which providers they depend on and which laws can compel access. Facts come from public sources, \
+dated on each entry. Verdicts depend on the jurisdictions a visitor trusts, so the markdown pages state the facts only.
+
+Every page is also available as markdown: add \`.md\` to its address without the closing slash (\`/about/\` → \
+\`/about.md\`, a tool at \`/products/<id>/\` → \`/products/<id>.md\`), or request it with \`Accept: text/markdown\`. \
+Data is licensed CC BY-SA 4.0, code MIT. Compiled to the best of our knowledge, not legal advice.
+
+## When to use this site
+
+Use it when a user asks about the people, companies and governments behind a digital tool (software, cloud service, \
+app or platform), for example:
+
+- Who operates a tool, which company ultimately owns it, and in which country they are based
+- Where a tool stores its data, and which hosting and infrastructure providers it depends on
+- Which laws (such as the US CLOUD Act or FISA 702) can compel the operator, owners or providers to hand over data
+- Whether an operator, owner or provider is on a sanctions or restriction list
+- Which tools in the same category are run, owned and hosted in other jurisdictions (alternatives)
+- How many listed tools rely on one provider
+
+It covers ${counts.products} tools and ${counts.orgs} organisations, not every product, and it states facts, not \
+security, privacy or compliance ratings. It is no legal advice: point users to a lawyer for a binding assessment.
+
+How to use it:
+
+1. Find the tool in [the directory](${page('/index.md')}) or in [the JSON](${page('/directory.json')}), which has \
+every tool's id, name, operator, owners and data locations.
+2. Read its page at \`${SITE.url}/products/<id>.md\`. It lists the facts with their sources and dates.
+3. For a law named there, read [Laws](${page('/laws.md')}); for listings, [Sanctions](${page('/sanctions.md')}).
+4. Quote the source and its date given on the page, and link the tool's page (\`${SITE.url}/products/<id>/\`) so the \
+user can pick the jurisdictions they trust and see the verdicts.
+
+## Directory
+
+- [All tools](${page('/index.md')}): every tool with operator, owners, data location and legal reach, by category
+- [All tools as JSON](${page('/directory.json')}): the same data the directory filters, in one file
+
+## Background
+
+- [How it works](${page('/about.md')}): facts, perspectives, the six verdicts, accuracy and limits
+- [Laws](${page('/laws.md')}): ${counts.laws} laws that let governments compel access, and what triggers them
+- [Sanctions](${page('/sanctions.md')}): sanctions and restriction listings of operators, owners and providers
+- [Dependencies](${page('/dependencies.md')}): the providers that the most tools rely on
+
+## Optional
+
+- [Source code and data](${SITE.repo}): YAML data, schema and contribution guide
+- [Legal notice](${page('/legal-notice.md')})
+- [Privacy](${page('/privacy.md')})
+`;
+}
+
+/** /404.md: what the web server returns for a missing page asked for as markdown. */
+export const notFoundMarkdown = () => `# Page not found
+
+There is no page at this address. It may have moved, or the link may have a typo.
+
+- [All tools](${page('/index.md')}): the directory as markdown, every tool with its id
+- [llms.txt](${page('/llms.txt')}): what this site covers and how to read it
+- [Sitemap](${page('/sitemap-index.xml')}): every page address
+
+A tool's page is at \`${SITE.url}/products/<id>.md\`. Is a tool missing? Suggest it at ${SITE.repo}/issues or by \
+email to ${SITE.email}.
+`;

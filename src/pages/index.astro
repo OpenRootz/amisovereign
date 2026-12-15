@@ -7,6 +7,7 @@ import { confirmedUltimate } from '../lib/graph.ts';
 import { cardData } from '../lib/directory-data.ts';
 import { cardHtml, type CardContext } from '../lib/card.ts';
 import { PAGE_SIZE } from '../lib/directory.ts';
+import { homeJsonLd } from '../lib/agents.ts';
 
 const ds = loadDataset();
 const views = allViews();
@@ -53,12 +54,19 @@ const stats = [
 ];
 ---
 
-<Base>
+<Base
+  jsonLd={homeJsonLd({
+    products: all.length,
+    orgs: Object.keys(ds.orgs).length,
+    laws: Object.keys(ds.laws).length,
+  })}
+>
   <section class="hero">
     <div class="hero-text">
       <h1>Who controls the tools you use?</h1>
       <p class="lead">
-        Who runs your tools, who owns them, where your data lives, and which governments can compel access.
+        A digital sovereignty directory: who runs your tools, who owns them, where your data lives, and which
+        governments can compel access.
         <span class="lead-more">
           The facts are the same for everyone. The verdicts follow the perspective you pick below.
         </span>

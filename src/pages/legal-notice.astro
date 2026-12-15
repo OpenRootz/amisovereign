@@ -1,10 +1,12 @@
 ---
 import Base from '../layouts/Base.astro';
+import { OPERATOR } from '../site.ts';
+const { address } = OPERATOR;
 const operator = {
   name: 'Julian Jocham',
-  business: 'openrootz',
-  address: ['c/o POSTFLEX PFX-983-662', 'Emsdettener Straße 10', '48268 Greven', 'Germany'],
-  email: 'amisovereign@openrootz.de',
+  business: OPERATOR.name,
+  address: [...address.street, `${address.postalCode} ${address.locality}`, address.countryName],
+  email: OPERATOR.email,
 };
 ---
 
