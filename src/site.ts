@@ -12,8 +12,12 @@ export const issueUrl = (template: string, title: string) =>
 
 export const mailUrl = (subject: string) => `mailto:${SITE.email}?subject=${encodeURIComponent(subject)}`;
 
-/** The operator as the legal notice names it, without the responsible person; also in the home page's JSON-LD. */
+/**
+ * The operator as the legal notice names it. The home page's JSON-LD names the business only, the legal notice and the
+ * contact page also the person, whose name the postal address needs.
+ */
 export const OPERATOR = {
+  person: 'Julian Jocham',
   name: 'openrootz',
   description:
     'openrootz from Munich builds websites and web applications on open standards, hosted in the name of the ' +

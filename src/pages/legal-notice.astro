@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import { OPERATOR } from '../site.ts';
 const { address } = OPERATOR;
 const operator = {
-  name: 'Julian Jocham',
+  name: OPERATOR.person,
   business: OPERATOR.name,
   address: [...address.street, `${address.postalCode} ${address.locality}`, address.countryName],
   email: OPERATOR.email,
