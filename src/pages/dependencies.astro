@@ -195,7 +195,9 @@ const toolsOf = (ids: Set<string>) =>
               </div>
             </div>
             <div class="dep-bar" aria-hidden="true">
-              <span style={`width:${(c.tools.size / v.rows[0]!.tools.size) * 100}%`} />
+              <svg viewBox="0 0 100 1" preserveAspectRatio="none">
+                <rect width={(c.tools.size / v.rows[0]!.tools.size) * 100} height="1" />
+              </svg>
             </div>
             {c.chips.length > 0 && (
               <ul class="dep-roles" aria-label="How tools use it">

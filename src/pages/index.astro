@@ -267,7 +267,9 @@ const stats = [
             Showing {Math.min(PAGE_SIZE, all.length)} of {all.length.toLocaleString('en')} tools
           </p>
           <div class="more-bar" aria-hidden="true">
-            <span style={`width: ${(Math.min(PAGE_SIZE, all.length) / all.length) * 100}%`}></span>
+            <svg viewBox="0 0 100 1" preserveAspectRatio="none">
+              <rect width={(Math.min(PAGE_SIZE, all.length) / all.length) * 100} height="1" />
+            </svg>
           </div>
           <a class="btn more-btn" href="/products/">
             All tools A–Z
