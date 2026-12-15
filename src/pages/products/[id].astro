@@ -13,6 +13,7 @@ import { formatDate, updatedDate } from '../../lib/freshness.ts';
 import { alternativeHtml, rankGroups } from '../../lib/alternatives.ts';
 import { alternativesOf, cardData } from '../../lib/directory-data.ts';
 import { productSummary, productTitle } from '../../lib/summary.ts';
+import { productJsonLd } from '../../lib/agents.ts';
 import type { ProductView } from '../../lib/types.ts';
 
 export function getStaticPaths() {
@@ -91,7 +92,22 @@ const ranked = rankGroups(
 const altContext = { countryName: (c: string) => ds.countries[c] ?? ds.blocs[c]?.name ?? c };
 ---
 
-<Base title={productTitle(card)} description={summary}>
+<Base
+  title={productTitle(card)}
+  description={summary}
+  jsonLd={productJsonLd({
+    id: product.id,
+    name: product.name,
+    kind: product.kind,
+    website: product.website,
+    title: productTitle(card),
+    summary,
+    description: product.description,
+    category: categories[0],
+    operator: chain[0] && { name: chain[0].name, country: chain[0].country, website: chain[0].website },
+    updated,
+  })}
+>
   <article data-product={product.id} class="product">
     <nav class="crumbs" aria-label="Breadcrumb">
       <a href="/">Directory</a>

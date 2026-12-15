@@ -1,5 +1,5 @@
-// What the site tells AI agents and other programs about itself: /llms.txt, the markdown 404 page and the home page's
-// JSON-LD (schema.org).
+// What the site tells AI agents and other programs about itself: /llms.txt, the markdown 404 page, security.txt and
+// the JSON-LD (schema.org) of the home page and the tool pages.
 import { OPERATOR, SITE } from '../site.ts';
 
 export interface SiteCounts {
@@ -75,6 +75,94 @@ export function homeJsonLd(counts: SiteCounts) {
       },
     ],
   };
+}
+
+export interface ProductPage {
+  id: string;
+  name: string;
+  kind: 'service' | 'software';
+  website: string;
+  /** Page title (without the site name) and meta description. */
+  title: string;
+  summary: string;
+  description?: string;
+  /** The first category, as the visible breadcrumb shows it. */
+  category?: { id: string; name: string };
+  operator?: { name: string; country?: string; website?: string };
+  /** Latest `updated_at` of the page's sources. */
+  updated?: string;
+}
+
+/**
+ * JSON-LD of a tool page: the page, its breadcrumb and the tool. The tool is a `Service`, or for self-hosted software a
+ * `CreativeWork` typed as software: Google reads `SoftwareApplication` as a rich result that needs prices and ratings,
+ * which the directory does not have.
+ */
+export function productJsonLd(p: ProductPage) {
+  const url = page(`/products/${p.id}/`);
+  const operator = p.operator && {
+    '@type': 'Organization',
+    name: p.operator.name,
+    ...(p.operator.website && { url: p.operator.website }),
+    ...(p.operator.country && { address: { '@type': 'PostalAddress', addressCountry: p.operator.country } }),
+  };
+  const crumbs = [
+    { name: 'Directory', item: page('/') },
+    ...(p.category ? [{ name: p.category.name, item: page(`/?cat=${p.category.id}`) }] : []),
+    { name: p.name, item: url },
+  ];
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'WebPage',
+        '@id': url,
+        url,
+        name: p.title,
+        description: p.summary,
+        inLanguage: 'en',
+        isPartOf: { '@id': `${SITE.url}/#website` },
+        about: { '@id': `${url}#tool` },
+        breadcrumb: { '@id': `${url}#breadcrumb` },
+        license: DATA_LICENSE,
+        ...(p.updated && { dateModified: p.updated }),
+      },
+      {
+        '@type': 'BreadcrumbList',
+        '@id': `${url}#breadcrumb`,
+        itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, ...c })),
+      },
+      {
+        '@id': `${url}#tool`,
+        ...(p.kind === 'service'
+          ? { '@type': 'Service', ...(operator && { provider: operator }) }
+          : {
+              '@type': 'CreativeWork',
+              additionalType: 'https://schema.org/SoftwareApplication',
+              ...(operator && { author: operator }),
+            }),
+        name: p.name,
+        url: p.website,
+        ...(p.description && { description: p.description }),
+      },
+    ],
+  };
+}
+
+/**
+ * /.well-known/security.txt (RFC 9116). It expires a year after the build, so every release renews it; the reporting
+ * rules are in SECURITY.md.
+ */
+export function securityText(built: Date): string {
+  const expires = new Date(built.getTime() + 365 * 24 * 60 * 60 * 1000);
+  expires.setUTCHours(0, 0, 0, 0);
+  return `Contact: mailto:${SITE.email}
+Contact: ${SITE.repo}/security/advisories/new
+Expires: ${expires.toISOString().replace('.000Z', 'Z')}
+Preferred-Languages: en, de
+Canonical: ${page('/.well-known/security.txt')}
+Policy: ${SITE.repo}/blob/main/SECURITY.md
+`;
 }
 
 /** JSON for a `<script type="application/ld+json">`: `<` escaped, so no text in it can close the element. */

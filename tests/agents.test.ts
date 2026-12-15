@@ -1,6 +1,15 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { homeJsonLd, jsonLdScript, KEYWORDS, llmsText, notFoundMarkdown } from '../src/lib/agents.ts';
+import {
+  homeJsonLd,
+  jsonLdScript,
+  KEYWORDS,
+  llmsText,
+  notFoundMarkdown,
+  productJsonLd,
+  securityText,
+  type ProductPage,
+} from '../src/lib/agents.ts';
 import { OPERATOR, SITE } from '../src/site.ts';
 
 const counts = { products: 123, orgs: 45, laws: 6 };
@@ -78,5 +87,71 @@ describe('markdown 404', () => {
     const md = notFoundMarkdown();
     expect(md).toMatch(/^# Page not found\n\n.{20,}/);
     for (const path of ['/index.md', '/llms.txt', '/sitemap-index.xml']) expect(md).toContain(`(${SITE.url}${path})`);
+  });
+});
+
+describe('tool page JSON-LD', () => {
+  const base: ProductPage = {
+    id: 'example',
+    name: 'Example',
+    kind: 'service',
+    website: 'https://example.com',
+    title: 'Example: owner, data location and legal reach',
+    summary: 'Run by Example Inc. (Canada).',
+    category: { id: 'chat', name: 'Chat' },
+    operator: { name: 'Example Inc.', country: 'CA' },
+    updated: '2026-11-25',
+  };
+  const nodes = (p = base) => productJsonLd(p)['@graph'] as unknown as [Node, Node, Node];
+  const url = `${SITE.url}/products/example/`;
+
+  it('describes the page with its date and links it to the website', () => {
+    expect(nodes()[0]).toMatchObject({
+      '@type': 'WebPage',
+      '@id': url,
+      name: base.title,
+      description: base.summary,
+      isPartOf: { '@id': `${SITE.url}/#website` },
+      dateModified: '2026-11-25',
+    });
+  });
+
+  it('gives the breadcrumb the page shows', () => {
+    expect(nodes()[1]).toMatchObject({ '@type': 'BreadcrumbList' });
+    const items = nodes()[1].itemListElement as Array<Record<string, unknown>>;
+    expect(items.map((i) => [i.position, i.name, i.item])).toEqual([
+      [1, 'Directory', `${SITE.url}/`],
+      [2, 'Chat', `${SITE.url}/?cat=chat`],
+      [3, 'Example', url],
+    ]);
+  });
+
+  it('names a service with its provider, and self-hosted software with its developer', () => {
+    expect(nodes()[2]).toMatchObject({
+      '@type': 'Service',
+      name: 'Example',
+      url: 'https://example.com',
+      provider: { name: 'Example Inc.', address: { addressCountry: 'CA' } },
+    });
+    const software = nodes({ ...base, kind: 'software' })[2];
+    expect(software).toMatchObject({ '@type': 'CreativeWork', author: { name: 'Example Inc.' } });
+    expect(software['@type']).not.toBe('SoftwareApplication');
+  });
+
+  it('leaves out what is not documented', () => {
+    const [page, , tool] = nodes({ ...base, operator: undefined, updated: undefined });
+    expect(page).not.toHaveProperty('dateModified');
+    expect(tool).not.toHaveProperty('provider');
+  });
+});
+
+describe('security.txt', () => {
+  const text = securityText(new Date('2026-12-15T19:30:00Z'));
+
+  it('has the fields RFC 9116 requires and expires a year after the build', () => {
+    expect(text).toContain(`Contact: mailto:${SITE.email}\n`);
+    expect(text).toContain('Expires: 2027-12-15T00:00:00Z\n');
+    expect(text).toContain(`Canonical: ${SITE.url}/.well-known/security.txt\n`);
+    expect(text).toMatch(/^Policy: .+SECURITY\.md$/m);
   });
 });
