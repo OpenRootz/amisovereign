@@ -11,7 +11,8 @@ import { issueUrl, mailUrl, SITE } from '../../site.ts';
 import Cc from '../../components/Cc.astro';
 import { formatDate, updatedDate } from '../../lib/freshness.ts';
 import { alternativeHtml, rankGroups } from '../../lib/alternatives.ts';
-import { alternativesOf, cardData } from '../../lib/directory-data.ts';
+import { alternativesOf, cardData, slimView } from '../../lib/directory-data.ts';
+import { lights } from '../../lib/card.ts';
 import { productSummary, productTitle } from '../../lib/summary.ts';
 import { productJsonLd } from '../../lib/agents.ts';
 import type { ProductView } from '../../lib/types.ts';
@@ -89,6 +90,8 @@ const ranked = rankGroups(
   null,
   notAlternatives,
 );
+// The platforms an add-on runs on: their verdicts are shown beside its own, never folded into them.
+const hostViews = (view.hosts ?? []).map((h) => allViews()[h.id]).filter((v) => v !== undefined);
 const altContext = { countryName: (c: string) => ds.countries[c] ?? ds.blocs[c]?.name ?? c };
 ---
 
@@ -132,6 +135,18 @@ const altContext = { countryName: (c: string) => ds.countries[c] ?? ds.blocs[c]?
           </span>
         </div>
       </div>
+      {(view.hosts?.length ?? 0) > 0 && (
+        <p class="product-addon">
+          Add-on for{' '}
+          {view.hosts!.map((h, i) => (
+            <>
+              {i > 0 && (i === view.hosts!.length - 1 ? ' and ' : ', ')}
+              <a href={`/products/${h.id}/`}>{h.name}</a>
+            </>
+          ))}
+          : it runs inside that platform, whose own exposure applies as well.
+        </p>
+      )}
       {product.description && <p class="lead">{product.description}</p>}
       <p class="product-meta">
         <span>
@@ -180,6 +195,14 @@ const altContext = { countryName: (c: string) => ds.countries[c] ?? ds.blocs[c]?
           <Light dim={d} full />
         ))}
       </div>
+      {hostViews.map((hv) => (
+        <div class="host-verdict" data-product={hv.product.id}>
+          <p class="host-verdict-head">
+            Runs on <a href={`/products/${hv.product.id}/`}>{hv.product.name}</a>, whose own verdict applies as well:
+          </p>
+          <Fragment set:html={lights()} />
+        </div>
+      ))}
     </section>
 
     <div class="product-grid">
@@ -474,7 +497,15 @@ const altContext = { countryName: (c: string) => ds.countries[c] ?? ds.blocs[c]?
       </section>
     )}
   </article>
-  <script type="application/json" id="product-views" slot="data" set:html={inlineJson({ [product.id]: view })} />
+  <script
+    type="application/json"
+    id="product-views"
+    slot="data"
+    set:html={inlineJson({
+      [product.id]: view,
+      ...Object.fromEntries(hostViews.map((hv) => [hv.product.id, slimView(hv)])),
+    })}
+  />
 </Base>
 
 <script>

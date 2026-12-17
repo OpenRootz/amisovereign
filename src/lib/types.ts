@@ -127,6 +127,8 @@ export interface Product {
   license?: string;
   self_hostable: boolean;
   data_export: 'open-format' | 'proprietary' | 'none' | 'unknown';
+  /** Platforms this is an add-on for (plugin, app or extension): product ids, e.g. wordpress or shopify. */
+  extends?: string[];
   /** Hosted/self-hosted counterparts or closely related products (e.g. wordpress <-> wordpress-com). */
   related?: string[];
   notes?: string;
@@ -240,6 +242,8 @@ export interface ProductView {
   /** Ids reached only through a presumed ownership link, per dependency chain. */
   dependencyPresumed: string[][];
   reaches: Reach[];
+  /** The platforms of product.extends, resolved. */
+  hosts?: Array<{ id: string; name: string }>;
 }
 
 export interface SanctionHit {

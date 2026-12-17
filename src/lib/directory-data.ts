@@ -24,6 +24,7 @@ export function cardData(view: ProductView): CardData {
     id: product.id,
     name: product.name,
     ...(product.brands?.length ? { brands: product.brands } : {}),
+    ...(view.hosts?.length ? { extends: view.hosts.map((h) => h.name) } : {}),
     kind: product.kind,
     open: product.open_source,
     selfhost: product.self_hostable,
@@ -35,7 +36,15 @@ export function cardData(view: ProductView): CardData {
     ...(product.hosting_mode === 'customer-choice' ? { choice: true as const } : {}),
     categories: product.categories,
     ...(product.types ? { types: product.types } : {}),
-    search: [product.name, ...(product.brands ?? []), ...chain.map((o) => o.name), product.id].join(' ').toLowerCase(),
+    search: [
+      product.name,
+      ...(product.brands ?? []),
+      ...chain.map((o) => o.name),
+      ...(view.hosts ?? []).map((h) => h.name),
+      product.id,
+    ]
+      .join(' ')
+      .toLowerCase(),
     ...(operator?.country ? { cOperator: operator.country } : {}),
     cOwner: [...new Set(confirmed.flatMap((o) => o.country ?? []))],
   };

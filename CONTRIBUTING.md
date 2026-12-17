@@ -72,6 +72,11 @@ Templates: [`examples/product-service.yaml`](examples/product-service.yaml) and
   self-hosted software and as a hosted service (WordPress / WordPress.com), create two entries and link them
   with `related:` in both directions.
 - `brands`: other names it is sold under (e.g. Bluehost and HostGator for Newfold Digital).
+- `extends`: for a plugin, app or extension, the product ids of the platforms it runs on (`[wordpress]`,
+  `[shopify]`). Cards and pages then show it as an add-on for that platform. Add-ons belong in the directory only if
+  they send data to a service (their own or a third party's), or if they are the self-hosted alternative to a service
+  listed here (a consent plugin instead of a hosted consent platform). Add-ons that only work inside the site, such as
+  sliders, caching or page builders, are left out: there is nothing to judge beyond the platform itself.
 - `operator`: the org that runs the service, or that develops the software. Leave it out if no source names one, and
   say in `notes` what is documented. The same goes for an org's `country`. Both then show as unknown, never as good.
 - `hosting`: countries where **user data** is stored, or a bloc (`EU`, `EEA`) if the source names only the region.

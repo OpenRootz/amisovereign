@@ -8,6 +8,8 @@ export interface CardData {
   id: string;
   name: string;
   brands?: string[];
+  /** Names of the platforms this is an add-on for. */
+  extends?: string[];
   kind: 'service' | 'software';
   open: string;
   selfhost: boolean;
@@ -65,6 +67,10 @@ const light = (d: Dimension) =>
 export const lights = () =>
   `<div class="lights" role="list" aria-label="Verdicts" data-md="skip">${DIMENSIONS.map(light).join('')}</div>`;
 
+/** "Add-on for WordPress", "Add-on for Shopify and BigCommerce". */
+export const addonLabel = (hosts: string[]) =>
+  `Add-on for ${hosts.length > 1 ? `${hosts.slice(0, -1).join(', ')} and ${hosts.at(-1)}` : hosts[0]}`;
+
 export function cardHtml(c: CardData, ctx: CardContext): string {
   const software = c.kind === 'software';
   const facts = [
@@ -98,6 +104,7 @@ export function cardHtml(c: CardData, ctx: CardContext): string {
     `<div class="card-top"><h3 class="card-title"><a href="/products/${esc(c.id)}/">${esc(c.name)}</a></h3>` +
     `<div class="card-badges"><span class="tag ${software ? 'tag-software' : 'tag-service'}">${software ? 'Self-hosted' : 'Service'}</span>` +
     `${c.open === 'full' ? '<span class="tag tag-open">Open source</span>' : ''}</div></div>` +
+    (c.extends?.length ? `<p class="card-addon">${esc(addonLabel(c.extends))}</p>` : '') +
     (c.brands?.length ? `<p class="card-brands">${esc(c.brands.join(' · '))}</p>` : '') +
     `<dl class="card-facts">${facts.join('')}</dl>` +
     lights() +

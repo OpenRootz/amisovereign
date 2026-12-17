@@ -4,6 +4,7 @@
 id: example-notes-cloud # must equal the file name; lowercase kebab-case
 name: Example Notes Cloud
 brands: [Example Notes Pro] # optional: other names it is sold under
+# extends: [wordpress] # only for a plugin, app or extension: product ids of the platforms it runs on
 categories: [knowledge] # one or more ids from data/categories.yaml
 types: [notes] # optional: ids from data/types.yaml; tools of the same type are shown as alternatives
 kind: service

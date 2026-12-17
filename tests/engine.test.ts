@@ -2,6 +2,8 @@ import { describe, expect, it } from 'vitest';
 import { buildView, controlChain } from '../src/lib/graph.ts';
 import { contentOutOfReach, evaluate, expandTrust, sortScore } from '../src/lib/evaluate.ts';
 import { checkDataset } from '../src/lib/check.ts';
+import { addonLabel, cardHtml } from '../src/lib/card.ts';
+import { cardData } from '../src/lib/directory-data.ts';
 import { loadDataset } from '../src/lib/load.ts';
 import { BACK_OFFICE_ROLES, owners, providers } from '../src/lib/concentration.ts';
 import type { Dataset, Law, Org, Product } from '../src/lib/types.ts';
@@ -645,5 +647,49 @@ describe('undocumented operator or country', () => {
     expect(messages([org('op', undefined)], product({}))).toContain('org without a country needs notes');
     expect(messages([], product({ operator: undefined }))).toContain('product without an operator needs notes');
     expect(messages([], product({ operator: undefined, notes: 'x' }))).not.toContain('needs notes');
+  });
+});
+
+describe('add-ons', () => {
+  const platform = product({ id: 'shop', name: 'Shop', operator: 'pl' });
+  const addon = (over: Partial<Product> = {}) => product({ id: 'app', name: 'App', extends: ['shop'], ...over });
+  const messages = (...products: Product[]) =>
+    checkDataset(dataset([org('op', 'DE'), org('pl', 'US')], products)).map((i) => i.message);
+
+  it('resolves the platforms it extends', () => {
+    const ds = dataset([org('op', 'DE'), org('pl', 'US')], [platform]);
+    expect(buildView(addon(), ds).hosts).toEqual([{ id: 'shop', name: 'Shop' }]);
+    expect(buildView(platform, ds).hosts).toBeUndefined();
+  });
+
+  it("keeps the platform's exposure out of the add-on's own verdicts", () => {
+    const ds = dataset([org('op', 'DE'), org('pl', 'US')], [platform]);
+    const own = evaluate(buildView(product({ id: 'app' }), ds), EU(ds));
+    expect(evaluate(buildView(addon(), ds), EU(ds))).toEqual(own);
+  });
+
+  it('validation rejects unknown platforms, itself and add-ons of add-ons', () => {
+    expect(messages(addon({ extends: ['nope'] }))).toContain('extended product "nope" does not exist');
+    expect(messages(platform, addon({ extends: ['app'] }))).toContain('a product cannot extend itself');
+    expect(messages(platform, addon(), product({ id: 'x', extends: ['app'] }))).toContain(
+      '"app" is itself an add-on: extend the platform instead',
+    );
+    expect(messages(platform, addon())).toEqual([]);
+  });
+
+  it('cards label the add-on and make the platform searchable', () => {
+    const ds = dataset([org('op', 'DE'), org('pl', 'US')], [platform]);
+    const card = cardData(buildView(addon(), ds));
+    expect(card.extends).toEqual(['Shop']);
+    expect(card.search).toContain('shop');
+    const ctx = { countryName: (c: string) => c, categoryName: (c: string) => c };
+    expect(cardHtml(card, ctx)).toContain('<p class="card-addon">Add-on for Shop</p>');
+    expect(cardHtml(cardData(buildView(platform, ds)), ctx)).not.toContain('card-addon');
+  });
+
+  it('names several platforms in one label', () => {
+    expect(addonLabel(['WordPress'])).toBe('Add-on for WordPress');
+    expect(addonLabel(['Shopify', 'BigCommerce'])).toBe('Add-on for Shopify and BigCommerce');
+    expect(addonLabel(['A', 'B', 'C'])).toBe('Add-on for A, B and C');
   });
 });
