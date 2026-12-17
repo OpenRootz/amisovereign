@@ -4,9 +4,11 @@ aliases: [Sentry]
 country: US
 kind: company
 website: https://sentry.io
-notes: "Operates Sentry. Headquarters San Francisco per secondary sources; no controlling owner documented in the cited sources."
+notes: "Operates Sentry; address in San Francisco per its privacy policy. No controlling owner documented in the cited sources."
 sources:
-  - url: https://planetscale.com/legal/subprocessors
-    updated_at: 2026-11-25
+  - url: https://sentry.io/about/
+    updated_at: 2026-12-17
+  - url: https://sentry.io/privacy/
+    updated_at: 2026-12-17
   - url: https://craft.co/sentry
     updated_at: 2026-11-25

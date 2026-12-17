@@ -3,7 +3,9 @@ name: Zalando SE
 country: DE
 kind: company
 website: https://www.zalando.com
-notes: "Owner of Tradebyte Software GmbH since its 2016 acquisition, per a press report on the deal."
+notes: "Listed European public company (SE) headquartered in Berlin per Wikipedia."
 sources:
-  - url: https://fashionunited.uk/news/business/zalando-tradebyte-acquisition-boosts-marketplace-development/2016051620411
+  - url: https://corporate.zalando.com/en
+    updated_at: 2026-12-17
+  - url: https://en.wikipedia.org/wiki/Zalando
     updated_at: 2026-12-17

@@ -11,22 +11,50 @@ dependencies:
   - org: google
     role: hosting
     data: content
-    sources: [{ url: "https://trust.haiilo.com/subprocessors", updated_at: 2026-12-01 }]
+    sources: [{ url: "https://trust.haiilo.com/subprocessors", updated_at: 2026-12-17 }]
   - org: zendesk
     role: support
     data: content
-    sources: [{ url: "https://trust.haiilo.com/subprocessors", updated_at: 2026-12-01 }]
+    sources: [{ url: "https://trust.haiilo.com/subprocessors", updated_at: 2026-12-17 }]
   - org: twilio
     role: email-delivery
     data: content
-    sources: [{ url: "https://trust.haiilo.com/subprocessors", updated_at: 2026-12-01 }]
+    sources: [{ url: "https://trust.haiilo.com/subprocessors", updated_at: 2026-12-17 }]
+  - org: intuit
+    role: email-delivery
+    data: content
+    sources: [{ url: "https://trust.haiilo.com/subprocessors", updated_at: 2026-12-17 }]
+  - org: imagekit
+    role: cdn
+    data: content
+    sources: [{ url: "https://trust.haiilo.com/subprocessors", updated_at: 2026-12-17 }]
+  - org: t-systems
+    role: other
+    data: none
+    sources: [{ url: "https://trust.haiilo.com/subprocessors", updated_at: 2026-12-17 }]
+  - org: skilljar-inc
+    role: other
+    data: content
+    sources: [{ url: "https://trust.haiilo.com/subprocessors", updated_at: 2026-12-17 }]
+  - org: appcues
+    role: other
+    data: content
+    sources: [{ url: "https://trust.haiilo.com/subprocessors", updated_at: 2026-12-17 }]
+  - org: sisense
+    role: analytics
+    data: content
+    sources: [{ url: "https://trust.haiilo.com/subprocessors", updated_at: 2026-12-17 }]
+  - org: merge-api
+    role: sync
+    data: content
+    sources: [{ url: "https://trust.haiilo.com/subprocessors", updated_at: 2026-12-17 }]
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The sub-processor list names Google Cloud (Google Cloud EMEA) as hosting provider with location EU (USA for US customers), and T-Systems (Germany) for external key management when Haiilo Engage runs on the EU Sovereign Cloud. It also names Zendesk (EEA) for support tickets and Twilio and Mailchimp (USA) for email in Haiilo Align and Amplify."
+notes: "The sub-processor list names Google Cloud (Google Cloud EMEA) for hosting, plus optional AI features, in the EU (USA for US customers), and T-Systems (Germany) for external key management, with an EU Sovereign Cloud option. Zendesk (EEA) handles service desk tickets for back-office support. Add-on and optional services: ImageKit (Germany, CDN, Haiilo Align); Twilio (USA, email, Amplify add-on); Mailchimp (USA, Amplify); Gainsight/Skilljar (USA, optional training); Appcues (USA, Amplify); Sisense (Germany, analytics, Amplify); Merge API (EU, USA for US customers, Engage add-on)."
 sources:
   - url: https://haiilo.com/de/platform/security
     updated_at: 2026-11-30
   - url: https://trust.haiilo.com/subprocessors
-    updated_at: 2026-11-30
+    updated_at: 2026-12-17

@@ -16,5 +16,5 @@ self_hostable: false
 data_export: unknown
 notes: "Countries are the main commercial regions from Oracle's public cloud regions page; the list is partial. Sovereign and government realms are isolated and not all are listed. Oracle NetSuite already runs on OCI."
 sources:
-  - url: https://www.oracle.com/cloud/cloud-regions/
-    updated_at: 2026-11-25
+  - url: https://www.oracle.com/cloud/public-cloud-regions/
+    updated_at: 2026-12-17

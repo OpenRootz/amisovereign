@@ -13,11 +13,9 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Separate product from Rackspace cloud hosting. Operator is Rackspace Technology, as for Rackspace cloud hosting. Rackspace's data-centre list (Amsterdam, Ashburn, Chicago, Dallas, Frankfurt, Hong Kong) is company-wide and does not say where mailboxes are stored. The data-centre FAQs (IAD3 Ashburn, SIN2/SIN3, LON7) describe Rackspace's managed and colocation facilities, not email mailbox storage. Legal and privacy pages (legal.rackspace.com) are shared with the company and name no email-specific storage; the email product page has no storage statement. The general Rackspace sub-processor list does not name email hosting. Hosting is not recorded."
+notes: "Separate product from Rackspace cloud hosting. Operator is Rackspace Technology, as for Rackspace cloud hosting. Rackspace's data-centre list (Americas, Europe and Asia-Pacific sites) is company-wide and does not say where mailboxes are stored. The data-centre FAQs (IAD3 Ashburn, SIN2/SIN3, LON7) describe Rackspace's managed and colocation facilities, not email mailbox storage. Legal and privacy pages (legal.rackspace.com) are shared with the company and name no email-specific storage; the email product page has no storage statement. The general Rackspace sub-processor list does not name email hosting. Hosting is not recorded."
 sources:
-  - url: https://rackspace.com/applications/rackspace-email
-    updated_at: 2026-12-02
-  - url: https://www.rackspace.com/
-    updated_at: 2026-12-02
-  - url: https://www.rackspace.com/ar/about/datacenters
-    updated_at: 2026-12-02
+  - url: https://www.rackspace.com/email-productivity/
+    updated_at: 2026-12-17
+  - url: https://www.rackspace.com/private-cloud/data-centers/
+    updated_at: 2026-12-17

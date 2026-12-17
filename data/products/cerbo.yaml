@@ -8,7 +8,7 @@ website: https://www.cerbo.com
 description: Cloud EHR and practice management software for functional medicine, direct primary care and cash-based practices.
 hosting: []
 dependencies: []
-notes: "Operator is MD HQ, LLC, owner of the CERBO trademark. Sources disagree on the HQ address (Portland, Oregon in both). A 2014 Atlantic.Net case study describes hybrid cloud and on-premise storage with no location (promotional). Cerbo's support article says it moved clinics off an original hosting provider from January 2024, naming neither provider. Hosting locations are not documented in public sources."
+notes: "Operator is MD HQ, LLC, owner of the CERBO trademark. Sources disagree on the HQ address (Portland, Oregon in both). Cerbo's support article says it moved clinics off an original hosting provider from January 2024, naming neither provider. Hosting locations are not documented in public sources."
 encryption: unknown
 open_source: none
 self_hostable: false
@@ -16,7 +16,5 @@ data_export: unknown
 sources:
   - url: https://www.cbinsights.com/investor/cerbo
     updated_at: 2026-11-25
-  - url: https://mdhq.freshdesk.com/support/solutions/articles/8000119802-data-loss-q-a
-    updated_at: 2026-11-26
-  - url: https://www.atlantic.net/press-room/case-studies/cerbo-download
-    updated_at: 2026-11-26
+  - url: https://web.archive.org/web/20250910165744/https://mdhq.freshdesk.com/support/solutions/articles/8000119802-data-loss-q-a
+    updated_at: 2025-09-10

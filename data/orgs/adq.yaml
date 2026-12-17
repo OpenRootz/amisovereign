@@ -2,7 +2,10 @@ id: adq
 name: Abu Dhabi Developmental Holding Company PJSC (ADQ)
 country: AE
 kind: company
-notes: "Abu Dhabi sovereign holding company. Its own owner (Emirate of Abu Dhabi) was not confirmed and is not recorded here. Acquired a majority stake in Aramex per Wikipedia."
+website: https://www.adq.ae
+notes: "Strategic investment vehicle of the Government of Abu Dhabi and one of the region's largest holding companies (own website). Its own owner (Emirate of Abu Dhabi) was not confirmed and is not recorded here. Acquired a stake in Aramex in 2020, now 63.16 percent per Wikipedia."
 sources:
-  - url: https://en.wikipedia.org/wiki/Aramex
-    updated_at: 2026-12-01
+  - url: https://www.adq.ae/
+    updated_at: 2026-12-17
+  - url: https://en.wikipedia.org/wiki/Abu_Dhabi_Developmental_Holding_Company
+    updated_at: 2026-12-17

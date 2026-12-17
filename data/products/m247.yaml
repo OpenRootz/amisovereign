@@ -5,7 +5,7 @@ categories: [hosting]
 types: [servers]
 kind: service
 operator: m247-ltd
-website: https://www.m247.com
+website: https://www.m247global.com
 description: Network and hosting provider with international data centres and VPN services (M247 Global).
 hosting: [NL, RS, BE, RO, HU, DK, AE, IE, DE, GB, US, ES, IT, CA, NO, FR, CZ, AU, SG, BG, SE, JP, PL, AT, CH]
 hosting_mode: customer-choice
@@ -14,10 +14,10 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The homepage has data-centre and network marketing, but no country list is documented for hosting, so hosting is not recorded. Ownership differs across secondary sources; owner not recorded. M247's 'Our PoPs' page lists its own data centres in Bucharest and Manchester and points of presence in colocation facilities in Amsterdam, Belgrade, Brussels, Budapest, Copenhagen, Dubai, Dublin, Frankfurt, London, Los Angeles, Madrid, Milan, Montreal, Miami, New York, Oslo, Paris, Prague, Sydney, Singapore, Sofia, Stockholm, Tokyo, Warsaw, Vienna and Zurich; customers pick the location."
+notes: "The M247 Global homepage has data-centre and network marketing, but no country list is documented for hosting, so hosting is not recorded. Ownership differs across secondary sources; owner not recorded. M247's 'Our PoPs' page lists its own data centres in Bucharest and Manchester and points of presence in colocation facilities in Amsterdam, Belgrade, Brussels, Budapest, Copenhagen, Dubai, Dublin, Frankfurt, London, Los Angeles, Madrid, Milan, Montreal, Miami, New York, Oslo, Paris, Prague, Sydney, Singapore, Sofia, Stockholm, Tokyo, Warsaw, Vienna and Zurich; customers pick the location."
 sources:
-  - url: https://www.m247.com/
-    updated_at: 2026-12-01
+  - url: https://www.m247global.com/
+    updated_at: 2026-12-17
   - url: https://find-and-update.company-information.service.gov.uk/company/04968341
     updated_at: 2026-12-01
   - url: "https://www.m247.ro/en/our-pops/"

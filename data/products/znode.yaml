@@ -23,8 +23,6 @@ self_hostable: false
 data_export: unknown
 notes: Trade press describes a distributed SaaS version (2025) running on Microsoft Azure with siloed customer data; no Azure region or storage country is named in the cited sources.
 sources:
-  - url: https://biztimes.com/company/amla-commerce/
-    updated_at: "2026-12-17"
   - url: https://www.digitalcommerce360.com/2023/10/03/znode-launches-headless-ecommerce-platform/
     updated_at: "2026-12-17"
   - url: https://www.digitalcommerce360.com/2025/04/29/znode-expands-b2b-ecommerce-platform-capabilities/

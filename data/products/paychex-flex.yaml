@@ -8,13 +8,11 @@ website: https://www.paychex.com
 description: Cloud payroll and HR platform for small and mid-sized businesses.
 hosting: [US]
 dependencies: []
-encryption: at-rest
+encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Paychex security page: client data is backed up in data centres spread across the U.S. (no city or state named). Cloud providers are not named; the linked security white paper is not covered here. Operator is Paychex (HQ US)."
+notes: "Paychex security page: client data is backed up in data centres spread across the U.S. (no city or state named). Cloud providers and encryption are not stated on that page; the linked security white paper is not covered here. Operator is Paychex (HQ US)."
 sources:
   - url: https://www.paychex.com/security
-    updated_at: 2026-11-26
-  - url: https://www.paycor.com/privacy-policy
-    updated_at: 2026-11-25
+    updated_at: 2026-12-17

@@ -4,11 +4,13 @@ aliases: ["高德软件有限公司"]
 country: CN
 kind: company
 owners:
-  - { org: alibaba-group, share: "100%" }
+  - org: alibaba-group
+    share: "100%"
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/0001577552/000104746914009142/a2222186zex-99_3.htm
+        updated_at: 2026-12-17
 website: https://lbs.amap.com
-notes: "Operates Amap (Gaode). Alibaba bought the remaining shares in July 2014 after a 28 percent stake in 2013 (Alibaba 6-K filing)."
+notes: "Operates Amap (Gaode). Acquired by Alibaba Group in 2014 (Wikipedia); Alibaba's 6-K filing says it bought the remaining shares of AutoNavi Holdings in July 2014 after owning 28 percent."
 sources:
-  - url: https://www.sec.gov/Archives/edgar/data/0001577552/000104746914009142/a2222186zex-99_3.htm
-    updated_at: 2026-12-01
   - url: https://en.wikipedia.org/wiki/AutoNavi
-    updated_at: 2026-12-01
+    updated_at: 2026-12-17

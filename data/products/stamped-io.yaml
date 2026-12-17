@@ -7,14 +7,7 @@ operator: stamped
 website: https://stamped.io
 description: Product reviews, loyalty and referral tools for ecommerce.
 hosting: []
-dependencies:
-  - org: aws
-    role: hosting
-    data: content
-    notes: "DNS check: app.stamped.io resolves to AWS IP ranges (us-west-2). This shows where the web app is served from, not where data is stored."
-    sources:
-      - url: https://ip-ranges.amazonaws.com/ip-ranges.json
-        updated_at: 2026-11-26
+dependencies: []
 encryption: unknown
 open_source: none
 self_hostable: false

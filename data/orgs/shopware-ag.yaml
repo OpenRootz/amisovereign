@@ -3,11 +3,15 @@ name: Shopware AG
 country: DE
 kind: company
 owners:
-  - { org: paypal, share: "about 41% (reported Oct 2025)", control: false }
+  - { org: paypal, share: "about 41% (Oct 2025)", control: false }
 website: https://www.shopware.com
-notes: "Headquartered in Schoeppingen, Germany. Founders Sebastian and Stefan Hamann hold a majority per 2022 deal summary. Carlyle and PayPal invested in 2022; PayPal reported (Bloomberg, Oct 2025) to take over Carlyle's stake, reaching about 41 percent. Not controlling, so recorded as a minority stake."
+notes: "Headquartered in Schoeppingen, Germany. Founders Sebastian and Stefan Hamann held a majority per a 2022 deal summary; the 2025 articles do not state the founders' current share. Carlyle and PayPal invested USD 100 million in 2022; in October 2025 PayPal took over Carlyle's shares, raising its stake from about 11 to about 41 percent (terms not disclosed). Not stated as controlling, so recorded as a minority stake."
 sources:
   - url: https://www.shopware.com/en/company/story
     updated_at: 2026-11-25
-  - url: https://www.bloomberg.com/news/articles/2025-10-21/paypal-to-take-over-carlyle-stake-in-e-commerce-firm-shopware
-    updated_at: 2026-11-25
+  - url: https://www.pymnts.com/commerce/ecommerce/2025/paypal-raises-stake-in-ecommerce-firm-shopware-to-41percent/
+    updated_at: 2026-12-17
+  - url: https://ecommercenews.eu/paypal-increases-stake-in-shopware/
+    updated_at: 2026-12-17
+  - url: https://www.themiddlemarket.com/latest-news/paypal-acquires-carlyle-stake-in-shopware
+    updated_at: 2026-12-17

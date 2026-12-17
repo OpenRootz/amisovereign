@@ -3,9 +3,13 @@ name: Bolide Network LLC
 country: US
 kind: company
 website: https://searchanise.io
-notes: Named in the privacy policy and site footer with an address in San Diego, California. Owner not stated in the cited sources.
+notes: Named in the Searchanise privacy policy and site footer, and as the licensing company in the CS-Cart licence agreement and privacy policy, with an address in San Diego, California. Owner not stated in the cited sources.
 sources:
   - url: https://searchanise.io/privacy-policy/
     updated_at: "2026-12-17"
   - url: https://searchanise.io/about/
     updated_at: "2026-12-17"
+  - url: https://www.cs-cart.com/license
+    updated_at: 2026-12-17
+  - url: https://www.cs-cart.com/privacy-policy.html
+    updated_at: 2026-12-17

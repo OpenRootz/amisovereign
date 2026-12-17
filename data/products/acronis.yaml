@@ -1,6 +1,6 @@
 id: acronis
-name: Acronis Cyber Protect Cloud
-brands: [Acronis Cyber Protect, Acronis Cyber Cloud]
+name: Acronis Cyber Platform
+brands: [Acronis Cyber Protect Cloud, Acronis Cyber Protect, Acronis Cyber Cloud]
 categories: [security]
 types: [backup]
 kind: service
@@ -14,7 +14,9 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Data centres are in 34 countries per the Acronis data-centres page (list approximate). Customers choose the region. Google Cloud and Azure are also used, adding NL and IE."
+notes: "Acronis Cyber Protect Cloud (for service providers) and Acronis Cyber Protect (for businesses) were renamed Acronis Cyber Platform on 14 October 2026. Data centres are in 34 countries per the Acronis data-centres page (list approximate). Customers choose the region. Google Cloud and Azure are also used, adding NL and IE."
 sources:
   - url: https://www.acronis.com/en/data-centers
-    updated_at: 2026-11-25
+    updated_at: 2026-12-17
+  - url: https://www.acronis.com/en/blog/posts/acronis-cyber-protect-cloud-is-now-acronis-cyber-platform/
+    updated_at: 2026-12-17

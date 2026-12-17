@@ -3,7 +3,11 @@ name: Contentful GmbH
 country: DE
 kind: company
 owners:
-  - { org: salesforce, share: "100%" }
+  - org: salesforce
+    share: "100%"
+    sources:
+      - url: https://www.salesforce.com/news/press-releases/2026/01/22/salesforce-signs-definitive-agreement-to-acquire-contentful/
+        updated_at: 2026-12-17
 website: https://www.contentful.com
 notes: Berlin-registered headless CMS company. Salesforce announced the acquisition (Jan 2026) and states it completed on 1 Sep 2026. Share 100% assumed from the acquisition.
 sources:

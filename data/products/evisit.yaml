@@ -11,8 +11,8 @@ dependencies:
   - org: aws
     role: hosting
     data: content
-    notes: "eVisit's newsroom says its Virtual Care Platform resides on AWS. No region is stated."
-    sources: [{ url: "https://evisit.com/?p=12294", updated_at: 2026-11-26 }]
+    notes: "eVisit's newsroom (March 2022) says its Virtual Care Platform resides on AWS. No region is stated."
+    sources: [{ url: "https://blog.evisit.com/en/newsroom/evisit-first-time-at-hlth2-event-0", updated_at: 2026-12-17 }]
 encryption: unknown
 open_source: none
 self_hostable: false

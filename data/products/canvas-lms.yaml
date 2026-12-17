@@ -12,15 +12,15 @@ dependencies:
   - org: aws
     role: hosting
     data: content
-    notes: Canvas runs in AWS regions (two US regions for US customers; Montreal, Ireland, Germany, Sydney and Singapore for international customers).
+    notes: Instructure says it hosts its products on Amazon Web Services across data zones in the United States (West and East), Canada, Australia, Singapore, Dublin and Frankfurt.
     sources:
-      - url: https://www.instructure.com/sites/default/files/file/2022-03/Canvas%20Architecture%20%282022%29.pdf
-        updated_at: 2026-11-26
+      - url: https://instructure.com/en-au/trust-center/reliability
+        updated_at: 2026-12-17
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Hosting countries come from Instructure's Canvas Architecture document (2022): US customers in two US AWS regions (Northern Virginia, Oregon); international customers in Canada Central, EU West (Ireland), EU Central (Germany), Asia Pacific (Sydney) and Singapore. The document does not state how a given institution is assigned to a region, so hosting is not marked customer-choice. The 2022 document is the most recent region list; a 2021 version lists fewer regions. Instructure's privacy notice names no hosting regions or sub-processors; the Trust Portal has no public region list. Canvas IgniteAI features for Canadian customers process AI data in EU AWS data centres (2025 Instructure statement)."
+notes: "Hosting countries come from the Instructure Trust Center reliability page, which lists data zones in the United States (West and East), Canada, Australia, Singapore, Dublin and Frankfurt and says Instructure hosts its products on Amazon Web Services. The page does not state how a given institution is assigned to a zone, so hosting is not marked customer-choice. Instructure's privacy notice names no hosting regions or sub-processors. Canvas IgniteAI features for Canadian customers process AI data in EU AWS data centres (2025 Instructure statement)."
 sources:
   - url: https://www.instructure.com/policies/privacy
     updated_at: 2026-11-25

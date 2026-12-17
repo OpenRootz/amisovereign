@@ -4,15 +4,21 @@ country: US
 kind: company
 owners:
   - org: providence-equity-partners
-    share: "presumed majority (majority growth investment, Aug 2025; control stake not stated on Providence release)"
+    share: "presumed majority (majority growth investment, Aug 2025)"
     certainty: presumed
     sources:
       - url: https://www.provequity.com/news/modern-campus-announces-growth-investment-providence
         updated_at: 2026-12-01
-      - url: https://www.businesswire.com/news/home/20250825602347/en
-        updated_at: 2026-12-01
+      - url: https://www.businesswire.com/news/home/20250825602347/en/Modern-Campus-Announces-Growth-Investment-from-Providence-Equity-Partners
+        updated_at: 2026-12-17
+      - url: https://builtintoronto.com/articles/modern-campus-raises-funding-hires-ceo-20250825
+        updated_at: 2026-12-17
 website: https://www.moderncampus.com
-notes: "Camarillo, California per secondary sources (one lists a Toronto address). Acalog came via the 2021 Digarc purchase. Sources conflict on whether Riverside Company or Providence is majority owner after 2025. The Providence release is followed. The privacy page is not covered by the cited sources."
+notes: "The website footer names Modern Campus USA Inc. as holder of the Modern Campus trademark. Camarillo, California per secondary sources (one lists a Toronto address). Acalog came via the 2021 Digarc purchase. Built In Toronto says Modern Campus received a majority growth investment from Providence Equity Partners in August 2025; financial terms were not disclosed, so the stake is recorded as presumed majority."
 sources:
-  - url: https://www.businesswire.com/news/home/20250825602347/en
-    updated_at: 2026-12-01
+  - url: https://www.moderncampus.com
+    updated_at: 2026-12-17
+  - url: https://www.businesswire.com/news/home/20250825602347/en/Modern-Campus-Announces-Growth-Investment-from-Providence-Equity-Partners
+    updated_at: 2026-12-17
+  - url: https://builtintoronto.com/articles/modern-campus-raises-funding-hires-ceo-20250825
+    updated_at: 2026-12-17

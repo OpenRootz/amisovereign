@@ -9,7 +9,7 @@ website: https://www.oracle.com/health/
 description: Electronic health record platform (formerly Cerner Millennium), owned by Oracle since the 2022 acquisition.
 hosting: []
 dependencies: []
-notes: "Oracle acquired Cerner for about USD 28.3 billion; closed June 2022. Oracle's sovereign-cloud material says data stays in regional Oracle Cloud Infrastructure data centres or in-country sovereign setups, and the Oracle Health security programme says OCI hosting is offered around the globe, but no per-country list for Oracle Health tenants is published. The Oracle OCI region list and data-regions page are generic and do not name Oracle Health tenant data; the supplier DPA and HDS hosting pages give no per-country tenant list. Oracle's HDS documentation says remote support access can come from the US, India and other non-EEA countries; that concerns access, not storage, and is not recorded. Hosting is not recorded."
+notes: "Oracle acquired Cerner for about USD 28.3 billion; closed June 2022. Oracle's sovereign-cloud material says data stays in regional Oracle Cloud Infrastructure data centres or in-country sovereign setups, and the Oracle Health security programme says OCI hosting is offered around the globe, but no per-country list for Oracle Health tenants is published. The Oracle OCI region list is generic and does not name Oracle Health tenant data; the supplier DPA and HDS hosting pages give no per-country tenant list. Oracle's HDS documentation says remote support access can come from the US, India and other non-EEA countries; that concerns access, not storage, and is not recorded. Hosting is not recorded."
 encryption: unknown
 open_source: none
 self_hostable: false
@@ -17,5 +17,5 @@ data_export: unknown
 sources:
   - url: https://en.wikipedia.org/wiki/Oracle_Health
     updated_at: 2026-11-25
-  - url: https://www.oracle.com/cloud/data-regions/
-    updated_at: 2026-11-26
+  - url: https://www.oracle.com/corporate/acquisitions/cerner/security/
+    updated_at: 2026-12-17

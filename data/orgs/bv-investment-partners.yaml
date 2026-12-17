@@ -2,9 +2,9 @@ id: bv-investment-partners
 name: BV Investment Partners
 country: US
 kind: company
-notes: "Boston-based private equity firm. Stake size in Veracross not confirmed."
+notes: "Boston-based private equity firm."
 sources:
-  - url: https://privateequityinfo.com/directory/private-equity-portfolio-company/1/veracross
-    updated_at: 2026-11-25
+  - url: https://www.bvlp.com/about
+    updated_at: 2026-12-17
 screening_cleared:
   - { regime: ua, reference: "NK-bv9EHxTuxFeVUnC3yjs6Mr", note: "Russian LLC «Investment Group Partners»; unrelated" }

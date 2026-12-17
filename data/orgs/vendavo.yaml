@@ -5,12 +5,20 @@ kind: company
 owners:
   - org: francisco-partners
     share: joint control (stake not stated)
+    sources:
+      - url: https://www.franciscopartners.com/news/vendavo-secures-strategic-investment-to-accelerate-growth
+        updated_at: 2026-12-17
+      - url: https://konkurransetilsynet.no/wp-content/uploads/2021/08/2021_0459-1-OFF-Accel-KKR-Holdings-GP-LLC-og-Francisco-Partners-Management-LP-Vendavo-Holdings-Inc..pdf
+        updated_at: 2026-12-17
   - org: accel-kkr
     share: joint control (stake not stated)
+    sources:
+      - url: https://www.accel-kkr.com/portfolio-company/vendavo/
+        updated_at: 2026-12-17
+      - url: https://konkurransetilsynet.no/wp-content/uploads/2021/08/2021_0459-1-OFF-Accel-KKR-Holdings-GP-LLC-og-Francisco-Partners-Management-LP-Vendavo-Holdings-Inc..pdf
+        updated_at: 2026-12-17
 website: https://www.vendavo.com
-notes: Data controller named in the privacy policy; Denver, Colorado. Francisco Partners and Accel-KKR hold joint control (2021 investment).
+notes: Data controller named in the privacy policy; Denver, Colorado. In 2021 Accel-KKR invested and Francisco Partners, the previous sole owner, reinvested; a Norwegian competition filing says the two acquire joint control.
 sources:
   - url: https://www.vendavo.com/privacy-policy/
-    updated_at: "2026-12-17"
-  - url: https://www.accel-kkr.com/akkrs-vendavo-acquires-market-medium-a-cloud-based-rebate-and-channel-management-solution-provider/
     updated_at: "2026-12-17"

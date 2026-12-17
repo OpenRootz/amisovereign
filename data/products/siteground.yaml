@@ -12,13 +12,13 @@ dependencies:
     role: hosting
     data: content
     sources:
-      - url: https://cloud.google.com/customers/siteground
-        updated_at: 2026-11-25
+      - url: https://www.siteground.com/blog/moving-to-google-cloud
+        updated_at: 2026-12-17
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Hosting is the company-wide list of 11 data center locations that SiteGround's knowledge base (last update 20 Nov 2026) says it currently uses: Ashburn, Council Bluffs, Dallas, Los Angeles, London, Madrid, Eemshaven, Frankfurt, Paris, Sydney, Singapore. The page does not say which site holds a given customer's data. Built on Google Cloud per Google's case study. Company ownership is not confirmed. No separate sub-processor list is published."
+notes: "Hosting is the company-wide list of 11 data center locations that SiteGround's knowledge base (last update 20 Nov 2026) says it currently uses: Ashburn, Council Bluffs, Dallas, Los Angeles, London, Madrid, Eemshaven, Frankfurt, Paris, Sydney, Singapore. The page does not say which site holds a given customer's data. SiteGround's announcement says it uses Google Cloud to host its infrastructure. Company ownership is not confirmed. No separate sub-processor list is published."
 sources:
   - url: https://www.siteground.com/kb/where_are_sitegrounds_servers
     updated_at: 2026-11-25

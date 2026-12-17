@@ -4,5 +4,7 @@ country: US
 kind: company
 website: https://www.adventinternational.com
 sources:
-  - url: https://www.adventinternational.com/?p=1518
-    updated_at: 2026-11-25
+  - url: https://www.adventinternational.com/about-us/
+    updated_at: "2026-12-17"
+  - url: https://en.wikipedia.org/wiki/Advent_International
+    updated_at: "2026-12-17"

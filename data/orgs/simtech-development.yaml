@@ -1,14 +1,14 @@
 id: simtech-development
-name: Simtech Development
-aliases: [Simtech Ltd, Симтек Девелопмент]
-country: RU
+name: Simtechdev LLC
+aliases: [Simtech Development, Simtech Ltd, Симтек Девелопмент]
+country: UZ
 kind: company
 website: https://simtechdev.com
-notes: Software developer in Ulyanovsk, Russia (founded 2005); describes itself as general partner of CS-Cart and its primary integrator. Directories name it (as Simtech Ltd) as the developer of CS-Cart.
+notes: "Its website names Simtechdev LLC in Tashkent, Uzbekistan, and describes it as a systems integrator and official reseller and Gold Partner of CS-Cart. Russian sources (a business directory, TAdviser) list Simtech Development as the developer of CS-Cart, and the directory gives an Ulyanovsk head office; the two are not reconciled in the cited sources. CS-Cart's licence agreement names Bolide Network LLC (San Diego, USA) as the licensor."
 sources:
-  - url: https://simtechdev.com/company
-    updated_at: 2026-11-25
-  - url: https://www.cabinetm.com/company/cs-cart
-    updated_at: 2026-11-25
-  - url: https://career.habr.com/companies/simtechdevelopment
-    updated_at: 2026-11-25
+  - url: https://simtechdev.com
+    updated_at: 2026-12-17
+  - url: https://workspace.ru/contractors/simtechdev/
+    updated_at: 2026-12-17
+  - url: https://www.tadviser.ru/index.php/%D0%9F%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82:CS-Cart
+    updated_at: 2026-12-17

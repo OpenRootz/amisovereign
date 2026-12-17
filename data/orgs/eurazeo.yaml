@@ -3,7 +3,9 @@ name: Eurazeo SE
 country: FR
 kind: company
 website: https://www.eurazeo.com
-notes: "Listed investment firm named as co-acquirer of Datatrans in 2021 with Advent International. Ownership and listing status not confirmed."
+notes: "Paris-based private equity and investment company listed on Euronext Paris per Wikipedia. Ownership of the listed shares not confirmed."
 sources:
-  - url: https://datatrans.ch/en/about/press/pr-advent-international-and-eurazeo-acquire-datatrans
-    updated_at: 2026-12-01
+  - url: https://www.eurazeo.com/en
+    updated_at: 2026-12-17
+  - url: https://en.wikipedia.org/wiki/Eurazeo
+    updated_at: 2026-12-17

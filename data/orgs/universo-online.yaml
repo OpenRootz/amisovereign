@@ -3,7 +3,9 @@ name: Universo Online S.A. (UOL)
 country: "BR"
 kind: company
 website: https://www.uol.com.br
-notes: "Brazilian internet company; controlling shareholder of PagSeguro Digital per the PagBank investor site. Owned by members of the Frias family (individuals, not recorded as owners)."
+notes: "Brazilian internet company founded in 1996, headquartered in Sao Paulo; parent of PagSeguro. Portuguese Wikipedia states the UOL PagSeguro group is controlled by OFL S.A., a holding controlled by Luiz Frias (individual, not recorded as owner)."
 sources:
-  - url: https://investors.pagbank.com/
-    updated_at: 2026-12-02
+  - url: https://en.wikipedia.org/wiki/Universo_Online
+    updated_at: 2026-12-17
+  - url: https://pt.wikipedia.org/wiki/Universo_Online
+    updated_at: 2026-12-17

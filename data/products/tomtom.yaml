@@ -20,10 +20,10 @@ dependencies:
     role: hosting
     data: content
     sources: [{ url: "https://tomtom.com/privacy/more-information", updated_at: 2026-12-02 }]
-notes: "The privacy statement gives no storage location or sub-processor list. The TomTom sub-processor list names AWS EMEA and Microsoft Ireland for cloud hosting and storage of all data with no location stated; it says data is stored by default in certain European countries without naming them. A help article only covers deleting system usage data from TomTom's storage. Hosting is not recorded. Developer API data location is not documented."
+notes: "The privacy statement says TomTom Account data is stored in the EU (no country named) and names no sub-processors. The TomTom sub-processor list names AWS EMEA and Microsoft Ireland for cloud hosting and storage of all data with no location stated; it says data is stored by default in certain European countries without naming them. A help article only covers deleting system usage data from TomTom's storage. Hosting is not recorded because the EU statement covers account data only. Developer API data location is not documented."
 sources:
-  - url: https://www.tomtom.com/legal/privacy-statement/
-    updated_at: 2026-12-01
+  - url: https://www.tomtom.com/en-gb/privacy/general/
+    updated_at: 2026-12-17
   - url: https://en.wikipedia.org/wiki/TomTom
     updated_at: 2026-12-01
   - url: https://tomtom.com/privacy/more-information

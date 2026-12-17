@@ -7,15 +7,15 @@ kind: service
 operator: getty-images
 website: https://www.gettyimages.com
 description: Stock photo and editorial image licensing platform (Getty Images, with iStock and Unsplash brands).
-hosting: []
+hosting: [US]
 dependencies: []
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: none
-notes: "Press reports say Getty is restructuring (prepackaged Chapter 11, going private with Getty family and Koch Equity Development backing) after the Shutterstock merger collapsed. Hosting locations are not documented in public sources."
+notes: "Press reports say Getty is restructuring (prepackaged Chapter 11, going private with Getty family and Koch Equity Development backing) after the Shutterstock merger collapsed. The privacy policy says Getty currently uses mainly data centres in the USA, names no hosting provider, and gives Getty Images International Unlimited Company (Dublin) as data controller for the EEA and Switzerland. Transfers rely on the EU-U.S. and Swiss-U.S. Data Privacy Frameworks and Standard Contractual Clauses."
 sources:
-  - url: https://www.gettyimages.com/privacy
-    updated_at: 2026-12-02
+  - url: https://www.gettyimages.de/company/privacy-policy
+    updated_at: 2026-12-17
   - url: https://en.wikipedia.org/wiki/Getty_Images
     updated_at: 2026-12-01

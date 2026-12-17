@@ -12,7 +12,7 @@ dependencies:
     role: hosting
     data: content
     notes: "Named in privacy policy as infrastructure and hosting provider (AWS S3); no region stated."
-    sources: [{ url: "https://www.emaillabs.io/privacy-policy", updated_at: 2026-12-02 }]
+    sources: [{ url: "https://emaillabs.io/en/privacy-policy/", updated_at: 2026-12-17 }]
   - org: cloudflare
     role: cdn
     data: content

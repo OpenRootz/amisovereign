@@ -6,14 +6,14 @@ owners:
     share: presumed majority (described as a PSG portfolio company; stake not stated)
     certainty: presumed
     sources:
+      - url: https://www.tiny.cloud/news/tiugo-technologies-acquires-tinymce/
+        updated_at: "2026-12-17"
       - url: https://uploadcare.com/blog/uploadcare-joins-forces-with-tiugo-technologies/
         updated_at: "2026-12-17"
       - url: https://www.vendep.com/post/tiugo-technologies-acquires-uploadcare
         updated_at: "2026-12-17"
 website: https://www.tiny.cloud
-notes: Group of developer-tool companies (TinyMCE, CKEditor, Uploadcare) described as a PSG portfolio company. Its legal entity and seat are not stated in the cited sources.
+notes: Group of API-first developer platforms (acquired TinyMCE in 2023) described as a PSG portfolio company and as headquartered in Boston by the TinyMCE acquisition announcement. Its legal entity is not stated in the cited source.
 sources:
-  - url: https://uploadcare.com/blog/uploadcare-joins-forces-with-tiugo-technologies/
-    updated_at: "2026-12-17"
-  - url: https://www.vendep.com/post/tiugo-technologies-acquires-uploadcare
+  - url: https://www.tiny.cloud/news/tiugo-technologies-acquires-tinymce/
     updated_at: "2026-12-17"

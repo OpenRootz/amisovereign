@@ -14,7 +14,7 @@ restrictions:
     sources:
       - url: https://www.war.gov/News/Releases/Release/Article/4511232/dow-releases-list-of-chinese-military-companies-in-accordance-with-section-1260/
         updated_at: 2026-12-02
-notes: "Central government-owned state-owned enterprise, per the Wikipedia shareholder table for China Telecom. The page does not name the state body that controls it, so no owner is recorded."
+notes: "State-owned enterprise; Wikipedia lists the Chinese Government (100%) as owner without naming a specific state body, so no owner is recorded. Holds 70.89% of China Telecom Corporation Limited (Wikipedia, as of 31 December 2016)."
 sources:
-  - url: https://en.wikipedia.org/wiki/China_Telecom
-    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/China_Telecommunications_Corporation
+    updated_at: 2026-12-17

@@ -3,7 +3,9 @@ name: Paychex, Inc.
 country: US
 kind: company
 website: https://www.paychex.com
-notes: "Listed as parent of Paycor, Inc. on the Paycor privacy policy. Paychex HQ country taken from the company's own reference; ownership of the listed shares not confirmed."
+notes: "Nasdaq-listed payroll and HR provider (PAYX) with its corporate office in Rochester, New York per its investor relations page. Ownership of the listed shares not confirmed."
 sources:
-  - url: https://www.paycor.com/privacy-policy
-    updated_at: 2026-11-25
+  - url: https://investor.paychex.com/
+    updated_at: 2026-12-17
+  - url: https://en.wikipedia.org/wiki/Paychex
+    updated_at: 2026-12-17

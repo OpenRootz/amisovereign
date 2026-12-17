@@ -2,7 +2,10 @@ id: silver-lake
 name: Silver Lake Partners
 country: US
 kind: company
-notes: "Private equity firm. Legal entity name not confirmed."
+website: https://www.silverlake.com
+notes: "Global private equity firm focused on technology investments, with offices in New York City and Menlo Park (Wikipedia). Wikipedia names Silver Lake Technology Management, L.L.C.; the exact legal entity is not confirmed."
 sources:
-  - url: https://www.silverlake.com/portfolio/wp-engine
-    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Silver_Lake_(investment_firm)
+    updated_at: 2026-12-17
+  - url: https://www.silverlake.com/
+    updated_at: 2026-12-17

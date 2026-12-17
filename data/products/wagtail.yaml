@@ -14,5 +14,7 @@ license: BSD-3-Clause
 self_hostable: true
 data_export: open-format
 sources:
-  - url: https://torchbox.com/legal/
-    updated_at: 2026-11-30
+  - url: https://wagtail.org/
+    updated_at: 2026-12-17
+  - url: https://github.com/wagtail/wagtail
+    updated_at: 2026-12-17

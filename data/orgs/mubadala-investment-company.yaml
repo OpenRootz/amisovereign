@@ -5,9 +5,7 @@ kind: company
 owners:
   - { org: abu-dhabi-government, share: "100%" }
 website: https://www.mubadala.com
-notes: "State-owned sovereign investment company headquartered in Abu Dhabi. Parent of Mubadala Capital (wholly owned asset management subsidiary, per Mubadala's own press release)."
+notes: "State-owned sovereign investment company headquartered in Abu Dhabi."
 sources:
   - url: https://en.wikipedia.org/wiki/Mubadala_Investment_Company
-    updated_at: 2026-11-26
-  - url: https://www.mubadala.com/en/news/mubadala-capital-commences-operations-wholly-owned-asset-management-subsidiary-mubadala
     updated_at: 2026-11-26

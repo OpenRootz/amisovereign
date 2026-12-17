@@ -7,14 +7,7 @@ operator: snap-projections
 website: https://www.snapprojections.com
 description: Financial and retirement planning software for Canadian advisors and planners.
 hosting: []
-dependencies:
-  - org: aws
-    role: hosting
-    data: content
-    notes: "DNS check: api.snapprojections.com resolves to AWS IP ranges (ca-central-1). This shows where the web app is served from, not where data is stored."
-    sources:
-      - url: https://ip-ranges.amazonaws.com/ip-ranges.json
-        updated_at: 2026-11-26
+dependencies: []
 encryption: unknown
 open_source: none
 self_hostable: false

@@ -2,7 +2,10 @@ id: one-equity-partners
 name: One Equity Partners
 country: US
 kind: company
-notes: "Private equity firm named by Liquid Web's company blog as the buyer of its prior investors' stake. Country is an estimate from its New York base; not confirmed."
+website: https://www.oneequity.com
+notes: "Private equity firm investing in middle market businesses in North America and Europe; Wikipedia lists headquarters in New York City and Chicago. Legal entity name not confirmed."
 sources:
-  - url: https://www.liquidweb.com/blog/carrie-wheeler-managed-apps-updates/
-    updated_at: 2026-12-01
+  - url: https://www.oneequity.com/
+    updated_at: 2026-12-17
+  - url: https://en.wikipedia.org/wiki/One_Equity_Partners
+    updated_at: 2026-12-17

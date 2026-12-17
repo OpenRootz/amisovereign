@@ -7,8 +7,8 @@ notes: "ASX-listed (ticker ZIP; formerly zipMoney Limited). Not the same company
 sources:
   - url: https://en.wikipedia.org/wiki/Zip_Co
     updated_at: 2026-12-01
-  - url: https://zip.co/investors/newsroom
-    updated_at: 2026-12-01
+  - url: https://zip.co/investors/news
+    updated_at: 2026-12-17
 screening_cleared:
   - { regime: ua, reference: "NK-EQiX8EMdcxHGJXcmzE4Mpb", note: "Russian plant matched on the alias ZIP; unrelated" }
   - { regime: ua, reference: "NK-NKVAJttvw7FJp9bJGzQA6t", note: "Russian plant matched on the alias ZIP; unrelated" }

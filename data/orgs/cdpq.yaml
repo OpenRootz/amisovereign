@@ -3,7 +3,9 @@ name: "Caisse de depot et placement du Quebec"
 country: CA
 kind: company
 website: https://www.lacaisse.com
-notes: "Quebec public-pension and institutional investor (La Caisse); minority investor in several software companies."
+notes: "Quebec institutional investor (La Caisse) that manages public and parapublic pension plans."
 sources:
-  - url: https://www.cdpq.com/en/node/10706
-    updated_at: 2026-11-26
+  - url: https://en.wikipedia.org/wiki/Caisse_de_d%C3%A9p%C3%B4t_et_placement_du_Qu%C3%A9bec
+    updated_at: 2026-12-17
+  - url: https://www.lacaisse.com/en
+    updated_at: 2026-12-17

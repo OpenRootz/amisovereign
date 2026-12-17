@@ -13,13 +13,11 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Zoho runs regional data centers (US, EU, India, Australia, Japan, Canada, Saudi Arabia, UAE, UK, China, Singapore). Zoho's account help page says an account's data center is set automatically from the signup IP, but Zoho Mail's GDPR page says the region follows the Zoho domain the admin registered on (zoho.com US, zoho.eu EU, zoho.in India, zoho.com.au Australia, zoho.jp Japan, zoho.com.cn China). Zoho One's own region rule is not confirmed and the Zoho One page names no data location, so hosting is not recorded. The Zoho trust page says data is spread across geographically diverse data centres without naming countries. The Microsoft Teams app catalogue lists individual Zoho apps but states no storage location for Zoho One. Zoho's own UK G-Cloud 15 listing ('Zoho One – Integrated Digital Operations Platform for the Public Sector', not a reseller) answers 'Data storage and processing locations: United Kingdom, European Economic Area (EEA)'. This is limited evidence and incomplete, as it covers only the UK public-sector offering and Zoho runs further regional data centres not stated there."
+notes: "Zoho runs regional data centers (US, EU, India, Australia, Japan, Canada, Saudi Arabia, UAE, UK, China, Singapore). Zoho's account help page says an account's data center is set automatically from the signup IP, and Zoho One's own region rule is not confirmed; the Zoho One page names no data location, so hosting is not recorded. The Zoho trust page says data is spread across geographically diverse data centres without naming countries. The Microsoft Teams app catalogue lists individual Zoho apps but states no storage location for Zoho One. Zoho's own UK G-Cloud 15 listing ('Zoho One – Integrated Digital Operations Platform for the Public Sector', not a reseller) answers 'Data storage and processing locations: United Kingdom, European Economic Area (EEA)'. This is limited evidence and incomplete, as it covers only the UK public-sector offering and Zoho runs further regional data centres not stated there."
 sources:
   - url: https://www.applytosupply.digitalmarketplace.service.gov.uk/g-cloud/services/738243349562994
     updated_at: 2026-11-26
   - url: https://help.zoho.com/portal/en/kb/accounts/manage-your-zoho-account/articles/data-center-for-zoho-account
     updated_at: 2026-11-25
-  - url: https://www.zoho.com/mail/help/zoho-mail-gdpr-compliance.html
-    updated_at: 2026-11-26
   - url: https://www.zoho.com/one/
     updated_at: 2026-11-26

@@ -18,13 +18,37 @@ dependencies:
     sources:
       - url: https://aws.amazon.com/marketplace/pp/prodview-2crd7rmcmjvws
         updated_at: "2026-12-17"
+      - url: https://www.mastercard.com/global/en/business/consumer-acquisition-and-engagement/personalization/legal/sub-processors.html
+        updated_at: "2026-12-17"
+    notes: Cloud computing and AI services, U.S. or E.U.
+  - org: redis-ltd
+    role: other
+    data: content
+    notes: Software services, U.S. or E.U.
+    sources:
+      - url: https://www.mastercard.com/global/en/business/consumer-acquisition-and-engagement/personalization/legal/sub-processors.html
+        updated_at: "2026-12-17"
+  - org: snowflake
+    role: analytics
+    data: content
+    notes: Software services, U.S. or E.U.
+    sources:
+      - url: https://www.mastercard.com/global/en/business/consumer-acquisition-and-engagement/personalization/legal/sub-processors.html
+        updated_at: "2026-12-17"
+  - org: twilio
+    role: other
+    data: content
+    notes: Cloud-based communication services, U.S.
+    sources:
+      - url: https://www.mastercard.com/global/en/business/consumer-acquisition-and-engagement/personalization/legal/sub-processors.html
+        updated_at: "2026-12-17"
 encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The developer documentation says Dynamic Yield works through two data centres, in the US and in the EU, for latency and regulatory purposes, that they share no data, and that each account uses the one matching it. An AWS Marketplace listing says the product is deployed on AWS. The dynamicyield.com privacy policy redirects to a Mastercard page."
+notes: "The developer documentation says Dynamic Yield works through two data centres, in the US and in the EU, for latency and regulatory purposes, that they share no data, and that each account uses the one matching it. An AWS Marketplace listing says the product is deployed on AWS. Mastercard's sub-processor list for Dynamic Yield names Amazon Web Services (cloud computing and AI services), Redis Ltd. and Snowflake Inc. (software services), each in the U.S. or E.U., and Twilio (communication services, U.S.), with Standard Contractual Clauses; Dynamic Yield and Mastercard group entities in Israel, the UK, Germany, Latvia, the U.S. and Belgium process data under Mastercard's Binding Corporate Rules."
 sources:
-  - url: https://www.mastercard.com/global/en/dynamic-yield-privacy-policy.html
+  - url: https://www.mastercard.com/global/en/business/consumer-acquisition-and-engagement/personalization/legal/sub-processors.html
     updated_at: "2026-12-17"
   - url: https://www.businesswire.com/news/home/20220404005316/en/Mastercard-Strengthens-Consumer-Engagement-Services-With-Close-of-Dynamic-Yield-Acquisition
     updated_at: "2026-12-17"

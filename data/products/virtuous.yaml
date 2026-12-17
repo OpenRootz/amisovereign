@@ -13,15 +13,15 @@ dependencies:
     role: hosting
     data: content
     sources:
-      - url: https://virtuous.org/software/security/
-        updated_at: 2026-11-26
+      - url: https://web.archive.org/web/20250904031026/https://virtuous.org/software/security/
+        updated_at: 2025-09-04
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The Microsoft Azure dependency is weakly sourced: Virtuous's security page reportedly says the platform runs on Azure and that Azure handles hosting and disaster recovery. No Azure region is stated, so hosting is not recorded. A legacy support article for the Virtuous Volunteer product (formerly VOMO) describes AWS hosting; it is not applied to the CRM. No public privacy or sub-processor document states a storage location."
+notes: "The Microsoft Azure dependency is weakly sourced: Virtuous's security page (archived copy dated 2025-09-04) says the platform runs entirely on Microsoft's Azure cloud and that Microsoft's cloud handles hosting and disaster recovery. No Azure region is stated, so hosting is not recorded. A legacy support article for the Virtuous Volunteer product (formerly VOMO) describes AWS hosting; it is not applied to the CRM. No public privacy or sub-processor document states a storage location."
 sources:
-  - url: https://virtuous.org/software/security/
-    updated_at: 2026-11-26
+  - url: https://web.archive.org/web/20250904031026/https://virtuous.org/software/security/
+    updated_at: 2025-09-04
   - url: https://techcrunch.com/2024/09/19/virtuous-a-fundraising-crm-for-nonprofits-raises-100m-from-susquehanna-growth-equity
     updated_at: 2026-11-25

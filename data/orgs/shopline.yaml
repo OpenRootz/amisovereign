@@ -7,9 +7,11 @@ owners:
   - org: joyy
     share: "controlling (2022, USD 183 million investment)"
     sources:
-      - url: https://pitchbook.com/profiles/company/94835-44
-        updated_at: 2026-12-02
-notes: "E-commerce platform group headquartered in Singapore per a 2026 press release (local entities such as SHOPLINE Japan K.K.). Legal name of the group entity not confirmed. JOYY acquired a controlling stake in 2022 through a USD 183 million investment and consolidates it."
+      - url: https://www.sec.gov/Archives/edgar/data/1530238/000110465922093121/tm2224267d1_6k.htm
+        updated_at: 2026-12-17
+notes: "E-commerce platform group headquartered in Singapore per a 2026 press release (local entities such as SHOPLINE Japan K.K.). Legal name of the group entity not confirmed. JOYY agreed in 2022 to buy Series B preferred stock for about USD 182.89 million, and its 6-K states SHOPLINE's financial results will be consolidated by JOYY."
 sources:
-  - url: https://pitchbook.com/profiles/company/94835-44
-    updated_at: 2026-12-02
+  - url: https://www.shopline.com/about
+    updated_at: 2026-12-17
+  - url: https://www.sec.gov/Archives/edgar/data/1530238/000110465922093121/tm2224267d1_6k.htm
+    updated_at: 2026-12-17
