@@ -244,6 +244,8 @@ export interface ProductView {
   reaches: Reach[];
   /** The platforms of product.extends, resolved. */
   hosts?: Array<{ id: string; name: string }>;
+  /** Newest `updated_at` among the sources the tool page lists (freshness.ts). */
+  checked?: string;
 }
 
 export interface SanctionHit {

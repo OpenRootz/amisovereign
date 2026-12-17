@@ -6,17 +6,33 @@ import cfg from 'virtual:site-config';
 import { cardHtml, type CardContext, type DirectoryEntry } from './card.ts';
 import { paintVerdicts } from './client.ts';
 import { contentOutOfReach, evaluate, expandTrust, sortScore, type Evaluation } from './evaluate.ts';
+import { isStale, STALE_MONTHS } from './freshness.ts';
 
 /** Cards per page, server-rendered and per "Show more". Divisible by 2, 3 and 4 columns. */
 export const PAGE_SIZE = 48;
 
-const CHECKS = ['open', 'selfhost', 'owned', 'reach', 'data', 'nosanction'] as const;
+const CHECKS = ['open', 'selfhost', 'owned', 'reach', 'data', 'nosanction', 'fresh'] as const;
 type Check = (typeof CHECKS)[number];
 
 interface Entry extends DirectoryEntry {
   result: Evaluation | null;
   score: number;
+  /** Last checked more than STALE_MONTHS ago, as of today in the browser. */
+  stale: boolean;
 }
+
+const monthYear = (iso: string) =>
+  new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-GB', { month: 'short', year: 'numeric', timeZone: 'UTC' });
+
+/** Highlights a stale record on its card, next to the type badge. */
+const markStale = (el: HTMLElement, e: Entry) => {
+  if (!e.stale || el.querySelector('.tag-stale')) return;
+  const tag = document.createElement('span');
+  tag.className = 'tag tag-stale';
+  tag.title = `Last checked more than ${STALE_MONTHS} months ago`;
+  tag.textContent = e.card.checked ? `Checked ${monthYear(e.card.checked)}` : 'Not dated';
+  el.querySelector('.card-badges')?.append(tag);
+};
 
 const TESTS: Record<Check, (e: Entry) => boolean> = {
   open: (e) => e.card.open === 'full',
@@ -25,6 +41,7 @@ const TESTS: Record<Check, (e: Entry) => boolean> = {
   reach: (e) => !!e.result && contentOutOfReach(e.result),
   data: (e) => ['good', 'self'].includes(e.result?.data.light ?? ''),
   nosanction: (e) => e.result?.sanctions.light === 'good',
+  fresh: (e) => !e.stale,
 };
 const NEEDS_PERSPECTIVE: Check[] = ['owned', 'reach', 'data', 'nosanction'];
 
@@ -173,6 +190,7 @@ export function initDirectory() {
       el = tpl.content.firstElementChild as HTMLElement;
       elements.set(e.card.id, el);
     }
+    markStale(el, e);
     // Repaint only when the perspective changed since this card was last painted.
     if (el.dataset.paintedFor !== trustKey) {
       paintVerdicts(el, e.result);
@@ -393,7 +411,8 @@ export function initDirectory() {
       if (!r.ok) throw new Error(String(r.status));
       const data = (await r.json()) as { types: Record<string, string>; entries: DirectoryEntry[] };
       typeNames = new Map(Object.entries(data.types));
-      entries = data.entries.map((d) => ({ ...d, result: null, score: 0 }));
+      const now = new Date();
+      entries = data.entries.map((d) => ({ ...d, result: null, score: 0, stale: isStale(d.card.checked, now) }));
     } catch {
       // Keep the first page; "Show more" still leads to the A–Z list.
       setFailed(true);

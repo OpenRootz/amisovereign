@@ -611,7 +611,7 @@ input[type='radio']:disabled {
   background: var(--surface-2);
   transition: background 0.2s;
 }
-:is(.lead, .provenance) + .perspective {
+:is(.lead, .provenance, .stale-note) + .perspective {
   margin-block: 1.4rem;
 }
 .perspective-row {
@@ -2115,6 +2115,22 @@ main > h1:first-child {
 .provenance a {
   color: inherit;
 }
+/* Shown by the page script when the record's newest source is older than STALE_MONTHS (freshness.ts). */
+.stale-note {
+  font-size: 0.86rem;
+  color: var(--partial);
+  background: var(--partial-bg);
+  border-radius: var(--radius-sm);
+  padding: 0.5rem 0.75rem;
+  margin: 0.6rem 0 0;
+}
+.stale-note a {
+  color: inherit;
+}
+.tag-stale {
+  color: var(--partial);
+  border-color: currentColor;
+}
 .side-note {
   margin: -0.4rem 0 0.9rem;
   line-height: 1.45;
@@ -2718,7 +2734,7 @@ main > h1:first-child {
   .result-count {
     margin-bottom: 0.5rem;
   }
-  :is(.lead, .provenance) + .perspective {
+  :is(.lead, .provenance, .stale-note) + .perspective {
     margin-block: 1rem;
   }
   .az-index {

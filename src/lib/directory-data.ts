@@ -47,6 +47,7 @@ export function cardData(view: ProductView): CardData {
       .toLowerCase(),
     ...(operator?.country ? { cOperator: operator.country } : {}),
     cOwner: [...new Set(confirmed.flatMap((o) => o.country ?? []))],
+    ...(view.checked ? { checked: view.checked } : {}),
   };
 }
 

@@ -9,7 +9,7 @@ import { inlineJson } from '../../lib/json.ts';
 import { DIMENSIONS } from '../../lib/evaluate.ts';
 import { issueUrl, mailUrl, SITE } from '../../site.ts';
 import Cc from '../../components/Cc.astro';
-import { formatDate, updatedDate } from '../../lib/freshness.ts';
+import { formatDate, pageSources, STALE_MONTHS } from '../../lib/freshness.ts';
 import { alternativeHtml, rankGroups } from '../../lib/alternatives.ts';
 import { alternativesOf, cardData, slimView } from '../../lib/directory-data.ts';
 import { lights } from '../../lib/card.ts';
@@ -43,18 +43,8 @@ const host = (u: string) => {
     return u;
   }
 };
-const sources = [
-  ...product.sources,
-  ...product.dependencies.flatMap((d) => d.sources ?? []),
-  ...chain.flatMap((o) => [...o.sources, ...(o.owners ?? []).flatMap((l) => l.sources ?? [])]),
-  ...sanctions.flatMap((h) => {
-    const o = ds.orgs[h.org.id];
-    return [...(o?.sanctions ?? []), ...(o?.restrictions ?? [])]
-      .filter((l) => l.regime === h.regime)
-      .flatMap((l) => l.sources);
-  }),
-].filter((s, i, a) => a.findIndex((x) => x.url === s.url) === i);
-const updated = updatedDate(product);
+const sources = pageSources(view, ds.orgs);
+const checked = view.checked;
 const OPEN = { full: 'Open source', 'open-core': 'Open core', clients: 'Open clients only', none: 'Proprietary' };
 const EXPORT = { 'open-format': 'Open formats', proprietary: 'Proprietary format', none: 'None', unknown: 'Unknown' };
 const ROLE: Record<string, string> = {
@@ -108,7 +98,7 @@ const altContext = { countryName: (c: string) => ds.countries[c] ?? ds.blocs[c]?
     description: product.description,
     category: categories[0],
     operator: chain[0] && { name: chain[0].name, country: chain[0].country, website: chain[0].website },
-    updated,
+    updated: checked,
   })}
 >
   <article data-product={product.id} class="product">
@@ -174,13 +164,19 @@ const altContext = { countryName: (c: string) => ds.countries[c] ?? ds.blocs[c]?
       <a href="#sources">
         {sources.length} public {sources.length === 1 ? 'source' : 'sources'}
       </a>
-      {updated && (
+      {checked && (
         <>
           {' '}
-          · updated <time datetime={updated}>{formatDate(updated)}</time>
+          · last checked <time datetime={checked}>{formatDate(checked)}</time>
         </>
       )}{' '}
       · compiled to the best of our knowledge, not legal advice
+    </p>
+    <p class="stale-note" data-checked={checked} hidden>
+      {checked
+        ? `This record was last checked more than ${STALE_MONTHS} months ago. Some facts may have changed since.`
+        : 'None of the sources of this record is dated, so some facts may be out of date.'}{' '}
+      <a href={issueUrl('correction.yml', `Correction: ${product.name}`)}>Report a change</a>
     </p>
 
     <PerspectiveBar />
@@ -443,7 +439,7 @@ const altContext = { countryName: (c: string) => ds.countries[c] ?? ds.blocs[c]?
                 <span class="src-state">
                   {s.updated_at ? (
                     <>
-                      Updated <time datetime={s.updated_at}>{formatDate(s.updated_at)}</time>
+                      Checked <time datetime={s.updated_at}>{formatDate(s.updated_at)}</time>
                     </>
                   ) : (
                     'Date unknown'
@@ -510,5 +506,8 @@ const altContext = { countryName: (c: string) => ds.countries[c] ?? ds.blocs[c]?
 
 <script>
   import { initAlternatives } from '../../lib/alternatives-client.ts';
+  import { isStale } from '../../lib/freshness.ts';
   initAlternatives();
+  // Stale against today, not the build date: a page that is not rebuilt still ages.
+  for (const el of document.querySelectorAll<HTMLElement>('.stale-note')) el.hidden = !isStale(el.dataset.checked);
 </script>

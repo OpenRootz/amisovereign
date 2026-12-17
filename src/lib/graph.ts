@@ -1,3 +1,4 @@
+import { checkedDate, pageSources } from './freshness.ts';
 import type {
   Bloc,
   Code,
@@ -270,7 +271,7 @@ export function buildView(product: Product, ds: Dataset): ProductView {
     }),
   );
   const depGraphs = product.dependencies.map((d) => controlGraph(d.org, ds.orgs));
-  return {
+  const view: ProductView = {
     product,
     operator: chain[0],
     chain,
@@ -285,4 +286,6 @@ export function buildView(product: Product, ds: Dataset): ProductView {
       ? { hosts: product.extends.flatMap((id) => (ds.products[id] ? [{ id, name: ds.products[id].name }] : [])) }
       : {}),
   };
+  const checked = checkedDate(pageSources(view, ds.orgs));
+  return checked ? { ...view, checked } : view;
 }

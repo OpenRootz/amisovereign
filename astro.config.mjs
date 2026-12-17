@@ -4,6 +4,7 @@ import { defineConfig } from 'astro/config';
 import { markdownPages } from './src/integrations/markdown-pages.ts';
 import { siteConfig } from './src/lib/site-config.ts';
 import { SITE } from './src/site.ts';
+import { lastmodByUrl } from './src/lib/views.ts';
 
 /** Makes the perspectives, blocs, countries and time zones importable in browser scripts. */
 const siteConfigModule = {
@@ -17,6 +18,9 @@ const siteConfigModule = {
       : undefined,
 };
 
+/** @type {Map<string, string> | undefined} */
+let lastmod;
+
 // https://astro.build/config
 export default defineConfig({
   site: SITE.url,
@@ -25,6 +29,15 @@ export default defineConfig({
   // A content security policy in every page: scripts only from this site or with the hash of an inline script
   // Astro wrote, styles only from this site. The server adds the rest (openrootz-infra/sites/amisovereign/site.caddy).
   security: { csp: true },
-  integrations: [sitemap(), markdownPages()],
+  integrations: [
+    sitemap({
+      // Tool pages carry the date their record was last checked; loaded on first use, so `astro dev` skips it.
+      serialize: (item) => {
+        const date = (lastmod ??= lastmodByUrl(SITE.url)).get(item.url);
+        return date ? { ...item, lastmod: date } : item;
+      },
+    }),
+    markdownPages(),
+  ],
   vite: { plugins: [siteConfigModule] },
 });

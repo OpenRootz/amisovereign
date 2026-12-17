@@ -25,6 +25,8 @@ export interface CardData {
   /** Country filter: operator seat, confirmed ultimate owners, data locations. */
   cOperator?: Code;
   cOwner: Code[];
+  /** When the record was last checked (freshness.ts); the browser flags and filters stale records. */
+  checked?: string;
 }
 
 /** One directory entry: card facts plus the trimmed view the browser evaluates per perspective. */
