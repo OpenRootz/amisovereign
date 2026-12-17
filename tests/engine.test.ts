@@ -508,6 +508,19 @@ describe('dataset checks', () => {
     expect(checkDataset(ds, new Date('2026-11-25'))[0]).toMatchObject({ level: 'warning' });
   });
 
+  it('accepts a date that is already today in some timezone', () => {
+    const at = (updated_at: string) =>
+      checkDataset(
+        dataset([{ ...org('a', 'DE'), sources: [{ url: 'https://x.org', updated_at }] }]),
+        new Date('2026-12-17T23:30:00Z'),
+      );
+    expect(at('2026-12-18')).toEqual([]);
+    expect(at('2026-12-19')[0]).toMatchObject({
+      level: 'error',
+      message: 'updated_at date 2026-12-19 is in the future',
+    });
+  });
+
   it('the real dataset has no errors', () => {
     expect(checkDataset(loadDataset()).filter((i) => i.level === 'error')).toEqual([]);
   });
