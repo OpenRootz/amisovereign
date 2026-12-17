@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import { mailUrl, SITE } from '../site.ts';
+import { STALE_MONTHS } from '../lib/freshness.ts';
 ---
 
 <Base title="How it works">
@@ -88,7 +89,9 @@ import { mailUrl, SITE } from '../site.ts';
     <p>
       Everything here is compiled to the best of our knowledge from public sources: company websites, trust centres,
       sub-processor lists, data processing agreements, registries, official sanctions lists and press reports. Every
-      entry lists its sources with the date each was last updated.
+      entry lists its sources with the date each was last checked, and shows when the entry as a whole was last checked:
+      the newest of those dates. Entries last checked more than {STALE_MONTHS} months ago are marked, and the directory
+      can hide them.
     </p>
     <p>
       Ownership, hosting and sub-processors change, sometimes without notice. Information can be incomplete or out of

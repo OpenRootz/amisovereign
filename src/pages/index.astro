@@ -8,6 +8,7 @@ import { cardData } from '../lib/directory-data.ts';
 import { cardHtml, type CardContext } from '../lib/card.ts';
 import { PAGE_SIZE } from '../lib/directory.ts';
 import { homeJsonLd } from '../lib/agents.ts';
+import { STALE_MONTHS } from '../lib/freshness.ts';
 
 const ds = loadDataset();
 const views = allViews();
@@ -187,6 +188,12 @@ const stats = [
           </label>
           <label class="opt">
             <input type="checkbox" name="selfhost" /> Self-hostable
+          </label>
+        </fieldset>
+        <fieldset>
+          <legend>Record</legend>
+          <label class="opt">
+            <input type="checkbox" name="fresh" /> Checked in the last {STALE_MONTHS} months
           </label>
         </fieldset>
         <fieldset class="perspective-checks">
