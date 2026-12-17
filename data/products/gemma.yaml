@@ -1,0 +1,25 @@
+id: gemma
+name: Gemma
+categories:
+  - ai
+types:
+  - ai-models
+kind: software
+operator: google
+website: https://deepmind.google/models/gemma/
+description: Google DeepMind's open-weight Gemma language models.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: Apache-2.0
+self_hostable: true
+data_export: unknown
+notes: Gemma 4 (April 2026; sizes E2B, E4B, 12B, 26B and 31B) is published under Apache-2.0. Gemma 3 (March 2025) and earlier were released under the Gemma Terms of Use, a source-available licence. Weights are available on Hugging Face and Kaggle. Training data is not published. Related releases include MedGemma, EmbeddingGemma and ShieldGemma 2.
+sources:
+  - url: https://deepmind.google/models/gemma/
+    updated_at: "2026-12-17"
+  - url: https://huggingface.co/google/gemma-4-31B-it
+    updated_at: "2026-12-17"
+  - url: https://en.wikipedia.org/wiki/Gemma_(language_model)
+    updated_at: "2026-12-17"

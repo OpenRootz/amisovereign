@@ -11,33 +11,33 @@ dependencies:
   - org: aws
     role: hosting
     data: content
-    sources: [{ url: https://www.carts.guru/privacy-policy/sub-processors, updated_at: 2026-12-02 }]
+    sources: [{ url: https://www.carts.guru/privacy-policy/sub-processors, updated_at: 2026-12-17 }]
   - org: microsoft
     role: hosting
     data: content
     notes: "Azure"
-    sources: [{ url: https://www.carts.guru/privacy-policy/sub-processors, updated_at: 2026-12-02 }]
+    sources: [{ url: https://www.carts.guru/privacy-policy/sub-processors, updated_at: 2026-12-17 }]
   - org: twilio
     role: email-delivery
     data: content
     notes: "SendGrid and Twilio"
-    sources: [{ url: https://www.carts.guru/privacy-policy/sub-processors, updated_at: 2026-12-02 }]
+    sources: [{ url: https://www.carts.guru/privacy-policy/sub-processors, updated_at: 2026-12-17 }]
   - org: vonage
     role: other
     data: content
     notes: "Nexmo (SMS)"
-    sources: [{ url: https://www.carts.guru/privacy-policy/sub-processors, updated_at: 2026-12-02 }]
+    sources: [{ url: https://www.carts.guru/privacy-policy/sub-processors, updated_at: 2026-12-17 }]
   - org: intercom
     role: support
     data: metadata
-    sources: [{ url: https://www.carts.guru/privacy-policy/sub-processors, updated_at: 2026-12-02 }]
+    sources: [{ url: https://www.carts.guru/privacy-policy/sub-processors, updated_at: 2026-12-17 }]
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Sub-processors per the sub-processor page: AWS, Azure, Nexmo, SendGrid, Logentries, Twilio, Intercom. The page shows its list as an image without locations. The privacy policy says visitors' personal information may be stored and processed in any country where Carts Guru has facilities, which is not a storage statement. Storage countries are not stated, so hosting is not recorded."
+notes: "Sub-processors per the sub-processor page: AWS, Azure, Nexmo, SendGrid, Logentries, Twilio, Intercom. The page shows its list as an image with entity name and corporate location (United States for all seven, including Intercom), without storage locations. The privacy policy says visitors' personal information may be stored and processed in any country where Carts Guru has facilities, which is not a storage statement. Storage countries are not stated, so hosting is not recorded."
 sources:
   - url: https://www.carts.guru/terms-of-service
-    updated_at: 2026-12-02
+    updated_at: 2026-12-17
   - url: https://www.carts.guru/privacy-policy/sub-processors
-    updated_at: 2026-12-02
+    updated_at: 2026-12-17

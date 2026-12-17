@@ -1,7 +1,7 @@
 id: lingotek
 name: Lingotek
 categories:
-  - ai
+  - translation
 types:
   - translation-management
 kind: service
@@ -18,11 +18,13 @@ dependencies:
         updated_at: "2026-12-17"
       - url: https://en.wikipedia.org/wiki/Lingotek
         updated_at: "2026-12-17"
+      - url: https://rss.globenewswire.com/news-release/2016/01/27/1112964/0/en/Lingotek-Elevates-Enterprise-Security-Controls.html
+        updated_at: "2026-12-17"
 encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: The product site states that Lingotek is part of Arbitr (formerly Straker) and is a Straker Group company. The Arbitr sub-processor register lists AWS for application hosting of the enterprise translation management system, with Europe and the USA as vendor regions for the hosting entries; Wikipedia says Lingotek moved to Amazon Web Services in 2008. The register does not name Lingotek and does not state which region holds which customer data.
+notes: The product site states that Lingotek is part of Arbitr (formerly Straker) and is a Straker Group company. The Arbitr sub-processor register lists AWS for application hosting of the enterprise translation management system, with Europe and the USA as vendor regions for the hosting entries; Wikipedia says Lingotek moved to Amazon Web Services in 2008, and a 2016 Lingotek release says it \"has partnered with Amazon Web Services\" and offers solutions via Amazon's GovCloud. The register does not name Lingotek and does not state which region holds which customer data.
 sources:
   - url: https://www.arbitr.ai/lingotek
     updated_at: "2026-12-17"

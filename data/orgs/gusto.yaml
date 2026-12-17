@@ -3,7 +3,9 @@ name: Gusto, Inc.
 country: US
 kind: company
 website: https://gusto.com
-notes: "US payroll and HR company; no controlling owner identified (venture-backed, private)."
+notes: "US payroll and HR company based in San Francisco, formerly ZenPayroll, Inc. The employer terms of service are a contract with Gusto, Inc. and name the courts of San Francisco County as venue. Wikipedia lists it as private and venture-funded; no controlling owner is stated."
 sources:
-  - url: https://gusto.com/legal/terms/employer-dpa
-    updated_at: 2026-11-25
+  - url: https://web.archive.org/web/20250710082013/https://gusto.com/legal/terms/employer-dpa
+    updated_at: 2025-07-10
+  - url: https://en.wikipedia.org/wiki/Gusto_(company)
+    updated_at: 2026-12-17

@@ -13,7 +13,11 @@ open_source: full
 license: BSD-3-Clause
 self_hostable: true
 data_export: unknown
-notes: "Licence is stated as BSD on Wikipedia; the exact variant is not confirmed in the repository. The developer company's seat is derived from other records."
+notes: 'The project page on git.ispconfig.org lists the licence as BSD 3-Clause "New" or "Revised" License; ispconfig.org says ''BSD licensed''. The download page says its autoinstaller ''prepares a fresh Debian or Ubuntu server with all services and installs ISPConfig'', with manual and multiserver installation instructions in the documentation. The developer company''s seat is derived from other records.'
 sources:
+  - url: https://www.ispconfig.org/ispconfig/download/
+    updated_at: 2026-12-17
+  - url: https://git.ispconfig.org/ispconfig/ispconfig3
+    updated_at: 2026-12-17
   - url: https://en.wikipedia.org/wiki/ISPConfig
     updated_at: 2026-12-01

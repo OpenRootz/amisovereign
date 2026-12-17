@@ -16,7 +16,8 @@ dependencies:
   - org: microsoft
     role: hosting
     data: content
-    sources: [{ url: "https://compass.coupa.com/en-us/trust/data-privacy/quick-guide-subprocessors", updated_at: 2026-11-26 }]
+    notes: "InvoiceSmash and OpenAI-based features run on Microsoft Azure in the same region (security whitepaper, July 2024)."
+    sources: [{ url: "https://get.coupa.com/rs/950-OLU-185/images/CoupaPlatformSecurityArchitectureWhitePaper-July2024.pdf?version=0", updated_at: 2026-12-17 }]
 encryption: unknown
 open_source: none
 self_hostable: false

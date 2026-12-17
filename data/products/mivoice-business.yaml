@@ -1,0 +1,21 @@
+id: mivoice-business
+name: MiVoice Business
+categories: [telephony]
+types: [business-phone]
+kind: software
+operator: mitel
+website: https://www.mitel.com/products/business-phone-systems
+description: On-premises business phone system for voice, mobility and collaboration, also offered hosted.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+related: [mitel]
+notes: "Mitel describes MiVoice Business as enterprise-grade voice, mobility and collaboration 'whether on-premises' or hosted, and says it supports on-premise, private cloud, public cloud and hybrid deployments."
+sources:
+  - url: https://www.mitel.com/products/business-phone-systems
+    updated_at: 2026-12-17
+  - url: https://mitel.com/en-us/products/business-phone-systems/on-site/mivoice-business
+    updated_at: 2026-12-17

@@ -1,0 +1,24 @@
+id: gpt-oss
+name: gpt-oss
+categories:
+  - ai
+types:
+  - ai-models
+kind: software
+operator: openai
+website: https://openai.com/index/introducing-gpt-oss/
+description: OpenAI's open-weight gpt-oss language models.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: Apache-2.0
+self_hostable: true
+data_export: unknown
+related: [openai-api]
+notes: gpt-oss-120b and gpt-oss-20b (August 2025) and the gpt-oss-safeguard variants (September 2025) are published on Hugging Face under Apache-2.0. Training data is not published. The closed GPT models are only available through ChatGPT and the OpenAI API, listed separately.
+sources:
+  - url: https://huggingface.co/openai/gpt-oss-120b
+    updated_at: "2026-12-17"
+  - url: https://huggingface.co/openai/gpt-oss-safeguard-120b
+    updated_at: "2026-12-17"

@@ -1,0 +1,20 @@
+id: taxprep
+name: Taxprep
+brands: [Personal Taxprep, Corporate Taxprep]
+categories: [accounting]
+types: [tax-preparation]
+kind: software
+operator: wolters-kluwer
+website: https://www.wolterskluwer.com/en-ca/solutions/taxprep
+description: On-premise Canadian tax preparation software for accounting firms, sold by Wolters Kluwer next to the cloud-based CCH iFirm Taxprep.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+related: [cch-ifirm-taxprep]
+notes: 'Wolters Kluwer''s Taxprep page says "Taxprep is Canada''s most advanced on-premise tax preparation software". Licence or activation checks, cloud dependencies and end of sale are not stated in the cited source.'
+sources:
+  - url: https://web.archive.org/web/20260314045827/https://www.wolterskluwer.com/en-ca/solutions/taxprep
+    updated_at: 2026-03-14

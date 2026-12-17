@@ -12,9 +12,11 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Storage locations are not documented in public sources, so hosting is not recorded. Parent of CDNetworks (separate product). EZVIZ and Openli pages name Wangsu only as their own sub-processor, which does not describe Wangsu's storage."
+notes: "Storage locations are not documented in public sources, so hosting is not recorded. Parent of CDNetworks (separate product): the March 2017 press release says Hong Kong Wangsu Science & Technology 'officially acquired 98% of CDNetworks' from KDDI. EZVIZ and Openli pages name Wangsu only as their own sub-processor, which does not describe Wangsu's storage."
 sources:
   - url: https://simplywall.st/stocks/cn/software/szse-300017/wangsu-science-technologyltd-shares/ownership
     updated_at: 2026-12-01
   - url: https://en.wikipedia.org/wiki/CDNetworks
     updated_at: 2026-12-01
+  - url: https://prnewswire.com/news-releases/cdnetworks-expands-network-capacity-4x-creates-global-cdn-giant-300444795.html
+    updated_at: 2026-12-17

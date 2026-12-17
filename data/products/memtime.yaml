@@ -14,9 +14,9 @@ dependencies:
     sources: [{ url: https://www.memtime.com/privacy, updated_at: 2026-11-30 }]
 encryption: unknown
 open_source: none
-self_hostable: false
+self_hostable: true
 data_export: unknown
-notes: "Desktop clients for Mac, Windows and Linux. The privacy page names AWS (EMEA entity in Luxembourg) for infrastructure and CloudFront CDN, with no region stated, and says data 'may be processed and stored on the provider’s servers' without a place. The pricing page says recorded activity data stays offline on the user's device and is never uploaded to the cloud; the Spanish privacy-by-design page says not storing data in the cloud protects client data. No Memtime sub-processor list is published. Server hosting location is not recorded."
+notes: "Desktop clients for Mac, Windows and Linux. The privacy page names AWS (EMEA entity in Luxembourg) for infrastructure and CloudFront CDN, with no region stated, and says data 'may be processed and stored on the provider’s servers' without a place. The pricing page says recorded activity data stays offline on the user's device and is never uploaded to the cloud; the Spanish privacy-by-design page says not storing data in the cloud protects client data. No Memtime sub-processor list is published. Server hosting location is not recorded. Memtime says activity data is stored locally on the device and that the tracker keeps working offline; whether an account is needed to use it is not stated in the cited sources."
 sources:
   - url: https://www.memtime.com/imprint
     updated_at: 2026-12-17
@@ -24,3 +24,5 @@ sources:
     updated_at: 2026-11-30
   - url: "https://www.memtime.com/pricing"
     updated_at: 2026-11-30
+  - url: https://www.memtime.com/features/built-for-privacy
+    updated_at: 2026-12-17

@@ -13,8 +13,10 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The company's own About page describes T-Soft as founded under Tekrom Technology. The product site is the Tekrom homepage, not a T-Soft page. The tsoft.com.tr privacy policy names no storage location, and no sub-processor list is published. Hosting locations are not documented in public sources."
+notes: "The T-Soft personal-data notice names TEKROM TEKNOLOJİ A.Ş. as data controller. The company's own About page describes T-Soft as founded under Tekrom Technology. The product site is the Tekrom homepage, not a T-Soft page. The tsoft.com.tr privacy policy names no storage location, and no sub-processor list is published. Hosting locations are not documented in public sources."
 sources:
+  - url: https://www.tsoft.com.tr/kvkk-aydinlatma-metni
+    updated_at: 2026-12-17
   - url: https://tekrom.com/about-us
     updated_at: 2026-12-01
   - url: https://www.kariyer.net/firma-profil/t-soft-11004-207486

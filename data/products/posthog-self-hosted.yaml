@@ -1,0 +1,20 @@
+id: posthog-self-hosted
+name: PostHog (self-hosted)
+categories: [analytics, developer]
+types: [product-analytics, behaviour-analytics, feature-flags]
+kind: software
+operator: posthog-inc
+website: https://github.com/posthog/posthog
+description: Open-source edition of PostHog for product analytics, session replay and feature flags, deployed by the customer on their own infrastructure.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT
+self_hostable: true
+data_export: unknown
+related: [posthog]
+notes: "The repository README says 'This repo is available under the MIT expat license', except for the ee directory, which has its own licence. A hobby instance deploys on one Ubuntu machine with Docker (8 GB or more of memory and a domain); the README says open-source deployments should scale to approximately 100k events per month, after which PostHog recommends migrating to PostHog Cloud, and that PostHog does not provide customer support or guarantees for open-source deployments."
+sources:
+  - url: https://github.com/posthog/posthog
+    updated_at: 2026-12-17

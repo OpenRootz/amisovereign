@@ -3,7 +3,10 @@ name: Retention.com
 country: US
 kind: company
 website: https://www.retention.com
-notes: "Austin, Texas headquarters per CB Insights and Promptloop. Legal entity and registry not confirmed. Founding year reported as 2018 or 2019. Not to be confused with Retention Commerce (Los Angeles agency)."
+aliases: ["GetEmails, LLC"]
+notes: "Austin, Texas headquarters per CB Insights and Promptloop. The terms of service name the legal entity as 'GetEmails, LLC dba Retention.com' and are governed by Texas law; no incorporation state or address is given. Founding year reported as 2018 or 2019. Not to be confused with Retention Commerce (Los Angeles agency)."
 sources:
+  - url: https://www.retention.com/terms-of-service
+    updated_at: 2026-12-17
   - url: https://www.cbinsights.com/company/retentioncom
     updated_at: 2026-12-01

@@ -1,0 +1,12 @@
+id: advanced-technology-research-council
+name: Advanced Technology Research Council (ATRC)
+country: AE
+kind: public-body
+owners:
+  - org: abu-dhabi-government
+    share: 100%
+website: https://www.atrc.gov.ae
+notes: Abu Dhabi government entity for research and development, established in May 2020.
+sources:
+  - url: https://en.wikipedia.org/wiki/Advanced_Technology_Research_Council
+    updated_at: "2026-12-17"

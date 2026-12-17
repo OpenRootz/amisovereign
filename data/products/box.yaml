@@ -16,6 +16,6 @@ data_export: open-format
 notes: "Box Zones lets enterprise customers pick one or more regions, with a total of about ten. Only the countries named in Box's support announcement are listed here, so the list is incomplete. Processing is not yet fully in-region for France and Canada."
 sources:
   - url: https://www.box.com/zones
-    updated_at: 2026-11-25
+    updated_at: 2026-12-17
   - url: https://support.box.com/hc/en-us/articles/53326544662291-New-Box-Zones-in-Switzerland-Singapore-and-Israel-with-expanded-in-region-processing-for-France-and-Canada
     updated_at: 2026-11-25

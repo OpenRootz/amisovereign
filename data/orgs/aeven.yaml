@@ -1,0 +1,19 @@
+id: aeven
+name: Aeven A/S
+country: DK
+kind: company
+owners:
+  - org: agilitas
+    share: "majority (controlled by funds advised by Agilitas; stake not stated)"
+    sources:
+      - url: https://www.kfst.dk/media/1u3p4p4e/20240221-godkendelse-forenklet-sagsbehandling-af-aeven-as-erhvervelse-af-sentia-denmark-holding-aps.pdf
+        updated_at: 2026-12-17
+      - url: https://aevengroup.com/about-us
+        updated_at: 2026-12-17
+website: https://aevengroup.com
+notes: "Danish IT infrastructure and outsourcing provider, Industriparken 32, Ballerup; it originates from NNIT and describes itself as backed by the private equity firm Agilitas. The Danish competition authority states that Aeven is controlled by funds advised by Agilitas."
+sources:
+  - url: https://aevengroup.com/about-us
+    updated_at: 2026-12-17
+  - url: https://www.kfst.dk/media/1u3p4p4e/20240221-godkendelse-forenklet-sagsbehandling-af-aeven-as-erhvervelse-af-sentia-denmark-holding-aps.pdf
+    updated_at: 2026-12-17

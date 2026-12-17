@@ -1,0 +1,12 @@
+id: eth-zurich
+name: ETH Zurich
+country: CH
+kind: public-body
+owners:
+  - org: schweizerische-eidgenossenschaft
+    share: 100%
+website: https://ethz.ch
+notes: Federal institute under direct administration by the Swiss government, founded 1854, Zurich.
+sources:
+  - url: https://en.wikipedia.org/wiki/ETH_Zurich
+    updated_at: "2026-12-17"

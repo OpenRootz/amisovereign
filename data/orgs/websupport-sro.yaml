@@ -4,12 +4,16 @@ country: SK
 kind: company
 owners:
   - org: team-blue
-    share: "majority (stake not stated; Websupport's privacy policy describes data sharing within the team.blue group)"
+    share: "majority (stake not stated; Websupport is a brand of Loopia Group, acquired by team.blue in 2024)"
     sources:
+      - url: https://news.cision.com/loopia-group-ab/r/loopia-group-joins-team-blue,c3986789
+        updated_at: 2026-12-17
       - url: https://www.websupport.sk/ochrana-osobnych-udajov
         updated_at: 2026-12-05
 website: https://www.websupport.sk
-notes: "Bratislava-based hosting and domain company, with Czech and Hungarian operations. Its privacy policy places it in the team.blue group of brands and subsidiaries. Legal ID not stated."
+notes: "Bratislava-based hosting and domain company, with Czech and Hungarian operations. Its privacy policy places it in the team.blue group of brands and subsidiaries. Registered in the Bratislava III commercial register, section Sro, file 63270/B; company ID 36 421 928 per the terms. The team.blue release says team.blue announced the acquisition of Loopia Group and lists Websupport among its local brands."
 sources:
+  - url: https://news.cision.com/loopia-group-ab/r/loopia-group-joins-team-blue,c3986789
+    updated_at: 2026-12-17
   - url: https://www.websupport.sk/obchodne-podmienky/
     updated_at: 2026-12-17

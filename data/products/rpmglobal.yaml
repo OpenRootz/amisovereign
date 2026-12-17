@@ -11,9 +11,9 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: none
-self_hostable: true
+self_hostable: false
 data_export: unknown
-notes: Acquired by Caterpillar (completion stated on the vendor site; reported February 2026).
+notes: "Acquired by Caterpillar (completion stated on the vendor site; reported February 2026). Not stated in the cited sources whether the software can be run on the customer's own infrastructure."
 sources:
   - url: https://www.rpmglobal.com/
     updated_at: 2026-11-25

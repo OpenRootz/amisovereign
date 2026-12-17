@@ -4,4 +4,7 @@ country: DE
 kind: company
 website: https://nextcloud.com
 sources:
+  - url: https://nextcloud.com/impressum/
+    updated_at: 2026-12-17
   - url: https://en.wikipedia.org/wiki/Nextcloud
+    updated_at: 2026-12-17

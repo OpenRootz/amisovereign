@@ -20,7 +20,7 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: The client DPA lists Microsoft Ireland Operations Limited as cloud infrastructure provider for hosting, storage and processing, with EU as location of processing. The privacy policy and security overview state no storage location.
+notes: The client DPA lists Microsoft Ireland Operations Limited as cloud infrastructure provider for hosting, storage and processing, with EU as the listed location; the row names \"hosting, storage, and processing\" for end-customer data. The privacy policy and security overview state no storage location.
 sources:
   - url: https://www.channelengine.com/privacy-policy/
     updated_at: "2026-12-17"

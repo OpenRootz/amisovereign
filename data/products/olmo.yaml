@@ -1,0 +1,23 @@
+id: olmo
+name: OLMo
+categories:
+  - ai
+types:
+  - ai-models
+kind: software
+operator: allen-institute-for-ai
+website: https://allenai.org/olmo
+description: Ai2's fully open OLMo language models.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: Apache-2.0
+self_hostable: true
+data_export: unknown
+notes: Olmo 3 (November 2025) and Olmo 3.1 (December 2025) are published under Apache-2.0. The model card says they are pre-trained on the Dolma 3 dataset and post-trained on the Dolci datasets, and that Ai2 releases all code, checkpoints and training details, so training data and code are published.
+sources:
+  - url: https://huggingface.co/allenai/Olmo-3.1-32B-Think
+    updated_at: "2026-12-17"
+  - url: https://en.wikipedia.org/wiki/Allen_Institute_for_AI
+    updated_at: "2026-12-17"

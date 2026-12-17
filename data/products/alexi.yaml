@@ -13,6 +13,7 @@ open_source: none
 self_hostable: false
 data_export: unknown
 notes: "Press releases say Alexi Private Cloud offers regional data residency and Alexi Containers is self-hosted for large firms, but no country or hosting provider is named. The privacy pages and /security page state no storage location, and no sub-processor list is published. Azure and AWS appear only as integration partners in a secondary source. Hosting is not recorded."
+related: [alexi-containers]
 sources:
   - url: https://www.businesswire.com/news/home/20241022919279/en
     updated_at: 2026-11-25

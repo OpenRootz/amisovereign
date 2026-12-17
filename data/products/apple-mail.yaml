@@ -12,7 +12,9 @@ encryption: transport
 open_source: none
 self_hostable: true
 data_export: unknown
-notes: "Runs on the user's device and works with third-party accounts over IMAP and OAuth; mailbox data is held by the provider, not by Apple. Apple does not route third-party accounts through iCloud."
+notes: "The Mail User Guide says 'Set up Mail and start sending, receiving, and managing all your email accounts from one app'. Runs on the user's device and works with third-party accounts over IMAP and OAuth; mailbox data is held by the provider, not by Apple. Apple does not route third-party accounts through iCloud."
 sources:
+  - url: https://support.apple.com/guide/mail/welcome/mac
+    updated_at: 2026-12-17
   - url: https://support.apple.com/en-gw/102088
     updated_at: 2026-12-17

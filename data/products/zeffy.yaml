@@ -12,12 +12,12 @@ dependencies:
     role: hosting
     data: content
     notes: Organization and donor data on Amazon RDS in Canada (ca-central-1); images on S3 in Canada, with some form-description images stored in the US.
-    sources: [{ url: https://docs.zeffy.com/org/securite/untitled-1.md, updated_at: 2026-11-25 }]
+    sources: [{ url: https://support.zeffy.com/data-privacy-and-security-at-zeffy-protecting-user-donor-and-account-data-fou67, updated_at: 2026-12-17 }]
   - org: stripe
     role: payments
     data: none
     notes: Payments via Stripe Connect; Zeffy states it holds no card data.
-    sources: [{ url: https://docs.zeffy.com/org/securite/untitled-1.md, updated_at: 2026-11-25 }]
+    sources: [{ url: https://support.zeffy.com/data-privacy-and-security-at-zeffy-protecting-user-donor-and-account-data-fou67, updated_at: 2026-12-17 }]
 encryption: at-rest
 open_source: none
 self_hostable: false
@@ -25,7 +25,7 @@ data_export: unknown
 brands: [Simplyk]
 notes: Contracting entity is 9355-0861 Québec Inc. for Canadian organizations and Simplyk, Inc. (Delaware) for US organizations.
 sources:
-  - url: https://docs.zeffy.com/org/securite/untitled-1.md
-    updated_at: 2026-11-25
+  - url: https://support.zeffy.com/data-privacy-and-security-at-zeffy-protecting-user-donor-and-account-data-fou67
+    updated_at: 2026-12-17
   - url: https://zeffy.hc.ferndesk.com/terms-and-conditions-of-use-3pvmw
     updated_at: 2026-11-25

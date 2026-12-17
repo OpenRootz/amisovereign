@@ -1,0 +1,14 @@
+id: dotloop-llc
+name: "dotloop, LLC"
+kind: company
+owners:
+  - org: zillow-group
+    share: "Zillow Group company (stake not stated; acquired 2015)"
+    sources:
+      - url: https://www.dotloop.com/previous-privacy-policy/
+        updated_at: 2026-12-17
+website: https://www.dotloop.com
+notes: "The dotloop privacy policy says it applies to websites operated by dotloop, LLC, including dotloop.com, and that dotloop is a Zillow Group company. Seat and country of incorporation are not stated in the cited sources."
+sources:
+  - url: https://www.dotloop.com/previous-privacy-policy/
+    updated_at: 2026-12-17

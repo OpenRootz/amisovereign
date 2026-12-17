@@ -29,7 +29,7 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Operator Redsift Limited (London), named in the privacy policy. The current sub-processor list says data hosting is by IBM Cloud (UK residency option, UK and Germany processing region) and Microsoft Azure (Netherlands for the EU option, USA for the USA option), so hosting is these countries as customer-choice. AWS (Brand Trust takedown) and Salesforce (support) are listed as dependencies."
+notes: "Operator Redsift Limited (London), named in the privacy policy. The current sub-processor list says data hosting is by IBM United Kingdom Limited (recorded under the IBM org; 'Data hosting and infrastructure: Cloud services provider and data storage', UK residency option, UK and Germany processing region) and Microsoft Azure (Netherlands for the EU option, USA for the USA option), so hosting is these countries as customer-choice. AWS (Brand Trust takedown) and Salesforce (support) are listed as dependencies."
 sources:
   - url: https://redsift.com/subprocessors
     updated_at: 2026-12-02

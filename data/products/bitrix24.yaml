@@ -18,6 +18,7 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+related: [bitrix24-on-premise]
 notes: "Security page: Bitrix24 uses Amazon Web Services to host data in US (Virginia) or the EU (Frankfurt, Germany), and customers choose the region. On-premise editions exist. Privacy policy names Alaio Cloud Limited (Cyprus), Alaio Inc. (US) and Bitrix24 India Private Limited."
 sources:
   - url: https://www.bitrix24.com/security/

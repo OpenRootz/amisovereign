@@ -13,9 +13,11 @@ open_source: full
 license: Apache-2.0
 self_hostable: true
 data_export: unknown
-notes: "The vendor also describes SaaS deployment. The cited pages name no hosting location for that offering."
+notes: "The vendor also describes SaaS deployment. The cited pages name no hosting location for that offering. The company register entry of Anyware Services lists .Ametys, Ametys Campus and Ametys Territorial as its trade names."
 sources:
   - url: https://www.ametys.org
     updated_at: 2026-12-17
   - url: https://sourceforge.net/projects/ametys/
+    updated_at: 2026-12-17
+  - url: https://societeinfo.com/app/recherche/societe/515049831
     updated_at: 2026-12-17

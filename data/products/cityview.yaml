@@ -20,9 +20,9 @@ dependencies:
     sources: [{ url: "https://www.municipalsoftware.com/cloud-solutions/", updated_at: 2026-12-17 }]
 encryption: unknown
 open_source: none
-self_hostable: false
+self_hostable: true
 data_export: unknown
-notes: "Division of N. Harris Computer Corporation, wholly owned by Constellation Software. CityView offers a cloud-hosted, vendor-managed option alongside on-premise hosting. Its cloud solutions page says the cloud services are backed by hosting providers Azure and Expedient, with customer data stored in data centers in the USA or Canada; it does not say which provider runs which site. A press release says CityView's cloud offerings 'provide a secure haven for municipal data' and that 'Our state-of-the-art data centers, strategically located across the U.S. and Canada, ensure robust protection against cyber threats.' This is read as storage for the cloud offering, so hosting is CA and US. The wording is marketing and not a per-customer statement. No sub-processor list or other data-location statement is published."
+notes: "Division of N. Harris Computer Corporation, wholly owned by Constellation Software. CityView offers a cloud-hosted, vendor-managed option alongside on-premise hosting. Its cloud solutions page says the cloud services are backed by hosting providers Azure and Expedient, with customer data stored in data centers in the USA or Canada; it does not say which provider runs which site. A press release says CityView's cloud offerings 'provide a secure haven for municipal data' and that 'Our state-of-the-art data centers, strategically located across the U.S. and Canada, ensure robust protection against cyber threats.' This is read as storage for the cloud offering, so hosting is CA and US. The wording is marketing and not a per-customer statement. No sub-processor list or other data-location statement is published. CityView's technology page says its installed, on-premise solution is the choice for municipalities who want to deploy the solution in-house."
 sources:
   - url: https://www.municipalsoftware.com/
     updated_at: 2026-11-25
@@ -30,3 +30,5 @@ sources:
     updated_at: 2026-12-17
   - url: https://www.municipalsoftware.com/press-release/safeguarding-municipalities-cityviews-cybersecurity-solutions
     updated_at: 2026-12-05
+  - url: https://www.municipalsoftware.com/cityview-technology/
+    updated_at: 2026-12-17

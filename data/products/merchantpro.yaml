@@ -12,7 +12,9 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Operator is derived from the terms, which name SC ShopMania Net SRL as owner of the MerchantPro trademarks. Terms say no personal data is transferred outside the EEA without consent (art. 3.9), which is a restriction, not a statement of hosting location, so hosting is not recorded. No MerchantPro sub-processor list is published."
+notes: "The privacy policy says 'SHOPMANIA NET SRL este Operator al datelor cu caracter personal' (Str. Marasesti nr. 19, Ploiesti) and refers to 'Serviciile MerchantPro oferite de SHOPMANIA NET SRL'; the terms name SC ShopMania Net SRL as owner of the MerchantPro trademarks. Terms say no personal data is transferred outside the EEA without consent (art. 3.9), which is a restriction, not a statement of hosting location, so hosting is not recorded. No MerchantPro sub-processor list is published."
 sources:
+  - url: https://www.merchantpro.ro/politica-confidentialitate
+    updated_at: 2026-12-17
   - url: https://merchantpro.ro/termeni-utilizare
     updated_at: 2026-12-01

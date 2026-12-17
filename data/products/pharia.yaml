@@ -1,0 +1,21 @@
+id: pharia
+name: Pharia
+categories:
+  - ai
+types:
+  - ai-models
+kind: software
+operator: aleph-alpha-gmbh
+website: https://aleph-alpha.com
+description: Aleph Alpha's Pharia language models.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+related: [aleph-alpha]
+notes: Pharia-1-LLM-7B (August 2024) weights are published on Hugging Face under the Open Aleph License, which limits use to non-commercial research and education; customers get weights and runtime for commercial on-premise use under separate agreements. Training data is not published. Aleph Alpha's combination with Cohere was signed in September 2026.
+sources:
+  - url: https://huggingface.co/Aleph-Alpha/Pharia-1-LLM-7B-control
+    updated_at: "2026-12-17"

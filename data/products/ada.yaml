@@ -11,20 +11,20 @@ dependencies:
   - org: aws
     role: hosting
     data: content
-    sources: [{ url: https://www.ada.cx/legal/subprocessors/, updated_at: 2026-11-25 }]
+    sources: [{ url: https://www.ada.cx/legal/subprocessors/, updated_at: 2026-12-17 }]
   - org: openai
     role: ai
     data: content
-    sources: [{ url: https://www.ada.cx/legal/subprocessors/, updated_at: 2026-11-25 }]
+    sources: [{ url: https://www.ada.cx/legal/subprocessors/, updated_at: 2026-12-17 }]
   - org: anthropic
     role: ai
     data: content
-    sources: [{ url: https://www.ada.cx/legal/subprocessors/, updated_at: 2026-11-25 }]
+    sources: [{ url: https://www.ada.cx/legal/subprocessors/, updated_at: 2026-12-17 }]
   - org: twilio
     role: other
     data: content
     notes: Voice, SMS, WhatsApp and Messenger channels.
-    sources: [{ url: https://www.ada.cx/legal/subprocessors/, updated_at: 2026-11-25 }]
+    sources: [{ url: https://www.ada.cx/legal/subprocessors/, updated_at: 2026-12-17 }]
 encryption: unknown
 open_source: none
 self_hostable: false
@@ -32,6 +32,6 @@ data_export: unknown
 notes: Europe storage option (country not named in source, recorded as EU) applies only to customers enrolled in Ada's Europe data storage option; otherwise the privacy policy states processing in Canada, the United States and elsewhere. Sub-processor locations are listed as USA, Canada or Europe for several vendors.
 sources:
   - url: https://ada.cx/privacy
-    updated_at: 2026-11-25
+    updated_at: 2026-12-17
   - url: https://www.ada.cx/legal/subprocessors/
-    updated_at: 2026-11-25
+    updated_at: 2026-12-17

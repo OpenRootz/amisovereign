@@ -3,9 +3,18 @@ name: Apptegy, Inc.
 country: US
 kind: company
 website: https://www.apptegy.com
-notes: "Little Rock, Arkansas (per secondary sources). Investors per PitchBook and a secondary source: JMI Equity and Five Elms Capital; sources conflict and give no verified stake, so no owner is recorded. The privacy page is not covered by the cited sources."
+owners:
+  - org: jmi-equity
+    share: "presumed majority (JMI portfolio page and PitchBook name JMI as investor; stake not stated)"
+    certainty: presumed
+    sources:
+      - url: https://www.jmi.com/portfolio/apptegy/
+        updated_at: 2026-12-17
+      - url: https://pitchbook.com/profiles/company/83047-87
+        updated_at: 2024-11-08
+notes: "Little Rock, Arkansas (per secondary sources). JMI lists Apptegy as a current portfolio company with investment year 2023 and focus area Education; the page does not state a stake. PitchBook and a secondary source name JMI Equity and Five Elms Capital as investors. The privacy page is not covered by the cited sources."
 sources:
   - url: https://pitchbook.com/profiles/company/83047-87
-    updated_at: 2026-12-01
+    updated_at: 2024-11-08
   - url: https://arkansasedc.com/case-studies/detail/aedc-apptegy
     updated_at: 2026-12-01

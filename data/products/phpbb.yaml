@@ -13,7 +13,10 @@ open_source: full
 license: GPL-2.0
 self_hostable: true
 data_export: unknown
+notes: "The phpBB repository README describes running an installation on a local server and lists the licence as GNU General Public License v2."
 sources:
+  - url: https://github.com/phpbb/phpbb
+    updated_at: 2026-12-17
   - url: https://en.wikipedia.org/wiki/Phpbb
     updated_at: 2026-12-02
   - url: https://find-and-update.company-information.service.gov.uk/company/06802736

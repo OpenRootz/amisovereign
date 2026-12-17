@@ -7,7 +7,12 @@ operator: timing-software-gmbh
 website: https://timingapp.com
 description: Automatic time tracking app for Mac.
 hosting: []
-dependencies: []
+dependencies:
+  - org: google
+    role: sync
+    data: content
+    notes: Optional Timing Sync, Google Cloud servers in Frankfurt.
+    sources: [{ url: https://timingapp.com/privacy, updated_at: 2026-12-17 }]
 encryption: unknown
 open_source: none
 self_hostable: true

@@ -12,9 +12,10 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Hosting is not stated for the general Mitel product. MiCloud Connect (now MiCloud by RingCentral) hosting regions are not documented. A Mitel Secure Cloud document says data is stored and processed in a Frankfurt, Germany data centre on Oracle Cloud Infrastructure, but that applies to one offering only. A Mitel Secure Cloud retention schedule (EEA, UK, US) and a MiCloud Flex Google Cloud guideline likewise concern other offerings. An AWS case study names no region. Mitel product DPA annexes (Unify Phone, Zoom resale) name internal support entities with no storage region. Hosting is not recorded. Ownership changed to lenders in June 2025 after Chapter 11."
+related: [mivoice-business]
+notes: "Hosting is not stated for the general Mitel product. MiCloud Connect (now MiCloud by RingCentral) hosting regions are not documented. A Mitel Secure Cloud document says data is stored and processed in a Frankfurt, Germany data centre on Oracle Cloud Infrastructure, but that applies to one offering only. A Mitel Secure Cloud retention schedule (EEA, UK, US) and a MiCloud Flex Google Cloud guideline likewise concern other offerings. An AWS case study names no region. Mitel product DPA annexes (Unify Phone, Zoom resale) name internal support entities with no storage region. Hosting is not recorded. Ownership changed to lenders in June 2025 after Chapter 11. MiVoice Business, the on-premises phone system, is a separate entry."
 sources:
   - url: https://www.mitel.com/about/financial-restructuring
-    updated_at: 2026-11-25
+    updated_at: 2026-12-17
   - url: https://www.mitel.com/products/mitel-secure-cloud
-    updated_at: 2026-11-26
+    updated_at: 2026-12-17

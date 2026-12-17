@@ -1,0 +1,21 @@
+id: alexi-containers
+name: Alexi Containers
+categories: [legal]
+types: [legal-ai]
+kind: software
+operator: alexi
+website: https://www.alexi.com
+description: Private, self-hosted deployment of the Alexi legal AI platform for large law firms.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+related: [alexi]
+notes: "A Business Wire release of 14 January 2025 announces Alexi Containers as a private, self-hosted AI solution for large law firms. Alexi's current deployment page describes only Alexi Core (secure SaaS) and Alexi Advanced (a fully isolated private environment for each firm) and does not name Containers. The hosted service is covered by the Alexi entry."
+sources:
+  - url: https://www.businesswire.com/news/home/20250114034843/en
+    updated_at: 2026-12-17
+  - url: https://alexi.com/ai-engine/deployment-options
+    updated_at: 2026-12-17

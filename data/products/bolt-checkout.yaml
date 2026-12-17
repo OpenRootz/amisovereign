@@ -16,6 +16,6 @@ data_export: unknown
 notes: "The checkout page says shopper PII is tokenized and securely stored, but names no region or country. The boltapp.com privacy policy names no storage location and only describes safeguards for data sent outside the EEA, UK and Switzerland. No sub-processor list is published and no GDPR notice gives hosting details. The earlier bolt.com domain was a different site (redirect to bolt.eu). Hosting is not recorded."
 sources:
   - url: https://www.boltapp.com/privacy
-    updated_at: 2026-12-02
+    updated_at: 2026-12-17
   - url: https://www.boltapp.com/checkout
-    updated_at: 2026-12-02
+    updated_at: 2026-12-17

@@ -4,16 +4,20 @@ country: DE
 kind: company
 owners:
   - org: group-one
-    share: "100% via dogado (dogado took over Alfahosting in Oct 2017; dogado is listed as a group.one brand)"
+    share: "via dogado (stake not stated; dogado took over Alfahosting in Oct 2017 and merged into group.one)"
     sources:
       - url: https://www.hosttest.de/artikel/dogado-uebernimmt-alfahosting-1336.html
         updated_at: 2026-12-05
       - url: https://www.group.one/de/news/easyname-and-dogado-join-forces
         updated_at: 2026-12-05
+      - url: https://www.group.one/company/history
+        updated_at: 2026-12-17
+      - url: https://www.hosttest.de/artikel/zusammenschluss-dogado-group-und-group-one
+        updated_at: 2026-12-17
       - url: https://www.group.one/brands
-        updated_at: 2026-12-05
+        updated_at: 2026-12-17
 website: https://www.alfahosting.de
-notes: "Impressum: Alfahosting GmbH, Edmund-von-Lippmann-Strasse 13-15, 06112 Halle (Saale); Amtsgericht Stendal HRB 214733. Impressum does not name shareholders. Chain: dogado took over Alfahosting in October 2017; group.one says alfahosting is part of the dogado group, and lists dogado as a group.one brand."
+notes: "Impressum: Alfahosting GmbH, Edmund-von-Lippmann-Strasse 13-15, 06112 Halle (Saale); Amtsgericht Stendal HRB 214733. Impressum does not name shareholders. Chain: dogado took over Alfahosting in October 2017; the group.one history page lists the acquisition of Alfahosting and says dogado and one.com merged to form group.one; the group.one brands page lists dogado but not Alfahosting. The stake is not stated."
 sources:
   - url: https://www.alfahosting.de/impressum
     updated_at: 2026-12-01

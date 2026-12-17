@@ -7,7 +7,7 @@ kind: service
 operator: microsoft
 website: https://azure.microsoft.com
 description: Microsoft's cloud platform for compute, storage, databases and managed services, offered in regions worldwide.
-hosting: [US, CA, BR, CL, MX, AU, CN, IN, ID, JP, KR, MY, NZ, TW, AT, BE, DK, FI, FR, DE, GR, IT, NO, PL, ES, SE, CH, GB, IL, QA, AE, SA]
+hosting: [US, CA, BR, CL, MX, AU, CN, IN, ID, JP, KR, MY, NZ, TW, AT, BE, DK, FI, FR, DE, GR, IT, "NO", PL, ES, SE, CH, GB, IL, QA, AE, SA]
 hosting_mode: customer-choice
 dependencies: []
 encryption: at-rest

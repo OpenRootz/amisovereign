@@ -1,0 +1,19 @@
+id: datacamp-limited
+name: DataCamp Limited
+country: GB
+kind: company
+owners:
+  - org: overkill-alpha
+    share: "75% or more"
+    sources:
+      - url: https://find-and-update.company-information.service.gov.uk/company/07489096/persons-with-significant-control
+        updated_at: 2026-12-17
+website: https://www.datapacket.com
+notes: "Provides the DataPacket services. Incorporated in England and Wales (company number 07489096), registered office 9 Coldbath Square, London; its terms are governed by English law. Companies House lists the Czech company Overkill Alpha s.r.o. and Zdenek Cendra (resident in the Czech Republic) as persons with significant control, each with 75% or more of shares and voting rights. Not related to the US e-learning company DataCamp, Inc."
+sources:
+  - url: https://www.datapacket.com/terms-and-conditions
+    updated_at: 2026-12-17
+  - url: https://www.datapacket.com/dsa-policy
+    updated_at: 2026-12-17
+  - url: https://find-and-update.company-information.service.gov.uk/company/07489096/persons-with-significant-control
+    updated_at: 2026-12-17

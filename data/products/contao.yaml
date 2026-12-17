@@ -10,9 +10,12 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: full
+license: LGPL-3.0
 self_hostable: true
 data_export: unknown
-notes: "The licence is not stated on a primary page. The association's legal notice gives a Swiss address."
+notes: 'The Contao repository README says "Contao is licensed under the terms of the LGPLv3." The association''s legal notice gives a Swiss address.'
 sources:
+  - url: https://github.com/contao/contao
+    updated_at: 2026-12-17
   - url: https://www.contao.org/en/legal-notice.html
     updated_at: 2026-12-01

@@ -1,5 +1,5 @@
 id: bpost
-name: bpost (Belgian Post Group member)
+name: Bpost SA
 country: BE
 kind: company
 owners:
@@ -10,7 +10,9 @@ owners:
       - url: https://en.wikipedia.org/wiki/Bpost
         updated_at: 2026-12-01
 website: https://www.bpost.be
-notes: "Listed on Euronext Brussels. Wikipedia infobox gives the Belgian State 50.01% via bnode group; the same article mentions a 2006 plan with Post Danmark and CVC that is not reconciled. Legal form and exact legal name not confirmed."
+notes: "Listed on Euronext Brussels. Wikipedia infobox gives the Belgian State 50.01% via bnode group; the same article mentions a 2006 plan with Post Danmark and CVC that is not reconciled. The bpost privacy statement names the controller as Bpost SA, a limited liability company under public law with registered offices at Anspach Boulevard 1 box 1, 1000 Brussels."
 sources:
+  - url: https://www.bpost.be/privacy
+    updated_at: 2026-12-17
   - url: https://en.wikipedia.org/wiki/Bpost
     updated_at: 2026-12-01

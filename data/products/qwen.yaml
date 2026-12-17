@@ -1,0 +1,25 @@
+id: qwen
+name: Qwen
+brands: [Qwen3.8, Qwen4, Qwen3.6, Qwen3.5]
+categories: [ai]
+types: [ai-models]
+kind: software
+operator: alibaba-group
+website: https://qwen.ai
+description: Open-weight language and multimodal model family from Alibaba Cloud.
+dependencies: []
+hosting: []
+encryption: unknown
+self_hostable: true
+data_export: unknown
+open_source: none
+notes: "Weights are on Hugging Face under different licences by model. Qwen4-35B-A3B (December 2026) is listed as Apache-2.0. Qwen3.8-2.4T-A95B (August 2026) uses the qwen3.8-max licence, which requires a separate licence for model-as-a-service businesses above US$50 million revenue and prominent model naming above 100 million monthly users or US$20 million monthly revenue. Training data and code are not published in the cited sources. Alibaba Cloud also runs a hosted Qwen API and chat service, not recorded as a separate entry. Alibaba Group Holding Limited is on the US DoD Section 1260H list."
+sources:
+  - url: https://huggingface.co/Qwen
+    updated_at: 2026-12-17
+  - url: https://huggingface.co/Qwen/Qwen4-35B-A3B
+    updated_at: 2026-12-17
+  - url: https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B/blob/main/LICENSE
+    updated_at: 2026-12-17
+  - url: https://www.alibabacloud.com/en/solutions/generative-ai/qwen
+    updated_at: 2026-12-17

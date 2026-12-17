@@ -3,8 +3,10 @@ name: Positive Group France SAS
 country: "FR"
 kind: company
 website: https://www.sarbacane.com
-notes: "Publisher named on the Sarbacane legal-information page (3 avenue Antoine Pinay, Hem). The Signitic legal notice names SAS Positive Group Lyon at the same address, so the group structure is not fully clear. No controlling owner recorded."
+notes: "The North Data register page lists 'Positive Group France SAS', legal form SAS, seat 3 Avenue Antoine Pinay, 59510 Hem. Publisher named on the Sarbacane legal-information page (3 avenue Antoine Pinay, Hem). The Signitic legal notice names SAS Positive Group Lyon at the same address, so the group structure is not fully clear. No controlling owner recorded."
 sources:
+  - url: https://www.northdata.com/Siren+509568598
+    updated_at: 2026-12-17
   - url: https://sarbacane.com/en/legal-information
     updated_at: 2026-12-01
   - url: https://www.tipimail.com/

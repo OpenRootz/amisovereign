@@ -6,7 +6,7 @@ kind: service
 operator: jotta
 website: https://www.jottacloud.com/en/
 description: Cloud storage and backup service from Norway.
-hosting: [NO]
+hosting: ["NO"]
 dependencies: []
 encryption: unknown
 open_source: none

@@ -22,6 +22,6 @@ data_export: unknown
 notes: "The privacy policy says League is headquartered in Canada, has an office in the US and uses third-party providers in these and other countries, so personal information may be transferred to Canada, the US and other countries. It also says League Corp 'operates League's services within the United States', which is not a storage statement. An archived privacy page says League 'may process personal information in the United States' and that information 'may be transferred to, processed, stored' there, which is may-wording. The help-centre FAQs name no storage location. A regional host, app.au.league.com, exists but is not a storage statement. No hosting provider is named, and the AWS dependency is weak. No sub-processor list is published. Hosting is not recorded."
 sources:
   - url: https://www.league.com/privacy-policy
-    updated_at: 2026-11-25
+    updated_at: 2026-12-17
   - url: https://web.archive.org/web/20260429155339/https://league.com/privacy-policy/
     updated_at: 2026-04-29

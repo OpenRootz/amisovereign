@@ -14,7 +14,7 @@ dependencies:
     data: content
     sources:
       - url: https://www.resolver.com/legal/subprocessors/
-        updated_at: 2026-12-02
+        updated_at: 2026-12-17
 encryption: unknown
 open_source: none
 self_hostable: false
@@ -22,8 +22,8 @@ data_export: unknown
 notes: "Toronto-headquartered. Owned by Kroll since March 2022. The sub-processor list names AWS as cloud hosting with data residency as specified in an Order Form, with no country stated; AWS is recorded as a dependency. The help article 'Data Region' says the region is shown in the application but names no country. The Pendo FAQ (Pendo is an analytics tool, not the product) says Pendo data is stored in the United States. Archived privacy pages date from 2018 only. Hosting is not recorded."
 sources:
   - url: https://www.resolver.com/legal/subprocessors/
-    updated_at: 2026-12-02
+    updated_at: 2026-12-17
   - url: https://www.kroll.com/en/newsroom/kroll-acquires-resolver-leader-risk-intelligence-technology
     updated_at: 2026-11-25
   - url: https://www.resolver.com/about-us/news/klass-capital-acquires-resolver/
-    updated_at: 2026-11-25
+    updated_at: 2026-12-17

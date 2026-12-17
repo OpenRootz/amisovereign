@@ -1,9 +1,11 @@
 id: greengeeks
-name: GreenGeeks
+name: GreenGeeks LLC
 country: US
 kind: company
-notes: "Founder-led hosting company per its own pages; no controlling owner documented in the cited sources. Headquarters conflicts: Wilmington DE or Santa Monica CA, depending on the source. Country set to US from the company's English pages; legal seat not confirmed. Legal entity name not confirmed."
+notes: 'Founder-led hosting company per its own pages; no controlling owner documented in the cited sources. Headquarters conflicts: Wilmington DE or Santa Monica CA, depending on the source. Country set to US from the company''s English pages; legal seat not confirmed. The privacy policy says "GreenGeeks LLC, is referred to in this document as (GreenGeeks)".'
 sources:
+  - url: https://www.greengeeks.com/legal/privacy/
+    updated_at: 2026-12-17
   - url: https://www.greengeeks.com/about
     updated_at: 2026-12-01
   - url: https://www.greengeeks.com/

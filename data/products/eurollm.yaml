@@ -1,0 +1,24 @@
+id: eurollm
+name: EuroLLM
+categories:
+  - ai
+types:
+  - ai-models
+kind: software
+website: https://eurollm.io
+description: Open European multilingual language models from a university and company consortium.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: Apache-2.0
+self_hostable: true
+data_export: unknown
+notes: "EuroLLM-22B (late 2025), EuroLLM-9B and EuroLLM-1.7B (2026) and EuroLLM1.5-9B (July 2026) are published on Hugging Face under Apache-2.0. Partners named on the project site: Instituto Superior Tecnico, University of Edinburgh, Instituto de Telecomunicacoes, Universite Paris-Saclay, Unbabel, Sorbonne University, Naver Labs and University of Amsterdam. Funding: Horizon Europe, the European Research Council and EuroHPC. No single operating legal entity is named. Training data is not published."
+sources:
+  - url: https://eurollm.io/
+    updated_at: "2026-12-17"
+  - url: https://huggingface.co/utter-project/EuroLLM-22B-Instruct-2512
+    updated_at: "2026-12-17"
+  - url: https://huggingface.co/utter-project/EuroLLM1.5-9B-Base
+    updated_at: "2026-12-17"

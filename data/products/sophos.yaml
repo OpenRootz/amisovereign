@@ -17,6 +17,6 @@ data_export: unknown
 notes: "Hosting list is taken from Sophos announcements and a community support reply (blog posts from several years ago; the region list may be outdated). No sub-processor list is available, so dependencies are not recorded. Account region is chosen at creation."
 sources:
   - url: https://www.sophos.com/en-gb/blog/new-sophos-central-data-center-is-now-live-in-australia
-    updated_at: 2026-11-25
+    updated_at: 2026-12-17
   - url: https://www.sophos.com/en-gb/blog/the-sophos-central-uae-region-is-now-live
-    updated_at: 2026-11-25
+    updated_at: 2026-12-17

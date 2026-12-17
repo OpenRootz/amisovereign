@@ -24,7 +24,7 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Hosting US and the three cloud dependencies come from an archived copy (2026) of xAI's subprocessor list, whose Location column lists US for cloud infrastructure; the archived page is branded SpaceXSI. Wikipedia says Grok is developed by SpaceXAI, a SpaceX subsidiary since 2026. Consumer data storage regions are not stated in any source."
+notes: "Hosting US and the three cloud dependencies come from an archived copy (2026) of xAI's subprocessor list, whose Location column lists US for cloud infrastructure; the archived page is branded SpaceXSI. Wikipedia says Grok is developed by SpaceXAI, a SpaceX subsidiary since 2026. Consumer data storage regions are not stated in any source. The current Grok models are offered as a service; xAI published the weights of the older Grok 2 (trained in 2024) on Hugging Face under the Grok 2 Community License Agreement, and Grok-1 under Apache-2.0 (March 2024)."
 sources:
   - url: https://en.wikipedia.org/wiki/Grok
     updated_at: 2026-11-25
@@ -32,3 +32,7 @@ sources:
     updated_at: 2026-11-25
   - url: "https://web.archive.org/web/20261105204204/https://x.ai/legal/subprocessor-list"
     updated_at: 2026-11-05
+  - url: https://huggingface.co/xai-org/grok-2
+    updated_at: 2026-12-17
+  - url: https://huggingface.co/xai-org/grok-1
+    updated_at: 2026-12-17

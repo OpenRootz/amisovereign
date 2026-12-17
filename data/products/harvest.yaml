@@ -21,7 +21,10 @@ dependencies:
   - org: aws
     role: hosting
     data: content
-    sources: [{ url: "https://support.getharvest.com/hc/en-us/articles/360048685851-Security-FAQ", updated_at: 2026-11-26 }]
+    sources:
+      - { url: "https://trust.getharvest.com/controls", updated_at: 2026-12-17 }
+      - { url: "https://www.getharvest.com/privacy-policy/subprocessors", updated_at: 2026-12-17 }
+      - { url: "https://support.getharvest.com/hc/en-us/articles/360048685851-Security-FAQ", updated_at: 2026-11-26 }
 encryption: unknown
 open_source: none
 self_hostable: false

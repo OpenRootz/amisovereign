@@ -7,7 +7,7 @@ kind: service
 operator: mistral-ai
 website: https://mistral.ai
 description: French AI company's chat assistant Le Chat and model API platform.
-hosting: [FR, NL, BE, SE, NO, US]
+hosting: [FR, NL, BE, SE, "NO", US]
 dependencies:
   - org: microsoft
     role: hosting
@@ -25,6 +25,7 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+related: [mistral-open-models]
 notes: "Hosting countries are approximate, from the sub-processor list locations; no single country stated. Mistral's Help Center says data is hosted in the European Economic Area by default and customers may explicitly use the US API endpoint (processed in the US); some features transfer data to sub-processors outside the EU."
 sources:
   - url: https://trust.mistral.ai/subprocessors

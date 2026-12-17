@@ -12,7 +12,7 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Acquired by Global Payments from GTCR and FIS; closed 12 January 2026 per press reports. The earlier Worldpay, Inc. under Vantiv/FIS is the same brand lineage. The privacy policy (privacy.worldpay.com/policies/en) names no storage location. The Worldpay DPA (PDF, June 2025) refers to a sub-processor list in the client portal, which is not public. The API 'storedCredentials' element is a card-on-file flag, not a location. Hosting locations are not documented in public sources."
+notes: "Acquired by Global Payments from GTCR and FIS; closed 12 January 2026 per press reports. The current legal pages carry the name Worldpay LLC; the earlier Worldpay, Inc. under Vantiv/FIS is the same brand lineage. The privacy policy (privacy.worldpay.com/policies/en) names no storage location. The Worldpay DPA (PDF, June 2025) refers to a sub-processor list in the client portal, which is not public. The API 'storedCredentials' element is a card-on-file flag, not a location. Hosting locations are not documented in public sources."
 sources:
   - url: https://www.ffnews.com/news/gtcr-completes-sale-of-worldpay-to-global-payments
     updated_at: 2026-12-01

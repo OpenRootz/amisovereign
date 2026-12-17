@@ -1,0 +1,44 @@
+id: decap-turbo
+name: Decap Turbo
+categories:
+  - cms
+types:
+  - headless-cms
+kind: service
+operator: pm-poslovni-mediji
+website: https://decapcms.org/turbo/
+description: Paid managed hosting layer for Decap CMS with hosted authentication, roles and a database-backed content store.
+hosting: [IE]
+dependencies:
+  - org: supabase
+    role: hosting
+    data: content
+    notes: Authentication and application database, hosted in the EU (Ireland).
+  - org: netlify
+    role: hosting
+    data: content
+    notes: Hosts the application and sees every request.
+  - org: brevo
+    role: email-delivery
+    data: metadata
+  - org: anthropic
+    role: support
+    data: metadata
+  - org: paddle
+    role: payments
+    data: none
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [decap-cms]
+notes: "Offered by PM, poslovni mediji d.o.o. (Ljubljana, Slovenia) under Slovenian law. The privacy policy lists Supabase (authentication and application database, database hosted in the EU, Ireland), Netlify (application hosting), Cloudflare (bot protection on signup), Brevo (email), Anthropic (support), Paddle (merchant of record) and Hetzner (visitor statistics on signed-out pages). Turbo stores no media itself: media stays in the customer's Git repository or own S3-compatible bucket. The DPA says traffic is encrypted in transit, the database is encrypted at rest by the provider and site variables flagged as secrets are encrypted at rest; it is not stated whether the Turbo service code is open source. Some features are labelled preview or beta in the terms."
+sources:
+  - url: https://decapcms.org/turbo/
+    updated_at: 2026-12-17
+  - url: https://decapcms.org/turbo/terms/
+    updated_at: 2026-12-17
+  - url: https://decapcms.org/turbo/privacy/
+    updated_at: 2026-12-17
+  - url: https://decapcms.org/turbo/dpa/
+    updated_at: 2026-12-17

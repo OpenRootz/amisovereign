@@ -1,0 +1,24 @@
+id: teuken
+name: Teuken
+categories:
+  - ai
+types:
+  - ai-models
+kind: software
+operator: fraunhofer-gesellschaft
+website: https://opengpt-x.de/en/
+description: Multilingual European language model from the OpenGPT-X project.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: Teuken-7B covers all 24 official EU languages. The current instruct version v0.6 (July 2025) is published under CC-BY-NC-4.0 for non-commercial, research and educational use; the earlier commercial instruct version v0.4 (October 2024) is Apache-2.0. OpenGPT-X was funded by the German Federal Ministry for Economic Affairs and Climate Action from January 2022 to December 2024; partners include Fraunhofer IAIS and IIS, Aleph Alpha, DFKI, IONOS, Forschungszentrum Julich, WDR and others. Training data is not published.
+sources:
+  - url: https://huggingface.co/openGPT-X/Teuken-7B-instruct-v0.6
+    updated_at: "2026-12-17"
+  - url: https://huggingface.co/openGPT-X/Teuken-7B-instruct-commercial-v0.4
+    updated_at: "2026-12-17"
+  - url: https://opengpt-x.de/en/
+    updated_at: "2026-12-17"

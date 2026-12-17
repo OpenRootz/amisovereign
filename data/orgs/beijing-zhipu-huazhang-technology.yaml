@@ -1,0 +1,22 @@
+id: beijing-zhipu-huazhang-technology
+name: Beijing Zhipu Huazhang Technology Co., Ltd.
+aliases: [Zhipu AI, Z.ai, Beijing Knowledge Atlas Technology Co., Ltd.]
+country: CN
+kind: company
+restrictions:
+  - regime: us-bis-entity
+    since: 2025-01-16
+    program: "Export Administration Regulations, Supplement No. 4 to part 744 (90 FR 4619): presumption of denial"
+    reference: "90 FR 4619"
+    sources:
+      - url: https://www.bis.gov/entity-list
+        updated_at: 2026-12-17
+      - url: https://www.govinfo.gov/content/pkg/FR-2025-01-16/html/2025-00704.htm
+        updated_at: 2026-12-17
+website: https://z.ai
+notes: "Listed on the US Entity List on 16 January 2025 with the aliases Zhipu AI and Beijing Knowledge Atlas Technology Co., Ltd.; the same rule lists six affiliates with Zhipu in their names (not recorded here). The company behind the Hong Kong stock listing (code 2513) is Knowledge Atlas Technology Joint Stock Company Limited, renamed Z.AI Co., Ltd. in July 2026; the cited sources do not state how it relates to this entity, so no owner is recorded."
+sources:
+  - url: https://www.govinfo.gov/content/pkg/FR-2025-01-16/html/2025-00704.htm
+    updated_at: 2026-12-17
+  - url: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0601/2026060104110.pdf
+    updated_at: 2026-12-17

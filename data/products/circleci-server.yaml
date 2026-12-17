@@ -1,0 +1,21 @@
+id: circleci-server
+name: CircleCI Server
+categories: [developer]
+types: [ci-cd]
+kind: software
+operator: circleci
+website: https://circleci.com/pricing/server
+description: Self-hosted edition of CircleCI, installed into the customer's own Kubernetes cluster.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+related: [circleci]
+notes: 'CircleCI describes Server as "on-prem or in your private cloud", installed into an existing Kubernetes cluster (GKE, EKS or native Kubernetes) behind the customer''s firewall. CircleCI''s installation documentation says a GitHub OAuth app is set up for authorisation to the server installation. Licence terms and activation checks are not stated in the cited sources. No end of sale is announced in the cited sources. Data location is whatever the operator chooses.'
+sources:
+  - url: https://circleci.com/pricing/server
+    updated_at: 2026-12-17
+  - url: https://circleci.com/docs/server/latest/installation/phase-1-aws-prerequisites/
+    updated_at: 2026-12-17

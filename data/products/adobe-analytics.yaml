@@ -16,8 +16,8 @@ data_export: unknown
 notes: "Adobe's Analytics privacy overview says its three data processing locations, which receive raw data and hold the report suites, are Oregon (US), London (UK) and Singapore. Adobe's hosting page says most solutions run in leading cloud providers' data centers and that locations are provisioned at contract signing; its map is an image. Adobe's privacy policy says main processing locations are the US and India, which is not Analytics-specific and is not recorded as hosting. Use in mainland China needs a regional exception."
 sources:
   - url: https://www.adobe.com/trust/experience-cloud-hosting-locations
-    updated_at: 2026-12-01
+    updated_at: 2026-12-17
   - url: https://www.adobe.com/privacy/policy.html
-    updated_at: 2026-12-01
+    updated_at: 2026-12-17
   - url: https://experienceleague.adobe.com/en/docs/analytics/technotes/privacy/privacy-overview
     updated_at: 2026-12-02

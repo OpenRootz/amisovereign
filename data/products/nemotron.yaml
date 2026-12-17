@@ -1,0 +1,24 @@
+id: nemotron
+name: Nemotron
+categories:
+  - ai
+types:
+  - ai-models
+kind: software
+operator: nvidia
+website: https://developer.nvidia.com/nemotron
+description: NVIDIA's open-weight Nemotron language models.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: Nemotron 3 (for example Nemotron 3 Ultra, 550B parameters with 55B active, June 2026) and Nemotron 3.5 (November 2026) have downloadable weights on Hugging Face. The Ultra model card names the OpenMDW-1.1 licence; other Nemotron repositories are marked "other" or OpenMDW-1.1. OpenMDW is not an OSI-approved licence. The model card lists NVIDIA's pre-training and post-training datasets on Hugging Face.
+sources:
+  - url: https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-NVFP4
+    updated_at: "2026-12-17"
+  - url: https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-SoloSpec
+    updated_at: "2026-12-17"
+  - url: https://openmdw.ai/license/1-1/
+    updated_at: "2026-12-17"

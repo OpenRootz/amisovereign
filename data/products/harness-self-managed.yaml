@@ -1,0 +1,19 @@
+id: harness-self-managed
+name: Harness Self-Managed Enterprise Edition
+categories: [developer]
+types: [ci-cd, feature-flags]
+kind: software
+operator: harness
+website: https://developer.harness.io/docs/self-managed-enterprise-edition/
+description: On-premises edition of the Harness software delivery platform, run on the customer's own infrastructure.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+related: [harness]
+notes: 'Harness describes Self-Managed Enterprise Edition as "an on-premises software delivery solution" for organisations that need full control over their deployment infrastructure. Licence terms, cloud dependencies and end of sale are not stated in the cited sources.'
+sources:
+  - url: https://developer.harness.io/docs/self-managed-enterprise-edition/
+    updated_at: 2026-12-17

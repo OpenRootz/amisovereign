@@ -12,7 +12,8 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Company HQ Galway, Ireland per the SpamTitan site. The homepage names only the Irish trading registration, not a storage location, and no data-location statement is published, so hosting is not recorded. No sub-processor list is published for TitanHQ (the Proofpoint and Trustwave lists belong to other vendors). Product is also sold as an on-premises appliance (not covered)."
+related: [spamtitan-gateway]
+notes: "Company HQ Galway, Ireland per the SpamTitan site. The homepage names only the Irish trading registration, not a storage location, and no data-location statement is published, so hosting is not recorded. No sub-processor list is published for TitanHQ (the Proofpoint and Trustwave lists belong to other vendors). The on-premises SpamTitan Gateway is listed as a separate entry."
 sources:
   - url: https://www.spamtitan.com/
     updated_at: 2026-12-02

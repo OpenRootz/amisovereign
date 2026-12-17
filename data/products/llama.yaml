@@ -1,0 +1,24 @@
+id: llama
+name: Llama
+categories:
+  - ai
+types:
+  - ai-models
+kind: software
+operator: meta-platforms
+website: https://www.llama.com
+description: Meta's open-weight Llama language models.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: 'Llama 4 Scout and Maverick (April 2025) are the latest Llama releases; Llama 3.1, 3.2 and 3.3 (2024) remain available. Weights are downloadable under the Llama 4 Community License Agreement (effective 5 April 2025), which is not an OSI licence: licensees whose products had more than 700 million monthly active users must request a licence from Meta, "Built with Llama" must be displayed, and the agreement is governed by California law. Training data is not published. Wikipedia reports that Meta Superintelligence Labs released Muse Spark in April 2026 as the replacement for Llama in Meta''s chatbots. Meta''s hosted Meta AI assistant is not listed separately.'
+sources:
+  - url: https://dev.meta.ai/llama/llama4/license/
+    updated_at: "2026-12-17"
+  - url: https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct
+    updated_at: "2026-12-17"
+  - url: https://en.wikipedia.org/wiki/Llama_(language_model)
+    updated_at: "2026-12-17"

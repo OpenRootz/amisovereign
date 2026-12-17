@@ -1,8 +1,10 @@
 id: marondo-capital
-name: Marondo Capital AG
+name: Marondo Capital GmbH
 country: DE
 kind: company
-notes: "Munich-based private equity firm. Legal form not confirmed. Holds majority of OXID eSales AG since 2019 per 2019 deal coverage; current holding not confirmed."
+notes: "Munich-based private equity firm. Imprint names Marondo Capital GmbH, Amtsgericht München HRB 224042, Nymphenburger Straße 4, 80335 München. Holds majority of OXID eSales AG since 2019 per 2019 deal coverage; current holding not confirmed."
 sources:
+  - url: https://www.marondo.com/impressum
+    updated_at: 2026-12-17
   - url: https://www.heuking.de/de/news-events/aktuelle-meldungen/artikel/marondo-capital-erwirbt-mehrheit-an-der-oxid-esales-ag.html
     updated_at: 2026-12-17

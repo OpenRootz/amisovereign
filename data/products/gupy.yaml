@@ -13,9 +13,10 @@ dependencies:
     data: content
     sources: [{ url: "https://www.gupy.io/politica-de-privacidade", updated_at: 2026-12-01 }]
   - org: hubspot
-    role: hosting
+    role: other
     data: content
-    sources: [{ url: "https://www.gupy.io/politica-de-privacidade", updated_at: 2026-12-01 }]
+    notes: "Named in the privacy policy as a platform for relationship and commercial processes holding site contacts' data, not as hosting of the Gupy product."
+    sources: [{ url: "https://www.gupy.io/politica-de-privacidade", updated_at: 2026-12-17 }]
   - org: aws
     role: hosting
     data: content

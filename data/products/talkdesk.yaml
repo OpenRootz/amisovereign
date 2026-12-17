@@ -6,14 +6,14 @@ kind: service
 operator: talkdesk
 website: https://www.talkdesk.com
 description: Cloud contact centre platform for customer service and sales teams.
-hosting: [US, CA, AU, GB]
+hosting: [US, EU, CA, AU, GB]
 hosting_mode: customer-choice
 dependencies: []
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: Europe is an offered option (no country named). Default processing and storage in the United States; customers can choose processing facilities in Europe, Canada, Australia and the UK. Sub-processor list is available on request only, so none are recorded.
+notes: "The policy says 'by default, Talkdesk processes and stores personal data in the United States' and that customers can choose other processing facilities ('such as Europe, Canada, Australia and the United Kingdom'); Europe is recorded as EU because no country is named. Canada, Australia and the UK are named as selectable regions only; storage there is not separately stated. Sub-processor list is available on request only, so none are recorded."
 sources:
   - url: https://www.talkdesk.com/privacy-policy/
-    updated_at: 2026-11-25
+    updated_at: 2026-12-17

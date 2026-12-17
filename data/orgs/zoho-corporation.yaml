@@ -3,7 +3,11 @@ name: Zoho Corporation Pvt. Ltd.
 country: IN
 kind: company
 website: https://www.zoho.com
-notes: "Privately held; founder-family controlled (Vembu family). Sources disagree on stake split, so no parent set."
+notes: "Listed as a private company on Wikipedia. Press reports put the stakes of Radha Vembu at 47.8% and Sekar Vembu at 35.2%, siblings of co-founder Sridhar Vembu (Sridhar Vembu denies transferring shares to them); the split is disputed, so no parent set."
 sources:
+  - url: https://en.wikipedia.org/wiki/Zoho_Corporation
+    updated_at: 2026-12-17
+  - url: https://www.outlookbusiness.com/news/zoho-ceo-sridhar-vembu-denies-allegations-around-ownership-transfer--news-269974
+    updated_at: 2026-12-17
   - url: https://yourstory.com/2024/09/data-centres-at-almost-every-country-zoho-sridhar-vembu-2030
     updated_at: 2026-11-25

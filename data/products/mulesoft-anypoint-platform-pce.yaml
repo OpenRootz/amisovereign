@@ -1,0 +1,24 @@
+id: mulesoft-anypoint-platform-pce
+name: Anypoint Platform Private Cloud Edition
+brands: [Anypoint Platform PCE]
+categories: [automation]
+types: [integration-platform]
+kind: software
+operator: mulesoft
+website: https://docs.mulesoft.com/private-cloud/latest/
+description: Self-hosted MuleSoft control plane for running and managing Mule applications on the customer's own servers.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+related: [mulesoft]
+notes: "MuleSoft documents Anypoint Platform PCE as letting customers 'run and manage Mule apps on your local servers' and as offering 'local MuleSoft control plane functionality'. MuleSoft's hosting overview lists it as a self-hosted control plane, installed and managed within the customer's private network and not hosted by MuleSoft. Salesforce owns MuleSoft. Not stated in the cited sources: licence terms and activation checks."
+sources:
+  - url: https://docs.mulesoft.com/private-cloud/latest/
+    updated_at: 2026-12-17
+  - url: https://docs.mulesoft.com/hosting-home/
+    updated_at: 2026-12-17
+  - url: https://docs.mulesoft.com/control-planes/
+    updated_at: 2026-12-17

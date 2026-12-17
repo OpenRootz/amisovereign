@@ -9,11 +9,13 @@ description: Wallet connection infrastructure (WalletConnect protocol relay and 
 hosting: []
 dependencies: []
 encryption: unknown
-open_source: clients
+open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The WalletConnect protocol is open source; the hosted relay and SDKs are operated by Reown. The terms refer to a separate privacy policy (reown.com/privacy-policy) and name no storage country. The privacy policy names only categories of providers and says personal information 'is stored and/or processed in Europe or where we or our partners, affiliates, and third-party providers maintain facilities', an open-ended list with no single country. A WalletConnect blog naming US and APAC data centres is undated. No sub-processor list is published. Hosting is not recorded."
+notes: "Reown calls itself the core maintainer of the open-source WalletConnect network, but the AppKit and WalletConnect repositories are published under community licences ('This SDK is provided under the [Reown AppKit] Community License', usage limits apply; the WalletConnect monorepo shows 'WalletConnect Community License'), which are not recorded as open source. The hosted relay and SDKs are operated by Reown. The terms refer to a separate privacy policy (reown.com/privacy-policy) and name no storage country. The privacy policy names only categories of providers and says personal information 'is stored and/or processed in Europe or where we or our partners, affiliates, and third-party providers maintain facilities', an open-ended list with no single country. A WalletConnect blog naming US and APAC data centres is undated. No sub-processor list is published. Hosting is not recorded."
 sources:
+  - url: https://github.com/reown-com/appkit
+    updated_at: 2026-12-17
   - url: https://reown.com/terms-of-service
     updated_at: 2026-12-02
   - url: https://reown.com/blog/reown-raises-usd13-million-from-shopify-and-kraken-ventures

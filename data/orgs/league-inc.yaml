@@ -6,7 +6,7 @@ website: https://www.league.com
 notes: Headquartered in Toronto per privacy policy; operates US services via League Corp. No parent or owner stated.
 sources:
   - url: https://www.league.com/privacy-policy
-    updated_at: 2026-11-25
+    updated_at: 2026-12-17
 screening_cleared:
   - { regime: eu, reference: "EU.6778.46", note: "Wagner Group; matched on the alias League" }
   - { regime: eu, reference: "EU.9992.69", note: "Russian League entity; unrelated to the Canadian League Inc." }

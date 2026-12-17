@@ -1,0 +1,21 @@
+id: inkling
+name: Inkling
+categories: [ai]
+types: [ai-models]
+kind: software
+operator: thinking-machines-lab
+website: https://thinkingmachines.ai
+description: Open-weight multimodal mixture-of-experts model from Thinking Machines Lab.
+dependencies: []
+hosting: []
+encryption: unknown
+self_hostable: true
+data_export: unknown
+open_source: full
+license: Apache-2.0
+notes: "975 billion parameters, 41 billion active; takes text, image and audio input. The Hugging Face model card lists the Apache-2.0 licence and links a separate Acceptable Use policy on the vendor's site. Training data is described only in general terms and is not published. The model is also offered for fine-tuning on the vendor's Tinker platform."
+sources:
+  - url: https://huggingface.co/thinkingmachines/Inkling
+    updated_at: 2026-12-17
+  - url: https://thinkingmachines.ai/
+    updated_at: 2026-12-17

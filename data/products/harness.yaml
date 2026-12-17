@@ -18,7 +18,8 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Harness SaaS runs on Google Cloud Platform in two US regions (us-west1 primary, us-west2 failover), per Harness's architecture page. Customer-selectable hosting locations are not described on that page. Its sub-processor list (trust.harness.io) names Redis, MacStadium, Microsoft, AWS and Google without roles or locations, so only the GCP hosting is recorded. The self-managed (on-premises) option is not covered here."
+related: [harness-self-managed]
+notes: "Harness SaaS runs on Google Cloud Platform in two US regions (us-west1 primary, us-west2 failover), per Harness's architecture page. Customer-selectable hosting locations are not described on that page. Its sub-processor list (trust.harness.io) names Redis, MacStadium, Microsoft, AWS and Google without roles or locations, so only the GCP hosting is recorded. The self-managed (on-premises) edition is listed as a separate entry."
 sources:
   - url: https://www.harness.io/company/about-us
     updated_at: 2026-11-25

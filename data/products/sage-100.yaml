@@ -13,8 +13,10 @@ encryption: unknown
 open_source: none
 self_hostable: true
 data_export: unknown
-notes: "Main offering is on-premise software; cloud hosting via Sage Partner Cloud on Azure, AWS or Sage-accredited platforms (providers vary by partner)."
+notes: "Sage 100 installation guide: log on to the server where Sage 100 will be installed. Main offering is on-premise software; cloud hosting via Sage Partner Cloud on Azure, AWS or Sage-accredited platforms (providers vary by partner)."
 sources:
+  - url: https://help-sage100.na.sage.com/InstallGuide/2025/Content/InstallGuide/Install_Standard.htm
+    updated_at: 2026-12-17
   - url: https://www.capterra.co.uk/compare/156947/167769/sage-100cloud/vs/sage-x3
     updated_at: 2026-11-25
   - url: https://www.sage.com/en-us/partners/sage-partner-cloud/

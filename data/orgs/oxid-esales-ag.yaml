@@ -4,15 +4,21 @@ country: DE
 kind: company
 owners:
   - org: marondo-capital
-    share: "presumed majority (2019 deal; current holding not confirmed)"
+    share: "presumed majority (simple majority of the shares bought in 2019; current holding not confirmed)"
     certainty: presumed
     sources:
       - url: https://www.heuking.de/de/news-events/aktuelle-meldungen/artikel/marondo-capital-erwirbt-mehrheit-an-der-oxid-esales-ag.html
         updated_at: 2026-12-17
+      - url: https://onlinemarketing.de/unternehmensnews/beteiligungsgesellschaft-marondo-steigt-bei-oxid-esales-ein
+        updated_at: 2026-12-17
 website: https://oxid-esales.com
-notes: "Freiburg im Breisgau. Marondo Capital took a majority in 2019 (source is 2019 deal coverage; current shareholding not confirmed). Co-founder Roland Fesenmayr is reported as a significant shareholder."
+notes: "Headquartered in Freiburg im Breisgau. In 2019 Marondo Capital bought shares from LBBW Venture Capital, KfW and MBG Baden-Württemberg and took a simple majority of the shares; co-founder and then CEO Roland Fesenmayr increased his own holding and became the second-largest shareholder. No later change of ownership is documented in the cited sources."
 sources:
   - url: https://www.heuking.de/de/news-events/aktuelle-meldungen/artikel/marondo-capital-erwirbt-mehrheit-an-der-oxid-esales-ag.html
     updated_at: 2026-12-17
+  - url: https://onlinemarketing.de/unternehmensnews/beteiligungsgesellschaft-marondo-steigt-bei-oxid-esales-ein
+    updated_at: 2026-12-17
+  - url: https://www.unquote.com/dach/official-record/3014773/marondo-capital-acquires-stake-in-oxid-esales
+    updated_at: 2026-12-17
   - url: https://oxid-esales.com/en/company
-    updated_at: 2026-11-25
+    updated_at: 2026-12-17

@@ -6,14 +6,13 @@ kind: service
 operator: 8x8
 website: https://www.8x8.com
 description: Cloud contact centre and business voice service.
-hosting: [US, CA, GB, FR, AU, HK, BR, IN]
-hosting_mode: customer-choice
+hosting: []
 dependencies: []
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Vendor pages do not give a complete list of data-centre locations or sub-processors. A French data-centre press release from 8x8 (2025-09-03) confirms FR. 8x8 says businesses can select regions for data storage. The X Series technical requirements list data centres in Santa Clara, Virginia, Phoenix, Cardiff, Brazil, Hong Kong, India and Paris (France added in 2025), and an older datasheet names the US, Canada, UK, Australia and Hong Kong. Which of these store 8x8 Work content for a given customer is not stated; the list comes from network pages and is approximate."
+notes: "Vendor pages do not give a complete list of data-centre locations or sub-processors. A French data-centre press release from 8x8 (2025-09-03) confirms FR. 8x8 says businesses can select regions for data storage. The X Series technical requirements list data centres in Santa Clara, Virginia, Phoenix, Cardiff, Brazil, Hong Kong, India and Paris (France added in 2025), and an older datasheet names the US, Canada, UK, Australia and Hong Kong. No page states in which countries customer data is stored, so hosting is not recorded; the data-centre list comes from network pages."
 sources:
   - url: "https://en.wikipedia.org/wiki/8x8"
     updated_at: 2026-11-25

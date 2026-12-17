@@ -17,7 +17,8 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "US Cloud and EU Cloud (Frankfurt). Self-hosted open-source edition exists but is not recorded here."
+related: [posthog-self-hosted]
+notes: "US Cloud and EU Cloud (Frankfurt). The self-hosted open-source edition is listed as a separate entry."
 sources:
   - url: https://posthog.com/subprocessors
     updated_at: 2026-11-25

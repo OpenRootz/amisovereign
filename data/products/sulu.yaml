@@ -14,6 +14,8 @@ license: MIT
 self_hostable: true
 data_export: unknown
 sources:
+  - url: https://github.com/sulu/sulu
+    updated_at: 2026-12-17
   - url: https://sulu.io
     updated_at: 2026-12-17
   - url: https://sulu.io/imprint

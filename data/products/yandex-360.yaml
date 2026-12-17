@@ -12,7 +12,9 @@ encryption: transport
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Privacy policy (section 7.3) says personal information of Russian citizens is kept in databases on the territory of the Russian Federation, and that processing also happens in other jurisdictions including Russia, with transfers to other countries possible. Named sub-processors and data centres are not listed. The operator is taken from the privacy policy."
+notes: 'The Yandex 360 for Business support page says "Yandex 360 stores data in data centers located in Russia." Privacy policy (section 7.3) says personal information of Russian citizens is kept in databases on the territory of the Russian Federation, and that processing also happens in other jurisdictions including Russia, with transfers to other countries possible. Named sub-processors and data centres are not listed. The operator is taken from the privacy policy.'
 sources:
+  - url: https://yandex.ru/support/yandex-360/business/admin/en/security/personal-data
+    updated_at: 2026-12-17
   - url: https://yandex.com/legal/privacy/
     updated_at: 2026-12-01

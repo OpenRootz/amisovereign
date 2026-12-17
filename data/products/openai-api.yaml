@@ -1,6 +1,6 @@
 id: openai-api
 name: OpenAI API
-brands: [OpenAI Platform]
+brands: [OpenAI Platform, GPT]
 categories: [ai]
 types: [ai-models]
 kind: service
@@ -14,7 +14,10 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Data residency is for eligible organisations who contact sales. Storage is listed for the regions shown; processing is limited for some regions and models. Europe (EEA plus Switzerland) is also a storage region but no member country is named, so it is omitted. Default is global with no residency constraint. Sub-processor list not confirmed."
+related: [gpt-oss]
+notes: "Data residency is for eligible organisations who contact sales. Storage is listed for the regions shown; processing is limited for some regions and models. Europe (EEA plus Switzerland) is also a storage region but no member country is named, so it is omitted. Default is global with no residency constraint. Sub-processor list not confirmed. The API lists the flagship models GPT-6.3 Astra, GPT-6.2 Sol, GPT-6.1 Terra and GPT-6 Luna; these are closed models. OpenAI's open-weight gpt-oss models are listed separately."
 sources:
   - url: https://developers.openai.com/api/docs/guides/data-residency
     updated_at: 2026-11-25
+  - url: https://developers.openai.com/api/docs/models
+    updated_at: 2026-12-17

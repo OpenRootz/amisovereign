@@ -1,0 +1,19 @@
+id: tableau-server
+name: Tableau Server
+categories: [data]
+types: [business-intelligence]
+kind: software
+operator: salesforce
+website: https://www.tableau.com/products/server
+description: Self-managed edition of Tableau for visual analytics and business intelligence, deployed on the customer's own infrastructure.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+related: [tableau]
+notes: "Tableau states: 'Deploy Tableau Server on your own infrastructure, in any cloud, or across hybrid environments.' Tableau Agent in Tableau Server needs the customer to link their own OpenAI model with an API key. Operator is the parent, Salesforce. Not stated in the cited sources: licence terms and activation checks."
+sources:
+  - url: https://web.archive.org/web/20261216055828/https://www.tableau.com/products/server
+    updated_at: 2026-12-16

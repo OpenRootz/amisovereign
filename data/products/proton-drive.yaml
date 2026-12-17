@@ -6,7 +6,7 @@ kind: service
 operator: proton-ag
 website: https://proton.me/drive
 description: End-to-end encrypted cloud storage and file sync from Proton, based in Switzerland.
-hosting: [CH, DE, NO]
+hosting: [CH, DE, "NO"]
 encryption: zero-access
 open_source: clients
 license: GPL-3.0 (clients)

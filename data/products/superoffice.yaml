@@ -6,7 +6,7 @@ kind: service
 operator: superoffice-as
 website: https://www.superoffice.com
 description: CRM platform for sales, service and marketing teams.
-hosting: [NO, EU]
+hosting: ["NO", EU]
 dependencies:
   - org: visma
     role: hosting

@@ -33,7 +33,8 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Privacy notice says personal data is processed in the US and other countries where affiliates operate. The sub-processor page lists AWS hosting for Tenable Vulnerability Management and customer data containers at the locations above; it presents them as alternatives and does not say which applies to a given customer. Region choice is fixed at purchase (service guide). Cloud Exposure is multi-tenant on AWS; Identity Exposure runs on Azure. Hosting list comes from the sub-processor page, so it may include regions not offered for every product. Nessus is a separate self-hosted product not covered here."
+related: [nessus]
+notes: "Privacy notice says personal data is processed in the US and other countries where affiliates operate. The sub-processor page lists AWS hosting for Tenable Vulnerability Management and customer data containers at the locations above; it presents them as alternatives and does not say which applies to a given customer. Region choice is fixed at purchase (service guide). Cloud Exposure is multi-tenant on AWS; Identity Exposure runs on Azure. Hosting list comes from the sub-processor page, so it may include regions not offered for every product. Nessus, the self-hosted scanner, is listed as a separate entry."
 sources:
   - url: https://www.tenable.com/privacy-policy
     updated_at: 2026-11-25

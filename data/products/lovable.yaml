@@ -1,7 +1,8 @@
 id: lovable
 name: Lovable
 brands: [Lovable Cloud]
-categories: [ai, developer]
+categories: [developer]
+types: [low-code]
 kind: service
 operator: lovable-labs-sweden-ab
 website: https://lovable.dev
@@ -12,10 +13,10 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The security page says customer data is hosted in EU, US and Asia-Pacific regions chosen by the customer and stays in the region the customer selects. Asia Pacific has no country code and is not recorded, so hosting is EU and US. The sub-processor list is available only on request. The privacy policy names Supabase as a third-party integration, not as a sub-processor."
+notes: "The security page says 'Lovable Cloud hosts in the EU, U.S., or Asia Pacific' with no cross-region transfer, regions chosen by the customer. Asia Pacific has no country code and is not recorded, so hosting is EU and US. The sub-processor list is available only on request. The privacy policy names Supabase as a third-party integration, not as a sub-processor."
 dependencies: []
 sources:
   - url: https://lovable.dev/security
-    updated_at: 2026-12-02
+    updated_at: 2026-12-17
   - url: https://lovable.dev/privacy
     updated_at: 2026-12-01

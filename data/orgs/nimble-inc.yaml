@@ -3,7 +3,9 @@ name: Nimble, Inc.
 country: US
 kind: company
 website: https://www.nimble.com
-notes: "Santa Monica, California per privacy policy. One older document names Nimble Software, LLC. Parent not named."
+notes: "Privacy policy gives the mailing address 'Nimble, Inc. 3122 Santa Monica Blvd., Suite 302, Santa Monica, CA 90404'; the terms are 'by and between Nimble, Inc.' and governed by California law. One older document names Nimble Software, LLC. Parent not named."
 sources:
   - url: https://www.nimble.com/company/privacy/
-    updated_at: 2026-11-25
+    updated_at: 2026-12-17
+  - url: https://www.nimble.com/company/terms/
+    updated_at: 2026-12-17

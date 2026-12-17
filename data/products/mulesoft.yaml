@@ -21,7 +21,8 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Control planes are regional 'clouds' and each Anypoint Platform organization lives in exactly one cloud, which is chosen by the customer. Listed clouds: US (default), EU, Canada, Brazil, Japan, India, Australia, United Kingdom, and MuleSoft Government Cloud (US, FedRAMP). The EU Cloud's country is not stated on the hosting page (a secondary source says Dublin and Frankfurt), so it is recorded as EU. Runtime region (e.g. CloudHub 2.0 Frankfurt) is separate from control-plane data residency. Mule runtime is also available as a self-managed product (PCE), not covered here. Salesforce owns MuleSoft; the 2017 EU control plane release notes say migration between regions is manual."
+related: [mulesoft-anypoint-platform-pce]
+notes: "Control planes are regional 'clouds' and each Anypoint Platform organization lives in exactly one cloud, which is chosen by the customer. Listed clouds: US (default), EU, Canada, Brazil, Japan, India, Australia, United Kingdom, and MuleSoft Government Cloud (US, FedRAMP). The EU Cloud's country is not stated on the hosting page (a secondary source says Dublin and Frankfurt), so it is recorded as EU. Runtime region (e.g. CloudHub 2.0 Frankfurt) is separate from control-plane data residency. Anypoint Platform Private Cloud Edition, the self-managed product, is listed as a separate entry. Salesforce owns MuleSoft; the 2017 EU control plane release notes say migration between regions is manual."
 sources:
   - url: https://en.wikipedia.org/wiki/MuleSoft
     updated_at: 2026-11-25

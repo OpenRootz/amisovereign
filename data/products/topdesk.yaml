@@ -6,7 +6,7 @@ kind: service
 operator: topdesk
 website: https://www.topdesk.com
 description: Service management and IT service desk software from Delft, Netherlands.
-hosting: [AU, BR, CA, DE, IE, NL, NO, SE, GB, US]
+hosting: [AU, BR, CA, DE, IE, NL, "NO", SE, GB, US]
 hosting_mode: customer-choice
 encryption: unknown
 open_source: none

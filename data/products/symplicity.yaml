@@ -21,7 +21,7 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: Privacy policy lists AWS regions (US East, Canada Central, London, Dublin, Sydney), Azure regions (Canada Central, US East, UAE) and Oracle (Saudi Arabia). CareerHub clients pick the closest region; the hosting list is the set of regions offered.
+notes: Privacy policy lists AWS regions (US East, Canada Central, London, Dublin, Sydney), Azure regions (Canada Central, US East, UAE) and Oracle (Saudi Arabia). The privacy policy says it processes data in these regions and that CareerHub clients are able to host their application in the region closest to the client; region choice is not stated for other products. The hosting list is the set of regions offered for CareerHub.
 sources:
   - url: https://www.symplicity.com/privacy-policy
     updated_at: 2026-11-25

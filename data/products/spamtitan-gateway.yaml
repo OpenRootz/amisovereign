@@ -1,0 +1,22 @@
+id: spamtitan-gateway
+name: SpamTitan Gateway
+brands: [SpamTitan On-Premise]
+categories: [security]
+types: [email-security]
+kind: software
+operator: titanhq
+website: https://www.spamtitan.com/spamtitan-gateway/
+description: Anti-spam appliance from TitanHQ that customers host themselves.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+related: [spamtitan]
+notes: 'TitanHQ says SpamTitan is "available as a cloud based or on premise solution" and offers the Gateway with the choice "Host it yourself - or use our infrastructure", including a SpamTitan Private Cloud option in TitanHQ data centres. Licence terms and end of sale are not stated in the cited sources.'
+sources:
+  - url: https://www.spamtitan.com/spamtitan-gateway/
+    updated_at: 2026-12-17
+  - url: https://www.spamtitan.com/
+    updated_at: 2026-12-17

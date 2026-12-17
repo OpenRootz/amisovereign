@@ -1,0 +1,23 @@
+id: apertus
+name: Apertus
+categories:
+  - ai
+types:
+  - ai-models
+kind: software
+operator: eth-zurich
+website: https://www.swiss-ai.org/apertus
+description: Open Swiss language model from the Swiss AI Initiative.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: Apache-2.0
+self_hostable: true
+data_export: unknown
+notes: Apertus was released on 2 September 2025; Apertus 1.1 (June 2026) and Apertus 1.5 (July 2026, 8B and 70B) are published on Hugging Face under Apache-2.0. Wikipedia names the Swiss AI Initiative, a collaboration of EPFL, ETH Zurich and the Swiss National Supercomputing Centre (CSCS), as developer; ETH Zurich is recorded as operator because the initiative is not a legal entity. Training data is not stated in the cited sources as published.
+sources:
+  - url: https://en.wikipedia.org/wiki/Apertus_(LLM)
+    updated_at: "2026-12-17"
+  - url: https://huggingface.co/swiss-ai/Apertus-v1.5-70B
+    updated_at: "2026-12-17"

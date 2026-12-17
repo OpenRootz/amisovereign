@@ -19,7 +19,7 @@ data_export: unknown
 notes: "Constant Contact acquired Moosend from Sitecore (announcement by Clearlake, date not given). Sitecore is EQT-controlled, so the ownership chain of the former owner is EQT. The Moosend trust page says customer contact data is securely hosted in the EU on AWS (no country named), so hosting is EU with AWS as hosting provider. Backup locations are not stated."
 sources:
   - url: https://clearlake.com/news/constant-contact-acquires-moosend-from-sitecore/
-    updated_at: 2026-12-01
+    updated_at: 2026-12-17
   - url: https://www.cmswire.com/the-wire/constant-contact-acquires-moosend-from-sitecore/
     updated_at: 2026-12-01
   - url: https://www.moosend.com/trust/

@@ -13,12 +13,12 @@ dependencies:
   - org: aws
     role: hosting
     data: content
-    sources: [{ url: https://www.creatio.com/company/news/24556, updated_at: 2026-11-25 }]
+    sources: [{ url: https://www.creatio.com/company/news/24556, updated_at: 2026-12-17 }]
   - org: microsoft
     role: hosting
     data: content
     notes: Named as a public cloud partner for data centres (Azure), not confirmed as a per-customer sub-processor.
-    sources: [{ url: https://www.creatio.com/company/news/24556, updated_at: 2026-11-25 }]
+    sources: [{ url: https://www.creatio.com/company/news/24556, updated_at: 2026-12-17 }]
 encryption: at-rest
 open_source: none
 self_hostable: false
@@ -26,6 +26,6 @@ data_export: unknown
 notes: "Countries are from the 23 Dec 2025 UAE data-centre announcement (which says eleven data centres but lists ten locations); a 2024 Frankfurt release also mentions the Netherlands. Customers choose the region. Headquarters are reported as Boston, MA, per a secondary source rather than a company page. Ownership is not confirmed."
 sources:
   - url: https://www.creatio.com/company/news/24556
-    updated_at: 2026-11-25
+    updated_at: 2026-12-17
   - url: https://www.creatio.com/privacy-policy
-    updated_at: 2026-11-25
+    updated_at: 2026-12-17

@@ -13,7 +13,7 @@ dependencies:
     role: hosting
     data: content
     notes: Default US region us-east-1 (secondary us-west-2). EU data residency uses eu-west-1 (Ireland) with eu-central-1 (Frankfurt) for backups.
-    sources: [{ url: "https://contentful.com/developers/docs/infrastructure/eu-data-residency", updated_at: 2026-11-25 }]
+    sources: [{ url: "https://contentful.com/developers/docs/infrastructure/eu-data-residency", updated_at: 2026-12-17 }]
 encryption: at-rest
 open_source: none
 self_hostable: false
@@ -23,4 +23,4 @@ sources:
   - url: https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-contentful/
     updated_at: 2026-11-25
   - url: https://www.contentful.com/help/faq/backup-security-and-hosting/
-    updated_at: 2026-11-25
+    updated_at: 2026-12-17

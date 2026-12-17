@@ -4,8 +4,14 @@ country: "JP"
 kind: company
 website: https://www.ecbeing.net/
 owners:
-  - { org: soft-create-holdings, share: "100%" }
-notes: "Head office Shibuya, Tokyo. Described as a 100% operating subsidiary of Soft Create Holdings on a supplier page; the official site is not covered by the cited sources."
+  - org: soft-create-holdings
+    share: "100%"
+    sources:
+      - url: https://edinetdb.jp/company/E05485/text?fy=2025
+        updated_at: 2026-12-17
+notes: "Head office Shibuya, Tokyo. Described as a 100% operating subsidiary of Soft Create Holdings on a supplier page; a text copy of the Soft Create Holdings annual securities report lists 株式会社ecbeing as a consolidated subsidiary with 100.0% of voting rights."
 sources:
+  - url: https://edinetdb.jp/company/E05485/text?fy=2025
+    updated_at: 2026-12-17
   - url: https://ecnomikata.com/support_company/95
     updated_at: 2026-12-01

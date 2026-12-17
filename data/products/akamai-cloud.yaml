@@ -17,6 +17,4 @@ data_export: unknown
 notes: "Customers pick a core compute region when deploying. Countries are from Akamai's global infrastructure availability page, which lists core compute regions including Atlanta, Chicago, Dallas, Fremont, Los Angeles, Miami, Newark, Seattle, Washington DC, Toronto, Stockholm, Amsterdam, Milan, London, Paris, Madrid, Frankfurt, Singapore, Osaka, Tokyo, Chennai, Mumbai, Jakarta, Sao Paulo, Melbourne and Sydney. That page says new resources are disabled for new customers in Jakarta, London (eu-west) and Washington DC. Edge network sites are not hosting locations."
 sources:
   - url: https://www.akamai.com/why-akamai/global-infrastructure/availability
-    updated_at: 2026-11-26
-  - url: https://www.akamai.com/cloud/cloud-global-scale
-    updated_at: 2026-11-25
+    updated_at: 2026-12-17

@@ -12,7 +12,9 @@ encryption: unknown
 open_source: none
 self_hostable: true
 data_export: unknown
-notes: "Hosted option is listed on the site but its data location is not stated. Operator address and copyright line are from the site footer."
+notes: "The X-Cart support centre tells customers to check their own web server against the requirements before installing the software. Hosted option is listed on the site but its data location is not stated. Operator address and copyright line are from the site footer."
 sources:
   - url: https://www.x-cart.com/
-    updated_at: 2026-12-01
+    updated_at: 2026-12-17
+  - url: https://support.x-cart.com/en/articles/5210084-x-cart-server-requirements
+    updated_at: 2026-12-17

@@ -8,8 +8,7 @@ kind: service
 operator: boyum-it-solutions
 website: https://perfion.boyum-solutions.com
 description: Product information management platform with supplier portal, content store and digital asset management.
-hosting: [EU]
-hosting_mode: fixed
+hosting: []
 dependencies:
   - org: microsoft
     role: hosting
@@ -19,11 +18,17 @@ dependencies:
         updated_at: "2026-12-17"
       - url: https://trust.boyum-solutions.com/subprocessors
         updated_at: "2026-12-17"
+  - org: sentia-denmark
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.boyum-solutions.com/legal/boyum-group-and-subcontractors/
+        updated_at: "2026-12-17"
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The pricing page sells Perfion as SaaS environments with Azure file shares, so Microsoft Azure is the hosting provider. Boyum IT's trust centre lists Microsoft Azure as infrastructure hosting provider for its core product with location EU, so hosting is EU; no country is named. Boyum's subcontractor page says Sentia Denmark A/S (Denmark/Netherlands) manages the hosted Perfion SaaS solution under a hosting contract."
+notes: "The pricing page sells Perfion as SaaS environments with Azure file shares, so Microsoft Azure is the hosting provider. Boyum IT's trust centre lists Microsoft Azure as infrastructure hosting provider for its 'Core Product' with location EU (the page does not mention Perfion), not tied to Perfion; no Perfion page states the region of the SaaS data, so hosting is not recorded. Sentia Denmark A/S manages the hosted Perfion SaaS solution under a hosting contract."
 sources:
   - url: https://perfion.boyum-solutions.com/
     updated_at: "2026-12-17"
