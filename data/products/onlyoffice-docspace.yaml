@@ -19,10 +19,11 @@ dependencies:
         updated_at: 2026-11-26
 encryption: at-rest
 open_source: open-core
+license: AGPL-3.0
 self_hostable: true
 data_export: unknown
 related: [onlyoffice-docs]
-notes: "Privacy policy lists portal regions EU (Germany) and US West (Oregon), set by the portal administrator at initial setup. Data export is not confirmed. Self-hosted DocSpace is an option but its licence terms are not confirmed."
+notes: "Privacy policy lists portal regions EU (Germany) and US West (Oregon), set by the portal administrator at initial setup. Data export is not confirmed. The DocSpace repository is licensed AGPL-3.0, and the vendor offers an Enterprise edition to install on your own server."
 sources:
   - url: https://www.onlyoffice.com/privacy.aspx
     updated_at: 2026-11-26
@@ -30,3 +31,5 @@ sources:
     updated_at: 2026-11-25
   - url: https://onlyoffice.com/blog/2026/04/onlyfacts-about-onlyoffice
     updated_at: 2026-11-25
+  - url: https://github.com/ONLYOFFICE/DocSpace
+    updated_at: 2026-12-18

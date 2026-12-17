@@ -9,9 +9,12 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: full
+license: GPL-2.0
 self_hostable: true
 data_export: unknown
 notes: "heise lists it as open source and names an individual as publisher; no company is named. The licence text is not documented here."
 sources:
   - url: https://www.heise.de/download/product/modified-ecommerce-shopsoftware-79522
     updated_at: 2026-12-14
+  - url: https://github.com/modified-shop/modified-shop
+    updated_at: "2026-12-18"

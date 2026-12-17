@@ -9,7 +9,8 @@ description: Open-source email, calendar and collaboration server suite, sold co
 hosting: []
 dependencies: []
 encryption: unknown
-open_source: full
+open_source: open-core
+license: "GPL-2.0 (server), CPAL-1.0 (web client)"
 self_hostable: true
 data_export: unknown
 notes: "Described as an open-source email, calendaring and collaboration software suite that runs on many Linux distributions (Wikipedia). Synacor is the owner of Zimbra per Wikipedia (acquired 2015). Licence and any hosted-service data locations are not documented; the SaaS/ISP-hosted variant is not covered here."
@@ -18,3 +19,9 @@ sources:
     updated_at: 2026-12-01
   - url: https://en.wikipedia.org/wiki/Synacor
     updated_at: 2026-12-01
+  - url: https://www.zimbra.com/product/licenses-and-terms-of-use/
+    updated_at: "2026-12-18"
+  - url: https://www.zimbra.com/product/edition-comparison/
+    updated_at: "2026-12-18"
+  - url: https://www.zimbra.com/product/download/
+    updated_at: "2026-12-18"

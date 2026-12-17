@@ -10,12 +10,13 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: open-core
+license: GPL-3.0
 self_hostable: true
 data_export: unknown
 notes: "Magnolia's licence documentation describes the Community Edition as a free, open-source GPLv3 licence and DX Core as requiring a purchased licence per instance. Cloud hosting locations are not stated on its pages. Operator name is taken from the contact page."
 sources:
   - url: https://docs.magnolia-cms.com/product-docs/6.3/Administration/License
-    updated_at: 2026-12-17
+    updated_at: 2026-12-18
   - url: https://www.magnolia-cms.com/about.html
     updated_at: 2026-12-02
   - url: https://www.magnolia-cms.com/about/contact.html

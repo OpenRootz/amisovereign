@@ -12,7 +12,9 @@ encryption: unknown
 open_source: none
 self_hostable: true
 data_export: unknown
-notes: "Named in Wikipedia as Finastra's lending product; deployment options are not documented."
+notes: "Named in Wikipedia as Finastra's lending product. Finastra states that Loan IQ supports both on-premise and container-based cloud deployments, and also offers hosting services."
 sources:
   - url: https://en.wikipedia.org/wiki/Finastra
     updated_at: 2026-11-25
+  - url: https://finastra.com/solutions/loan-iq
+    updated_at: 2026-12-18

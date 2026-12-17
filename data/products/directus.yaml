@@ -9,14 +9,16 @@ description: "Headless CMS and data platform that you can run on your own infras
 hosting: []
 dependencies: []
 encryption: unknown
-open_source: open-core
+open_source: none
 license: MSCL-1.0
 self_hostable: true
 data_export: unknown
 related: [directus-cloud]
-notes: "Licensed under the Monospace Sustainable Core License 1.0, a source-available licence that is not an OSI-approved open-source licence."
+notes: "Licensed under the Monospace Sustainable Core License 1.0, which permits any purpose other than a Competing Use (making the software available to a party that competes with the licensor's commercial offerings). It is source-available and not an OSI-approved open-source licence."
 sources:
   - url: https://github.com/directus/directus
     updated_at: 2026-12-17
   - url: https://directus.com/
     updated_at: 2026-12-17
+  - url: https://github.com/directus/directus/blob/main/license
+    updated_at: 2026-12-18

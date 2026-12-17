@@ -14,12 +14,17 @@ dependencies:
     notes: Snowplow sub-processor list says cloud hosting runs on AWS with the region chosen by the customer.
     sources: [{ url: https://snowplow.io/subprocessors, updated_at: 2026-12-02 }]
 encryption: unknown
-open_source: open-core
+open_source: none
+license: Snowplow Limited Use License Agreement 1.1
 self_hostable: true
 data_export: unknown
-notes: 'Cloud deployments use AWS with a customer-selected region; the sub-processor list at snowplow.io/subprocessors names AWS for "Hosting and storage systems" with location "Selected by customer" and gives no default region or country list. The DPA limits the customer choice to the UK or EEA without naming countries. The Snowflake/Databricks help articles concern the customer''s own warehouse, not Snowplow hosting. Open-source pipeline exists alongside the paid cloud (open-core); licence is not documented. Support entities in the UK, US and Australia see support data. No countries can be set, so hosting is not recorded.'
+notes: 'Cloud deployments use AWS with a customer-selected region; the sub-processor list at snowplow.io/subprocessors names AWS for "Hosting and storage systems" with location "Selected by customer" and gives no default region or country list. The DPA limits the customer choice to the UK or EEA without naming countries. The Snowflake/Databricks help articles concern the customer''s own warehouse, not Snowplow hosting. Since 8 January 2024 the core pipeline is released under the Snowplow Limited Use License Agreement (Non-Production or Non-Commercial Use only, no Competing Use), so it is source-available, not open source; earlier versions were Apache-2.0 and the repository README lists Apache-2.0. Support entities in the UK, US and Australia see support data. No countries can be set, so hosting is not recorded.'
 sources:
   - url: https://snowplow.io/subprocessors
     updated_at: 2026-12-02
   - url: https://snowplow.io/legal/
     updated_at: 2026-12-02
+  - url: https://github.com/snowplow/snowplow
+    updated_at: 2026-12-18
+  - url: https://github.com/snowplow/enrich/blob/master/LICENSE.md
+    updated_at: 2026-12-18

@@ -17,6 +17,6 @@ data_export: unknown
 notes: "README names New Vector Ltd as copyright holder and licensor; Synapse README (2025) names Element Creations Ltd as licensor and trademark owner, used here as operator. Client only; the Matrix homeserver (e.g. Synapse) is a separate product and not covered here. Repository README lists AGPL-3.0 and GPL-3.0 with a paid Element Commercial License for some components, hence open-core. End-to-end encryption in Matrix rooms is optional and depends on room settings."
 sources:
   - url: https://github.com/element-hq/element-web
-    updated_at: 2026-11-30
+    updated_at: 2026-12-18
   - url: https://element.io/en/legal
     updated_at: 2026-11-30

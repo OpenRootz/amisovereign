@@ -10,11 +10,14 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: full
+license: GPL-3.0
 self_hostable: true
 data_export: unknown
-notes: "The Omeka site footer links the software licence to the GNU General Public License without stating a version."
+notes: "The Omeka site footer links the software licence to the GNU General Public License without stating a version; the Omeka S repository shows the GPL-3.0 licence."
 sources:
   - url: https://omeka.org/about/project
     updated_at: 2026-12-17
   - url: https://omeka.org/
-    updated_at: 2026-12-17
+    updated_at: 2026-12-18
+  - url: https://github.com/omeka/omeka-s
+    updated_at: 2026-12-18

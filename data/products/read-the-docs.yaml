@@ -10,11 +10,16 @@ description: Open source documentation build and hosting system for software pro
 hosting: []
 encryption: unknown
 open_source: full
+license: MIT
 self_hostable: true
 data_export: open-format
 related: [read-the-docs-hosted]
-notes: "Open source project; licence is not confirmed in the cited sources."
+notes: "Open source under the MIT licence. The project does not provide support for company-internal installs but allows them."
 dependencies: []
 sources:
   - url: https://docs.readthedocs.io/page/about/index.html
     updated_at: 2026-12-01
+  - url: https://docs.readthedocs.io/en/stable/open-source-philosophy.html
+    updated_at: 2026-12-18
+  - url: https://github.com/readthedocs/readthedocs.org
+    updated_at: 2026-12-18

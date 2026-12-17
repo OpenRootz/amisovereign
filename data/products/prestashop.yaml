@@ -16,6 +16,8 @@ data_export: unknown
 notes: "Core under OSL 3.0; native modules and Classic theme under AFL 3.0. SourceForge mirror lists Non-Profit OSL 3.0 (unexplained). Operator ownership is contested in sources."
 sources:
   - url: https://www.prestashop-project.org/maintainers-guide/general-guidelines/license/
-    updated_at: 2026-11-25
+    updated_at: 2026-12-18
   - url: https://prestashop-project.org/about
     updated_at: 2026-11-25
+  - url: https://github.com/PrestaShop/PrestaShop
+    updated_at: 2026-12-18

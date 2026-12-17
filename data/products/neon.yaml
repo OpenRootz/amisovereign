@@ -15,12 +15,15 @@ dependencies:
     data: content
     sources: [{ url: https://neon.com/docs/introduction/regions, updated_at: 2026-11-25 }]
 encryption: at-rest
-open_source: open-core
+open_source: full
+license: Apache-2.0
 self_hostable: false
 data_export: open-format
-notes: "All regions run on AWS. Customers choose one region per project, and it cannot be changed later. Databricks announced the acquisition on 2025-05-14. Neon's open-source status and licence are not documented."
+notes: "All regions run on AWS. Customers choose one region per project, and it cannot be changed later. Databricks announced the acquisition on 2025-05-14. The neondatabase/neon repository (described as an open-source serverless Postgres database platform) is published under Apache-2.0; the cited sources do not state which parts of the hosted service are proprietary."
 sources:
   - url: https://neon.com/docs/introduction/regions
     updated_at: 2026-11-25
   - url: https://www.databricks.com/blog/databricks-neon
     updated_at: 2026-11-25
+  - url: https://github.com/neondatabase/neon
+    updated_at: 2026-12-18

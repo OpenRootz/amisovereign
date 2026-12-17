@@ -11,13 +11,15 @@ description: Self-hosted headless content platform.
 hosting: []
 dependencies: []
 encryption: unknown
-open_source: full
+open_source: open-core
 license: MIT
 self_hostable: true
 data_export: unknown
-notes: The core is MIT-licensed; the licence page is "Cockpit Core MIT License".
+notes: 'The core is MIT-licensed (the licence page lists "Cockpit Core MIT License"); Cockpit Pro is under a separate paid licence: one licence covers one production site and each additional site needs another purchased licence.'
 sources:
   - url: https://getcockpit.com/license
     updated_at: "2026-12-17"
   - url: https://getcockpit.com/imprint
     updated_at: "2026-12-17"
+  - url: https://getcockpit.com/
+    updated_at: 2026-12-18

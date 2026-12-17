@@ -14,6 +14,8 @@ self_hostable: true
 data_export: unknown
 sources:
   - url: https://chevereto.com/
-    updated_at: 2026-12-14
+    updated_at: 2026-12-18
   - url: https://github.com/chevereto/chevereto
-    updated_at: 2026-12-14
+    updated_at: 2026-12-18
+  - url: https://chevereto.com/pricing
+    updated_at: 2026-12-18

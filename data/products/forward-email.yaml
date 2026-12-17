@@ -26,10 +26,11 @@ dependencies:
     data: content
     sources: [{ url: https://forwardemail.net/en/privacy, updated_at: 2026-12-02 }]
 encryption: unknown
-open_source: clients
+open_source: none
+license: BUSL-1.1
 self_hostable: false
 data_export: unknown
-notes: "Operator from the terms and footer (Forward Email LLC). Governing law Delaware; country set to US from that, not from a registered-office statement. The GitHub repository describes the service as '100% open-source' and states its licence as BUSL-1.1 AND MPL-2.0 (Forward Email LLC); the Business Source Licence is not an open-source licence, so only the clients are treated as open source. Owner is not named (founding team per About page). The DPA lists DataPacket, DigitalOcean and Vultr as hosting providers and Cloudflare for DNS, networking and security. The privacy page says mailboxes are on an encrypted disk and backups are stored on Cloudflare R2. The 'Email Hosting in Europe' landing page claims 'secure data residency within the EU' without a country."
+notes: "Operator from the terms and footer (Forward Email LLC). Governing law Delaware; country set to US from that, not from a registered-office statement. The GitHub repository describes the service as '100% open-source' and states its licence as BUSL-1.1 AND MPL-2.0 (Forward Email LLC). The webmail, desktop and mobile apps repository is licensed under the Business Source License 1.1 as well; the Business Source Licence is not an open-source licence, so the service and its apps are not treated as open source. Owner is not named (founding team per About page). The DPA lists DataPacket, DigitalOcean and Vultr as hosting providers and Cloudflare for DNS, networking and security. The privacy page says mailboxes are on an encrypted disk and backups are stored on Cloudflare R2. The 'Email Hosting in Europe' landing page claims 'secure data residency within the EU' without a country."
 sources:
   - url: https://forwardemail.net/en/privacy
     updated_at: 2026-12-02
@@ -41,3 +42,7 @@ sources:
     updated_at: 2026-12-17
   - url: https://github.com/forwardemail/forwardemail.net
     updated_at: 2026-12-17
+  - url: https://github.com/forwardemail/mail.forwardemail.net
+    updated_at: 2026-12-18
+  - url: https://github.com/forwardemail/mail.forwardemail.net/blob/master/LICENSE.md
+    updated_at: 2026-12-18

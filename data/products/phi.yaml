@@ -18,8 +18,8 @@ data_export: unknown
 notes: Phi-4 (December 2024) and its reasoning, multimodal and mini variants, including Phi-4-reasoning-vision-15B (2026), are published on Hugging Face under the MIT licence. Training data is not published.
 sources:
   - url: https://huggingface.co/microsoft/phi-4
-    updated_at: "2026-12-17"
+    updated_at: 2026-12-18
   - url: https://huggingface.co/microsoft/Phi-4-reasoning-vision-15B
-    updated_at: "2026-12-17"
+    updated_at: 2026-12-18
   - url: https://en.wikipedia.org/wiki/Phi_(language_model)
-    updated_at: "2026-12-17"
+    updated_at: 2026-12-18

@@ -10,12 +10,14 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: full
-license: nopCommerce Public License v3
+license: nopCommerce Public License v4.0
 self_hostable: true
 data_export: unknown
-notes: "Self-hosted software; hosting depends on the operator of each shop. License: nopCommerce Public License (based on GPLv3, requires keeping the powered-by link unless a removal fee is paid)."
+notes: 'Self-hosted software; hosting depends on the operator of each shop. The repository LICENSE.md says the open-source edition is licensed under the nopCommerce Public License Version 4.0, which is the GNU AGPL v3.0 plus a "powered by nopCommerce" text requirement.'
 sources:
   - url: https://www.nopcommerce.com/en/contact-us
     updated_at: 2026-12-02
   - url: https://github.com/nopSolutions/nopCommerce
     updated_at: 2026-12-02
+  - url: https://github.com/nopSolutions/nopCommerce/blob/develop/LICENSE.md
+    updated_at: 2026-12-18

@@ -11,11 +11,14 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: full
+license: GPL-2.0-or-later
 self_hostable: true
 data_export: unknown
-notes: "Author line on WordPress.org is Rock Lobster Inc.; legal entity and owners are not confirmed. The licence is not stated on the plugin page."
+notes: 'Author line on WordPress.org is Rock Lobster Inc.; legal entity and owners are not confirmed. The plugin readme states "License: GPLv2 or later".'
 sources:
   - url: https://wordpress.org/plugins/contact-form-7/
     updated_at: 2026-12-01
   - url: https://profiles.wordpress.org/rocklobsterinc/
     updated_at: 2026-12-01
+  - url: https://plugins.svn.wordpress.org/contact-form-7/trunk/readme.txt
+    updated_at: 2026-12-18

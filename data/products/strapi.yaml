@@ -10,7 +10,7 @@ description: Open-source headless CMS that you install and run yourself.
 hosting: []
 dependencies: []
 encryption: unknown
-open_source: full
+open_source: open-core
 license: MIT
 self_hostable: true
 data_export: open-format
@@ -18,4 +18,6 @@ related: [strapi-cloud]
 notes: "Community Edition is MIT licensed; enterprise (ee/) directories have a separate licence. Licence version details are not confirmed beyond the LICENSE file header."
 sources:
   - url: https://github.com/strapi/strapi/blob/develop/LICENSE
-    updated_at: 2026-11-25
+    updated_at: 2026-12-18
+  - url: https://docs.strapi.io/cms/installation
+    updated_at: 2026-12-18

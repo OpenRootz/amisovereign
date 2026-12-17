@@ -17,6 +17,6 @@ license: Apache-2.0
 notes: "Released 20 August 2025 as Base, Base-woSyn and Instruct models with a 512K token context. ByteDance's flagship Doubao models are not open-weight and are offered only through ByteDance services. Training data is not published in the cited sources."
 sources:
   - url: https://huggingface.co/ByteDance-Seed
-    updated_at: 2026-12-17
+    updated_at: 2026-12-18
   - url: https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct
-    updated_at: 2026-12-17
+    updated_at: 2026-12-18

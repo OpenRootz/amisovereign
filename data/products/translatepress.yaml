@@ -13,9 +13,9 @@ encryption: unknown
 open_source: open-core
 self_hostable: true
 data_export: unknown
-notes: "Vendor is Cozmoslabs; operator is the Romanian company Cozmoslabs Dev SRL, matched by register name only. The licence is not recorded."
+notes: "Vendor is Cozmoslabs; operator is the Romanian company Cozmoslabs Dev SRL, matched by register name only. The WordPress.org page calls TranslatePress a GPL and self hosted translation plugin and lists Pro add-ons as available in the premium versions only; the GPL version is not stated."
 sources:
   - url: https://wordpress.org/plugins/translatepress-multilingual/
-    updated_at: 2026-12-01
+    updated_at: 2026-12-18
   - url: https://translatepress.com/
     updated_at: 2026-12-01

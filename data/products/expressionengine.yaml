@@ -16,4 +16,6 @@ data_export: open-format
 notes: "Relicensed to Apache 2.0 in Nov 2018. A paid Pro licence applies to installs with several control panel users. Packet Tide acquired it from EllisLab in Oct 2019."
 sources:
   - url: https://en.wikipedia.org/wiki/ExpressionEngine
-    updated_at: 2026-12-01
+    updated_at: 2026-12-18
+  - url: https://github.com/ExpressionEngine/ExpressionEngine
+    updated_at: 2026-12-18

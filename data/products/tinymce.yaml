@@ -10,9 +10,14 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: open-core
+license: GPL-2.0-or-later
 self_hostable: true
 data_export: unknown
 notes: "The editor is self-hostable in the browser; Tiny Cloud is the hosted service. Operator is Ephox Corporation DBA Tiny Technologies, Inc. (Palo Alto, US). Licence terms and Tiny Cloud hosting are not documented here."
 sources:
   - url: https://www.tiny.cloud/legal/
     updated_at: 2026-12-01
+  - url: https://github.com/tinymce/tinymce
+    updated_at: "2026-12-18"
+  - url: https://www.tiny.cloud/pricing/
+    updated_at: "2026-12-18"

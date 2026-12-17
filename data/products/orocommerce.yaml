@@ -16,6 +16,10 @@ data_export: unknown
 notes: "The company page states no location for customer data."
 sources:
   - url: https://github.com/oroinc/orocommerce
-    updated_at: 2026-12-17
+    updated_at: 2026-12-18
   - url: https://www.oroinc.com/company/
     updated_at: 2026-12-17
+  - url: https://github.com/oroinc/orocommerce/blob/master/LICENSE
+    updated_at: 2026-12-18
+  - url: https://doc.oroinc.com/backend/setup/
+    updated_at: 2026-12-18

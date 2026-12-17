@@ -11,11 +11,14 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: full
+license: MIT
 self_hostable: true
 data_export: unknown
-notes: "Umami says the software is open source and can be self-hosted. Umami Cloud data regions are US and EU, chosen at setup; the countries behind these regions are not named, so hosting is not recorded. Umami Cloud sub-processors are listed on umami.is/subprocessors. The licence is not confirmed."
+notes: "Umami says the software is open source and can be self-hosted. Umami Cloud data regions are US and EU, chosen at setup; the countries behind these regions are not named, so hosting is not recorded. Umami Cloud sub-processors are listed on umami.is/subprocessors. The umami-software/umami repository is MIT-licensed."
 sources:
   - url: https://docs.umami.is/docs/faq
     updated_at: 2026-12-01
   - url: https://umami.is/umami-dpa.pdf
     updated_at: 2026-12-01
+  - url: https://github.com/umami-software/umami
+    updated_at: 2026-12-18

@@ -18,7 +18,7 @@ data_export: unknown
 notes: "Source-available under the Business Source License 1.1: free for small businesses, individual developers and non-production use; each version converts to GPLv3 after the change date. Versions before February 2025 use the older enterprise licence. The vendor also offers dotCMS Cloud, which its security page says has been hosted on Amazon Web Services since 2009, with backups in a secondary data center in a separate region; no region is named. The privacy policy says information dotCMS collects may be transferred and stored in the United States, the United Kingdom or the European Union."
 sources:
   - url: https://www.dotcms.com/bsl
-    updated_at: "2026-12-17"
+    updated_at: 2026-12-18
   - url: https://github.com/dotCMS/core
     updated_at: "2026-12-17"
   - url: https://www.dotcms.com/product/security-compliance

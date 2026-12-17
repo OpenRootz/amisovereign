@@ -9,9 +9,10 @@ description: Rich-text editor framework for web applications (CKEditor 5) with a
 hosting: []
 encryption: unknown
 open_source: open-core
+license: GPL-2.0-or-later
 self_hostable: true
 data_export: unknown
-notes: "Operator is CKSource Holding sp. z o.o. (Warsaw). The privacy policy says its services run on AWS (region not named) and some data may go to the USA under SCCs/DPF. The open-core licence is not confirmed."
+notes: "Operator is CKSource Holding sp. z o.o. (Warsaw). The privacy policy says its services run on AWS (region not named) and some data may go to the USA under SCCs/DPF. CKEditor 5 is dual-licensed: the open-source distribution is GPL 2+ and commercial plans are sold on top."
 dependencies:
   - org: aws
     role: hosting
@@ -22,3 +23,5 @@ dependencies:
 sources:
   - url: https://ckeditor.com/legal/privacy-policy/
     updated_at: 2026-12-01
+  - url: https://ckeditor.com/docs/ckeditor5/latest/getting-started/licensing/license-and-legal.html
+    updated_at: 2026-12-18

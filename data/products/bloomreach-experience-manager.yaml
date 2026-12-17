@@ -21,4 +21,6 @@ data_export: unknown
 notes: Bloomreach publishes release tags of the community edition under Apache-2.0; the commercial product adds proprietary features.
 sources:
   - url: https://github.com/bloomreach/brxm
-    updated_at: "2026-12-17"
+    updated_at: 2026-12-18
+  - url: https://xmdocumentation.bloomreach.com/about/open-source-release-policy.html
+    updated_at: 2026-12-18

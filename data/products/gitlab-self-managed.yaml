@@ -17,7 +17,7 @@ data_export: unknown
 related: [gitlab-com]
 notes: The repository is MIT-licensed for the core (Community Edition). Directories marked as enterprise (ee/) are under a proprietary licence, so the Enterprise Edition is not fully open source.
 sources:
-  - url: https://gitlab.com/gitlab-org/gitlab/-/raw/master/LICENSE
-    updated_at: 2026-11-25
+  - url: https://gitlab.com/gitlab-org/gitlab/-/blob/master/LICENSE
+    updated_at: 2026-12-18
   - url: https://en.wikipedia.org/wiki/GitLab
     updated_at: 2026-11-25

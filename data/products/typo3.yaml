@@ -16,3 +16,7 @@ dependencies: []
 sources:
   - url: https://typo3.org/legal-notice
     updated_at: 2026-11-25
+  - url: https://github.com/TYPO3/typo3/blob/main/composer.json
+    updated_at: 2026-12-18
+  - url: https://docs.typo3.org/m/typo3/tutorial-getting-started/main/en-us/Installation/Index.html
+    updated_at: 2026-12-18

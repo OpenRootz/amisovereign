@@ -9,6 +9,7 @@ description: Open source IT asset and service management software, developed by 
 hosting: []
 encryption: unknown
 open_source: full
+license: GPL-3.0
 self_hostable: true
 data_export: open-format
 related: [glpi-network]
@@ -17,3 +18,5 @@ dependencies: []
 sources:
   - url: https://www.glpi-project.org/en/about-us/
     updated_at: 2026-12-01
+  - url: https://github.com/glpi-project/glpi
+    updated_at: 2026-12-18

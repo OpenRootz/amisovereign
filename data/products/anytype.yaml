@@ -16,6 +16,6 @@ data_export: unknown
 notes: "Protocols, including the any-sync sync layer, are MIT-licensed; the apps use a source-available licence (FAQ). The sync network can be self-hosted."
 sources:
   - url: https://anytype.io/faq
-    updated_at: 2026-12-02
+    updated_at: 2026-12-18
   - url: https://github.com/anyproto/any-sync
-    updated_at: 2026-12-02
+    updated_at: 2026-12-18

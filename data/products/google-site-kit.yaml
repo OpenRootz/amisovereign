@@ -11,9 +11,12 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: full
+license: Apache-2.0
 self_hostable: true
 data_export: unknown
-notes: "WordPress.org says the plugin is free and open source; the licence is not stated on the page. Data goes to Google services it connects to."
+notes: 'WordPress.org says the plugin is free and open source; the plugin readme states "License: Apache License 2.0". Data goes to Google services it connects to.'
 sources:
   - url: https://wordpress.org/plugins/google-site-kit/
     updated_at: 2026-12-01
+  - url: https://plugins.svn.wordpress.org/google-site-kit/trunk/readme.txt
+    updated_at: 2026-12-18

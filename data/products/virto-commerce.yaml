@@ -12,13 +12,15 @@ description: Composable B2B commerce and marketplace platform on .NET, with a pa
 hosting: []
 dependencies: []
 encryption: unknown
-open_source: open-core
+open_source: none
 license: Virto Commerce Open Software License
 self_hostable: true
 data_export: unknown
-notes: The repository licence is the Virto Commerce Open Software License, a custom licence, not an OSI-listed one.
+notes: "The repository is described as source-available. It is licensed under the Virto Commerce Open Software License, a custom licence that is not OSI-listed: it allows non-production use by entities with annual group revenues up to US$1,000,000, and any use in a production environment requires a Virto Commerce Commercial License Agreement."
 sources:
   - url: https://virtocommerce.com/privacy
     updated_at: "2026-12-17"
   - url: https://github.com/VirtoCommerce/vc-platform
     updated_at: "2026-12-17"
+  - url: https://virtocommerce.com/open-source-license
+    updated_at: 2026-12-18

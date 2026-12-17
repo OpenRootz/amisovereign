@@ -12,9 +12,11 @@ encryption: unknown
 open_source: full
 self_hostable: true
 data_export: unknown
-notes: "Vendor page says open-source solutions are bundled; the licence is not stated on that page. Self-hostability follows from open-source status and 'platform agnostic' wording; the deployment model is not confirmed. Developed by ZenDiS GmbH, a federal government GmbH per the page."
+notes: "Vendor page says open-source solutions are bundled; the licence is not stated on that page. Self-hostability follows from open-source status and 'platform agnostic' wording; the deployment model is not confirmed. Developed by ZenDiS GmbH, a federal government GmbH per the page. The Enterprise Edition includes the enterprise versions of the bundled applications from their vendors, which are not all open source."
 sources:
   - url: https://www.opendesk.eu/en/
     updated_at: 2026-11-30
   - url: https://www.opendesk.eu/
     updated_at: 2026-11-30
+  - url: https://www.opendesk.eu/en/operating-models
+    updated_at: "2026-12-18"

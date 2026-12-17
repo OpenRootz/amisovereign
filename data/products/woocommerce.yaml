@@ -14,9 +14,13 @@ open_source: full
 license: GPL-3.0
 self_hostable: true
 data_export: unknown
-notes: "Readme of recent releases declares GPLv3. Runs on any WordPress host, so the data location depends on the installer's hosting."
+notes: "The WooCommerce plugin readme (version 11.4.1) declares GPLv3; the monorepo root license.txt is GNU GPL version 2, and the plugin license.txt states version 3 or any later version. Runs on any WordPress host, so the data location depends on the installer's hosting."
 sources:
   - url: https://github.com/woocommerce/woocommerce
-    updated_at: 2026-11-25
+    updated_at: 2026-12-18
   - url: https://plugins.svn.wordpress.org/woocommerce/tags/5.2.3/readme.txt
     updated_at: 2026-11-25
+  - url: https://github.com/woocommerce/woocommerce/blob/trunk/plugins/woocommerce/readme.txt
+    updated_at: 2026-12-18
+  - url: https://wordpress.org/plugins/woocommerce/
+    updated_at: 2026-12-18

@@ -10,11 +10,16 @@ description: Open-source data integration engine you run on your own infrastruct
 hosting: []
 dependencies: []
 encryption: unknown
-open_source: full
+open_source: none
+license: Elastic-2.0
 self_hostable: true
 data_export: unknown
 related: [airbyte-cloud]
-notes: The security page describes Airbyte as open-source but does not name the licence, so no licence is recorded.
+notes: "The repository LICENSE file is the Elastic License 2.0, which is not an open-source licence; the README says Airbyte Enterprise adds security features on top of Airbyte open-source and that the project is available self-hosted and as Cloud."
 sources:
   - url: https://airbyte.com/security
     updated_at: 2026-11-25
+  - url: https://github.com/airbytehq/airbyte
+    updated_at: 2026-12-18
+  - url: https://github.com/airbytehq/airbyte/blob/master/LICENSE
+    updated_at: 2026-12-18

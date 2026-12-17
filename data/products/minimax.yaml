@@ -16,8 +16,8 @@ open_source: none
 notes: "MiniMax-M3 (about 428 billion parameters, 23 billion active, 1 million token context) is on Hugging Face under the minimax-community licence, whose text is not reproduced in the cited sources. The website lists M4 (2.74 trillion parameters) as the newest language model; the cited sources do not say whether M4 weights are released. Training data is not published in the cited sources. MiniMax also runs hosted chat, audio and API products, not recorded as separate entries."
 sources:
   - url: https://huggingface.co/MiniMaxAI
-    updated_at: 2026-12-17
+    updated_at: 2026-12-18
   - url: https://huggingface.co/MiniMaxAI/MiniMax-M3
-    updated_at: 2026-12-17
+    updated_at: 2026-12-18
   - url: https://www.minimax.io/
-    updated_at: 2026-12-17
+    updated_at: 2026-12-18

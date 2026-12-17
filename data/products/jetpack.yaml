@@ -9,10 +9,13 @@ description: WordPress plugin from Automattic that adds features to the site and
 hosting: []
 dependencies: []
 encryption: unknown
-open_source: open-core
+open_source: full
+license: GPL-2.0-or-later
 self_hostable: true
 data_export: unknown
-notes: "WordPress.org author line is Automattic. Data flows of the hosted service are not documented, so no dependencies are listed. Licence not documented."
+notes: "WordPress.org author line is Automattic. Data flows of the hosted service are not documented, so no dependencies are listed. Licence GPLv2 or later per the plugin readme. Paid plans are Automattic services; the plugin needs a connected WordPress.com account."
 sources:
   - url: https://wordpress.org/plugins/jetpack/
-    updated_at: 2026-12-01
+    updated_at: 2026-12-18
+  - url: https://plugins.svn.wordpress.org/jetpack/trunk/readme.txt
+    updated_at: 2026-12-18

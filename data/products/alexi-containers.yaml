@@ -10,10 +10,10 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: none
-self_hostable: true
+self_hostable: false
 data_export: unknown
 related: [alexi]
-notes: "A Business Wire release of 14 January 2025 announces Alexi Containers as a private, self-hosted AI solution for large law firms. Alexi's current deployment page describes only Alexi Core (secure SaaS) and Alexi Advanced (a fully isolated private environment for each firm) and does not name Containers. The hosted service is covered by the Alexi entry."
+notes: "A Business Wire release of 14 January 2025 announces Alexi Containers as a private, self-hosted AI solution for large law firms. Alexi's current deployment page describes only Alexi Core (secure SaaS) and Alexi Advanced (a fully isolated private environment for each firm) and does not name Containers, so customer-run deployment is not documented as a current offer. The hosted service is covered by the Alexi entry."
 sources:
   - url: https://www.businesswire.com/news/home/20250114034843/en
     updated_at: 2026-12-17

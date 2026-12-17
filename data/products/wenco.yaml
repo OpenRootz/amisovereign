@@ -13,7 +13,9 @@ encryption: unknown
 open_source: none
 self_hostable: true
 data_export: unknown
-notes: Wholly owned by Hitachi Construction Machinery per the vendor site.
+notes: "Wholly owned by Hitachi Construction Machinery per the vendor site. An April 2014 trade-press report says Wenco's fleet management system was then maintained and operated at each mine site; a cloud-based service was piloted at that time."
 sources:
   - url: https://wencomine.com/about
     updated_at: 2026-11-25
+  - url: https://www.e-mj.com/departments/suppliers-report/wenco-hitachi-collaborate-with-teck-to-improve-system-efficiency/
+    updated_at: 2026-12-18

@@ -10,9 +10,10 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: full
+license: LGPL-3.0-or-later
 self_hostable: true
 data_export: unknown
-notes: "The repository describes XpressEngine 3 as free software."
+notes: "The repository README describes XpressEngine 3 as free software under the GNU Lesser General Public License; composer.json lists LGPL-3.0-or-later."
 sources:
   - url: https://github.com/xpressengine/xpressengine
     updated_at: 2026-12-14
