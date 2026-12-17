@@ -9,7 +9,7 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: full
-license: LGPL
+license: LGPL-3.0
 self_hostable: true
 data_export: unknown
 notes: "Developed by the MyBB Group; no legal entity is named."
@@ -18,3 +18,7 @@ sources:
     updated_at: 2026-12-14
   - url: https://en.wikipedia.org/wiki/MyBB
     updated_at: 2026-12-14
+  - url: https://github.com/mybb/mybb
+    updated_at: 2026-12-18
+  - url: https://docs.mybb.com/1.8/install/
+    updated_at: 2026-12-18

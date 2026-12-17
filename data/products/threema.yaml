@@ -11,12 +11,14 @@ hosting: [CH]
 dependencies: []
 encryption: e2e
 open_source: clients
-license: unknown
+license: AGPL-3.0
 self_hostable: true
 data_export: unknown
-notes: "Hosting from the Threema FAQ (servers stay in Switzerland). Apps open source since 2020 per FAQ. Threema OnPrem is a self-hosted product; self-hosting refers to that offering."
+notes: "Hosting from the Threema FAQ (servers stay in Switzerland). Apps open source since 2020 per FAQ; the app repositories on GitHub (Android, iOS, desktop) are AGPL-3.0. Threema OnPrem is a self-hosted product; self-hosting refers to that offering."
 sources:
   - url: https://threema.com/en/faq/owners
     updated_at: 2026-11-30
   - url: https://threema.ch/impressum
     updated_at: 2026-11-30
+  - url: https://github.com/threema-ch
+    updated_at: 2026-12-18

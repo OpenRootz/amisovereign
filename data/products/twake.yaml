@@ -10,12 +10,15 @@ description: Open-source collaboration suite from the French company LINAGORA wi
 hosting: []
 dependencies: []
 encryption: unknown
-open_source: open-core
+open_source: full
+license: AGPL-3.0
 self_hostable: true
 data_export: unknown
-notes: "The vendor says key parts are open source; the licence terms are not confirmed on GitHub. The vendor also says its cloud stores data in France; no hosted product is recorded from this statement alone. Chat uses the Matrix protocol per the vendor and third-party sources. cozy.io (Cozy Cloud) now redirects to Twake Workplace."
+notes: "The twake-drive repository is published under AGPL-3.0. The vendor also says its cloud stores data in France; no hosted product is recorded from this statement alone. Chat uses the Matrix protocol per the vendor and third-party sources. cozy.io (Cozy Cloud) now redirects to Twake Workplace."
 sources:
   - url: https://twake.app/en/policy/
     updated_at: 2026-12-02
   - url: https://www.twake.app/
-    updated_at: 2026-11-30
+    updated_at: 2026-12-18
+  - url: https://github.com/linagora/twake-drive
+    updated_at: 2026-12-18

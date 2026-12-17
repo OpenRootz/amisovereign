@@ -17,6 +17,8 @@ data_export: unknown
 notes: "The platform is GPL-3.0 with a linking exception; the lib-* libraries are Apache-2.0."
 sources:
   - url: https://github.com/enonic/xp
-    updated_at: 2026-12-17
+    updated_at: 2026-12-18
   - url: https://enonic.com
-    updated_at: 2026-12-17
+    updated_at: 2026-12-18
+  - url: https://developer.enonic.com/docs/xp/stable/deployment/distro
+    updated_at: 2026-12-18

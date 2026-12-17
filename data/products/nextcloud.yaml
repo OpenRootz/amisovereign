@@ -16,7 +16,7 @@ data_export: open-format
 notes: "The server-side encryption module protects files at rest, with keys stored on the server; optional end-to-end encryption in the desktop and mobile clients keeps files unreadable to server administrators. Files are reachable over the standard WebDAV protocol."
 sources:
   - url: https://github.com/nextcloud/server
-    updated_at: 2026-12-17
+    updated_at: 2026-12-18
   - url: https://docs.nextcloud.com/server/latest/admin_manual/configuration_files/encryption_configuration.html
     updated_at: 2026-12-17
   - url: https://docs.nextcloud.com/server/latest/user_manual/en/files/access_webdav.html

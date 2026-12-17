@@ -14,9 +14,13 @@ license: AGPL-3.0
 self_hostable: true
 data_export: open-format
 related: [pretix-hosted]
-notes: The hosted service is a separate product (pretix-hosted). Operator was rami.io GmbH until July 2025.
+notes: "The hosted service is a separate product (pretix-hosted). Operator was rami.io GmbH until July 2025. The repository README says most of the code is available under the GNU AGPL v3 with additional terms and that parts of it are covered by different licenses."
 sources:
   - url: https://rami.io/
     updated_at: 2026-11-30
   - url: https://pretix.eu/
     updated_at: 2026-11-30
+  - url: https://github.com/pretix/pretix
+    updated_at: 2026-12-18
+  - url: https://docs.pretix.eu/self-hosting/
+    updated_at: 2026-12-18

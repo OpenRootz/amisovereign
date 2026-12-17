@@ -10,12 +10,12 @@ description: Hosted groupware with email, calendar and contacts, based on open-s
 hosting: [CH]
 dependencies: []
 encryption: at-rest
-open_source: clients
-self_hostable: false
+open_source: full
+self_hostable: true
 data_export: open-format
-notes: "Operator name is taken from the Kolab site footer. The homepage says data is hosted in Switzerland on Kolab Now's own hardware in its own data-centre rack. No sub-processor list is published."
+notes: "Operator name is taken from the Kolab site footer. The homepage says data is hosted in Switzerland on Kolab Now's own hardware in its own data-centre rack. No sub-processor list is published. The Kolab Now homepage says the service is 'Built on 100% Free & Open Source Software (FOSS)', and kolab.org says Kolab 'can be completely self-hosted'. No licence name is stated in the cited sources."
 sources:
   - url: https://kolabnow.com/
-    updated_at: 2026-11-30
+    updated_at: 2026-12-18
   - url: https://kolab.org/
-    updated_at: 2026-11-30
+    updated_at: 2026-12-18

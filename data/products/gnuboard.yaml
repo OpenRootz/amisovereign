@@ -11,11 +11,14 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: full
+license: LGPL-2.1
 self_hostable: true
 data_export: unknown
-notes: "Source code on GitHub (gnuboard/gnuboard5). The repository page indicates GPL-2.0, but this is not fully confirmed, so no licence is stated. Developed by SIR (SIRSOFT). Newer version 7 announced 2026."
+notes: "Source code on GitHub (gnuboard/gnuboard5). The LICENSE.txt in the repository names the program GNU Board 5 (그누보드5), author SIRSOFT, and contains the GNU Lesser General Public License, Version 2.1. Developed by SIR (SIRSOFT). Newer version 7 announced 2026."
 sources:
   - url: https://github.com/gnuboard/gnuboard5
-    updated_at: 2026-12-01
+    updated_at: 2026-12-18
   - url: https://sir.kr/
     updated_at: 2026-12-14
+  - url: https://github.com/gnuboard/gnuboard5/blob/master/LICENSE.txt
+    updated_at: 2026-12-18

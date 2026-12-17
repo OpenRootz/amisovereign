@@ -9,12 +9,17 @@ description: German e-commerce software from OXID eSales, sold as Community and 
 hosting: []
 dependencies: []
 encryption: unknown
-open_source: open-core
+open_source: none
+license: OXID eShop Community Edition Lizenz 2022
 self_hostable: true
 data_export: unknown
-notes: "Open-core, with a free Community Edition alongside commercial editions; the Community licence is believed to be GPL-3.0 but is not confirmed, so no license is recorded. Owner Marondo Capital (majority, 2019 source)."
+notes: "Source-available, not open source: the Community Edition licence (2022) provides the software 'for the purposes of evaluating, testing and proof of concepts' and is intended exclusively for non-commercial use; commercial use needs a licence from OXID eSales. Commercial editions are sold alongside. Owner Marondo Capital (majority, 2019 source)."
 sources:
   - url: https://oxid-esales.com/en/company
     updated_at: 2026-11-25
   - url: https://www.heuking.de/en/news-events/latest-news/article/marondo-capital-acquires-majority-stake-in-oxid-esales-ag.html
     updated_at: 2026-12-17
+  - url: https://github.com/OXID-eSales/oxideshop_ce/blob/HEAD/LICENSE
+    updated_at: 2026-12-18
+  - url: https://docs.oxid-esales.com/eshop/en/latest/installation/index.html
+    updated_at: 2026-12-18

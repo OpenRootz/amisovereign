@@ -9,12 +9,15 @@ description: WordPress SEO plugin installed on the site, with a free version lis
 hosting: []
 dependencies: []
 encryption: unknown
-open_source: open-core
+open_source: full
+license: GPL-3.0
 self_hostable: true
 data_export: unknown
-notes: "WordPress.org describes the plugin as open source; the licence is not stated on its page. Operator owned by Newfold Digital since 2021."
+notes: "WordPress.org describes the plugin as open source; the plugin readme states licence GPLv3. Operator owned by Newfold Digital since 2021."
 sources:
   - url: https://wordpress.org/plugins/wordpress-seo/
-    updated_at: 2026-12-01
+    updated_at: 2026-12-18
   - url: https://yoast.com/exciting-news-yoast-joins-newfold-digital
-    updated_at: 2026-12-01
+    updated_at: 2026-12-18
+  - url: https://plugins.svn.wordpress.org/wordpress-seo/trunk/readme.txt
+    updated_at: 2026-12-18

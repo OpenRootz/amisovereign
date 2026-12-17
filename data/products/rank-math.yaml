@@ -12,11 +12,16 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: full
+license: GPL-3.0-or-later
 self_hostable: true
 data_export: unknown
-notes: "WordPress.org says the plugin is open source; the licence is not stated on the page. The operator per the Rank Math terms is ONE.COM INDIA PRIVATE LIMITED; its parent is not confirmed."
+notes: 'WordPress.org says the plugin is open source; the plugin readme states "License: GPLv3 or later". A paid Rank Math PRO is sold separately on the pricing page; its licence is not stated in the cited sources. The operator per the Rank Math terms is ONE.COM INDIA PRIVATE LIMITED; its parent is not confirmed.'
 sources:
   - url: https://wordpress.org/plugins/seo-by-rank-math/
     updated_at: 2026-12-01
   - url: https://rankmath.com/terms-and-conditions/
     updated_at: 2026-12-01
+  - url: https://plugins.svn.wordpress.org/seo-by-rank-math/trunk/readme.txt
+    updated_at: 2026-12-18
+  - url: https://rankmath.com/pricing/
+    updated_at: 2026-12-18

@@ -10,11 +10,16 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: full
+license: GPL-2.0
 self_hostable: true
 data_export: unknown
-notes: "Licence is not confirmed on a primary page."
+notes: "Licence GPL-2.0 per the Products.CMFPlone repository."
 sources:
   - url: https://plone.org/foundation
-    updated_at: 2026-12-01
+    updated_at: 2026-12-18
   - url: https://en.wikipedia.org/wiki/Plone_(software)
     updated_at: 2026-12-01
+  - url: https://github.com/plone/Products.CMFPlone
+    updated_at: 2026-12-18
+  - url: https://plone.org/download
+    updated_at: 2026-12-18

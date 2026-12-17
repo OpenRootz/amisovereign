@@ -13,7 +13,7 @@ encryption: transport
 open_source: none
 self_hostable: true
 data_export: proprietary
-related: [microsoft-outlook, outlook-for-mac-legacy]
+related: [microsoft-outlook]
 notes: "Connects directly to the user's mail server over POP, IMAP or Exchange. Per Microsoft, POP accounts store mail in Outlook Data Files (.pst) in the Documents\\Outlook Files folder, and IMAP, Exchange and Outlook.com accounts in Offline Outlook Data Files (.ost) under AppData\\Local\\Microsoft\\Outlook; mail, contacts and calendar can be exported to .pst. Supports COM add-ins and VBA macros. Microsoft dependencies: the Office licensing service that confirms the licence cannot be turned off, and connected experiences (for example Suggested replies, Editor, Office add-ins) send data to Microsoft services; users or admins can turn most of them off, and mailbox sync keeps working when they are off."
 sources:
   - url: https://support.microsoft.com/outlook/getstarted/feature-comparison-between-new-outlook-and-classic-outlook

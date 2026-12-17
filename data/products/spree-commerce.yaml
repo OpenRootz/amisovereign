@@ -10,11 +10,14 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: full
+license: BSD-3-Clause
 self_hostable: true
 data_export: unknown
-notes: "Operator is the entity named in the Spree Commerce privacy policy (Vendo Connect Inc.). The hosted offering is not recorded as a separate product. Licence not confirmed."
+notes: "Operator is the entity named in the Spree Commerce privacy policy (Vendo Connect Inc.). The hosted offering is not recorded as a separate product. The Spree repository page shows the BSD-3-Clause license."
 sources:
   - url: https://spreecommerce.org/privacy-policy/
     updated_at: 2026-12-01
   - url: https://en.wikipedia.org/wiki/Spree_Commerce
     updated_at: 2026-12-01
+  - url: https://github.com/spree/spree
+    updated_at: 2026-12-18

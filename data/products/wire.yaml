@@ -9,8 +9,8 @@ description: End-to-end encrypted messenger and collaboration app for teams from
 hosting: [DE, IE]
 dependencies: []
 encryption: e2e
-open_source: clients
-license: GPL-3.0
+open_source: full
+license: "AGPL-3.0 (server), GPL-3.0 (clients)"
 self_hostable: false
 data_export: unknown
 notes: "Security page says Wire's servers are in Germany and Ireland, with hosting providers not named. Legal page only says Wire follows European privacy laws."
@@ -23,3 +23,5 @@ sources:
     updated_at: 2026-11-30
   - url: https://en.wikipedia.org/wiki/Wire_(software)
     updated_at: 2026-11-30
+  - url: https://github.com/wireapp/wire-server
+    updated_at: "2026-12-18"

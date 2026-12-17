@@ -14,7 +14,7 @@ dependencies:
     data: content
     sources:
       - url: https://www.progress.com/sitefinity-cms/cloud
-        updated_at: 2026-12-01
+        updated_at: 2026-12-18
 encryption: unknown
 open_source: none
 self_hostable: true
@@ -24,4 +24,4 @@ sources:
   - url: https://www.progress.com/sitefinity-cms
     updated_at: 2026-12-01
   - url: https://www.progress.com/sitefinity-cms/cloud
-    updated_at: 2026-12-01
+    updated_at: 2026-12-18

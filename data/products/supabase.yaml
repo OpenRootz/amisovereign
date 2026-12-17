@@ -14,11 +14,11 @@ dependencies:
     data: content
     sources: [{ url: https://supabase.com/docs/guides/platform/regions, updated_at: 2026-11-25 }]
 encryption: at-rest
-open_source: open-core
+open_source: full
 license: Apache-2.0
 self_hostable: true
 data_export: open-format
-notes: "Each project has one primary region chosen by the customer among AWS regions; countries from the platform regions docs. Licence and self-hosting are not confirmed."
+notes: "Each project has one primary region chosen by the customer among AWS regions; countries from the platform regions docs. The supabase/supabase repository is Apache-2.0. Supabase documents self-hosting with Docker; some managed-platform features (branching, managed backups and PITR, the Management API, among others) are not available when self-hosting."
 sources:
   - url: https://supabase.com/legal/subprocessors
     updated_at: 2026-11-25
@@ -26,3 +26,7 @@ sources:
     updated_at: 2026-11-25
   - url: https://supabase.com/docs/guides/platform/regions
     updated_at: 2026-11-26
+  - url: https://github.com/supabase/supabase
+    updated_at: 2026-12-18
+  - url: https://supabase.com/docs/guides/self-hosting
+    updated_at: 2026-12-18

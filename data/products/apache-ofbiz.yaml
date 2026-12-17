@@ -15,6 +15,10 @@ self_hostable: true
 data_export: unknown
 sources:
   - url: https://ofbiz.apache.org
-    updated_at: 2026-12-17
+    updated_at: 2026-12-18
   - url: https://www.apache.org/foundation/
-    updated_at: 2026-12-17
+    updated_at: 2026-12-18
+  - url: https://github.com/apache/ofbiz-framework
+    updated_at: 2026-12-18
+  - url: https://ofbiz.apache.org/download.html
+    updated_at: 2026-12-18

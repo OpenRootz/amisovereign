@@ -10,11 +10,14 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: full
+license: GPL-3.0
 self_hostable: true
 data_export: unknown
-notes: "Trademarks and project are held by Open Source Collective as fiscal host, after Acquia transferred them in 2023. Acquia (Mautic Inc, bought 2019) continues to run its own hosted service. The licence is not named on the project page, so it is not recorded."
+notes: "Trademarks and project are held by Open Source Collective as fiscal host, after Acquia transferred them in 2023. Acquia (Mautic Inc, bought 2019) continues to run its own hosted service. The GitHub repository states GPL-3.0."
 sources:
   - url: https://mautic.org/
     updated_at: 2026-12-01
   - url: https://mautic.org/governance
     updated_at: 2026-12-01
+  - url: https://github.com/mautic/mautic/blob/8.x/LICENSE.txt
+    updated_at: 2026-12-18

@@ -17,7 +17,7 @@ dependencies:
     data: content
     sources:
       - url: https://configit.com/configit-ace/cloud/
-        updated_at: "2026-12-17"
+        updated_at: 2026-12-18
 encryption: at-rest
 open_source: none
 self_hostable: true
@@ -25,6 +25,6 @@ data_export: unknown
 notes: "Configit Ace can be deployed on premises or as a cloud service hosted by Configit on Microsoft Azure; the 2023 announcement says 26 Azure regions are supported but does not list them or say who picks the region. The privacy policy says data may be used within and outside the EU and states no storage location."
 sources:
   - url: https://configit.com/configit-ace/cloud/
-    updated_at: "2026-12-17"
+    updated_at: 2026-12-18
   - url: https://configit.com/privacy-policy/
     updated_at: "2026-12-17"

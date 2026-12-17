@@ -18,6 +18,6 @@ data_export: unknown
 notes: The Keystone site says it can be deployed to managed services or your own infrastructure and names no Keystone-run hosted service.
 sources:
   - url: https://keystonejs.com/
-    updated_at: "2026-12-17"
+    updated_at: 2026-12-18
   - url: https://github.com/keystonejs/keystone
-    updated_at: "2026-12-17"
+    updated_at: 2026-12-18

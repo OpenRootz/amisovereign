@@ -19,6 +19,6 @@ related: [openai-api]
 notes: gpt-oss-120b and gpt-oss-20b (August 2025) and the gpt-oss-safeguard variants (September 2025) are published on Hugging Face under Apache-2.0. Training data is not published. The closed GPT models are only available through ChatGPT and the OpenAI API, listed separately.
 sources:
   - url: https://huggingface.co/openai/gpt-oss-120b
-    updated_at: "2026-12-17"
+    updated_at: 2026-12-18
   - url: https://huggingface.co/openai/gpt-oss-safeguard-120b
-    updated_at: "2026-12-17"
+    updated_at: 2026-12-18

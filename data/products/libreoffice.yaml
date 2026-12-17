@@ -10,11 +10,14 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: full
+license: MPL-2.0
 self_hostable: true
 data_export: open-format
-notes: "Developed by The Document Foundation. Licence not confirmed in the cited sources. Collabora Online, a separate product built on LibreOffice, is listed separately."
+notes: "Developed by The Document Foundation. The project licence page states LibreOffice is made available under the Mozilla Public License v2.0. Collabora Online, a separate product built on LibreOffice, is listed separately."
 sources:
   - url: https://www.libreoffice.org/imprint/
     updated_at: 2026-11-30
   - url: https://www.libreoffice.org/privacy-policy/
     updated_at: 2026-11-30
+  - url: https://www.libreoffice.org/about-us/licenses/
+    updated_at: 2026-12-18

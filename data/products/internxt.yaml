@@ -16,6 +16,7 @@ dependencies:
         updated_at: 2026-12-05
 encryption: e2e
 open_source: full
+license: AGPL-3.0
 self_hostable: false
 data_export: unknown
 notes: "Operator name from the copyright line; the open-source claim comes from the site's open source page. The privacy page names no server country or cloud provider, and the security page mentions data centres (renewable energy) without a country. The SOC 2 report mentions subservice providers without naming them. The cloud data-centre FAQ says files are 'stored across multiple European cloud data centers' and that Internxt partners with OVHcloud 'to store your cloud data'. Hosting is set to EU and OVHcloud is a hosting dependency."
@@ -28,3 +29,5 @@ sources:
     updated_at: 2026-11-30
   - url: https://internxt.com/security
     updated_at: 2026-11-30
+  - url: https://github.com/internxt/drive-server-wip
+    updated_at: "2026-12-18"

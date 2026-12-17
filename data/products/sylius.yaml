@@ -9,10 +9,15 @@ description: Open-source headless e-commerce platform built on Symfony, develope
 hosting: []
 dependencies: []
 encryption: unknown
-open_source: full
+open_source: open-core
+license: MIT
 self_hostable: true
 data_export: unknown
-notes: "Licence not confirmed (the repository is linked from the project page); not recorded. Legal entity behind the project not confirmed."
+notes: "The Sylius repository is MIT-licensed. Sylius Plus is sold on top as a commercial edition with paid modules. Legal entity behind the project not confirmed."
 sources:
   - url: https://sylius.com/
     updated_at: 2026-12-01
+  - url: https://github.com/Sylius/Sylius
+    updated_at: 2026-12-18
+  - url: https://sylius.com/plus/
+    updated_at: 2026-12-18

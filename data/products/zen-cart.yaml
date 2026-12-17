@@ -11,12 +11,14 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: full
-license: GPL
+license: GPL-2.0
 self_hostable: true
 data_export: unknown
-notes: "The GPL licence version is not documented. Operator name comes from secondary sources."
+notes: "Operator name comes from secondary sources."
 sources:
   - url: https://www.zen-cart.com/
     updated_at: 2026-12-01
   - url: https://github.com/drbyte/zencart
-    updated_at: 2026-12-01
+    updated_at: 2026-12-18
+  - url: https://github.com/zencart/zencart/blob/main/license.txt
+    updated_at: 2026-12-18

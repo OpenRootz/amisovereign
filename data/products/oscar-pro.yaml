@@ -9,10 +9,10 @@ description: Supported, certified distribution of the OSCAR electronic medical r
 hosting: [CA]
 dependencies: []
 encryption: unknown
-open_source: clients
+open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Hosting from the OSCAR Pro privacy policy: personal information is stored on secure servers in Canada, but processing by third-party service providers may happen outside Canada. No cloud provider named. Commercial offering based on the open-source OSCAR EMR code originating at McMaster University (a separate listing). The policy's contact address uses a wellstar.health domain (WELL Health's WELLSTAR division, same group as the operator)."
+notes: "Hosting from the OSCAR Pro privacy policy: personal information is stored on secure servers in Canada, but processing by third-party service providers may happen outside Canada. No cloud provider named. Commercial offering based on the OSCAR EMR code originating at McMaster University (a separate listing), which McMaster publishes under GPL v2+; the cited sources do not say OSCAR Pro's own code or apps are published. The policy's contact address uses a wellstar.health domain (WELL Health's WELLSTAR division, same group as the operator)."
 sources:
   - url: https://www.canhealth.com/2020/05/06/well-health-mcmaster-collaborate-with-oscar/
     updated_at: 2026-11-26

@@ -26,12 +26,16 @@ export function checkDataset(ds: Dataset, today = new Date()): Issue[] {
     if (!categories.has(t.category)) err(`types/${t.id}`, `unknown category "${t.category}"`);
   }
 
+  // updated_at is a calendar date without a timezone. It is only "in the future" once no timezone
+  // (the latest is UTC+14) has reached that date yet, so the check does not depend on where it runs.
+  const latestToday = new Date(today.getTime() + 14 * 3_600_000).toISOString().slice(0, 10);
   const checkSources = (where: string, sources: Source[] | undefined) => {
     for (const s of sources ?? []) {
       if (!s.updated_at) continue;
       const age = (today.getTime() - new Date(s.updated_at).getTime()) / 86_400_000;
       if (Number.isNaN(age)) err(where, `invalid updated_at date "${s.updated_at}"`);
-      else if (age < 0) err(where, `updated_at date ${s.updated_at} is in the future`);
+      else if (String(s.updated_at).slice(0, 10) > latestToday)
+        err(where, `updated_at date ${s.updated_at} is in the future`);
       else if (age > STALE_DAYS)
         warn(where, `source ${s.url} last updated ${s.updated_at} (older than ${STALE_DAYS} days)`);
     }

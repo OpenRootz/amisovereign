@@ -10,11 +10,14 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: full
+license: GPL-2.0-or-later
 self_hostable: true
 data_export: unknown
-notes: "Development is coordinated by the Wikimedia Foundation. Licence is not recorded."
+notes: "Development is coordinated by the Wikimedia Foundation. The MediaWiki licence page says it is free software under the GNU General Public License, version 2 or (at your option) any later version."
 sources:
   - url: https://www.mediawiki.org/wiki/MediaWiki
     updated_at: 2026-12-01
   - url: https://wikimediafoundation.org/about/
     updated_at: 2026-12-01
+  - url: https://www.mediawiki.org/wiki/License
+    updated_at: 2026-12-18

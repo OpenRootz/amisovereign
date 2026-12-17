@@ -18,6 +18,6 @@ data_export: unknown
 notes: Aviate is the commercially licensed enterprise edition; billing data stays in a database the operator runs.
 sources:
   - url: https://killbill.io
-    updated_at: "2026-12-17"
+    updated_at: 2026-12-18
   - url: https://github.com/killbill/killbill
     updated_at: "2026-12-17"

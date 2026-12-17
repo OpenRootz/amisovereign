@@ -8,6 +8,7 @@ description: Open-source observability framework with APIs, SDKs and a collector
 hosting: []
 dependencies: []
 open_source: full
+license: Apache-2.0
 self_hostable: true
 encryption: unknown
 data_export: open-format
@@ -17,3 +18,7 @@ sources:
     updated_at: 2026-12-01
   - url: https://en.wikipedia.org/wiki/Cloud_Native_Computing_Foundation
     updated_at: 2026-12-01
+  - url: https://github.com/open-telemetry/opentelemetry-collector
+    updated_at: 2026-12-18
+  - url: https://opentelemetry.io/docs/collector/deployment/
+    updated_at: 2026-12-18

@@ -16,7 +16,7 @@ dependencies:
     data: content
     sources:
       - url: https://lingohub.com/security
-        updated_at: "2026-12-17"
+        updated_at: 2026-12-18
 encryption: at-rest
 open_source: none
 self_hostable: true
@@ -26,6 +26,6 @@ sources:
   - url: https://lingohub.com/privacy
     updated_at: "2026-12-17"
   - url: https://lingohub.com/security
-    updated_at: 2026-12-17
+    updated_at: 2026-12-18
   - url: https://lingohub.com/dpa
     updated_at: "2026-12-17"

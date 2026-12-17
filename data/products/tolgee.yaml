@@ -9,12 +9,18 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: open-core
-license: "Apache-2.0 with Tolgee EL for some parts"
+license: Apache-2.0
 self_hostable: true
 data_export: unknown
-notes: "The README badge reads Apache 2.0 with a Tolgee license (EL). Self-hosting is implied by the open-source platform. Deployment documentation and the hosted Tolgee cloud are not documented here."
+notes: "The repository LICENSE says content under the ee/ directories is licensed under the Tolgee EE License (non-commercial use only) and the rest defaults to Apache License 2.0. The terms cover both the cloud and the self-hosted version of Tolgee."
 sources:
   - url: https://github.com/tolgee/tolgee-platform
     updated_at: 2026-11-30
   - url: https://tolgee.io/terms
     updated_at: 2026-11-30
+  - url: https://github.com/tolgee/tolgee-platform/blob/main/LICENSE
+    updated_at: 2026-12-18
+  - url: https://github.com/tolgee/tolgee-platform/blob/main/ee/LICENSE
+    updated_at: 2026-12-18
+  - url: https://docs.tolgee.io/platform/self_hosting/running_with_docker
+    updated_at: 2026-12-18

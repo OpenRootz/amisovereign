@@ -5,16 +5,22 @@ types: [enterprise-shop]
 kind: software
 operator: intershop-communications-ag
 website: https://www.intershop.com
-description: Enterprise commerce software from Intershop Communications AG in Jena, sold as cloud and on-premise.
+description: Enterprise commerce software from Intershop Communications AG in Jena, run for customers on the Intershop Commerce Platform.
 hosting: []
 dependencies: []
 encryption: unknown
 open_source: none
-self_hostable: true
+self_hostable: false
 data_export: unknown
-notes: "Customer data hosting is not stated in the public pages. No controlling owner or listing is stated. Intershop Holding AG (Switzerland) is not affiliated, per the legal notice."
+notes: "Customer data hosting is not stated in the public pages. No controlling owner or listing is stated. Intershop Holding AG (Switzerland) is not affiliated, per the legal notice. Intershop's deployment guidelines for current versions (ICM 11 to 14) say production deployments are carried out by Intershop operations; partners deploy only to test and integration environments. Docker images are offered to authorised users for development and testing. Intershop Order Management has published Kubernetes and Helm requirements."
 sources:
   - url: https://www.intershop.com/
     updated_at: 2026-12-01
   - url: https://www.intershop.com/en/legal-notice/
     updated_at: 2026-12-01
+  - url: https://knowledge.intershop.com/kb/index.php/Display/31Y455
+    updated_at: 2026-12-18
+  - url: https://knowledge.intershop.com/kb/index.php/Display/30669A
+    updated_at: 2026-12-18
+  - url: https://knowledge.intershop.com/kb/index.php/Display/N48426
+    updated_at: 2026-12-18

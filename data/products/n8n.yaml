@@ -10,7 +10,7 @@ description: Fair-code workflow automation tool you run on your own infrastructu
 hosting: []
 dependencies: []
 encryption: unknown
-open_source: open-core
+open_source: none
 license: Sustainable Use License
 self_hostable: true
 data_export: open-format
@@ -19,3 +19,7 @@ notes: Source-available under the fair-code Sustainable Use License, not OSI ope
 sources:
   - url: https://en.wikipedia.org/wiki/N8n
     updated_at: 2026-11-25
+  - url: https://github.com/n8n-io/n8n/blob/master/LICENSE.md
+    updated_at: 2026-12-18
+  - url: https://docs.n8n.io/hosting/
+    updated_at: 2026-12-18
