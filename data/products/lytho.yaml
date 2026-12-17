@@ -1,0 +1,29 @@
+id: lytho
+name: Lytho
+categories: [marketing]
+types: [digital-assets]
+kind: service
+operator: lytho-inc
+website: https://www.lytho.com
+description: Marketing operations platform combining digital asset management with creative workflow, review and approval.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "The EMEA terms say Lytho uses Amazon Web Services with an instruction to process data only inside the European Union."
+    sources:
+      - url: https://www.lytho.com/terms-emea/
+        updated_at: 2026-12-17
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The EMEA terms say Lytho uses Amazon Web Services with an explicit instruction to process data only inside the European Union; they name no storage country and the US terms give no location. The privacy policy says servers hosting the business data it describes are in the Netherlands, without saying this covers platform customer content."
+sources:
+  - url: https://www.lytho.com/privacy-policy/
+    updated_at: 2026-12-17
+  - url: https://www.lytho.com/terms-us/
+    updated_at: 2026-12-17
+  - url: https://www.lytho.com/terms-emea/
+    updated_at: 2026-12-17

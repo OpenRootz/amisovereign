@@ -1,0 +1,24 @@
+id: manticore-search
+name: Manticore Search
+categories:
+  - hosting
+  - ecommerce
+types:
+  - app-database
+  - site-search
+kind: software
+operator: manticore-software-ltd
+website: https://manticoresearch.com
+description: Open source database for search and vector search.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: GPL-3.0
+self_hostable: true
+data_export: unknown
+sources:
+  - url: https://github.com/manticoresoftware/manticoresearch
+    updated_at: "2026-12-17"
+  - url: https://manticoresearch.com/privacy-policy/
+    updated_at: "2026-12-17"

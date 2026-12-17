@@ -1,0 +1,13 @@
+id: feedonomics-holdings
+name: "Feedonomics Holdings, LLC"
+country: US
+kind: company
+owners:
+  - { org: bigcommerce-holdings, share: "majority (stake not stated)" }
+website: https://feedonomics.com
+notes: "Delaware corporation with an Austin, Texas address per its privacy policy. BigCommerce acquired Feedonomics in July 2021; BigCommerce has since been renamed Commerce."
+sources:
+  - url: https://feedonomics.com/privacy-policy/
+    updated_at: 2026-12-17
+  - url: https://www.bigcommerce.com/press/releases/bigcommerce-invests-in-becoming-worlds-most-powerful-platform-for-global-omnichannel-commerce-with-acquisition-of-feedonomics/
+    updated_at: 2026-12-17

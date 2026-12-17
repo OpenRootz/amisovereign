@@ -1,0 +1,40 @@
+id: saleor-cloud
+name: Saleor Cloud
+categories:
+  - ecommerce
+types:
+  - enterprise-shop
+kind: service
+operator: saleor-commerce
+website: https://saleor.io
+description: Hosted edition of Saleor run by Saleor Commerce.
+hosting:
+  - IE
+  - FR
+  - US
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://docs.saleor.io/cloud/regions
+        updated_at: "2026-12-17"
+  - org: vercel
+    role: hosting
+    data: content
+    sources:
+      - url: https://saleor.io/legal/subprocessors
+        updated_at: "2026-12-17"
+hosting_mode: customer-choice
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+related:
+  - saleor
+notes: "Customers choose a region on creation: Ireland or N. Virginia as primary, with France or Ohio as the secondary disaster-recovery region."
+sources:
+  - url: https://docs.saleor.io/cloud/regions
+    updated_at: "2026-12-17"
+  - url: https://saleor.io/legal/subprocessors
+    updated_at: "2026-12-17"

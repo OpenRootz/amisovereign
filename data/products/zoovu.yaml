@@ -1,0 +1,38 @@
+id: zoovu
+name: Zoovu
+categories:
+  - ecommerce
+types:
+  - site-search
+kind: service
+operator: zoovu-limited
+website: https://zoovu.com
+description: Hosted product discovery, guided selling and search for online shops.
+hosting: [EU]
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: Microsoft Azure data centre in the EU stores and processes end-user data.
+    sources:
+      - url: https://zoovu.com/assets/List_of_Subprocessors.pdf
+        updated_at: "2026-12-17"
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    notes: Protects the product from attacks and improves performance; EU data centre.
+    sources:
+      - url: https://zoovu.com/assets/List_of_Subprocessors.pdf
+        updated_at: "2026-12-17"
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The sub-processor list (February 2025) says sub-processors store end-user data and gives Microsoft Azure with an EU data centre as hosting, so hosting is EU; no country is named. The security page also says servers are positioned in the EU, USA and APAC regions.
+sources:
+  - url: https://zoovu.com/security-compliance
+    updated_at: "2026-12-17"
+  - url: https://zoovu.com/privacy-policy
+    updated_at: "2026-12-17"
+  - url: https://zoovu.com/assets/List_of_Subprocessors.pdf
+    updated_at: "2026-12-17"

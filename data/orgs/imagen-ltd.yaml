@@ -1,0 +1,23 @@
+id: imagen-ltd
+name: Imagen Ltd
+country: GB
+kind: company
+owners:
+  - org: thomson-reuters
+    share: "100% (stake not stated)"
+    sources:
+      - url: https://www.thomsonreuters.com/en/press-releases/2023/june/thomson-reuters-signs-definitive-agreement-to-acquire-imagen-ltd.html
+        updated_at: 2026-12-17
+      - url: https://imagen.io/terms-of-use
+        updated_at: 2026-12-17
+website: https://imagen.io
+notes: "Thomson Reuters signed an agreement to acquire Imagen Ltd in June 2023; the website terms say Imagen is owned by Reuters and the product is marketed as Reuters Imagen. Companies House lists Imagen Ltd (03155233, registered office Five Canada Square, London) as dissolved on 27 May 2025. The privacy policy (dated 2023) is still issued by Imagen Ltd; the Thomson Reuters entity that now contracts with customers is not stated in the cited sources."
+sources:
+  - url: https://imagen.io/privacy-policy
+    updated_at: 2026-12-17
+  - url: https://imagen.io/terms-of-use
+    updated_at: 2026-12-17
+  - url: https://www.thomsonreuters.com/en/press-releases/2023/june/thomson-reuters-signs-definitive-agreement-to-acquire-imagen-ltd.html
+    updated_at: 2026-12-17
+  - url: https://find-and-update.company-information.service.gov.uk/company/03155233
+    updated_at: 2026-12-17

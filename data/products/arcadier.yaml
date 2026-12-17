@@ -1,0 +1,30 @@
+id: arcadier
+name: Arcadier
+categories: [ecommerce]
+types: [marketplace-software]
+kind: service
+operator: arcadier-pte-ltd
+website: https://www.arcadier.com
+description: Multi-vendor marketplace platform operated by Arcadier Pte. Ltd.
+hosting: []
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.arcadier.com/data-privacy
+        updated_at: "2026-12-17"
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The data privacy page says Arcadier operates on Microsoft Azure and offers clients a choice of data residency region, agreed at onboarding and documented in the data processing addendum; the regions on offer are not listed. The website privacy policy names analytics and marketing providers for the website only."
+sources:
+  - url: https://www.arcadier.com/data-privacy
+    updated_at: "2026-12-17"
+  - url: https://www.arcadier.com/about-us
+    updated_at: 2026-12-17
+  - url: https://www.arcadier.com/privacy
+    updated_at: 2026-12-17
+  - url: https://www.arcadier.com/terms
+    updated_at: 2026-12-17

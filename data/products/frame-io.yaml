@@ -1,0 +1,26 @@
+id: frame-io
+name: Frame.io
+categories: [marketing]
+types: [digital-assets]
+kind: service
+operator: adobe
+website: https://frame.io
+description: Cloud video review and collaboration platform, part of Adobe.
+hosting: [US, EU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://frame.io/security", updated_at: 2026-12-17 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The security page says Frame.io is hosted on Amazon Web Services; the site footer names Adobe Inc. Help articles say files are stored in Frame.io-managed Amazon S3 in the US. New accounts bought with a European country of operation store uploaded media at rest in Europe (no country named); their metadata and comments are still stored in the US. Existing accounts stay in the US. Enterprise customers can instead use their own S3 bucket in us-east-1."
+sources:
+  - url: https://frame.io/security
+    updated_at: 2026-12-17
+  - url: https://help.frame.io/en/articles/18526729-frame-io-storage-in-the-europe
+    updated_at: "2026-12-17"
+  - url: https://help.frame.io/en/articles/9179936-storage-connect-for-frame-io
+    updated_at: "2026-12-17"

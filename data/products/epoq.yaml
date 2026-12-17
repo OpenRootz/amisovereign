@@ -1,0 +1,23 @@
+id: epoq
+name: epoq
+categories:
+  - ecommerce
+types:
+  - shop-upsell
+kind: service
+operator: epoq-internet-services-gmbh
+website: https://www.epoq.de
+description: Hosted recommendation engine, search and personalization for online shops.
+hosting:
+  - DE
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The data protection page says Germany is used as the server location. No hosting provider is named.
+sources:
+  - url: https://www.epoq.de/produkte/ki-technologie/datenschutz/
+    updated_at: "2026-12-17"
+  - url: https://www.epoq.de/impressum/
+    updated_at: "2026-12-17"

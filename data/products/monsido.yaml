@@ -1,0 +1,37 @@
+id: monsido
+name: Monsido
+brands:
+  - Acquia Optimize
+  - Acquia Web Governance
+categories:
+  - accessibility
+types:
+  - accessibility-tools
+kind: service
+operator: acquia
+website: https://www.acquia.com
+description: Website governance suite for accessibility, SEO, quality and content scanning, now sold by Acquia as Web Governance / Acquia Optimize.
+hosting:
+  - US
+  - AU
+  - EU
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    notes: Google Cloud Platform is the hosting environment; the sub-processor list names Google EMEA Ltd. for Dublin.
+    sources:
+      - url: https://docs.acquia.com/acquia-optimize/getting-started/data-hosting-and-security
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Customer data is stored by contracting branch: US, Australia, or the EU for EU and UK customers."
+sources:
+  - url: https://docs.acquia.com/acquia-optimize/getting-started/data-hosting-and-security
+    updated_at: "2026-12-17"
+  - url: https://docs.acquia.com/web-governance/web-governance-product-privacy-notice
+    updated_at: "2026-12-17"
+  - url: https://acquia.com/about-us/legal/subprocessors
+    updated_at: "2026-12-17"

@@ -1,0 +1,25 @@
+id: elastic-path
+name: Elastic Path
+categories:
+  - ecommerce
+types:
+  - enterprise-shop
+kind: service
+operator: elastic-path-software
+website: https://www.elasticpath.com
+description: Headless composable commerce platform.
+hosting:
+  - IE
+  - US
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The developer documentation says each store is assigned to one region, EU West (Ireland) or US East (Ohio), with its own API base URL; the hosting provider is not named.
+sources:
+  - url: https://www.elasticpath.com/
+    updated_at: "2026-12-17"
+  - url: https://elasticpath.dev/guides/Getting-Started/elastic-path-domains
+    updated_at: "2026-12-17"

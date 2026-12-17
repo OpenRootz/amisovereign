@@ -1,0 +1,14 @@
+id: epoq-internet-services-gmbh
+name: epoq internet services GmbH
+country: DE
+kind: company
+owners:
+  - org: entirely-ag
+    share: majority (stake not stated)
+website: https://www.epoq.de
+notes: "Legal notice: Karlsruhe seat, Ettlingen address, Mannheim register HRB 716739. epoq's own site says epoq is part of Entirely."
+sources:
+  - url: https://www.epoq.de/impressum/
+    updated_at: "2026-12-17"
+  - url: https://www.epoq.de/en/company/entirely/
+    updated_at: "2026-12-17"

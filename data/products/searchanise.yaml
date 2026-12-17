@@ -1,0 +1,22 @@
+id: searchanise
+name: Searchanise
+categories:
+  - ecommerce
+types:
+  - site-search
+kind: service
+operator: bolide-network-llc
+website: https://www.searchanise.com
+description: Hosted search and filter app for online shops.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The sub-processor list names phoenixNAP (Phoenix, Arizona), Amazon Web Services, Google, Microsoft, Cloudflare, IBM (admin panel) and an affiliate in Tashkent, Uzbekistan, each with its own address and without purposes; neither it nor the privacy policy states a data storage location."
+sources:
+  - url: https://searchanise.io/privacy-policy/
+    updated_at: "2026-12-17"
+  - url: https://searchanise.io/sub-processors
+    updated_at: "2026-12-17"

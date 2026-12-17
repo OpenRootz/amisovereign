@@ -1,0 +1,20 @@
+id: powerreviews-inc
+name: PowerReviews, Inc.
+country: US
+kind: company
+owners:
+  - org: syndigo-llc
+    share: presumed majority (PowerReviews joined 1WorldSync in 2023 and Syndigo acquired 1WorldSync in 2025; Syndigo privacy notice lists PowerReviews)
+    certainty: presumed
+    sources:
+      - url: https://syndigo.com/legal/privacy-notice/
+        updated_at: "2026-12-17"
+      - url: https://en.wikipedia.org/wiki/PowerReviews
+        updated_at: "2026-12-17"
+website: https://www.powerreviews.com
+notes: Named with Syndigo LLC and 1WorldSync as a Data Privacy Framework participant. 1WorldSync acquired PowerReviews in 2023; Syndigo acquired 1WorldSync in 2025.
+sources:
+  - url: https://syndigo.com/legal/privacy-notice/
+    updated_at: "2026-12-17"
+  - url: https://en.wikipedia.org/wiki/PowerReviews
+    updated_at: "2026-12-17"

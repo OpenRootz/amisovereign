@@ -1,0 +1,22 @@
+id: kontainer
+name: Kontainer
+categories: [marketing, ecommerce]
+types: [digital-assets, product-information]
+kind: service
+operator: kontainer-a-s
+website: https://kontainer.com
+description: Digital asset management and product information management platform for images, videos and product data.
+hosting: [EU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The imprint lists offices in Copenhagen and Munich. The GDPR page says hosting is on Kontainer's own servers in the EU."
+sources:
+  - url: https://kontainer.com/impressum/
+    updated_at: 2026-12-17
+  - url: https://kontainer.com/gdpr/
+    updated_at: 2026-12-17
+  - url: https://kontainer.com/
+    updated_at: 2026-12-17

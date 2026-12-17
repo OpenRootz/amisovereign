@@ -1,0 +1,29 @@
+id: imagen
+name: Reuters Imagen
+brands: [Imagen]
+categories: [marketing]
+types: [digital-assets]
+kind: service
+operator: imagen-ltd
+website: https://imagen.io
+description: Cloud media asset management for sports, media and broadcast, part of Thomson Reuters.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - { url: https://imagen.io/resources/news/aws-partner, updated_at: 2026-12-17 }
+      - { url: https://aws.amazon.com/marketplace/pp/prodview-p7ons2ori2cha, updated_at: 2026-12-17 }
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy (dated 2023) refers readers to the Thomson Reuters privacy statement and states no storage location. Imagen joined the AWS Partner Network in 2022 and runs on the AWS Cloud; the AWS Marketplace listing is sold by Reuters. No AWS region is named in the cited sources."
+sources:
+  - url: https://imagen.io/privacy-policy
+    updated_at: 2026-12-17
+  - url: https://imagen.io/resources/news/aws-partner
+    updated_at: 2026-12-17
+  - url: https://aws.amazon.com/marketplace/pp/prodview-p7ons2ori2cha
+    updated_at: 2026-12-17

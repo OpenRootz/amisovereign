@@ -1,0 +1,25 @@
+id: meilisearch
+name: Meilisearch
+categories:
+  - ecommerce
+types:
+  - site-search
+kind: software
+operator: meili-sas
+website: https://www.meilisearch.com
+description: Open source search engine with full-text, vector and hybrid search that you run yourself.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: open-core
+license: MIT
+self_hostable: true
+data_export: open-format
+related:
+  - meilisearch-cloud
+notes: The community edition is MIT licensed; the vendor also offers enterprise features and a hosted cloud edition.
+sources:
+  - url: https://www.meilisearch.com/privacy-policy
+    updated_at: "2026-12-17"
+  - url: https://www.meilisearch.com/
+    updated_at: "2026-12-17"

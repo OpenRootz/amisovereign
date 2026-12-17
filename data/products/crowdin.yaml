@@ -1,0 +1,30 @@
+id: crowdin
+name: Crowdin
+categories:
+  - ai
+types:
+  - translation-management
+kind: service
+operator: crowdin-ou
+website: https://crowdin.com
+description: Cloud localization management platform for software and content teams.
+hosting:
+  - US
+  - IE
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://crowdin.com/security
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy says the storage region may depend on the service options.
+sources:
+  - url: https://support.crowdin.com/privacy-policy/
+    updated_at: "2026-12-17"
+  - url: https://crowdin.com/security
+    updated_at: "2026-12-17"

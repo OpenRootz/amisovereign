@@ -1,0 +1,29 @@
+id: billsby
+name: Billsby
+categories:
+  - payments
+types:
+  - subscription-billing
+kind: service
+operator: billsby-limited
+website: https://www.billsby.com
+description: Subscription billing and recurring payments platform.
+hosting: []
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    notes: Region not named; backups are kept in two regions on the same continent. Card data is held in a vault hosted by Spreedly on AWS.
+    sources:
+      - url: https://www.billsby.com/security
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The security page says the service runs on Google Cloud with Cloud SQL backups in two regions on the same continent, without naming the regions. The privacy notice says personal information may be processed where Billsby or its providers are located, including the United States and the United Kingdom.
+sources:
+  - url: https://www.billsby.com/privacy
+    updated_at: "2026-12-17"
+  - url: https://www.billsby.com/security
+    updated_at: "2026-12-17"

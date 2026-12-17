@@ -1,0 +1,24 @@
+id: localize
+name: Localize
+categories:
+  - cms
+types:
+  - site-translation
+kind: service
+operator: localize-corporation
+website: https://localizejs.com
+description: Website and app translation service delivering translations through a JavaScript snippet.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy notice says data is transferred to the United States and processed there; it names no storage location. The service provider list names Google, Amazon Web Services, Microsoft, Cloudflare, MongoDB, DeepL, Anthropic and OpenAI among others, without saying what each does."
+sources:
+  - url: https://localizejs.com/privacy
+    updated_at: "2026-12-17"
+  - url: https://localizejs.com/terms
+    updated_at: "2026-12-17"
+  - url: https://localizejs.com/legal/service-providers
+    updated_at: "2026-12-17"

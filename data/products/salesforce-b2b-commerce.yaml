@@ -1,0 +1,30 @@
+id: salesforce-b2b-commerce
+name: Salesforce B2B Commerce
+brands: [B2B Commerce Cloud, CloudCraze]
+categories: [ecommerce]
+types: [enterprise-shop]
+kind: service
+operator: salesforce
+website: https://www.salesforce.com/commerce/b2b-ecommerce/
+description: Hosted B2B e-commerce platform within the Salesforce Commerce Cloud product line.
+hosting: [SE, NL, US, JP, AU, BR, CA, FR, DE, IN, ID, IL, IT, SG, ZA, KR, CH, AE, GB]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/misc/salesforce-infrastructure-and-subprocessors.pdf", updated_at: "2026-12-17" }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/misc/salesforce-infrastructure-and-subprocessors.pdf", updated_at: "2026-12-17" }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Salesforce's infrastructure and sub-processor document says B2B Commerce and B2B Commerce on Lightning Experience run on the same infrastructure and sub-processors as the Salesforce Services, and that storage of customer data is limited to the data centers of the customer's org. Salesforce Services orgs are hosted on AWS, Google Cloud or Salesforce infrastructure in one region chosen when the org is created (19 countries), so hosting is customer-choice."
+sources:
+  - url: https://www.salesforce.com/company/legal/trust-and-compliance-documentation/
+    updated_at: 2026-12-17
+  - url: https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/misc/salesforce-infrastructure-and-subprocessors.pdf
+    updated_at: "2026-12-17"

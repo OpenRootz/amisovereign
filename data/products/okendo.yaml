@@ -1,0 +1,28 @@
+id: okendo
+name: Okendo
+categories:
+  - marketing
+types:
+  - customer-reviews
+kind: service
+operator: okendo-pty-ltd
+website: https://www.okendo.io
+description: Customer reviews, loyalty and referral platform for Shopify stores.
+hosting:
+  - US
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://okendo.io/security/
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://okendo.io/security/
+    updated_at: "2026-12-17"
+  - url: https://okendo.io/legal-merchants/
+    updated_at: "2026-12-17"

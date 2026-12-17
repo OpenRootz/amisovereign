@@ -1,0 +1,42 @@
+id: uploadcare
+name: Uploadcare
+categories:
+  - fonts-media
+types:
+  - image-cdn
+kind: service
+operator: uploadcare-inc
+website: https://uploadcare.com
+description: File upload, storage, transformation and CDN delivery service.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://trust.uploadcare.com/
+        updated_at: "2026-12-17"
+  - org: fastly-inc
+    role: cdn
+    data: content
+    sources:
+      - url: https://trust.uploadcare.com/
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The sub-processor list names Amazon Web Services (cloud service provider, United States), Fastly (CDN), Zencoder and Zamzar (file conversion); it states no storage region. The security whitepaper says customer data is kept in multi-tenant storage encrypted with Amazon S3-managed keys, and the transfer impact assessment says regionalized storage is being implemented; neither names a region.
+sources:
+  - url: https://trust.uploadcare.com/
+    updated_at: "2026-12-17"
+  - url: https://uploadcare.com/about/privacy-policy/
+    updated_at: "2026-12-17"
+  - url: https://uploadcare.com/about/terms/
+    updated_at: "2026-12-17"
+  - url: https://uploadcare.com/about/sub-processors/
+    updated_at: "2026-12-17"
+  - url: https://uploadcare.com/about/security-whitepaper/
+    updated_at: "2026-12-17"
+  - url: https://uploadcare.com/about/tia/
+    updated_at: "2026-12-17"

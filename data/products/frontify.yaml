@@ -1,0 +1,31 @@
+id: frontify
+name: Frontify
+categories:
+  - marketing
+types:
+  - digital-assets
+kind: service
+operator: frontify-ag
+website: https://www.frontify.com
+description: Brand management and digital asset management platform.
+hosting:
+  - US
+  - DE
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.frontify.com/en/security/
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Per the security page, enterprise customers can choose North Virginia (US) or Frankfurt (Germany); other plans are not covered.
+sources:
+  - url: https://www.frontify.com/en/security/
+    updated_at: "2026-12-17"
+  - url: https://www.frontify.com/en/privacy-policy/
+    updated_at: "2026-12-17"

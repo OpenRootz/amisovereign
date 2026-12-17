@@ -1,0 +1,23 @@
+id: acolad-group
+name: Acolad Group
+country: FR
+kind: company
+owners:
+  - org: rws-holdings
+    share: presumed majority (Acolad site labelled part of the RWS Group; acquisition of Acogroup by RWS)
+    certainty: presumed
+    sources:
+      - url: https://www.acolad.com/en/legal-notices
+        updated_at: "2026-12-17"
+      - url: https://www.londonstockexchange.com/news-article/RWS/rws-agrees-to-acquire-acogroup/17717657
+        updated_at: "2026-12-17"
+website: https://www.acolad.com
+notes: Footer of TextMaster reads "Acolad Group"; the Acolad site is labelled "Part of the RWS Group". RWS reported the acquisition of Acogroup as completed on 2 November 2026; earlier announcements expected
+  completion by March 2027.
+sources:
+  - url: https://www.textmaster.com/
+    updated_at: "2026-12-17"
+  - url: https://www.acolad.com/en/legal-notices
+    updated_at: "2026-12-17"
+  - url: https://www.londonstockexchange.com/news-article/RWS/rws-agrees-to-acquire-acogroup/17717657
+    updated_at: "2026-12-17"

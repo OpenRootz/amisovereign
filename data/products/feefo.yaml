@@ -1,0 +1,24 @@
+id: feefo
+name: Feefo
+categories:
+  - marketing
+types:
+  - customer-reviews
+kind: service
+operator: feefo-holdings-limited
+website: https://www.feefo.com
+description: Verified customer reviews and ratings platform.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The data protection terms name no storage location and say data may be transferred outside the UK and EEA under safeguards. The security page says the service runs on a virtual private cloud across several data centres without naming their locations or provider.
+sources:
+  - url: https://business.feefo.com/privacy-policy
+    updated_at: "2026-12-17"
+  - url: https://business.feefo.com/data-protection
+    updated_at: "2026-12-17"
+  - url: https://business.feefo.com/security
+    updated_at: "2026-12-17"

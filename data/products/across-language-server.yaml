@@ -1,0 +1,22 @@
+id: across-language-server
+name: Across Language Server
+brands:
+  - Across
+categories:
+  - ai
+types:
+  - translation-management
+kind: software
+operator: across-systems-gmbh
+website: https://across.net
+description: Translation management system for language service providers and companies.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Vendor lists both installed and hosted use; hosting for the hosted edition is not documented in the cited sources.
+sources:
+  - url: https://across.net/en/imprint/
+    updated_at: "2026-12-17"

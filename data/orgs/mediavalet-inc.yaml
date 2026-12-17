@@ -1,0 +1,13 @@
+id: mediavalet-inc
+name: MediaValet Inc.
+country: CA
+kind: company
+owners:
+  - { org: symphony-technology-group, share: "majority (stake not stated)" }
+website: https://www.mediavalet.com
+notes: "Canadian headquarters in Vancouver per the site footer; the site also lists a US headquarters in Menlo Park, California. Acquired by an affiliate of STG (River Acquisition Corp.) in an all-cash take-private completed in 2024, per the acquisition announcement."
+sources:
+  - url: https://www.mediavalet.com/
+    updated_at: 2026-12-17
+  - url: https://www.newswire.ca/news-releases/mediavalet-inc-acquired-by-affiliate-of-stg-883961209.html
+    updated_at: 2026-12-17

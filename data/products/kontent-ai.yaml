@@ -1,0 +1,39 @@
+id: kontent-ai
+name: Kontent.ai
+categories:
+  - cms
+types:
+  - headless-cms
+kind: service
+operator: kontent-s-r-o
+website: https://kontent.ai
+description: Cloud headless CMS.
+hosting: [US, NL, AU, CA]
+hosting_mode: customer-choice
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources:
+      - url: https://kontent.ai/learn/docs/security/personal-data-in-kontent-ai
+        updated_at: "2026-12-17"
+  - org: fastly-inc
+    role: cdn
+    data: content
+    sources:
+      - url: https://kontent.ai/learn/docs/security/personal-data-in-kontent-ai
+        updated_at: "2026-12-17"
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The data centre documentation lets customers choose the data centre that stores project data when creating a project (East US in Virginia by default, West Europe in the Netherlands, Australia East in New South Wales, Central Canada in Toronto). User metadata is always stored in West Europe. The data protection page lists Microsoft Azure for storing customer content and Fastly as CDN. The terms name Kontent CZ s.r.o. as service provider.
+sources:
+  - url: https://kontent.ai/terms-of-service/
+    updated_at: "2026-12-17"
+  - url: https://kontent.ai/privacy-policy/
+    updated_at: "2026-12-17"
+  - url: https://kontent.ai/learn/docs/security/personal-data-in-kontent-ai
+    updated_at: "2026-12-17"
+  - url: https://kontent.ai/learn/docs/architecture/data-centers
+    updated_at: "2026-12-17"

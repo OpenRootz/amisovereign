@@ -1,0 +1,35 @@
+id: channeladvisor
+name: ChannelAdvisor
+brands:
+  - Rithum
+  - CommerceHub
+categories:
+  - ecommerce
+types:
+  - order-management
+  - product-feeds
+kind: service
+operator: rithum-holdings-inc
+website: https://www.rithum.com
+description: Marketplace listing, inventory and order management software, now part of Rithum.
+hosting: []
+dependencies:
+  - org: aws
+    role: ai
+    data: content
+    notes: AI and machine-learning models and services run in AWS.
+    sources:
+      - url: https://www.rithum.com/rithum-security/
+        updated_at: "2026-12-17"
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy names no storage location for customer data. The security page says production servers are in co-located data centers and cloud service provider environments, and that AI and machine-learning services run in AWS; no data center country is named.
+sources:
+  - url: https://www.rithum.com/privacy-policy
+    updated_at: "2026-12-17"
+  - url: https://rithum.com/blog/gtcr-and-sycamore-partners-complete-acquisition-of-rithum
+    updated_at: "2026-12-17"
+  - url: https://www.rithum.com/rithum-security/
+    updated_at: "2026-12-17"

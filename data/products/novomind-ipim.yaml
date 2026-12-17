@@ -1,0 +1,18 @@
+id: novomind-ipim
+name: novomind iPIM
+categories: [ecommerce]
+types: [product-information]
+kind: service
+operator: novomind-ag
+website: https://www.novomind.com
+description: "Product information management (PIM) system offered by novomind for product data across channels."
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The company site describes a German Private Cloud in certified German data centres, offered on request."
+sources:
+  - url: https://www.novomind.com/
+    updated_at: 2026-12-17

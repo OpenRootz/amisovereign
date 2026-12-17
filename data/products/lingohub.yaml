@@ -1,0 +1,31 @@
+id: lingohub
+name: Lingohub
+categories:
+  - ai
+types:
+  - translation-management
+kind: service
+operator: lingohub-gmbh
+website: https://lingohub.com
+description: Software localization and translation management platform.
+hosting:
+  - IE
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://lingohub.com/security
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The security page says LingoHub runs in AWS data centers in the Ireland region and the DPA says customer data is stored in the European Union, so hosting is IE. Enterprise customers can also run it on premises.
+sources:
+  - url: https://lingohub.com/privacy
+    updated_at: "2026-12-17"
+  - url: https://lingohub.com/security
+    updated_at: "2026-12-17"
+  - url: https://lingohub.com/dpa
+    updated_at: "2026-12-17"

@@ -1,0 +1,39 @@
+id: fluent-commerce
+name: Fluent Commerce
+categories:
+  - ecommerce
+types:
+  - order-management
+kind: service
+operator: fluent-retail-pty-ltd
+website: https://fluentcommerce.com
+description: Cloud order management system that orchestrates orders and inventory across channels.
+hosting: [AU, US, EU, SG]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://fluentcommerce.com/security-trust-center/
+        updated_at: "2026-12-17"
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://fluentcommerce.com/security-trust-center/
+        updated_at: "2026-12-17"
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The trust centre says customers choose the data storage region and that the platform is hosted on Amazon Web Services and Google Cloud. The documentation names Australia, the United States, Europe and Singapore as established regions in which an account can be set up, with more regions added on demand; no European country is named."
+sources:
+  - url: https://fluentcommerce.com/privacy-policy
+    updated_at: "2026-12-17"
+  - url: https://fluentcommerce.com/
+    updated_at: "2026-12-17"
+  - url: https://fluentcommerce.com/security-trust-center/
+    updated_at: "2026-12-17"
+  - url: https://docs.fluentcommerce.com/essential-knowledge/order-management-orchestration-engine-and-cloud-infrastructure
+    updated_at: "2026-12-17"

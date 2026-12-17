@@ -1,0 +1,23 @@
+id: keystonejs
+name: Keystone
+categories:
+  - cms
+types:
+  - headless-cms
+kind: software
+operator: thinkmill-labs
+website: https://keystonejs.com
+description: Open source headless CMS and GraphQL API framework for Node.js, made by Thinkmill.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT
+self_hostable: true
+data_export: unknown
+notes: The Keystone site says it can be deployed to managed services or your own infrastructure and names no Keystone-run hosted service.
+sources:
+  - url: https://keystonejs.com/
+    updated_at: "2026-12-17"
+  - url: https://github.com/keystonejs/keystone
+    updated_at: "2026-12-17"

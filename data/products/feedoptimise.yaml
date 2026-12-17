@@ -1,0 +1,37 @@
+id: feedoptimise
+name: Feedoptimise
+categories:
+  - ecommerce
+types:
+  - product-feeds
+kind: service
+operator: 33concept-ltd
+website: https://www.feedoptimise.com
+description: Product feed optimisation and management platform for shopping channels.
+hosting:
+  - US
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.feedoptimise.com/legal/dpa
+        updated_at: "2026-12-17"
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources:
+      - url: https://www.feedoptimise.com/legal/dpa
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy states the platform runs on Google Cloud Platform infrastructure located in the United States. Backups are stored in several geographically separate locations including the United States. Self-hosted AI models run on hardware in the United Kingdom.
+sources:
+  - url: https://www.feedoptimise.com/legal/dpa
+    updated_at: "2026-12-17"
+  - url: https://www.feedoptimise.com/legal/privacy-policy
+    updated_at: "2026-12-17"
+  - url: https://www.feedoptimise.com/legal/terms-of-use
+    updated_at: "2026-12-17"

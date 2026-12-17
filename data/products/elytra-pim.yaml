@@ -1,0 +1,26 @@
+id: elytra-pim
+name: Elytra PIM
+brands:
+  - Lobster PIM
+  - Lobster_pim
+categories:
+  - ecommerce
+types:
+  - product-information
+kind: service
+operator: w4-marketing-ag
+website: https://www.w-4.ch/en/products/elytra
+description: Product information management system, formerly Lobster_pim; hosted locally, in a private cloud or as SaaS.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: W4 acquired the Lobster_pim source code from Lobster DATA GmbH in June 2025 and renamed the product Elytra PIM. The vendor page offers local hosting, private cloud or SaaS and names no storage country
+  or hosting provider for customer data of the SaaS option.
+sources:
+  - url: https://www.w-4.ch/en/products/elytra
+    updated_at: "2026-12-17"
+  - url: https://www.w-4.ch/en/news/source-code-take-over-lobster-pim
+    updated_at: "2026-12-17"

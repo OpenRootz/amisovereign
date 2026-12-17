@@ -1,0 +1,25 @@
+id: coremedia-cloud
+name: "CoreMedia Cloud"
+categories: [cms]
+types: [enterprise-cms]
+kind: service
+operator: coremedia-gmbh
+website: https://www.coremedia.com
+description: "Cloud-hosted edition of the CoreMedia content platform."
+hosting: [EU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.coremedia.com/
+        updated_at: 2026-12-17
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [coremedia]
+notes: "The vendor states that cloud data is hosted on AWS infrastructure in European data centres. No individual regions are named."
+sources:
+  - url: https://www.coremedia.com/
+    updated_at: 2026-12-17

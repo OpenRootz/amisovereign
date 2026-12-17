@@ -1,0 +1,29 @@
+id: unicommerce
+name: Unicommerce Uniware
+brands:
+  - Uniware
+  - Unicommerce
+categories:
+  - ecommerce
+types:
+  - order-management
+kind: service
+operator: unicommerce-esolutions-limited
+website: https://unicommerce.com
+description: Order, inventory and warehouse management platform for sellers in India and abroad.
+hosting:
+  - IN
+  - SG
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The July 2024 prospectus says the platform runs from third-party data center facilities in Mumbai, India, and Singapore, with a backup data center in Mumbai; data of customers in India is hosted in Mumbai and data of customers outside India in Singapore, so hosting is IN and SG. The provider is not named. The privacy policy says information may be transferred within and outside India.
+sources:
+  - url: https://unicommerce.com/privacy-policy/
+    updated_at: "2026-12-17"
+  - url: https://unicommerce.com/
+    updated_at: "2026-12-17"
+  - url: https://unicommerce.com/MCMD-B31-RHP-Signed.pdf
+    updated_at: "2026-12-17"

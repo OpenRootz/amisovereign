@@ -1,0 +1,38 @@
+id: lengow
+name: Lengow
+categories: [ecommerce]
+types: [product-feeds]
+kind: service
+operator: lengow-sas
+website: https://www.lengow.com
+description: "E-commerce automation platform for product feeds, marketplace management and channel advertising."
+hosting: [FR, EU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.lengow.com/fr/liste-des-sous-traitants, updated_at: 2026-12-17 }]
+  - org: ovhcloud
+    role: hosting
+    data: content
+    sources: [{ url: https://www.lengow.com/fr/liste-des-sous-traitants, updated_at: 2026-12-17 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://www.lengow.com/fr/liste-des-sous-traitants, updated_at: 2026-12-17 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The GDPR page says data is stored exclusively in Europe. The sub-processor list gives the server location of hosting providers AWS and OVH as France and Google Cloud as EU. The infrastructure page says servers are hosted by Oxalide (Claranet group) in two European data centres. The legal notice names Amazon Web Services EMEA as the website host."
+sources:
+  - url: https://www.lengow.com/fr/liste-des-sous-traitants
+    updated_at: 2026-12-17
+  - url: https://www.lengow.com/fr/rgpd
+    updated_at: 2026-12-17
+  - url: https://www.lengow.com/fr/infrastructure-et-support
+    updated_at: 2026-12-17
+  - url: https://www.lengow.com/privacy-policy-customers-and-suppliers
+    updated_at: 2026-12-17
+  - url: https://www.lengow.com/legal-notice/
+    updated_at: 2026-12-17

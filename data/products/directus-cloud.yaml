@@ -1,0 +1,24 @@
+id: directus-cloud
+name: Directus Cloud
+categories: [cms]
+types: [headless-cms]
+kind: service
+operator: monospace-inc
+website: https://directus.com/
+description: "Hosted version of Directus run by its maker."
+hosting: [US, DE, SG]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [directus]
+notes: "The cloud documentation lets customers pick the datacenter region when creating a project (United States East, Europe Frankfurt or Asia Pacific Singapore; more regions on the enterprise tier). The trust centre lists Google, Northflank, SendGrid, Cloudflare and Amazon Web Services as sub-processors without stating their roles or locations."
+sources:
+  - url: https://directus.com/privacy
+    updated_at: 2026-12-17
+  - url: https://directus.com/docs/cloud/projects/create
+    updated_at: 2026-12-17
+  - url: https://trust.directus.com/
+    updated_at: 2026-12-17

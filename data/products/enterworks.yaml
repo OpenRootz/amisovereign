@@ -1,0 +1,34 @@
+id: enterworks
+name: EnterWorks
+brands:
+  - Precisely EnterWorks
+  - Winshuttle EnterWorks
+categories:
+  - ecommerce
+types:
+  - product-information
+kind: service
+operator: precisely
+website: https://www.precisely.com/product/precisely-enterworks/enterworks-pim
+description: Enterprise product information and master data management, sold as Precisely EnterWorks.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: The AWS Marketplace listing of Precisely EnterWorks as SaaS states it is deployed on AWS; no region is named.
+    sources:
+      - url: https://aws.amazon.com/marketplace/pp/prodview-77hwamn4zkt2i
+        updated_at: "2026-12-17"
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Winshuttle acquired EnterWorks in 2019 and Precisely acquired Winshuttle in 2021. The SaaS edition is listed on AWS Marketplace as deployed on AWS; no region or storage country is stated in the cited sources.
+sources:
+  - url: https://www.precisely.com/product/precisely-enterworks/enterworks-pim
+    updated_at: "2026-12-17"
+  - url: https://www.pim-consultants.com/en/precisely-enterworks/
+    updated_at: "2026-12-17"
+  - url: https://aws.amazon.com/marketplace/pp/prodview-77hwamn4zkt2i
+    updated_at: "2026-12-17"

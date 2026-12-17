@@ -1,0 +1,31 @@
+id: tinacloud
+name: TinaCloud
+categories:
+  - cms
+types:
+  - headless-cms
+kind: service
+operator: ssw-usa
+website: https://tina.io
+description: Hosted backend for TinaCMS (editorial workflow, authentication and content API).
+hosting:
+  - US
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://tina.io/security
+        updated_at: "2026-12-17"
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+related:
+  - tinacms
+notes: The security page says all services are hosted with Amazon Web Services and that the databases are located in the United States.
+sources:
+  - url: https://tina.io/security
+    updated_at: "2026-12-17"
+  - url: https://tina.io/terms-of-service
+    updated_at: "2026-12-17"

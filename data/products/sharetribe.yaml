@@ -1,0 +1,32 @@
+id: sharetribe
+name: Sharetribe
+categories:
+  - ecommerce
+types:
+  - marketplace-software
+kind: service
+operator: sharetribe-oy
+website: https://www.sharetribe.com
+description: Marketplace software for building and running online marketplaces, with a no-code product and a developer platform.
+hosting:
+  - US
+  - EU
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.sharetribe.com/third-parties/
+        updated_at: "2026-12-17"
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The third-party services list, of services that store or handle user data, names AWS with a US East data centre and the EU; it does not say which region holds a given marketplace. The privacy policy and terms name no storage location.
+sources:
+  - url: https://www.sharetribe.com/third-parties/
+    updated_at: "2026-12-17"
+  - url: https://www.sharetribe.com/terms/
+    updated_at: "2026-12-17"
+  - url: https://www.sharetribe.com/privacy-policy/
+    updated_at: "2026-12-17"

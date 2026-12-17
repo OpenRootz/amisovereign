@@ -1,0 +1,21 @@
+id: emersya
+name: Emersya
+categories:
+  - crm
+types:
+  - cpq
+kind: service
+operator: emersya-sas
+website: https://emersya.com
+description: 3D and augmented reality product configurator platform.
+hosting:
+  - EEA
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Privacy policy says personal data is hosted and processed exclusively in the EEA; sub-processor list available on request.
+sources:
+  - url: https://emersya.com/privacy-policy
+    updated_at: "2026-12-17"

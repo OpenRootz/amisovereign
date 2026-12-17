@@ -1,0 +1,33 @@
+id: jahia-cloud
+name: Jahia Cloud
+categories:
+  - cms
+types:
+  - cms
+kind: service
+operator: jahia-solutions-group-sa
+website: https://www.jahia.com/product/jahia-cloud-and-security
+description: Managed Jahia hosting run by the vendor.
+hosting:
+  - EU
+  - US
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.jahia.com/why-jahia/trust-center
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+related:
+  - jahia
+notes: The trust centre says Jahia hosts all of its cloud infrastructure on AWS and OVH and encrypts client data at rest. OVH is named as a second host; its role per customer is not stated.
+sources:
+  - url: https://www.jahia.com/product/jahia-cloud-and-security
+    updated_at: "2026-12-17"
+  - url: https://www.jahia.com/why-jahia/trust-center
+    updated_at: "2026-12-17"

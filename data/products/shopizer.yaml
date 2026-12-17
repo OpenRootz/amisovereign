@@ -1,0 +1,24 @@
+id: shopizer
+name: Shopizer
+categories:
+  - ecommerce
+types:
+  - online-shop
+kind: software
+website: https://www.shopizer.com
+description: Java open-source e-commerce platform.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: Apache-2.0
+self_hostable: true
+data_export: unknown
+notes: The website names only "Shopizer" and a GitHub community; no legal entity is stated. The GitHub account that publishes the code gives Montreal, Canada as location and CSTI Consulting as company, without a legal entity name.
+sources:
+  - url: https://github.com/shopizer-ecommerce
+    updated_at: "2026-12-17"
+  - url: https://github.com/shopizer-ecommerce/shopizer
+    updated_at: "2026-12-17"
+  - url: https://www.shopizer.com/
+    updated_at: "2026-12-17"

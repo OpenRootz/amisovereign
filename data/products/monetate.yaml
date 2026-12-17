@@ -1,0 +1,37 @@
+id: monetate
+name: Monetate
+categories:
+  - ecommerce
+types:
+  - shop-upsell
+kind: service
+operator: monetate-inc
+website: https://monetate.com
+description: Hosted personalization and A/B testing platform for retailers.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://monetate.com/sub-processor-statement/
+        updated_at: "2026-12-17"
+  - org: snowflake
+    role: other
+    data: content
+    notes: Cloud data warehouse for analytics and customer data processing.
+    sources:
+      - url: https://monetate.com/sub-processor-statement/
+        updated_at: "2026-12-17"
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The sub-processor statement names AWS (USA) for infrastructure and Snowflake (USA) as cloud data warehouse; the location column gives no data centre region, and the cited policies name no storage location.
+sources:
+  - url: https://monetate.com/website-privacy/
+    updated_at: "2026-12-17"
+  - url: https://monetate.com/policies-terms/
+    updated_at: "2026-12-17"
+  - url: https://monetate.com/sub-processor-statement/
+    updated_at: "2026-12-17"

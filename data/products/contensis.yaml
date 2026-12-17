@@ -1,0 +1,24 @@
+id: contensis
+name: Contensis
+categories:
+  - cms
+types:
+  - enterprise-cms
+kind: service
+operator: zengenti
+website: https://www.contensis.com
+description: Enterprise content management system and headless CMS made by Zengenti.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Zengenti's terms for Contensis on the UK G-Cloud framework list UK-based Tier 3 data centres for that public-sector offering; storage locations for other customers are not stated. The infrastructure provider is not named. The website privacy page says website form data is stored in the operator's UK data centres."
+sources:
+  - url: https://www.contensis.com/privacy-and-cookies
+    updated_at: "2026-12-17"
+  - url: https://assets.applytosupply.digitalmarketplace.service.gov.uk/g-cloud-15/documents/92274/117054906332715-terms-and-conditions-2026-01-23-1632.pdf
+    updated_at: "2026-12-17"
+  - url: https://www.contensis.com/
+    updated_at: "2026-12-17"

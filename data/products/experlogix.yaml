@@ -1,0 +1,24 @@
+id: experlogix
+name: Experlogix
+categories:
+  - crm
+types:
+  - cpq
+kind: service
+operator: experlogix-llc
+website: https://www.experlogix.com
+description: CPQ and document generation software for Microsoft Dynamics 365.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The data processing addendum says customer personal data may be processed in the United States or wherever Experlogix or its sub-processors keep facilities, that the sub-processor list is available on written request, and that stored customer personal data is encrypted. The privacy policy says personal information may be stored in the United States. No storage location is stated.
+sources:
+  - url: https://www.experlogix.com/privacy-policy/
+    updated_at: "2026-12-17"
+  - url: https://experlogix.com/files/form-of-online-data-processing-addendum/
+    updated_at: "2026-12-17"
+  - url: https://info.experlogix.com/experlogix-trust-center
+    updated_at: "2026-12-17"

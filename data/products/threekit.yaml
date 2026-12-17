@@ -1,0 +1,32 @@
+id: threekit
+name: Threekit
+categories:
+  - crm
+types:
+  - cpq
+kind: service
+operator: threekit
+website: https://www.threekit.com
+description: CPQ and product configuration platform for manufacturers.
+hosting: []
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.threekit.com/legal/faq
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The legal FAQ says the solution runs on Google Cloud as a multi-tenant service with customer data encrypted in transit and at rest; it names no region. The trust centre lists OpenAI, Heroku, Google Cloud, Confluent and Cloudflare as sub-processors without locations. The privacy policy says personal information is processed and stored in the United States; it covers website personal data."
+sources:
+  - url: https://www.threekit.com/
+    updated_at: "2026-12-17"
+  - url: https://www.threekit.com/privacy-policy
+    updated_at: "2026-12-17"
+  - url: https://www.threekit.com/legal/faq
+    updated_at: "2026-12-17"
+  - url: https://trust.threekit.com/
+    updated_at: "2026-12-17"

@@ -1,0 +1,18 @@
+id: smartling-inc
+name: Smartling, Inc.
+country: US
+kind: company
+owners:
+  - org: vitruvian-partners
+    share: presumed majority (majority growth investment announced September 2026)
+    certainty: presumed
+    sources:
+      - url: https://fortune.com/press-releases/vitruvian-partners-majority-investment-smartling-2026-09-15/
+        updated_at: "2026-12-17"
+website: https://www.smartling.com
+notes: Copyright holder on the site. Vitruvian Partners announced a majority growth investment in September 2026; Battery Ventures reportedly kept a minority stake.
+sources:
+  - url: https://www.smartling.com/security
+    updated_at: "2026-12-17"
+  - url: https://fortune.com/press-releases/vitruvian-partners-majority-investment-smartling-2026-09-15/
+    updated_at: "2026-12-17"

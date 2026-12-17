@@ -1,0 +1,15 @@
+id: sirv-limited
+name: Sirv Limited
+country: GB
+kind: company
+website: https://sirv.com
+notes: UK company number 06041171 per the terms, registered in Oxford and formerly named Magic Toolbox Limited. The company register lists one individual with 75% or more of shares and voting rights, so there is no corporate owner; the About page describes Sirv as privately owned and operated.
+sources:
+  - url: https://sirv.com/terms/
+    updated_at: "2026-12-17"
+  - url: https://sirv.com/privacy/
+    updated_at: "2026-12-17"
+  - url: https://find-and-update.company-information.service.gov.uk/company/06041171/persons-with-significant-control
+    updated_at: "2026-12-17"
+  - url: https://sirv.com/about/
+    updated_at: "2026-12-17"

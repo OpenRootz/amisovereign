@@ -1,0 +1,46 @@
+id: searchstax
+name: SearchStax
+brands:
+  - SearchStax Managed Search
+  - SearchStax Site Search
+categories:
+  - ecommerce
+  - hosting
+types:
+  - site-search
+  - app-database
+kind: service
+operator: searchstax-inc
+website: https://www.searchstax.com
+description: Managed Solr search and site search for websites.
+hosting: [US, CA, BR, IE, GB, DE, FR, NL, BE, CH, "NO", IN, SG, AU, JP, KR, HK, ZA, AE]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.searchstax.com/legal/subprocessors/", updated_at: "2026-12-17" }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.searchstax.com/legal/subprocessors/", updated_at: "2026-12-17" }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.searchstax.com/legal/subprocessors/", updated_at: "2026-12-17" }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The sub-processor list names Amazon Web Services, Microsoft and Google for cloud infrastructure and storage of customer content. The regions page says Managed Search runs on AWS, Azure and Google Cloud in over 70 regions that customers choose from; the hosting list gives the main countries. Regions for Site Search are not covered by the cited sources."
+sources:
+  - url: https://www.searchstax.com/security-and-compliance/
+    updated_at: "2026-12-17"
+  - url: https://www.searchstax.com/legal/terms/
+    updated_at: "2026-12-17"
+  - url: https://www.searchstax.com/legal/privacy/
+    updated_at: "2026-12-17"
+  - url: https://www.searchstax.com/legal/subprocessors/
+    updated_at: "2026-12-17"
+  - url: https://www.searchstax.com/docs/searchstax-cloud-regions/
+    updated_at: "2026-12-17"

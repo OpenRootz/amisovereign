@@ -1,0 +1,24 @@
+id: icecat
+name: Icecat
+brands:
+  - Open Icecat
+categories:
+  - ecommerce
+types:
+  - product-information
+kind: service
+operator: icecat-nv
+website: https://icecat.biz
+description: Open product data catalogue and paid product content syndication, PIM and distributor connectivity for e-commerce.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Free Open Icecat catalogue and paid Full Icecat. The general terms name Icecat N.V. (Nieuwegein, Netherlands) and its affiliates as contracting parties. The cited sources state no storage location.
+sources:
+  - url: https://icecat.com/
+    updated_at: "2026-12-17"
+  - url: https://iceclog.com/general-terms-conditions-icecat/
+    updated_at: "2026-12-17"

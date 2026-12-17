@@ -1,0 +1,22 @@
+id: zentail
+name: Zentail
+categories:
+  - ecommerce
+types:
+  - order-management
+kind: service
+operator: zentail-inc
+website: https://www.zentail.com
+description: Multichannel software for listing products and managing orders and inventory across marketplaces.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says the company primarily stores data about customers in the United States; a primary location is not a full storage statement, so hosting is left empty."
+sources:
+  - url: https://www.zentail.com/privacy
+    updated_at: "2026-12-17"
+  - url: https://www.zentail.com/terms
+    updated_at: "2026-12-17"

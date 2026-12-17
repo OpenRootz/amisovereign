@@ -1,0 +1,34 @@
+id: fastspring
+name: FastSpring
+categories:
+  - payments
+types:
+  - subscription-billing
+kind: service
+operator: bright-market-llc
+website: https://fastspring.com
+description: Merchant of record and ecommerce platform for software and SaaS sellers.
+hosting:
+  - US
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Trust Center lists Amazon Web Services under infrastructure; the privacy policy says personal data is processed on AWS servers in the United States.
+    sources:
+      - url: https://trust.fastspring.com/
+        updated_at: "2026-12-17"
+      - url: https://fastspring.com/terms-use/subprocessors/
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The sub-processor page lists Amazon Web Services for data storage and email with Virginia, US as the location of its service centre, so hosting is US."
+sources:
+  - url: https://fastspring.com/terms-use/subprocessors/
+    updated_at: "2026-12-17"
+  - url: https://fastspring.com/privacy/
+    updated_at: "2026-12-17"
+  - url: https://trust.fastspring.com/
+    updated_at: "2026-12-17"

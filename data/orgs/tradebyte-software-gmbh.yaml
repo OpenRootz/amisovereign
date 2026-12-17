@@ -1,0 +1,13 @@
+id: tradebyte-software-gmbh
+name: Tradebyte Software GmbH
+country: DE
+kind: company
+owners:
+  - { org: zalando-se, share: "100%" }
+website: https://www.tradebyte.com
+notes: "Registered at Ansbach District Court (HRB 4609), per the imprint. Zalando acquired the company in May 2016 by a share deal for the entire company."
+sources:
+  - url: https://www.tradebyte.com/en/imprint/
+    updated_at: 2026-12-17
+  - url: https://fashionunited.uk/news/business/zalando-tradebyte-acquisition-boosts-marketplace-development/2016051620411
+    updated_at: 2026-12-17

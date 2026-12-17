@@ -1,0 +1,63 @@
+id: zilliz-cloud
+name: Zilliz Cloud
+categories:
+  - hosting
+  - ecommerce
+types:
+  - app-database
+  - site-search
+kind: service
+operator: zilliz-inc
+website: https://zilliz.com
+description: Managed Milvus vector database service.
+hosting:
+  - US
+  - CA
+  - DE
+  - IE
+  - GB
+  - SE
+  - NL
+  - FR
+  - JP
+  - SG
+  - KR
+  - HK
+  - TH
+  - AU
+  - IN
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Regions in the US, Canada, Europe and Asia Pacific.
+    sources:
+      - url: https://docs.zilliz.com/docs/cloud-providers-and-regions
+        updated_at: "2026-12-17"
+  - org: google
+    role: hosting
+    data: content
+    notes: Regions in the US, Europe and Asia.
+    sources:
+      - url: https://docs.zilliz.com/docs/cloud-providers-and-regions
+        updated_at: "2026-12-17"
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: Regions in the US, Europe, India and Japan.
+    sources:
+      - url: https://docs.zilliz.com/docs/cloud-providers-and-regions
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+related:
+  - milvus
+notes: The documentation says Zilliz Cloud is available on AWS, Google Cloud and Microsoft Azure; regional availability varies by deployment option.
+sources:
+  - url: https://docs.zilliz.com/docs/cloud-providers-and-regions
+    updated_at: "2026-12-17"
+  - url: https://zilliz.com/privacy-policy
+    updated_at: "2026-12-17"

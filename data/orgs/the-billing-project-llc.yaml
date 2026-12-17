@@ -1,0 +1,9 @@
+id: the-billing-project-llc
+name: The Billing Project, LLC
+country: US
+kind: company
+website: https://killbill.io
+notes: Repository page states that The Billing Project, LLC owns the Kill Bill codebase and trademarks.
+sources:
+  - url: https://github.com/killbill/killbill
+    updated_at: "2026-12-17"

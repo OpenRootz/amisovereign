@@ -1,0 +1,15 @@
+id: modx-llc
+name: MODX, LLC
+country: US
+kind: company
+website: https://modx.com
+notes: "Named as copyright holder of MODX Revolution. The modx.com terms of use and privacy policy name MODX Systems, LLC, 5600 West Lovers Lane, Dallas, Texas, as the company behind MODX and MODX Cloud. The company page says the original founders still lead MODX; no other owner is stated in the cited sources."
+sources:
+  - url: https://github.com/modxcms/revolution
+    updated_at: "2026-12-17"
+  - url: https://web.archive.org/web/20260926180627/https://modx.com/policy/terms-of-service/
+    updated_at: "2026-09-26"
+  - url: https://web.archive.org/web/20260926180627/https://modx.com/policy/privacy
+    updated_at: "2026-09-26"
+  - url: https://web.archive.org/web/20261120064244/https://modx.com/about/company
+    updated_at: "2026-11-20"

@@ -1,0 +1,14 @@
+id: ibexa-as
+name: Ibexa AS
+country: "NO"
+kind: company
+owners:
+  - org: qntm-group
+    share: majority (stake not stated)
+website: https://www.ibexa.co
+notes: Company number 981601564 per the privacy policy; formerly eZ Systems AS, headquartered in Oslo.
+sources:
+  - url: https://ibexa.ai/en/legal-pages/privacy-policy
+    updated_at: "2026-12-17"
+  - url: https://github.com/ibexa/oss
+    updated_at: "2026-12-17"

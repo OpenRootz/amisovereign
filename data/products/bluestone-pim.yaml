@@ -1,0 +1,34 @@
+id: bluestone-pim
+name: Bluestone PIM
+categories:
+  - ecommerce
+types:
+  - product-information
+kind: service
+operator: bluestone-pim
+website: https://www.bluestonepim.com
+description: Cloud product information management platform.
+hosting:
+  - EEA
+  - US
+  - SG
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://web.archive.org/web/20260829024951/https://www.bluestonepim.com/security
+        updated_at: "2026-08-29"
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The security page says the platform runs on Amazon Web Services with production environments in Europe (EEA), the United States for American customers and Singapore for Asian and Oceanic customers, and that data residency preferences can be discussed during procurement. The privacy policy gives a Tønsberg, Norway address.
+sources:
+  - url: https://www.bluestonepim.com/privacy-policy
+    updated_at: "2026-12-17"
+  - url: https://trust.bluestonepim.com/
+    updated_at: "2026-12-17"
+  - url: https://web.archive.org/web/20260829024951/https://www.bluestonepim.com/security
+    updated_at: "2026-08-29"

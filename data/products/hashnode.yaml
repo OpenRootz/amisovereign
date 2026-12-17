@@ -1,0 +1,24 @@
+id: hashnode
+name: Hashnode
+categories:
+  - cms
+types:
+  - publishing
+  - headless-cms
+kind: service
+operator: linearbytes
+website: https://hashnode.com
+description: Blogging platform for developers with custom domains, newsletters and a headless CMS API.
+hosting:
+  - US
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy says the service is operated from the United States and that information is processed and stored there.
+sources:
+  - url: https://hashnode.com/terms
+    updated_at: "2026-12-17"
+  - url: https://hashnode.com/privacy
+    updated_at: "2026-12-17"

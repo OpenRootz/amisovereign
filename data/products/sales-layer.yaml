@@ -1,0 +1,28 @@
+id: sales-layer
+name: Sales Layer
+categories:
+  - ecommerce
+types:
+  - product-information
+kind: service
+operator: sales-layer-tech-sl
+website: https://www.saleslayer.com
+description: Cloud product information management platform.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://trust.saleslayer.com/
+        updated_at: "2026-12-17"
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The trust page lists Amazon Web Services as infrastructure and names no region.
+sources:
+  - url: https://www.saleslayer.com/privacy-policy
+    updated_at: "2026-12-17"
+  - url: https://trust.saleslayer.com/
+    updated_at: "2026-12-17"

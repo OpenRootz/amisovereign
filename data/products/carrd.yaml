@@ -1,0 +1,18 @@
+id: carrd
+name: "Carrd"
+categories: [cms]
+types: [site-builder]
+kind: service
+operator: carrd-inc
+website: https://carrd.co
+description: "Single-page website builder."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says the service is operated from the United States and personal information is processed there. It names no storage location and no sub-processors."
+sources:
+  - url: https://carrd.com/privacy
+    updated_at: 2026-12-17

@@ -1,0 +1,22 @@
+id: izberg
+name: Izberg
+categories:
+  - ecommerce
+types:
+  - marketplace-software
+kind: service
+operator: izberg
+website: https://www.izberg-marketplace.com
+description: SaaS platform for building and running B2B and B2C online marketplaces.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: No storage location for customer data is stated in the cited sources.
+sources:
+  - url: https://www.lundimatin.fr/wp-content/uploads/2023/10/communique-de-presse-izberg-2023-FR.pdf
+    updated_at: "2026-12-17"
+  - url: https://annuaire-entreprises.data.gouv.fr/entreprise/izberg-750230393
+    updated_at: "2026-12-17"

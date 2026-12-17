@@ -1,0 +1,14 @@
+id: veeqo-limited
+name: Veeqo Limited
+country: GB
+kind: company
+owners:
+  - org: amazon
+    share: majority (Veeqo states it was acquired by Amazon in 2021; the UK company register shows Amazon.com, Inc. as a person with significant control from 1 November 2021)
+website: https://www.veeqo.com
+notes: UK company number 08391581. The website footer gives a Seattle postal address.
+sources:
+  - url: https://www.veeqo.com/terms-of-service
+    updated_at: "2026-12-17"
+  - url: https://find-and-update.company-information.service.gov.uk/company/08391581/filing-history
+    updated_at: "2026-12-17"

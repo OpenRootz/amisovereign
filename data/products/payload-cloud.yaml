@@ -1,0 +1,23 @@
+id: payload-cloud
+name: Payload Cloud
+categories: [cms]
+types: [headless-cms]
+kind: service
+operator: payload-cms-inc
+website: https://payloadcms.com
+description: "Hosted deployment of Payload run by its maker."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [payload]
+notes: "The privacy policy says personal information is accessed and processed in the United States but names no storage location. After Payload joined Figma, deployment of new Cloud projects is paused while existing projects keep running."
+sources:
+  - url: https://payloadcms.com/cloud-terms
+    updated_at: 2026-12-17
+  - url: https://payloadcms.com/privacy
+    updated_at: 2026-12-17
+  - url: https://payloadcms.com/payload-has-joined-figma
+    updated_at: 2026-12-17

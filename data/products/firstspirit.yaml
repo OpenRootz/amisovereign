@@ -1,0 +1,28 @@
+id: firstspirit
+name: FirstSpirit
+brands:
+  - e-Spirit
+categories:
+  - cms
+types:
+  - enterprise-cms
+kind: software
+operator: crownpeak-technology-inc
+website: https://www.firstspirit.com
+description: Enterprise content management and digital experience platform (formerly e-Spirit) sold by Crownpeak.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Crownpeak acquired e-Spirit, the maker of FirstSpirit, in 2021; Rezolve AI plc completed its acquisition of Crownpeak on 5 December 2025. FirstSpirit is offered self-hosted (on-premises, run by the customer) and as FirstSpirit Cloud, which Crownpeak operates. Crownpeak's customer data hosting locations document places FirstSpirit on AWS EU-Central-1 (Frankfurt)."
+sources:
+  - url: https://docs.crownpeak.com/firstspirit/cloud-vs-self-hosted/hosting-model-differences/
+    updated_at: "2026-12-17"
+  - url: https://www.firstspirit.com/files/governance-center/privacy-hub/customer-data-hosting-locations.pdf
+    updated_at: "2026-12-17"
+  - url: https://www.sec.gov/Archives/edgar/data/1920294/000119312525309752/crown_closing_6-k.htm
+    updated_at: "2026-12-17"
+  - url: https://finviz.com/news/241961/rezolve-ai-defines-the-future-of-commerce-with-acquisition-of-crownpeak
+    updated_at: "2026-12-17"

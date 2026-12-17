@@ -1,0 +1,24 @@
+id: squiz-matrix
+name: Squiz Matrix
+categories:
+  - cms
+types:
+  - enterprise-cms
+kind: software
+operator: squiz-pty
+website: https://www.squiz.net
+description: Enterprise content management system made by Squiz, also offered as part of the Squiz DXP.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: Squiz staff stated in 2014 that Matrix is released under version 2 of the GNU GPL, while access to the code repository for version 5 and later is limited to paying customers and partners; a current public licence statement is not covered by the cited sources. For the hosted Squiz DXP, the security overview says it runs on AWS behind Squiz Edge on Cloudflare, and customers using Squiz-managed AWS hosting choose a single region in the United Kingdom, North America or Australia, where sensitive data is stored and processed.
+sources:
+  - url: https://www.companiesintheuk.co.uk/company/squiz-uk/control
+    updated_at: "2026-12-17"
+  - url: https://web.archive.org/web/20251012071056/https://www.squiz.net/security/squiz-saas-platform
+    updated_at: "2025-10-12"
+  - url: https://forums.squiz.net/t/matrix-5-and-git/7860
+    updated_at: "2026-12-17"

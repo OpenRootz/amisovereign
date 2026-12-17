@@ -1,0 +1,44 @@
+id: productsup
+name: Productsup
+categories: [ecommerce]
+types: [product-feeds]
+kind: service
+operator: productsup-gmbh
+website: https://www.productsup.com
+description: "Feed management and syndication platform for distributing product content to advertising, marketplace and retailer channels."
+hosting: []
+dependencies:
+  - org: heroku
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.productsup.com/privacy-policy/
+        updated_at: 2026-12-17
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://assets.ctfassets.net/q17uls4wkkdz/1PWYBxro5ESfPhyDhYTSq3/76bf7ba2f8996ffe694c85b5be95b8e6/DPA_Template.docx.pdf
+        updated_at: 2026-12-17
+  - org: hetzner
+    role: hosting
+    data: content
+    sources:
+      - url: https://assets.ctfassets.net/q17uls4wkkdz/1PWYBxro5ESfPhyDhYTSq3/76bf7ba2f8996ffe694c85b5be95b8e6/DPA_Template.docx.pdf
+        updated_at: 2026-12-17
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://assets.ctfassets.net/q17uls4wkkdz/1PWYBxro5ESfPhyDhYTSq3/76bf7ba2f8996ffe694c85b5be95b8e6/DPA_Template.docx.pdf
+        updated_at: 2026-12-17
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names the Heroku platform as the application host and states no hosting region. The DPA template lists Amazon Web Services and Google (cloud services for server and data hosting), Hetzner and firstcolo in Frankfurt (web hosting and data centre providers) and Myra Security (firewall, DDoS protection and CDN) as subcontractors, with company addresses but no storage location."
+sources:
+  - url: https://www.productsup.com/privacy-policy/
+    updated_at: 2026-12-17
+  - url: https://assets.ctfassets.net/q17uls4wkkdz/1PWYBxro5ESfPhyDhYTSq3/76bf7ba2f8996ffe694c85b5be95b8e6/DPA_Template.docx.pdf
+    updated_at: 2026-12-17

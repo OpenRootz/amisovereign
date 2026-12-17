@@ -1,0 +1,27 @@
+id: jahia
+name: Jahia
+categories:
+  - cms
+types:
+  - cms
+kind: software
+operator: jahia-solutions-group-sa
+website: https://www.jahia.com
+description: Enterprise content management and digital experience platform (Jahia CMS and DXP).
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: Apache-2.0 OR JSEL
+self_hostable: true
+data_export: unknown
+related:
+  - jahia-cloud
+notes: "The core repository is published under a dual licence: Apache 2.0, or the commercial Jahia JSEL licence for supported Enterprise Distributions. The vendor says most of what it codes is available in public repositories."
+sources:
+  - url: https://www.jahia.com/why-jahia/open-source
+    updated_at: "2026-12-17"
+  - url: https://www.jahia.com/legal
+    updated_at: "2026-12-17"
+  - url: https://github.com/Jahia/jahia
+    updated_at: "2026-12-17"

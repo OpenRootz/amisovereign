@@ -1,0 +1,28 @@
+id: spryker
+name: Spryker
+categories: [ecommerce]
+types: [enterprise-shop]
+kind: service
+operator: spryker-systems-gmbh
+website: https://spryker.com
+description: Hosted and self-managed commerce platform for B2B and B2C enterprise shops.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://spryker.com/hubfs/00-pdf/handout/Handout_The-Spryker-PaaS+-Technology.pdf
+        updated_at: 2026-12-17
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The trust page says the cloud platform is a single-tenant solution hosted in certified data centres across Europe, the US and APAC. A Spryker handout says the Cloud Commerce OS runs on AWS infrastructure and managed services. No country is named, so no hosting countries are set."
+sources:
+  - url: https://spryker.com/about-us/trust-security
+    updated_at: 2026-12-17
+  - url: https://spryker.com/privacy-policy
+    updated_at: 2026-12-17
+  - url: https://spryker.com/hubfs/00-pdf/handout/Handout_The-Spryker-PaaS+-Technology.pdf
+    updated_at: 2026-12-17

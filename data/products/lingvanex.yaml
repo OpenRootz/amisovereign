@@ -1,0 +1,40 @@
+id: lingvanex
+name: Lingvanex
+categories:
+  - ai
+types:
+  - translation
+kind: service
+operator: nordicwise-limited
+website: https://lingvanex.com
+description: Machine translation apps, API and on-premise translation software.
+hosting: []
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    sources:
+      - url: https://lingvanex.com/privacy-policy/
+        updated_at: "2026-12-17"
+  - org: ovhcloud
+    role: hosting
+    data: content
+    sources:
+      - url: https://lingvanex.com/privacy-policy/
+        updated_at: "2026-12-17"
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://lingvanex.com/privacy-policy/
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Privacy policy lists Hetzner (Germany), OVH (US) and Amazon Web Services (US) as hosting providers without saying which hosts which data. The API terms say data centers are hosted in each main customer region (USA, Europe, Asia) without naming countries for Europe and Asia, and that content is stored only as far as technically required.
+sources:
+  - url: https://lingvanex.com/privacy-policy/
+    updated_at: "2026-12-17"
+  - url: https://lingvanex.com/terms-of-use-of-api-lingvanex-translation/
+    updated_at: "2026-12-17"

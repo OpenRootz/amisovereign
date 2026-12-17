@@ -1,0 +1,56 @@
+id: weaviate-cloud
+name: Weaviate Cloud
+categories:
+  - hosting
+  - ecommerce
+types:
+  - app-database
+  - site-search
+kind: service
+operator: weaviate-bv
+website: https://weaviate.io
+description: Managed Weaviate vector database service.
+hosting:
+  - US
+  - DE
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Cloud hosting in the provider and region the customer selects.
+    sources:
+      - url: https://weaviate.io/subprocessors
+        updated_at: "2026-12-17"
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: Cloud hosting in the provider and region the customer selects.
+    sources:
+      - url: https://weaviate.io/subprocessors
+        updated_at: "2026-12-17"
+  - org: google
+    role: hosting
+    data: content
+    notes: Cloud hosting in the provider and region the customer selects.
+    sources:
+      - url: https://weaviate.io/subprocessors
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+related:
+  - weaviate
+notes: The sub-processor list says business data resides only on the cloud provider and region the customer selects. Weaviate Cloud runs on AWS and Google Cloud; Shared Cloud is offered in seven regions, of which the AWS launch post names US East (N. Virginia) and Europe (Frankfurt). The Google Cloud regions are not listed in the cited sources.
+sources:
+  - url: https://weaviate.io/subprocessors
+    updated_at: "2026-12-17"
+  - url: https://weaviate.io/privacy
+    updated_at: "2026-12-17"
+  - url: https://docs.weaviate.io/cloud/faq
+    updated_at: "2026-12-17"
+  - url: https://weaviate.io/blog/aws-shared-cloud-launch
+    updated_at: "2026-12-17"
+  - url: https://weaviate.io/deployment/shared
+    updated_at: "2026-12-17"

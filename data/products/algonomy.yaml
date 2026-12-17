@@ -1,0 +1,30 @@
+id: algonomy
+name: Algonomy
+brands:
+  - RichRelevance
+  - ADA Digital Experience Personalization
+  - Recommend
+  - Find
+  - Discover
+categories:
+  - ecommerce
+types:
+  - site-search
+kind: service
+operator: ada-data-ai-solutions
+website: https://adaglobal.com/digital-experience-personalization/
+description: Product recommendations, personalised search and browse for online retailers, formerly Algonomy and RichRelevance, now sold under the ADA brand.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "ADA completed the acquisition of Algonomy in July 2026 and the combined business operates under the ADA brand. The ADA privacy notice names ADA Data AI Solutions Sdn Bhd as the responsible entity, lists transfer destinations including the United States, and names no storage location for customer data."
+sources:
+  - url: http://adaglobal.com/
+    updated_at: "2026-12-17"
+  - url: http://adaglobal.com/privacy-policy/
+    updated_at: "2026-12-17"
+  - url: https://www.cmswire.com/the-wire/ada-acquires-algonomy-strengthening-its-intelligent-growth-platform-for-a-fully-agentic-experi-02/
+    updated_at: "2026-12-17"

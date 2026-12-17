@@ -1,0 +1,24 @@
+id: dalet-sa
+name: Dalet France
+country: FR
+kind: company
+owners:
+  - org: long-path-partners
+    share: presumed majority (Long Path Partners took a majority stake in 2020 and led the take-private; Dalet's 2024 press release says Dalet is backed by Long Path Partners)
+    certainty: presumed
+    sources:
+      - url: https://www.dalet.com/news/accel-kkr-credit-partners-provides-growth-financing-to-dalet/
+        updated_at: "2026-12-17"
+      - url: https://www.finanznachrichten.de/nachrichten-2020-12/51420996-dalet-long-path-partners-acquires-a-majority-stake-in-dalet-s-share-capital-650.htm
+        updated_at: "2026-12-17"
+website: https://www.dalet.com
+notes: Global headquarters at 140 rue Victor Hugo, Levallois-Perret per the offices page. The master terms name Dalet France, a French corporation, as the contracting party outside the Americas (Dalet Digital Media Systems USA, Inc. in the Americas). The French business register lists Dalet France as an SAS created in 1990 (SIREN 378017016) with Dalet Holding as president. Accel-KKR Credit Partners provided growth financing in 2024.
+sources:
+  - url: https://go.dalet.com/hubfs/Legal%20Documents/DaletMasterTerms-WEB-June2026.pdf
+    updated_at: "2026-12-17"
+  - url: https://annuaire-entreprises.data.gouv.fr/entreprise/dalet-france-378017016
+    updated_at: "2026-12-17"
+  - url: https://www.dalet.com/offices/
+    updated_at: "2026-12-17"
+  - url: https://www.dalet.com/news/accel-kkr-credit-partners-provides-growth-financing-to-dalet/
+    updated_at: "2026-12-17"

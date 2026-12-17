@@ -1,0 +1,20 @@
+id: avid-mediacentral
+name: Avid MediaCentral
+categories:
+  - marketing
+types:
+  - digital-assets
+kind: software
+operator: avid-technology-inc
+website: https://www.avid.com/products/mediacentral
+description: Media workflow platform for newsroom production, installed by broadcasters, with subscription and cloud options.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: Offered for installation by customers, with subscription and cloud-based variants.
+sources:
+  - url: https://www.avid.com/products/mediacentral
+    updated_at: "2026-12-17"

@@ -1,0 +1,18 @@
+id: klantenvertellen-bv
+name: Klantenvertellen B.V.
+country: NL
+kind: company
+owners:
+  - org: ekomi-holding-gmbh
+    share: presumed majority (Kiyoh privacy notice says it belongs to the eKomi group; parent entity not named)
+    certainty: presumed
+    sources:
+      - url: https://www.kiyoh.com/privacybeleid/
+        updated_at: "2026-12-17"
+website: https://www.kiyoh.com
+notes: Zaltbommel; operates Kiyoh. Privacy notice says Kiyoh is part of the eKomi group; the parent entity is not named.
+sources:
+  - url: https://www.kiyoh.com/privacybeleid/
+    updated_at: "2026-12-17"
+  - url: https://www.kiyoh.com/
+    updated_at: "2026-12-17"

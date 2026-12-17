@@ -1,0 +1,18 @@
+id: true-commerce-inc
+name: True Commerce, Inc.
+country: US
+kind: company
+owners:
+  - org: welsh-carson-anderson-stowe
+    share: presumed majority (acquisition from Accel-KKR announced by TrueCommerce in November 2020; no later sale found)
+    certainty: presumed
+    sources:
+      - url: https://www.truecommerce.com/press-release/truecommerce-announces-definitive/
+        updated_at: "2026-12-17"
+website: https://www.truecommerce.com
+notes: The privacy policy names True Commerce, Inc.; Pennsylvania headquarters. Welsh, Carson, Anderson & Stowe agreed to acquire it from Accel-KKR in November 2020 (Accel-KKR kept a minority interest).
+sources:
+  - url: https://www.truecommerce.com/legal/privacy-policy
+    updated_at: "2026-12-17"
+  - url: https://www.truecommerce.com/press-release/truecommerce-announces-definitive/
+    updated_at: "2026-12-17"

@@ -1,0 +1,35 @@
+id: thron
+name: THRON
+categories: [marketing, ecommerce]
+types: [digital-assets, product-information]
+kind: service
+operator: thron-spa
+website: https://www.thron.com
+description: "Platform combining digital asset management (DAM) and product information management (PIM)."
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.thron.com/it/sicurezza/
+        updated_at: 2026-12-17
+  - org: akamai
+    role: cdn
+    data: content
+    notes: Akamai's global content delivery network is integrated into the platform.
+    sources:
+      - url: https://www.thron.com/en/privacy-legal/
+        updated_at: 2026-12-17
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The security page says data is replicated in three Amazon Web Services data centres whose locations are not made public. The privacy notice says the platform runs on AWS with Akamai as CDN, encrypts data with AES-256 in transit and at rest, and that personal data will not be transferred to third countries outside the European Union; it names no storage country."
+sources:
+  - url: https://www.thron.com/it/sicurezza/
+    updated_at: 2026-12-17
+  - url: https://www.thron.com/it/privacy-legal/
+    updated_at: 2026-12-17
+  - url: https://www.thron.com/en/security/
+    updated_at: 2026-12-17

@@ -1,0 +1,37 @@
+id: constructor
+name: Constructor
+brands:
+  - Constructor.io
+categories:
+  - ecommerce
+types:
+  - site-search
+kind: service
+operator: constructor-io-corporation
+website: https://constructor.com
+description: AI product search and discovery platform for retailers.
+hosting: [US, DE, SG, AU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://constructor.com/data-processing-agreement", updated_at: "2026-12-17" }]
+  - org: databricks
+    role: other
+    data: content
+    notes: Data processing and machine learning supporting the service.
+    sources: [{ url: "https://constructor.com/data-processing-agreement", updated_at: "2026-12-17" }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The sub-processor annex of the data processing agreement lists Amazon Web Services for cloud infrastructure, hosting and storage in the United States, with additional data centres in Germany, Singapore and Australia, and ClickHouse for data storage in the United States. It does not say which data centre holds a given customer's data. The privacy policy says personal information may be stored and processed in the United States and other countries where the company or its providers operate."
+sources:
+  - url: https://constructor.com/privacy-policy
+    updated_at: "2026-12-17"
+  - url: https://constructor.com/security-and-compliance
+    updated_at: "2026-12-17"
+  - url: https://constructor.com/terms-of-service-agreement/
+    updated_at: "2026-12-17"
+  - url: https://constructor.com/data-processing-agreement
+    updated_at: "2026-12-17"

@@ -1,0 +1,39 @@
+id: nosto
+name: Nosto
+categories:
+  - ecommerce
+types:
+  - shop-upsell
+kind: service
+operator: nosto-solutions-oy
+website: https://www.nosto.com
+description: Commerce experience platform with personalisation, recommendations and product discovery.
+hosting:
+  - US
+  - AU
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.nosto.com/legal/terms-conditions-dpa/
+        updated_at: "2026-12-17"
+  - org: mongodb
+    role: hosting
+    data: content
+    notes: Backup storage.
+    sources:
+      - url: https://www.nosto.com/legal/privacy-nosto-subprocessors/
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The sub-processor list names Amazon Web Services, Inc. (United States) and Amazon Web Services Australia Pty Ltd (Australia) for hosting and storage and MongoDB, Inc. (United States) for backup storage, so hosting is US and AU. The DPA says all servers are hosted by AWS.
+sources:
+  - url: https://www.nosto.com/privacy-policy/
+    updated_at: "2026-12-17"
+  - url: https://www.nosto.com/legal/privacy-nosto-subprocessors/
+    updated_at: "2026-12-17"
+  - url: https://www.nosto.com/legal/terms-conditions-dpa/
+    updated_at: "2026-12-17"

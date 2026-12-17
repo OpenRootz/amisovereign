@@ -1,0 +1,22 @@
+id: flexbe
+name: Flexbe
+categories:
+  - cms
+types:
+  - site-builder
+kind: service
+operator: flexbe-inc
+website: https://flexbe.com
+description: Website and landing page builder.
+hosting:
+  - US
+  - DE
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy says data is stored and processed in the United States and Germany.
+sources:
+  - url: https://flexbe.com/legal/privacy-policy/
+    updated_at: "2026-12-17"

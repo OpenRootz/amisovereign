@@ -1,0 +1,38 @@
+id: rebilly
+name: Rebilly
+categories:
+  - payments
+types:
+  - subscription-billing
+kind: service
+operator: rebilly-inc
+website: https://www.rebilly.com
+description: Subscription billing and payment orchestration platform.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.rebilly.com/legal/sub-processors
+        updated_at: "2026-12-17"
+  - org: google
+    role: ai
+    data: content
+    sources:
+      - url: https://www.rebilly.com/legal/sub-processors
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The sub-processor list names Amazon Web Services for cloud hosting and infrastructure with processing location United States, and Google for KYC image processing and AI-assisted automation (United States). The DPA says customer data may be processed in the United States and other locations where Rebilly, its affiliates or sub-processors operate. No storage location is stated."
+sources:
+  - url: https://www.rebilly.com/legal/subscription-agreement
+    updated_at: "2026-12-17"
+  - url: https://www.rebilly.com/terms
+    updated_at: "2026-12-17"
+  - url: https://www.rebilly.com/legal/sub-processors
+    updated_at: "2026-12-17"
+  - url: https://www.rebilly.com/legal/dpa
+    updated_at: "2026-12-17"

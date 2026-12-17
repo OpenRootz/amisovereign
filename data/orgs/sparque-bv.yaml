@@ -1,0 +1,20 @@
+id: sparque-bv
+name: SPARQUE B.V.
+country: NL
+kind: company
+owners:
+  - org: intershop-communications-ag
+    share: presumed majority (a job listing describes SPARQUE as part of Intershop Communications AG)
+    certainty: presumed
+    sources:
+      - url: https://join.com/companies/sparque
+        updated_at: "2026-12-17"
+website: https://sparque.ai
+notes: The legal notice names SPARQUE B.V., Utrecht (commercial register 67538819); the privacy policy gives an Amersfoort address. Ownership by Intershop is stated only in a job listing.
+sources:
+  - url: https://sparque.ai/en/legal-notice/
+    updated_at: "2026-12-17"
+  - url: https://sparque.ai/en/privacy-policy/
+    updated_at: "2026-12-17"
+  - url: https://join.com/companies/sparque
+    updated_at: "2026-12-17"

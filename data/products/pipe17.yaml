@@ -1,0 +1,38 @@
+id: pipe17
+name: Pipe17
+categories:
+  - ecommerce
+types:
+  - order-management
+kind: service
+operator: pipe17-inc
+website: https://www.pipe17.com
+description: Order operations platform connecting sales channels, warehouses and partners.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://trust.pipe17.com/
+        updated_at: "2026-12-17"
+  - org: mongodb
+    role: hosting
+    data: content
+    sources:
+      - url: https://pipe17.com/subprocessors/
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The Trust Center says the platform is hosted on AWS across redundant Availability Zones and encrypts data at rest; it names no region or country. The public sub-processor list names Amazon Web Services, MongoDB, Google and others without locations, and the data processing addendum names no storage location.
+sources:
+  - url: https://www.pipe17.com/
+    updated_at: "2026-12-17"
+  - url: https://trust.pipe17.com/
+    updated_at: "2026-12-17"
+  - url: https://pipe17.com/data-privacy-and-security/
+    updated_at: "2026-12-17"
+  - url: https://pipe17.com/subprocessors/
+    updated_at: "2026-12-17"

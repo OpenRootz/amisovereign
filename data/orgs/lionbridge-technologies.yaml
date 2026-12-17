@@ -1,0 +1,18 @@
+id: lionbridge-technologies
+name: Lionbridge Technologies, Inc.
+country: US
+kind: company
+owners:
+  - org: h-i-g-capital
+    share: presumed majority (acquired 2017; still named as owner in 2021)
+    certainty: presumed
+    sources:
+      - url: https://hig.com/news/lionbridge-technologies-an-h-i-g-capital-portfolio-company-completes-divestiture-of-its-artificial-intelligence-division/
+        updated_at: "2026-12-17"
+website: https://www.lionbridge.com
+notes: Copyright holder on the Gengo site, which describes Gengo as part of Lionbridge. H.I.G. Capital acquired Lionbridge in 2017 and still held it per a March 2021 release.
+sources:
+  - url: https://gengo.com/
+    updated_at: "2026-12-17"
+  - url: https://hig.com/news/lionbridge-technologies-an-h-i-g-capital-portfolio-company-completes-divestiture-of-its-artificial-intelligence-division/
+    updated_at: "2026-12-17"

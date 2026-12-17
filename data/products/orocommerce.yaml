@@ -1,0 +1,21 @@
+id: orocommerce
+name: OroCommerce
+categories: [ecommerce]
+types: [enterprise-shop]
+kind: software
+operator: oro-inc
+website: https://oroinc.com
+description: Open-source B2B commerce platform for wholesale and enterprise shops.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: OSL-3.0
+self_hostable: true
+data_export: unknown
+notes: "The company page states no location for customer data."
+sources:
+  - url: https://github.com/oroinc/orocommerce
+    updated_at: 2026-12-17
+  - url: https://www.oroinc.com/company/
+    updated_at: 2026-12-17

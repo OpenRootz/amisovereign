@@ -1,0 +1,12 @@
+id: ssw-usa
+name: SSW USA
+country: US
+kind: company
+website: https://tina.io
+notes: The Tina.io terms name SSW USA as the provider of the service and say the service is deemed based in Delaware. The TinaCMS site says TinaCMS is actively developed by SSW, an Australian software consultancy;
+  the legal link between SSW USA and the Australian company is not stated.
+sources:
+  - url: https://tina.io/terms-of-service
+    updated_at: "2026-12-17"
+  - url: https://tina.io/
+    updated_at: "2026-12-17"

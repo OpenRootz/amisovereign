@@ -1,0 +1,31 @@
+id: znode
+name: Znode
+categories:
+  - ecommerce
+types:
+  - enterprise-shop
+kind: service
+operator: amla-commerce
+website: https://www.znode.com
+description: B2B and B2C e-commerce platform on .NET with headless options.
+hosting: []
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: The distributed SaaS version of Znode runs on Microsoft Azure; no region is named.
+    sources:
+      - url: https://www.digitalcommerce360.com/2025/04/29/znode-expands-b2b-ecommerce-platform-capabilities/
+        updated_at: "2026-12-17"
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Trade press describes a distributed SaaS version (2025) running on Microsoft Azure with siloed customer data; no Azure region or storage country is named in the cited sources.
+sources:
+  - url: https://biztimes.com/company/amla-commerce/
+    updated_at: "2026-12-17"
+  - url: https://www.digitalcommerce360.com/2023/10/03/znode-launches-headless-ecommerce-platform/
+    updated_at: "2026-12-17"
+  - url: https://www.digitalcommerce360.com/2025/04/29/znode-expands-b2b-ecommerce-platform-capabilities/
+    updated_at: "2026-12-17"

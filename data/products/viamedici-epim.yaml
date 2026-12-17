@@ -1,0 +1,26 @@
+id: viamedici-epim
+name: Viamedici EPIM
+categories:
+  - ecommerce
+types:
+  - product-information
+kind: service
+operator: viamedici-software-gmbh
+website: https://www.viamedici.com
+description: Enterprise product information management platform (EPIM).
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The product page says EPIM can run cloud-based, hybrid or on-premise and is cloud-agnostic. The data processing information says personal data is processed primarily in data centres in Germany and Europe, without a statement for platform customer data, so no storage country is recorded."
+sources:
+  - url: https://www.viamedici.com/
+    updated_at: "2026-12-17"
+  - url: https://www.viamedici.com/imprint/
+    updated_at: "2026-12-17"
+  - url: https://viamedici.com/products/viamedici-epim/
+    updated_at: "2026-12-17"
+  - url: https://viamedici.com/dataprocessing/
+    updated_at: "2026-12-17"

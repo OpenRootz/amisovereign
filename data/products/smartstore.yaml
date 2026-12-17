@@ -1,0 +1,21 @@
+id: smartstore
+name: Smartstore
+brands: [SmartStore.NET]
+categories: [ecommerce]
+types: [online-shop]
+kind: software
+operator: smartstore-ag
+website: https://www.smartstore.com
+description: Open source ASP.NET e-commerce platform.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: AGPL-3.0
+self_hostable: true
+data_export: unknown
+sources:
+  - url: https://github.com/smartstore/Smartstore
+    updated_at: 2026-12-17
+  - url: https://www.smartstore.com
+    updated_at: 2026-12-17

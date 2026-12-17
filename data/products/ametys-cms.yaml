@@ -1,0 +1,21 @@
+id: ametys-cms
+name: "Ametys CMS"
+categories: [cms]
+types: [enterprise-cms]
+kind: software
+operator: anyware-services
+website: https://www.ametys.org
+description: "Java open-source content management system for websites and intranets, aimed at education institutions and local authorities."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: Apache-2.0
+self_hostable: true
+data_export: unknown
+notes: "The vendor also describes SaaS deployment. The cited pages name no hosting location for that offering."
+sources:
+  - url: https://www.ametys.org
+    updated_at: 2026-12-17
+  - url: https://sourceforge.net/projects/ametys/
+    updated_at: 2026-12-17

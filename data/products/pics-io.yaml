@@ -1,0 +1,22 @@
+id: pics-io
+name: Pics.io
+categories: [marketing]
+types: [digital-assets]
+kind: service
+operator: toptechphoto-inc
+website: https://pics.io
+description: Digital asset management layered on the customer's own Google Drive or Amazon S3 storage, or Pics.io storage.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Files can sit in the customer's own Google Drive or Amazon S3 account; the privacy policy states no location for Pics.io's own storage. The GDPR page says Pics.io does not store users' digital assets and that payments are handled by Stripe."
+sources:
+  - url: https://pics.io/gdpr
+    updated_at: 2026-12-17
+  - url: https://pics.io/privacy-policy
+    updated_at: 2026-12-17
+  - url: https://pics.io/
+    updated_at: 2026-12-17

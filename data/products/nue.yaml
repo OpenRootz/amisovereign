@@ -1,0 +1,22 @@
+id: nue
+name: Nue
+categories:
+  - crm
+types:
+  - cpq
+kind: service
+operator: nue-io-inc
+website: https://nue.io
+description: Quote-to-revenue platform for CPQ, billing and revenue lifecycle management.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy names no storage location and refers to a Trust Center for security details.
+sources:
+  - url: https://nue.io/privacy-policy
+    updated_at: "2026-12-17"
+  - url: https://trust.nue.io/
+    updated_at: "2026-12-17"

@@ -1,0 +1,15 @@
+id: netx-llc
+name: NetXposure, LLC
+country: US
+kind: company
+owners:
+  - { org: heritage-werks, share: "majority (stake not stated)" }
+website: https://www.netx.net
+notes: "The terms of service (May 2026) name NetXposure, LLC as contracting party; the older customer agreement names NetXposure, Inc. and applies Oregon law. Based in Portland, Oregon with a European office in Berlin per the site. Heritage Werks announced the acquisition in September 2023 and says NetX operates as its subsidiary."
+sources:
+  - url: https://www.netx.net/blog/heritage-werks-acquires-netx
+    updated_at: 2026-12-17
+  - url: https://www.netx.net/terms-of-service
+    updated_at: 2026-12-17
+  - url: https://www.netx.net/customer-agreement
+    updated_at: 2026-12-17

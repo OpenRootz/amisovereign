@@ -1,0 +1,11 @@
+id: gentics-software
+name: Gentics Software GmbH
+country: AT
+kind: company
+website: https://www.gentics.com
+notes: The company website names Gentics Software GmbH, Wien (Vienna), and says its products are developed in Vienna.
+sources:
+  - url: https://www.gentics.com/
+    updated_at: "2026-12-17"
+  - url: https://github.com/gentics/mesh
+    updated_at: "2026-12-17"

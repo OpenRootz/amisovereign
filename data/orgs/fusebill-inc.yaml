@@ -1,0 +1,17 @@
+id: fusebill-inc
+name: Fusebill Inc.
+country: CA
+kind: company
+owners:
+  - org: stax
+    share: majority (stake not stated)
+    sources:
+      - url: https://www.prweb.com/releases/stax-introduces-new-brand-to-its-product-suite-for-enterprise-organizations-stax-bill-884077982.html
+        updated_at: "2026-12-17"
+website: https://staxbill.com
+notes: "The services agreement names Fusebill Inc. as the contracting party, with its address at 309 Legget Drive, Kanata, Ontario, and Ontario law. Stax (formerly Fattmerchant) acquired a majority stake in March 2021 and rebranded the product Stax Bill in 2022."
+sources:
+  - url: https://web.archive.org/web/20250513003704/https://staxbill.com/terms-and-conditions/
+    updated_at: "2025-05-13"
+  - url: https://www.prweb.com/releases/stax-introduces-new-brand-to-its-product-suite-for-enterprise-organizations-stax-bill-884077982.html
+    updated_at: "2026-12-17"

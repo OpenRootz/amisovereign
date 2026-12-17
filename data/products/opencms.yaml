@@ -1,0 +1,18 @@
+id: opencms
+name: OpenCms
+categories: [cms]
+types: [enterprise-cms]
+kind: software
+operator: alkacon-software-gmbh-co-kg
+website: https://www.opencms.org
+description: "Open-source website content management system developed by Alkacon."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+notes: "The site calls OpenCms genuine open source software without naming a specific licence."
+sources:
+  - url: https://www.opencms.org/
+    updated_at: 2026-12-17

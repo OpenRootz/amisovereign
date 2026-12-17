@@ -1,0 +1,22 @@
+id: enonic
+name: Enonic XP
+brands: [Enonic]
+categories: [cms]
+types: [enterprise-cms]
+kind: software
+operator: enonic-as
+website: https://enonic.com
+description: "Content platform for building websites and applications, installed on your own infrastructure."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: GPL-3.0
+self_hostable: true
+data_export: unknown
+notes: "The platform is GPL-3.0 with a linking exception; the lib-* libraries are Apache-2.0."
+sources:
+  - url: https://github.com/enonic/xp
+    updated_at: 2026-12-17
+  - url: https://enonic.com
+    updated_at: 2026-12-17

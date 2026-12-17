@@ -1,0 +1,20 @@
+id: traduora
+name: Traduora
+categories:
+  - ai
+types:
+  - translation-management
+kind: software
+operator: ever-co-ltd
+website: https://traduora.co
+description: Open source translation management platform for teams.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: full
+license: AGPL-3.0
+self_hostable: true
+data_export: open-format
+sources:
+  - url: https://github.com/ever-co/traduora
+    updated_at: "2026-12-17"

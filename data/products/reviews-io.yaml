@@ -1,0 +1,30 @@
+id: reviews-io
+name: REVIEWS.io
+categories:
+  - marketing
+types:
+  - customer-reviews
+kind: service
+operator: reviews-io-2020-gmbh
+website: https://www.reviews.io
+description: Customer review collection and display platform for online stores.
+hosting:
+  - GB
+  - EU
+  - US
+  - AU
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The user privacy policy says data is stored in the region where it is collected, with data servers in the UK, the European Union, the USA and Australia. The hosting provider is not named in the cited sources.
+sources:
+  - url: https://www.reviews.io/legal/impressum
+    updated_at: "2026-12-17"
+  - url: https://www.reviews.io/legal/data-protection
+    updated_at: "2026-12-17"
+  - url: https://www.reviews.io/legal/user-privacy-policy
+    updated_at: "2026-12-17"
+  - url: https://www.reviews.io/legal/termsconditions
+    updated_at: "2026-12-17"

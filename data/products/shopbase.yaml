@@ -1,0 +1,22 @@
+id: shopbase
+name: ShopBase
+categories:
+  - ecommerce
+types:
+  - online-shop
+kind: service
+operator: opencommerce-group-inc
+website: https://shopbase.com
+description: E-commerce platform for dropshipping and print on demand stores.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy says personal information is transferred to offices and servers located in the United States; it does not say where merchant store data is stored.
+sources:
+  - url: https://shopbase.com/privacy-policy
+    updated_at: "2026-12-17"
+  - url: https://www.shopbase.com/terms-of-service
+    updated_at: "2026-12-17"

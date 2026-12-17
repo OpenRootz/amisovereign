@@ -1,0 +1,25 @@
+id: lago
+name: Lago
+categories:
+  - payments
+types:
+  - subscription-billing
+kind: software
+operator: get-lago-corp
+website: https://www.getlago.com
+description: Open source usage-based billing and metering platform that can be self-hosted.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: AGPL-3.0
+self_hostable: true
+data_export: unknown
+related:
+  - lago-cloud
+notes: Self-hosted instances collect basic product analytics by default; the repository says users can opt out.
+sources:
+  - url: https://github.com/getlago/lago
+    updated_at: "2026-12-17"
+  - url: https://www.getlago.com
+    updated_at: "2026-12-17"

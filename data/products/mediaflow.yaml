@@ -1,0 +1,20 @@
+id: mediaflow
+name: Mediaflow
+categories: [marketing]
+types: [digital-assets]
+kind: service
+operator: mediaflow-europe-ab
+website: https://www.mediaflow.com
+description: Swedish digital asset management service with GDPR and consent modules.
+hosting: [SE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The data processing page says all data is stored on servers in Sweden, with co-location in data centres in Stockholm. A speech service from a sub-processor runs data centres in Finland."
+sources:
+  - url: https://www.mediaflow.com/en/information/dpa/
+    updated_at: 2026-12-17
+  - url: https://www.mediaflow.com/en/privacy-information/
+    updated_at: 2026-12-17

@@ -1,0 +1,22 @@
+id: zeta-producer
+name: Zeta Producer
+categories:
+  - cms
+types:
+  - site-builder
+kind: software
+operator: zeta-software-gmbh
+website: https://www.zeta-producer.com
+description: Windows desktop website builder and CMS sold with a one-time licence.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: The legal notice names Zeta Software GmbH as publisher of the product. The software runs on your own computer.
+sources:
+  - url: https://www.zeta-producer.com/impressum.html
+    updated_at: "2026-12-17"
+  - url: https://www.zeta-producer.com/
+    updated_at: "2026-12-17"

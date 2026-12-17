@@ -1,0 +1,32 @@
+id: crystallize
+name: Crystallize
+categories: [ecommerce]
+types: [enterprise-shop]
+kind: service
+operator: crystallize-as
+website: https://crystallize.com
+description: Headless commerce platform combining product information, content and commerce APIs for brands and agencies.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://crystallize.com/security-and-compliance", updated_at: "2026-12-17" }]
+  - org: mongodb
+    role: hosting
+    data: content
+    sources: [{ url: "https://crystallize.com/security-and-compliance", updated_at: "2026-12-17" }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The security page says Crystallize is hosted on Amazon Web Services, with data in Amazon S3 and MongoDB Atlas databases; it names no region. The data processing agreement makes transfers of personal data outside the EU/EEA subject to the customer's prior written consent but does not state where data is stored. The site says content is delivered through a global CDN, which is not a storage statement."
+sources:
+  - url: https://crystallize.com/
+    updated_at: 2026-12-17
+  - url: https://crystallize.com/about
+    updated_at: 2026-12-17
+  - url: https://crystallize.com/security-and-compliance
+    updated_at: "2026-12-17"
+  - url: https://crystallize.com/legal-stuff/appendix_5_data_processing_agreement_1_1_0
+    updated_at: "2026-12-17"

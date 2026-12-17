@@ -1,0 +1,22 @@
+id: directus
+name: Directus
+categories: [cms]
+types: [headless-cms]
+kind: software
+operator: monospace-inc
+website: https://directus.com
+description: "Headless CMS and data platform that you can run on your own infrastructure."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: MSCL-1.0
+self_hostable: true
+data_export: unknown
+related: [directus-cloud]
+notes: "Licensed under the Monospace Sustainable Core License 1.0, a source-available licence that is not an OSI-approved open-source licence."
+sources:
+  - url: https://github.com/directus/directus
+    updated_at: 2026-12-17
+  - url: https://directus.com/
+    updated_at: 2026-12-17

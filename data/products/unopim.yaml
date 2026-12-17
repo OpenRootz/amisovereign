@@ -1,0 +1,21 @@
+id: unopim
+name: UnoPim
+categories: [ecommerce]
+types: [product-information]
+kind: software
+operator: webkul-software
+website: https://unopim.com
+description: "Open-source product information management (PIM) platform for managing and enriching product data across sales channels."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT
+self_hostable: true
+data_export: unknown
+related: [unopim-cloud]
+sources:
+  - url: https://github.com/unopim/unopim
+    updated_at: 2026-12-17
+  - url: https://unopim.com
+    updated_at: 2026-12-17

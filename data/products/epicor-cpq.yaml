@@ -1,0 +1,30 @@
+id: epicor-cpq
+name: Epicor CPQ
+brands:
+  - KBMax
+categories:
+  - crm
+types:
+  - cpq
+kind: service
+operator: epicor-software
+website: https://www.epicor.com/en-us/products/digital-commerce/cpq/
+description: Configure-price-quote software for manufacturers, continuing the former KBMax product.
+hosting: []
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources:
+      - url: https://web.archive.org/web/20260605225411/https://www.epicor.com/en/company/compliance/sub-processors/
+        updated_at: 2026-06-05
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "kbmax.com now redirects to the Epicor CPQ page. The Epicor sub-processor list names Microsoft Corporation for cloud hosting services, hosting and storage of CPQ, with Global as the location; no storage region is stated for CPQ."
+sources:
+  - url: https://www.epicor.com/en-us/products/digital-commerce/cpq/
+    updated_at: "2026-12-17"
+  - url: https://web.archive.org/web/20260605225411/https://www.epicor.com/en/company/compliance/sub-processors/
+    updated_at: 2026-06-05

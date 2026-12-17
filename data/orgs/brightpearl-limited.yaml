@@ -1,0 +1,14 @@
+id: brightpearl-limited
+name: Brightpearl Limited
+country: GB
+kind: company
+owners:
+  - org: sage-group
+    share: majority (acquisition completed 18 January 2022)
+website: https://www.brightpearl.com
+notes: Registered with the UK data protection register at Prologue Works, Marsh Street, Bristol. Sage held a 17% stake before the acquisition.
+sources:
+  - url: https://ico.org.uk/ESDWebPages/RegistrationCertificate/ZA047848
+    updated_at: "2026-12-17"
+  - url: https://www.sage.com/en-gb/news/press-releases/2022/01/sage-completes-acquisition-of-brightpearl-to-support-a-thriving-online-retail-sector/
+    updated_at: "2026-12-17"

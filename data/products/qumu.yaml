@@ -1,0 +1,24 @@
+id: qumu
+name: Qumu
+categories: [video]
+types: [video-platform]
+kind: service
+operator: qumu-corporation
+website: https://www.enghousevideo.com/enterprise-video-management/qumu
+description: Enterprise video management and streaming platform, sold as part of Enghouse's video portfolio.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The disaster recovery procedures say the Qumu Cloud Platform runs on servers of an unnamed third-party hosting partner, with recovery in another data centre in the same continental region (APAC, EMEA or North America). The cloud service agreement says personal data of clients located in the EEA may not be transferred or stored outside the EEA or the client's country except where reasonably necessary to deliver the service. No storage country is named."
+sources:
+  - url: https://www.enghousevideo.com/qumu-resources/qumu-legal
+    updated_at: 2026-12-17
+  - url: https://www.enghousevideo.com/enterprise-video-management/qumu
+    updated_at: 2026-12-17
+  - url: https://www.enghousevideo.com/wp-content/uploads/2023/11/201101-Qumu-Cloud-Platform-Service-and-Support-Agreement-Final.pdf
+    updated_at: "2026-12-17"
+  - url: "https://www.enghousevideo.com/wp-content/uploads/2023/11/210201-Qumu%20Disaster%20Recovery%20Procedures.pdf"
+    updated_at: "2026-12-17"

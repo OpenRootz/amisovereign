@@ -1,0 +1,32 @@
+id: brandfolder
+name: Brandfolder
+categories: [marketing]
+types: [digital-assets]
+kind: service
+operator: smartsheet
+website: https://brandfolder.com
+description: Digital asset management platform sold by Smartsheet for brand and marketing content.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.smartsheet.com/legal/subprocessors", updated_at: 2026-12-17 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.smartsheet.com/legal/subprocessors", updated_at: 2026-12-17 }]
+  - org: fastly-inc
+    role: cdn
+    data: content
+    sources: [{ url: "https://www.smartsheet.com/legal/subprocessors", updated_at: 2026-12-17 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Smartsheet sub-processor list names Google as hosting services provider and Amazon Web Services as the customer-choice asset hosting provider for Brandfolder, with Fastly as CDN; all three carry 'United States' in the location column, and no storage region is stated for Brandfolder."
+sources:
+  - url: https://www.smartsheet.com/legal/subprocessors
+    updated_at: 2026-12-17
+  - url: https://brandfolder.com/
+    updated_at: 2026-12-17

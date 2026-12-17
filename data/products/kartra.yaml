@@ -1,0 +1,40 @@
+id: kartra
+name: Kartra
+categories: [marketing, ecommerce]
+types: [landing-pages, online-shop]
+kind: service
+operator: kartra-inc
+website: https://www.kartra.com
+description: Hosted all-in-one platform for marketing pages, email, sales funnels and online courses.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://kartra.com/gdpr/
+        updated_at: 2026-12-17
+  - org: rackspace-technology
+    role: hosting
+    data: content
+    sources:
+      - url: https://kartra.com/gdpr/
+        updated_at: 2026-12-17
+  - org: sendgrid
+    role: email-delivery
+    data: content
+    sources:
+      - url: https://kartra.com/gdpr/
+        updated_at: 2026-12-17
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says personal information may be transferred to, processed or stored outside Canada, including in the United States. No complete storage location is stated. The data processing addendum says data at rest is encrypted. The GDPR page names Amazon Web Services and Rackspace as cloud infrastructure providers and SendGrid as a further sub-processor, without regions."
+sources:
+  - url: https://kartra.com/privacy-policy/
+    updated_at: 2026-12-17
+  - url: https://kartra.com/dpa/
+    updated_at: 2026-12-17
+  - url: https://kartra.com/gdpr/
+    updated_at: 2026-12-17

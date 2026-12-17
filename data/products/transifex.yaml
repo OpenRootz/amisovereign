@@ -1,0 +1,37 @@
+id: transifex
+name: Transifex
+categories:
+  - ai
+types:
+  - translation-management
+kind: service
+operator: xtm-international-ltd
+website: https://www.transifex.com
+description: Software localization and translation management platform, now part of XTM.
+hosting:
+  - IE
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://xtm.ai/legal/security-policy/transifex
+        updated_at: "2026-12-17"
+      - url: https://xtm.ai/legal/sub-processors/transifex
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Acquired by XTM International in 2025 and now offered as XTM Transifex. The Transifex security policy says files and virtual machines are hosted with Amazon Web Services (Ireland), so hosting is IE; the Transifex privacy policy says AWS stores some information such as the customer's words.
+sources:
+  - url: https://xtm.ai/legal/privacy-policy
+    updated_at: "2026-12-17"
+  - url: https://en.wikipedia.org/wiki/Transifex
+    updated_at: "2026-12-17"
+  - url: https://xtm.ai/legal/security-policy/transifex
+    updated_at: "2026-12-17"
+  - url: https://xtm.ai/legal/privacy-policy/transifex
+    updated_at: "2026-12-17"
+  - url: https://xtm.ai/legal/sub-processors/transifex
+    updated_at: "2026-12-17"

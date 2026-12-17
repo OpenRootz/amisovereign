@@ -1,0 +1,16 @@
+id: quickwit-inc
+name: Quickwit, Inc.
+country: US
+kind: company
+owners:
+  - org: datadog
+    share: 100%
+    certainty: presumed
+    sources:
+      - url: https://quickwit.io/
+        updated_at: "2026-12-17"
+website: https://quickwit.io
+notes: The Quickwit site footer names Quickwit, Inc. and its banner says Quickwit joins Datadog; the stake and the country of incorporation are not stated there.
+sources:
+  - url: https://quickwit.io/
+    updated_at: "2026-12-17"

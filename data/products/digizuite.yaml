@@ -1,0 +1,35 @@
+id: digizuite
+name: KeyShot DAM
+brands: [Digizuite, Digizuite DAM]
+categories: [marketing]
+types: [digital-assets]
+kind: service
+operator: digizuite-a-s
+website: https://www.keyshot.com/keyshot-dam/
+description: Digital asset management platform for enterprises, formerly Digizuite DAM, owned by the KeyShot maker Luxion since 2023.
+hosting: [US, EU]
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources:
+      - { url: "https://media.keyshot.com/doc/legal/KeyShot_AS_Data_Processing_Agreement_customers_v5.pdf", updated_at: "2026-12-17" }
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - { url: "https://media.keyshot.com/doc/legal/KeyShot_AS_Data_Processing_Agreement_customers_v5.pdf", updated_at: "2026-12-17" }
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Digizuite's DAM was renamed KeyShot DAM in 2024. The KeyShot A/S data processing agreement for its cloud-based software says the data center is in either the USA or the EU depending on the customer's location, so hosting is US and EU; it names Microsoft Ireland Operations Limited (cloud hosting) and Amazon Web Services (cloud hosting and computing) as sub-processors."
+sources:
+  - url: https://www.keyshot.com/blog/luxion-acquisition-of-digizuite/
+    updated_at: 2026-12-17
+  - url: https://www.cgchannel.com/2023/08/luxion-buys-digizuite/
+    updated_at: 2026-12-17
+  - url: https://www.keyshot.com/blog/the-next-steps-keyshot-company-evolution/
+    updated_at: "2026-12-17"
+  - url: https://www.keyshot.com/legal/data-processing-agreement-keyshot-as/
+    updated_at: "2026-12-17"

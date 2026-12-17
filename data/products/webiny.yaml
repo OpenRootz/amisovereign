@@ -1,0 +1,23 @@
+id: webiny
+name: Webiny
+categories:
+  - cms
+types:
+  - headless-cms
+kind: software
+operator: webiny-inc
+website: https://www.webiny.com
+description: Open source serverless headless CMS and application framework that runs in the customer's own AWS account.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: MIT
+self_hostable: true
+data_export: unknown
+notes: The terms say the open source version is licensed under the MIT License; paid Business and Enterprise plans use a separate subscription licence.
+sources:
+  - url: https://www.webiny.com/terms-of-service
+    updated_at: "2026-12-17"
+  - url: https://github.com/webiny/webiny-js
+    updated_at: "2026-12-17"

@@ -1,0 +1,18 @@
+id: cleverbridge-gmbh
+name: Cleverbridge GmbH
+country: DE
+kind: company
+owners:
+  - org: emh-partners
+    share: presumed majority (April 2021 acquisition of a 65% stake reported by trade press)
+    certainty: presumed
+    sources:
+      - url: https://www.unquote.com/dach/official-record/3023595/emh-buys-majority-stake-in-cleverbridge
+        updated_at: "2026-12-17"
+      - url: https://majunke.com/ardian-to-support-emh-partners-majority-acquisition-of-cleverbridge-with-new-unitranche-facility
+        updated_at: "2026-12-17"
+website: https://www.cleverbridge.com
+notes: Privacy policy names Cleverbridge GmbH, Cologne, as controller. EMH Partners acquired a 65% stake in April 2021 per trade press.
+sources:
+  - url: https://grow.cleverbridge.com/privacy-policy/
+    updated_at: "2026-12-17"

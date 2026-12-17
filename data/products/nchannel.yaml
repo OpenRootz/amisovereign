@@ -1,0 +1,22 @@
+id: nchannel
+name: nChannel
+categories:
+  - ecommerce
+types:
+  - product-feeds
+kind: service
+operator: nchannel-inc
+website: https://www.nchannel.com
+description: Cloud integration platform syncing data between e-commerce, ERP, POS and 3PL systems.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy and security page name no storage location or sub-processors; the security page says data is encrypted in transit and at rest (AES-256).
+sources:
+  - url: https://www.nchannel.com/privacy-policy/
+    updated_at: "2026-12-17"
+  - url: https://www.nchannel.com/security/
+    updated_at: "2026-12-17"

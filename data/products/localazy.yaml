@@ -1,0 +1,34 @@
+id: localazy
+name: Localazy
+categories:
+  - ai
+types:
+  - translation-management
+kind: service
+operator: localazy-sro
+website: https://localazy.com
+description: Software localization and translation management platform.
+hosting: []
+dependencies:
+  - org: scaleway
+    role: hosting
+    data: content
+    sources:
+      - url: https://localazy.com/privacy-policy
+        updated_at: "2026-12-17"
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://localazy.com/faq/localazy-competitors/is-localazy-secure-enough-to-trust-with-our-project-data-after-what-happened-to-one-sky-app
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy's technical measures refer to Scaleway for storage security, while a Localazy FAQ says its infrastructure runs on Amazon AWS with S3 and CloudFront. Neither page states a data centre country."
+sources:
+  - url: https://localazy.com/privacy-policy
+    updated_at: "2026-12-17"
+  - url: https://localazy.com/faq/localazy-competitors/is-localazy-secure-enough-to-trust-with-our-project-data-after-what-happened-to-one-sky-app
+    updated_at: "2026-12-17"

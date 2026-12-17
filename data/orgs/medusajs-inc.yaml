@@ -1,0 +1,11 @@
+id: medusajs-inc
+name: "MedusaJS, Inc."
+country: US
+kind: company
+website: https://medusajs.com
+notes: "Provider of the Medusa services per its terms of service (California law applies) and the company named in its privacy policy. A Danish company, Medusa Commerce ApS (CVR 42394750, Copenhagen), also exists per the Danish company register; the relation between the two entities is not stated in the cited pages. Owner not stated in the cited sources."
+sources:
+  - url: https://medusajs.com/terms-of-service
+    updated_at: "2026-12-17"
+  - url: https://medusajs.com/privacy-policy
+    updated_at: "2026-12-17"

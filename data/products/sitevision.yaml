@@ -1,0 +1,23 @@
+id: sitevision
+name: Sitevision
+categories:
+  - cms
+types:
+  - cms
+kind: software
+operator: sitevision-ab
+website: https://sitevision.net/sv/
+description: Swedish CMS and digital experience platform for public sector and enterprises.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+related:
+  - sitevision-cloud
+sources:
+  - url: https://sitevision.net/sv/
+    updated_at: "2026-12-17"
+  - url: https://sitevision.net/sv/sitevision/kontakt
+    updated_at: "2026-12-17"

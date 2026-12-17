@@ -1,0 +1,22 @@
+id: daminion
+name: Daminion
+categories: [marketing]
+types: [digital-assets]
+kind: software
+operator: daminion-corp
+website: https://daminion.net
+description: Digital asset management software installed on-premises or on a server, with a cloud option.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "The cloud page says Daminion Cloud runs on AWS, Azure, Google Cloud or DigitalOcean, or in the customer's own cloud, and that customers choose certified data centres in their region; no countries or default provider are named. The privacy notice says personal information may be transferred to the United States."
+sources:
+  - url: https://daminion.net/
+    updated_at: 2026-12-17
+  - url: https://daminion.net/privacy-notice/
+    updated_at: 2026-12-17
+  - url: https://daminion.net/cloud-dam/
+    updated_at: 2026-12-17

@@ -1,0 +1,37 @@
+id: wedia
+name: Wedia
+brands: [Lyvio]
+categories: [marketing]
+types: [digital-assets]
+kind: service
+operator: wedia-sas
+website: https://www.wedia-group.com
+description: AI-native digital asset management platform (Lyvio) for brands, with creative workflow and media delivery.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.wedia-group.com/product/digital-asset-management
+        updated_at: 2026-12-17
+  - org: akamai
+    role: cdn
+    data: content
+    sources:
+      - url: https://www.wedia-group.com/product/digital-asset-management
+        updated_at: 2026-12-17
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The product page says Lyvio is hosted on AWS with the Akamai CDN, and the IT page describes a single-tenant, container-based model; neither names a storage region. The privacy policy covers the website and names AWS for storage of website data and Webflow for website hosting; it states no storage location for platform customer data."
+sources:
+  - url: https://www.wedia-group.com/legal-notice
+    updated_at: 2026-12-17
+  - url: https://www.wedia-group.com/privacy-policy
+    updated_at: 2026-12-17
+  - url: https://www.wedia-group.com/product/digital-asset-management
+    updated_at: 2026-12-17
+  - url: https://www.wedia-group.com/solutions-roles/it
+    updated_at: 2026-12-17

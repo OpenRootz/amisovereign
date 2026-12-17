@@ -1,0 +1,20 @@
+id: terminalfour
+name: "Terminalfour"
+categories: [cms]
+types: [enterprise-cms]
+kind: service
+operator: terminalfour-solutions-ltd
+website: https://www.terminalfour.com
+description: "Web content management and digital engagement platform for universities and colleges."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The UK G-Cloud 15 listing for the Terminalfour Platform gives the United Kingdom and the European Economic Area as data storage and processing locations, with user control over the location, and says data centre security is managed by a third party; storage regions for customers outside that framework are not stated. The privacy policy says website personal information may be stored and processed in any country where the company has facilities or engages service providers, and lists Ireland, the United States, Australia and the UK as destinations."
+sources:
+  - url: https://www.terminalfour.com/privacy-policy/
+    updated_at: 2026-12-17
+  - url: https://www.applytosupply.digitalmarketplace.service.gov.uk/g-cloud/services/321687375565536
+    updated_at: 2026-12-17

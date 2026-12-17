@@ -1,0 +1,40 @@
+id: zesty-io
+name: Zesty.io
+categories:
+  - cms
+types:
+  - headless-cms
+kind: service
+operator: zesty-io-platform-inc
+website: https://www.zesty.io
+description: Cloud headless CMS and web content platform.
+hosting:
+  - US
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    notes: The platform is built on Google Cloud Platform infrastructure.
+    sources:
+      - url: https://en.wikipedia.org/wiki/Zesty.io
+        updated_at: "2026-12-17"
+  - org: fastly-inc
+    role: cdn
+    data: content
+    sources:
+      - url: https://docs.zesty.io/docs/hosting-and-delivery
+        updated_at: "2026-12-17"
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy says the services are hosted in the United States. Per Wikipedia the platform runs on Google Cloud Platform; the documentation names Fastly for the CDN.
+sources:
+  - url: https://www.zesty.io/legal/privacy-policy/
+    updated_at: "2026-12-17"
+  - url: https://www.zesty.io/legal/end-user-license-agreement/
+    updated_at: "2026-12-17"
+  - url: https://en.wikipedia.org/wiki/Zesty.io
+    updated_at: "2026-12-17"
+  - url: https://docs.zesty.io/docs/hosting-and-delivery
+    updated_at: "2026-12-17"

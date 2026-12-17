@@ -1,0 +1,18 @@
+id: monetate-inc
+name: Monetate, Inc.
+country: US
+kind: company
+owners:
+  - org: centre-lane-partners
+    share: presumed majority (described as a Centre Lane Partners portfolio company)
+    certainty: presumed
+    sources:
+      - url: https://monetate.com/resource/monetate-acquires-sitespect/
+        updated_at: "2026-12-17"
+website: https://monetate.com
+notes: Kibo spun out its personalization business as the relaunched Monetate brand, sold to Centre Lane Partners in 2022. Monetate acquired SiteSpect in June 2025.
+sources:
+  - url: https://monetate.com/website-privacy/
+    updated_at: "2026-12-17"
+  - url: https://monetate.com/resource/monetate-acquires-sitespect/
+    updated_at: "2026-12-17"

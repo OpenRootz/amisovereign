@@ -1,0 +1,21 @@
+id: wedia-sas
+name: Wedia SAS
+country: FR
+kind: company
+owners:
+  - org: cathay-capital
+    share: "majority via Mercure SAS (98.14% after the 2024 tender offer, followed by a squeeze-out)"
+    sources:
+      - url: https://www.cathaycapital.com/cathay-capital-private-equity-and-the-main-shareholders-of-wedia-enter-into-exclusive-negotiations-for-the-acquisition-of-a-controlling-block-followed-by-a-tender-offer/
+        updated_at: 2026-12-17
+      - url: https://echanges.dila.gouv.fr/OPENDATA/AMF/ACT/2024/09/FCACT071058_20240920.pdf
+        updated_at: 2026-12-17
+      - url: https://www.easybourse.com/international/news/1495965/wedia-retrait-obligatoire-4-decembre.html
+        updated_at: 2026-12-17
+website: https://www.wedia-group.com
+notes: "Registered at 11 bis rue Bachaumont, Paris (RCS Paris 433 103 595). Mercure SAS, formed by Cathay and the Wedia management team, acquired the controlling block on 30 July 2024 and is controlled by Cathay Small-Cap IV, a fund managed by Cathay Capital Private Equity, per the 2024 offer document. After the simplified tender offer Mercure held 98.14% of the shares, and the squeeze-out of the remaining shares was set for 4 December 2024. The founder and management hold the rest of Mercure; they are not recorded as owners."
+sources:
+  - url: https://www.wedia-group.com/legal-notice
+    updated_at: 2026-12-17
+  - url: https://www.wedia-group.com/gdpr
+    updated_at: 2026-12-17

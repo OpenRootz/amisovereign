@@ -1,0 +1,17 @@
+id: iconik-media
+name: Iconik Media AB
+country: SE
+kind: company
+owners:
+  - { org: backlight, share: "majority (a Backlight business; stake not stated)" }
+website: https://www.iconik.io
+notes: "Swedish company, registration number 559208-7695, Stockholm; named as the contracting party in the terms and data processing agreement and as data controller in the privacy policy. The footer says Iconik is a Backlight business, and Backlight's copyright policy lists iconik as operated by iconik Media AB."
+sources:
+  - url: https://downloads.iconik.io/terms/dataprocessing.pdf
+    updated_at: "2026-12-17"
+  - url: https://downloads.iconik.io/terms/privacy.pdf
+    updated_at: "2026-12-17"
+  - url: https://www.backlight.co/legal/copyright
+    updated_at: "2026-12-17"
+  - url: https://www.iconik.io/legal
+    updated_at: 2026-12-17

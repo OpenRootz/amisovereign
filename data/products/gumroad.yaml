@@ -1,0 +1,20 @@
+id: gumroad
+name: Gumroad
+categories: [ecommerce]
+types: [digital-products, online-shop]
+kind: service
+operator: gumroad-inc
+website: https://gumroad.com
+description: Hosted platform for selling digital products and memberships directly to customers.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says information is stored on servers in the United States and points to a separate sub-processor list that was not read."
+sources:
+  - url: https://gumroad.com/privacy
+    updated_at: 2026-12-17
+  - url: https://gumroad.com/terms
+    updated_at: 2026-12-17

@@ -1,0 +1,23 @@
+id: photoshelter
+name: PhotoShelter
+brands: [Third Light]
+categories: [marketing]
+types: [digital-assets]
+kind: service
+operator: photoshelter-inc
+website: https://www.photoshelter.com
+description: Digital asset management platform for brands, agencies and photographers.
+hosting: [US]
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says the Services are hosted and operated in the United States and will be hosted on U.S. servers, and names no hosting provider. Third Light, a digital asset management product, is now part of PhotoShelter per its own site."
+sources:
+  - url: https://go.photoshelter.com/privacy-policy/
+    updated_at: 2026-12-17
+  - url: https://www.photoshelter.com/
+    updated_at: 2026-12-17
+  - url: https://www.thirdlight.com/
+    updated_at: 2026-12-17

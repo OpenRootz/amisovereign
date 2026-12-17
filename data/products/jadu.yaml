@@ -1,0 +1,28 @@
+id: jadu
+name: "Jadu"
+categories: [cms]
+types: [enterprise-cms]
+kind: service
+operator: jadu-holdings-limited
+website: https://www.jadu.net
+description: "Digital experience platform for local government and public-sector websites and digital services."
+hosting: [GB]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://assets.applytosupply.digitalmarketplace.service.gov.uk/g-cloud-15/documents/92445/772585800346276-service-definition-document-2026-01-28-1242.pdf, updated_at: 2026-12-17 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Netcall's acquisition notice says about 90% of the company's annual recurring revenue at 30 September 2025 came from cloud services. The Jadu Central service definition says hosting is provided on UK-based cloud infrastructure at AWS, on dedicated AWS infrastructure; its marketplace listing gives data storage and processing locations as the United Kingdom and the EEA without customer control, and names AWS, CrowdStrike, OpenAI and Alert Logic as sub-processors that may process personal data outside the EEA."
+sources:
+  - url: https://assets.applytosupply.digitalmarketplace.service.gov.uk/g-cloud-15/documents/92445/772585800346276-service-definition-document-2026-01-28-1242.pdf
+    updated_at: 2026-12-17
+  - url: https://www.applytosupply.digitalmarketplace.service.gov.uk/g-cloud/services/772585800346276
+    updated_at: 2026-12-17
+  - url: https://www.jadu.net/privacy
+    updated_at: 2026-12-17
+  - url: https://www.investegate.co.uk/announcement/rns/netcall--net/acquisition-of-jadu-holdings-limited/9286444
+    updated_at: 2026-12-17

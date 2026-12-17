@@ -1,0 +1,45 @@
+id: onestock
+name: OneStock
+categories:
+  - ecommerce
+types:
+  - order-management
+kind: service
+operator: onestock-sas
+website: https://www.onestock-retail.com
+description: Order management system for omnichannel retailers, run as a SaaS.
+hosting: [FR, US, SG]
+hosting_mode: customer-choice
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    notes: Google Cloud Platform is the cloud infrastructure provider; hosting location by customer option in France, the United States or Singapore.
+    sources:
+      - url: https://www.onestock-retail.com/fr/legals/subprocessors/
+        updated_at: "2026-12-17"
+  - org: ovhcloud
+    role: hosting
+    data: content
+    notes: OVHcloud is listed as a further cloud infrastructure provider, located in France.
+    sources:
+      - url: https://www.onestock-retail.com/fr/legals/subprocessors/
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The sub-processor list gives the hosting location of Google Cloud Platform as France, the United States or Singapore depending on the option the customer chooses, and lists OVHcloud (France) as a further infrastructure provider. The platform page says data is encrypted with AES-256. Summit Partners invested 72 million US dollars in 2024, buying out the earlier Silverfleet minority stake per press; the size of its stake is not stated.
+sources:
+  - url: https://www.onestock-retail.com/legals/
+    updated_at: "2026-12-17"
+  - url: https://www.onestock-retail.com/
+    updated_at: "2026-12-17"
+  - url: https://www.onestock-retail.com/fr/legals/subprocessors/
+    updated_at: "2026-12-17"
+  - url: https://www.onestock-retail.com/platform/technology/onestock-platform/
+    updated_at: "2026-12-17"
+  - url: https://www.onestock-retail.com/blog/summit-partners-invest-in-onestock/
+    updated_at: "2026-12-17"
+  - url: https://privateequitywire.com/news/silverfleet-sells-onestock-stake
+    updated_at: "2026-12-17"

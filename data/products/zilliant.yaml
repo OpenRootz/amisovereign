@@ -1,0 +1,42 @@
+id: zilliant
+name: Zilliant
+categories:
+  - crm
+types:
+  - cpq
+kind: service
+operator: zilliant
+website: https://www.zilliant.com
+description: B2B pricing optimization and CPQ software.
+hosting: [DE, IE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://zilliant.com/data-subprocessors
+        updated_at: "2026-12-17"
+  - org: salesforce
+    role: other
+    data: content
+    notes: Platform solutions and Tableau.
+    sources:
+      - url: https://zilliant.com/data-subprocessors
+        updated_at: "2026-12-17"
+  - org: openai
+    role: ai
+    data: content
+    notes: Used by technical support and professional services.
+    sources:
+      - url: https://zilliant.com/data-subprocessors
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The sub-processor list (updated August 2026) names Amazon Web Services for hosting services, with the United States as headquarters and Germany and Ireland as the locations where the data is processed and held. Outsourced engineering and support providers in several countries are also listed.
+sources:
+  - url: https://www.zilliant.com/privacy-policy/
+    updated_at: "2026-12-17"
+  - url: https://zilliant.com/data-subprocessors
+    updated_at: "2026-12-17"

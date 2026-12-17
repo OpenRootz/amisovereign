@@ -1,0 +1,51 @@
+id: pricefx
+name: Pricefx
+categories:
+  - crm
+types:
+  - cpq
+kind: service
+operator: price-f-x-ag
+website: https://www.pricefx.com
+description: Cloud pricing, CPQ and price optimisation software.
+hosting: [BE, NL, US, SG, IN, IE, DE, FI]
+hosting_mode: customer-choice
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: "https://www.pricefx.com/hubfs/Contracts%20hub/FORM_Pricefx%20Sub-processors%20List%20(v26.06)_newbranding.pdf"
+        updated_at: "2026-12-17"
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: "https://www.pricefx.com/hubfs/Contracts%20hub/FORM_Pricefx%20Sub-processors%20List%20(v26.06)_newbranding.pdf"
+        updated_at: "2026-12-17"
+  - org: hetzner
+    role: hosting
+    data: content
+    sources:
+      - url: "https://www.pricefx.com/hubfs/Contracts%20hub/PFX_Security_Addendum_v26.05_newbranding.pdf"
+        updated_at: "2026-12-17"
+  - org: ovhcloud
+    role: hosting
+    data: content
+    sources:
+      - url: "https://www.pricefx.com/hubfs/Contracts%20hub/PFX_Security_Addendum_v26.05_newbranding.pdf"
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The contracts page says customers choose from several geographic hosting locations. The security addendum lists Google Cloud regions in Belgium, the Netherlands, the US (Iowa, backups in Northern Virginia) and Singapore (backups in Mumbai, India), and AWS regions in Ireland (backups in Frankfurt) and the US (Northern Virginia, backups in Ohio). A limited number of customers remain on bare-metal hosting at Hetzner (Falkenstein, Nuremberg, Helsinki) and OVH (United States), which have taken no new workloads since April 2021 unless requested."
+sources:
+  - url: https://www.pricefx.com/contracts-hub
+    updated_at: "2026-12-17"
+  - url: https://www.pricefx.com/privacy-policy-impressum
+    updated_at: "2026-12-17"
+  - url: "https://www.pricefx.com/hubfs/Contracts%20hub/PFX_Security_Addendum_v26.05_newbranding.pdf"
+    updated_at: "2026-12-17"
+  - url: "https://www.pricefx.com/hubfs/Contracts%20hub/FORM_Pricefx%20Sub-processors%20List%20(v26.06)_newbranding.pdf"
+    updated_at: "2026-12-17"

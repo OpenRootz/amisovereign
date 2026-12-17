@@ -1,0 +1,32 @@
+id: plytix
+name: Plytix
+categories: [ecommerce, marketing]
+types: [product-information, digital-assets]
+kind: service
+operator: plytix-s-l
+website: https://plytix.com
+description: Multiproduct commerce platform combining product information management, digital asset management and feed management.
+hosting: [IE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://plytix.com/policies/privacy-policy/
+        updated_at: 2026-12-17
+      - url: https://plytix.com/security
+        updated_at: 2026-12-17
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The security page says Plytix is hosted on AWS with primary hosting in Dublin, Ireland (eu-west-1), replicated across availability zones within that region. The privacy policy names AWS among cloud infrastructure and hosting providers without a region, and says data is frequently transferred to the United States. The full sub-processor list is available on request, according to the policy."
+sources:
+  - url: https://plytix.com/policies/privacy-policy/
+    updated_at: 2026-12-17
+  - url: https://plytix.com/policies/legal-notice/
+    updated_at: 2026-12-17
+  - url: https://plytix.com/
+    updated_at: 2026-12-17
+  - url: https://plytix.com/security
+    updated_at: 2026-12-17

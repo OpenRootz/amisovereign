@@ -1,0 +1,37 @@
+id: kibo
+name: Kibo
+brands: [KIBO Commerce]
+categories: [ecommerce]
+types: [enterprise-shop]
+kind: service
+operator: kibo-software-inc
+website: https://kibocommerce.com
+description: Hosted commerce and order management platform for retailers.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Customers indicate whether their production tenant runs on Amazon Web Services or Google Cloud Platform.
+    sources:
+      - url: https://docs.kibocommerce.com/pages/production-tenant
+        updated_at: "2026-12-17"
+  - org: google
+    role: hosting
+    data: content
+    notes: Customers indicate whether their production tenant runs on Amazon Web Services or Google Cloud Platform.
+    sources:
+      - url: https://docs.kibocommerce.com/pages/production-tenant
+        updated_at: "2026-12-17"
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says personal data is processed on servers based in the EU and the United States. It does not separately state where data is stored. The production tenant documentation lets customers choose Amazon Web Services or Google Cloud Platform and lists Europe-based tenant environments next to standard ones, without naming countries for the standard environments. The trust center says the platform has a multi-region presence."
+sources:
+  - url: https://kibocommerce.com/privacy/
+    updated_at: 2026-12-17
+  - url: https://kibocommerce.com/trust-center/
+    updated_at: 2026-12-17
+  - url: https://docs.kibocommerce.com/pages/production-tenant
+    updated_at: "2026-12-17"

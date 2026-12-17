@@ -1,0 +1,27 @@
+id: unopim-cloud
+name: UnoPim Cloud
+brands: [UnoPim Hosting]
+categories: [ecommerce]
+types: [product-information]
+kind: service
+operator: webkul-software
+website: https://unopim.com
+description: "Hosted UnoPim product information management service run by the software's developer."
+hosting: [DE, GB, US, SG, JP, AU, IN]
+hosting_mode: customer-choice
+dependencies:
+  - org: contabo
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.unopim.com/privacy-policy
+        updated_at: 2026-12-17
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [unopim]
+notes: "The privacy policy lists the regions the customer can choose from: Germany, the UK, the US, Singapore, Japan, Australia and India."
+sources:
+  - url: https://www.unopim.com/privacy-policy
+    updated_at: 2026-12-17

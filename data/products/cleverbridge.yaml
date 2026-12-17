@@ -1,0 +1,27 @@
+id: cleverbridge
+name: Cleverbridge
+categories:
+  - payments
+types:
+  - subscription-billing
+kind: service
+operator: cleverbridge-gmbh
+website: https://www.cleverbridge.com
+description: Merchant of record and subscription commerce platform for software and SaaS sellers.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: metadata
+    notes: Policy lists AWS among providers in the USA, Ireland, Germany and Japan.
+    sources:
+      - url: https://grow.cleverbridge.com/privacy-policy/
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy says personal information may be transferred, accessed and stored globally; no single storage location is stated.
+sources:
+  - url: https://grow.cleverbridge.com/privacy-policy/
+    updated_at: "2026-12-17"

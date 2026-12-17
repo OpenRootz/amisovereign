@@ -1,0 +1,52 @@
+id: vespa-cloud
+name: Vespa Cloud
+categories:
+  - hosting
+  - ecommerce
+types:
+  - app-database
+  - site-search
+kind: service
+operator: vespa-ai-as
+website: https://cloud.vespa.ai
+description: Managed Vespa service on AWS and GCP.
+hosting:
+  - US
+  - CA
+  - IE
+  - GB
+  - FR
+  - SE
+  - FI
+  - DE
+  - NL
+  - IN
+  - JP
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Production zones in US, Canada, Europe and Asia Pacific.
+    sources:
+      - url: https://docs.vespa.ai/en/cloud/zones.html
+        updated_at: "2026-12-17"
+  - org: google
+    role: hosting
+    data: content
+    notes: Production zones in the US and Europe.
+    sources:
+      - url: https://docs.vespa.ai/en/cloud/zones.html
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+related:
+  - vespa
+notes: The zones page lists production zones by region identifier only; the countries are derived from those identifiers.
+sources:
+  - url: https://docs.vespa.ai/en/cloud/zones.html
+    updated_at: "2026-12-17"
+  - url: https://vespa.ai/privacy-policy/
+    updated_at: "2026-12-17"

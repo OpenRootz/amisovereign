@@ -1,0 +1,33 @@
+id: bureau-works
+name: Bureau Works
+brands:
+  - wxrks
+categories:
+  - ai
+types:
+  - translation-management
+kind: service
+operator: bureau-translations-inc
+website: https://wxrks.com
+description: Translation management platform for enterprises and translation agencies.
+hosting:
+  - IE
+  - US
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://wxrks.com/privacy-policy
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy notice says single-tenant deployments in other AWS regions are possible on request.
+sources:
+  - url: https://wxrks.com/privacy-policy
+    updated_at: "2026-12-17"
+  - url: https://www.bureauworks.com/security
+    updated_at: "2026-12-17"

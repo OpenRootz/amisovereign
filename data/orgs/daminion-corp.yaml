@@ -1,0 +1,12 @@
+id: daminion-corp
+name: "Daminion, Corp."
+kind: company
+website: https://daminion.net
+notes: "The site footer names Daminion, Corp.; no registered seat or country is stated on the site. The website terms are subject to the laws of the USA, the privacy notice says personal information may be transferred to the United States, and the About page says the company has offices in the USA, Germany and South Africa. Secondary sources give conflicting headquarters (Florida, Seattle, Vancouver)."
+sources:
+  - url: https://daminion.net/privacy-notice/
+    updated_at: 2026-12-17
+  - url: https://daminion.net/terms-of-usage/
+    updated_at: 2026-12-17
+  - url: https://daminion.net/about-us/
+    updated_at: 2026-12-17

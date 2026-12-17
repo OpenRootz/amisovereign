@@ -1,0 +1,15 @@
+id: webnode-ag
+name: "Webnode AG"
+country: CH
+kind: company
+owners:
+  - org: team-blue
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://press.team.blue/193649-website-builder-webnode-becomes-part-of-team-blue
+        updated_at: 2026-12-17
+website: https://www.webnode.com
+notes: "Registered office in Zurich according to the terms. Acquired by team.blue in December 2020. Development and operations are in the Czech Republic."
+sources:
+  - url: https://www.webnode.com/terms-and-conditions/
+    updated_at: 2026-12-17

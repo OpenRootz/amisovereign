@@ -1,0 +1,22 @@
+id: ucraft
+name: Ucraft
+categories:
+  - cms
+types:
+  - site-builder
+kind: service
+operator: ucraft-llc
+website: https://www.ucraft.com
+description: Website builder.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The terms say the website is provided by Ucraft LLC; the privacy policy names Soft Construct LLC as controller at the same address. The privacy policy says data is processed at the owner's operating offices and wherever the parties involved are located, and names no storage location or hosting provider.
+sources:
+  - url: https://www.ucraft.com/terms-and-conditions
+    updated_at: "2026-12-17"
+  - url: https://www.ucraft.com/privacy-policy
+    updated_at: "2026-12-17"

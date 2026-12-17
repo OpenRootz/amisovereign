@@ -1,0 +1,30 @@
+id: dealhub
+name: DealHub
+categories:
+  - crm
+types:
+  - cpq
+kind: service
+operator: dealhub-inc
+website: https://dealhub.io
+description: Quote-to-revenue platform with CPQ, contract management and billing.
+hosting: [US, EU]
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources:
+      - url: https://dealhub.io/gdpr/
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The GDPR page says DealHub hosts its service and stores customer data on Microsoft Azure, with sites in the US and the European Union; it does not say how a customer's site is chosen. The privacy policy says third-party servers may be located anywhere in the world."
+sources:
+  - url: https://dealhub.io/
+    updated_at: "2026-12-17"
+  - url: https://dealhub.io/privacy-policy/
+    updated_at: "2026-12-17"
+  - url: https://dealhub.io/gdpr/
+    updated_at: "2026-12-17"

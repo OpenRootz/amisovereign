@@ -1,0 +1,35 @@
+id: iconik
+name: iconik
+categories: [marketing]
+types: [digital-assets]
+kind: service
+operator: iconik-media
+website: https://www.iconik.io
+description: Cloud media asset management and collaboration for video teams, a Backlight business.
+hosting: [US, BE, SE, DE]
+hosting_mode: customer-choice
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - { url: "https://help.iconik.backlight.co/hc/en-us/articles/25303802279191-Iconik-Redundancy", updated_at: 2026-12-17 }
+      - { url: "https://www.iconik.io/sub-processors", updated_at: 2026-12-17 }
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - { url: "https://help.iconik.backlight.co/hc/en-us/articles/25303802279191-Iconik-Redundancy", updated_at: 2026-12-17 }
+      - { url: "https://www.iconik.io/sub-processors", updated_at: 2026-12-17 }
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Customers choose Google Cloud or AWS for their domain. Per the help centre, Google Cloud runs in us-central1 (Iowa) and europe-west1 (Belgium) with backups in multi-region buckets in the US and EU, and AWS in us-west-2 (Oregon) and eu-north-1 (Stockholm) with backups in us-west-1 (N. California) and eu-central-1 (Frankfurt). Database records are replicated in real time between the US and EU regions of the chosen provider; at signup customers choose whether media (keyframes, proxies and files in iconik-managed storage) is stored in the EU or the US. Customers can also bring their own storage."
+sources:
+  - url: https://help.iconik.backlight.co/hc/en-us/articles/25303802279191-Iconik-Redundancy
+    updated_at: 2026-12-17
+  - url: https://www.iconik.io/sub-processors
+    updated_at: 2026-12-17
+  - url: https://www.iconik.io/blog/updated-dpa-q3-2024
+    updated_at: 2026-12-17

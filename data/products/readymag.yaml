@@ -1,0 +1,22 @@
+id: readymag
+name: Readymag
+categories:
+  - cms
+types:
+  - site-builder
+kind: service
+operator: readymag-inc
+website: https://readymag.com
+description: Design tool for publishing interactive websites and portfolios.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The terms of service name Readymag, Inc. as operator. The cited pages state no storage location.
+sources:
+  - url: https://readymag.com/readymag/terms-and-privacy
+    updated_at: "2026-12-17"
+  - url: https://readymag.com/readymag/terms-and-privacy/data-processing-addendum/
+    updated_at: "2026-12-17"

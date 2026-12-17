@@ -1,0 +1,32 @@
+id: veeqo
+name: Veeqo
+categories:
+  - ecommerce
+types:
+  - order-management
+kind: service
+operator: veeqo-limited
+website: https://www.veeqo.com
+description: Inventory, order and shipping management for multichannel sellers, owned by Amazon.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://web.archive.org/web/20250125042514/https://www.veeqo.com/security
+        updated_at: "2025-01-25"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy notice names no storage location for customer data. The former security page (archived January 2025) said Veeqo is hosted on Amazon Web Services, stores customer data in a Postgres database and uses encryption at rest; it named no region.
+sources:
+  - url: https://www.veeqo.com/
+    updated_at: "2026-12-17"
+  - url: https://www.veeqo.com/terms-of-service
+    updated_at: "2026-12-17"
+  - url: https://www.veeqo.com/privacy
+    updated_at: "2026-12-17"
+  - url: https://web.archive.org/web/20250125042514/https://www.veeqo.com/security
+    updated_at: "2025-01-25"

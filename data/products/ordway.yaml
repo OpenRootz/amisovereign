@@ -1,0 +1,59 @@
+id: ordway
+name: Ordway
+categories:
+  - payments
+types:
+  - subscription-billing
+kind: service
+operator: ordway-labs-inc
+website: https://ordwaylabs.com
+description: Billing and revenue automation platform for B2B software companies.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://ordwaylabs.com/technology/security-privacy/
+        updated_at: "2026-12-17"
+      - url: https://ordwaylabs.com/legal/privacy/data-processing-agreement/
+        updated_at: "2026-12-17"
+  - org: snowflake
+    role: analytics
+    data: content
+    notes: Embedded analytics and reports.
+    sources:
+      - url: https://ordwaylabs.com/legal/privacy/data-processing-agreement/
+        updated_at: "2026-12-17"
+  - org: google
+    role: analytics
+    data: content
+    notes: Looker embedded analytics and reports.
+    sources:
+      - url: https://ordwaylabs.com/legal/privacy/data-processing-agreement/
+        updated_at: "2026-12-17"
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    notes: Web application security.
+    sources:
+      - url: https://ordwaylabs.com/legal/privacy/data-processing-agreement/
+        updated_at: "2026-12-17"
+  - org: anthropic
+    role: ai
+    data: content
+    sources:
+      - url: https://ordwaylabs.com/legal/privacy/data-processing-agreement/
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The security page says the platform runs in an AWS environment. The data processing agreement lists Amazon Web Services (platform and hosting), Looker, Snowflake, Honeybadger, Cloudflare, Mandrill, Anthropic and OpenAI as sub-processors, each with the USA as location of the processing. The privacy policy names an EEA-based AWS presence for processing UK and EEA customers' information and transfers of some personal information (e.g. marketing) to servers in the United States. No storage location for platform data is stated."
+sources:
+  - url: https://ordwaylabs.com/legal/privacy/
+    updated_at: "2026-12-17"
+  - url: https://ordwaylabs.com/technology/security-privacy/
+    updated_at: "2026-12-17"
+  - url: https://ordwaylabs.com/legal/privacy/data-processing-agreement/
+    updated_at: "2026-12-17"

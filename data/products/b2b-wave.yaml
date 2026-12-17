@@ -1,0 +1,22 @@
+id: b2b-wave
+name: B2B Wave
+categories:
+  - ecommerce
+types:
+  - online-shop
+kind: service
+operator: b2b-wave-ltd
+website: https://www.b2bwave.com
+description: Wholesale ordering and B2B e-commerce platform.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The terms of service name no storage location. The privacy policy lists server hosting providers among the sub-processor categories and says the full sub-processor list is available on request by email.
+sources:
+  - url: https://www.b2bwave.com/terms
+    updated_at: "2026-12-17"
+  - url: https://www.b2bwave.com/privacy-policy
+    updated_at: "2026-12-17"

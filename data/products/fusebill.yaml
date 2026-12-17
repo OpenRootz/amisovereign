@@ -1,0 +1,37 @@
+id: fusebill
+name: Fusebill
+brands:
+  - Stax Bill
+categories:
+  - payments
+types:
+  - subscription-billing
+kind: service
+operator: fusebill-inc
+website: https://staxbill.com
+description: Subscription billing platform, rebranded as Stax Bill in September 2022.
+hosting: []
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: Azure stores invoice images and hosted pages.
+    sources:
+      - url: https://web.archive.org/web/20250513010732/https://staxbill.com/staxbill-gdpr-statement/
+        updated_at: "2025-05-13"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The security page says Stax Bill is self-hosted in geographically diverse co-location facilities with replication between data centres, without naming countries. The sub-processor list names Microsoft Azure in Canada for image storage of invoices and hosted pages, and SendGrid, Twilio and Logz.io among others."
+sources:
+  - url: https://web.archive.org/web/20250513011127/https://staxbill.com/recurring-billing-security/
+    updated_at: "2025-05-13"
+  - url: https://web.archive.org/web/20250513010732/https://staxbill.com/staxbill-gdpr-statement/
+    updated_at: "2025-05-13"
+  - url: https://web.archive.org/web/20250513003704/https://staxbill.com/terms-and-conditions/
+    updated_at: "2025-05-13"
+  - url: https://www.prweb.com/releases/stax-introduces-new-brand-to-its-product-suite-for-enterprise-organizations-stax-bill-884077982.html
+    updated_at: "2026-12-17"
+  - url: https://staxbill.com/fusebill-is-now-stax-bill
+    updated_at: "2026-12-17"

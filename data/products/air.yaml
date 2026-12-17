@@ -1,0 +1,32 @@
+id: air
+name: Air
+categories: [marketing]
+types: [digital-assets]
+kind: service
+operator: air-labs-inc
+website: https://air.inc
+description: Digital asset management platform for creative teams with review, approval and AI design features.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://air.inc/security
+        updated_at: 2026-12-17
+      - url: https://help.air.inc/en/articles/8864491-where-is-my-data-stored-when-i-add-it-to-air
+        updated_at: 2026-12-17
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The help centre says Air data is stored in AWS data centres in us-east-1 (Northern Virginia), and that enterprise customers with data residency requirements may have custom storage options. The security page says Air runs on Amazon Web Services, stores media in Amazon S3 and encrypts uploads at rest with AES-256. The homepage footer names Air Inc., while the privacy policy names Air Labs, Inc."
+sources:
+  - url: https://air.inc/
+    updated_at: 2026-12-17
+  - url: https://air.inc/security
+    updated_at: 2026-12-17
+  - url: https://air.inc/privacy
+    updated_at: 2026-12-17
+  - url: https://help.air.inc/en/articles/8864491-where-is-my-data-stored-when-i-add-it-to-air
+    updated_at: 2026-12-17

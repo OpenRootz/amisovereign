@@ -1,0 +1,20 @@
+id: omeka-s
+name: Omeka S
+categories: [marketing]
+types: [digital-assets]
+kind: software
+operator: corporation-for-digital-scholarship
+website: https://omeka.org
+description: Web publishing platform for digital collections and exhibits, developed by the Omeka project.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+notes: "The Omeka site footer links the software licence to the GNU General Public License without stating a version."
+sources:
+  - url: https://omeka.org/about/project
+    updated_at: 2026-12-17
+  - url: https://omeka.org/
+    updated_at: 2026-12-17

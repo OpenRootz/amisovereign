@@ -1,0 +1,19 @@
+id: orchard-core
+name: Orchard Core
+categories: [cms]
+types: [cms]
+kind: software
+operator: net-foundation
+website: https://orchardcore.net
+description: Open source content management system built on ASP.NET Core, backed by the .NET Foundation.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: BSD-3-Clause
+self_hostable: true
+data_export: unknown
+notes: "The project says it runs wherever .NET runs. The website names a partner that offers hosting, which is not part of this entry."
+sources:
+  - url: https://orchardcore.net
+    updated_at: 2026-12-17

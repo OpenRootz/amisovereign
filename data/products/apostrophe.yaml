@@ -1,0 +1,18 @@
+id: apostrophe
+name: ApostropheCMS
+categories: [cms]
+types: [headless-cms]
+kind: software
+operator: apostrophe-technologies
+website: https://apostrophecms.com
+description: "Open-source content management system whose core is released under the MIT licence."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT
+self_hostable: true
+data_export: unknown
+sources:
+  - url: https://apostrophecms.com/about
+    updated_at: 2026-12-17

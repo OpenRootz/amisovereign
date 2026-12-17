@@ -1,0 +1,21 @@
+id: websale
+name: WEBSALE
+brands: [WEBSALE Shopsystem, WEBSALE B2B Commerce]
+categories: [ecommerce]
+types: [enterprise-shop]
+kind: service
+operator: websale-ag
+website: https://www.websale.de
+description: Hosted B2B and B2C online shop software with a managed cloud operated by WEBSALE AG.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The company states that shops are hosted in its ISO 27001 certified Hyperscaling Cloud with servers in Germany. The privacy policy and imprint name no sub-processors."
+sources:
+  - url: https://www.websale.de/impressum/
+    updated_at: 2026-12-17
+  - url: https://www.websale.de/datenschutz/
+    updated_at: 2026-12-17

@@ -1,0 +1,24 @@
+id: crossbase
+name: crossbase
+categories:
+  - ecommerce
+types:
+  - product-information
+kind: service
+operator: crossbase-mediasolution-gmbh
+website: https://www.crossbase.de
+description: Product information management system for industrial manufacturers, offered as cloud or on-premise.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "The cloud page says the crossbase cloud runs on servers located in Germany with geo-redundant backups; customers can also run the system on-premise or in their own private cloud."
+sources:
+  - url: https://www.crossbase.de/DE/DE/impressum-agb
+    updated_at: "2026-12-17"
+  - url: https://www.crossbase.de/DE/DE/datenschutz
+    updated_at: "2026-12-17"
+  - url: https://www.crossbase.de/DE/DE/loesungen/cloud-oder-on-premise
+    updated_at: "2026-12-17"

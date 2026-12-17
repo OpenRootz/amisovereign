@@ -1,0 +1,24 @@
+id: simvoly
+name: Simvoly
+categories: [ecommerce, cms]
+types: [online-shop, site-builder]
+kind: service
+operator: simvoly-applications-ltd
+website: https://simvoly.com
+description: Hosted website and online store builder.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.simvoly.com/privacy-policy
+        updated_at: 2026-12-17
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says all data is stored on Amazon Cloud Servers in the United States."
+sources:
+  - url: https://www.simvoly.com/privacy-policy
+    updated_at: 2026-12-17

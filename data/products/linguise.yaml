@@ -1,0 +1,40 @@
+id: linguise
+name: Linguise
+categories:
+  - cms
+types:
+  - site-translation
+kind: service
+operator: dxt-one-llc
+website: https://www.linguise.com
+description: Website translation service combining machine translation with a hosted translation cache.
+hosting:
+  - US
+dependencies:
+  - org: linode
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.linguise.com/sub-processors/
+        updated_at: "2026-12-17"
+  - org: google
+    role: ai
+    data: content
+    sources:
+      - url: https://www.linguise.com/sub-processors/
+        updated_at: "2026-12-17"
+  - org: microsoft
+    role: ai
+    data: content
+    sources:
+      - url: https://www.linguise.com/sub-processors/
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://www.linguise.com/privacy-policy/
+    updated_at: "2026-12-17"
+  - url: https://www.linguise.com/sub-processors/
+    updated_at: "2026-12-17"

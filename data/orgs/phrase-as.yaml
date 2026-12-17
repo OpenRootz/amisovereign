@@ -1,0 +1,18 @@
+id: phrase-as
+name: Phrase a.s.
+country: CZ
+kind: company
+owners:
+  - org: carlyle-group
+    share: presumed majority (described as majority shareholder of Memsource, now Phrase, in 2021)
+    certainty: presumed
+    sources:
+      - url: https://phrase.com/news/memsource-acquires-phrase/
+        updated_at: "2026-12-17"
+website: https://phrase.com
+notes: Formerly Memsource a.s., Prague. The imprint also lists Phrase GmbH, Hamburg. Carlyle's stake is stated in the 2021 acquisition announcement; no later change documented.
+sources:
+  - url: https://phrase.com/imprint/
+    updated_at: "2026-12-17"
+  - url: https://phrase.com/news/memsource-acquires-phrase/
+    updated_at: "2026-12-17"

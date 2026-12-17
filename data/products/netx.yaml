@@ -1,0 +1,22 @@
+id: netx
+name: NetX
+categories: [marketing]
+types: [digital-assets]
+kind: service
+operator: netx-llc
+website: https://www.netx.net
+description: Digital asset management platform from Portland, Oregon, owned by Heritage Werks since 2023.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says users authorize transfer, storage and use of information in the United States and other countries where NetX operates, without naming data centres. The terms of service describe the service as hosted by NetX in a hosting environment it manages, without naming a provider or location."
+sources:
+  - url: https://www.netx.net/privacy-policy
+    updated_at: 2026-12-17
+  - url: https://www.netx.net/blog/heritage-werks-acquires-netx
+    updated_at: 2026-12-17
+  - url: https://www.netx.net/terms-of-service
+    updated_at: 2026-12-17

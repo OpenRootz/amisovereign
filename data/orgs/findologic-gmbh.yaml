@@ -1,0 +1,14 @@
+id: findologic-gmbh
+name: FINDOLOGIC GmbH
+country: AT
+kind: company
+owners:
+  - org: nosto-solutions-oy
+    share: majority (stake not stated; acquisition announced December 2022)
+website: https://www.findologic.com
+notes: "Imprint: Jakob-Haringer-Strasse 5a, Salzburg. Acquired by Nosto in December 2022; the Salzburg site remains an R&D hub."
+sources:
+  - url: https://www.findologic.com/impressum
+    updated_at: "2026-12-17"
+  - url: https://dorda.at/en/news/dorda-advises-nosto-solutions-acquisition-findologic
+    updated_at: "2026-12-17"

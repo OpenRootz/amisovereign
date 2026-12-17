@@ -1,0 +1,13 @@
+id: stibo-systems
+name: Stibo Systems A/S
+country: DK
+kind: company
+owners:
+  - { org: stibo-software-group, share: "majority (stake not stated)" }
+website: https://www.stibosystems.com
+notes: "Stibo Systems is a subsidiary of Stibo Software Group A/S, which is the parent of Stibo Systems and Stibo DX according to the group's board announcement."
+sources:
+  - url: https://stibo.com/stibo-establishes-a-new-board-structure
+    updated_at: 2026-12-17
+  - url: https://companydata.dk/en/virksomhed/35822690
+    updated_at: 2026-12-17

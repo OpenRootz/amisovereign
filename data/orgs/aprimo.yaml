@@ -1,0 +1,16 @@
+id: aprimo
+name: Aprimo
+country: US
+kind: company
+website: https://www.aprimo.com
+owners:
+  - org: marlin-equity-partners
+    share: "presumed majority (sold to Marlin in 2016 per Wikipedia; no later sale documented)"
+    certainty: presumed
+    sources:
+      - url: https://en.wikipedia.org/wiki/Aprimo
+        updated_at: 2026-12-17
+notes: "Headquartered in Indianapolis, United States, per the company's about page. The legal entity name is not stated on the pages read."
+sources:
+  - url: https://www.aprimo.com/about
+    updated_at: 2026-12-17

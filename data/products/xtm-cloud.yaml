@@ -1,0 +1,40 @@
+id: xtm-cloud
+name: XTM Cloud
+brands:
+  - XTM
+categories:
+  - ai
+types:
+  - translation-management
+kind: service
+operator: xtm-international-ltd
+website: https://xtm.ai
+description: Enterprise translation management system.
+hosting: []
+dependencies:
+  - org: ovhcloud
+    role: hosting
+    data: content
+    sources:
+      - url: https://xtm.ai/legal/dpa
+        updated_at: "2026-12-17"
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://xtm.ai/legal/dpa
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The site says XTM runs as multi-tenant SaaS, private cloud or in-region, including Canadian data residency through XTM Flowfit; no storage location for the standard service is named. The data processing agreement lists OVH Limited and Amazon Web Services, as well as DigitalOcean and Hetzner, among the approved sub-processors with their company addresses only, and says all personal information is stored on hosted platforms.
+sources:
+  - url: https://xtm.ai/
+    updated_at: "2026-12-17"
+  - url: https://xtm.ai/legal/privacy-policy
+    updated_at: "2026-12-17"
+  - url: https://xtm.ai/legal/dpa
+    updated_at: "2026-12-17"
+  - url: https://xtm.ai/legal/security-trust-centre
+    updated_at: "2026-12-17"

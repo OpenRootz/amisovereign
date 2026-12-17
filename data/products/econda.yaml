@@ -1,0 +1,26 @@
+id: econda
+name: econda
+brands:
+  - DYMATRIX
+categories:
+  - ecommerce
+types:
+  - shop-upsell
+kind: service
+operator: dymatrix-gmbh
+website: https://www.econda.de
+description: Web analytics, recommendations and customer data platform, now part of DYMATRIX.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The econda web analytics page says tracking is hosted in Germany, so hosting is DE; it does not name a hosting provider, and the pages for the other DYMATRIX platform modules give no location. The privacy policy says analytics data goes to DYMATRIX servers and is not passed to third parties or third countries.
+sources:
+  - url: https://www.dymatrix.de/de/datenschutz
+    updated_at: "2026-12-17"
+  - url: https://www.dymatrix.de/de/impressum
+    updated_at: "2026-12-17"
+  - url: https://www.dymatrix.de/de/cx-plattform/web-analytics
+    updated_at: "2026-12-17"

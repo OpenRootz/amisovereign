@@ -1,0 +1,31 @@
+id: filestack
+name: Filestack
+categories:
+  - fonts-media
+types:
+  - image-cdn
+kind: service
+operator: idera-inc
+website: https://www.filestack.com
+description: File upload, transformation and delivery API.
+hosting:
+  - US
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.filestack.com/security
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Customers can point storage at their own S3 bucket in any region. Idera acquired Filestack in 2022.
+sources:
+  - url: https://www.filestack.com/security
+    updated_at: "2026-12-17"
+  - url: https://www.filestack.com/privacy/
+    updated_at: "2026-12-17"
+  - url: https://www.ideracorp.com/legal/filestack
+    updated_at: "2026-12-17"

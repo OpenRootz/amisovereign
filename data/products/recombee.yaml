@@ -1,0 +1,29 @@
+id: recombee
+name: Recombee
+categories:
+  - ecommerce
+types:
+  - shop-upsell
+kind: service
+operator: recombee-sro
+website: https://www.recombee.com
+description: Hosted recommendation engine API.
+hosting:
+  - US
+  - CA
+  - EU
+  - AU
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The API documentation lists separate server clusters in the US West Coast, Canada East Coast, Europe and Australia, and the customer picks one when creating a database. The GDPR page says the servers holding processed data are in the European Union. The privacy policy says personal data may be processed in the European Union, the United Kingdom and the United States and names no hosting providers.
+sources:
+  - url: https://docs.recombee.com/regions
+    updated_at: "2026-12-17"
+  - url: https://www.recombee.com/gdpr
+    updated_at: "2026-12-17"
+  - url: https://www.recombee.com/privacy-policy
+    updated_at: "2026-12-17"

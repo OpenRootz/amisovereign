@@ -1,0 +1,24 @@
+id: memoq
+name: memoQ
+brands:
+  - Kilgray memoQ
+categories:
+  - ai
+types:
+  - translation-management
+kind: software
+operator: memoq-zrt
+website: https://www.memoq.com
+description: Computer-assisted translation and translation management software, installed locally or as server.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: Proprietary licence. A memoQ cloud edition also exists; the cited privacy policy names no storage location for it.
+sources:
+  - url: https://www.memoq.com/imprint
+    updated_at: "2026-12-17"
+  - url: https://en.wikipedia.org/wiki/MemoQ
+    updated_at: "2026-12-17"

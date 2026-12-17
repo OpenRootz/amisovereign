@@ -1,0 +1,23 @@
+id: cockpit-cms
+name: Cockpit
+categories:
+  - cms
+types:
+  - headless-cms
+kind: software
+operator: agentejo
+website: https://getcockpit.com
+description: Self-hosted headless content platform.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT
+self_hostable: true
+data_export: unknown
+notes: The core is MIT-licensed; the licence page is "Cockpit Core MIT License".
+sources:
+  - url: https://getcockpit.com/license
+    updated_at: "2026-12-17"
+  - url: https://getcockpit.com/imprint
+    updated_at: "2026-12-17"

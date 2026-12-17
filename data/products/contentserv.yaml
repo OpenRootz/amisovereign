@@ -1,0 +1,36 @@
+id: contentserv
+name: Contentserv
+categories:
+  - ecommerce
+types:
+  - product-information
+kind: service
+operator: centric-software
+website: https://www.contentserv.com
+description: Product information management platform, now part of Centric Software.
+hosting: [DE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.centricsoftware.com/legal/subprocessors
+        updated_at: "2026-12-17"
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    sources:
+      - url: https://www.centricsoftware.com/legal/subprocessors
+        updated_at: "2026-12-17"
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The website says Contentserv is now part of Centric Software, and the privacy policy is the Centric Software policy, which states no storage location for customer data. The Centric Software sub-processor list for Centric PXM (Contentserv) names Amazon Web Services EMEA SARL for hosting services with Germany as the location of processing, Cloudflare for CDN and security, and SaSG GmbH & Co. KG and Product Experience Solutions GmbH, both processing in Germany, for maintenance and the Product Experience Hub.
+sources:
+  - url: https://www.contentserv.com/
+    updated_at: "2026-12-17"
+  - url: https://www.contentserv.com/en/privacy-policy
+    updated_at: "2026-12-17"
+  - url: https://www.centricsoftware.com/legal/subprocessors
+    updated_at: "2026-12-17"

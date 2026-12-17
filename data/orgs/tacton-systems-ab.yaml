@@ -1,0 +1,18 @@
+id: tacton-systems-ab
+name: Tacton Systems AB
+country: SE
+kind: company
+owners:
+  - org: rubicon-technology-partners
+    share: presumed majority (described as principal owner after the July 2023 investment)
+    certainty: presumed
+    sources:
+      - url: https://www.engineering.com/the-die-is-cast-for-configuration-developer-tacton/
+        updated_at: "2026-12-17"
+      - url: https://www.privsource.com/acquisitions/deal/jDS9MD
+        updated_at: "2026-12-17"
+website: https://www.tacton.com
+notes: "Owner per secondary sources: Rubicon Technology Partners (2023) with GRO Capital co-investing; not confirmed by Tacton pages."
+sources:
+  - url: https://www.tacton.com/
+    updated_at: "2026-12-17"

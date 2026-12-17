@@ -1,0 +1,36 @@
+id: conga-cpq
+name: Conga CPQ
+brands:
+  - Conga Revenue
+categories:
+  - crm
+types:
+  - cpq
+kind: service
+operator: conga
+website: https://conga.com
+description: Configure-price-quote and revenue lifecycle software.
+hosting: [US, EU, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://conga.com/legal-center/dpa", updated_at: "2026-12-17" }]
+  - org: salesforce
+    role: hosting
+    data: content
+    notes: Hosts the services that run on the Salesforce Platform.
+    sources: [{ url: "https://conga.com/legal-center/dpa", updated_at: "2026-12-17" }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The security overview of the Conga Advantage Platform says customers can choose where data is stored and processed, using AWS data centres in the United States, Europe and Australia. The DPA says data is stored on servers managed by Salesforce and Amazon Web Services; some services are hosted on the Salesforce Platform."
+sources:
+  - url: https://conga.com/
+    updated_at: "2026-12-17"
+  - url: "https://p1.aprimocdn.net/conga/d6ceda70-0aa6-42ed-b61f-b3d0017fc7ca/Conga_Advantage_Platform_Security_Overview_Whitepaper_Original%20file.pdf"
+    updated_at: "2026-12-17"
+  - url: https://conga.com/legal-center/dpa
+    updated_at: "2026-12-17"

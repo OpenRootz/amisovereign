@@ -1,0 +1,22 @@
+id: plasmic
+name: "Plasmic"
+categories: [cms]
+types: [headless-cms]
+kind: software
+operator: plasmic-inc
+website: https://www.plasmic.app
+description: "Open-source visual builder for websites and apps, with a headless CMS."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT
+self_hostable: true
+data_export: unknown
+related: [plasmic-cloud]
+notes: "The repository is MIT-licensed except for the platform directory, which is AGPL-licensed."
+sources:
+  - url: https://github.com/plasmicapp/plasmic
+    updated_at: 2026-12-17
+  - url: https://www.plasmic.app/
+    updated_at: 2026-12-17

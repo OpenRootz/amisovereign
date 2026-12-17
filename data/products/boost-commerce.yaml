@@ -1,0 +1,30 @@
+id: boost-commerce
+name: Boost Commerce
+categories:
+  - ecommerce
+types:
+  - site-search
+kind: service
+operator: apphub-llc
+website: https://boostcommerce.net
+description: Hosted product filter and search app for online shops.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://boostcommerce.net/company/gdpr
+        updated_at: "2026-12-17"
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy says merchant data is kept in the app databases, that authentication tokens are encrypted at rest, and that information of European residents is transferred outside Europe, including to Canada and the United States; it names no storage location. The GDPR page describes the system infrastructure as running on Amazon Web Services.
+sources:
+  - url: https://boostcommerce.net/company/privacy-policy
+    updated_at: "2026-12-17"
+  - url: https://boostcommerce.net/pages/terms-of-service
+    updated_at: "2026-12-17"
+  - url: https://boostcommerce.net/company/gdpr
+    updated_at: "2026-12-17"

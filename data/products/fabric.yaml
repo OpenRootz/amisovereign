@@ -1,0 +1,26 @@
+id: fabric
+name: Fabric
+categories: [ecommerce]
+types: [enterprise-shop]
+kind: service
+operator: commerce-fabric-inc
+website: https://fabric.inc
+description: Hosted composable commerce platform for retail and brand shops.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://developer.fabric.inc/v3/getting-started/api-guides/security-and-compliance", updated_at: 2026-12-17 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy and terms state no storage location for customer data. The privacy policy does not apply to data processed for enterprise customers. The developer documentation says the core product is hosted on Amazon Web Services, without naming a region."
+sources:
+  - url: https://fabric.inc/legal/privacy-policy
+    updated_at: 2026-12-17
+  - url: https://fabric.inc/legal/terms-of-use
+    updated_at: 2026-12-17
+  - url: https://developer.fabric.inc/v3/getting-started/api-guides/security-and-compliance
+    updated_at: 2026-12-17

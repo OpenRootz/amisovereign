@@ -1,0 +1,31 @@
+id: proposify
+name: Proposify
+categories:
+  - crm
+types:
+  - cpq
+kind: service
+operator: proposify
+website: https://www.proposify.com
+description: Proposal software for sales teams.
+hosting:
+  - US
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.proposify.com/platform/security
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The security page says Amazon Web Services is used for cloud hosting and that all customer data is stored in Northern Virginia, USA, so hosting is US.
+sources:
+  - url: https://www.proposify.com/
+    updated_at: "2026-12-17"
+  - url: https://www.proposify.com/platform/security
+    updated_at: "2026-12-17"
+  - url: https://www.proposify.com/company/privacy
+    updated_at: "2026-12-17"
