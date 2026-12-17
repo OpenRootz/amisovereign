@@ -1,0 +1,26 @@
+id: filecamp
+name: Filecamp
+categories: [marketing]
+types: [digital-assets]
+kind: service
+operator: filecamp-ag
+website: https://www.filecamp.com
+description: Digital asset management and file sharing platform for marketing files, with online proofing and approval.
+hosting: [US, EU]
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.filecamp.com/features/security-data-centers/
+        updated_at: 2026-12-17
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The security page says Filecamp stores data on Microsoft Azure in the United States, Europe or Asia-Pacific, and that the hosting region is selected based on the customer's location when the account is created. Asia-Pacific has no country code in this record, so it is not listed."
+sources:
+  - url: https://www.filecamp.com/features/security-data-centers/
+    updated_at: 2026-12-17
+  - url: https://www.filecamp.com/privacy-policy
+    updated_at: 2026-12-17

@@ -2,6 +2,7 @@ id: woocommerce
 name: WooCommerce
 categories: [ecommerce]
 types: [online-shop]
+extends: [wordpress]
 kind: software
 website: https://github.com/woocommerce/woocommerce
 operator: automattic

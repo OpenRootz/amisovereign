@@ -1,0 +1,22 @@
+id: ucoz
+name: "uCoz"
+categories: [cms]
+types: [site-builder]
+kind: service
+operator: ucoz-media-llc
+website: https://www.ucoz.com
+description: "Website builder and hosting service for websites, provided under the uKit Group name."
+hosting: [US, EU, RU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The terms say registration data is stored in uCoz's database on uCoz servers. The privacy policy says personal information of site visitors, users and their users is stored and processed in the United States, the European Union and the Russian Federation, directly or by third-party storage providers, and within the territory of any jurisdiction whose residents are subject to data localisation rules. No EU country or storage provider is named."
+sources:
+  - url: https://www.ucoz.com/terms/
+    updated_at: 2026-12-17
+  - url: https://www.ucoz.com/details/
+    updated_at: 2026-12-17
+  - url: https://www.ucoz.com/privacy/
+    updated_at: 2026-12-17

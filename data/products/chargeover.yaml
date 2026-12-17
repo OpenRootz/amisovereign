@@ -1,0 +1,27 @@
+id: chargeover
+name: ChargeOver
+categories:
+  - payments
+types:
+  - subscription-billing
+kind: service
+operator: rykelabs-llc
+website: https://chargeover.com
+description: Recurring billing and subscription invoicing software.
+hosting:
+  - US
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The security page says all servers are housed in secure, US-based data centers, so hosting is US; the data processing terms say personal data is transferred to RykeLabs, LLC (dba ChargeOver) in the United States. The sub-processor list names no hosting provider.
+sources:
+  - url: https://app.chargeover.com/legal/gdpr
+    updated_at: "2026-12-17"
+  - url: https://app.chargeover.com/legal/gdpr_subprocessors
+    updated_at: "2026-12-17"
+  - url: https://chargeover.com/privacy-policy
+    updated_at: "2026-12-17"
+  - url: https://chargeover.com/subscription-billing-platform-security
+    updated_at: "2026-12-17"

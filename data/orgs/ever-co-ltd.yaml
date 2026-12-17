@@ -1,0 +1,11 @@
+id: ever-co-ltd
+name: Ever Co. LTD
+country: IL
+kind: company
+website: https://ever.co
+notes: Owns the intellectual property of Ever products per its terms of service; the hosted service is contracted by Ever Technologies LTD (Bulgaria). Maintains Traduora since April 2021.
+sources:
+  - url: https://ever.co/en/tos
+    updated_at: "2026-12-17"
+  - url: https://github.com/ever-co/traduora
+    updated_at: "2026-12-17"

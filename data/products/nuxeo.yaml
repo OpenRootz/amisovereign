@@ -1,0 +1,21 @@
+id: nuxeo
+name: Nuxeo Platform
+categories: [marketing]
+types: [digital-assets]
+kind: software
+operator: hyland-software
+website: https://www.nuxeo.com
+description: Open source content management and digital asset management platform, now part of Hyland.
+hosting: []
+dependencies: []
+open_source: full
+license: Apache-2.0
+self_hostable: true
+data_export: unknown
+encryption: unknown
+notes: "Nuxeo Corporation was merged into Hyland Software, Inc. in 2022 and its services are provided by Hyland, per Hyland's merger notice. The repository is licensed under Apache-2.0."
+sources:
+  - url: https://github.com/nuxeo/nuxeo
+    updated_at: 2026-12-17
+  - url: https://www.hyland.com/en/company/newsroom/hyland-completes-acquisition-of-nuxeo
+    updated_at: 2026-12-17

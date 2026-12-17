@@ -1,0 +1,23 @@
+id: solidus
+name: Solidus
+categories:
+  - ecommerce
+types:
+  - online-shop
+kind: software
+operator: nebulab-srl
+website: https://solidus.io
+description: Open source Ruby on Rails framework for building ecommerce stores.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: BSD-3-Clause
+self_hostable: true
+data_export: open-format
+notes: The GitHub page names Nebulab as main contributor and director and lists Super Good Software as an ambassador.
+sources:
+  - url: https://solidus.io/
+    updated_at: "2026-12-17"
+  - url: https://github.com/solidusio/solidus
+    updated_at: "2026-12-17"

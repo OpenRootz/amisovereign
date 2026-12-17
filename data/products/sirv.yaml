@@ -1,0 +1,24 @@
+id: sirv
+name: Sirv
+categories:
+  - fonts-media
+types:
+  - image-cdn
+kind: service
+operator: sirv-limited
+website: https://sirv.com
+description: Image hosting and delivery service with a global CDN.
+hosting: [DE, FI]
+dependencies: []
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The security page says all master data is stored and processed in data centres in Germany and Finland, with processed images delivered through a CDN of 19 edge locations; it names transport encryption but no encryption at rest. The data centre provider is not named.
+sources:
+  - url: https://sirv.com/terms/
+    updated_at: "2026-12-17"
+  - url: https://sirv.com/privacy/
+    updated_at: "2026-12-17"
+  - url: https://sirv.com/security/
+    updated_at: "2026-12-17"

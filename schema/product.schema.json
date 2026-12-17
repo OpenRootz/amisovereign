@@ -148,6 +148,16 @@
       },
       "minItems": 1
     },
+    "extends": {
+      "type": "array",
+      "description": "Product ids of the platforms this is an add-on for (plugin, app or extension), e.g. wordpress or shopify",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
     "related": {
       "type": "array",
       "items": {

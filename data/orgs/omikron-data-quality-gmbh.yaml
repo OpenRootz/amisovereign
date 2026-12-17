@@ -1,0 +1,18 @@
+id: omikron-data-quality-gmbh
+name: Omikron Data Quality GmbH
+country: DE
+kind: company
+owners:
+  - org: genui-gmbh
+    share: presumed 100% (sale of all shares to GENUI in 2021 per a law-firm release; current holding not confirmed)
+    certainty: presumed
+    sources:
+      - url: https://www.heuking.de/en/news-events/latest-news/article/heuking-kuehn-lueer-wojtek-advises-the-shareholders-of-omikron-data-quality-fact-finder-on-the-sale-to-genui.html
+        updated_at: "2026-12-17"
+website: https://www.fact-finder.com
+notes: "Imprint: Habermehlstr. 17, Pforzheim; trades as FactFinder. Its shareholders sold all shares to the investment company GENUI in 2021."
+sources:
+  - url: https://www.fact-finder.com/imprint
+    updated_at: "2026-12-17"
+  - url: https://www.heuking.de/en/news-events/latest-news/article/heuking-kuehn-lueer-wojtek-advises-the-shareholders-of-omikron-data-quality-fact-finder-on-the-sale-to-genui.html
+    updated_at: "2026-12-17"

@@ -1,0 +1,40 @@
+id: site-search-360
+name: Site Search 360
+brands:
+  - SiteSearch360
+categories:
+  - ecommerce
+types:
+  - site-search
+kind: service
+operator: zoovu-germany-gmbh
+website: https://www.sitesearch360.com
+description: Hosted site search for websites and shops.
+hosting: [DE, CA, SG]
+dependencies:
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    sources:
+      - url: https://www.sitesearch360.com/faq/
+        updated_at: "2026-12-17"
+  - org: hetzner
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.sitesearch360.com/privacy-policy/
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The FAQ says the servers are hosted in Germany, Canada and Singapore, with Cloudflare's CDN routing users to the closest server. The DPA names Hetzner Online GmbH as hosting provider, and the attached Hetzner measures cover its data centre parks in Nuremberg and Falkenstein; the provider for Canada and Singapore is not named."
+sources:
+  - url: https://www.sitesearch360.com/privacy-policy/
+    updated_at: "2026-12-17"
+  - url: https://www.sitesearch360.com/imprint/
+    updated_at: "2026-12-17"
+  - url: https://www.sitesearch360.com/faq/
+    updated_at: "2026-12-17"
+  - url: https://docs.sitesearch360.com/dpa.pdf
+    updated_at: "2026-12-17"

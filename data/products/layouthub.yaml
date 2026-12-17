@@ -2,6 +2,7 @@ id: layouthub
 name: "LayoutHub"
 categories: [ecommerce]
 types: [shop-page-builder]
+extends: [shopify]
 kind: service
 operator: layouthub
 website: https://layouthub.com

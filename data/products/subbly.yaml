@@ -1,0 +1,24 @@
+id: subbly
+name: Subbly
+categories:
+  - payments
+types:
+  - subscription-billing
+kind: service
+operator: subbly-inc
+website: https://subbly.co
+description: Subscription commerce platform for subscription box businesses.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The terms are issued by Subbly Inc (Delaware law) and the privacy policy names Subbly Ltd as controller. The privacy policy storage sentence is incomplete and names no location.
+sources:
+  - url: https://www.subbly.co/terms
+    updated_at: "2026-12-17"
+  - url: https://www.subbly.co/privacy
+    updated_at: "2026-12-17"
+  - url: https://www.subbly.co/gdpr
+    updated_at: "2026-12-17"

@@ -1,0 +1,24 @@
+id: cm4all
+name: CM4all
+categories: [cms]
+types: [site-builder]
+kind: service
+operator: cm4all-gmbh
+website: https://www.cm4all.com
+description: "Website builder and hosting platform sold to businesses and partners."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy notice names no storage location. The company says its platform stands behind the Deutsche Telekom hosting and website builders and the Strato site builder, that it can run on premises or in the cloud, and that it operates more than 500 servers worldwide in the data centers of its customers and partners; where data is stored therefore depends on the reselling partner."
+sources:
+  - url: https://www.cm4all.com/datenschutz
+    updated_at: 2026-12-17
+  - url: https://www.cm4all.com/impressum
+    updated_at: 2026-12-17
+  - url: https://www.cm4all.com/start
+    updated_at: 2026-12-17
+  - url: https://www.cm4all.com/software
+    updated_at: "2026-12-17"

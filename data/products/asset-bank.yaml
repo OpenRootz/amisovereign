@@ -1,0 +1,25 @@
+id: asset-bank
+name: Asset Bank
+categories: [marketing]
+types: [digital-assets]
+kind: service
+operator: bright-interactive-ltd
+website: https://www.assetbank.co.uk
+description: Digital asset management software from the Brighton company Bright.
+hosting: [EU, US, CA, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.assetbank.co.uk/security", updated_at: 2026-12-17 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The security page lists data centres in the EU, US, CA, ME, AP and AUS; only the regions that map to named countries or blocs are recorded."
+sources:
+  - url: https://www.assetbank.co.uk/security
+    updated_at: 2026-12-17
+  - url: https://www.assetbank.co.uk/privacy-policy
+    updated_at: 2026-12-17

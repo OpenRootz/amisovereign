@@ -1,0 +1,11 @@
+id: qbnk-company-ab
+name: QBNK Company AB
+country: SE
+kind: company
+owners:
+  - { org: qbnk-holding-ab, share: "100%" }
+website: https://qbankdam.com
+notes: "Org. nr. 556653-3070 per its privacy policy; operating subsidiary of the listed QBNK Holding AB."
+sources:
+  - url: https://qbankdam.com/en/privacy
+    updated_at: 2026-12-17

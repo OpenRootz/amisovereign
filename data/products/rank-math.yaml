@@ -3,6 +3,7 @@ name: Rank Math SEO
 brands: [Rank Math]
 categories: [marketing]
 types: [wp-seo]
+extends: [wordpress]
 kind: software
 operator: one-com-india-private-limited
 website: https://rankmath.com

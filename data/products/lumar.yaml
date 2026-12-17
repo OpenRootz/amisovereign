@@ -1,0 +1,30 @@
+id: lumar
+name: Lumar
+brands:
+  - Deepcrawl
+categories:
+  - accessibility
+types:
+  - accessibility-tools
+kind: service
+operator: written-byte-ltd
+website: https://www.lumar.io
+description: Website crawling and technical SEO, accessibility and site quality platform, formerly Deepcrawl.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.lumar.io/sub-processors/
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The sub-processor list names Amazon Web Services for cloud infrastructure for data uploaded to the platform, with the sub-processor's country (USA); it states no storage region. The privacy policy says third-party hosting providers that store the company data are located in the United States; it is not specific to customer crawl data."
+sources:
+  - url: https://www.lumar.io/privacy-policy/
+    updated_at: "2026-12-17"
+  - url: https://www.lumar.io/sub-processors/
+    updated_at: "2026-12-17"

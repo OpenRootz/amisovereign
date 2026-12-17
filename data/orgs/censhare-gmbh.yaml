@@ -1,0 +1,18 @@
+id: censhare-gmbh
+name: censhare GmbH
+country: DE
+kind: company
+website: https://www.censhare.com
+owners:
+  - org: m-dumont-schauberg
+    share: "presumed majority (the Wikipedia article says the company is an Entirely company owned by DuMont; DuMont invested from 2017)"
+    certainty: presumed
+    sources:
+      - url: https://en.wikipedia.org/wiki/Censhare
+        updated_at: 2026-12-17
+      - url: https://www.prnewswire.co.uk/news-releases/digital-experience-platform-vendor-censhare-ag-secures-growth-investment-from-dumont-media-group-623803163.html
+        updated_at: 2026-12-17
+notes: "Munich headquarters per the Wikipedia article. The article names the entity as Censhare GmbH; the company was known as censhare AG from 2008. DuMont's MarTech companies are consolidated under Entirely AG (Baar, Switzerland) per the company group's own description, and the cited sources do not state Entirely AG's own owner."
+sources:
+  - url: https://en.wikipedia.org/wiki/Censhare
+    updated_at: 2026-12-17

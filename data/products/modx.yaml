@@ -1,0 +1,23 @@
+id: modx
+name: MODX
+categories:
+  - cms
+types:
+  - cms
+kind: software
+operator: modx-llc
+website: https://modx.com
+description: Open-source PHP content management framework (MODX Revolution).
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: GPL-2.0
+self_hostable: true
+data_export: unknown
+notes: The COPYRIGHT file reads "Copyright (c) 2006-present by MODX, LLC".
+sources:
+  - url: https://github.com/modxcms/revolution
+    updated_at: "2026-12-17"
+  - url: https://modx.com/
+    updated_at: "2026-12-17"

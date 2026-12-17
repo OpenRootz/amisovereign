@@ -1,0 +1,24 @@
+id: sparque
+name: SPARQUE.AI
+brands:
+  - Sparque
+categories:
+  - ecommerce
+types:
+  - site-search
+kind: service
+operator: sparque-bv
+website: https://sparque.ai
+description: Hosted search and recommendation platform for online shops.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy says data is stored within the EEA as far as possible and names no provider or country for customer search data.
+sources:
+  - url: https://sparque.ai/en/privacy-policy/
+    updated_at: "2026-12-17"
+  - url: https://sparque.ai/en/legal-notice/
+    updated_at: "2026-12-17"

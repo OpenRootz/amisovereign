@@ -1,0 +1,34 @@
+id: unbabel
+name: Unbabel
+categories:
+  - ai
+types:
+  - translation-management
+kind: service
+operator: unbabel-inc
+website: https://unbabel.com
+description: AI translation platform with human post-editing for customer support and enterprise content.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://unbabel.com/privacy-policy/
+        updated_at: "2026-12-17"
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://unbabel.com/privacy-policy/
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy lists Amazon Web Services and Google Cloud as cloud service providers and Databricks for storing data from several microservices, each with the United States as its location; it names no data centre region. The security page says a transfer impact assessment covers transfers of customer data to the US. Acquired by TransPerfect in August 2025.
+sources:
+  - url: https://unbabel.com/privacy-policy/
+    updated_at: "2026-12-17"
+  - url: https://unbabel.com/security/
+    updated_at: "2026-12-17"

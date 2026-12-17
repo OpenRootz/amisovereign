@@ -1,0 +1,35 @@
+id: scrivito
+name: Scrivito
+brands: [JustRelate Web Builder]
+categories: [cms]
+types: [headless-cms]
+kind: service
+operator: justrelate-group
+website: https://www.scrivito.com
+description: Content management platform offered as a hosted service by JustRelate.
+hosting: [EU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: "https://cdn0.scrvt.com/6d226c03f32a8ea4e8ae8e5cbe6c6e2c/781e035b06189ebb/f6229213cafd/2026-11-01.JRG.TermsAndConditions-CloudServices.EN.pdf"
+        updated_at: "2026-12-17"
+      - url: "https://cdn0.scrvt.com/6d226c03f32a8ea4e8ae8e5cbe6c6e2c/b0ae2a6e745c363c/acf9e4771b4d/20210615.JustRelate.DataProcessingAgreement_EN.pdf"
+        updated_at: "2026-12-17"
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cloud services terms say the JustRelate Cloud Services are generally provided only on servers and services within the EU, hosted in AWS availability zones; other AWS regions only if agreed. The data processing agreement says processing takes place exclusively in the EU or EEA and lists AWS for hosting and operation. No country is named. The product is made in Berlin and Wrocław."
+sources:
+  - url: https://www.scrivito.com
+    updated_at: 2026-12-17
+  - url: https://docs.scrivito.com/contact
+    updated_at: 2026-12-17
+  - url: "https://cdn0.scrvt.com/6d226c03f32a8ea4e8ae8e5cbe6c6e2c/781e035b06189ebb/f6229213cafd/2026-11-01.JRG.TermsAndConditions-CloudServices.EN.pdf"
+    updated_at: "2026-12-17"
+  - url: "https://cdn0.scrvt.com/6d226c03f32a8ea4e8ae8e5cbe6c6e2c/b0ae2a6e745c363c/acf9e4771b4d/20210615.JustRelate.DataProcessingAgreement_EN.pdf"
+    updated_at: "2026-12-17"
+  - url: https://www.justrelate.com/transparency-center
+    updated_at: "2026-12-17"

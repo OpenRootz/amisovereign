@@ -1,0 +1,31 @@
+id: struct-pim
+name: Struct PIM
+categories:
+  - ecommerce
+types:
+  - product-information
+kind: service
+operator: struct-as
+website: https://struct.com
+description: Danish product information management system.
+hosting:
+  - NL
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources:
+      - url: https://struct.com/trust-center/data-processing-agreement/
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: The data processing agreement names Microsoft Azure as sub-processor and says data is stored in the NW Europe (Netherlands) data center within the EU, so hosting is NL. Daily encrypted backups are kept in geographically redundant storage; the secondary location is not named. Data can be exported as CSV or JSON.
+sources:
+  - url: https://struct.com/trust-center/data-processing-agreement/
+    updated_at: "2026-12-17"
+  - url: https://struct.com/trust-center/terms-conditions/
+    updated_at: "2026-12-17"
+  - url: https://viaequity.com/investment/struct/
+    updated_at: "2026-12-17"

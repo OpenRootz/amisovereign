@@ -2,6 +2,7 @@ id: smush
 name: Smush
 categories: [fonts-media]
 types: [wp-images]
+extends: [wordpress]
 kind: software
 operator: incsub
 website: https://wpmudev.com

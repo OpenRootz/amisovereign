@@ -1,0 +1,11 @@
+id: ekomi-holding-gmbh
+name: eKomi Holding GmbH
+country: DE
+kind: company
+website: https://www.ekomi.com
+notes: Berlin; parent of eKomi Inc. and controller for EU/EEA customers contracting with it.
+sources:
+  - url: https://www.ekomi.com/imprint
+    updated_at: "2026-12-17"
+  - url: https://www.ekomi.com/privacy
+    updated_at: "2026-12-17"

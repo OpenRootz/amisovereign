@@ -1,0 +1,19 @@
+id: plasmic-cloud
+name: "Plasmic Studio"
+categories: [cms]
+types: [headless-cms]
+kind: service
+operator: plasmic-inc
+website: https://www.plasmic.app
+description: "Hosted edition of the Plasmic visual builder."
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [plasmic]
+notes: "The privacy policy says the services are hosted and operated in the United States and that data will be hosted on U.S. servers. It also allows transfers to possibly other countries."
+sources:
+  - url: https://docs.plasmic.app/privacy/
+    updated_at: 2026-12-17

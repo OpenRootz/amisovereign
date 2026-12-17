@@ -1,0 +1,20 @@
+id: thelia
+name: Thelia
+categories: [ecommerce]
+types: [online-shop]
+kind: software
+operator: openstudio
+website: https://thelia.net
+description: Open source PHP e-commerce platform published by OpenStudio in France.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: GPL-3.0
+self_hostable: true
+data_export: unknown
+sources:
+  - url: https://thelia.net
+    updated_at: 2026-12-17
+  - url: https://thelia.net/informations-legales/mentions-legales
+    updated_at: 2026-12-17

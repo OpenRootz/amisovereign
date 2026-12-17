@@ -1,0 +1,29 @@
+id: pope-tech
+name: Pope Tech
+categories:
+  - accessibility
+types:
+  - accessibility-tools
+kind: service
+operator: pope-tech
+website: https://pope.tech
+description: Web accessibility monitoring and evaluation platform for organisations.
+hosting:
+  - US
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://app.pope.tech/privacy
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says Pope Tech uses AWS US regions for its hosting and infrastructure, so hosting is US."
+sources:
+  - url: https://pope.tech/
+    updated_at: "2026-12-17"
+  - url: https://app.pope.tech/privacy
+    updated_at: "2026-12-17"

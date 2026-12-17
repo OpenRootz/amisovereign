@@ -1,0 +1,26 @@
+id: intelligencebank
+name: IntelligenceBank
+categories: [marketing]
+types: [digital-assets]
+kind: service
+operator: intelligencebank-pty-ltd
+website: https://www.intelligencebank.com
+description: AI marketing operations platform combining digital asset management, marketing compliance and workflows.
+hosting: [US, CA, AU, GB, IE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://intelligencebank.com/terms/
+        updated_at: 2026-12-17
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The terms say customers in the US, Canada, Asia and Europe are hosted and backed up daily in the US, Canada, Australia and UK/Ireland regions respectively, so the region follows the customer's geography. The terms also say AI features use models hosted in the US, Canadian, EU or Australian regions by AWS, Google and/or OpenAI. The ABN is written differently in the footer and in the terms."
+sources:
+  - url: https://intelligencebank.com/terms/
+    updated_at: 2026-12-17
+  - url: https://www.intelligencebank.com/
+    updated_at: 2026-12-17

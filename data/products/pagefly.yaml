@@ -2,6 +2,7 @@ id: pagefly
 name: "PageFly"
 categories: [ecommerce]
 types: [shop-page-builder]
+extends: [shopify]
 kind: service
 operator: pagefly
 website: https://pagefly.io

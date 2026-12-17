@@ -1,0 +1,20 @@
+id: vendavo
+name: Vendavo
+categories:
+  - crm
+types:
+  - cpq
+kind: service
+operator: vendavo
+website: https://www.vendavo.com
+description: B2B pricing, rebate and CPQ software.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Privacy policy says its servers are in the United States and Europe; it does not tie this to customer product data.
+sources:
+  - url: https://www.vendavo.com/privacy-policy/
+    updated_at: "2026-12-17"

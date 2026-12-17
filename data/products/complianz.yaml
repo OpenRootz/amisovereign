@@ -3,6 +3,7 @@ name: Complianz
 brands: [Complianz GDPR/CCPA Cookie Consent]
 categories: [consent]
 types: [consent-management]
+extends: [wordpress]
 kind: software
 operator: complianz-bv
 website: https://complianz.io

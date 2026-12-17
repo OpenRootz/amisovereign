@@ -2,6 +2,7 @@ id: savedby
 name: "SavedBy"
 categories: [shipping]
 types: [shipping-protection]
+extends: [shopify]
 kind: service
 operator: savedby-io
 website: https://savedby.io

@@ -1,0 +1,23 @@
+id: kill-bill
+name: Kill Bill
+categories:
+  - payments
+types:
+  - subscription-billing
+kind: software
+operator: the-billing-project-llc
+website: https://killbill.io
+description: Open source subscription billing and payments platform that is run on the operator own infrastructure.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: Apache-2.0
+self_hostable: true
+data_export: unknown
+notes: Aviate is the commercially licensed enterprise edition; billing data stays in a database the operator runs.
+sources:
+  - url: https://killbill.io
+    updated_at: "2026-12-17"
+  - url: https://github.com/killbill/killbill
+    updated_at: "2026-12-17"

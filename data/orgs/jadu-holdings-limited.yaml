@@ -1,0 +1,15 @@
+id: jadu-holdings-limited
+name: "Jadu Holdings Limited"
+country: GB
+kind: company
+owners:
+  - org: netcall
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://www.jadu.net/news/article/265/netcall-acquires-jadu-expanding-accessible-digital-services-for-public-sector
+        updated_at: 2026-12-17
+website: https://www.jadu.net
+notes: "Leicester-based. Netcall plc agreed on 10 December 2025 to acquire Jadu Holdings Limited (initial consideration GBP 15.2m, earn-out up to GBP 4.0m). Jadu's news page reports that Netcall has acquired Jadu."
+sources:
+  - url: https://www.investegate.co.uk/announcement/rns/netcall--net/acquisition-of-jadu-holdings-limited/9286444
+    updated_at: 2026-12-17

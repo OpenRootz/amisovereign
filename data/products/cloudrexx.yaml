@@ -1,0 +1,23 @@
+id: cloudrexx
+name: "Cloudrexx"
+categories: [cms]
+types: [cms]
+kind: service
+operator: cloudrexx-ag
+website: https://www.cloudrexx.com
+description: "Hosted content management system for web agencies and their clients."
+hosting:
+  - CH
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The security and data protection page says all data is processed and hosted in certified data centres in Switzerland and that no cloud services from third countries are used, so hosting is CH. The general data protection page says data may be transferred abroad, including to the USA, and names AWS as one example of a provider."
+sources:
+  - url: https://www.cloudrexx.com/cms/sicherheit-und-datenschutz
+    updated_at: "2026-12-17"
+  - url: https://www.cloudrexx.com
+    updated_at: 2026-12-17
+  - url: https://www.cloudrexx.com/datenschutz
+    updated_at: 2026-12-17

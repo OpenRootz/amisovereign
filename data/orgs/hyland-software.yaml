@@ -1,0 +1,18 @@
+id: hyland-software
+name: "Hyland Software, Inc."
+country: US
+kind: company
+website: https://www.hyland.com
+owners:
+  - org: thoma-bravo
+    share: "presumed majority (described as a Thoma Bravo portfolio company in deal announcements)"
+    certainty: presumed
+    sources:
+      - url: https://www.thomabravo.com/press-releases/hyland-enters-into-agreement-for-the-acquisition-of-nuxeo
+        updated_at: 2026-12-17
+      - url: https://www.williamblair.com/News/Nuxeo-and-Hyland-Software-Transaction
+        updated_at: 2026-12-17
+notes: "Legal name per Hyland's merger notice for Nuxeo, which states that Nuxeo Corporation merged into Hyland Software, Inc. in 2022. The site does not state its owner or headquarters."
+sources:
+  - url: https://www.hyland.com/en/legal/nuxeo-merger-with-hyland
+    updated_at: 2026-12-17

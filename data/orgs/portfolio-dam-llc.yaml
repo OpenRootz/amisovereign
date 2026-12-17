@@ -1,0 +1,14 @@
+id: portfolio-dam-llc
+name: Portfolio DAM, LLC
+country: US
+kind: company
+owners:
+  - org: axle-ai
+    share: "100% (dedicated division)"
+website: https://www.portfoliodam.com
+notes: Axle AI acquired the Portfolio digital asset management product from Extensis, a Monotype company, in March 2026; Portfolio DAM, LLC is the dedicated Axle AI division that develops, sells and supports it.
+sources:
+  - url: https://www.extensis.com/newsroom/axle-ai-acquires-extensis-portfolio-digital-asset-management-solution
+    updated_at: "2026-12-17"
+  - url: https://www.portfoliodam.com/
+    updated_at: "2026-12-17"

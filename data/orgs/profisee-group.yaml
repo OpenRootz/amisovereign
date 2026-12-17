@@ -1,0 +1,14 @@
+id: profisee-group
+name: Profisee Group, Inc.
+country: US
+kind: company
+website: https://profisee.com
+notes: Business address in Alpharetta, Georgia on the company site. Pamlico Capital announced a majority ownership stake in September 2021; ParkerGale Capital and management kept a minority stake.
+sources:
+  - url: https://profisee.com/
+    updated_at: "2026-12-17"
+  - url: https://www.pamlicocapital.com/news/pamlico-capital-announces-investment-in-profisee
+    updated_at: "2026-12-17"
+owners:
+  - org: pamlico-capital
+    share: majority (stake not stated)

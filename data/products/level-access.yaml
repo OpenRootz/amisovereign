@@ -1,0 +1,35 @@
+id: level-access
+name: Level Access
+categories:
+  - accessibility
+types:
+  - accessibility-tools
+kind: service
+operator: level-access
+website: https://www.levelaccess.com
+description: Digital accessibility platform and services.
+hosting:
+  - US
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Listed for Ohio and California.
+    sources:
+      - url: https://trust.levelaccess.com/
+        updated_at: "2026-12-17"
+  - org: microsoft
+    role: hosting
+    data: content
+    sources:
+      - url: https://trust.levelaccess.com/
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://trust.levelaccess.com/
+    updated_at: "2026-12-17"
+  - url: https://www.levelaccess.com/privacy-policy/
+    updated_at: "2026-12-17"

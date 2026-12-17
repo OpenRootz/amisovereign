@@ -1,0 +1,36 @@
+id: buttercms
+name: ButterCMS
+categories:
+  - cms
+types:
+  - headless-cms
+kind: service
+operator: buttercms-llc
+website: https://buttercms.com
+description: Hosted headless CMS and blog engine with an API-first content model.
+hosting: []
+dependencies:
+  - org: heroku
+    role: hosting
+    data: content
+    sources:
+      - url: https://buttercms.com/security/
+        updated_at: "2026-12-17"
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://buttercms.com/security/
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The security page says the infrastructure runs on Heroku and AWS; no storage region is named in the cited sources.
+sources:
+  - url: https://buttercms.com/privacy/
+    updated_at: "2026-12-17"
+  - url: https://buttercms.com/terms/
+    updated_at: "2026-12-17"
+  - url: https://buttercms.com/security/
+    updated_at: "2026-12-17"

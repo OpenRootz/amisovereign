@@ -1,6 +1,7 @@
 id: wordfence
 name: Wordfence
 categories: [security]
+extends: [wordpress]
 kind: software
 operator: defiant-inc
 website: https://www.wordfence.com

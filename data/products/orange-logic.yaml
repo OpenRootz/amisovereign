@@ -1,0 +1,20 @@
+id: orange-logic
+name: Orange Logic
+categories:
+  - marketing
+types:
+  - digital-assets
+kind: service
+operator: orange-logic-llc
+website: https://www.orangelogic.com
+description: Digital asset management platform (Cortex).
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy notice names no storage location. It lists cloud hosting providers such as Amazon Web Services, Microsoft Azure and Google Cloud among its service providers without saying which one hosts the platform, and says a sub-processor list is available on request.
+sources:
+  - url: https://www.orangelogic.com/privacy-policy
+    updated_at: "2026-12-17"

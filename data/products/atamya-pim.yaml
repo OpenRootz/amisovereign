@@ -1,0 +1,25 @@
+id: atamya-pim
+name: ATAMYA PIM
+brands:
+  - eggheads
+  - ATAMYA Product Cloud
+categories:
+  - ecommerce
+types:
+  - product-information
+kind: service
+operator: atamya-gmbh
+website: https://www.atamya.com
+description: Agentic product information management platform (ATAMYA Product Cloud), formerly eggheads.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The company was named eggheads GmbH until its rename to ATAMYA GmbH. The privacy policy states no storage location for customer data.
+sources:
+  - url: https://www.atamya.com/de/impressum/
+    updated_at: "2026-12-17"
+  - url: https://www.atamya.com/en/privacy-policy/
+    updated_at: "2026-12-17"

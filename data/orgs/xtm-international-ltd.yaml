@@ -1,0 +1,18 @@
+id: xtm-international-ltd
+name: XTM International Ltd
+country: GB
+kind: company
+owners:
+  - org: k1-investment-management
+    share: presumed majority (named as backer of XTM International by K1; stake not stated)
+    certainty: presumed
+    sources:
+      - url: https://k1.com/tag/xtm-international
+        updated_at: "2026-12-17"
+website: https://xtm.ai
+notes: Incorporated in England and Wales, registered number 04217452, per the privacy policy. Acquired Transifex in 2025. K1 is named as its backer on K1's own site; the stake is not stated.
+sources:
+  - url: https://xtm.ai/legal/privacy-policy
+    updated_at: "2026-12-17"
+  - url: https://k1.com/tag/xtm-international
+    updated_at: "2026-12-17"

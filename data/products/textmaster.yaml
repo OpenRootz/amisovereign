@@ -1,0 +1,54 @@
+id: textmaster
+name: TextMaster
+categories:
+  - ai
+types:
+  - translation
+kind: service
+operator: acolad-group
+website: https://www.textmaster.com
+description: Online platform for professional translation and content writing.
+hosting: [EU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://docs.textmaster.com/textmasters-client-documentation/policies/subprocessors
+        updated_at: "2026-12-17"
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://docs.textmaster.com/textmasters-client-documentation/policies/subprocessors
+        updated_at: "2026-12-17"
+  - org: mongodb
+    role: hosting
+    data: content
+    sources:
+      - url: https://docs.textmaster.com/textmasters-client-documentation/policies/subprocessors
+        updated_at: "2026-12-17"
+  - org: microsoft
+    role: hosting
+    data: content
+    sources:
+      - url: https://docs.textmaster.com/textmasters-client-documentation/policies/subprocessors
+        updated_at: "2026-12-17"
+  - org: openai
+    role: ai
+    data: content
+    sources:
+      - url: https://docs.textmaster.com/textmasters-client-documentation/policies/subprocessors
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The site says TextMaster is part of Acolad. The TextMaster sub-processor list gives Europe, without a country, as the location of AWS S3 and Google Cloud Storage (files and translations), MongoDB Atlas (main database), Microsoft Azure and Elastic (Elasticsearch), and names OpenAI, Sentry and Zendesk in the United States and Google Translate and Cloudflare as global.
+sources:
+  - url: https://www.textmaster.com/
+    updated_at: "2026-12-17"
+  - url: https://www.acolad.com/en/legal-notices/website-privacy-policy
+    updated_at: "2026-12-17"
+  - url: https://docs.textmaster.com/textmasters-client-documentation/policies/subprocessors
+    updated_at: "2026-12-17"

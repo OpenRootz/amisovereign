@@ -1,0 +1,34 @@
+id: quintype
+name: Quintype
+categories:
+  - cms
+types:
+  - enterprise-cms
+kind: service
+operator: quintype-technologies
+website: https://www.quintype.com
+description: Cloud CMS for news publishers with subscription and comment management.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.quintype.com/resources/infrastructure-and-security
+        updated_at: "2026-12-17"
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    sources:
+      - url: https://www.quintype.com/resources/infrastructure-and-security
+        updated_at: "2026-12-17"
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The infrastructure page describes hosting in AWS behind the Cloudflare CDN, and the privacy policy says data may be transferred to and stored in countries including India and the United States; no region is committed to.
+sources:
+  - url: https://www.quintype.com/privacy-policy
+    updated_at: "2026-12-17"
+  - url: https://www.quintype.com/resources/infrastructure-and-security
+    updated_at: "2026-12-17"

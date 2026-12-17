@@ -1,0 +1,30 @@
+id: celum
+name: CELUM
+categories: [marketing]
+types: [digital-assets]
+kind: service
+operator: celum-gmbh
+website: https://www.celum.com
+description: Digital asset management and content supply chain software for enterprise marketing teams.
+hosting: [NL]
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.celum.com/en/security/", updated_at: 2026-12-17 }]
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources: [{ url: "https://www.celum.com/en/security/", updated_at: 2026-12-17 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The security page says CELUM uses Microsoft Azure hosting in the EU West region (Amsterdam) by default, with other locations such as Switzerland available on request, and the Cloudflare CDN; storage is encrypted with 256-bit AES. The website privacy policy names Amazon Web Services as host for the website."
+sources:
+  - url: https://www.celum.com/en/privacy-policy/
+    updated_at: 2026-12-17
+  - url: https://www.celum.com/en/imprint/
+    updated_at: 2026-12-17
+  - url: https://www.celum.com/en/security/
+    updated_at: 2026-12-17

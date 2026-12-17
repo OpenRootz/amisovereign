@@ -1,0 +1,20 @@
+id: configit-as
+name: Configit A/S
+country: DK
+kind: company
+owners:
+  - org: polaris-private-equity
+    share: presumed majority (65% stake acquired in 2016; current holding not confirmed)
+    certainty: presumed
+    sources:
+      - url: https://www.unquote.com/nordics/official-record/62661/polaris-acquires-manufacturing-software-company-configit
+        updated_at: "2026-12-17"
+      - url: https://www.digitalengineering247.com/article/polaris-claims-stake-in-configit-as
+        updated_at: "2026-12-17"
+website: https://configit.com
+notes: Copenhagen address. Polaris acquired a 65% stake in 2016 per press reports; no later change documented in the cited sources.
+sources:
+  - url: https://configit.com/privacy-policy/
+    updated_at: "2026-12-17"
+  - url: https://www.unquote.com/nordics/official-record/62661/polaris-acquires-manufacturing-software-company-configit
+    updated_at: "2026-12-17"

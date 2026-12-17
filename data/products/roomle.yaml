@@ -1,0 +1,36 @@
+id: roomle
+name: Roomle
+categories:
+  - crm
+types:
+  - cpq
+kind: service
+operator: roomle-gmbh
+website: https://www.roomle.com
+description: 3D product configurator for furniture and interior products.
+hosting: [DE]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.roomle.com/en/security
+        updated_at: "2026-12-17"
+      - url: https://www.roomle.com/en/subprocessors
+        updated_at: "2026-12-17"
+  - org: aws
+    role: email-delivery
+    data: metadata
+    sources: [{ url: "https://www.roomle.com/en/subprocessors", updated_at: "2026-12-17" }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The security page says the infrastructure is hosted on Google Cloud with servers in Frankfurt, Germany. The sub-processor page names Google Cloud for hosting customer data and AWS for service emails."
+sources:
+  - url: https://app.roomle.com/legal/imprint
+    updated_at: "2026-12-17"
+  - url: https://www.roomle.com/en/security
+    updated_at: "2026-12-17"
+  - url: https://www.roomle.com/en/subprocessors
+    updated_at: "2026-12-17"

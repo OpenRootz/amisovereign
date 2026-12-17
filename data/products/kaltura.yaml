@@ -1,0 +1,25 @@
+id: kaltura
+name: Kaltura
+categories: [marketing]
+types: [digital-assets]
+kind: service
+operator: kaltura-inc
+website: https://corp.kaltura.com
+description: Video platform for media, enterprise and education, with cloud and on-premises editions.
+hosting: [US, IE, DE, SG, AU, CA]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: open-core
+self_hostable: true
+data_export: unknown
+notes: "The terms are an agreement with Kaltura, Inc. The GDPR FAQ says the SaaS platform and customer data are hosted in the US by default, with regional cloud environments in the EU, Singapore, Australia and Canada available on request; the knowledge base lists SaaS regions in the United States, Ireland and Frankfurt."
+sources:
+  - url: https://corp.kaltura.com/terms-of-use/
+    updated_at: 2026-12-17
+  - url: https://corp.kaltura.com/privacy-policy/
+    updated_at: 2026-12-17
+  - url: https://corp.kaltura.com/legal/privacy/gdpr-faqs/
+    updated_at: 2026-12-17
+  - url: https://knowledge.kaltura.com/help/reach-data-privacy-and-content-deletion
+    updated_at: 2026-12-17

@@ -1,0 +1,15 @@
+id: yola-inc
+name: "Yola, Inc."
+country: US
+kind: company
+owners:
+  - org: netnation-co
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://netnation.com/?p=9
+        updated_at: 2026-12-17
+website: https://www.yola.com
+notes: "Delaware company according to its terms, which also name SynthaSite as a trading name. Acquired by NetNation in 2025, per NetNation's brand page."
+sources:
+  - url: https://www.yola.com/terms
+    updated_at: 2026-12-17

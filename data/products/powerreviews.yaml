@@ -1,0 +1,45 @@
+id: powerreviews
+name: PowerReviews
+categories:
+  - marketing
+types:
+  - customer-reviews
+kind: service
+operator: powerreviews-inc
+website: https://www.powerreviews.com
+description: Ratings, reviews and Q&A platform for retailers and brands.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Hosting of the PowerReviews platform; listed as established in or accessing data from the United States.
+    sources:
+      - url: https://syndigo.com/subscription-clients-subprocessors/
+        updated_at: "2026-12-17"
+  - org: snowflake
+    role: hosting
+    data: content
+    notes: Listed as hosting provider for PowerReviews.
+    sources:
+      - url: https://syndigo.com/subscription-clients-subprocessors/
+        updated_at: "2026-12-17"
+  - org: cloudinary-ltd
+    role: cdn
+    data: content
+    notes: Image hosting and content delivery for PowerReviews.
+    sources:
+      - url: https://syndigo.com/subscription-clients-subprocessors/
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The Syndigo sub-processor list (April 2026) names Amazon Web Services for hosting of the PowerReviews platform, with the United States as the country where it is established or from which it may access data; it names no storage region. The privacy notice, shared with Syndigo, says data centers are primarily in the U.S. and personal data is primarily stored in the U.S.; this is not a firm storage commitment.
+sources:
+  - url: https://syndigo.com/legal/privacy-notice/
+    updated_at: "2026-12-17"
+  - url: https://en.wikipedia.org/wiki/PowerReviews
+    updated_at: "2026-12-17"
+  - url: https://syndigo.com/subscription-clients-subprocessors/
+    updated_at: "2026-12-17"

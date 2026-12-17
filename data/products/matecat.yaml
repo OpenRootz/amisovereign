@@ -1,0 +1,20 @@
+id: matecat
+name: Matecat
+categories:
+  - ai
+types:
+  - translation-management
+kind: software
+operator: translated
+website: https://www.matecat.com
+description: Open source web-based translation tool with machine translation post-editing and project outsourcing.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: full
+license: LGPL-3.0
+self_hostable: true
+data_export: open-format
+sources:
+  - url: https://github.com/matecat/MateCat
+    updated_at: "2026-12-17"

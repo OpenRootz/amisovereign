@@ -1,0 +1,31 @@
+id: bloomreach-commerce
+name: Bloomreach Commerce
+brands: [Bloomreach Discovery]
+categories: [ecommerce]
+types: [enterprise-shop]
+kind: service
+operator: bloomreach-inc
+website: https://www.bloomreach.com
+description: Commerce search, merchandising and personalisation platform for online retailers.
+hosting: [US, IE, BE]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.bloomreach.com/en/legal/subprocessors", updated_at: 2026-12-17 }]
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.bloomreach.com/en/legal/subprocessors", updated_at: 2026-12-17 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Discovery documentation says all catalog data is stored on AWS in the US East region (Virginia), with backups in US East and EU West; other account data is stored in US East (Virginia) or EU West (Ireland), chosen at account creation, and pixel tracking data in EU West (Belgium, Ireland) or US East on AWS and Google Cloud. Catalog data is therefore always in the US. The sub-processor list names Google Cloud and Amazon Web Services as hosting providers depending on customer location and product."
+sources:
+  - url: https://www.bloomreach.com/en/legal/subprocessors
+    updated_at: 2026-12-17
+  - url: https://documentation.bloomreach.com/discovery/docs/catalog-data-location-and-protection
+    updated_at: 2026-12-17
+  - url: https://documentation.bloomreach.com/discovery/docs/pixel-data-protection
+    updated_at: 2026-12-17

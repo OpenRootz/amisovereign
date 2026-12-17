@@ -2,6 +2,7 @@ id: shoplift
 name: Shoplift
 categories: [analytics]
 types: [ab-testing]
+extends: [shopify]
 kind: service
 operator: plurality-digital-inc
 website: https://shoplift.ai

@@ -1,0 +1,27 @@
+id: gridly
+name: Gridly
+categories: [cms]
+types: [headless-cms]
+kind: service
+operator: gridly-ab
+website: https://www.gridly.com
+description: Spreadsheet-style content and data platform offered as a hosted service.
+hosting:
+  - DE
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.gridly.com/security-statement/
+        updated_at: "2026-12-17"
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The security statement says Gridly is hosted on Amazon AWS in Frankfurt, Germany, with proxy layers in several regions worldwide, so hosting is DE."
+sources:
+  - url: https://www.gridly.com/security-statement/
+    updated_at: "2026-12-17"
+  - url: https://gridly.com/privacy
+    updated_at: 2026-12-17

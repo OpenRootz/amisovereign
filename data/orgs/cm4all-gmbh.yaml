@@ -1,0 +1,18 @@
+id: cm4all-gmbh
+name: CM4all GmbH
+country: DE
+kind: company
+owners:
+  - org: ionos
+    share: "presumed majority (WE22 was acquired as a wholly-owned subsidiary; CM4all GmbH is described as part of the we22 group)"
+    certainty: presumed
+    sources:
+      - url: https://www.ionos.com/newsroom/news/ionos-acquires-software-development-company-we22-in-recent-acquisition/
+        updated_at: 2026-12-17
+      - url: https://www.cm4all.com/impressum
+        updated_at: 2026-12-17
+website: https://www.cm4all.com
+notes: "Commercial register HRB 95070, Amtsgericht Köln. Legal entity names differ across sources (WE22 and CM4all), so the IONOS link is presumed."
+sources:
+  - url: https://www.cm4all.com/impressum
+    updated_at: 2026-12-17

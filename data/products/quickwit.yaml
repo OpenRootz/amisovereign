@@ -1,0 +1,24 @@
+id: quickwit
+name: Quickwit
+categories:
+  - hosting
+  - ecommerce
+types:
+  - app-database
+  - site-search
+kind: software
+operator: quickwit-inc
+website: https://quickwit.io
+description: Open source cloud-native search engine for logs and traces.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: Apache-2.0
+self_hostable: true
+data_export: unknown
+sources:
+  - url: https://github.com/quickwit-oss/quickwit
+    updated_at: "2026-12-17"
+  - url: https://quickwit.io/
+    updated_at: "2026-12-17"

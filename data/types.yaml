@@ -8,9 +8,6 @@ types:
   - { id: site-builder, category: cms, name: "Website builders" }
   - { id: forum, category: cms, name: "Forum software" }
   - { id: publishing, category: cms, name: "Blog & newsletter publishing" }
-  - { id: wp-performance, category: cms, name: "WordPress caching & performance" }
-  - { id: wp-page-builder, category: cms, name: "WordPress page builders" }
-  - { id: wp-slider, category: cms, name: "WordPress sliders" }
   - { id: site-translation, category: cms, name: "Website translation" }
   # ecommerce
   - { id: online-shop, category: ecommerce, name: "Online shop platforms" }
@@ -28,6 +25,7 @@ types:
   - { id: marketplace-software, category: ecommerce, name: "Marketplace software" }
   - { id: shop-checkout, category: ecommerce, name: "Checkout for online shops" }
   - { id: order-management, category: ecommerce, name: "Order & inventory management" }
+  - { id: product-feeds, category: ecommerce, name: "Product feeds & marketplace sync" }
   # hosting
   - { id: web-hosting, category: hosting, name: "Web hosting" }
   - { id: cloud-platform, category: hosting, name: "Cloud platforms" }
@@ -122,6 +120,7 @@ types:
   # crm
   - { id: crm, category: crm, name: "CRM" }
   - { id: sales-intelligence, category: crm, name: "Sales intelligence & contact data" }
+  - { id: cpq, category: crm, name: "Quoting, CPQ & product configurators" }
   # marketing
   - { id: marketing-automation, category: marketing, name: "Marketing automation" }
   - { id: customer-engagement, category: marketing, name: "Cross-channel customer messaging" }
@@ -241,6 +240,7 @@ types:
   - { id: ai-assistant, category: ai, name: "AI assistants" }
   - { id: ai-models, category: ai, name: "AI model APIs" }
   - { id: translation, category: ai, name: "Translation" }
+  - { id: translation-management, category: ai, name: "Translation management" }
   - { id: ai-notetaker, category: ai, name: "AI meeting notes" }
   - { id: ai-writing, category: ai, name: "AI writing" }
   - { id: ai-media, category: ai, name: "AI image & video generation" }

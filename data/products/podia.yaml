@@ -1,0 +1,23 @@
+id: podia
+name: Podia
+categories:
+  - ecommerce
+types:
+  - digital-products
+  - online-shop
+kind: service
+operator: podia-labs-inc
+website: https://www.podia.com
+description: Platform for selling online courses, digital downloads, memberships and coaching.
+hosting:
+  - US
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://www.podia.com/privacy
+    updated_at: "2026-12-17"
+  - url: https://www.podia.com/terms
+    updated_at: "2026-12-17"

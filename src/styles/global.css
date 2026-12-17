@@ -1349,6 +1349,17 @@ input[type='radio']:disabled {
   font-size: 0.82rem;
   color: var(--muted);
 }
+.card-addon,
+.product-addon {
+  margin: -0.3rem 0 0;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+.product-addon {
+  margin: 0.3rem 0 0;
+  font-size: 0.9rem;
+}
 .tag {
   font-size: 0.75rem;
   font-weight: 500;
@@ -1456,6 +1467,17 @@ input[type='radio']:disabled {
   background: color-mix(in srgb, var(--state) 14%, transparent);
 }
 
+.host-verdict {
+  margin-top: 1rem;
+}
+.host-verdict-head {
+  margin: 0 0 0.4rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+.host-verdict .lights {
+  grid-template-columns: repeat(auto-fill, minmax(7.5rem, 1fr));
+}
 .verdicts {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));

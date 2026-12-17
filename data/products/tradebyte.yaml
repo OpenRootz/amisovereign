@@ -1,0 +1,23 @@
+id: tradebyte
+name: Tradebyte
+brands: [TB.One, ECD]
+categories: [ecommerce]
+types: [order-management]
+kind: service
+operator: tradebyte-software-gmbh
+website: https://www.tradebyte.com
+description: Commerce integration and order-management platform connecting shops to marketplaces, operated by Tradebyte Software GmbH.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names no storage location for customer data; it names Salesforce and Amazon Web Services as examples of technical service providers that may process data outside the EU. Zalando has owned the company since 2016."
+sources:
+  - url: https://www.tradebyte.com/en/imprint/
+    updated_at: 2026-12-17
+  - url: https://www.tradebyte.com/en/privacy-policy/
+    updated_at: 2026-12-17
+  - url: https://fashionunited.uk/news/business/zalando-tradebyte-acquisition-boosts-marketplace-development/2016051620411
+    updated_at: 2026-12-17

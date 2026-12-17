@@ -1,0 +1,14 @@
+id: blue-yonder-group-inc
+name: Blue Yonder Group, Inc.
+country: US
+kind: company
+owners:
+  - org: panasonic-holdings
+    share: majority (Panasonic completed the purchase of the remaining 80% in September 2021, after acquiring 20% in 2020)
+website: https://blueyonder.com
+notes: Headquartered in Scottsdale, Arizona; the website footer names Blue Yonder Group, Inc.
+sources:
+  - url: https://blueyonder.com/legal
+    updated_at: "2026-12-17"
+  - url: https://www.businesswire.com/news/home/20210917005125/en/Panasonic-Completes-Acquisition-of-Blue-Yonder
+    updated_at: "2026-12-17"

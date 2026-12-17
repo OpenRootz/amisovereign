@@ -1,0 +1,26 @@
+id: datafeedwatch
+name: DataFeedWatch
+categories: [ecommerce]
+types: [product-feeds]
+kind: service
+operator: revmatics
+website: https://www.datafeedwatch.com
+description: "Product data feed management platform for publishing product catalogs to shopping channels and AI assistants."
+hosting: [DE, NL]
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.datafeedwatch.com/privacy-policy?hsLang=en
+        updated_at: 2026-12-17
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy places backups with Backblaze B2 in the Netherlands; Backblaze is not added as a dependency here. DataFeedWatch was sold by Cart.com to Revmatics in June 2026."
+sources:
+  - url: https://www.datafeedwatch.com/privacy-policy?hsLang=en
+    updated_at: 2026-12-17
+  - url: https://www.datafeedwatch.com/terms-use?hsLang=en
+    updated_at: 2026-12-17

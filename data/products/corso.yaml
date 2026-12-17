@@ -2,6 +2,7 @@ id: corso
 name: Corso
 categories: [shipping]
 types: [shipping-protection]
+extends: [shopify]
 kind: service
 operator: corso-commerce-llc
 website: https://www.corso.com

@@ -1,0 +1,14 @@
+id: zilliant
+name: Zilliant Incorporated
+country: US
+kind: company
+owners:
+  - org: fullcast
+    share: majority (stake not stated)
+website: https://www.zilliant.com
+notes: Austin, Texas. Acquired by Fullcast (announced December 2026); previously backed by Madison Dearborn Partners.
+sources:
+  - url: https://www.zilliant.com/privacy-policy/
+    updated_at: "2026-12-17"
+  - url: https://www.utahbusiness.com/press-releases/2026/12/02/fullcast-acquires-zilliant-unveils-ai-native-revenue-platform-strategy/
+    updated_at: "2026-12-17"

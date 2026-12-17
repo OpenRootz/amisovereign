@@ -2,6 +2,7 @@ id: translatepress
 name: TranslatePress
 categories: [cms]
 types: [site-translation]
+extends: [wordpress]
 kind: software
 operator: cozmoslabs-dev-srl
 website: https://translatepress.com

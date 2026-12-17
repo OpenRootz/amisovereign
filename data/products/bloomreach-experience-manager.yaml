@@ -1,0 +1,24 @@
+id: bloomreach-experience-manager
+name: Bloomreach Experience Manager
+brands:
+  - Hippo CMS
+  - Bloomreach Experience
+categories:
+  - cms
+types:
+  - cms
+kind: software
+operator: bloomreach-inc
+website: https://www.bloomreach.com
+description: Enterprise CMS (formerly Hippo CMS) with an Apache-licensed community edition.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: Apache-2.0
+self_hostable: true
+data_export: unknown
+notes: Bloomreach publishes release tags of the community edition under Apache-2.0; the commercial product adds proprietary features.
+sources:
+  - url: https://github.com/bloomreach/brxm
+    updated_at: "2026-12-17"

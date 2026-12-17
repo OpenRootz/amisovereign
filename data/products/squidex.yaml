@@ -1,0 +1,24 @@
+id: squidex
+name: Squidex
+categories:
+  - cms
+types:
+  - headless-cms
+kind: software
+operator: squidex-ug
+website: https://squidex.io
+description: Open-source headless CMS you can run on your own infrastructure.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT
+self_hostable: true
+data_export: unknown
+related:
+  - squidex-cloud
+sources:
+  - url: https://squidex.io/
+    updated_at: "2026-12-17"
+  - url: https://squidex.io/legal
+    updated_at: "2026-12-17"

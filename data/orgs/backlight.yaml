@@ -1,0 +1,22 @@
+id: backlight
+name: Backlight Parent Corporation
+country: US
+kind: company
+owners:
+  - org: psg-equity
+    share: "presumed majority (PSG led the $200M+ investment with which Backlight launched and bought its five media software companies in 2022; stake not stated)"
+    certainty: presumed
+    sources:
+      - url: https://psgequity.com/portfolio/backlight
+        updated_at: "2026-12-17"
+      - url: https://www.streamingmediablog.com/2022/04/backlight.html
+        updated_at: "2026-12-17"
+website: https://www.backlight.co
+notes: "Media technology holding company whose businesses include iconik (iconik Media AB), ftrack (ftrack AB), cineSync (Cospective Pty Ltd.), Celtx, Wildmoka and Zype. Its copyright policy gives Backlight Parent Corporation's address as Lexington, Massachusetts; the state of incorporation is not stated in the cited sources."
+sources:
+  - url: https://www.backlight.co/legal/copyright
+    updated_at: "2026-12-17"
+  - url: https://psgequity.com/portfolio/backlight
+    updated_at: "2026-12-17"
+  - url: https://www.backlight.co/about
+    updated_at: 2026-12-17

@@ -1,0 +1,32 @@
+id: ordercloud
+name: Sitecore OrderCloud
+brands: [OrderCloud]
+categories: [ecommerce]
+types: [enterprise-shop]
+kind: service
+operator: sitecore
+website: https://ordercloud.io
+description: API-first commerce platform for B2B and marketplace ordering, sold under the Sitecore brand.
+hosting: [US, AU, NL, JP]
+hosting_mode: customer-choice
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://ordercloud.io/knowledge-base/ordercloud-supported-regions", updated_at: "2026-12-17" }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The OrderCloud documentation lists the Azure regions where the API is hosted: US West, US East, Australia East, Europe West (Azure's Netherlands region) and Japan East; a marketplace's region is chosen at creation and cannot be changed. The Sitecore legal page says data resides in the data centres the customer selects."
+sources:
+  - url: https://ordercloud.io/
+    updated_at: 2026-12-17
+  - url: https://www.sitecore.com/legal/privacy-policy
+    updated_at: 2026-12-17
+  - url: https://ordercloud.io/knowledge-base/ordercloud-supported-regions
+    updated_at: 2026-12-17
+  - url: https://ordercloud.io/knowledge-base/ordercloud-regions
+    updated_at: 2026-12-17
+  - url: https://www.sitecore.com/legal
+    updated_at: 2026-12-17

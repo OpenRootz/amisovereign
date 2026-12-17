@@ -1,0 +1,20 @@
+id: shopcada
+name: Shopcada
+categories:
+  - ecommerce
+types:
+  - online-shop
+kind: service
+operator: webcada-pte-ltd
+website: https://www.shopcada.com
+description: Online store platform with web point of sale and marketplace integrations.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy says personal data is not likely to be transferred or stored outside Singapore; this is not a statement of where customer data is stored.
+sources:
+  - url: https://www.shopcada.com/privacy-policy
+    updated_at: "2026-12-17"

@@ -1,0 +1,24 @@
+id: webnode
+name: "Webnode"
+categories: [cms]
+types: [site-builder]
+kind: service
+operator: webnode-ag
+website: https://www.webnode.com
+description: "Website builder for small businesses, with hosting of customer websites."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The terms say Webnode hosts customer websites on a best-efforts basis without naming a location. The privacy policy says data is stored on Webnode servers, names Webnode AG in Zurich as controller and server-service companies as recipients, and names no storage location or sub-processor list. Development and operations are based in Brno, Czech Republic, per the About page."
+sources:
+  - url: https://www.webnode.com/terms-and-conditions/
+    updated_at: 2026-12-17
+  - url: https://www.webnode.com/privacy-policy/
+    updated_at: 2026-12-17
+  - url: https://press.team.blue/193649-website-builder-webnode-becomes-part-of-team-blue
+    updated_at: 2026-12-17
+  - url: https://www.webnode.com/about-us/
+    updated_at: 2026-12-17

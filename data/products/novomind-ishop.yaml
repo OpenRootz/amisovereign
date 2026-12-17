@@ -1,0 +1,21 @@
+id: novomind-ishop
+name: novomind iSHOP
+brands: [iSHOP]
+categories: [ecommerce]
+types: [online-shop]
+kind: service
+operator: novomind-ag
+website: https://www.novomind.com/en/digital-commerce/ishop/
+description: Hosted shop system for B2B and B2C commerce, operated by novomind AG.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The product page says operation and hosting are in Germany. The privacy policy names no sub-processors."
+sources:
+  - url: https://www.novomind.com/en/digital-commerce/ishop/
+    updated_at: 2026-12-17
+  - url: https://www.novomind.com/impressum/
+    updated_at: 2026-12-17

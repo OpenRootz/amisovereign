@@ -1,0 +1,34 @@
+id: woodwing-assets
+name: WoodWing Assets
+brands: [Elvis DAM, Elvis]
+categories: [marketing]
+types: [digital-assets]
+kind: service
+operator: woodwing-software-bv
+website: https://www.woodwing.com
+description: Digital asset management for publishers and brands, available as WoodWing Cloud or installed; formerly called Elvis DAM.
+hosting: [DE, US, AU, IE, GB, SG]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - { url: "https://helpcenter.woodwing.com/hc/en-us/articles/4405490725393-WoodWing-Cloud-security", updated_at: 2026-12-17 }
+      - { url: "https://helpcenter.woodwing.com/hc/en-us/articles/29477311062801-Security-privacy-and-backups-in-Assets-10", updated_at: 2026-12-17 }
+encryption: at-rest
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "WoodWing bought Elvis DAM in 2012; it is now called WoodWing Assets. WoodWing Cloud customers choose one region at the start of the subscription: Frankfurt (Germany), Northern Virginia (United States) or Sydney (Australia); backups are duplicated to a separate disaster recovery region unless non-replicated storage is chosen. For Assets 10, files are stored on Amazon S3 in Ireland, the United States, the United Kingdom, Singapore or Sydney, depending on the location at sign-up. The Cloud security article names AES-256 encryption at rest."
+sources:
+  - url: https://woodwing.com/company/about-woodwing
+    updated_at: 2026-12-17
+  - url: https://helpcenter.woodwing.com/hc/en-us/articles/4405490725393-WoodWing-Cloud-security
+    updated_at: 2026-12-17
+  - url: https://helpcenter.woodwing.com/hc/en-us/articles/4405134987025-Regions-supported-by-WoodWing-Cloud
+    updated_at: 2026-12-17
+  - url: https://helpcenter.woodwing.com/hc/en-us/articles/29477311062801-Security-privacy-and-backups-in-Assets-10
+    updated_at: 2026-12-17
+  - url: https://helpcenter.woodwing.com/hc/en-us/articles/4405435942929-WoodWing-Cloud-backup-and-disaster-recovery
+    updated_at: 2026-12-17

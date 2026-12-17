@@ -1,0 +1,15 @@
+id: pope-tech
+name: Pope Tech Corporation
+country: US
+kind: company
+website: https://pope.tech
+notes: "The terms of use name Pope Tech Corporation, a Delaware corporation, as the operator; the app privacy policy names Pope Tech LLC as the entity controlling personal information. The website footer gives a PO Box in Providence, Utah. The About page says the company was founded and bootstrapped by the Pope family; no outside owner is named."
+sources:
+  - url: https://www.pope.tech/terms
+    updated_at: "2026-12-17"
+  - url: https://app.pope.tech/privacy
+    updated_at: "2026-12-17"
+  - url: https://pope.tech/about
+    updated_at: "2026-12-17"
+  - url: https://pope.tech/
+    updated_at: "2026-12-17"

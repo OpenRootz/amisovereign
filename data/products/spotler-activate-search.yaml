@@ -1,0 +1,38 @@
+id: spotler-activate-search
+name: Spotler Activate Search
+brands:
+  - Sooqr
+categories:
+  - ecommerce
+types:
+  - site-search
+kind: service
+operator: spotler-group
+website: https://spotler.com/activate-search
+description: Site search product of Spotler, formerly sold as Sooqr.
+hosting: [DE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://trust.spotler.com/sub-processors
+        updated_at: "2026-12-17"
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    sources:
+      - url: https://trust.spotler.com/sub-processors
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The sooqr.com site redirects to Spotler Activate Search. The Spotler sub-processor list (October 2026) names Amazon Web Services in Germany as the data centre for hosting and data storage of Activate Search, and Cloudflare for nameservers, DNS and CDN. The Spotler privacy statement names no legal entity.
+sources:
+  - url: https://spotler.com/activate-search?popup=sooqr
+    updated_at: "2026-12-17"
+  - url: https://spotler.com/privacy-statement?popup=sooqr
+    updated_at: "2026-12-17"
+  - url: https://trust.spotler.com/sub-processors
+    updated_at: "2026-12-17"

@@ -1,0 +1,29 @@
+id: quotewerks
+name: QuoteWerks
+categories:
+  - crm
+types:
+  - cpq
+kind: service
+operator: aspire-technologies
+website: https://www.quotewerks.com
+description: Quoting and proposal software with desktop and web editions.
+hosting:
+  - US
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources:
+      - url: https://quotewerks.com/security-2/
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The security page says QuoteWerks Web, QuoteValet, VendorRFQ, the database hosting service and ClarityWerks run on Microsoft Azure in the Central US region unless otherwise communicated, so hosting is US. Customers can instead host the database in their own environment, and desktop customers can store data locally."
+sources:
+  - url: https://quotewerks.com/security-2/
+    updated_at: "2026-12-17"
+  - url: https://www.quotewerks.com/privacy-policy
+    updated_at: "2026-12-17"

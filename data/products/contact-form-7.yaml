@@ -2,6 +2,7 @@ id: contact-form-7
 name: Contact Form 7
 categories: [forms]
 types: [wp-forms]
+extends: [wordpress]
 kind: software
 operator: rock-lobster-inc
 website: https://wordpress.org/plugins/contact-form-7/

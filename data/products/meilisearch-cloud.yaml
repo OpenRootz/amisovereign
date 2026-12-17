@@ -1,0 +1,39 @@
+id: meilisearch-cloud
+name: Meilisearch Cloud
+categories:
+  - ecommerce
+types:
+  - site-search
+kind: service
+operator: meili-sas
+website: https://www.meilisearch.com
+description: Hosted Meilisearch with a choice of nine regions.
+hosting:
+  - DE
+  - FR
+  - GB
+  - SG
+  - JP
+  - AU
+  - US
+  - BR
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://trust.meilisearch.com/
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+related:
+  - meilisearch
+notes: The documentation lists regions Frankfurt, Paris (on the AWS European Sovereign Cloud), London, Singapore, Japan, Sydney, San Francisco, New York and Sao Paulo. The trust centre names AWS as host of the main infrastructure.
+sources:
+  - url: https://www.meilisearch.com/docs/capabilities/platform/infrastructure/regions
+    updated_at: "2026-12-17"
+  - url: https://trust.meilisearch.com/
+    updated_at: "2026-12-17"

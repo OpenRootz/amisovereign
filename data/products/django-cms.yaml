@@ -1,0 +1,27 @@
+id: django-cms
+name: django CMS
+categories: [cms]
+types: [cms]
+kind: software
+operator: django-cms-association
+website: https://www.django-cms.org
+description: "Open-source content management system built on the Django web framework."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: BSD
+self_hostable: true
+data_export: unknown
+notes: "django CMS was created at Divio AG of Zürich and released under a BSD licence in 2009. In July 2020 Divio handed the project over to the newly founded django CMS Association, of which it is a founding member; the project site still carries a Divio AG copyright line. Divio AG is wholly owned by Divio Technologies AB (publ), Stockholm, whose shares trade on Nasdaq First North; its largest shareholder held 9.35% at the end of 2025."
+sources:
+  - url: https://www.django-cms.org/site-notice/
+    updated_at: 2026-12-17
+  - url: https://docs.django-cms.org/en/latest/whoisbehind/index.html
+    updated_at: 2026-12-17
+  - url: https://www.django-cms.org/community/the-django-cms-association/
+    updated_at: 2026-12-17
+  - url: https://www.divio.com/terms-and-policies/site-notice/
+    updated_at: 2026-12-17
+  - url: https://storage.mfn.se/0204d2aa-6ec9-4644-b347-82e91593a8c6/divio-arsredovisning-2025.pdf
+    updated_at: 2026-12-17

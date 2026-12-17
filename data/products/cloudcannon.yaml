@@ -1,0 +1,36 @@
+id: cloudcannon
+name: CloudCannon
+categories:
+  - cms
+types:
+  - headless-cms
+kind: service
+operator: cloudcannon
+website: https://cloudcannon.com
+description: Git-based CMS and hosting platform for static sites.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://cloudcannon.com/security/
+        updated_at: "2026-12-17"
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources:
+      - url: https://cloudcannon.com/security/
+        updated_at: "2026-12-17"
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The security page names AWS and Cloudflare as infrastructure partners and gives no data location.
+sources:
+  - url: https://cloudcannon.com/security/
+    updated_at: "2026-12-17"
+  - url: https://cloudcannon.com/privacy/
+    updated_at: "2026-12-17"
+  - url: https://cloudcannon.com/gdpr/
+    updated_at: "2026-12-17"

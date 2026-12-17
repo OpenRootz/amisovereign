@@ -1,0 +1,15 @@
+id: informatica
+name: Informatica LLC
+country: US
+kind: company
+owners:
+  - { org: salesforce, share: "majority (stake not stated)" }
+website: https://www.informatica.com
+notes: "Salesforce completed its acquisition of Informatica on 18 November 2025. The sub-processor list names Informatica LLC (United States) as a support entity."
+sources:
+  - url: https://www.salesforce.com/news/press-releases/2025/11/18/salesforce-completes-acquisition-of-informatica/
+    updated_at: 2026-12-17
+  - url: https://www.informatica.com/
+    updated_at: 2026-12-17
+  - url: https://www.informatica.com/legal/informatica-subprocessors.html
+    updated_at: 2026-12-17

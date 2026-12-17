@@ -1,0 +1,26 @@
+id: findologic
+name: Findologic
+categories:
+  - ecommerce
+types:
+  - site-search
+kind: service
+operator: findologic-gmbh
+website: https://www.findologic.com
+description: AI product search and discovery for online shops, part of Nosto since December 2022.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The Findologic site says Findologic is now part of Nosto and offers customers a migration to the Nosto platform. The Findologic help articles describe load-balanced servers in the Findologic cloud and a CDN but name no storage location.
+sources:
+  - url: https://www.findologic.com/impressum
+    updated_at: "2026-12-17"
+  - url: https://dorda.at/en/news/dorda-advises-nosto-solutions-acquisition-findologic
+    updated_at: "2026-12-17"
+  - url: https://www.findologic.com/en/merger
+    updated_at: "2026-12-17"
+  - url: https://help.nosto.com/en/articles/7923924-what-happens-if-the-service-fails-or-is-unavailable
+    updated_at: "2026-12-17"

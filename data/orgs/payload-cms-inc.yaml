@@ -1,0 +1,16 @@
+id: payload-cms-inc
+name: Payload CMS, Inc.
+country: US
+kind: company
+owners:
+  - org: figma
+    share: "presumed majority (acquisition announced; stake and legal structure not stated)"
+    certainty: presumed
+    sources:
+      - url: https://www.figma.com/blog/payload-joins-figma/
+        updated_at: 2026-12-17
+website: https://payloadcms.com
+notes: "Delaware corporation per the Cloud terms. Figma's blog says the team behind Payload joined Figma on 17 June 2025."
+sources:
+  - url: https://payloadcms.com/cloud-terms
+    updated_at: 2026-12-17

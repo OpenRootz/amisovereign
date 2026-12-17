@@ -2,6 +2,7 @@ id: malomo
 name: "Malomo"
 categories: [shipping]
 types: [parcel-tracking]
+extends: [shopify]
 kind: service
 operator: malomo
 website: https://gomalomo.com

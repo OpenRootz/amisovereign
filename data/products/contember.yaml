@@ -1,0 +1,25 @@
+id: contember
+name: Contember
+categories:
+  - cms
+types:
+  - headless-cms
+kind: software
+operator: contember-limited
+website: https://www.contember.com
+description: Open source headless CMS and application platform installed in the customer's own cloud account.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: Apache-2.0
+self_hostable: true
+data_export: unknown
+notes: The security page says the platform runs in a cloud account in the customer's name, usually on Zerops (Prague) or on AWS on request.
+sources:
+  - url: https://www.contember.com/security
+    updated_at: "2026-12-17"
+  - url: https://github.com/contember/contember
+    updated_at: "2026-12-17"
+  - url: https://www.contember.com/privacy
+    updated_at: "2026-12-17"

@@ -1,0 +1,27 @@
+id: roadiz
+name: Roadiz
+categories:
+  - cms
+types:
+  - cms
+kind: software
+operator: rezo-zero
+website: https://www.roadiz.io
+description: Open-source Symfony-based CMS with a polymorphic content model.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT
+self_hostable: true
+data_export: unknown
+notes: The README says Roadiz is released under the MIT licence. The documentation site says Roadiz is built and maintained by the Rezo Zero team; the licence names Ambroise Maupate and Julien Blanchet as copyright holders. Rezo Zero also publishes the Roadiz-related PHP packages (rezozero namespace).
+sources:
+  - url: https://docs.roadiz.io/
+    updated_at: "2026-12-17"
+  - url: https://github.com/roadiz/roadiz
+    updated_at: "2026-12-17"
+  - url: https://github.com/roadiz/core-bundle
+    updated_at: "2026-12-17"
+  - url: https://rezo-zero.com/fr/mentions-legales
+    updated_at: "2026-12-17"

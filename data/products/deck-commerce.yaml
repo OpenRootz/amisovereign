@@ -1,0 +1,22 @@
+id: deck-commerce
+name: Deck Commerce
+categories:
+  - ecommerce
+types:
+  - order-management
+kind: service
+operator: deck-commerce
+website: https://www.deckcommerce.com
+description: Order management platform for ecommerce and omnichannel brands.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The site is operated from St. Louis, Missouri. Investors named in press coverage (Plymouth Growth, Arsenal Capital Management) are not documented as controlling owners.
+sources:
+  - url: https://www.deckcommerce.com/about
+    updated_at: "2026-12-17"
+  - url: https://www.deckcommerce.com/terms-conditions
+    updated_at: "2026-12-17"

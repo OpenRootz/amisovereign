@@ -1,0 +1,32 @@
+id: wordbee
+name: Wordbee
+categories:
+  - ai
+types:
+  - translation-management
+kind: service
+operator: wordbee-sarl
+website: https://www.wordbee.com
+description: Translation management platform for language service providers and enterprises.
+hosting:
+  - EU
+  - US
+  - CH
+hosting_mode: customer-choice
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.wordbee.com/trust/subprocessors
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The sub-processor list names Microsoft Ireland (EU or USA, per client data center) and Netrics AG (Switzerland) as platform hosting and data storage providers.
+sources:
+  - url: https://www.wordbee.com/privacy
+    updated_at: "2026-12-17"
+  - url: https://www.wordbee.com/trust/subprocessors
+    updated_at: "2026-12-17"

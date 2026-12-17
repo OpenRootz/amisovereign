@@ -2,6 +2,7 @@ id: real-cookie-banner
 name: Real Cookie Banner
 categories: [consent]
 types: [consent-management]
+extends: [wordpress]
 kind: software
 operator: devowl-io-gmbh
 website: https://devowl.io/wordpress-real-cookie-banner

@@ -1,0 +1,26 @@
+id: acoustic-content
+name: Acoustic Content
+categories:
+  - cms
+types:
+  - headless-cms
+kind: service
+operator: acoustic-lp
+website: https://www.acoustic.com
+description: Headless content hub (formerly IBM Watson Content Hub) from Acoustic.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy notice names no storage location for customer content. The sub-processor list for Acoustic SaaS products effective 30 November 2026 covers Connect, Campaign and Tealeaf and does not list Acoustic Content; developer documentation for Acoustic Content is still published, and the Acoustic website no longer has a product page for it.
+sources:
+  - url: https://www.acoustic.com/subprocessors
+    updated_at: "2026-12-17"
+  - url: https://developer.goacoustic.com/acoustic-content/docs/api
+    updated_at: "2026-12-17"
+  - url: https://www.acoustic.com/privacy-notice
+    updated_at: "2026-12-17"
+  - url: https://www.acoustic.com/
+    updated_at: "2026-12-17"

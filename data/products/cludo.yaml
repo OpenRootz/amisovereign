@@ -1,0 +1,30 @@
+id: cludo
+name: Cludo
+categories:
+  - ecommerce
+types:
+  - site-search
+kind: service
+operator: cludo-aps
+website: https://cludo.com
+description: AI-powered site search, summaries and analytics for websites.
+hosting:
+  - DE
+  - US
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://cludo.com/legal-hub/subprocessors/
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Accounts provisioned in EMEA use AWS in Germany and accounts provisioned in the US use AWS in the US. Optional OpenAI and Miðeind integrations are separate sub-processors.
+sources:
+  - url: https://cludo.com/legal-hub/subprocessors/
+    updated_at: "2026-12-17"
+  - url: https://cludo.com/legal-hub/privacy-policy/
+    updated_at: "2026-12-17"

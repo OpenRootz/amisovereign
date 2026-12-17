@@ -1,0 +1,33 @@
+id: lingoport-localyzer
+name: Lingoport Localyzer
+brands:
+  - Localyzer
+  - Globalyzer
+categories:
+  - ai
+types:
+  - translation-management
+kind: service
+operator: lingoport
+website: https://lingoport.com
+description: AI-assisted software localization tool that connects Git repositories to translation workflows, with Globalyzer for internationalization checks.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://wiki.lingoport.com/Lingoport_Security_Overview
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: The security documentation says Lingoport's cloud-offered servers are hosted on AWS and that the suite can be hosted by Lingoport or by the customer from a Lingoport-provided base image; it names no AWS region or country.
+sources:
+  - url: https://lingoport.com/
+    updated_at: "2026-12-17"
+  - url: https://wiki.lingoport.com/Lingoport_Security_Overview
+    updated_at: "2026-12-17"
+  - url: https://wiki.lingoport.com/Security_Strategy
+    updated_at: "2026-12-17"

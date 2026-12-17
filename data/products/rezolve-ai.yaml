@@ -1,0 +1,20 @@
+id: rezolve-ai
+name: Rezolve Ai
+categories:
+  - ecommerce
+types:
+  - site-search
+kind: service
+operator: rezolve-ai-plc
+website: https://www.rezolve.com
+description: AI commerce search and engagement platform for retailers; owner of GroupBy.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Storage location is not covered by the cited sources.
+sources:
+  - url: https://investor.rezolve.com/news-releases/news-release-details/rezolve-ai-strengthens-ai-commerce-play-55m-acquisition-groupby
+    updated_at: "2026-12-17"

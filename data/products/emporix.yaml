@@ -1,0 +1,28 @@
+id: emporix
+name: Emporix
+categories: [ecommerce]
+types: [enterprise-shop]
+kind: service
+operator: emporix-ag
+website: https://emporix.com
+description: Hosted headless commerce platform with APIs for enterprise shops.
+hosting: []
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://security.emporix.com/
+        updated_at: 2026-12-17
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The trust centre names Google Cloud Platform as infrastructure and lists Algolia, MongoDB, Mailjet, Cloudinary and Google Cloud as sub-processors, without locations. The privacy policy places the company website server in Germany. No storage location is stated for the commerce platform."
+sources:
+  - url: https://emporix.com/privacy-policy/
+    updated_at: 2026-12-17
+  - url: https://emporix.com/imprint/
+    updated_at: 2026-12-17
+  - url: https://security.emporix.com/
+    updated_at: 2026-12-17

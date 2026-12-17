@@ -1,0 +1,20 @@
+id: catsy
+name: Catsy
+categories:
+  - ecommerce
+types:
+  - product-information
+kind: service
+operator: catsy
+website: https://catsy.com
+description: Product information management and digital asset management platform with channel syndication.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: No storage location is stated in the cited sources.
+sources:
+  - url: https://catsy.com/
+    updated_at: "2026-12-17"

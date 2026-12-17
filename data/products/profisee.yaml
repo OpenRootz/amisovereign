@@ -1,0 +1,27 @@
+id: profisee
+name: Profisee
+categories: [ecommerce]
+types: [product-information]
+kind: service
+operator: profisee-group
+website: https://profisee.com
+description: Master data management platform that includes product data management.
+hosting: [US, CA, GB, IE, NL, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://profisee.com/security", updated_at: 2026-12-17 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The security overview says Profisee Cloud is hosted on Microsoft Azure in regional pairs and that Profisee keeps data only in the regions set by the customer, with data stored in the EEA remaining in EEA data centres. The cloud architecture page says the SaaS is available in the US, Canada, the UK, the EU and Australia, with a primary and secondary Azure region in each. The software can also be deployed by customers on Azure, AWS, Google Cloud or on premises."
+sources:
+  - url: https://profisee.com/
+    updated_at: 2026-12-17
+  - url: https://profisee.com/security
+    updated_at: 2026-12-17
+  - url: https://profisee.com/platform/modern-cloud-architecture/
+    updated_at: 2026-12-17

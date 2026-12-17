@@ -1,0 +1,26 @@
+id: luigis-box
+name: Luigi's Box
+categories:
+  - ecommerce
+types:
+  - site-search
+kind: service
+operator: luigis-box-sro
+website: https://www.luigisbox.com
+description: Search, recommendation and analytics for e-commerce sites.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The data processing agreement says the contractually agreed processing of personal data is performed in an EU or EEA member state, with transfers outside the EEA only under its transfer clause; it names no storage country or hosting provider for the search service. The separate Shortlist service lists Supabase and Netlify (Frankfurt) and Hetzner (Germany) for hosting, and US AI providers.
+sources:
+  - url: https://www.luigisbox.com/privacy-policy/
+    updated_at: "2026-12-17"
+  - url: https://www.luigisbox.com/terms-of-service/
+    updated_at: "2026-12-17"
+  - url: https://www.luigisbox.com/data-processing-agreement/
+    updated_at: "2026-12-17"
+  - url: https://www.luigisbox.com/shortlist-service-providers/
+    updated_at: "2026-12-17"

@@ -1,0 +1,22 @@
+id: ekomi
+name: eKomi
+categories:
+  - marketing
+types:
+  - customer-reviews
+kind: service
+operator: ekomi-inc
+website: https://www.ekomi.com
+description: Customer review and feedback platform.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: eKomi Holding GmbH is the controller for EU/EEA customers contracting with it. The privacy policy lists hosting and database providers only as a category.
+sources:
+  - url: https://www.ekomi.com/imprint
+    updated_at: "2026-12-17"
+  - url: https://www.ekomi.com/privacy
+    updated_at: "2026-12-17"

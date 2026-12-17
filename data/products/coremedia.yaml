@@ -1,0 +1,20 @@
+id: coremedia
+name: "CoreMedia CMS"
+categories: [cms]
+types: [enterprise-cms]
+kind: software
+operator: coremedia-gmbh
+website: https://www.coremedia.com
+description: "Enterprise content management platform that the vendor offers on-premises, as private cloud or as a hybrid."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+related: [coremedia-cloud]
+sources:
+  - url: https://www.coremedia.com/
+    updated_at: 2026-12-17
+  - url: https://www.coremedia.com/imprint
+    updated_at: 2026-12-17

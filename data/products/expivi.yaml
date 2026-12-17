@@ -1,0 +1,31 @@
+id: expivi
+name: Expivi
+categories:
+  - crm
+types:
+  - cpq
+kind: service
+operator: expivi-bv
+website: https://www.expivi.com
+description: Product configurator and CPQ platform with optional 3D and AR.
+hosting: [GB]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: The platform is hosted with Amazon Web Services in London.
+    sources:
+      - url: https://www.expivi.com/privacy-statement/
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy statement says the platform is hosted with Amazon Web Services in London, United Kingdom, so hosting is GB; some customers have a dedicated environment in another region by agreement.
+sources:
+  - url: https://www.expivi.com/
+    updated_at: "2026-12-17"
+  - url: https://www.expivi.com/license-policy/
+    updated_at: "2026-12-17"
+  - url: https://www.expivi.com/privacy-statement/
+    updated_at: "2026-12-17"

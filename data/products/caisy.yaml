@@ -1,0 +1,24 @@
+id: caisy
+name: Caisy
+categories: [cms]
+types: [headless-cms]
+kind: service
+operator: cyclus-digital
+website: https://caisy.io
+description: Headless CMS offered as a hosted service under the caisy brand.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://caisy.io/privacy-policy, updated_at: 2026-12-17 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says personal data may be processed and stored on the provider's servers, without naming a country or region. Other named hosting providers include Google Cloud, Microsoft Azure, OVHcloud and Vercel."
+sources:
+  - url: https://caisy.io/privacy-policy
+    updated_at: 2026-12-17
+  - url: https://caisy.io/imprint
+    updated_at: 2026-12-17

@@ -1,0 +1,19 @@
+id: tiugo-technologies
+name: Tiugo Technologies
+kind: company
+owners:
+  - org: psg-equity
+    share: presumed majority (described as a PSG portfolio company; stake not stated)
+    certainty: presumed
+    sources:
+      - url: https://uploadcare.com/blog/uploadcare-joins-forces-with-tiugo-technologies/
+        updated_at: "2026-12-17"
+      - url: https://www.vendep.com/post/tiugo-technologies-acquires-uploadcare
+        updated_at: "2026-12-17"
+website: https://www.tiny.cloud
+notes: Group of developer-tool companies (TinyMCE, CKEditor, Uploadcare) described as a PSG portfolio company. Its legal entity and seat are not stated in the cited sources.
+sources:
+  - url: https://uploadcare.com/blog/uploadcare-joins-forces-with-tiugo-technologies/
+    updated_at: "2026-12-17"
+  - url: https://www.vendep.com/post/tiugo-technologies-acquires-uploadcare
+    updated_at: "2026-12-17"

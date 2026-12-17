@@ -1,0 +1,17 @@
+id: prepr
+name: Prepr
+categories: [cms]
+types: [headless-cms]
+kind: service
+operator: prepr
+website: https://prepr.io
+description: Headless CMS offered as a hosted service.
+hosting: [EU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://prepr.io
+    updated_at: 2026-12-17

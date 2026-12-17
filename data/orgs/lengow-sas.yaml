@@ -1,0 +1,18 @@
+id: lengow-sas
+name: "SAS Lengow"
+country: FR
+kind: company
+owners:
+  - org: marlin-equity-partners
+    share: "presumed majority (majority control taken in February 2021, per press)"
+    certainty: presumed
+    sources:
+      - url: https://tech.eu/brief/marlin-takes-over-french-e-commerce-software-company-lengow/
+        updated_at: 2026-12-17
+      - url: https://www.business-solutions-atlantic-france.com/news/digital-marlin-equity-partners-takes-majority-control-of-the-e-commerce-automation-specialist-lengow/
+        updated_at: 2026-12-17
+website: https://www.lengow.com
+notes: "Simplified joint-stock company seated in Nantes, France."
+sources:
+  - url: https://www.lengow.com/legal-notice/
+    updated_at: 2026-12-17

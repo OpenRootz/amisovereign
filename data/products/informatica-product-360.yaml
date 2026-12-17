@@ -1,0 +1,47 @@
+id: informatica-product-360
+name: Informatica Product 360
+brands: [Product 360]
+categories: [ecommerce]
+types: [product-information]
+kind: service
+operator: informatica
+website: https://www.informatica.com
+description: Master data management application for unifying and enriching product data, part of Informatica's cloud data management portfolio.
+hosting: [US, AU, CA, IN, IE, JP, GB, DE, SG, CH, AE, SA, QA]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.informatica.com/legal/informatica-subprocessors.html", updated_at: 2026-12-17 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.informatica.com/legal/informatica-subprocessors.html", updated_at: 2026-12-17 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.informatica.com/legal/informatica-subprocessors.html", updated_at: 2026-12-17 }]
+  - org: oracle
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.informatica.com/legal/informatica-subprocessors.html", updated_at: 2026-12-17 }]
+  - org: mongodb
+    role: hosting
+    data: content
+    notes: Database provider for MDM SaaS.
+    sources: [{ url: "https://www.informatica.com/legal/informatica-subprocessors.html", updated_at: 2026-12-17 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Informatica has been part of Salesforce since November 2025. MDM - Product 360 SaaS is a service of the Intelligent Data Management Cloud (IDMC). The sub-processor list says a customer's IDMC org is hosted on AWS, Azure, Google Cloud or Oracle Cloud in a region chosen by the customer or an account executive when the org is created, with regions in the United States, Australia, Canada, India, Ireland, Japan, the United Kingdom, Germany, Singapore, Switzerland, the United Arab Emirates, Saudi Arabia and Qatar, and disaster recovery in France and Germany. MongoDB is listed as database provider for MDM SaaS."
+sources:
+  - url: https://www.informatica.com/
+    updated_at: 2026-12-17
+  - url: https://www.salesforce.com/news/press-releases/2025/11/18/salesforce-completes-acquisition-of-informatica/
+    updated_at: 2026-12-17
+  - url: https://www.informatica.com/legal/informatica-subprocessors.html
+    updated_at: 2026-12-17
+  - url: https://onlinehelp.informatica.com/IICS/prod/infacore/en/zz-cloud-helpoverview/Help_for_Other_Services.html
+    updated_at: 2026-12-17

@@ -1,0 +1,38 @@
+id: fotoware
+name: FotoWare
+brands: [Picturepark]
+categories: [marketing]
+types: [digital-assets]
+kind: service
+operator: fotoware-as
+website: https://www.fotoware.com
+description: Digital asset management platform for brands and media teams, including the API-first Fotoware Alto product.
+hosting: [NL, US, DE, AU, CH]
+hosting_mode: customer-choice
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources:
+      - { url: https://www.fotoware.com/legal/data-processors, updated_at: 2026-12-17 }
+  - org: sendgrid
+    role: email-delivery
+    data: metadata
+    sources:
+      - { url: https://www.fotoware.com/legal/data-processors, updated_at: 2026-12-17 }
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Picturepark was acquired by FotoWare in 2022 and its website was merged into fotoware.com. The sub-processor page says customers choose a Microsoft Azure data center in Europe West (the Azure West Europe region is in the Netherlands), US East, Germany or Australia East, with EU customers placed in Europe West by default. The DPA for Fotoware Alto says its only data center is currently in Switzerland."
+sources:
+  - url: https://www.fotoware.com/privacy
+    updated_at: 2026-12-17
+  - url: https://www.fotoware.com/blog/fotoware-acquires-swiss-digital-asset-management-provider-picturepark
+    updated_at: 2026-12-17
+  - url: https://www.fotoware.com/legal/data-processors
+    updated_at: 2026-12-17
+  - url: https://www.fotoware.com/legal/dpa-fotoware-saas
+    updated_at: 2026-12-17
+  - url: https://www.fotoware.com/legal/security
+    updated_at: 2026-12-17

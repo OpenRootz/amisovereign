@@ -2,6 +2,7 @@ id: google-site-kit
 name: Site Kit by Google
 categories: [analytics]
 types: [wp-analytics]
+extends: [wordpress]
 kind: software
 operator: google
 website: https://sitekit.withgoogle.com

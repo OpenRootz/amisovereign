@@ -2,6 +2,7 @@ id: return-prime
 name: "Return Prime"
 categories: [shipping]
 types: [returns]
+extends: [shopify]
 kind: service
 operator: appsdart-solutions
 website: https://www.returnprime.com

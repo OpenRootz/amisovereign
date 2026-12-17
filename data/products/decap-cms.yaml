@@ -1,0 +1,29 @@
+id: decap-cms
+name: Decap CMS
+brands:
+  - Netlify CMS
+categories:
+  - cms
+types:
+  - headless-cms
+kind: software
+operator: pm-poslovni-mediji
+website: https://decapcms.org
+description: Git-based open-source content editor (formerly Netlify CMS).
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT
+self_hostable: true
+data_export: unknown
+notes: "The site describes Decap as an independent open-source project maintained in the EU, led by independent maintainers with contributors from around the world, and names PM d.o.o. as its main partner. The Decap CMS website and the paid Decap Turbo service are operated by PM, poslovni mediji d.o.o. in Ljubljana, Slovenia; the licence file gives a p-m.si contact address."
+sources:
+  - url: https://decapcms.org/
+    updated_at: "2026-12-17"
+  - url: https://github.com/decaporg/decap-cms
+    updated_at: "2026-12-17"
+  - url: https://decapcms.org/about/
+    updated_at: "2026-12-17"
+  - url: https://decapcms.org/privacy/
+    updated_at: "2026-12-17"

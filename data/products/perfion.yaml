@@ -1,0 +1,34 @@
+id: perfion
+name: Perfion
+categories:
+  - ecommerce
+types:
+  - product-information
+kind: service
+operator: boyum-it-solutions
+website: https://perfion.boyum-solutions.com
+description: Product information management platform with supplier portal, content store and digital asset management.
+hosting: []
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources:
+      - url: https://perfion.boyum-solutions.com/pricing
+        updated_at: "2026-12-17"
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The pricing page sells Perfion as SaaS environments with Azure file shares, so Microsoft Azure is the hosting provider. Boyum IT's trust centre lists Microsoft Azure as infrastructure hosting provider for its core product with location EU, without naming Perfion or a storage country; no storage location is stated for Perfion in the cited sources."
+sources:
+  - url: https://perfion.boyum-solutions.com/
+    updated_at: "2026-12-17"
+  - url: https://perfion.boyum-solutions.com/pricing
+    updated_at: "2026-12-17"
+  - url: https://trust.boyum-solutions.com/subprocessors
+    updated_at: "2026-12-17"
+  - url: https://www.oaklins.com/dk/en/deals/108980/
+    updated_at: "2026-12-17"
+  - url: https://www.volpicapital.com/news/boyum-it-solutions-acquires-danish-software-vendor-perfion-adding-complementary-capabilities-to-its-portfolio-and-increasing-the-size-of-its-addressable-market/
+    updated_at: "2026-12-17"

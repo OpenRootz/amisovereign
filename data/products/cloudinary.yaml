@@ -1,0 +1,37 @@
+id: cloudinary
+name: Cloudinary
+categories:
+  - fonts-media
+  - marketing
+types:
+  - image-cdn
+  - digital-assets
+kind: service
+operator: cloudinary-ltd
+website: https://cloudinary.com
+description: Media management and image/video delivery platform.
+hosting:
+  - US
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://cloudinary.com/subprocessors
+        updated_at: "2026-12-17"
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://cloudinary.com/subprocessors
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The sub-processor list gives the US as the storage country for AWS and Google Cloud and says EU and APAC environments are available for enterprise customers.
+sources:
+  - url: https://cloudinary.com/subprocessors
+    updated_at: "2026-12-17"
+  - url: https://cloudinary.com/privacy
+    updated_at: "2026-12-17"

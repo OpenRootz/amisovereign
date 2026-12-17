@@ -1,0 +1,49 @@
+id: qdrant-cloud
+name: Qdrant Cloud
+categories:
+  - hosting
+  - ecommerce
+types:
+  - app-database
+  - site-search
+kind: service
+operator: qdrant-solutions-gmbh
+website: https://qdrant.tech
+description: Managed Qdrant vector database service.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Customer-selectable cloud provider.
+    sources:
+      - url: https://qdrant.tech/documentation/cloud/create-cluster/
+        updated_at: "2026-12-17"
+  - org: google
+    role: hosting
+    data: content
+    notes: Customer-selectable cloud provider.
+    sources:
+      - url: https://qdrant.tech/documentation/cloud/create-cluster/
+        updated_at: "2026-12-17"
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: Customer-selectable cloud provider.
+    sources:
+      - url: https://qdrant.tech/documentation/cloud/create-cluster/
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+related:
+  - qdrant
+notes: "The cloud documentation offers AWS, GCP and Azure with a broad choice of regions chosen per cluster and lists no countries. The security page says data in a cluster is stored only in the cluster's deployment region, while telemetry and logs are pushed to Qdrant's US management plane."
+sources:
+  - url: https://qdrant.tech/documentation/cloud/create-cluster/
+    updated_at: "2026-12-17"
+  - url: https://qdrant.tech/legal/privacy-policy/
+    updated_at: "2026-12-17"
+  - url: https://qdrant.tech/security/
+    updated_at: "2026-12-17"

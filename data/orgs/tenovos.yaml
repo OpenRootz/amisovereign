@@ -1,0 +1,13 @@
+id: tenovos
+name: Tenovos Corporation
+country: US
+kind: company
+website: https://www.tenovos.com
+notes: "The terms of service define Tenovos as Tenovos Corporation, a Delaware corporation; the website footer shows a New York address. The investors page lists venture investors (S4S, Bertelsmann Digital Media Investments, Progress Ventures, UCIG, Revel Partners and Dublin Capital Partners) without stakes; no controlling owner is stated."
+sources:
+  - url: https://tenovos.com/terms-of-service/
+    updated_at: "2026-12-17"
+  - url: https://tenovos.com/investors/
+    updated_at: "2026-12-17"
+  - url: https://www.tenovos.com/
+    updated_at: "2026-12-17"

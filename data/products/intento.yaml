@@ -1,0 +1,29 @@
+id: intento
+name: Intento
+categories:
+  - ai
+types:
+  - translation
+kind: service
+operator: intento-inc
+website: https://inten.to
+description: Machine translation and AI language hub for enterprise localization.
+hosting:
+  - US
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://inten.to/general-terms-and-conditions
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The data processing exhibit of the terms and conditions says all customer data is stored in a single location, the US West 2 region (Oregon) of the Amazon AWS cloud, so hosting is US. Translation requests are passed to the machine translation providers the customer selects.
+sources:
+  - url: https://inten.to/privacy-policy/
+    updated_at: "2026-12-17"
+  - url: https://inten.to/general-terms-and-conditions
+    updated_at: "2026-12-17"

@@ -1,0 +1,30 @@
+id: tenovos
+name: Tenovos
+categories:
+  - marketing
+types:
+  - digital-assets
+kind: service
+operator: tenovos
+website: https://www.tenovos.com
+description: Digital asset management and content intelligence platform.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://tenovos.com/security/
+        updated_at: "2026-12-17"
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The security page says Tenovos is hosted in AWS and stores customer content in Amazon S3; it names no AWS region."
+sources:
+  - url: https://tenovos.com/security/
+    updated_at: "2026-12-17"
+  - url: https://tenovos.com/terms-of-service/
+    updated_at: "2026-12-17"
+  - url: https://www.tenovos.com/
+    updated_at: "2026-12-17"

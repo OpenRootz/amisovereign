@@ -1,0 +1,14 @@
+id: dymatrix-gmbh
+name: DYMATRIX GmbH
+country: DE
+kind: company
+owners:
+  - org: paragon-partners
+    share: majority (stake not stated)
+website: https://www.dymatrix.de
+notes: Stuttgart, Amtsgericht Stuttgart HRB 21447. The econda website now redirects to DYMATRIX, which absorbed econda. Paragon Partners announced the acquisition of DYMATRIX from PIA on 3 February 2025.
+sources:
+  - url: https://www.dymatrix.de/de/impressum
+    updated_at: "2026-12-17"
+  - url: https://www.paragon.de/en/paragon-partners-acquires-dymatrix-from-pia/
+    updated_at: "2026-12-17"

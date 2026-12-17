@@ -1,0 +1,12 @@
+id: ekomi-inc
+name: eKomi Inc.
+country: US
+kind: company
+owners:
+  - org: ekomi-holding-gmbh
+    share: majority (stake not stated; imprint says subsidiary)
+website: https://www.ekomi.com
+notes: Florida corporation, Beverly Hills, California; imprint states it is a subsidiary of eKomi Holding GmbH.
+sources:
+  - url: https://www.ekomi.com/imprint
+    updated_at: "2026-12-17"

@@ -1,0 +1,21 @@
+id: payload
+name: Payload CMS
+categories: [cms]
+types: [headless-cms]
+kind: software
+operator: payload-cms-inc
+website: https://payloadcms.com
+description: "Open-source framework for building headless content management systems and apps."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT
+self_hostable: true
+data_export: unknown
+related: [payload-cloud]
+sources:
+  - url: https://github.com/payloadcms/payload
+    updated_at: 2026-12-17
+  - url: https://payloadcms.com
+    updated_at: 2026-12-17

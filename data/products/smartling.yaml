@@ -1,0 +1,26 @@
+id: smartling
+name: Smartling
+categories:
+  - ai
+types:
+  - translation-management
+kind: service
+operator: smartling-inc
+website: https://www.smartling.com
+description: Enterprise translation management platform with AI and human translation.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.smartling.com/security
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The security page says Smartling uses AWS locations across the globe to house customer data, without naming countries.
+sources:
+  - url: https://www.smartling.com/security
+    updated_at: "2026-12-17"

@@ -1,0 +1,23 @@
+id: ds-data-systems-uk
+name: "Zucchetti UK Limited"
+country: "GB"
+kind: company
+owners:
+  - org: zucchetti-group
+    share: "majority (controlling stake, not stated)"
+    sources:
+      - url: https://web.archive.org/web/20260710233359/https://www.konakart.com/about-us/company/
+        updated_at: "2026-07-10"
+website: https://www.konakart.com
+notes: "Developer and licensor of KonaKart. The KonaKart company page says Zucchetti UK is registered in the UK with staff in Italy and the UK, that Zucchetti Group acquired a controlling stake in September 2017, and gives a postal address of DS Data Systems (UK) Ltd; the Community Edition licence is granted by Zucchetti UK Ltd. Companies House lists Zucchetti UK Limited (03146555, Keynsham, Bristol) as active and DS Data Systems (UK) Limited as dissolved in September 2023."
+sources:
+  - url: https://web.archive.org/web/20260710233359/https://www.konakart.com/about-us/company/
+    updated_at: "2026-07-10"
+  - url: https://web.archive.org/web/20260713182826/http://www.konakart.com/downloads/license/
+    updated_at: "2026-07-13"
+  - url: https://find-and-update.company-information.service.gov.uk/company/03146555
+    updated_at: "2026-12-17"
+  - url: https://find-and-update.company-information.service.gov.uk/company/03786928
+    updated_at: "2026-12-17"
+  - url: https://en.wikipedia.org/wiki/KonaKart
+    updated_at: "2026-12-17"

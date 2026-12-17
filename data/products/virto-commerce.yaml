@@ -1,0 +1,24 @@
+id: virto-commerce
+name: Virto Commerce
+categories:
+  - ecommerce
+types:
+  - enterprise-shop
+  - marketplace-software
+kind: software
+operator: virto-solutions
+website: https://virtocommerce.com
+description: Composable B2B commerce and marketplace platform on .NET, with a paid enterprise edition and a managed Virto Cloud.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: Virto Commerce Open Software License
+self_hostable: true
+data_export: unknown
+notes: The repository licence is the Virto Commerce Open Software License, a custom licence, not an OSI-listed one.
+sources:
+  - url: https://virtocommerce.com/privacy
+    updated_at: "2026-12-17"
+  - url: https://github.com/VirtoCommerce/vc-platform
+    updated_at: "2026-12-17"

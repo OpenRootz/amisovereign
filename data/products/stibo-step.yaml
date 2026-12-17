@@ -1,0 +1,28 @@
+id: stibo-step
+name: Stibo Systems STEP
+categories: [ecommerce]
+types: [product-information]
+kind: service
+operator: stibo-systems
+website: https://www.stibosystems.com
+description: Master data and product information management platform from Stibo Systems.
+hosting: []
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.stibosystems.com/resources/solution-sheet/multidomain-master-data-management
+        updated_at: 2026-12-17
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The STEP solution sheet says the SaaS platform runs on Microsoft Azure in a multitenant model sharing compute and storage within a secured Azure environment; no Azure region is stated in the cited sources. The privacy policy names no storage location for customer data."
+sources:
+  - url: https://www.stibosystems.com/privacy-policy
+    updated_at: 2026-12-17
+  - url: https://www.stibosystems.com/resources/solution-sheet/multidomain-master-data-management
+    updated_at: 2026-12-17
+  - url: https://www.stibosystems.com/press-releases/stibo-systems-launches-solution-on-microsoft-azure-marketplace-to-propel-customers-saas-journey
+    updated_at: 2026-12-17

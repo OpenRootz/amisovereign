@@ -1,0 +1,30 @@
+id: cosmic
+name: Cosmic
+categories: [cms]
+types: [headless-cms]
+kind: service
+operator: cosmic-js
+website: https://www.cosmicjs.com
+description: Headless CMS offered as a hosted service with AI content features.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.cosmicjs.com/subprocessors, updated_at: 2026-12-17 }]
+  - org: mongodb
+    role: other
+    data: content
+    sources: [{ url: https://www.cosmicjs.com/subprocessors, updated_at: 2026-12-17 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The sub-processor list gives an Entity location column of United States for every provider. The security FAQ says content is stored in a MongoDB Atlas cluster and media files in Amazon S3, delivered through Fastly; it names no region and asks customers with residency requirements to contact the company."
+sources:
+  - url: https://www.cosmicjs.com/subprocessors
+    updated_at: 2026-12-17
+  - url: https://www.cosmicjs.com/privacy-policy
+    updated_at: 2026-12-17
+  - url: https://www.cosmicjs.com/security
+    updated_at: "2026-12-17"

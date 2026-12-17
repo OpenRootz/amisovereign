@@ -1,0 +1,18 @@
+id: censhare
+name: censhare
+categories: [marketing]
+types: [digital-assets]
+kind: service
+operator: censhare-gmbh
+website: https://www.censhare.com
+description: Digital experience and asset management platform, offered as on-premise software and as a cloud service.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Offered both on-premise and as a cloud service; the two editions are not separated here. No storage location is stated in the cited sources."
+sources:
+  - url: https://en.wikipedia.org/wiki/Censhare
+    updated_at: 2026-12-17

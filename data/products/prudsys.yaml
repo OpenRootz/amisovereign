@@ -1,0 +1,27 @@
+id: prudsys
+name: GK AIR
+brands:
+  - prudsys
+  - prudsys RDE
+categories:
+  - ecommerce
+types:
+  - shop-upsell
+kind: service
+operator: prudsys-ag
+website: https://www.gk-software.com/us/solutions/gk-air
+description: Cloud-based AI personalization, recommendation and pricing applications for retailers, formerly sold as prudsys.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: prudsys AG was renamed GK Artificial Intelligence for Retail AG in September 2022 and its products are sold as GK AIR within the GK Software group. The product page describes the applications as cloud-based but names no hosting provider or storage location, and the GK privacy policy covers only the website.
+sources:
+  - url: https://www.gk-software.com/us/solutions/gk-air
+    updated_at: "2026-12-17"
+  - url: https://www.gk-software.com/us/privacy-policy
+    updated_at: "2026-12-17"
+  - url: https://www.pressebox.com/pressrelease/prudsys-ag/successfully-using-synergies-prudsys-ag-and-ibm-extend-partnership/boxid/116277
+    updated_at: "2026-12-17"

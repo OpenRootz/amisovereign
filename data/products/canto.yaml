@@ -1,0 +1,24 @@
+id: canto
+name: Canto
+brands: [Canto Cumulus, Canto Cumulus DAM]
+categories: [marketing]
+types: [digital-assets]
+kind: service
+operator: canto-inc
+website: https://www.canto.com
+description: Cloud digital asset management platform for marketing and product content.
+hosting: [IE, DE, US, CA, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.canto.com/features/security/", updated_at: 2026-12-17 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The security page says all customer data is hosted on AWS in the region the customer requires, and lists Ireland, Germany, US West, Canada Central and Australia."
+sources:
+  - url: https://www.canto.com/features/security/
+    updated_at: 2026-12-17

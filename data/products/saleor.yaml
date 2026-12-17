@@ -1,0 +1,25 @@
+id: saleor
+name: Saleor
+categories:
+  - ecommerce
+types:
+  - enterprise-shop
+  - online-shop
+kind: software
+operator: saleor-commerce
+website: https://saleor.io
+description: Open source headless commerce platform with a GraphQL API.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: BSD-3-Clause
+self_hostable: true
+data_export: unknown
+related:
+  - saleor-cloud
+sources:
+  - url: https://github.com/saleor/saleor
+    updated_at: "2026-12-17"
+  - url: https://saleor.io/legal/privacy
+    updated_at: "2026-12-17"

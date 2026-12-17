@@ -1,0 +1,13 @@
+id: django-cms-association
+name: django CMS Association
+country: CH
+kind: nonprofit
+website: https://www.django-cms.org
+notes: "Non-profit association founded in 2020, seat Zürich, described as the project's guardian. Divio AG, where django CMS was created, handed the project to the association in July 2020 and is one of its founding members; the copyright line on the site names Divio AG."
+sources:
+  - url: https://www.django-cms.org/site-notice/
+    updated_at: 2026-12-17
+  - url: https://docs.django-cms.org/en/latest/whoisbehind/index.html
+    updated_at: 2026-12-17
+  - url: https://www.django-cms.org/community/the-django-cms-association/
+    updated_at: 2026-12-17

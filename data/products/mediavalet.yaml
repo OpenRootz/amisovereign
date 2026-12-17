@@ -1,0 +1,37 @@
+id: mediavalet
+name: MediaValet
+categories: [marketing]
+types: [digital-assets]
+kind: service
+operator: mediavalet-inc
+website: https://www.mediavalet.com
+description: Enterprise digital asset management platform with cloud-hosted portals.
+hosting:
+  - US
+  - CA
+  - NL
+  - AU
+hosting_mode: customer-choice
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://trustcenter.mediavalet.com/", updated_at: 2026-12-17 }]
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://trustcenter.mediavalet.com/", updated_at: 2026-12-17 }]
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources: [{ url: "https://trustcenter.mediavalet.com/", updated_at: 2026-12-17 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The trust center FAQ says customers choose the hosting region at setup (United States, Canada, the European Union in Azure West Europe, or Australia) and customer data is hosted on Microsoft Azure in that region, with backups in the paired Azure region within the same jurisdiction. Parts of the optional Experience Portals add-on run on AWS us-east-1 and eu-central-1. The company was taken private in 2024 by an affiliate of STG."
+sources:
+  - url: https://trustcenter.mediavalet.com/faq
+    updated_at: "2026-12-17"
+  - url: https://trustcenter.mediavalet.com/
+    updated_at: 2026-12-17

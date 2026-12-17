@@ -1,0 +1,24 @@
+id: medusa
+name: Medusa
+categories:
+  - ecommerce
+types:
+  - online-shop
+kind: software
+operator: medusajs-inc
+website: https://medusajs.com
+description: Open-source headless commerce framework.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT
+self_hostable: true
+data_export: unknown
+related:
+  - medusa-cloud
+sources:
+  - url: https://github.com/medusajs/medusa
+    updated_at: "2026-12-17"
+  - url: https://medusajs.com/
+    updated_at: "2026-12-17"

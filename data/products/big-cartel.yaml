@@ -1,0 +1,20 @@
+id: big-cartel
+name: Big Cartel
+categories:
+  - ecommerce
+types:
+  - online-shop
+kind: service
+operator: big-cartel-llc
+website: https://www.bigcartel.com
+description: Online store platform for artists and makers.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy says data is processed in the United States and other countries where its subprocessors are located, and that third-party hosting providers host sites and content; it names no storage location or provider. Stores are operated on behalf of merchants.
+sources:
+  - url: https://www.bigcartel.com/privacy-policy
+    updated_at: "2026-12-17"

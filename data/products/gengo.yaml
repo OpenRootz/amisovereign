@@ -1,0 +1,25 @@
+id: gengo
+name: Gengo
+categories:
+  - ai
+types:
+  - translation
+kind: service
+operator: lionbridge-technologies
+website: https://gengo.com
+description: Crowdsourced human translation service with an API.
+hosting:
+  - US
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The site says Gengo services move to Lionbridge technology and offerings on 18 December 2026. The privacy policy says data is held in the United States on servers in the United States, so hosting is US; it names Lionbridge Technologies, LLC (Waltham, Massachusetts) as provider.
+sources:
+  - url: https://gengo.com/
+    updated_at: "2026-12-17"
+  - url: https://gengo.com/legal/privacy-policy/
+    updated_at: "2026-12-17"
+  - url: https://gengo.com/terms-of-service/
+    updated_at: "2026-12-17"

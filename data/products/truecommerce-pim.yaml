@@ -1,0 +1,26 @@
+id: truecommerce-pim
+name: TrueCommerce PIM
+brands:
+  - TrueCommerce Product Manager
+categories:
+  - ecommerce
+types:
+  - product-information
+kind: service
+operator: true-commerce-inc
+website: https://www.truecommerce.com
+description: Cloud product information management system for retailers and suppliers.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy names True Commerce, Inc. and states no storage location. TrueCommerce's current product overview lists EDI, e-invoicing, VMI and B2B e-commerce software but no PIM product, so the PIM may no longer be sold separately.
+sources:
+  - url: https://www.truecommerce.com/legal/privacy-policy
+    updated_at: "2026-12-17"
+  - url: https://www.capterra.com/p/177716/TrueCommerce-PIM/
+    updated_at: "2026-12-17"
+  - url: https://www.truecommerce.com/products/
+    updated_at: "2026-12-17"

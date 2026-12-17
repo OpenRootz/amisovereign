@@ -1,0 +1,18 @@
+id: struct-as
+name: Struct A/S
+country: DK
+kind: company
+owners:
+  - org: via-equity
+    share: ~75%
+website: https://struct.com
+notes: Danish PIM software company in Odense (company registration no. DK-36500581, per its terms and conditions). VIA equity lists an ownership of about 75 percent (investment year 2022) on its own portfolio page.
+sources:
+  - url: https://struct.com/trust-center/terms-conditions/
+    updated_at: "2026-12-17"
+  - url: https://struct.com/about-us/
+    updated_at: "2026-12-17"
+  - url: https://viaequity.com/investment/struct/
+    updated_at: "2026-12-17"
+  - url: https://www.alantra.com/ib-transaction/struct-sell-side-advisory-via-equity/
+    updated_at: "2026-12-17"

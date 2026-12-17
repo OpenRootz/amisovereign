@@ -1,0 +1,24 @@
+id: goaland-pim
+name: Goaland PIM
+brands:
+  - Goaland
+categories:
+  - ecommerce
+types:
+  - product-information
+kind: service
+operator: goaland-france
+website: https://www.goaland.com
+description: Product information management platform with print, video and digital shelf modules.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The legal notice names only Goaland as controller and states no storage location.
+sources:
+  - url: https://www.goaland.com/legal-notice-goaland
+    updated_at: "2026-12-17"
+  - url: https://www.goaland.com/
+    updated_at: "2026-12-17"

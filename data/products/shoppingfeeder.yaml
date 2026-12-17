@@ -1,0 +1,24 @@
+id: shoppingfeeder
+name: ShoppingFeeder
+categories:
+  - ecommerce
+types:
+  - product-feeds
+kind: service
+operator: shoppingfeeder-pty-ltd
+website: https://www.shoppingfeeder.com
+description: Product feed management for merchants, sending catalogues to Google Shopping, Meta, Amazon, TikTok and other channels.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The terms and privacy policy name no storage location or hosting provider.
+sources:
+  - url: https://www.shoppingfeeder.com/terms
+    updated_at: "2026-12-17"
+  - url: https://www.shoppingfeeder.com/about
+    updated_at: "2026-12-17"
+  - url: https://www.shoppingfeeder.com/privacy
+    updated_at: "2026-12-17"

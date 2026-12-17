@@ -1,0 +1,22 @@
+id: kiyoh
+name: Kiyoh
+categories:
+  - marketing
+types:
+  - customer-reviews
+kind: service
+operator: klantenvertellen-bv
+website: https://www.kiyoh.com
+description: Dutch customer review platform for businesses.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy notice says data is in principle processed within the EEA; no storage country or provider is named.
+sources:
+  - url: https://www.kiyoh.com/privacybeleid/
+    updated_at: "2026-12-17"
+  - url: https://www.kiyoh.com/
+    updated_at: "2026-12-17"

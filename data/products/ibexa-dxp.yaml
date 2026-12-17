@@ -1,0 +1,26 @@
+id: ibexa-dxp
+name: Ibexa DXP
+brands:
+  - eZ Platform
+  - Ibexa Commerce
+categories:
+  - cms
+types:
+  - cms
+kind: software
+operator: ibexa-as
+website: https://www.ibexa.co
+description: Digital experience platform and CMS with a free open-source edition.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: GPL-2.0
+self_hostable: true
+data_export: unknown
+notes: The OSS edition is released under GPL-2.0 alongside the commercial Ibexa Business Use License. The vendor site is powered by its sister CMS Cohesivo.
+sources:
+  - url: https://github.com/ibexa/oss
+    updated_at: "2026-12-17"
+  - url: https://ibexa.ai/en/about-ibexa
+    updated_at: "2026-12-17"

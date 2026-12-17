@@ -1,0 +1,22 @@
+id: pimworks
+name: PIMworks
+categories:
+  - ecommerce
+types:
+  - product-information
+kind: service
+operator: mobius-knowledge-services
+website: https://pimworks.io
+description: Product information management platform for catalogs across e-commerce channels and marketplaces.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy names Mobius Knowledge Services Pvt. Ltd as developer and sole owner of the product and states no storage location.
+sources:
+  - url: https://pimworks.io/privacy-policy
+    updated_at: "2026-12-17"
+  - url: https://pimworks.io/
+    updated_at: "2026-12-17"

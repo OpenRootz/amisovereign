@@ -1,0 +1,23 @@
+id: papaya-cms
+name: papaya CMS
+categories:
+  - cms
+types:
+  - cms
+kind: software
+operator: papaya-software-gmbh
+website: https://github.com/papayaCMS
+description: PHP content management system for professional websites.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: GPL-2.0
+self_hostable: true
+data_export: unknown
+notes: "The papaya-cms.com address now leads to the papayaCMS project on GitHub, whose core repository is licensed under the GNU GPL version 2. The software was developed by papaya Software GmbH in Cologne, which per a company register aggregator was deleted from the register in 2022; a current legal entity behind the project is not stated in the cited sources."
+sources:
+  - url: https://github.com/papayaCMS/papayacms-core
+    updated_at: "2026-12-17"
+  - url: https://www.ionos.com/digitalguide/hosting/cms/papaya-cms-content-management-for-professionals
+    updated_at: "2026-12-17"

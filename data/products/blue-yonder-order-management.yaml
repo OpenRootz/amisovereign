@@ -1,0 +1,34 @@
+id: blue-yonder-order-management
+name: Blue Yonder Order Management
+categories:
+  - ecommerce
+types:
+  - order-management
+kind: service
+operator: blue-yonder-group-inc
+website: https://blueyonder.com
+description: Order management and fulfilment software from Blue Yonder.
+hosting: []
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources:
+      - url: https://blueyonder.com/legal/sub-processor-list
+        updated_at: "2026-12-17"
+      - url: https://blueyonder.com/security
+        updated_at: "2026-12-17"
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Blue Yonder's company-wide sub-processor list (October 2025) names Microsoft Azure for data centre services in the USA, Ireland, the Netherlands, Singapore, Hong Kong and Australia, plus Cyxtera (Germany, United Kingdom), Google (USA) and Rackspace (USA); it does not say which of these hosts Order Management. The security page says disaster-recovery backups are kept in separate Azure regions."
+sources:
+  - url: https://blueyonder.com/legal/sub-processor-list
+    updated_at: "2026-12-17"
+  - url: https://blueyonder.com/security
+    updated_at: "2026-12-17"
+  - url: https://blueyonder.com/legal
+    updated_at: "2026-12-17"
+  - url: https://blueyonder.com/
+    updated_at: "2026-12-17"

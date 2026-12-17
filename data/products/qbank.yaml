@@ -1,0 +1,28 @@
+id: qbank
+name: QBank
+categories: [marketing]
+types: [digital-assets]
+kind: service
+operator: qbnk-company-ab
+website: https://qbankdam.com
+description: Swedish cloud digital asset management platform with branded portals.
+hosting: [EEA]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://qbankdam.com/frequently-asked-questions-digital-asset-management
+        updated_at: 2026-12-17
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names QBNK Company AB as controller. The FAQ says QBank is hosted on AWS, customer data is stored and processed in selected AWS regions within the EU/EEA, and data is encrypted in transit and at rest."
+sources:
+  - url: https://qbankdam.com/about-us
+    updated_at: 2026-12-17
+  - url: https://qbankdam.com/en/privacy
+    updated_at: 2026-12-17
+  - url: https://qbankdam.com/frequently-asked-questions-digital-asset-management
+    updated_at: 2026-12-17

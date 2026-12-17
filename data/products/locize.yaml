@@ -1,0 +1,27 @@
+id: locize
+name: Locize
+categories:
+  - ai
+types:
+  - translation-management
+kind: service
+operator: inweso-gmbh
+website: https://www.locize.com
+description: Translation management and delivery service for i18next.
+hosting:
+  - IE
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.locize.com/privacy
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Encrypted disaster-recovery copies are kept on BunnyCDN Storage in the EU, per the privacy policy.
+sources:
+  - url: https://www.locize.com/privacy
+    updated_at: "2026-12-17"

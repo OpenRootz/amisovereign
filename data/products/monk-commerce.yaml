@@ -2,6 +2,7 @@ id: monk-commerce
 name: "Monk Commerce"
 categories: [ecommerce]
 types: [shop-upsell]
+extends: [shopify]
 kind: service
 operator: eminar-commerce
 website: https://monkcommerce.com

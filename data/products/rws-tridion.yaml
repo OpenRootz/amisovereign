@@ -1,0 +1,26 @@
+id: rws-tridion
+name: RWS Tridion
+categories:
+  - cms
+types:
+  - enterprise-cms
+kind: software
+operator: rws-holdings
+website: https://www.rws.com
+description: Enterprise web content management system (Tridion Sites) sold by RWS.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: The cloud data sheet lists three ways to run Tridion Sites, client-owned on premises, content management as a service and content as a service in the RWS cloud. The AWS Marketplace listing sells Tridion Sites as SaaS deployed on AWS, and the data sheet names an Alibaba Cloud web delivery endpoint for China. The storage region of the RWS-run editions is not stated in the cited sources.
+sources:
+  - url: https://www.londonstockexchange.com/news-article/RWS/rws-agrees-to-acquire-acogroup/17717657
+    updated_at: "2026-12-17"
+  - url: https://www.rws.com/content-management/tridion/sites/
+    updated_at: "2026-12-17"
+  - url: https://rws.com/media/images/tridion-sites-cloud-datasheet-rws-en-a4_tcm228-170405.pdf
+    updated_at: "2026-12-17"
+  - url: https://aws.amazon.com/marketplace/pp/prodview-bmayd5rfzeowa
+    updated_at: "2026-12-17"

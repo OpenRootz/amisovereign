@@ -1,0 +1,24 @@
+id: typesense
+name: Typesense
+categories:
+  - ecommerce
+types:
+  - site-search
+kind: software
+operator: typesense-inc
+website: https://typesense.org
+description: Open source typo-tolerant search engine you run yourself.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: full
+license: GPL-3.0
+self_hostable: true
+data_export: open-format
+related:
+  - typesense-cloud
+sources:
+  - url: https://typesense.org/about
+    updated_at: "2026-12-17"
+  - url: https://typesense.org/
+    updated_at: "2026-12-17"

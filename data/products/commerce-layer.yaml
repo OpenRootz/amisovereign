@@ -1,0 +1,22 @@
+id: commerce-layer
+name: Commerce Layer
+categories:
+  - ecommerce
+types:
+  - enterprise-shop
+kind: service
+operator: commerce-layer-inc
+website: https://commercelayer.io
+description: Headless commerce API platform.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The security page says the service runs on leading cloud infrastructure providers across multiple regions, with AES-256 encryption, without naming the providers or regions. The privacy policy says personal information may be transferred to the United States and gives no storage location.
+sources:
+  - url: https://commercelayer.io/security
+    updated_at: "2026-12-17"
+  - url: https://commercelayer.io/legal/privacy-policy
+    updated_at: "2026-12-17"

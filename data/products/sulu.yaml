@@ -1,0 +1,20 @@
+id: sulu
+name: Sulu
+categories: [cms]
+types: [cms]
+kind: software
+operator: sulu-gmbh
+website: https://sulu.io
+description: "Open-source content management system released under the MIT licence."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT
+self_hostable: true
+data_export: unknown
+sources:
+  - url: https://sulu.io
+    updated_at: 2026-12-17
+  - url: https://sulu.io/imprint
+    updated_at: 2026-12-17

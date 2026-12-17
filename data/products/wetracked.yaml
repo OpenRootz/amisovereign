@@ -2,6 +2,7 @@ id: wetracked
 name: Wetracked
 categories: [analytics]
 types: [shop-tracking]
+extends: [shopify]
 kind: service
 operator: green-point-technologies-llc
 website: https://www.wetracked.io

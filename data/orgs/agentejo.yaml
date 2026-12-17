@@ -1,0 +1,11 @@
+id: agentejo
+name: Agentejo
+country: DE
+kind: company
+website: https://agentejo.com
+notes: Hamburg-based digital agency (per the about page) that publishes Cockpit. The legal notice gives an address in Buxtehude and names a representative; no legal form or register entry is stated.
+sources:
+  - url: https://getcockpit.com/imprint
+    updated_at: "2026-12-17"
+  - url: https://getcockpit.com/about
+    updated_at: "2026-12-17"

@@ -1,0 +1,34 @@
+id: sellfy
+name: Sellfy
+categories: [ecommerce]
+types: [online-shop, digital-products]
+kind: service
+operator: sellfy-uab
+website: https://sellfy.com
+description: Hosted online store builder for selling digital and physical products.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://sellfy.com/privacy/sub-processors/
+        updated_at: 2026-12-17
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources:
+      - url: https://sellfy.com/privacy/sub-processors/
+        updated_at: 2026-12-17
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy lists transfer destinations (United States, United Kingdom, Canada, Israel) but states no storage location for customer data. The sub-processor list names Amazon Web Services for hosting, file storage and AI processing and Cloudflare for content delivery, DNS and attack protection, with their headquarters but no storage region."
+sources:
+  - url: https://sellfy.com/privacy
+    updated_at: 2026-12-17
+  - url: https://sellfy.com/terms
+    updated_at: 2026-12-17
+  - url: https://sellfy.com/privacy/sub-processors/
+    updated_at: 2026-12-17

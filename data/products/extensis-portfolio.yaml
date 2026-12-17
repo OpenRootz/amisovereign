@@ -1,0 +1,21 @@
+id: extensis-portfolio
+name: Portfolio DAM
+brands: [Extensis Portfolio]
+categories: [marketing]
+types: [digital-assets]
+kind: software
+operator: portfolio-dam-llc
+website: https://www.portfoliodam.com
+description: On-premise digital asset management software that catalogs files where they are stored, formerly sold by Extensis.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Portfolio runs on a server in the customer's network (physical or virtual) or in a private cloud instance the customer runs, for example on AWS, Azure or OVH. Axle AI acquired the product from Extensis, a Monotype company, in March 2026 and runs it through Portfolio DAM, LLC."
+sources:
+  - url: https://www.portfoliodam.com/
+    updated_at: 2026-12-17
+  - url: https://www.extensis.com/newsroom/axle-ai-acquires-extensis-portfolio-digital-asset-management-solution
+    updated_at: 2026-12-17

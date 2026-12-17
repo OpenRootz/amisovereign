@@ -1,0 +1,31 @@
+id: marketplacer
+name: Marketplacer
+categories:
+  - ecommerce
+types:
+  - marketplace-software
+kind: service
+operator: marketplacer-holdings
+website: https://www.marketplacer.com
+description: Hosted marketplace platform for retailers and operators.
+hosting:
+  - AU
+  - US
+  - EU
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.marketplacer.com/legal/global-privacy-policy/
+        updated_at: "2026-12-17"
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy says AWS servers are in the United States, Australia and the European Union and that personal data is generally hosted in one of these regions.
+sources:
+  - url: https://www.marketplacer.com/legal/global-privacy-policy/
+    updated_at: "2026-12-17"
+  - url: https://www.marketplacer.com/security/
+    updated_at: "2026-12-17"

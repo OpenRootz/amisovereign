@@ -1,0 +1,16 @@
+id: vendavo
+name: Vendavo, Inc.
+country: US
+kind: company
+owners:
+  - org: francisco-partners
+    share: joint control (stake not stated)
+  - org: accel-kkr
+    share: joint control (stake not stated)
+website: https://www.vendavo.com
+notes: Data controller named in the privacy policy; Denver, Colorado. Francisco Partners and Accel-KKR hold joint control (2021 investment).
+sources:
+  - url: https://www.vendavo.com/privacy-policy/
+    updated_at: "2026-12-17"
+  - url: https://www.accel-kkr.com/akkrs-vendavo-acquires-market-medium-a-cloud-based-rebate-and-channel-management-solution-provider/
+    updated_at: "2026-12-17"

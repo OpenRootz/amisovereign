@@ -1,0 +1,27 @@
+id: uniform
+name: Uniform
+categories:
+  - cms
+types:
+  - headless-cms
+kind: service
+operator: uniform-systems
+website: https://www.uniform.dev
+description: Composable digital experience platform that orchestrates headless CMS and commerce content.
+hosting: [US, DE]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The regions documentation says each team is pinned to one region chosen at contract time: US (Virginia, us-east-1, the default) or EU (Frankfurt, Germany, eu-central-1), where all Uniform data is stored. Data is still processed outside the EU for global edge delivery. The hosting provider is not named."
+sources:
+  - url: https://www.uniform.dev/privacy-policy
+    updated_at: "2026-12-17"
+  - url: https://uniform.dev/msa
+    updated_at: "2026-12-17"
+  - url: https://docs.uniform.app/docs/guides/regions
+    updated_at: "2026-12-17"
+  - url: https://docs.uniform.app/docs/changelog/shipped/eu-region-now-available
+    updated_at: "2026-12-17"

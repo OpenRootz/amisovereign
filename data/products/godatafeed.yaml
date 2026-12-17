@@ -1,0 +1,33 @@
+id: godatafeed
+name: GoDataFeed
+categories: [ecommerce]
+types: [product-feeds]
+kind: service
+operator: method-merchant
+website: https://www.godatafeed.com
+description: "Product feed management platform that shapes store product data for sales channels such as Google, Meta and Amazon."
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.godatafeed.com/compliance/sub-processors
+        updated_at: 2026-12-17
+  - org: rackspace-technology
+    role: hosting
+    data: content
+    notes: Data centre hosting facility.
+    sources:
+      - url: https://www.godatafeed.com/compliance/sub-processors
+        updated_at: 2026-12-17
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The sub-processor list names AWS for data hosting and Rackspace as data centre hosting facility, with the United States as the entity country of both; it gives no hosting region. The privacy policy names no storage location."
+sources:
+  - url: https://www.godatafeed.com/compliance/sub-processors
+    updated_at: 2026-12-17
+  - url: https://www.godatafeed.com/compliance/privacy
+    updated_at: 2026-12-17

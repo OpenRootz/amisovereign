@@ -1,0 +1,25 @@
+id: backdrop-cms
+name: Backdrop CMS
+categories:
+  - cms
+types:
+  - cms
+kind: software
+operator: software-freedom-conservancy
+website: https://backdropcms.org
+description: Open-source content management system forked from Drupal 7.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: GPL-2.0
+self_hostable: true
+data_export: unknown
+notes: Backdrop is a member project of Software Freedom Conservancy, which holds the trademarks for the project; the project is run by a volunteer management committee and has no separate legal entity of its own in the cited sources.
+sources:
+  - url: https://backdropcms.org/leadership
+    updated_at: "2026-12-17"
+  - url: https://sfconservancy.org/news/2018/may/08/backdropjoinsSFC/
+    updated_at: "2026-12-17"
+  - url: https://github.com/backdrop/backdrop
+    updated_at: "2026-12-17"

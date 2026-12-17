@@ -1,0 +1,14 @@
+id: avid-technology-inc
+name: Avid Technology, Inc.
+country: US
+kind: company
+owners:
+  - org: symphony-technology-group
+    share: majority (an STG affiliate completed the take-private on 7 November 2023)
+website: https://www.avid.com
+notes: Headquartered in Burlington, Massachusetts; delisted from Nasdaq after the 2023 acquisition.
+sources:
+  - url: https://www.avid.com/products/mediacentral
+    updated_at: "2026-12-17"
+  - url: https://www.globenewswire.com/news-release/2023/11/07/2775216/29073/en/STG-Completes-Acquisition-of-Avid-Technology.html
+    updated_at: "2026-12-17"

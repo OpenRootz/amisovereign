@@ -1,0 +1,34 @@
+id: lago-cloud
+name: Lago Cloud
+categories:
+  - payments
+types:
+  - subscription-billing
+kind: service
+operator: get-lago-corp
+website: https://www.getlago.com
+description: Hosted edition of the Lago billing platform.
+hosting:
+  - US
+  - EU
+dependencies:
+  - org: aws
+    role: other
+    data: none
+    notes: Encryption keys are managed through AWS KMS; no hosting provider is named.
+    sources:
+      - url: https://getlago.com/security
+        updated_at: "2026-12-17"
+hosting_mode: customer-choice
+encryption: at-rest
+open_source: full
+license: AGPL-3.0
+self_hostable: false
+data_export: unknown
+related:
+  - lago
+sources:
+  - url: https://getlago.com/security
+    updated_at: "2026-12-17"
+  - url: https://www.getlago.com/legal/privacy-policy
+    updated_at: "2026-12-17"

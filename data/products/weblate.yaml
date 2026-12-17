@@ -1,0 +1,24 @@
+id: weblate
+name: Weblate
+categories:
+  - ai
+types:
+  - translation-management
+kind: software
+operator: weblate-sro
+website: https://weblate.org
+description: Open source web-based continuous localization system.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: full
+license: GPL-3.0
+self_hostable: true
+data_export: open-format
+related:
+  - weblate-cloud
+sources:
+  - url: https://github.com/WeblateOrg/weblate
+    updated_at: "2026-12-17"
+  - url: https://weblate.org/en/terms/
+    updated_at: "2026-12-17"

@@ -1,0 +1,26 @@
+id: strikingly
+name: Strikingly
+categories:
+  - cms
+types:
+  - site-builder
+kind: service
+operator: strikingly-inc
+website: https://www.strikingly.com
+description: One-page website builder.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The data processing agreement says EU data is stored and processed in data centers inside and outside the European Union and other customer data may be processed in the United States and elsewhere; it names no country of storage. The list of sub-processors is available on request only.
+sources:
+  - url: https://www.strikingly.com/
+    updated_at: "2026-12-17"
+  - url: https://support.strikingly.com/hc/en-us/articles/360000081701-Data-Processing-Agreement-DPA
+    updated_at: "2026-12-17"
+  - url: https://support.strikingly.com/hc/en-us/articles/360000069541-Strikingly-s-GDPR-Compliance-Statement
+    updated_at: "2026-12-17"
+  - url: https://support.strikingly.com/hc/en-us/articles/214364818-Strikingly-s-Privacy-Policy
+    updated_at: "2026-12-17"

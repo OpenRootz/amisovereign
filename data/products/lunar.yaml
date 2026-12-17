@@ -1,0 +1,22 @@
+id: lunar
+name: Lunar
+categories:
+  - ecommerce
+types:
+  - online-shop
+kind: software
+operator: lunarphp-ltd
+website: https://lunarphp.io
+description: Open-source headless e-commerce package for Laravel.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT
+self_hostable: true
+data_export: unknown
+sources:
+  - url: https://github.com/lunarphp/lunar
+    updated_at: "2026-12-17"
+  - url: https://lunarphp.io/
+    updated_at: "2026-12-17"

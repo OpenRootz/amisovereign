@@ -1,0 +1,22 @@
+id: mergado
+name: Mergado
+categories:
+  - ecommerce
+types:
+  - product-feeds
+kind: service
+operator: mergado-technologies
+website: https://www.mergado.com
+description: No-code product data and feed management tool for online shops.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The terms of use list AI providers and email tools as sub-processors and say the operator does not intend to transfer personal data outside the EU except to Google, Meta and Calendly in the United States for the related integrations. They say access credentials are stored on the operator's own secured servers but state no storage location for customer data."
+sources:
+  - url: https://www.mergado.com/terms-of-use
+    updated_at: "2026-12-17"
+  - url: https://www.mergado.com/contact
+    updated_at: "2026-12-17"

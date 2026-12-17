@@ -1,0 +1,28 @@
+id: lingotek
+name: Lingotek
+categories:
+  - ai
+types:
+  - translation-management
+kind: service
+operator: lingotek
+website: https://lingotek.com
+description: Cloud translation management system.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.arbitr.ai/legal/gdpr-sub-processor-register
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The product site states that Lingotek is part of Arbitr (formerly Straker) and is a Straker Group company. The Arbitr sub-processor register lists AWS for application hosting of the enterprise translation management system, with Europe and the USA as vendor regions for the hosting entries; it does not state which region holds which customer data.
+sources:
+  - url: https://www.arbitr.ai/lingotek
+    updated_at: "2026-12-17"
+  - url: https://www.arbitr.ai/legal/gdpr-sub-processor-register
+    updated_at: "2026-12-17"

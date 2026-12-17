@@ -1,0 +1,36 @@
+id: yola
+name: "Yola"
+categories: [cms]
+types: [site-builder]
+kind: service
+operator: yola-inc
+website: https://www.yola.com
+description: "Hosted website builder for small businesses and individuals."
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.yola.com/sub-processors
+        updated_at: 2026-12-17
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources:
+      - url: https://www.yola.com/sub-processors
+        updated_at: 2026-12-17
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says personal information may be maintained and stored in the United States, and that staff in the US, Ukraine and South Africa can access customer data. The help centre says the servers that host Yola and the sites customers publish are located in data centres in the United States, so hosting is US."
+sources:
+  - url: https://www.yola.com/privacy
+    updated_at: 2026-12-17
+  - url: https://www.yola.com/sub-processors
+    updated_at: 2026-12-17
+  - url: https://www.yola.com/terms
+    updated_at: 2026-12-17
+  - url: https://helpcenter-classic.yola.com/hc/en-us/articles/21581803333916-Is-my-website-secure-with-Yola
+    updated_at: 2026-12-17

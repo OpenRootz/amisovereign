@@ -1,0 +1,42 @@
+id: klevu
+name: Klevu
+categories:
+  - ecommerce
+types:
+  - site-search
+kind: service
+operator: b7-interactive-llc
+website: https://www.klevu.com
+description: AI-driven product search and discovery for online shops, part of Athos Commerce.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://athoscommerce.com/legal/infrastructure-and-sub-processor-list/
+        updated_at: "2026-12-17"
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://athoscommerce.com/legal/infrastructure-and-sub-processor-list/
+        updated_at: "2026-12-17"
+  - org: microsoft
+    role: hosting
+    data: content
+    sources:
+      - url: https://athoscommerce.com/legal/infrastructure-and-sub-processor-list/
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Klevu joined Searchspring in January 2025 to form Athos Commerce; the data processing addendum calls Klevu a division of Athos Commerce. The current Athos infrastructure list names Amazon Web Services, Google and Microsoft as cloud providers and gives only the providers' corporate locations; neither it nor the data processing addendum names a storage region.
+sources:
+  - url: https://www.klevu.com/sub-processors
+    updated_at: "2026-12-17"
+  - url: https://www.klevu.com/data-processing-addendum
+    updated_at: "2026-12-17"
+  - url: https://athoscommerce.com/legal/infrastructure-and-sub-processor-list/
+    updated_at: "2026-12-17"

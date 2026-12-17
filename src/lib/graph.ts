@@ -281,5 +281,8 @@ export function buildView(product: Product, ds: Dataset): ProductView {
     dependencyPresumed: depGraphs.map(presumedIds),
     sanctions: sanctionHits(product, ds, graph, depGraphs),
     reaches: computeReaches(product, ds),
+    ...(product.extends
+      ? { hosts: product.extends.flatMap((id) => (ds.products[id] ? [{ id, name: ds.products[id].name }] : [])) }
+      : {}),
   };
 }

@@ -1,0 +1,22 @@
+id: fast-simon
+name: Fast Simon
+categories:
+  - ecommerce
+types:
+  - site-search
+kind: service
+operator: fast-simon-inc
+website: https://www.fastsimon.com
+description: Hosted AI search, merchandising and personalization for online shops.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy names no storage location.
+sources:
+  - url: https://www.fastsimon.com/privacy-policy/
+    updated_at: "2026-12-17"
+  - url: https://www.fastsimon.com/security/soc-2/
+    updated_at: "2026-12-17"

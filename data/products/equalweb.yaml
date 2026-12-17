@@ -1,0 +1,36 @@
+id: equalweb
+name: EqualWeb
+categories:
+  - accessibility
+types:
+  - accessibility-tools
+kind: service
+operator: equalweb
+website: https://equalweb.com
+description: Web accessibility overlay and compliance services.
+hosting: []
+dependencies:
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    sources: [{ url: "https://web.archive.org/web/20261210083638/https://www.equalweb.com/legal/privacy/", updated_at: "2026-12-10" }]
+  - org: openai
+    role: ai
+    data: content
+    notes: AI processing used for accessibility work.
+    sources: [{ url: "https://web.archive.org/web/20261210083638/https://www.equalweb.com/legal/privacy/", updated_at: "2026-12-10" }]
+  - org: anthropic
+    role: ai
+    data: content
+    notes: AI processing used for accessibility work.
+    sources: [{ url: "https://web.archive.org/web/20261210083638/https://www.equalweb.com/legal/privacy/", updated_at: "2026-12-10" }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy says personal information is held through hosting cloud vendors without naming them or a storage location, and that the accessibility widget does not collect or store personal information of website end-users.
+sources:
+  - url: https://www.equalweb.com/a/43565/11527/equalweb_expands_-_opens_new_offices_in_tel_aviv
+    updated_at: "2026-12-17"
+  - url: https://web.archive.org/web/20261210083638/https://www.equalweb.com/legal/privacy/
+    updated_at: "2026-12-10"

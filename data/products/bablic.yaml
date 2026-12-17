@@ -1,0 +1,20 @@
+id: bablic
+name: Bablic
+categories:
+  - cms
+types:
+  - site-translation
+kind: service
+operator: transperfect
+website: https://www.bablic.com
+description: Website translation and localization plugin.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Bablic describes itself as a TransPerfect company. The privacy policy says personal data may be stored in a TransPerfect data center in the United States.
+sources:
+  - url: https://www.bablic.com/privacy-policy
+    updated_at: "2026-12-17"

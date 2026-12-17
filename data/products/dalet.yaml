@@ -1,0 +1,34 @@
+id: dalet
+name: Dalet
+categories:
+  - marketing
+types:
+  - digital-assets
+kind: service
+operator: dalet-sa
+website: https://www.dalet.com
+description: News, production and media asset management software for broadcasters, with cloud and on-premises products.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://go.dalet.com/hubfs/Legal%20Documents/Dalet-HostedServicesAddendum-WEB.pdf
+        updated_at: "2026-12-17"
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The hosted services addendum says Dalet's Private SaaS is hosted via a third-party hosting provider, Amazon Web Services, without naming a region. The privacy notice says personal data may be transferred outside the EEA, and the cited documents state no storage location for the cloud products.
+sources:
+  - url: https://go.dalet.com/hubfs/Legal%20Documents/Dalet-HostedServicesAddendum-WEB.pdf
+    updated_at: "2026-12-17"
+  - url: https://go.dalet.com/hubfs/Legal%20Documents/Dalet-Privacy%20Notice-June%202025.pdf
+    updated_at: "2026-12-17"
+  - url: https://www.dalet.com/legal/
+    updated_at: "2026-12-17"
+  - url: https://www.dalet.com/offices/
+    updated_at: "2026-12-17"
+  - url: https://www.dalet.com/news/accel-kkr-credit-partners-provides-growth-financing-to-dalet/
+    updated_at: "2026-12-17"

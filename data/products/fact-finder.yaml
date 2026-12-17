@@ -1,0 +1,52 @@
+id: fact-finder
+name: FACT-Finder
+brands:
+  - FactFinder
+categories:
+  - ecommerce
+types:
+  - site-search
+kind: service
+operator: omikron-data-quality-gmbh
+website: https://www.fact-finder.com
+description: Search, navigation and product discovery for online shops.
+hosting: [EU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://cdn.prod.website-files.com/6a68a2bf85242054f27afdee/6ac7bc495e8b993787800683_ff_subcontractors_10_2026.pdf
+        updated_at: "2026-12-17"
+  - org: hetzner
+    role: hosting
+    data: content
+    sources:
+      - url: https://cdn.prod.website-files.com/6a68a2bf85242054f27afdee/6ac7bc495e8b993787800683_ff_subcontractors_10_2026.pdf
+        updated_at: "2026-12-17"
+  - org: microsoft
+    role: hosting
+    data: content
+    sources:
+      - url: https://cdn.prod.website-files.com/6a68a2bf85242054f27afdee/6ac7bc495e8b993787800683_ff_subcontractors_10_2026.pdf
+        updated_at: "2026-12-17"
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://cdn.prod.website-files.com/6a68a2bf85242054f27afdee/6ac7bc495e8b993787800683_ff_subcontractors_10_2026.pdf
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The GDPR page says FactFinder is hosted in the EU, without naming a country. The October 2026 sub-processor list names Amazon Web Services (hosted cloud infrastructure), Hetzner and Microsoft (hosted cloud servers) and Google Cloud (hosted cloud data warehouse), among others; AI-based data enrichment and conversational commerce use further providers, including OpenAI, only with the customer's consent."
+sources:
+  - url: https://www.fact-finder.com/imprint
+    updated_at: "2026-12-17"
+  - url: https://www.fact-finder.com/privacy-policy
+    updated_at: "2026-12-17"
+  - url: https://www.fact-finder.com/gdpr
+    updated_at: "2026-12-17"
+  - url: https://cdn.prod.website-files.com/6a68a2bf85242054f27afdee/6ac7bc495e8b993787800683_ff_subcontractors_10_2026.pdf
+    updated_at: "2026-12-17"

@@ -1,0 +1,36 @@
+id: phrase
+name: Phrase
+brands:
+  - Memsource
+  - Phrase TMS
+  - Phrase Strings
+categories:
+  - ai
+types:
+  - translation-management
+kind: service
+operator: phrase-as
+website: https://phrase.com
+description: Localization platform with translation management and strings management.
+hosting:
+  - FR
+  - IE
+  - US
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Hosting of the services and data storage; EU data centers in France and Ireland, US data center in the USA.
+    sources:
+      - url: https://phrase.com/subprocessor-overview/
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The sub-processor overview lists AWS as hosting and data storage provider with an EU data center in France and Ireland and a US data center. Whether the customer picks the region is not stated.
+sources:
+  - url: https://phrase.com/subprocessor-overview/
+    updated_at: "2026-12-17"
+  - url: https://phrase.com/imprint/
+    updated_at: "2026-12-17"

@@ -1,0 +1,23 @@
+id: gentics-mesh
+name: Gentics Mesh
+categories:
+  - cms
+types:
+  - headless-cms
+kind: software
+operator: gentics-software
+website: https://github.com/gentics/mesh
+description: Headless CMS and content graph database with a GraphQL and REST API.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: Apache-2.0
+self_hostable: true
+data_export: unknown
+notes: The repository licenses the core under Apache-2.0 and the enterprise modules under BUSL-1.1.
+sources:
+  - url: https://github.com/gentics/mesh
+    updated_at: "2026-12-17"
+  - url: https://www.gentics.com/
+    updated_at: "2026-12-17"

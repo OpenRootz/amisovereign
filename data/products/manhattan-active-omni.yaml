@@ -1,0 +1,35 @@
+id: manhattan-active-omni
+name: Manhattan Active Omni
+brands:
+  - Manhattan Active Omni
+  - ActiveStore
+  - ActiveOrder
+categories:
+  - ecommerce
+types:
+  - order-management
+kind: service
+operator: manhattan-associates
+website: https://www.manh.com
+description: Cloud order management and omnichannel commerce software from Manhattan Associates.
+hosting: []
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    notes: ActivePlatform, which runs the Manhattan Active solutions, uses Google Cloud for its cloud infrastructure; no region is named.
+    sources:
+      - url: https://www.manh.com/en-gb/our-solutions/manhattan-active-platform
+        updated_at: "2026-12-17"
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The platform page says ActivePlatform, on which the Manhattan Active solutions run, uses Google Cloud for its infrastructure, without naming regions. The privacy policy covers the website and names no storage location for customer data.
+sources:
+  - url: https://www.manh.com/privacy-policy
+    updated_at: "2026-12-17"
+  - url: https://www.manh.com/
+    updated_at: "2026-12-17"
+  - url: https://www.manh.com/en-gb/our-solutions/manhattan-active-platform
+    updated_at: "2026-12-17"

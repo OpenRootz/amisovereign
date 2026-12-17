@@ -1,0 +1,30 @@
+id: trados-enterprise
+name: Trados Enterprise
+brands:
+  - RWS Language Cloud
+categories:
+  - ai
+types:
+  - translation-management
+kind: service
+operator: rws-holdings
+website: https://www.rws.com/language-weaver/trados-enterprise/
+description: Cloud translation management and CAT platform from RWS.
+hosting: [DE, CA]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.trados.com/faq/where-are-Trados-data-centers-located
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Runs on RWS Language Cloud. The Trados FAQ says Trados Cloud runs on AWS in Frankfurt (Germany) and Montreal (Canada), both of which support Trados Enterprise; data hosted in Canada stays in Canada with backups in AWS Calgary, data hosted in Germany stays in Europe with backups in AWS Ireland. The Trados privacy notice names RWS Holdings plc (England, 03002645) and its affiliates as provider; the contracting entity for subscriptions is not stated in the cited sources."
+sources:
+  - url: https://www.trados.com/faq/where-are-Trados-data-centers-located
+    updated_at: "2026-12-17"
+  - url: https://www.rws.com/legal/privacy/language-cloud-privacy-policy
+    updated_at: "2026-12-17"

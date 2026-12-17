@@ -1,0 +1,30 @@
+id: inriver
+name: Inriver
+categories:
+  - ecommerce
+types:
+  - product-information
+kind: service
+operator: inriver-ab
+website: https://www.inriver.com
+description: Cloud product information management platform.
+hosting: []
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.inriver.com/data-security/
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The data security page says the platform is part of the Microsoft Azure ecosystem; it names no region.
+sources:
+  - url: https://www.inriver.com/data-security/
+    updated_at: "2026-12-17"
+  - url: https://trust.inriver.com/
+    updated_at: "2026-12-17"
+  - url: https://www.inriver.com/privacy-policy
+    updated_at: "2026-12-17"

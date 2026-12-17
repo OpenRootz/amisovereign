@@ -1,0 +1,22 @@
+id: increff
+name: Increff
+categories:
+  - ecommerce
+types:
+  - order-management
+kind: service
+operator: nextscm-solutions-private-limited
+website: https://www.increff.com
+description: Retail planning, order management and warehouse software.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The digital security statement names no storage location or hosting provider for customer data; it says personal data collected in a GDPR-compliant country is processed only in GDPR-compliant regions."
+sources:
+  - url: https://www.increff.com/privacy-policy
+    updated_at: "2026-12-17"
+  - url: https://www.increff.com/digital-security
+    updated_at: "2026-12-17"

@@ -1,0 +1,15 @@
+id: coremedia-gmbh
+name: "CoreMedia GmbH"
+country: DE
+kind: company
+owners:
+  - org: opengate-capital
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://www.prnewswire.com/news-releases/coremedia-beschleunigt-wachstum-mit-mehrheitsbeteiligung-von-opengate-capital-897491671.html
+        updated_at: 2026-12-17
+website: https://www.coremedia.com
+notes: "Legal operator per the imprint, with its registered office in Hamburg. The imprint names no parent company."
+sources:
+  - url: https://www.coremedia.com/imprint
+    updated_at: 2026-12-17

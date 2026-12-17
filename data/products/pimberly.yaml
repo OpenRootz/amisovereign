@@ -1,0 +1,32 @@
+id: pimberly
+name: Pimberly
+categories:
+  - ecommerce
+types:
+  - product-information
+kind: service
+operator: pimberly-software-development-limited
+website: https://pimberly.com
+description: Product information management platform.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://pimberly.com/faq/
+        updated_at: "2026-12-17"
+      - url: https://pimberly.com/terms-and-conditions/
+        updated_at: "2026-12-17"
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The terms say Pimberly is hosted on Amazon Web Services, and the FAQ says product data is stored on Amazon EC2 and digital assets on Amazon S3, with backups in an Amazon S3 region in Ireland. The primary storage region is not stated. The privacy policy says personal data may be stored outside the UK through third-party providers."
+sources:
+  - url: https://pimberly.com/faq/
+    updated_at: "2026-12-17"
+  - url: https://pimberly.com/privacy-policy/
+    updated_at: "2026-12-17"
+  - url: https://pimberly.com/terms-and-conditions/
+    updated_at: "2026-12-17"

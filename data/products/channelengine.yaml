@@ -1,0 +1,30 @@
+id: channelengine
+name: ChannelEngine
+categories:
+  - ecommerce
+types:
+  - product-feeds
+kind: service
+operator: channelengine-com-bv
+website: https://www.channelengine.com
+description: Marketplace integration platform for connecting webshops and brands to online marketplaces.
+hosting: [EU]
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.channelengine.com/dpa-clients/
+        updated_at: "2026-12-17"
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The client DPA lists Microsoft Ireland Operations Limited as cloud infrastructure provider for hosting, storage and processing, with EU as location of processing. The privacy policy and security overview state no storage location.
+sources:
+  - url: https://www.channelengine.com/privacy-policy/
+    updated_at: "2026-12-17"
+  - url: https://www.channelengine.com/security
+    updated_at: "2026-12-17"
+  - url: https://www.channelengine.com/dpa-clients/
+    updated_at: "2026-12-17"

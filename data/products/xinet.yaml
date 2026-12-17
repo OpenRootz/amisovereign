@@ -1,0 +1,21 @@
+id: xinet
+name: Xinet
+brands: [Northplains, Xinet Fullpress]
+categories: [marketing]
+types: [digital-assets]
+kind: software
+operator: ignitetech
+website: https://ignitetech.ai/software-library/xinet/
+description: Installed digital asset management and prepress server software, formerly sold by Northplains and now listed in the IgniteTech software library.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "northplains.com redirects to the Xinet page of IgniteTech, which lists Xinet (Fullpress) in its software library under sales and marketing enablement; Northplains is no longer presented as a separate offer. IgniteTech is an ESW Capital Group company."
+sources:
+  - url: https://ignitetech.ai/software-library/xinet/
+    updated_at: 2026-12-17
+  - url: https://ignitetech.ai/about/
+    updated_at: 2026-12-17

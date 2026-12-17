@@ -123,6 +123,11 @@ export function checkDataset(ds: Dataset, today = new Date()): Issue[] {
       if (!ds.products[r]) err(where, `related product "${r}" does not exist`);
       else if (!(ds.products[r].related ?? []).includes(p.id)) warn(where, `related product "${r}" does not link back`);
     }
+    for (const e of p.extends ?? []) {
+      if (!ds.products[e]) err(where, `extended product "${e}" does not exist`);
+      else if (e === p.id) err(where, 'a product cannot extend itself');
+      else if (ds.products[e].extends?.length) err(where, `"${e}" is itself an add-on: extend the platform instead`);
+    }
     if (p.hosting_mode === 'customer-choice' && p.hosting.length === 0)
       warn(where, 'customer-choice hosting should list the countries on offer');
     // A bloc (e.g. EU) is allowed when the vendor names only the region, not the country.

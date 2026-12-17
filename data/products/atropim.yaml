@@ -1,0 +1,18 @@
+id: atropim
+name: AtroPIM
+categories: [ecommerce]
+types: [product-information]
+kind: software
+operator: atrocore-gmbh
+website: https://www.atropim.com
+description: Product information management software whose core is open source; additional modules are sold or rented on top.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+self_hostable: true
+data_export: unknown
+notes: "The site describes AtroPIM as free open-source software from AtroCore GmbH and says additional modules can be bought or rented. The licence of the core is not named on the page."
+sources:
+  - url: https://www.atropim.com/
+    updated_at: 2026-12-17

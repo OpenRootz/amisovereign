@@ -1,0 +1,17 @@
+id: unbabel-inc
+name: Unbabel Inc.
+country: US
+kind: company
+owners:
+  - org: transperfect
+    share: 100%
+    sources:
+      - url: https://www.transperfect.com/about/press/transperfect-solidifies-leadership-position-language-ai-acquiring-unbabel
+        updated_at: "2026-12-17"
+website: https://unbabel.com
+notes: Registered office San Francisco per the privacy policy. Acquired by TransPerfect in August 2025.
+sources:
+  - url: https://unbabel.com/privacy-policy/
+    updated_at: "2026-12-17"
+  - url: https://www.transperfect.com/about/press/transperfect-solidifies-leadership-position-language-ai-acquiring-unbabel
+    updated_at: "2026-12-17"

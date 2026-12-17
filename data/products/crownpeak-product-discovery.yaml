@@ -1,0 +1,51 @@
+id: crownpeak-product-discovery
+name: Crownpeak Product Discovery
+brands:
+  - Attraqt
+  - Fredhopper
+categories:
+  - ecommerce
+types:
+  - site-search
+kind: service
+operator: crownpeak-technology-inc
+website: https://www.crownpeak.com
+description: Product search, merchandising and recommendations for retailers, built on the Attraqt and Fredhopper technology.
+hosting:
+  - US
+  - SG
+  - AU
+  - IE
+  - BE
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.firstspirit.com/files/governance-center/privacy-hub/customer-data-hosting-locations.pdf
+        updated_at: "2026-12-17"
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.firstspirit.com/files/governance-center/privacy-hub/customer-data-hosting-locations.pdf
+        updated_at: "2026-12-17"
+      - url: https://www.firstspirit.com/files/governance-center/compliance-hub/crownpeak-sub-processor-list-2026.pdf
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Crownpeak bought Attraqt in 2022. Rezolve Ai announced its acquisition of Crownpeak in December 2025; the website footer now names Crownpeak as a Rezolve Ai company. Crownpeak's customer data hosting locations document says Fredhopper runs on AWS in one of US-West-1 (N. California), AP-Southeast-1 (Singapore), AP-Southeast-2 (Sydney) or EU-West-1 (Ireland), depending on the contract, and the Experience Orchestrator (Attraqt) on Google Cloud Europe-West 1 (St. Ghislain, Belgium). The privacy notice names Crownpeak Technology, Inc. (Denver) as controller.
+sources:
+  - url: https://www.firstspirit.com/files/governance-center/privacy-hub/customer-data-hosting-locations.pdf
+    updated_at: "2026-12-17"
+  - url: https://www.firstspirit.com/files/governance-center/compliance-hub/crownpeak-sub-processor-list-2026.pdf
+    updated_at: "2026-12-17"
+  - url: https://www.firstspirit.com/policies/privacy-policy/
+    updated_at: "2026-12-17"
+  - url: https://www.businesswire.com/news/home/20221206005845/en/Crownpeak-Finalizes-Acquisition-of-Attraqt-to-Expand-its-Digital-Experience-Portfolio-with-Product-Discovery-Capabilities
+    updated_at: "2026-12-17"
+  - url: https://finviz.com/news/241961/rezolve-ai-defines-the-future-of-commerce-with-acquisition-of-crownpeak
+    updated_at: "2026-12-17"

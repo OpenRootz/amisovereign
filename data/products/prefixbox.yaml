@@ -1,0 +1,22 @@
+id: prefixbox
+name: Prefixbox
+categories:
+  - ecommerce
+types:
+  - site-search
+kind: service
+operator: prefixbox-zrt
+website: https://prefixbox.com
+description: Hosted AI site search and autocomplete for webshops.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names no storage location for the site search service. The separate AI shopping assistant is hosted on Microsoft Azure in EU regions (Sweden Central and West Europe), per its privacy policy and terms."
+sources:
+  - url: https://www.prefixbox.com/en-us/ai-agent-privacy-policy
+    updated_at: "2026-12-17"
+  - url: https://prefixbox.com/privacy-policy/
+    updated_at: "2026-12-17"

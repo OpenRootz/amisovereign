@@ -1,0 +1,22 @@
+id: konakart
+name: KonaKart
+categories:
+  - ecommerce
+types:
+  - online-shop
+kind: software
+operator: ds-data-systems-uk
+website: https://www.konakart.com
+description: Java e-commerce platform with a free community edition and commercial editions.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+self_hostable: true
+data_export: unknown
+notes: The Community Edition licence from Zucchetti UK Ltd says the program is distributed free of charge and partly in source code under the GNU LGPL, with the parts shipped in binary format under its own terms. The newest version listed on the website is 9.6.0.0 (August 2022 per Wikipedia).
+sources:
+  - url: https://en.wikipedia.org/wiki/KonaKart
+    updated_at: "2026-12-17"
+  - url: https://web.archive.org/web/20260713182826/http://www.konakart.com/downloads/license/
+    updated_at: "2026-07-13"

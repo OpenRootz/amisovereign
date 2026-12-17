@@ -1,0 +1,20 @@
+id: kirby
+name: Kirby
+categories: [cms]
+types: [cms]
+kind: software
+operator: content-folder-gmbh-co-kg
+website: https://getkirby.com
+description: "File-based content management system that is licensed per production site."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "The source code is publicly visible, but Kirby is not free to use in production. Only some parts are MIT-licensed."
+sources:
+  - url: https://getkirby.com/license
+    updated_at: 2026-12-17
+  - url: https://getkirby.com/team
+    updated_at: 2026-12-17

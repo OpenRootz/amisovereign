@@ -2,6 +2,7 @@ id: surecart
 name: SureCart
 categories: [ecommerce]
 types: [shop-cart]
+extends: [wordpress]
 kind: service
 operator: surecart-inc
 website: https://surecart.com

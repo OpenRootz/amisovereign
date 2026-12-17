@@ -1,0 +1,35 @@
+id: hygraph
+name: "Hygraph"
+categories: [cms]
+types: [headless-cms]
+kind: service
+operator: hygraph-gmbh
+website: https://hygraph.com
+description: "Hosted GraphQL headless CMS with content APIs."
+hosting: [AU, BR, CA, DE, IN, JP, US, GB]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://hygraph.com/sub-processors
+        updated_at: 2026-12-17
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources:
+      - url: https://hygraph.com/sub-processors
+        updated_at: 2026-12-17
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The FAQ says projects are hosted on AWS. Shared-infrastructure projects pick one of nine data centres when created: Sydney, São Paulo, Montreal, Frankfurt, Mumbai, Tokyo, North Virginia, Oregon and London; dedicated-infrastructure projects can use any AWS region. Content and assets are cached and served from a global CDN. The sub-processor page says AWS stores customer content in the region the customer chooses."
+sources:
+  - url: https://hygraph.com/legal/privacy-policy
+    updated_at: 2026-12-17
+  - url: https://hygraph.com/sub-processors
+    updated_at: 2026-12-17
+  - url: https://hygraph.com/faq
+    updated_at: "2026-12-17"

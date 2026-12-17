@@ -1,0 +1,50 @@
+id: medusa-cloud
+name: Medusa Cloud
+categories:
+  - ecommerce
+types:
+  - online-shop
+kind: service
+operator: medusajs-inc
+website: https://medusajs.com
+description: Managed hosting platform for Medusa stores.
+hosting:
+  - US
+  - DE
+  - SG
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://docs.medusajs.com/cloud/projects
+        updated_at: "2026-12-17"
+      - url: https://medusajs.com/privacy-policy
+        updated_at: "2026-12-17"
+      - url: https://trust.medusajs.com/
+        updated_at: "2026-12-17"
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources:
+      - url: https://trust.medusajs.com/
+        updated_at: "2026-12-17"
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+related:
+  - medusa
+notes: The Cloud documentation lists three regions to choose from when creating a project, US East (us-east-1), Europe Central (eu-central-1) and Asia Southeast (ap-southeast-1), and says all deployments of a project stay in the selected region; these are AWS region names (Virginia, Frankfurt, Singapore). The privacy policy names AWS and Vercel as infrastructure providers. The trust centre lists AWS (compute, storage and networking), Neon (PostgreSQL databases) and Upstash (Redis) in the AWS regions us-east-1, eu-central-1 and ap-southeast-1, and Cloudflare for traffic routing, caching and storefront hosting.
+sources:
+  - url: https://medusajs.com/terms-of-service
+    updated_at: "2026-12-17"
+  - url: https://medusajs.com/
+    updated_at: "2026-12-17"
+  - url: https://docs.medusajs.com/cloud/projects
+    updated_at: "2026-12-17"
+  - url: https://medusajs.com/terms-of-service/dpa
+    updated_at: "2026-12-17"
+  - url: https://trust.medusajs.com/
+    updated_at: "2026-12-17"

@@ -1,0 +1,32 @@
+id: aprimo
+name: Aprimo
+categories: [marketing]
+types: [digital-assets]
+kind: service
+operator: aprimo
+website: https://www.aprimo.com
+description: Digital asset management and marketing operations platform for enterprise brands.
+hosting: [US, EU]
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://www.aprimo.com/dpa, updated_at: 2026-12-17 }]
+  - org: fastly-inc
+    role: cdn
+    data: content
+    sources: [{ url: https://www.aprimo.com/dpa, updated_at: 2026-12-17 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The DPA security measures say personal data is stored in the EU or US, and its sub-processor list names Microsoft as hosting provider with locations USA, Australia and/or EEA and Fastly as CDN. The security page says digital assets are stored in Azure Blob Storage with replication within the same continental region."
+sources:
+  - url: https://www.aprimo.com/dpa
+    updated_at: 2026-12-17
+  - url: https://www.aprimo.com/trust/security
+    updated_at: 2026-12-17
+  - url: https://www.aprimo.com/trust
+    updated_at: 2026-12-17
+  - url: https://www.aprimo.com/aprimo-privacy-notice
+    updated_at: 2026-12-17

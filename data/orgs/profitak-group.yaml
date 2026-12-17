@@ -1,0 +1,8 @@
+id: profitak-group
+name: Profitak group, s.r.o.
+country: CZ
+kind: company
+notes: "Brno company (ID 04423917). Per the Czech commercial register it is wholly owned by its managing director, a private individual."
+sources:
+  - url: "https://or.justice.cz/ias/ui/rejstrik-firma.vysledky?subjektId=910660&typ=PLATNY"
+    updated_at: "2026-12-17"

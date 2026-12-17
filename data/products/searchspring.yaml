@@ -1,0 +1,42 @@
+id: searchspring
+name: Searchspring
+brands:
+  - Athos Commerce
+categories:
+  - ecommerce
+types:
+  - site-search
+kind: service
+operator: b7-interactive-llc
+website: https://athoscommerce.com
+description: Site search, merchandising and product discovery for e-commerce, part of Athos Commerce.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://athoscommerce.com/legal/infrastructure-and-sub-processor-list/
+        updated_at: "2026-12-17"
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://athoscommerce.com/legal/infrastructure-and-sub-processor-list/
+        updated_at: "2026-12-17"
+  - org: microsoft
+    role: hosting
+    data: content
+    sources:
+      - url: https://athoscommerce.com/legal/infrastructure-and-sub-processor-list/
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The searchspring.com site redirects to athoscommerce.com. The privacy policy names B7 Interactive, LLC as the North American entity and says residents of Australia, Canada and India consent to storage of their data in the United States. The infrastructure list names Amazon Web Services, Google and Microsoft without storage regions.
+sources:
+  - url: https://athoscommerce.com/legal/infrastructure-and-sub-processor-list/
+    updated_at: "2026-12-17"
+  - url: https://athoscommerce.com/legal/privacy-policy/
+    updated_at: "2026-12-17"

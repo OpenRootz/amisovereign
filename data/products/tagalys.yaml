@@ -1,0 +1,39 @@
+id: tagalys
+name: Tagalys
+categories:
+  - ecommerce
+types:
+  - site-search
+kind: service
+operator: tagalys-inc
+website: https://www.tagalys.com
+description: Hosted search, merchandising and recommendations for online shops.
+hosting:
+  - US
+  - GB
+  - IN
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    notes: Core cloud hosting, storage and analytics.
+    sources:
+      - url: https://www.tagalys.com/pages/sub-processors
+        updated_at: "2026-12-17"
+  - org: aws
+    role: hosting
+    data: content
+    notes: Backup, file storage and content delivery.
+    sources:
+      - url: https://www.tagalys.com/pages/sub-processors
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The sub-processor list gives data centers for Google Cloud as USA, UK, India, and for AWS the same. The privacy policy says data may be processed in the United States and the EEA.
+sources:
+  - url: https://www.tagalys.com/pages/sub-processors
+    updated_at: "2026-12-17"
+  - url: https://www.tagalys.com/pages/privacy-policy
+    updated_at: "2026-12-17"

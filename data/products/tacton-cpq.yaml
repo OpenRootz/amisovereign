@@ -1,0 +1,32 @@
+id: tacton-cpq
+name: Tacton CPQ
+brands:
+  - Tacton
+categories:
+  - crm
+types:
+  - cpq
+kind: service
+operator: tacton-systems-ab
+website: https://www.tacton.com
+description: CPQ and configuration software for manufacturers of configurable products.
+hosting:
+  - IE
+  - US
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.tacton.com/legal-information/data-processing-agreement/
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The sub-processor list in the DPA gives the location of personal data processed by AWS as the Europe (Ireland) region and the US West (Oregon) region, and names Nordcloud in Sweden and Finland for cloud operations and support. It does not say which customers are served from which region.
+sources:
+  - url: https://www.tacton.com/legal-information/data-processing-agreement/
+    updated_at: "2026-12-17"
+  - url: https://www.tacton.com/
+    updated_at: "2026-12-17"

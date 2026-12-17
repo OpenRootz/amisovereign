@@ -2,6 +2,7 @@ id: parcel-panel
 name: Parcel Panel
 categories: [shipping]
 types: [parcel-tracking]
+extends: [shopify]
 kind: service
 operator: cwill-inc
 website: https://parcelpanel.com

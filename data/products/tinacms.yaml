@@ -1,0 +1,24 @@
+id: tinacms
+name: TinaCMS
+categories:
+  - cms
+types:
+  - headless-cms
+kind: software
+operator: ssw-usa
+website: https://tina.io
+description: Open source, Git-backed headless CMS with visual editing, developed by SSW.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: Apache-2.0
+self_hostable: true
+data_export: unknown
+related:
+  - tinacloud
+sources:
+  - url: https://github.com/tinacms/tinacms
+    updated_at: "2026-12-17"
+  - url: https://tina.io/
+    updated_at: "2026-12-17"

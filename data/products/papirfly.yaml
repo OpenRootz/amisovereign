@@ -1,0 +1,26 @@
+id: papirfly
+name: Papirfly
+categories: [marketing]
+types: [digital-assets]
+kind: service
+operator: papirfly-as
+website: https://www.papirfly.com
+description: Software for digital asset management and brand content creation with multichannel templates.
+hosting: ["NO", SE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.papirfly.com/privacy-policy
+        updated_at: 2026-12-17
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says the personal data will be stored in Sandnes, Norway (Lan-x, an operating system service provider) and in Stockholm, Sweden (Amazon Web Services). Papirfly absorbed the Adgistics business per its site. Customer data beyond personal data is not described separately."
+sources:
+  - url: https://www.papirfly.com/privacy-policy
+    updated_at: 2026-12-17
+  - url: https://www.papirfly.com/terms-of-use
+    updated_at: 2026-12-17

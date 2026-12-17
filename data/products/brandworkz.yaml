@@ -1,0 +1,20 @@
+id: brandworkz
+name: Brandworkz
+categories: [marketing]
+types: [digital-assets]
+kind: service
+operator: brandworkz-ltd
+website: https://www.brandworkz.com
+description: Brand management platform with digital asset management, templates and approval workflows.
+hosting: [EU, US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The data processing agreement says cloud hosting of the platform is provided by providers in the European Union and the United States, without naming them. It says Customer Data is not transferred outside the UK or the EEA unless conditions are met. Support is provided by sub-processors with staff in the United Kingdom and Australia, which is access rather than storage."
+sources:
+  - url: https://www.brandworkz.com/data-processing-agreement
+    updated_at: 2026-12-17
+  - url: https://www.brandworkz.com/privacy-policy
+    updated_at: 2026-12-17

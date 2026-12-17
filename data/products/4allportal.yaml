@@ -1,0 +1,26 @@
+id: 4allportal
+name: 4ALLPORTAL
+categories: [ecommerce, marketing]
+types: [product-information, digital-assets]
+kind: service
+operator: 4allportal-gmbh
+website: https://www.4allportal.com
+description: Central platform for product content combining digital asset management, product information and master data management.
+hosting: [DE, US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says the company website is hosted on its own server in Germany and names service providers for analytics and forms. It does not name where customer application data is stored. The deployment page says cloud customers store media on the vendor's servers in Germany and that cloud and hybrid servers are available in Germany and the US; the services page describes TÜV-certified servers in Germany. No hosting provider is named."
+sources:
+  - url: https://4allportal.com/dam-on-premise
+    updated_at: 2026-12-17
+  - url: https://4allportal.com/services
+    updated_at: 2026-12-17
+  - url: https://4allportal.com/imprint
+    updated_at: 2026-12-17
+  - url: https://4allportal.com/privacy
+    updated_at: 2026-12-17
+  - url: https://www.4allportal.com
+    updated_at: 2026-12-17

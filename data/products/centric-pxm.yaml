@@ -1,0 +1,32 @@
+id: centric-pxm
+name: Centric PXM
+categories: [ecommerce, marketing]
+types: [product-information, digital-assets]
+kind: service
+operator: centric-software
+website: https://www.centricsoftware.com
+description: "AI-powered product experience management software covering product information management, digital asset management, content syndication and digital shelf analytics."
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - { url: https://www.centricsoftware.com/legal/subprocessors, updated_at: 2026-12-17 }
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources:
+      - { url: https://www.centricsoftware.com/legal/subprocessors, updated_at: 2026-12-17 }
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy states that personal information is stored on servers in China and the United States. It names no storage location for customer data. The sub-processor list names Amazon Web Services EMEA SARL (Luxembourg) and SaSG GmbH & Co. KG (Germany) for hosting and Cloudflare Germany GmbH for CDN services for PXM (Contentserv); its location column gives the entity, not a data centre region."
+sources:
+  - url: https://www.centricsoftware.com/legal/privacy-policy
+    updated_at: 2026-12-17
+  - url: https://www.centricsoftware.com/
+    updated_at: 2026-12-17
+  - url: https://www.centricsoftware.com/legal/subprocessors
+    updated_at: 2026-12-17

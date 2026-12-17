@@ -2,6 +2,7 @@ id: atomic-returns
 name: "Atomic Returns"
 categories: [shipping]
 types: [returns]
+extends: [shopify]
 kind: service
 operator: atomic-returns
 website: https://www.atomicreturns.com

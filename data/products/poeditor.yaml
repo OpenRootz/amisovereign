@@ -1,0 +1,20 @@
+id: poeditor
+name: POEditor
+categories: [ai]
+types: [translation-management]
+kind: service
+operator: code-whale-inc
+website: https://poeditor.com
+description: Online translation and localisation management platform for software projects.
+hosting: [EU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says all data is stored in data centres in EU countries; the only personal data leaving the EU is the name and email sent to the US payment processor Stripe. It names no hosting provider or country."
+sources:
+  - url: https://poeditor.com/terms/privacy
+    updated_at: 2026-12-17
+  - url: https://poeditor.com/terms/
+    updated_at: 2026-12-17

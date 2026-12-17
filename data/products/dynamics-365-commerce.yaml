@@ -1,0 +1,24 @@
+id: dynamics-365-commerce
+name: Microsoft Dynamics 365 Commerce
+brands: [Dynamics 365 Commerce]
+categories: [ecommerce]
+types: [enterprise-shop]
+kind: service
+operator: microsoft
+website: https://dynamics.microsoft.com/commerce/overview/
+description: Cloud-based commerce platform of the Dynamics 365 suite for retail and omnichannel shops.
+hosting: [US, EU, FR, NO, ZA, CH, AE]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Microsoft stores Dynamics 365 customer data at rest in the macro-region geography the customer selects. Commerce headquarters runs on the finance and operations platform, whose deployment page lists the geographies United States, Europe, France, Norway, South Africa, Switzerland and United Arab Emirates. Each cloud Commerce Scale Unit is placed in an Azure datacentre the customer selects and synchronises with headquarters. Brazil South data may be replicated to South Central US for disaster recovery."
+sources:
+  - url: https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/deployment/deployment-options-geo
+    updated_at: 2026-12-17
+  - url: https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/deployment/retail-data-residency
+    updated_at: 2026-12-17
+  - url: https://learn.microsoft.com/en-us/dynamics365/get-started/data-residency
+    updated_at: 2026-12-17

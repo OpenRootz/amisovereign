@@ -1,0 +1,26 @@
+id: weaviate
+name: Weaviate
+categories:
+  - hosting
+  - ecommerce
+types:
+  - app-database
+  - site-search
+kind: software
+operator: weaviate-bv
+website: https://weaviate.io
+description: Open source vector database.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: BSD-3-Clause
+self_hostable: true
+data_export: unknown
+related:
+  - weaviate-cloud
+sources:
+  - url: https://github.com/weaviate/weaviate
+    updated_at: "2026-12-17"
+  - url: https://weaviate.io/privacy
+    updated_at: "2026-12-17"

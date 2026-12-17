@@ -1,0 +1,23 @@
+id: cloud-cms
+name: Cloud CMS
+brands: [Gitana]
+categories: [cms]
+types: [headless-cms]
+kind: service
+operator: gitana-software
+website: https://gitana.io
+description: Headless content management platform offered as a hosted cloud service.
+hosting: [US, DE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://gitana.io/security, updated_at: 2026-12-17 }]
+encryption: at-rest
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "The security page says services and data are hosted in Amazon Web Services facilities in Virginia (US) or Frankfurt (EU). It does not say whether customers can choose the region. Self-managed deployments run on the customer's own infrastructure."
+sources:
+  - url: https://gitana.io/security
+    updated_at: 2026-12-17

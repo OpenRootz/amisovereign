@@ -1,0 +1,24 @@
+id: salsify
+name: Salsify
+categories: [ecommerce]
+types: [product-information]
+kind: service
+operator: salsify
+website: https://www.salsify.com
+description: Product experience management (PXM) software for managing and syndicating product information.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.salsify.com/3party-service-providers-g6qr6253vbn", updated_at: "2026-12-17" }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Salsify's service provider list names Amazon Web Services as the hosting sub-processor for the PXM solution with data hosting location USA, so hosting is US. The separate Supplier Onboarding Solution is hosted in the European Union on Microsoft Azure, OVH and Scaleway."
+sources:
+  - url: https://www.salsify.com/privacy-policy
+    updated_at: 2026-12-17
+  - url: https://www.salsify.com/3party-service-providers-g6qr6253vbn
+    updated_at: "2026-12-17"

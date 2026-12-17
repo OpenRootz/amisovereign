@@ -1,0 +1,31 @@
+id: clerk-io
+name: Clerk.io
+categories:
+  - ecommerce
+types:
+  - shop-upsell
+kind: service
+operator: clerk-io-aps
+website: https://www.clerk.io
+description: Hosted search, recommendations and email marketing for online shops.
+hosting:
+  - DE
+  - IE
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Cloud hosting and storage, Frankfurt with backups in Ireland.
+    sources:
+      - url: https://trust.clerk.io/gdpr/sub-processors
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The sub-processor list gives AWS as EU (Frankfurt) with backups in EU (Ireland). Some other sub-processors such as email delivery and AI features are in the United States.
+sources:
+  - url: https://trust.clerk.io/gdpr/sub-processors
+    updated_at: "2026-12-17"
+  - url: https://trust.clerk.io/terms
+    updated_at: "2026-12-17"

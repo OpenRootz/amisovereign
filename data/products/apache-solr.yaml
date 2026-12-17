@@ -1,0 +1,24 @@
+id: apache-solr
+name: Apache Solr
+categories:
+  - ecommerce
+  - hosting
+types:
+  - site-search
+  - app-database
+kind: software
+operator: apache-software-foundation
+website: https://solr.apache.org
+description: Open source enterprise search platform built on Apache Lucene.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: full
+license: Apache-2.0
+self_hostable: true
+data_export: open-format
+sources:
+  - url: https://solr.apache.org/
+    updated_at: "2026-12-17"
+  - url: https://solr.apache.org/security.html
+    updated_at: "2026-12-17"

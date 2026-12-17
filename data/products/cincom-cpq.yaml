@@ -1,0 +1,21 @@
+id: cincom-cpq
+name: Cincom CPQ
+brands:
+  - Cincom
+categories:
+  - crm
+types:
+  - cpq
+kind: service
+operator: cincom-systems
+website: https://www.cincom.com
+description: Configure-price-quote software, offered hosted and on premises.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://www.cincom.com/privacy-policy/
+    updated_at: "2026-12-17"

@@ -1,0 +1,31 @@
+id: hawksearch
+name: HawkSearch
+categories:
+  - ecommerce
+types:
+  - site-search
+kind: service
+operator: bridgeline-digital-inc
+website: https://www.hawksearch.com
+description: Site search and product discovery for e-commerce and websites.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Bridgeline's annual report says it hosts its SaaS and managed hosting customers via Amazon Web Services; no region is named.
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1378590/000143774924038328/blin20240930_10k.htm
+        updated_at: "2026-12-17"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The terms say the site is owned and operated by Bridgeline Digital, Inc. The privacy policy covers the website and names no customer data storage location. Bridgeline's annual report for fiscal 2024 says it hosts its SaaS and managed hosting customers via Amazon Web Services, without naming regions.
+sources:
+  - url: https://www.hawksearch.com/terms-of-use
+    updated_at: "2026-12-17"
+  - url: https://www.iubenda.com/privacy-policy/63903694
+    updated_at: "2026-12-17"
+  - url: https://www.sec.gov/Archives/edgar/data/1378590/000143774924038328/blin20240930_10k.htm
+    updated_at: "2026-12-17"
