@@ -3,6 +3,7 @@ name: "Swap"
 brands: [Swap Commerce, Swap Returns & Exchanges]
 categories: [shipping]
 types: [returns, shipping-platform]
+extends: [shopify]
 kind: service
 operator: swap-commerce
 website: https://swap-commerce.com

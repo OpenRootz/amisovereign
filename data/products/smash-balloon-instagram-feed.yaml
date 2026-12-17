@@ -1,6 +1,7 @@
 id: smash-balloon-instagram-feed
 name: Smash Balloon Instagram Feed
 categories: [social]
+extends: [wordpress]
 kind: software
 operator: awesome-motive
 website: https://smashballoon.com/instagram-feed/

@@ -2,6 +2,7 @@ id: return-rabbit
 name: Return Rabbit
 categories: [shipping]
 types: [returns]
+extends: [shopify]
 kind: service
 operator: auctane
 website: https://www.returnrabbit.com

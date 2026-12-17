@@ -3,6 +3,7 @@ name: Cookie Notice
 brands: [Cookie Compliance]
 categories: [consent]
 types: [consent-management]
+extends: [wordpress]
 kind: service
 operator: hu-manity-rights-inc
 website: https://hu-manity.co

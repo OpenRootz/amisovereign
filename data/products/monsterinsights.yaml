@@ -2,6 +2,7 @@ id: monsterinsights
 name: MonsterInsights
 categories: [analytics]
 types: [wp-analytics]
+extends: [wordpress]
 kind: software
 operator: awesome-motive
 website: https://www.monsterinsights.com

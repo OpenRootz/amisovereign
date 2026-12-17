@@ -4,6 +4,7 @@ categories:
   - marketing
 types:
   - customer-reviews
+extends: [shopify]
 kind: service
 operator: okendo-pty-ltd
 website: https://www.okendo.io

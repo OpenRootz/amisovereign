@@ -1,6 +1,7 @@
 id: newspack
 name: Newspack
 categories: [cms]
+extends: [wordpress]
 kind: software
 operator: automattic
 website: https://newspack.com

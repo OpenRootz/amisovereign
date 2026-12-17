@@ -2,6 +2,7 @@ id: judge-me
 name: Judge.me
 categories: [marketing]
 types: [customer-reviews]
+extends: [shopify]
 kind: service
 operator: judge-me-ltd
 website: https://judge.me

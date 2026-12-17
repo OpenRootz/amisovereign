@@ -2,6 +2,7 @@ id: ewww-image-optimizer
 name: "EWWW Image Optimizer"
 categories: [fonts-media]
 types: [wp-images]
+extends: [wordpress]
 kind: software
 operator: exactly-www
 website: https://ewww.io

@@ -1,6 +1,7 @@
 id: jetpack
 name: Jetpack
 categories: [cms]
+extends: [wordpress]
 kind: software
 operator: automattic
 website: https://jetpack.com

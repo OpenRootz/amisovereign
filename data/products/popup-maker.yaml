@@ -2,6 +2,7 @@ id: popup-maker
 name: "Popup Maker"
 categories: [marketing]
 types: [popups]
+extends: [wordpress]
 kind: software
 operator: code-atlantic
 website: https://wppopupmaker.com

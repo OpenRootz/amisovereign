@@ -2,6 +2,7 @@ id: gravity-forms
 name: Gravity Forms
 categories: [forms]
 types: [wp-forms]
+extends: [wordpress]
 kind: software
 operator: rocketgenius
 website: https://www.gravityforms.com

@@ -2,6 +2,7 @@ id: craft-commerce
 name: "Craft Commerce"
 categories: [ecommerce]
 types: [online-shop]
+extends: [craft-cms]
 kind: software
 operator: pixel-and-tonic
 website: https://craftcms.com/commerce

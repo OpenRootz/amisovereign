@@ -2,6 +2,7 @@ id: elevar
 name: Elevar
 categories: [analytics]
 types: [shop-tracking]
+extends: [shopify]
 kind: service
 operator: elevar-design-group
 website: https://www.elevar.com

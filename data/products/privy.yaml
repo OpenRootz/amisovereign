@@ -2,6 +2,7 @@ id: privy
 name: Privy
 categories: [marketing, email-sending]
 types: [shop-marketing, popups, newsletter]
+extends: [shopify]
 kind: service
 operator: privy
 website: https://www.privy.com

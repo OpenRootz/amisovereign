@@ -3,6 +3,7 @@ name: WPForms
 brands: [WPForms Lite]
 categories: [forms]
 types: [wp-forms]
+extends: [wordpress]
 kind: software
 operator: awesome-motive
 website: https://wpforms.com

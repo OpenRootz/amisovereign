@@ -3,6 +3,7 @@ name: Digify
 brands: [Digify - Digital Downloads, Trustio Digital Downloads, Madgic Digify]
 categories: [ecommerce]
 types: [digital-products]
+extends: [shopify]
 kind: service
 operator: icommerce-viet-nam-co-ltd
 website: https://apps.shopify.com/madgic-digify

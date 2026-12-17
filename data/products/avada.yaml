@@ -3,6 +3,7 @@ name: Avada
 brands: [Avada Commerce, Avada Shopify apps]
 categories: [ecommerce]
 types: [shop-upsell]
+extends: [shopify]
 kind: service
 operator: avada-commerce-pte-ltd
 website: https://avada.io

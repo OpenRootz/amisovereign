@@ -2,6 +2,7 @@ id: wpml
 name: WPML
 categories: [cms]
 types: [site-translation]
+extends: [wordpress]
 kind: software
 operator: onthegosystems-limited
 website: https://wpml.org

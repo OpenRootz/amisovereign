@@ -2,6 +2,7 @@ id: rebuy
 name: Rebuy
 categories: [ecommerce]
 types: [shop-upsell]
+extends: [shopify]
 kind: service
 operator: rebuy
 website: https://www.rebuyengine.com

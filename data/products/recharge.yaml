@@ -2,6 +2,7 @@ id: recharge
 name: Recharge
 categories: [ecommerce]
 types: [shop-subscriptions]
+extends: [shopify]
 kind: service
 operator: recharge-payments
 website: https://getrecharge.com

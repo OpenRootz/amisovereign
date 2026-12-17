@@ -1,6 +1,7 @@
 id: pixelyoursite
 name: PixelYourSite
 categories: [marketing, analytics]
+extends: [wordpress]
 kind: software
 operator: minimal-work-srl
 website: https://www.pixelyoursite.com

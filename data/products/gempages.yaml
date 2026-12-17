@@ -2,6 +2,7 @@ id: gempages
 name: "GemPages"
 categories: [ecommerce]
 types: [shop-page-builder]
+extends: [shopify]
 kind: service
 operator: gemcommerce
 website: https://gempages.net
