@@ -3,16 +3,13 @@ name: AL Advisors Management, Inc.
 country: US
 kind: company
 owners:
-  - org: venture-hacks
-    share: "presumed majority (Wikipedia infobox only; no primary source documented; AngelList site footer names only AL Advisors Management Inc.)"
-    certainty: presumed
+  - org: al-venture
+    share: "75% or more (SEC Form ADV, Schedule B of AngelList Asset Management, LLC)"
     sources:
-      - url: https://en.wikipedia.org/wiki/AngelList
-        updated_at: 2026-11-26
-      - url: https://www.angellist.com
-        updated_at: 2026-12-05
+      - url: https://reports.adviserinfo.sec.gov/reports/ADV/330361/PDF/330361.pdf
+        updated_at: 2026-12-17
 website: https://www.angellist.com
-notes: "Contracting party in AngelList's terms and master services agreement; the legal name 'AL Advisors Management, Inc.' (with comma) appears in those documents and the site footer. State of incorporation not stated in the cited sources (Delaware unconfirmed). Country US remains assumed from AngelList being a San Francisco company."
+notes: "Contracting party in AngelList's terms and master services agreement; the legal name 'AL Advisors Management, Inc.' (with comma) appears in those documents and the site footer. The terms are governed by Delaware law; the state of incorporation is not stated in the cited sources. SEC Form ADV lists AL Venture, LLC as a shareholder of 75% or more since August 2017. Country US remains assumed from AngelList being a San Francisco company."
 sources:
   - url: https://venture.angellist.com/terms
     updated_at: 2026-11-26

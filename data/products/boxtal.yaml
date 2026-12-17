@@ -6,15 +6,22 @@ kind: service
 operator: boxtal
 website: https://www.boxtal.com
 description: Multi-carrier shipping SaaS for e-commerce and logistics, based in France.
-hosting: []
-dependencies: []
+hosting: [IE]
+hosting_mode: fixed
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://legal.boxtal.com/fr/fr/mentions-legales", updated_at: 2026-12-17 }]
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Sub-processors are not documented and no sub-processor list is published. The boxtal.com websites are hosted in Ireland, which covers the marketing sites rather than product data. Hosting is not recorded."
+notes: "The legal notice says 'Les sites internet boxtal.com sont hébergés en Irlande, pays de l'Union Européenne, par : Amazon Web Services LLC'; the shipping platform runs on boxtal.com. No sub-processor list is published."
 sources:
   - url: https://www.boxtal.com/
     updated_at: 2026-12-01
   - url: https://legal.boxtal.com/fr/fr/politique-confidentialite
     updated_at: 2026-12-01
+  - url: https://legal.boxtal.com/fr/fr/mentions-legales
+    updated_at: 2026-12-17

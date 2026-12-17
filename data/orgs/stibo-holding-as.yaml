@@ -4,10 +4,10 @@ country: DK
 kind: company
 owners:
   - org: stibo-foundation
-    share: "presumed majority (per a secondary source the group is wholly owned by the foundation; no stake percentage stated)"
+    share: "presumed majority (the group's website says Stibo is 100% owned by the Stibo Foundation; the stake in Stibo Holding A/S itself is not stated)"
     certainty: presumed
     sources:
-      - url: https://stibo.com/stibo-establishes-a-new-board-structure
+      - url: https://www.stibo.com/
         updated_at: 2026-12-17
 website: https://www.stibo.com
 notes: "Immediate owner of the Stibo operating groups per the 2024-25 annual report."

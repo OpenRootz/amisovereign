@@ -3,9 +3,9 @@ name: Moodle Pty Ltd
 country: AU
 kind: company
 website: https://moodle.com
-notes: "Legal entity Moodle Pty Ltd: the Moodle site states the Moodle wordmark and logos are trademarks of Moodle Pty Ltd or its related affiliates. Australian proprietary company; city not confirmed. Leads the Moodle Project."
+notes: "Legal entity Moodle Pty Ltd: the Moodle site states the Moodle wordmark and logos are trademarks of Moodle Pty Ltd or its related affiliates. Australian proprietary company; its privacy notice gives a postal address (PO Box) in West Perth, Western Australia, and describes Moodle as the company at the heart of the open source Moodle Project."
 sources:
   - url: https://en.wikipedia.org/wiki/Moodle
     updated_at: 2026-11-25
-  - url: https://moodle.com/legal/
-    updated_at: 2026-11-26
+  - url: https://moodle.com/privacy-notice/
+    updated_at: 2026-12-17

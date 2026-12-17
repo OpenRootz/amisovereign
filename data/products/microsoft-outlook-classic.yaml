@@ -1,0 +1,26 @@
+id: microsoft-outlook-classic
+name: Classic Outlook for Windows
+brands: [Outlook (classic), Outlook for Microsoft 365, Outlook 2024, Outlook 2021]
+categories: [email-client]
+types: [email-client]
+kind: software
+operator: microsoft
+website: https://support.microsoft.com/outlook/getstarted/feature-comparison-between-new-outlook-and-classic-outlook
+description: Microsoft's desktop email client for Windows, part of Office and Microsoft 365 Apps, which keeps mail in local data files.
+hosting: []
+dependencies: []
+encryption: transport
+open_source: none
+self_hostable: true
+data_export: proprietary
+related: [microsoft-outlook]
+notes: "Connects directly to the user's mail server over POP, IMAP or Exchange. Per Microsoft, POP accounts store mail in Outlook Data Files (.pst) in the Documents\\Outlook Files folder, and IMAP, Exchange and Outlook.com accounts in Offline Outlook Data Files (.ost) under AppData\\Local\\Microsoft\\Outlook; mail, contacts and calendar can be exported to .pst. Supports COM add-ins and VBA macros. Microsoft dependencies: the Office licensing service that confirms the licence cannot be turned off, and connected experiences (for example Suggested replies, Editor, Office add-ins) send data to Microsoft services; users or admins can turn most of them off, and mailbox sync keeps working when they are off."
+sources:
+  - url: https://support.microsoft.com/outlook/getstarted/feature-comparison-between-new-outlook-and-classic-outlook
+    updated_at: 2026-12-17
+  - url: https://support.microsoft.com/en-us/outlook/create-an-outlook-data-file-pst-to-save-your-information
+    updated_at: 2026-12-17
+  - url: https://support.microsoft.com/en-us/office/export-emails-contacts-and-calendar-items-to-outlook-using-a-pst-file-14252b52-3075-4e9b-be4e-ff9ef1068f91
+    updated_at: 2026-12-17
+  - url: https://learn.microsoft.com/en-us/microsoft-365-apps/privacy/connected-experiences
+    updated_at: 2026-12-17

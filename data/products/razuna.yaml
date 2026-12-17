@@ -6,7 +6,8 @@ kind: service
 operator: razuna
 website: https://razuna.com
 description: Cloud digital asset management with AI search, a free plan and white-label options.
-hosting: []
+hosting: [US, EU]
+hosting_mode: customer-choice
 dependencies:
   - org: aws
     role: hosting
@@ -28,8 +29,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Razuna was once open source; the current service is hosted. The company site says customers can choose a US or EU region, without naming a provider or city; the privacy policy says data entered is transferred to the United States. The security page names Amazon, DigitalOcean, LiquidWeb and Hetzner as data centre providers (and InMotion elsewhere on the page), without locations. The GDPR page says that, as of May 2023, the hosted edition could not be located in Europe while dedicated cloud servers could, and that a European data centre for the hosted edition was planned; the site footer links separate US and EU status pages."
+notes: "Razuna was once open source; the current service is hosted. The home and pricing pages say data is stored in data centres in the region the customer chooses, the USA or the EU, without naming a provider or city; the privacy policy says data entered is transferred to the United States. The security page names Amazon, DigitalOcean, LiquidWeb and Hetzner as data centre providers (and InMotion elsewhere on the page), without locations. The GDPR page says that, as of May 2023, the hosted edition could not be located in Europe while dedicated cloud servers could, and that a European data centre for the hosted edition was planned; the site footer links separate US and EU status pages."
 sources:
+  - url: https://razuna.com/
+    updated_at: 2026-12-17
+  - url: https://razuna.com/pricing/
+    updated_at: 2026-12-17
   - url: https://razuna.com/security/
     updated_at: 2026-12-17
   - url: https://razuna.com/gdpr/

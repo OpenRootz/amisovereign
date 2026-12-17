@@ -6,13 +6,21 @@ kind: service
 operator: webshipper
 website: https://webshipper.io
 description: Cloud shipping and delivery management platform for e-commerce, from Denmark, owned by nShift since 2021.
-hosting: []
-dependencies: []
+hosting: [IE]
+hosting_mode: fixed
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: AWS Ireland Ltd, cloud hosting partner, location Ireland.
+    sources: [{ url: https://nshift.com/hubfs/nShift/legal/nShift-dps.pdf, updated_at: 2026-12-17 }]
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Hosting and sub-processors are not stated in the cited sources. Hosting locations are not documented in public sources."
+notes: "nShift's sub-processor list for nShift Ship, Track, Returns and Webshipper names AWS Ireland Ltd as cloud hosting partner, with location of processing Ireland."
 sources:
   - url: https://www.marlinequity.com/news/marlin-portfolio-company-nshift-acquires-webshipper
+    updated_at: 2026-12-17
+  - url: https://nshift.com/hubfs/nShift/legal/nShift-dps.pdf
     updated_at: 2026-12-17

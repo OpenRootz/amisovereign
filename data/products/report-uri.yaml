@@ -6,14 +6,24 @@ operator: report-uri-ltd
 website: https://report-uri.com
 description: Hosted collector for browser security reports (CSP, Reporting API, security headers).
 hosting: []
-dependencies: []
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: Microsoft Azure for core application storage and database services.
+    sources: [{ url: https://report-uri.com/home/privacy_policy, updated_at: 2026-12-17 }]
+  - org: digitalocean
+    role: hosting
+    data: content
+    notes: Digital Ocean for core application processing.
+    sources: [{ url: https://report-uri.com/home/privacy_policy, updated_at: 2026-12-17 }]
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Operated by Report URI Ltd (UK). Founded 2014 by an individual; no company owner recorded. The privacy policy names Digital Ocean for core application processing and Microsoft Azure for core application storage and database services, with no regions stated. Because these providers appear only in that policy, the DigitalOcean and Microsoft dependencies are not recorded. Hosting is not recorded."
+notes: "Operated by Report URI Ltd (UK). Founded 2014 by an individual; no company owner recorded. The privacy policy names Digital Ocean for core application processing and Microsoft Azure for core application storage and database services, with no regions stated. It says that, other than Stripe Payments Europe and Xero, these providers operate outside the UK or EEA, without naming a country. Hosting is not recorded."
 sources:
   - url: https://report-uri.io/home/about
     updated_at: 2026-12-01
-  - url: https://report-uri.io/home/privacy_policy
-    updated_at: 2026-12-02
+  - url: https://report-uri.com/home/privacy_policy
+    updated_at: 2026-12-17

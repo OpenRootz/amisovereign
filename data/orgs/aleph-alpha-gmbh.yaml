@@ -2,10 +2,17 @@ id: aleph-alpha-gmbh
 name: "Aleph Alpha GmbH"
 country: DE
 kind: company
+owners:
+  - org: cohere
+    share: "presumed 100% (combination agreement signed 16 September 2026; closing pending regulatory approval)"
+    certainty: presumed
+    sources:
+      - url: https://thenextweb.com/news/cohere-aleph-alpha-definitive-agreement-transatlantic-sovereign-ai
+        updated_at: 2026-12-17
+      - url: https://siliconangle.com/2026/09/16/cohere-and-aleph-alpha-agree-to-merge-in-reported-20b-deal/
+        updated_at: 2026-12-14
 website: https://aleph-alpha.com
-notes: "Heidelberg, Mannheim register HRB 732804. Cohere and Aleph Alpha signed a combination agreement on 16 September 2026; no source cited here confirms closing, so no owner is recorded."
+notes: "Heidelberg, Mannheim register HRB 732804. Cohere and Aleph Alpha signed a definitive combination agreement on 16 September 2026; the combined company is to operate globally as Cohere, with headquarters in Toronto and Berlin. The deal still needs final regulatory approval and was expected to close later in 2026, hence presumed."
 sources:
   - url: https://aleph-alpha.com/impressum/
-    updated_at: 2026-12-14
-  - url: https://siliconangle.com/2026/09/16/cohere-and-aleph-alpha-agree-to-merge-in-reported-20b-deal/
     updated_at: 2026-12-14

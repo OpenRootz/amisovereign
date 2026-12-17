@@ -3,7 +3,9 @@ name: Zucchetti Group
 country: IT
 kind: company
 website: https://www.zucchetti.com
-notes: Italian software group; parent of DS Data Systems UK Ltd per Wikipedia. Its own owner is not documented in the cited sources.
+notes: Italian software group. The KonaKart company page says it acquired a controlling stake in Zucchetti UK Limited, the KonaKart developer that Wikipedia still names DS Data Systems UK Ltd, in September 2017. Its own owner is not documented in the cited sources.
 sources:
+  - url: https://web.archive.org/web/20260710233359/https://www.konakart.com/about-us/company/
+    updated_at: "2026-07-10"
   - url: https://en.wikipedia.org/wiki/KonaKart
     updated_at: "2026-12-17"

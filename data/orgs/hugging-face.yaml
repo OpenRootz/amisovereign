@@ -2,12 +2,19 @@ id: hugging-face
 name: Hugging Face, Inc.
 country: US
 kind: company
+owners:
+  - org: nvidia
+    share: "presumed 100% (agreement signed 2 September 2026; closing expected in the first half of 2027)"
+    certainty: presumed
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000078/nvda-20260902.htm
+        updated_at: 2026-12-17
+      - url: https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/
+        updated_at: 2026-12-17
 website: https://huggingface.co
-notes: "New York City. French EU establishment Hugging Face SAS (Paris). NVIDIA announced on 3 September 2026 an agreement to acquire Hugging Face for about USD 12.93 billion; the deal is pending and not yet closed, so no owner is recorded."
+notes: "New York City. French EU establishment Hugging Face SAS (Paris). NVIDIA signed a definitive agreement on 2 September 2026 (announced 3 September) to acquire Hugging Face for about USD 11.9 billion payable to stockholders plus up to about USD 1.0 billion in retention awards. Per NVIDIA's filing, closing is expected in the first half of 2027, subject to regulatory approvals, hence presumed."
 sources:
   - url: https://huggingface.co/privacy
     updated_at: 2026-11-25
   - url: https://en.wikipedia.org/wiki/Hugging_Face
     updated_at: 2026-11-25
-  - url: https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/
-    updated_at: 2026-11-26

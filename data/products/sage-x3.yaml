@@ -6,22 +6,27 @@ kind: service
 operator: sage-group
 website: https://www.sage.com/en-gb/sage-business-cloud/sage-x3/
 description: Mid-market ERP for manufacturing and distribution, offered as fully managed SaaS, private cloud or on-premise.
-hosting: []
+hosting: [US, IE]
+hosting_mode: fixed
 dependencies:
   - org: aws
     role: hosting
     data: content
-    notes: "Sage's customer due diligence page lists Amazon Web Services for X3 data hosting and cloud infrastructure, with hosting location shown as USA. X3 SaaS is rolled out region by region (Sage Community Hub), so other hosting locations are not confirmed."
-    sources: [{ url: "https://www.sage.com/en-us/trust-security/privacy/customer-due-diligence/", updated_at: 2026-11-25 }]
+    notes: "Sage's customer due diligence pages list Amazon Web Services for Sage X3 data hosting and cloud infrastructure: USA on the US page, Ireland on the UK page."
+    sources:
+      - { url: "https://web.archive.org/web/20250915123940/https://www.sage.com/en-us/trust-security/privacy/customer-due-diligence/", updated_at: 2025-09-15 }
+      - { url: "https://web.archive.org/web/20251013100105/https://www.sage.com/en-gb/trust-security/privacy/customer-due-diligence/", updated_at: 2025-10-13 }
 encryption: unknown
 open_source: none
 self_hostable: true
 data_export: unknown
-notes: "Cloud-first positioning; on-premise and private-cloud deployments are offered per Sage's pages. SaaS hosting is on AWS per Sage's sub-processor table (USA listed). Other SaaS countries are not confirmed, so hosting is not recorded. Third-party hosts (e.g. Cloud at Work) also operate X3, outside Sage's own SaaS. The AWS rows in Sage's customer due diligence page cover banking, compliance and payment services, not X3 by name."
+notes: "Cloud-first positioning; on-premise and private-cloud deployments are offered per Sage's pages. Sage's UK customer due diligence page lists 'Sage X3 | Amazon Web Services, Inc | USA | Ireland | Data hosting and cloud infrastructure', and the US page gives USA as hosting location; the hosting region depends on the Sage country entity. Third-party hosts (e.g. Cloud at Work) also operate X3, outside Sage's own SaaS."
 sources:
   - url: https://www.sage.com/en-gb/sage-business-cloud/sage-x3/industry/
     updated_at: 2026-11-25
   - url: https://www.sage.com/en-us/sage-business-cloud/x3/
     updated_at: 2026-11-25
-  - url: https://www.sage.com/en-us/trust-security/privacy/customer-due-diligence/
-    updated_at: 2026-11-25
+  - url: https://web.archive.org/web/20250915123940/https://www.sage.com/en-us/trust-security/privacy/customer-due-diligence/
+    updated_at: 2025-09-15
+  - url: https://web.archive.org/web/20251013100105/https://www.sage.com/en-gb/trust-security/privacy/customer-due-diligence/
+    updated_at: 2025-10-13

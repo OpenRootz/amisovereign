@@ -6,21 +6,48 @@ kind: service
 operator: amplience-uk-limited
 website: https://www.amplience.com
 description: Commerce content and digital experience platform for managing product content, digital assets and storefront media.
-hosting: []
+hosting: [IE, DE]
+hosting_mode: fixed
 dependencies:
   - org: aws
     role: hosting
     data: content
-    sources: [{ url: "https://amplience.com/legal/", updated_at: 2026-12-05 }]
+    notes: "Cloud hosting, Ireland and Germany"
+    sources: [{ url: "https://amplience.com/legal/", updated_at: 2026-12-17 }]
+  - org: mongodb
+    role: hosting
+    data: content
+    notes: "MongoDB Atlas, cloud database hosting, Ireland"
+    sources: [{ url: "https://amplience.com/legal/", updated_at: 2026-12-17 }]
+  - org: ibm
+    role: hosting
+    data: content
+    notes: "IBM DataStax Astra DB, cloud database hosting, Ireland"
+    sources: [{ url: "https://amplience.com/legal/", updated_at: 2026-12-17 }]
+  - org: akamai
+    role: cdn
+    data: content
+    notes: "Content delivery, global"
+    sources: [{ url: "https://amplience.com/legal/", updated_at: 2026-12-17 }]
+  - org: cloudflare
+    role: cdn
+    data: content
+    notes: "Content delivery and security, global"
+    sources: [{ url: "https://amplience.com/legal/", updated_at: 2026-12-17 }]
+  - org: fastly-inc
+    role: cdn
+    data: content
+    notes: "Content delivery, global"
+    sources: [{ url: "https://amplience.com/legal/", updated_at: 2026-12-17 }]
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Operator is Amplience UK Limited per the legal page; Amplience Inc. (Delaware) is the contracting entity for the Americas. Owner is not stated: the about and legal pages name no investor, and board affiliations on the about page are not stated as ownership. The legal page (amplience.com/legal/) has a sub-processor table listing AWS for 'Cloud Hosting' with 'Processing Location: Ireland, Germany'. The column is headed Processing Location, which may also describe storage, but processing is not treated as storage, so hosting is not recorded. AWS is recorded as hosting provider."
+notes: "Operator is Amplience UK Limited per the legal page; Amplience Inc. (Delaware) is the contracting entity for the Americas. Owner is not stated: the about and legal pages name no investor, and board affiliations on the about page are not stated as ownership. The sub-processor list (effective 10 September 2025) names AWS for 'Cloud Hosting' in Ireland and Germany, MongoDB Atlas and IBM DataStax Astra DB for 'Cloud Database Hosting' in Ireland, and Akamai, Cloudflare and Fastly for global content delivery."
 sources:
   - url: https://www.amplience.com/legal
     updated_at: 2026-12-01
   - url: https://www.amplience.com/about-us
     updated_at: 2026-12-01
   - url: https://amplience.com/legal/
-    updated_at: 2026-12-05
+    updated_at: 2026-12-17

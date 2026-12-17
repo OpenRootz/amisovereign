@@ -10,9 +10,13 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: none
-self_hostable: false
+self_hostable: true
 data_export: unknown
-notes: "The deployment model is not documented; a separate abas cloud offering may exist. abas has been part of Forterro since the 2019 acquisition."
+notes: "abas ERP can run on the customer's own servers or in a private cloud under its control; abas also offers a hosted Cloud Edition. abas has been part of Forterro since the 2019 acquisition."
 sources:
   - url: https://forterro.com/en/news/forterro-acquires-abas
     updated_at: 2026-11-25
+  - url: https://abas-erp.com/en/faq/what-hardware-required-implement-erp-system
+    updated_at: 2026-12-17
+  - url: https://abas-erp.com/en/faq/abas-erp-available-cloud-hosting
+    updated_at: 2026-12-17

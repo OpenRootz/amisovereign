@@ -10,9 +10,9 @@ hosting: []
 dependencies: []
 encryption: transport
 open_source: none
-self_hostable: false
+self_hostable: true
 data_export: unknown
-notes: Works with third-party accounts over IMAP and OAuth; mailbox data is held by the provider, not by Apple. Apple does not route third-party accounts through iCloud.
+notes: "Runs on the user's device and works with third-party accounts over IMAP and OAuth; mailbox data is held by the provider, not by Apple. Apple does not route third-party accounts through iCloud."
 sources:
   - url: https://support.apple.com/en-gw/102088
-    updated_at: 2026-11-25
+    updated_at: 2026-12-17

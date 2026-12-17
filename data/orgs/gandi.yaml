@@ -2,8 +2,17 @@ id: gandi
 name: Gandi SAS
 country: FR
 kind: company
+owners:
+  - org: your-online
+    share: "parent (merged with Total Webhosting Solutions B.V. into Your.Online in February 2023; stake not stated)"
+    certainty: presumed
+    sources:
+      - url: https://your.online/gandi-tws-join-forces-to-form-your-online/
+        updated_at: 2026-12-17
+      - url: https://your.online/
+        updated_at: 2026-12-17
 website: https://www.gandi.net
-notes: "Paris-based. Acquired in February 2023 by Total Webhosting Solutions B.V. (TWS) and merged into the Your.Online brand (press release). The press release names no controlling shareholder, so no owner is recorded. Montefiore Investment acquired Gandi in 2019 (Wikipedia, historical)."
+notes: "Paris-based. In February 2023 Gandi SAS and Total Webhosting Solutions B.V. (TWS) announced their merger and the creation of Your.Online; Gandi remains autonomous and is listed among the Your.Online brands. The release states no stake. Montefiore Investment acquired Gandi in 2019 (Wikipedia, historical)."
 sources:
   - url: https://en.wikipedia.org/wiki/Gandi
     updated_at: 2026-12-01

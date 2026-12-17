@@ -14,6 +14,7 @@ encryption: unknown
 open_source: none
 self_hostable: true
 data_export: unknown
+related: [squiz-dxp]
 notes: Squiz staff stated in 2014 that Matrix is released under version 2 of the GNU GPL, while access to the code repository for version 5 and later is limited to paying customers and partners; a current public licence statement is not covered by the cited sources. For the hosted Squiz DXP, the security overview says it runs on AWS behind Squiz Edge on Cloudflare, and customers using Squiz-managed AWS hosting choose a single region in the United Kingdom, North America or Australia, where sensitive data is stored and processed.
 sources:
   - url: https://www.companiesintheuk.co.uk/company/squiz-uk/control

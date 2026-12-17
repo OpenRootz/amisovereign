@@ -6,17 +6,22 @@ kind: service
 operator: doofinder-sl
 website: https://www.doofinder.com
 description: Site search and product discovery service for e-commerce shops.
-hosting: []
-dependencies: []
+hosting: [IE, US]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://support.doofinder.com/faq/ai-assistant", updated_at: 2026-12-17 }]
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The Doofinder privacy policy names no storage location or provider, and no sub-processor list is published. Madrid-based per secondary sources. The AI Assistant FAQ says 'Our infrastructure is divided into three regions: EU, USA, and APAC. Customer data always remains within the region where the store operates' and 'all data is hosted exclusively within our AWS infrastructure'; the indexing FAQ says 'Doofinder indexes your data feed on servers located in Ireland and the USA'. The first is written for the AI Assistant feature and the second names only two countries against three regions, so neither is taken as a product-wide storage statement and hosting is not recorded. The regional wording may be the product-wide rule."
+notes: "Madrid-based per secondary sources. The support FAQ says 'Our infrastructure is divided into three regions: EU, USA, and APAC. Customer data always remains within the region where the store operates and is never transferred between regions' and that all data is hosted within its AWS infrastructure; the indexing FAQ says 'Doofinder indexes your data feed on servers located in Ireland and the USA'. An APAC region is also offered; its country is not stated."
 sources:
   - url: https://www.doofinder.com/en/about-us
     updated_at: 2026-12-01
   - url: https://support.doofinder.com/faq/ai-assistant
-    updated_at: 2026-12-05
+    updated_at: 2026-12-17
   - url: https://support.doofinder.com/faq/indexing
-    updated_at: 2026-12-05
+    updated_at: 2026-12-17

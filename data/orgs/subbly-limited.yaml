@@ -1,0 +1,15 @@
+id: subbly-limited
+name: Subbly Limited
+country: GB
+kind: company
+website: https://www.subbly.co
+notes: "Named as Subbly Ltd, data controller, in the Subbly privacy policy. Companies House lists Subbly Limited as a private company registered in Scotland (SC524297, Edinburgh) whose founder holds 75% or more of the shares, so no company owner is recorded. The Subbly terms are issued by Subbly Inc and its subsidiaries under Delaware law, with a Dover, Delaware address in the website footer; the relation between Subbly Inc and Subbly Limited is not stated in the cited sources."
+sources:
+  - url: https://www.subbly.co/privacy
+    updated_at: "2026-12-17"
+  - url: https://find-and-update.company-information.service.gov.uk/company/SC524297/persons-with-significant-control
+    updated_at: "2026-12-17"
+  - url: https://www.subbly.co/terms
+    updated_at: "2026-12-17"
+  - url: https://subbly.co/
+    updated_at: "2026-12-17"

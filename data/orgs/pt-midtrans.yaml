@@ -2,8 +2,14 @@ id: pt-midtrans
 name: PT Midtrans
 country: ID
 kind: company
+owners:
+  - org: pt-dompet-karya-anak-bangsa
+    share: "99.99%"
+    sources:
+      - url: https://content.goinfra.co.id/asts/InvestorRelation/AnnualReport/2026-04-27/GOTO_Laporan%20Tahunan_2025.pdf
+        updated_at: 2026-12-17
 website: https://midtrans.com
-notes: "Legal form PT (Perseroan Terbatas) per the site footer '(PT Midtrans)' and privacy notice. GoTo Financial is shown as the parent on the about page (logo 'part of' and 'Acquired by' 2017) but the parent legal entity and share were not confirmed, so no owner is recorded."
+notes: "Legal form PT (Perseroan Terbatas) per the site footer '(PT Midtrans)' and privacy notice. GoTo Financial is shown as the parent on the about page (logo 'part of' and 'Acquired by' 2017). GoTo's 2025 annual report lists PT Midtrans as 99.99% owned through PT Dompet Karya Anak Bangsa (PT DKAB)."
 sources:
   - url: https://midtrans.com/about-us
     updated_at: 2026-12-02

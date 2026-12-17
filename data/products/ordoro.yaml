@@ -8,7 +8,8 @@ kind: service
 operator: ordoro-inc
 website: https://www.ordoro.com
 description: Shipping, inventory and order management software for ecommerce businesses.
-hosting: []
+hosting: [US]
+hosting_mode: fixed
 dependencies:
   - org: aws
     role: hosting
@@ -22,14 +23,21 @@ dependencies:
     sources:
       - url: https://www.ordoro.com/privacy
         updated_at: "2026-12-17"
+  - org: rackspace-technology
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.ordoro.com/privacy
+        updated_at: "2026-12-17"
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: The privacy policy says systems run in facilities managed by providers such as Amazon Web Services, Google Cloud Platform and Rackspace, and that data may be stored in the customer's region, the
-  United States and other countries.
+notes: "The privacy policy says Ordoro's databases are currently located in the United States and that its systems run in facilities managed by providers such as Amazon Web Services, Google Cloud Platform and Rackspace. The data processing addendum says personal data is moved outside the United States only with the customer's authorisation."
 sources:
   - url: https://www.ordoro.com/privacy
     updated_at: "2026-12-17"
   - url: https://www.ordoro.com/terms
+    updated_at: "2026-12-17"
+  - url: https://www.ordoro.com/dpa
     updated_at: "2026-12-17"

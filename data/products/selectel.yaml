@@ -6,13 +6,16 @@ kind: service
 operator: selectel
 website: https://selectel.ru
 description: Russian hosting and cloud provider headquartered in St Petersburg.
-hosting: []
+hosting: [RU, UZ, KZ, KE]
+hosting_mode: customer-choice
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
 dependencies: []
-notes: "Data-centre countries for the main hosting service are not documented, so hosting is not recorded. The personal data policy PDF names no data-centre country or hosting provider. The availability pages (docs.selectel.ru/data-storage-system/about/data-storage-system-availability-by-location/ and the certified-DC segment page) list Saint Petersburg, Moscow, Novosibirsk, Tashkent, Almaty and Nairobi, but only for individual sub-products, not as a general statement of where customer data is stored."
+notes: "The locations documentation lists regions in St Petersburg, Moscow and Novosibirsk (Russia), Tashkent (Uzbekistan), Almaty (Kazakhstan) and Nairobi (Kenya), and says 'To host your application, we recommend choosing the region closest to your users as your primary location.' Some sub-products are offered only in some of these regions. The personal data policy PDF names no data-centre country or hosting provider."
 sources:
   - url: https://en.wikipedia.org/wiki/Selectel
     updated_at: 2026-12-01
+  - url: https://docs.selectel.ru/en/infrastructure/locations/
+    updated_at: 2026-12-17

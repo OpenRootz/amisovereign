@@ -1,0 +1,30 @@
+id: squiz-dxp
+name: Squiz DXP
+categories:
+  - cms
+types:
+  - enterprise-cms
+kind: service
+operator: squiz-pty
+website: https://www.squiz.net
+description: Hosted digital experience platform from Squiz, including Squiz Matrix as a service.
+hosting: [GB, US, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Squiz-managed hosting runs on AWS in a single region chosen by the customer.
+  - org: cloudflare
+    role: cdn
+    data: content
+    notes: Sites are served through Squiz Edge on the Cloudflare CDN, which also provides the web application firewall and DDoS protection.
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [squiz-matrix]
+notes: The security overview says customers using Squiz-managed AWS hosting can choose hosting in the United Kingdom, North America or Australia, and that sensitive data including personal data is stored and processed in the deployed region; North America is counted as the United States. Data stores are encrypted at rest by AWS.
+sources:
+  - url: https://web.archive.org/web/20251012071056/https://www.squiz.net/security/squiz-saas-platform
+    updated_at: "2025-10-12"

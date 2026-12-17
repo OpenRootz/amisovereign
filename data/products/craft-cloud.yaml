@@ -6,7 +6,8 @@ kind: service
 operator: pixel-and-tonic
 website: https://craftcms.com/cloud
 description: Managed hosting platform for Craft CMS sites, run by the Craft CMS company.
-hosting: []
+hosting: [US, CA, DE, SE, GB, AU]
+hosting_mode: customer-choice
 dependencies:
   - org: cloudflare
     role: cdn
@@ -22,8 +23,10 @@ open_source: none
 self_hostable: false
 data_export: unknown
 related: [craft-cms]
-notes: "Hosting regions and infrastructure providers are not documented, so hosting is not recorded. The craftcms.com/cloud page names Cloudflare for caching and firewall but no hosting region or country, so Cloudflare is a dependency. The craftcms.com/subprocessors list names AWS for hosting and storage with no region or country (the listed addresses are company addresses), so AWS is a dependency."
+notes: "Customers select a region (United States, Canada, Germany, Sweden, United Kingdom or Australia) when creating a project; the region determines where the database and compute resources are located, but uploaded assets cannot be kept in a single region and the management layer runs in the US. The craftcms.com/cloud page names Cloudflare for caching and firewall but no hosting region or country, so Cloudflare is a dependency. The craftcms.com/subprocessors list names AWS for hosting and storage with no region or country (the listed addresses are company addresses), so AWS is a dependency."
 sources:
+  - url: https://craftcms.com/docs/cloud/regions
+    updated_at: 2026-12-17
   - url: https://craftcms.com/cloud
     updated_at: 2026-12-01
   - url: https://craftcms.com/subprocessors

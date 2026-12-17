@@ -14,9 +14,13 @@ hosting: []
 dependencies: []
 encryption: at-rest
 open_source: none
-self_hostable: false
+self_hostable: true
 data_export: unknown
-notes: Vendor lists both installed and hosted use; hosting for the hosted edition is not documented in the cited sources.
+notes: "Customers can install it on their own application and database servers per the vendor's system requirements. Across also offers a hosted edition, run by Across in data centres in Germany."
 sources:
   - url: https://across.net/en/imprint/
     updated_at: "2026-12-17"
+  - url: https://help.across.net/en/v9/als-sysreq/data/welcometothe.html
+    updated_at: 2026-12-17
+  - url: https://across.net/en/service-portfolio/services/hosting
+    updated_at: 2026-12-17

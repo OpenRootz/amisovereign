@@ -10,11 +10,11 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: none
-self_hostable: false
+self_hostable: true
 data_export: unknown
-notes: "Desktop app; hosting not applicable beyond the operator's own services. The privacy page is cited for the operator name only."
+notes: "Mac app; the privacy page says recorded activities are not sent to the operator or third parties unless the optional Timing Sync is used, which stores data with Google Cloud in Frankfurt (Germany). The imprint is cited for the operator name."
 sources:
   - url: https://timingapp.com/imprint
     updated_at: 2026-11-30
   - url: https://timingapp.com/privacy
-    updated_at: 2026-11-30
+    updated_at: 2026-12-17

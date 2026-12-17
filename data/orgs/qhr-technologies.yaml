@@ -4,19 +4,16 @@ country: CA
 kind: company
 owners:
   - org: lgi-healthcare-solutions
-    share: "presumed 100% (acquisition announced 18 November 2026; closing status not stated)"
-    certainty: presumed
+    share: "100% (acquisition effective 18 November 2026)"
     sources:
+      - url: https://corporate.accuroemr.com/
+        updated_at: 2026-12-17
+      - url: https://lgisolutions.com/en/healthcare/blog/news/lgi-acquires-qhr-technologies
+        updated_at: 2026-12-17
       - url: https://dealroom.co/news/173964-lgi-buys-accuro-maker-qhr-adding-25-000-primary-care-providers/
         updated_at: 2026-11-26
-      - url: https://lgisolutions.com/en/healthcare/about-us
-        updated_at: 2026-11-26
 website: https://qhrtechnologies.com
-notes: "Kelowna, BC. Accuro EMR maker. LGI Healthcare Solutions announced the acquisition of QHR Technologies on 18 November 2026 (seller reported as Shoppers Drug Mart, which had owned QHR since 2016; LGI keeps a commercial relationship with Shoppers); closing date not stated, hence presumed."
+notes: "Kelowna, BC. Accuro EMR maker. Acquired by LGI Healthcare Solutions effective 18 November 2026 from Shoppers Drug Mart, which had owned QHR since 2016; LGI keeps a commercial relationship with Shoppers."
 sources:
-  - url: https://dealroom.co/news/173964-lgi-buys-accuro-maker-qhr-adding-25-000-primary-care-providers/
-    updated_at: 2026-11-25
   - url: https://www.ontariomd.ca/emr-certification/certified-emrs/certified-emr-details/qhr-technologies-inc
     updated_at: 2026-11-25
-  - url: https://lgisolutions.com/en/healthcare/about-us
-    updated_at: 2026-11-26

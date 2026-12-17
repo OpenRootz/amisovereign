@@ -10,9 +10,11 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: none
-self_hostable: false
+self_hostable: true
 data_export: unknown
-notes: "The company's timeline lists a WebSite X5 hosting service from 2021. The about page names no hosting location."
+notes: "Offline desktop software; sites can be exported and uploaded to any hosting service. The company's timeline lists a WebSite X5 hosting service from 2021. The about page names no hosting location."
 sources:
   - url: https://www.incomedia.eu/en/about.html
+    updated_at: 2026-12-17
+  - url: https://www.websitex5.com/en/
     updated_at: 2026-12-17

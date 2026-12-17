@@ -6,14 +6,16 @@ kind: service
 operator: shipbob
 website: https://www.shipbob.com
 description: E-commerce fulfilment network with warehouse software and shipping integrations, headquartered in Chicago.
-hosting: []
+hosting: [US]
+hosting_mode: fixed
 dependencies:
   - org: microsoft
     role: hosting
     data: content
+    notes: "Microsoft Azure: application services, infrastructure and storage, United States"
     sources:
-      - url: https://www.shipbob.com/uk/shipbob-data-subprocessor-list/
-        updated_at: 2026-12-02
+      - url: https://www.shipbob.com/shipbob-data-subprocessor-list/
+        updated_at: 2026-12-17
   - org: aws
     role: email-delivery
     data: content
@@ -30,7 +32,9 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The privacy policy says ShipBob 'processes personal data in the United States' but does not say where data is stored; this is processing wording, and Google Analytics data is stored in aggregate with no location. The UK sub-processor list names Microsoft Azure for 'Application Services, Infrastructure, and Storage' (United States), Amazon Web Services for SMTP email, Cloudflare for web application firewall, Proposify (Canada) and SendCloud (Germany). Its 'Location' column is not labelled as a storage location; the Azure row is the closest to a storage statement. Hosting is not recorded."
+notes: "The sub-processor list names 'Microsoft Azure | Application Services, Infrastructure, and Storage | United States', a MongoDB database in the United States, Amazon Web Services for SMTP email, Cloudflare for web application firewall, Proposify (Canada) and SendCloud (Germany). The privacy policy says ShipBob processes personal data in the United States."
 sources:
   - url: https://www.shipbob.com/privacy-policy/
     updated_at: 2026-12-02
+  - url: https://www.shipbob.com/shipbob-data-subprocessor-list/
+    updated_at: 2026-12-17

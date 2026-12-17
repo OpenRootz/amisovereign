@@ -6,12 +6,13 @@ kind: service
 operator: forward-email-llc
 website: https://forwardemail.net
 description: "Private email forwarding and email hosting service (mailboxes plus alias forwarding) for custom domains."
-hosting: []
+hosting: [US, GB]
+hosting_mode: fixed
 dependencies:
   - org: digitalocean
     role: hosting
     data: content
-    sources: [{ url: https://forwardemail.net/en/dpa, updated_at: 2026-12-02 }]
+    sources: [{ url: https://forwardemail.net/en/dpa, updated_at: 2026-12-17 }]
   - org: cloudflare
     role: other
     data: content
@@ -20,7 +21,7 @@ encryption: unknown
 open_source: clients
 self_hostable: false
 data_export: unknown
-notes: "Operator from the terms and footer (Forward Email LLC). Governing law Delaware; country set to US from that, not from a registered-office statement. The service is described as open source on its own pages; only the clients are treated as open source until its repository licence is confirmed. Data storage locations are not stated. Owner is not named (founding team per About page). The privacy page says mailboxes are on an encrypted disk with no location given; backups are stored on Cloudflare R2, so Cloudflare is recorded as a dependency. The DPA sub-processor table lists DataPacket and Vultr (hosting providers, with US or UK in the location column, which is not a storage statement), DigitalOcean (hosting; recorded as a dependency), Cloudflare and others. The 'Email Hosting in Europe' landing page claims 'secure data residency within the EU' (marketing, no list); the privacy policy and DPA give no storage country. Hosting is not recorded."
+notes: "Operator from the terms and footer (Forward Email LLC). Governing law Delaware; country set to US from that, not from a registered-office statement. The service is described as open source on its own pages; only the clients are treated as open source until its repository licence is confirmed. Owner is not named (founding team per About page). The DPA sub-processor table lists hosting providers DataPacket (US/UK), DigitalOcean (US) and Vultr (US), plus Cloudflare (US; DNS, networking and security). The privacy page says mailboxes are on an encrypted disk and backups are stored on Cloudflare R2. The 'Email Hosting in Europe' landing page claims 'secure data residency within the EU' without a country."
 sources:
   - url: https://forwardemail.net/en/privacy
     updated_at: 2026-12-02
@@ -29,4 +30,4 @@ sources:
   - url: https://forwardemail.net/en/about
     updated_at: 2026-12-02
   - url: https://forwardemail.net/en/dpa
-    updated_at: 2026-12-02
+    updated_at: 2026-12-17

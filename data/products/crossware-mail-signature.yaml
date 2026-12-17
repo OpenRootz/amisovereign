@@ -11,11 +11,13 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: none
-self_hostable: false
+self_hostable: true
 data_export: unknown
-notes: "Vendor (operator) is Crossware Limited per the site and privacy policy. The product is installed or deployed into the customer's mail system; cloud deployment options are not documented. No storage statement exists, so hosting is not recorded."
+notes: "Vendor (operator) is Crossware Limited per the site and privacy policy. The Exchange edition is installed on the customer's Exchange server (transport agent, web portal, optional SQL Express), and the installer checks the licence. Other editions are not covered by the cited sources. No storage statement exists, so hosting is not recorded."
 sources:
   - url: https://www.crossware365.com/
     updated_at: 2026-12-02
   - url: https://www.crossware365.com/privacy-policy
     updated_at: 2026-12-02
+  - url: https://support.crossware365.com/microsoft-exchange/getting-started/exchange-installation-guide
+    updated_at: 2026-12-17

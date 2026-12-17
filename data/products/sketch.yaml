@@ -10,9 +10,13 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: none
-self_hostable: false
+self_hostable: true
 data_export: unknown
-notes: The terms offer a Private Cloud plan with a choice of hosting locations, but the locations are not named on the terms page.
+notes: "The Mac-only licence works offline with documents saved locally; Workspaces, sharing and collaboration use Sketch's cloud. The terms offer a Private Cloud plan with a choice of hosting locations, but the locations are not named on the terms page."
 sources:
   - url: https://www.sketch.com/tos
     updated_at: 2026-11-25
+  - url: https://www.sketch.com/pricing/
+    updated_at: 2026-12-17
+  - url: https://www.sketch.com/docs/getting-started/saving-and-managing-documents/
+    updated_at: 2026-12-17

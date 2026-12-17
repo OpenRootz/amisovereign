@@ -1,9 +1,10 @@
 id: harvest-group
 name: Harvest Group
+aliases: [DataTax]
 country: CA
 kind: company
 website: https://harvest.ca/harvest-group/
-notes: "Canadian group (privacy contact in Calgary, Alberta; policy refers to PIPEDA) that buys rural accounting firms and is linked to the Harvest Financial network. Corporate legal name and owners are not stated on its site; no owner recorded."
+notes: "Canadian group (privacy contact in Calgary, Alberta; policy refers to PIPEDA) that buys rural accounting firms and is linked to the Harvest Financial network. Corporate legal name and owners are not stated on its site; no owner recorded. The former DataTax website, datatax.ca, now redirects to harvest.ca."
 sources:
   - url: https://harvest.ca/harvest-group/
     updated_at: 2026-11-26

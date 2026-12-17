@@ -1,9 +1,16 @@
 id: worldline-nv
 name: "Worldline NV"
+aliases: ["Worldline NV/SA"]
 country: BE
 kind: company
+owners:
+  - org: worldline
+    share: "100% (98.2% directly, the rest through wholly owned subsidiaries)"
+    sources:
+      - url: https://investors.worldline.com/content/dam/investors-worldline-com/assets/documents/universal-registration-document/wordline_urd_2024.pdf
+        updated_at: 2026-12-17
 website: https://www.worldline.com
-notes: "GoPay help-centre terms name GoPay Czech, odštěpný závod zahraniční právnické osoby Worldline NV, Kingdom of Belgium (registered office Senovažné nám. 1736, České Budějovice, Czech branch). This Belgian legal entity is not the same as Worldline (Worldline SA, FR, listed on Euronext Paris). Ownership of Worldline NV not confirmed; no owner recorded."
+notes: "GoPay help-centre terms name GoPay Czech, odštěpný závod zahraniční právnické osoby Worldline NV, Kingdom of Belgium (registered office Senovažné nám. 1736, České Budějovice, Czech branch). This Belgian legal entity is not the same as Worldline (Worldline SA, FR, listed on Euronext Paris). Worldline SA's 2024 Universal Registration Document says it holds directly and indirectly 100% of Worldline NV/SA's share capital and voting rights (98.2% directly; the rest through Retail International Holding S.A.S and Worldline Participation 1, both wholly owned)."
 sources:
   - url: https://help.gopay.com/en/knowledge-base/prices-terms-conditions/current-terms-and-conditions/terms-of-the-gopay-payment-gateway-and-gopay-account/claims-complaints-effective-from-1-april-2025
     updated_at: 2026-12-02

@@ -8,7 +8,7 @@ types:
   - product-information
 kind: service
 operator: true-commerce-inc
-website: https://www.truecommerce.com
+website: https://www.nexternal.com/product-information-management-system/pim.asp
 description: Cloud product information management system for retailers and suppliers.
 hosting: []
 dependencies: []
@@ -16,8 +16,10 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: The privacy policy names True Commerce, Inc. and states no storage location. TrueCommerce's current product overview lists EDI, e-invoicing, VMI and B2B e-commerce software but no PIM product, so the PIM may no longer be sold separately.
+notes: The privacy policy names True Commerce, Inc. and states no storage location. TrueCommerce's product overview lists EDI, e-invoicing, VMI and B2B e-commerce software but no PIM product; the PIM is offered on the Nexternal site as the product information management system at the heart of the TrueCommerce Commerce Foundry platform, with vendor logins and digital asset storage.
 sources:
+  - url: https://www.nexternal.com/product-information-management-system/pim.asp
+    updated_at: "2026-12-17"
   - url: https://www.truecommerce.com/legal/privacy-policy
     updated_at: "2026-12-17"
   - url: https://www.capterra.com/p/177716/TrueCommerce-PIM/

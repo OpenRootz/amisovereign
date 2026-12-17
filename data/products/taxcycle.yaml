@@ -11,9 +11,11 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: none
-self_hostable: false
+self_hostable: true
 data_export: unknown
-notes: "Operated by Xero Software (Canada) Ltd. in Calgary. Vendor page does not state data hosting location. Kind (installed vs hosted) not confirmed."
+notes: "Windows desktop software installed on each computer; internet access is needed to activate it, receive updates and e-file. Operated by Xero Software (Canada) Ltd. in Calgary. Vendor page does not state data hosting location."
 sources:
   - url: https://www.taxcycle.com/
     updated_at: 2026-11-25
+  - url: https://www.taxcycle.com/resources/help-topics/installation/system-requirements/
+    updated_at: 2026-12-17

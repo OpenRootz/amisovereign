@@ -3,7 +3,9 @@ name: Deel, Inc.
 country: US
 kind: company
 website: https://www.deel.com
-notes: "Global payroll/EOR platform, HQ San Francisco. Legal entity name taken from product branding; ownership not stated in the cited sources (private, venture-backed)."
+notes: "HR platform for global teams. The privacy policy names Deel Inc., a Delaware corporation with principal offices in San Francisco, as the operator of deel.com; ownership is not stated in the cited sources (private, venture-backed)."
 sources:
-  - url: https://deel.com/privacy/data-subprocessors
-    updated_at: 2026-11-25
+  - url: https://www.deel.com/about/
+    updated_at: 2026-12-17
+  - url: https://www.deel.com/legal/privacy-policy/
+    updated_at: 2026-12-17

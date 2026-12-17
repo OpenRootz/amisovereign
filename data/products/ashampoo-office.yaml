@@ -10,9 +10,11 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: none
-self_hostable: false
+self_hostable: true
 data_export: unknown
-notes: "Operator from the Ashampoo company page. File formats and telemetry are not covered by the cited sources."
+notes: "Runs offline on Windows and saves files on the user's PC; the product page says no cloud or subscription is required. Uses DOCX, XLSX and PPTX by default. Operator from the Ashampoo company page. Telemetry is not covered by the cited sources."
 sources:
   - url: https://www.ashampoo.com/en-ca/about
+    updated_at: 2026-12-17
+  - url: https://www.ashampoo.com/en-ca/office-9
     updated_at: 2026-12-17

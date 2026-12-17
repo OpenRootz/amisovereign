@@ -5,7 +5,7 @@ categories:
 types:
   - subscription-billing
 kind: service
-operator: subbly-inc
+operator: subbly-limited
 website: https://subbly.co
 description: Subscription commerce platform for subscription box businesses.
 hosting: []
@@ -14,7 +14,7 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: The terms are issued by Subbly Inc (Delaware law) and the privacy policy names Subbly Ltd as controller. The privacy policy storage sentence is incomplete and names no location.
+notes: The privacy policy names Subbly Ltd (Scotland) as data controller; the terms are issued by Subbly Inc and its subsidiaries under Delaware law. The privacy policy storage sentence is incomplete and names no location.
 sources:
   - url: https://www.subbly.co/terms
     updated_at: "2026-12-17"

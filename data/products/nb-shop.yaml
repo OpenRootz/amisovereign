@@ -16,11 +16,9 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The operator's site names NB SHOP as its platform (sites nbshop.dev and nbshop.rs). The privacy policy names no hosting provider or location and the site only says it works with unnamed leading hosting companies. The hosting page says 'Koristimo pouzdane OVH servere' (we use reliable OVH servers for the functioning of your online shop), so OVHcloud is listed as a hosting dependency; no OVH country or region is stated, so hosting is not recorded. A reseller's comparison page claims cloud hosting and a 99.99% uptime guarantee; that is not a hosting-location statement. The page's Hetzner entry is a partner profile, not a statement about this product's hosting. No sub-processor list is documented."
+notes: "The operator's site names NB SHOP as its platform (sites nbshop.dev and nbshop.rs). The privacy policy names no hosting provider or location and the site only says it works with unnamed leading hosting companies. The hosting page says 'Koristimo pouzdane OVH servere' (we use reliable OVH servers for the functioning of your online shop), so OVHcloud is listed as a hosting dependency; no OVH country or region is stated, so hosting is not recorded. The page's Hetzner entry is a partner profile, not a statement about this product's hosting. No sub-processor list is documented."
 sources:
   - url: https://www.nbsoft.rs/
-    updated_at: 2026-12-01
-  - url: https://powercommerce.com/blogs/platforms/nb-shop
     updated_at: 2026-12-01
   - url: https://www.nbshop.rs/politika-privatnosti
     updated_at: 2026-12-02

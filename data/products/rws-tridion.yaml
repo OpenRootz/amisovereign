@@ -14,6 +14,7 @@ encryption: unknown
 open_source: none
 self_hostable: true
 data_export: unknown
+related: [rws-tridion-cloud]
 notes: The cloud data sheet lists three ways to run Tridion Sites, client-owned on premises, content management as a service and content as a service in the RWS cloud. The AWS Marketplace listing sells Tridion Sites as SaaS deployed on AWS, and the data sheet names an Alibaba Cloud web delivery endpoint for China. The storage region of the RWS-run editions is not stated in the cited sources.
 sources:
   - url: https://www.rws.com/content-management/tridion/sites/

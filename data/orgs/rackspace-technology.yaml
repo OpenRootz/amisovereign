@@ -4,15 +4,15 @@ country: US
 kind: company
 owners:
   - org: apollo-global-management
-    share: "presumed majority (Apollo-led investors took Rackspace private; an August 2025 SEC 13G/A filing reports about 54% for an Apollo entity)"
+    share: "presumed majority (Apollo funds hold the controlling voting power per the 2020 prospectus; an August 2025 SEC 13G/A filing reports about 54% for an Apollo entity)"
     certainty: presumed
     sources:
       - url: https://www.sec.gov/Archives/edgar/data/1810019/000110465925078876/xslSCHEDULE_13G_X01/primary_doc.xml
         updated_at: 2026-12-01
-      - url: https://www.rackspace.com/blog/its-official-rackspace-is-private
-        updated_at: 2026-12-01
+      - url: https://www.sec.gov/Archives/edgar/data/1810019/000119312520210692/d915709d424b4.htm
+        updated_at: 2026-12-17
 website: https://www.rackspace.com
-notes: "Nasdaq-listed as RXT. The filing figure was not confirmed. A Rackspace blog post says the company became private under Apollo-affiliated investors; the closing date was not confirmed."
+notes: "Nasdaq-listed as RXT. The filing figure was not confirmed. The 2020 prospectus says Apollo funds would hold about 65% of the voting power after the offering."
 sources:
   - url: https://www.rackspace.com/about/data-centers
     updated_at: 2026-12-01

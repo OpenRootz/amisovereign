@@ -5,7 +5,7 @@ categories:
 types:
   - site-builder
 kind: service
-operator: ucraft-llc
+operator: soft-construct-llc
 website: https://www.ucraft.com
 description: Website builder.
 hosting: []
@@ -14,9 +14,11 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: The terms say the website is provided by Ucraft LLC; the privacy policy names Soft Construct LLC as controller at the same address. The privacy policy says data is processed at the owner's operating offices and wherever the parties involved are located, and names no storage location or hosting provider.
+notes: The privacy policy names Soft Construct LLC (Newark, Delaware) as owner and data controller; the terms say the website is provided by Ucraft LLC at the same Newark address. The company page lists Ucraft offices in Glendale, California, and Yerevan, Armenia. The privacy policy says data is processed at the owner's operating offices and wherever the parties involved are located, and names no storage location or hosting provider.
 sources:
   - url: https://www.ucraft.com/terms-and-conditions
     updated_at: "2026-12-17"
   - url: https://www.ucraft.com/privacy-policy
+    updated_at: "2026-12-17"
+  - url: https://www.ucraft.net/about-company
     updated_at: "2026-12-17"

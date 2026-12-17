@@ -11,9 +11,11 @@ owners:
       - url: https://www.sec.gov/Archives/edgar/data/717826/000119312525051949/d853477d20f.htm
         updated_at: 2026-12-17
 website: https://www.vonage.com
-notes: "Headquartered in Holmdel Township, New Jersey. Ericsson completed its acquisition of Vonage Holdings Corp. in July 2022; Vonage continues as a wholly owned subsidiary. Incorporation jurisdiction not stated."
+notes: "Headquartered in Holmdel Township, New Jersey. Ericsson completed its acquisition of Vonage Holdings Corp. in July 2022; Delaware corporation; since 21 July 2022 an indirect wholly owned subsidiary of Telefonaktiebolaget LM Ericsson (closing 8-K). The direct holder is not named in the cited filings."
 sources:
   - url: https://www.ericsson.com/en/press-releases/2022/7/ericsson-completes-acquisition-of-vonage
     updated_at: 2026-12-17
   - url: https://en.wikipedia.org/wiki/Vonage
+    updated_at: 2026-12-17
+  - url: https://www.sec.gov/Archives/edgar/data/1272830/000127283022000105/closingannouncement8-k1.htm
     updated_at: 2026-12-17

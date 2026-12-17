@@ -6,21 +6,30 @@ kind: service
 operator: demandbase-inc
 website: https://www.demandbase.com
 description: Account-based marketing and advertising platform for B2B companies.
-hosting: []
+hosting: [IE, US]
+hosting_mode: fixed
 dependencies:
   - org: aws
     role: hosting
     data: content
+    notes: "Hosting, storage, global CDN and AI support; Ireland, USA"
     sources:
       - url: https://support.demandbase.com/hc/en-us/articles/360000384823-Demandbase-Sub-Processor-List
-        updated_at: 2026-12-05
+        updated_at: 2026-12-17
+  - org: box
+    role: hosting
+    data: content
+    notes: Storage, USA
+    sources:
+      - url: https://support.demandbase.com/hc/en-us/articles/360000384823-Demandbase-Sub-Processor-List
+        updated_at: 2026-12-17
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Hosting is not recorded. The privacy notice says data may be transferred or stored outside the user's jurisdiction, including the United States, and may be stored or processed in the United States and other countries where the company has personnel or facilities, without naming storage locations or providers. The sub-processor list (Zendesk article) names Amazon Web Services for 'Hosting, Storage, global CDN/AI Support and Services' with 'Primary Location(s)' 'Ireland, USA'. That column is not labelled as a storage location, so no hosting country is recorded; AWS is a hosting dependency."
+notes: "The sub-processor list names 'Amazon Web Services, Inc. | Hosting, Storage, global CDN/AI Support and Services | Ireland, USA' and Box, Inc. for storage in the USA. It also lists Google (data analytics, cloud services, AI support; Germany, Singapore, USA), Microsoft (cloud services; USA) and Snowflake (cloud platform; USA), without naming hosting or storage for them. The privacy notice says data may be stored or processed in the United States and other countries."
 sources:
   - url: https://www.demandbase.com/privacy-policy/
     updated_at: 2026-12-01
   - url: https://support.demandbase.com/hc/en-us/articles/360000384823-Demandbase-Sub-Processor-List
-    updated_at: 2026-12-05
+    updated_at: 2026-12-17
