@@ -7,7 +7,7 @@ kind: service
 operator: m247-ltd
 website: https://www.m247global.com
 description: Network and hosting provider with international data centres and VPN services (M247 Global).
-hosting: [NL, RS, BE, RO, HU, DK, AE, IE, DE, GB, US, ES, IT, CA, NO, FR, CZ, AU, SG, BG, SE, JP, PL, AT, CH]
+hosting: [NL, RS, BE, RO, HU, DK, AE, IE, DE, GB, US, ES, IT, CA, "NO", FR, CZ, AU, SG, BG, SE, JP, PL, AT, CH]
 hosting_mode: customer-choice
 dependencies: []
 encryption: unknown

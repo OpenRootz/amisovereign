@@ -12,7 +12,8 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "No public source gives hosting countries for the cloud email gateway, so hosting is not recorded. Cisco Secure Email gateways can also be deployed on-premises (not covered). Cisco's privacy data sheets mention sub-processors but do not list them, and no Secure Email Cloud Gateway data sheet is listed in the Trust Portal. The product's existence is not stated in the cited sources."
+related: [cisco-secure-email-gateway]
+notes: "Cisco's data-centre migration notice for the Secure Email Cloud Gateway (Cloud Email Security hosted devices) says the London data centre is being decommissioned and moved to Frankfurt, and that the secondary data centre in Amsterdam stays unchanged; it does not list other regions, so hosting is not recorded. The on-premises and virtual Cisco Secure Email gateway is listed as a separate entry. Cisco's privacy data sheets mention sub-processors but do not list them, and no Secure Email Cloud Gateway data sheet is listed in the Trust Portal. The product's existence is not stated in the cited sources."
 sources:
-  - url: https://www.cisco.com/c/en/us/about/trust-center/data-center-locations.html
-    updated_at: 2026-12-01
+  - url: https://www.cisco.com/c/en/us/support/docs/security/cloud-email-security/222460-secure-email-cloud-gateway-data-center.pdf
+    updated_at: 2026-12-17

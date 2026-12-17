@@ -1,0 +1,30 @@
+id: mistral-open-models
+name: Mistral open-weight models
+categories:
+  - ai
+types:
+  - ai-models
+kind: software
+operator: mistral-ai
+website: https://mistral.ai/models
+description: Mistral AI's downloadable models (Mistral Small, Mixtral, Magistral, Devstral, Ministral, Mistral Large).
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: Apache-2.0
+self_hostable: true
+data_export: unknown
+related: [mistral-le-chat]
+notes: 'Most open-weight releases are Apache-2.0: Mistral Small 4 (March 2026), Mistral Large 3 (December 2025), Ministral 3, Magistral Small, Devstral Small 2, Mixtral 8x7B and 8x22B. Exceptions: Mistral Large 4 (September 2026) is under the Mistral Ecosystem Open-Weight License, a modified MIT licence for commercial and non-commercial use under which operating a Model-as-a-Service business needs a separate commercial licence, and Devstral 2 (123B) is also under a licence marked "other" on Hugging Face. Training data is not published. The hosted Le Chat and API are listed separately as Mistral AI (Le Chat and API).'
+sources:
+  - url: https://huggingface.co/mistralai/Mistral-Small-4-119B-2603
+    updated_at: "2026-12-17"
+  - url: https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B
+    updated_at: "2026-12-17"
+  - url: https://huggingface.co/mistralai/Mistral-Large-3-675B-Instruct-2512
+    updated_at: "2026-12-17"
+  - url: https://huggingface.co/mistralai/Devstral-2-123B-Instruct-2512
+    updated_at: "2026-12-17"
+  - url: https://en.wikipedia.org/wiki/Mistral_AI
+    updated_at: "2026-12-17"

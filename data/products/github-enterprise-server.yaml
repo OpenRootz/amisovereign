@@ -1,0 +1,19 @@
+id: github-enterprise-server
+name: GitHub Enterprise Server
+categories: [developer]
+types: [code-hosting, ci-cd]
+kind: software
+operator: github
+website: https://docs.github.com/en/enterprise-server@latest/admin/overview/about-github-enterprise-server
+description: Self-hosted version of the GitHub platform for Git repositories, deployed on the customer's own infrastructure.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+related: [github]
+notes: "GitHub documents GitHub Enterprise Server as 'a self-hosted version of the GitHub platform' and 'a deployment option for the GitHub Enterprise plan'; it can be deployed on an on-premises hypervisor or on a supported public cloud service. Not stated in the cited sources: licence terms and activation checks."
+sources:
+  - url: https://docs.github.com/en/enterprise-server@latest/admin/overview/about-github-enterprise-server
+    updated_at: 2026-12-17

@@ -21,6 +21,7 @@ open_source: none
 self_hostable: false
 data_export: unknown
 notes: The hosted services addendum says Dalet's Private SaaS is hosted via a third-party hosting provider, Amazon Web Services, without naming a region. The data addendum lets Dalet and its subcontractors transfer personal data outside the European Union under the European Commission standard contractual clauses, and the privacy notice says personal data may be transferred outside the EEA; neither states a storage location for the cloud products.
+related: [dalet-flex-customer-hosted]
 sources:
   - url: https://go.dalet.com/hubfs/Legal%20Documents/Dalet-HostedServicesAddendum-WEB.pdf
     updated_at: "2026-12-17"

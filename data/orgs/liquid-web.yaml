@@ -3,14 +3,19 @@ name: Liquid Web, LLC
 country: US
 kind: company
 owners:
-  - org: one-equity-partners
-    share: "presumed majority (company blog says prior investor sold its investment to One Equity Partners; stake and control not stated)"
-    certainty: presumed
+  - org: cloudone-digital
+    share: "majority (business unit of CloudOne Digital since One Equity Partners acquired Liquid Web in April 2023; stake not stated)"
     sources:
+      - url: https://www.oneequity.com/news/newsarticle/5267
+        updated_at: 2026-12-17
       - url: https://www.liquidweb.com/blog/carrie-wheeler-managed-apps-updates/
-        updated_at: 2026-12-01
+        updated_at: 2026-12-17
 website: https://www.liquidweb.com
-notes: "Site footer reads Liquid Web, LLC by Nexcess Corp. Nexcess was absorbed into Liquid Web (TechRadar, October 2025)."
+notes: "One Equity Partners completed its acquisition of Liquid Web in April 2023 and formed the holding company CloudOne Digital; Liquid Web, Nexcess, StellarWP and Modern Tribe continue as business units of CloudOne Digital. A Liquid Web blog post says the prior investor Madison Dearborn Partners sold its investment to One Equity Partners. The site footer reads Liquid Web, LLC by Nexcess Corp."
 sources:
   - url: https://www.liquidweb.com/
+    updated_at: 2026-12-17
+  - url: https://www.oneequity.com/news/newsarticle/5267
+    updated_at: 2026-12-17
+  - url: https://www.liquidweb.com/blog/carrie-wheeler-managed-apps-updates/
     updated_at: 2026-12-17

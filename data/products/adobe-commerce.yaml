@@ -21,11 +21,11 @@ dependencies:
     notes: "Adobe sub-processor statement names Microsoft Azure as cloud hosting for Adobe Cloud Services, which includes Adobe Commerce."
     sources:
       - url: https://www.adobe.com/privacy/sub-processors.html
-        updated_at: 2026-11-25
+        updated_at: 2026-12-17
   - org: fastly-inc
     role: cdn
     data: content
-    sources: [{ url: "https://www.adobe.com/privacy/sub-processors.html", updated_at: 2026-12-02 }]
+    sources: [{ url: "https://www.adobe.com/privacy/sub-processors.html", updated_at: 2026-12-17 }]
 encryption: at-rest
 open_source: none
 self_hostable: true
@@ -38,6 +38,6 @@ sources:
   - url: https://experienceleague.adobe.com/en/docs/commerce-operations/implementation-playbook/infrastructure/cloud/regions
     updated_at: 2026-11-25
   - url: https://www.adobe.com/privacy/sub-processors.html
-    updated_at: 2026-12-02
+    updated_at: 2026-12-17
   - url: https://www.adobe.com/content/dam/cc/en/legal/terms/enterprise/pdfs/PSLT-AdobeCommerceCloud-WW-2025v1.pdf
     updated_at: 2026-11-25

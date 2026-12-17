@@ -3,12 +3,12 @@ name: Datatrans AG
 country: CH
 kind: company
 owners:
-  - { org: advent-international, share: "joint control (with Eurazeo; both acquired 100% of share capital in November 2021)", sources: [{ url: https://datatrans.ch/en/about/press/pr-advent-international-and-eurazeo-acquire-datatrans, updated_at: 2026-12-01 }] }
-  - { org: eurazeo, share: "joint control (with Advent International)", sources: [{ url: https://datatrans.ch/en/about/press/pr-advent-international-and-eurazeo-acquire-datatrans, updated_at: 2026-12-01 }] }
+  - { org: advent-international, share: "joint control (with Eurazeo; both acquired the company from its founders and other shareholders in November 2021)", sources: [{ url: https://www.baerkarrer.ch/en/news/baer-karrer-advises-advent-international-and-eurazeo-on-the-acquisition-of-datatrans, updated_at: 2026-12-17 }] }
+  - { org: eurazeo, share: "joint control (with Advent International)", sources: [{ url: https://www.baerkarrer.ch/en/news/baer-karrer-advises-advent-international-and-eurazeo-on-the-acquisition-of-datatrans, updated_at: 2026-12-17 }] }
 website: https://www.datatrans.ch
-notes: "Zurich headquarters (Kreuzbuehlstrasse 26 per 2021 annual report). Some secondary sources say owned by Planet; the company's own release names Advent and Eurazeo. Datatrans is brand-merged into Planet."
+notes: 'Zurich headquarters (Kreuzbuehlstrasse 26 per 2021 annual report). Some secondary sources say owned by Planet; Bär & Karrer ("Advent International and Eurazeo have acquired Datatrans AG from its founders and other shareholders") name Advent and Eurazeo. Datatrans is brand-merged into Planet.'
 sources:
-  - url: https://datatrans.ch/en/about/press/pr-advent-international-and-eurazeo-acquire-datatrans
-    updated_at: 2026-12-01
+  - url: https://www.baerkarrer.ch/en/news/baer-karrer-advises-advent-international-and-eurazeo-on-the-acquisition-of-datatrans
+    updated_at: 2026-12-17
   - url: https://www.walderwyss.com/en/news/2021-11-11_sale-of-datatrans-ag-to-planet-payment-group
     updated_at: 2026-12-01

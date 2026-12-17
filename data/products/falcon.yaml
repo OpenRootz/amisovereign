@@ -1,0 +1,24 @@
+id: falcon
+name: Falcon
+categories:
+  - ai
+types:
+  - ai-models
+kind: software
+operator: technology-innovation-institute
+website: https://falconllm.tii.ae
+description: The Technology Innovation Institute's Falcon language models.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: Falcon-H1 (May 2025), Falcon-H1R (reasoning, 2026), Falcon3 and Falcon-E weights are published on Hugging Face under the Falcon LLM licence ("falcon-llm-license"), a custom licence that is not an OSI licence. Some other TII releases, such as Falcon-OCR and Falcon-Perception (2026), are Apache-2.0. Training data is not published in full.
+sources:
+  - url: https://huggingface.co/tiiuae/Falcon-H1-34B-Instruct
+    updated_at: "2026-12-17"
+  - url: https://huggingface.co/tiiuae/Falcon-H1R-7B
+    updated_at: "2026-12-17"
+  - url: https://falconllm.tii.ae/falcon-terms-and-conditions.html
+    updated_at: "2026-12-17"

@@ -12,9 +12,11 @@ open_source: full
 license: AGPL-3.0
 self_hostable: true
 data_export: open-format
-notes: "Copyright held by Open Knowledge Foundation. Wikipedia says stewardship is shared with Link Digital and Datopian; no separate legal entity for the project is documented in the cited sources."
+notes: "The CKAN documentation says 'Installing from package is the quickest and easiest way to install CKAN' and also describes installing from source. Copyright held by Open Knowledge Foundation. Wikipedia says stewardship is shared with Link Digital and Datopian; no separate legal entity for the project is documented in the cited sources."
 sources:
   - url: https://en.wikipedia.org/wiki/CKAN
     updated_at: 2026-12-01
+  - url: https://docs.ckan.org/en/latest/maintaining/installing/index.html
+    updated_at: 2026-12-17
   - url: https://github.com/ckan/ckan
     updated_at: 2026-12-01

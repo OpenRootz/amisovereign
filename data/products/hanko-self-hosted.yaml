@@ -1,0 +1,20 @@
+id: hanko-self-hosted
+name: Hanko (self-hosted)
+categories: [identity]
+types: [login-sso]
+kind: software
+operator: hanko-gmbh
+website: https://github.com/teamhanko/hanko
+description: Open-source passkey and passwordless authentication backend that customers run themselves.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: AGPL-3.0
+self_hostable: true
+data_export: unknown
+related: [hanko]
+notes: 'The Hanko repository says everything except the frontend packages, including the backend, is licensed under AGPL-3.0; the hanko-elements and hanko-frontend-sdk packages are MIT-licensed. It is described as "available for self-hosting and as a fully managed service on Hanko Cloud". Data location is whatever the operator chooses.'
+sources:
+  - url: https://github.com/teamhanko/hanko
+    updated_at: 2026-12-17

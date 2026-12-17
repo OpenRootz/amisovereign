@@ -13,6 +13,14 @@ dependencies:
     role: hosting
     data: content
     sources: [{ url: https://forwardemail.net/en/dpa, updated_at: 2026-12-17 }]
+  - org: datacamp-limited
+    role: hosting
+    data: content
+    sources: [{ url: https://forwardemail.net/en/dpa, updated_at: 2026-12-17 }]
+  - org: constant-company
+    role: hosting
+    data: content
+    sources: [{ url: https://forwardemail.net/en/dpa, updated_at: 2026-12-17 }]
   - org: cloudflare
     role: other
     data: content
@@ -21,7 +29,7 @@ encryption: unknown
 open_source: clients
 self_hostable: false
 data_export: unknown
-notes: "Operator from the terms and footer (Forward Email LLC). Governing law Delaware; country set to US from that, not from a registered-office statement. The service is described as open source on its own pages; only the clients are treated as open source until its repository licence is confirmed. Owner is not named (founding team per About page). The DPA sub-processor table lists hosting providers DataPacket (US/UK), DigitalOcean (US) and Vultr (US), plus Cloudflare (US; DNS, networking and security). The privacy page says mailboxes are on an encrypted disk and backups are stored on Cloudflare R2. The 'Email Hosting in Europe' landing page claims 'secure data residency within the EU' without a country."
+notes: "Operator from the terms and footer (Forward Email LLC). Governing law Delaware; country set to US from that, not from a registered-office statement. The GitHub repository describes the service as '100% open-source' and states its licence as BUSL-1.1 AND MPL-2.0 (Forward Email LLC); the Business Source Licence is not an open-source licence, so only the clients are treated as open source. Owner is not named (founding team per About page). The DPA lists DataPacket, DigitalOcean and Vultr as hosting providers and Cloudflare for DNS, networking and security. The privacy page says mailboxes are on an encrypted disk and backups are stored on Cloudflare R2. The 'Email Hosting in Europe' landing page claims 'secure data residency within the EU' without a country."
 sources:
   - url: https://forwardemail.net/en/privacy
     updated_at: 2026-12-02
@@ -30,4 +38,6 @@ sources:
   - url: https://forwardemail.net/en/about
     updated_at: 2026-12-02
   - url: https://forwardemail.net/en/dpa
+    updated_at: 2026-12-17
+  - url: https://github.com/forwardemail/forwardemail.net
     updated_at: 2026-12-17

@@ -1,6 +1,6 @@
 id: claude
 name: Claude
-brands: [Claude.ai, Claude API]
+brands: [Claude.ai, Claude API, Claude Opus, Claude Sonnet, Claude Haiku]
 categories: [ai]
 types: [ai-assistant, ai-models]
 kind: service
@@ -37,9 +37,11 @@ dependencies:
     sources:
       - url: https://trust.anthropic.com/
         updated_at: 2026-11-25
-notes: 'Anthropic docs: workspace geo (where data is stored at rest) is currently only "us" for the Claude API; inference_geo can be "us" or "global" (global may run anywhere). No non-US storage option is documented, and the claude.ai consumer storage location is not stated. Trust centre sub-processors: Google Cloud Platform, AWS, Microsoft Azure and Cloudflare, each listed as worldwide with no country list; Parallel Web Systems and hCaptcha were added in October 2026. Data export is not documented.'
+notes: 'Anthropic docs: workspace geo (where data is stored at rest) is currently only "us" for the Claude API; inference_geo can be "us" or "global" (global may run anywhere). No non-US storage option is documented, and the claude.ai consumer storage location is not stated. Trust centre sub-processors: Google Cloud Platform, AWS, Microsoft Azure and Cloudflare, each listed as worldwide with no country list; Parallel Web Systems and hCaptcha were added in October 2026. Data export is not documented. The model families are Opus, Sonnet and Haiku; the Claude models are available only through Claude and the API, not as downloadable weights.'
 sources:
   - url: https://trust.anthropic.com/
     updated_at: 2026-11-25
   - url: https://platform.claude.com/docs/en/build-with-claude/data-residency
     updated_at: 2026-11-26
+  - url: https://claude.com/product/overview
+    updated_at: 2026-12-17

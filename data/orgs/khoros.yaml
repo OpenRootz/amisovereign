@@ -4,20 +4,22 @@ country: US
 kind: company
 owners:
   - org: ignitetech
-    share: "100%"
+    share: "100% (acquired May 2025)"
     sources:
       - url: https://www.prnewswire.com/news-releases/ignitetech-acquires-khoros-to-transform-customer-connections-in-the-ai-answer-engine-era-302465365.html
         updated_at: 2026-12-17
       - url: https://community.khoros.com/blog/release-notes/ignitetech-acquired-khoros-to-rebuild-it-here%E2%80%99s-what-that-looks-like-/772720
         updated_at: 2026-11-26
-      - url: https://mergr.com/transaction/ignite-technologies-acquires-khoros
-        updated_at: 2026-11-25
+      - url: https://en.wikipedia.org/wiki/Khoros,_LLC
+        updated_at: 2026-12-17
 website: https://khoros.com
-notes: "Acquired by IgniteTech from Vista Equity Partners (announced 27 May 2025). Khoros privacy page (khoros.ai) still names Vista as private equity sponsor and gives Austin, Texas as address; treat that page as possibly outdated."
+notes: "Formed from Lithium Technologies and Spredfast, both bought by Vista Equity Partners (2017 and 2018). IgniteTech announced its acquisition of Khoros on 27 May 2025; Wikipedia lists IgniteTech as parent. The Khoros privacy notice (last updated June 2026) still says information may be shared with its private equity sponsor Vista Equity Partners and gives addresses in Austin, Texas."
 sources:
   - url: https://www.prnewswire.com/news-releases/ignitetech-acquires-khoros-to-transform-customer-connections-in-the-ai-answer-engine-era-302465365.html
     updated_at: 2026-12-17
-  - url: https://khoros.ai/privacy?fromcom=1&
-    updated_at: 2026-11-25
+  - url: https://khoros.ai/privacy
+    updated_at: 2026-12-17
   - url: https://community.khoros.com/blog/release-notes/ignitetech-acquired-khoros-to-rebuild-it-here%E2%80%99s-what-that-looks-like-/772720
     updated_at: 2026-11-26
+  - url: https://en.wikipedia.org/wiki/Khoros,_LLC
+    updated_at: 2026-12-17

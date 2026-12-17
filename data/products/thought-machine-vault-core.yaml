@@ -11,9 +11,9 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: none
-self_hostable: false
+self_hostable: true
 data_export: unknown
-notes: "Deployment is chosen by each bank. A 2020 press release says Vault Core 'can be deployed on either the bank's choice of cloud provider, on premise, in a hybrid cloud ... or as a SaaS product' (hybrid on Red Hat OpenShift); a 2023 factsheet lists AWS, Google Cloud, Microsoft Azure and Red Hat. AWS mentions elsewhere are bank case studies. The privacy notice covers the website and client personal data, says data may go to processors, some outside the UK/EEA, and names no storage location or processors. Customer region is not documented, so hosting is not recorded and no provider is recorded as a dependency."
+notes: "Deployment is chosen by each bank; the 2020 press release (29 June 2020) is the only cited statement of an on-premise option. A 2020 press release says Vault Core 'can be deployed on either the bank's choice of cloud provider, on premise, in a hybrid cloud ... or as a SaaS product' (hybrid on Red Hat OpenShift); a 2023 factsheet lists AWS, Google Cloud, Microsoft Azure and Red Hat. AWS mentions elsewhere are bank case studies. The privacy notice covers the website and client personal data, says data may go to processors, some outside the UK/EEA, and names no storage location or processors. Customer region is not documented, so hosting is not recorded and no provider is recorded as a dependency."
 sources:
   - url: https://www.thoughtmachine.net/privacy
     updated_at: 2026-12-02

@@ -14,9 +14,11 @@ license: AGPL-3.0
 self_hostable: true
 data_export: unknown
 related: [bitwarden]
-notes: "Server code is AGPL-3.0; some modules are proprietary (Wikipedia). Data location is whatever the operator chooses."
+notes: "Server code is AGPL-3.0; some modules are proprietary (Wikipedia). Organisation licences are retrieved from the Bitwarden cloud and uploaded to the self-hosted server; billing and licence sync are optional and need cloud communication enabled. Data location is whatever the operator chooses."
 sources:
   - url: https://en.wikipedia.org/wiki/Bitwarden
     updated_at: 2026-11-25
   - url: https://bitwarden.com/about
     updated_at: 2026-11-25
+  - url: https://bitwarden.com/help/self-host-an-organization/
+    updated_at: 2026-12-17

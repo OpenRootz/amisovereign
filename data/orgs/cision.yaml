@@ -5,7 +5,11 @@ kind: company
 owners:
   - { org: platinum-equity, share: "100%" }
 website: https://www.cision.com
-notes: "Cision Ltd. was acquired by an affiliate of Platinum Equity on 31 January 2020 in an all-cash deal valued at about 2.7 billion USD; the announcement is datelined Chicago. The current legal entity name is not stated in the cited source."
+notes: "Cision Ltd. was acquired by an affiliate of Platinum Equity on 31 January 2020 in an all-cash deal valued at about 2.7 billion USD; the announcement is datelined Chicago. The privacy site footer reads 'Copyright © 2026 Cision Ltd.' and the legal page 'Copyright © 2026 Cision US Inc.'; the group entity that runs the service is not stated."
 sources:
+  - url: https://privacy.cision.com/
+    updated_at: 2026-12-17
+  - url: https://www.cision.com/legal/
+    updated_at: 2026-12-17
   - url: https://www.platinumequity.com/news/platinum-equity-completes-2-7-billion-acquisition-of-cision/
     updated_at: 2026-12-17

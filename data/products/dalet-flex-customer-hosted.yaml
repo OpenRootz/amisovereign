@@ -1,0 +1,24 @@
+id: dalet-flex-customer-hosted
+name: Dalet Flex (customer-hosted)
+brands: [Dalet Flex]
+categories:
+  - marketing
+types:
+  - digital-assets
+kind: software
+operator: dalet-sa
+website: https://www.dalet.com/products/flex/
+description: Dalet Flex media workflow and asset management platform deployed on a customer's own cloud account or on-premises infrastructure.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+related: [dalet]
+notes: Dalet's support article says Flex can be offered as a pure SaaS service hosted and operated by Dalet, or "as a customer-hosted service, while still operated by Dalet", where the customer chooses "On Cloud, on a supported dedicated Cloud provider account of his choice" or "On-Premises" (revision 1.4.0, June 2023). Dalet's Flex page says the platform runs "in the cloud, on premises or hybrid", "hosted by Dalet, partners or your own team". Operations are shared with Dalet in the customer-hosted model. The hosted Dalet Flex service is covered by the Dalet entry.
+sources:
+  - url: https://support.dalet.com/hc/en-us/articles/10967994056221
+    updated_at: 2026-12-17
+  - url: https://dalet.com/products/flex/
+    updated_at: 2026-12-17

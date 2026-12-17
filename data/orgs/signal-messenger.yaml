@@ -5,5 +5,9 @@ kind: company
 owners:
   - { org: signal-foundation, share: "100%" }
 website: https://signal.org
+notes: "Address per the privacy policy: 650 Castro Street, Mountain View, California. Wholly owned by the Signal Technology Foundation per Wikipedia."
 sources:
+  - url: https://signal.org/legal/
+    updated_at: 2026-12-17
   - url: https://en.wikipedia.org/wiki/Signal_(software)
+    updated_at: 2026-12-17

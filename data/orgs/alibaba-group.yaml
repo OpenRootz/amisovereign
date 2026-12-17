@@ -4,10 +4,13 @@ country: KY
 kind: company
 restrictions:
   - regime: us-dod-1260h
+    since: 2026-06-08
     program: "Section 1260H list: Pentagon procurement ban"
     sources:
       - url: https://www.war.gov/News/Releases/Release/Article/4511232/dow-releases-list-of-chinese-military-companies-in-accordance-with-section-1260/
         updated_at: 2026-12-02
+      - url: https://www.wilmerhale.com/en/insights/client-alerts/20260611-pentagon-adds-65-new-entities-to-the-1260h-list-of-chinese-military-companies
+        updated_at: 2026-12-17
 website: https://www.alibabagroup.com
 notes: "Cayman Islands incorporated, listed on NYSE and HKEX. Operating businesses are largely in mainland China. No controlling shareholder identified in the cited sources."
 sources:

@@ -4,7 +4,7 @@ brands: [Terraform Cloud]
 categories: [developer]
 kind: service
 operator: hashicorp
-website: https://www.hashicorp.com/en/trust/legal
+website: https://www.hashicorp.com/en/products/terraform
 description: Hosted Terraform service for infrastructure-as-code workflows, state management and runs.
 hosting: [US, EU]
 hosting_mode: customer-choice
@@ -13,13 +13,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "HashiCorp states that HCP Terraform is multi-tenant and that customer data is stored in the United States; customers cannot choose a different hosting location. A separate HCP Europe offering (chosen when creating a new HCP account; existing organizations cannot be migrated) stores Terraform application data (state, environment variables, policies) in Europe; the country is not stated, so it is recorded as the bloc code EU and hosting is marked as a customer choice. Authentication, security telemetry, usage and support data go to the US even under HCP Europe. Sub-processors and their locations are not named in the cited sources. Owned by IBM since the acquisition closed on 2025-02-27. The self-hosted Terraform Enterprise product is separate and is not covered here."
+related: [terraform-enterprise]
+notes: "HashiCorp states that HCP Terraform is multi-tenant and that customer data is stored in the United States; customers cannot choose a different hosting location. A separate HCP Europe offering (chosen when creating a new HCP account; existing organizations cannot be migrated) stores Terraform application data (state, environment variables, policies) in Europe; the country is not stated, so it is recorded as the bloc code EU and hosting is marked as a customer choice. Authentication, security telemetry, usage and support data go to the US even under HCP Europe. Sub-processors and their locations are not named in the cited sources. Owned by IBM since the acquisition closed on 2025-02-27. The self-hosted Terraform Enterprise product is listed as a separate entry."
 sources:
-  - url: https://www.hashicorp.com/en/trust/legal
-    updated_at: 2026-11-25
   - url: https://newsroom.ibm.com/2025-02-27-ibm-completes-acquisition-of-hashicorp,-creates-comprehensive,-end-to-end-hybrid-cloud-platform
     updated_at: 2026-11-25
   - url: https://www.hashicorp.com/en/trust/privacy/hcp-data-privacy
-    updated_at: 2026-11-26
+    updated_at: 2026-12-17
   - url: https://developer.hashicorp.com/terraform/cloud-docs/europe
     updated_at: 2026-11-26

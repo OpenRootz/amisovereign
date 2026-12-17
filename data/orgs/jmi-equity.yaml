@@ -3,7 +3,8 @@ name: JMI Equity
 country: US
 kind: company
 website: https://www.jmi.com
-notes: "Private equity firm. Country based on US office addresses on the firm website."
+aliases: ["JMI Management, L.P."]
+notes: "Private equity firm. The website footer reads '©2026 JMI Management, L.P.' and lists offices at 7776 Ivanhoe Avenue, La Jolla, CA, Washington, D.C. and Baltimore, MD; no register entry is cited, so the legal entity behind the JMI Equity name is not confirmed. Country based on those US addresses."
 sources:
   - url: https://www.jmi.com/
-    updated_at: 2026-11-25
+    updated_at: 2026-12-17

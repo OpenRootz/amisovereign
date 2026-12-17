@@ -1,5 +1,5 @@
 id: couriers-please
-name: "Couriers Please Holdings Pty Ltd"
+name: "Couriers Please Pty Limited"
 country: AU
 kind: company
 owners:
@@ -11,7 +11,9 @@ owners:
       - url: https://links.sgx.com/1.0.0/corporate-announcements/CNVOVOSNZMWLSYNR/720665cde06e4c8154087e891705192b18a0c9537f9eb21e09e6def7dbe908a7
         updated_at: 2026-12-05
 website: https://www.couriersplease.com.au
-notes: "Australian small-parcel carrier. Previously owned by New Zealand Post, then SingPost. CouriersPlease is part of the FMH Group, which SingPost sold to Pacific Equity Partners (completion announced 27 March 2025). Company name as shown on the website: CouriersPlease."
+notes: "Australian small-parcel carrier. Previously owned by New Zealand Post, then SingPost. CouriersPlease is part of the FMH Group, which SingPost sold to Pacific Equity Partners (completion announced 27 March 2025). The privacy policy names Couriers Please Pty Limited (ABN 76 006 144 734) with a mailing address in Harris Park NSW; a 2014 report names its parent as Couriers Please Holdings Pty Limited."
 sources:
+  - url: https://www.couriersplease.com.au/privacy-policy
+    updated_at: 2026-12-17
   - url: https://www.couriersplease.com.au/
     updated_at: 2026-12-01

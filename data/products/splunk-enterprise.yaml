@@ -1,0 +1,21 @@
+id: splunk-enterprise
+name: Splunk Enterprise
+categories: [monitoring]
+types: [observability]
+kind: software
+operator: splunk
+website: https://www.splunk.com/en_us/products/splunk-enterprise.html
+description: Self-managed data platform for search, analysis and visualization of machine data, deployed on-premises, in a private cloud or as a hybrid.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+related: [splunk]
+notes: "Splunk's product page describes Splunk Enterprise as a 'Data platform deployed on-prem, in a private cloud, or hybrid' and offers a 60-day free trial. Splunk's pricing FAQ says Enterprise can be deployed on-prem and is licensed by data ingest or workload for unlimited users. Acquired by Cisco in March 2024. Not stated in the cited sources: activation checks."
+sources:
+  - url: https://www.splunk.com/en_us/products/splunk-enterprise.html
+    updated_at: 2026-12-17
+  - url: https://www.splunk.com/en_us/products/pricing/faqs.html
+    updated_at: 2026-12-17

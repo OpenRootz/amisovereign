@@ -1,0 +1,26 @@
+id: cohere-command
+name: Command
+categories:
+  - ai
+types:
+  - ai-models
+kind: software
+operator: cohere
+website: https://cohere.com/command
+description: Cohere's Command language models with downloadable weights.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: Apache-2.0
+self_hostable: true
+data_export: unknown
+related: [cohere]
+notes: Command A+ (May 2026; 218B parameters, 25B active) is published on Hugging Face under Apache-2.0. Earlier Command A models (March 2025) and Command A Reasoning, Vision and Translate (2025) are published under CC-BY-NC-4.0 (non-commercial). Training data is not published. Cohere's hosted platform is listed separately as Cohere.
+sources:
+  - url: https://huggingface.co/CohereLabs/command-a-plus-05-2026-bf16
+    updated_at: "2026-12-17"
+  - url: https://huggingface.co/CohereLabs/c4ai-command-a-03-2025
+    updated_at: "2026-12-17"
+  - url: https://huggingface.co/CohereLabs/command-a-reasoning-08-2025
+    updated_at: "2026-12-17"

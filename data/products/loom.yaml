@@ -12,8 +12,10 @@ dependencies:
   - org: aws
     role: hosting
     data: content
-    notes: Atlassian states Loom storage (shard databases, media files, buckets) is encrypted with AWS services; Atlassian cloud is hosted on AWS.
+    notes: "The archived Loom security measures say 'Loom hosts data on Amazon Web Services (AWS)'. Atlassian states Loom storage (shard databases, media files, buckets) is encrypted with AWS services."
     sources:
+      - url: https://www.atlassian.com/legal/archives/loom/security-measures
+        updated_at: 2026-12-17
       - url: https://support.atlassian.com/loom/docs/understand-loom-data-residency/
         updated_at: 2026-11-26
 encryption: at-rest

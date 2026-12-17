@@ -7,7 +7,7 @@ kind: service
 operator: microsoft
 website: https://dynamics.microsoft.com/finance/overview/
 description: Microsoft's enterprise ERP for large and midsize organisations, run on Azure.
-hosting: [US, FR, NO, ZA, CH, AE]
+hosting: [US, FR, "NO", ZA, CH, AE]
 hosting_mode: customer-choice
 dependencies: []
 encryption: at-rest

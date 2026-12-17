@@ -1,0 +1,25 @@
+id: kimi
+name: Kimi
+brands: [Kimi K3, Kimi K3.1 Pro, Kimi K2.6, Kimi K2.7-Code]
+categories: [ai]
+types: [ai-models]
+kind: software
+operator: beijing-moonshot-technology
+website: https://www.kimi.com
+description: Open-weight language model family from Moonshot AI.
+dependencies: []
+hosting: []
+encryption: unknown
+self_hostable: true
+data_export: unknown
+open_source: none
+notes: 'Kimi K3 (2.8 trillion parameters, about 104 billion active) is released under the Kimi K3 License: Copyright (c) 2026 Moonshot AI; products with more than 100 million monthly active users or US$20 million monthly revenue must display "Kimi K3" prominently. Training data is not published in the cited sources. Moonshot AI also runs the Kimi chat apps and API, not recorded as a separate entry.'
+sources:
+  - url: https://huggingface.co/moonshotai
+    updated_at: 2026-12-17
+  - url: https://huggingface.co/moonshotai/Kimi-K3
+    updated_at: 2026-12-17
+  - url: https://huggingface.co/moonshotai/Kimi-K3/blob/main/LICENSE
+    updated_at: 2026-12-17
+  - url: https://www.kimi.com/user/agreement/en/userPrivacy?version=v2
+    updated_at: 2026-12-17

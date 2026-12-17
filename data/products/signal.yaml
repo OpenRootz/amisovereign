@@ -12,10 +12,29 @@ dependencies:
     role: hosting
     data: content
     notes: Messages are end-to-end encrypted; the host sees ciphertext and connection metadata.
+    sources: [{ url: https://signal.org/blog/signal-is-expensive/, updated_at: 2026-12-17 }]
+  - org: google
+    role: hosting
+    data: content
+    notes: Google Compute Engine. Messages are end-to-end encrypted; the host sees ciphertext and connection metadata.
+    sources: [{ url: https://signal.org/blog/signal-is-expensive/, updated_at: 2026-12-17 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: Microsoft Azure. Messages are end-to-end encrypted; the host sees ciphertext and connection metadata.
+    sources: [{ url: https://signal.org/blog/signal-is-expensive/, updated_at: 2026-12-17 }]
 encryption: e2e
 open_source: full
 license: AGPL-3.0
 self_hostable: false
-data_export: none
+data_export: proprietary
+notes: "Signal's blog (November 2023) says it rents server infrastructure from providers like Amazon AWS, Google Compute Engine, Microsoft Azure and others. The terms of service cover the transfer of encrypted information and metadata to the United States and other countries where Signal has or uses facilities, service providers or partners; no other storage country is named. Message history is stored on the user's devices. Opt-in secure backups are end-to-end encrypted archives that can only be restored into Signal. Clients and server are published under AGPL-3.0, but the service is run only by Signal."
 sources:
+  - url: https://signal.org/legal/
+    updated_at: 2026-12-17
   - url: https://github.com/signalapp
+    updated_at: 2026-12-17
+  - url: https://signal.org/blog/signal-is-expensive/
+    updated_at: 2026-12-17
+  - url: https://signal.org/blog/introducing-secure-backups/
+    updated_at: 2026-12-17

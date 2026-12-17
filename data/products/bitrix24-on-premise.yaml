@@ -1,0 +1,20 @@
+id: bitrix24-on-premise
+name: Bitrix24 On-Premise
+brands: [Bitrix24 Self-hosted]
+categories: [project-management, crm]
+types: [project-management, crm]
+kind: software
+operator: alaio-cloud-limited
+website: https://www.bitrix24.com/prices/self-hosted.php
+description: Self-hosted edition of the Bitrix24 collaboration, CRM and task management suite, sold as Business and Enterprise licences.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+related: [bitrix24]
+notes: "Bitrix24's self-hosted price page offers Business (50 users) and Enterprise (1,000+ users) editions with an annual price, full source code access (excluding the mobile app and Bitrix24 Messenger) and a 12-month maintenance subscription. Renewal is annual; after expiry a 14-day grace period applies before the product copy is locked. No end of sale is stated in the cited source."
+sources:
+  - url: https://www.bitrix24.com/prices/self-hosted.php
+    updated_at: 2026-12-17

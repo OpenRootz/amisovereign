@@ -1,0 +1,22 @@
+id: nessus
+name: Nessus
+brands: [Nessus Professional, Nessus Expert]
+categories: [security]
+types: [vulnerability-management]
+kind: software
+operator: tenable
+website: https://www.tenable.com/products/nessus
+description: Vulnerability scanner installed by the customer to scan networks and assets, sold as Nessus Professional and Nessus Expert.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+related: [tenable]
+notes: "Tenable sells Nessus Professional and Nessus Expert with 1-, 2- and 3-year licences. Tenable's documentation tells users to obtain an activation code before installing Nessus; plugin and software updates and offline management are documented as separate topics. Not stated in the cited sources: whether the scanner works without contact to Tenable's servers."
+sources:
+  - url: https://www.tenable.com/products/nessus
+    updated_at: 2026-12-17
+  - url: https://docs.tenable.com/nessus/Content/GetStarted.htm
+    updated_at: 2026-12-17

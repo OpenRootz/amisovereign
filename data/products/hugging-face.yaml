@@ -1,8 +1,8 @@
 id: hugging-face
 name: Hugging Face
 brands: [Hugging Face Hub]
-categories: [ai]
-types: [ai-models]
+categories: [developer]
+types: [model-hub]
 kind: service
 operator: hugging-face
 website: https://huggingface.co

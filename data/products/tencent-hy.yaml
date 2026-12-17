@@ -1,0 +1,25 @@
+id: tencent-hy
+name: Tencent Hy (Hunyuan)
+brands: [Hunyuan, Hy4, Hy3]
+categories: [ai]
+types: [ai-models]
+kind: software
+operator: tencent-holdings
+website: https://hunyuan.tencent.com
+description: Open-weight language model family from Tencent, formerly branded Hunyuan.
+dependencies: []
+hosting: []
+encryption: unknown
+self_hostable: true
+data_export: unknown
+open_source: none
+notes: "Tencent describes Hy as formerly Hunyuan. Hy3 (July 2026) was open-sourced under Apache 2.0 per Tencent; Hy4 (about 770 billion parameters, 49 billion active, 1 million token context) is released under the Tencent Hy License, which requires a separate written licence for model-as-a-service businesses above US$50 million worldwide gross revenue or 100 million monthly active users. Training data is not published in the cited sources. The licence does not name a specific legal entity as licensor. Tencent Holdings Limited is on the US DoD Section 1260H list."
+sources:
+  - url: https://huggingface.co/tencent/Hy4
+    updated_at: 2026-12-17
+  - url: https://huggingface.co/tencent/Hy4/blob/main/LICENSE
+    updated_at: 2026-12-17
+  - url: https://www.tencent.com/en-us/articles/2202386.html
+    updated_at: 2026-12-17
+  - url: https://www.tencent.com/tencent-hy3-now-available-globally-extending-practical-ai-across-products-workflows-and-cloud-services/
+    updated_at: 2026-12-17

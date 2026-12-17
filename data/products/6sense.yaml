@@ -8,12 +8,20 @@ operator: 6sense-insights-inc
 website: https://6sense.com
 description: Account-based marketing and sales platform that uses buyer intent data to identify accounts.
 hosting: [US]
-dependencies: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://6sense.com/subprocessors/
+        updated_at: 2026-12-17
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Privacy policy says personal information may be stored in the United States, in the cloud, on its servers or on affiliate or third-party servers. The US is the only country named; no EU storage location is stated."
+notes: "The sub-processor list names Amazon Web Services, Inc. and SingleStore, Inc. for 'Hosting/data storage' with processing location US. Privacy policy says personal information may be stored in the United States, in the cloud, on its servers or on affiliate or third-party servers. The US is the only country named; no EU storage location is stated."
 sources:
+  - url: https://6sense.com/subprocessors/
+    updated_at: 2026-12-17
   - url: https://6sense.com/privacy-policy/
-    updated_at: 2026-12-01
+    updated_at: 2026-12-17

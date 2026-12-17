@@ -12,14 +12,20 @@ hosting:
   - IE
   - US
 hosting_mode: customer-choice
-dependencies: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://aws.amazon.com/marketplace/pp/prodview-chxlfw7pkmfts
+        updated_at: "2026-12-17"
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: The developer documentation says each store is assigned to one region, EU West (Ireland) or US East (Ohio), with its own API base URL; the hosting provider is not named.
+notes: "The developer documentation says each store is assigned to one region, EU West (Ireland) or US East (Ohio), with its own API base URL. The AWS Marketplace listing of Elastic Path Composable Commerce (SaaS, sold by Elastic Path) marks it as deployed on AWS; Elastic Path's own pages do not name the hosting provider."
 sources:
   - url: https://www.elasticpath.com/
     updated_at: "2026-12-17"
-  - url: https://elasticpath.dev/guides/Getting-Started/elastic-path-domains
+  - url: https://developer.elasticpath.com/guides/Getting-Started/elastic-path-domains
     updated_at: "2026-12-17"

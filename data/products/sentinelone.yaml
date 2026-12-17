@@ -18,11 +18,13 @@ dependencies:
         updated_at: 2026-11-25
 encryption: unknown
 open_source: none
-self_hostable: false
+self_hostable: true
 data_export: unknown
-notes: "Only the Singapore data centre is documented (customers can keep data in Singapore). Other regions (US, Germany) are not confirmed; a third-party blog claims EU telemetry in AWS Frankfurt or Dublin, which is not confirmed. On-premises deployment is available."
+notes: "Only the Singapore data centre is documented (customers can keep data in Singapore). Other regions (US, Germany) are not confirmed; a third-party blog claims EU telemetry in AWS Frankfurt or Dublin, which is not confirmed. SentinelOne's on-premises page says it secures on-premises infrastructure 'across air-gapped, sovereign, and hybrid environments' with 'No cloud dependency', that the same agent runs 'across SaaS, GovCloud, and self-hosted deployments', and that 'All telemetry and processing stay within customer environments'."
 sources:
   - url: https://www.sentinelone.com/press/sentinelone-launches-singaporean-data-center/
     updated_at: 2026-11-25
   - url: https://en.wikipedia.org/wiki/SentinelOne
     updated_at: 2026-11-25
+  - url: https://www.sentinelone.com/de/solutions/secure-on-premises-systems/
+    updated_at: 2026-12-17

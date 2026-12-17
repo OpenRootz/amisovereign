@@ -7,7 +7,7 @@ kind: service
 operator: microsoft
 website: https://dynamics.microsoft.com/commerce/overview/
 description: Cloud-based commerce platform of the Dynamics 365 suite for retail and omnichannel shops.
-hosting: [US, EU, FR, NO, ZA, CH, AE]
+hosting: [US, EU, FR, "NO", ZA, CH, AE]
 hosting_mode: customer-choice
 dependencies: []
 encryption: unknown

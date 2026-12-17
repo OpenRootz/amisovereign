@@ -1,0 +1,20 @@
+id: terraform-enterprise
+name: Terraform Enterprise
+categories: [developer]
+kind: software
+operator: hashicorp
+website: https://developer.hashicorp.com/terraform/enterprise
+description: Self-hosted distribution of HCP Terraform, a private instance of the application for infrastructure-as-code workflows, state management and runs.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+related: [hcp-terraform]
+notes: "HashiCorp describes Terraform Enterprise as 'HashiCorp's self-hosted distribution of HCP Terraform' offering 'a private instance of HCP Terraform application, with no resource limits', with features such as audit logging and SAML single sign-on. Licensing is arranged through HashiCorp sales; the cited page gives no licence terms. Owned by IBM since the acquisition closed on 2025-02-27."
+sources:
+  - url: https://developer.hashicorp.com/terraform/enterprise
+    updated_at: 2026-12-17
+  - url: https://newsroom.ibm.com/2025-02-27-ibm-completes-acquisition-of-hashicorp,-creates-comprehensive,-end-to-end-hybrid-cloud-platform
+    updated_at: 2026-11-25

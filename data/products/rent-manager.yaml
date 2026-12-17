@@ -13,13 +13,13 @@ dependencies:
     data: content
     sources:
       - url: https://www.rentmanager.com/?p=57415
-        updated_at: 2026-12-02
+        updated_at: 2026-12-17
   - org: twilio
     role: other
     data: content
     sources:
       - url: https://www.rentmanager.com/?p=57415
-        updated_at: 2026-12-02
+        updated_at: 2026-12-17
 encryption: unknown
 open_source: none
 self_hostable: false

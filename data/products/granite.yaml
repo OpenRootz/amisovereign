@@ -1,0 +1,25 @@
+id: granite
+name: Granite
+categories:
+  - ai
+types:
+  - ai-models
+kind: software
+operator: ibm
+website: https://www.ibm.com/granite
+description: IBM's open-weight Granite language models.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: Apache-2.0
+self_hostable: true
+data_export: unknown
+notes: Granite 4.0 (September 2025), the Granite 4.1 and 4.2 variants (October to December 2026) and the Granite 5.0 vision and speech models (October to December 2026) are published on Hugging Face under Apache-2.0. Training data is not published.
+sources:
+  - url: https://huggingface.co/ibm-granite/granite-4.0-h-small
+    updated_at: "2026-12-17"
+  - url: https://huggingface.co/ibm-granite/granite-switch-4.2-preview
+    updated_at: "2026-12-17"
+  - url: https://huggingface.co/ibm-granite/granite-vision-5.0-4b-GGUF
+    updated_at: "2026-12-17"

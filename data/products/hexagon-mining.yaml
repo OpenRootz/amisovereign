@@ -11,9 +11,9 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: none
-self_hostable: true
+self_hostable: false
 data_export: unknown
-notes: "Product line name is HxGN MinePlan; the Mining division is part of Hexagon AB. Deployment model is not documented."
+notes: "Product line name is HxGN MinePlan; the Mining division is part of Hexagon AB. Deployment model is not documented, so it is not recorded as self-hostable."
 sources:
   - url: https://hexagon.com/products/product-groups/hxgn-mineplan
     updated_at: 2026-11-25

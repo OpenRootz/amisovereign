@@ -46,6 +46,7 @@ categories:
   - { id: analytics, group: web, name: "Web & product analytics", description: "Visitor and product analytics, session recording and customer data." }
   - { id: data, group: it, name: "Data & BI", description: "Data warehouses, pipelines and business intelligence." }
   - { id: automation, group: it, name: "Automation & integration", description: "Workflow automation and integration platforms." }
+  - { id: translation, group: workplace, name: "Translation & localisation", description: "Machine translation and translation management for websites, apps and documents." }
   - { id: ai, group: it, name: "AI assistants & models", description: "Chat assistants, model APIs, transcription and generative media." }
   - { id: forms, group: workplace, name: "Forms & surveys", description: "Online forms, surveys and research platforms." }
   - { id: scheduling, group: workplace, name: "Scheduling & time tracking", description: "Appointment booking and time tracking." }

@@ -1,0 +1,22 @@
+id: seed-oss
+name: Seed-OSS
+brands: [Seed-OSS-36B, ByteDance Seed]
+categories: [ai]
+types: [ai-models]
+kind: software
+operator: bytedance
+website: https://huggingface.co/ByteDance-Seed
+description: Open-weight 36-billion-parameter language models from ByteDance's Seed team.
+dependencies: []
+hosting: []
+encryption: unknown
+self_hostable: true
+data_export: unknown
+open_source: full
+license: Apache-2.0
+notes: "Released 20 August 2025 as Base, Base-woSyn and Instruct models with a 512K token context. ByteDance's flagship Doubao models are not open-weight and are offered only through ByteDance services. Training data is not published in the cited sources."
+sources:
+  - url: https://huggingface.co/ByteDance-Seed
+    updated_at: 2026-12-17
+  - url: https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct
+    updated_at: 2026-12-17

@@ -1,10 +1,15 @@
 id: paidy
-name: Paidy Inc. (株式会社Paidy)
+name: Paidy合同会社
+aliases: [株式会社Paidy, Paidy Inc.]
 country: JP
 kind: company
 website: https://paidy.com
-notes: "Japanese kabushiki kaisha per the company profile page. Its owner was not confirmed on a primary page; a PayPal acquisition was announced in 2021, so no owner is recorded."
+notes: "The privacy policy names Paidy合同会社 (a godo kaisha) with its address in Akasaka, Minato-ku, Tokyo and describes it as a PayPal group subsidiary. The older company profile page still shows 株式会社Paidy and 'Paidy Inc.'. No owner is recorded because the group structure is not documented on a source naming the shareholder."
 sources:
+  - url: https://terms.paidy.com/privacy/
+    updated_at: 2026-12-17
+  - url: https://corp.paidy.com/about/
+    updated_at: 2026-12-17
   - url: https://paidy.com/company
     updated_at: 2026-12-02
   - url: https://paidy.com/

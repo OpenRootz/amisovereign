@@ -3,7 +3,7 @@ name: dotloop
 categories: [real-estate]
 types: [real-estate-transactions]
 kind: service
-operator: zillow-group
+operator: dotloop-llc
 website: https://www.dotloop.com
 description: Real-estate transaction management and e-signature platform for agents and brokers.
 hosting: [US]
@@ -12,9 +12,9 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Acquired by Zillow in 2015 (TechCrunch, 22 July 2015). The dotloop privacy policy (version of 2023-01-01) says information provided through dotloop.com is processed and stored in the United States. Parent Zillow uses AWS for most of its computing (10-K 2023); this is not confirmed for dotloop. Sub-processors are not documented."
+notes: "Operated by dotloop, LLC, a Zillow Group company (privacy policy). Acquired by Zillow in 2015 (TechCrunch, 22 July 2015). The dotloop privacy policy (version of 2023-01-01) says information provided through dotloop.com is processed and stored in the United States. Parent Zillow uses AWS for most of its computing (10-K 2023); this is not confirmed for dotloop. Sub-processors are not documented."
 sources:
   - url: "https://en.wikipedia.org/wiki/Dotloop"
     updated_at: 2026-11-25
   - url: "https://www.dotloop.com/previous-privacy-policy/"
-    updated_at: 2026-11-26
+    updated_at: 2026-12-17

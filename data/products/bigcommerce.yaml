@@ -25,7 +25,10 @@ dependencies:
   - org: google
     role: hosting
     data: content
-    sources: [{ url: "https://www.bigcommerce.com/blog/regional-infrastructure-migration/", updated_at: 2026-11-26 }]
+    notes: "Listed on the sub-processor page as Google: hosting, platform functionality, and office productivity."
+    sources:
+      - { url: "https://www.bigcommerce.com/privacy/data-processors/", updated_at: 2026-12-17 }
+      - { url: "https://www.bigcommerce.com/blog/regional-infrastructure-migration/", updated_at: 2026-11-26 }
 encryption: at-rest
 open_source: none
 self_hostable: false

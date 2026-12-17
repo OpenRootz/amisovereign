@@ -1,0 +1,22 @@
+id: bienenelfe
+name: Bienenelfe
+brands: [Kolibri]
+categories: [ai]
+types: [ai-models]
+kind: software
+operator: aleph-alpha-gmbh
+website: https://aleph-alpha.com
+description: German-English open-weight mixture-of-experts language model from Aleph Alpha.
+dependencies: []
+hosting: []
+encryption: unknown
+self_hostable: true
+data_export: unknown
+open_source: full
+license: Apache-2.0
+notes: "Released 3 October 2026 (78 billion parameters, about 3 billion active per token); launched as Kolibri and now named Bienenelfe. Weights are public under Apache 2.0; the cited page describes curation of the training data but does not state that the data or training code are published."
+sources:
+  - url: https://aleph-alpha.com/en/blog/kolibri-has-landed-a-sovereign-open-weight-model/
+    updated_at: 2026-12-17
+  - url: https://the-decoder.com/aleph-alpha-releases-kolibri-an-open-weight-model-that-makes-the-case-for-european-ai-sovereignty/
+    updated_at: 2026-12-17

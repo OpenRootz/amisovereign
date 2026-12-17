@@ -13,9 +13,11 @@ open_source: open-core
 license: MIT
 self_hostable: true
 data_export: unknown
-notes: "Shopware 6 core is MIT per Shopware's open-source page; Shopware 5 was AGPL-3.0 (dual licence). The Wikipedia infobox lists MIT and commercial licences. Commercial Enterprise features and a Shopware SaaS offering exist; the SaaS is not recorded here. Open-core status is derived from the open/proprietary split."
+notes: "Shopware 6 core is MIT per Shopware's open-source page; Shopware 5 was AGPL-3.0 (dual licence). The Wikipedia infobox lists MIT and commercial licences. Shopware's press release says the free Community Edition is complemented by the commercial plans Rise, Evolve and Beyond, hence open-core. A Shopware SaaS offering exists; it is not recorded here."
 sources:
   - url: https://shopware.com/en/community/open-source/
     updated_at: 2026-11-25
+  - url: https://www.shopware.com/en/press/press-releases/new-era-shopware-creates-cloud-first-product-suite/
+    updated_at: 2026-12-17
   - url: https://github.com/shopware/shopware/
     updated_at: 2026-11-25

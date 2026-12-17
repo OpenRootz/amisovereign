@@ -1,0 +1,23 @@
+id: gemini
+name: Gemini
+brands: [Gemini app, Gemini API, Google AI Studio, Nano Banana]
+categories: [ai]
+types: [ai-assistant, ai-models]
+kind: service
+operator: google
+website: https://gemini.google.com
+description: Google's AI assistant and Gemini model API.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Gemini Apps are provided by Google Ireland Limited in the EEA and Switzerland and by Google LLC everywhere else. Google's help page names no storage country for chats; it says chats are kept 18 months by default (3, 36 months or indefinite selectable), chats reviewed by humans are kept up to three years, and some chats are reviewed by Google's service providers after being disconnected from the account. The Gemini API model list shows the Gemini 4 family (4 Carbon, 4 Neon, 4 Hydrogen) and Gemini 3.x Flash and Pro models; these are closed models. Google's open-weight models are listed separately as Gemma. Data export and API storage locations are not stated in the cited sources."
+sources:
+  - url: https://support.google.com/gemini/answer/13594961
+    updated_at: 2026-12-17
+  - url: https://aistudio.google.com/docs/models
+    updated_at: 2026-12-17
+  - url: https://en.wikipedia.org/wiki/Gemini_(language_model)
+    updated_at: 2026-12-17

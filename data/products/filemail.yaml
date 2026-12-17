@@ -6,7 +6,7 @@ kind: service
 operator: filemail-as
 website: https://www.filemail.com
 description: File transfer service from Norway.
-hosting: [NO]
+hosting: ["NO"]
 dependencies: []
 encryption: unknown
 open_source: none

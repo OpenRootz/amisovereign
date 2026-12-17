@@ -3,7 +3,7 @@ name: Adestra
 categories: [email-sending, marketing]
 types: [newsletter, marketing-automation]
 kind: service
-operator: adestra-ltd
+operator: upland-software
 website: https://www.adestra.com
 description: Enterprise email marketing and automation platform from Oxford, UK, owned by Upland Software.
 hosting: []
@@ -17,9 +17,11 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The website redirects to uplandsoftware.com/adestra. The acquisition date differs between sources (2018-2019). The Adestra sub-processor page says 'Amazon Web Services (AWS) is the hosting provider utilized by Upland for infrastructure and applications'. Its Location column (Ireland for AWS, Germany for Infobip) is the entity seat, not a storage location, so hosting is not recorded and AWS is recorded as a hosting dependency."
+notes: "The sub-processor page footer names Upland Software, Inc. as the operator; the UK register lists ADESTRA LIMITED (05267378) as dissolved on 23 July 2024. The website redirects to uplandsoftware.com/adestra. The acquisition date differs between sources (2018-2019). The Adestra sub-processor page says 'Amazon Web Services (AWS) is the hosting provider utilized by Upland for infrastructure and applications'. Its Location column (Ireland for AWS, Germany for Infobip) is the entity seat, not a storage location, so hosting is not recorded and AWS is recorded as a hosting dependency."
 sources:
   - url: https://uplandsoftware.com/adestra-third-party-subprocessors/
     updated_at: 2026-12-05
+  - url: https://find-and-update.company-information.service.gov.uk/search?q=adestra
+    updated_at: 2026-12-17
   - url: https://info.uplandsoftware.com/upland-acquires-adestra.html
     updated_at: 2026-12-01

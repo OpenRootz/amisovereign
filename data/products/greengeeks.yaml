@@ -13,7 +13,7 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The data-centre pages do not list countries. Operator country is not confirmed. The privacy page says information GreenGeeks collects is hosted on servers located in the United States unless otherwise provided, and the data-centre page says customers choose where their hosting is provisioned (Chicago, Montreal, Amsterdam, Singapore), so hosting is customer choice: US, CA, NL, SG."
+notes: "The data-centre pages do not list countries. The operator is GreenGeeks LLC per the privacy policy. Operator country is not confirmed. The privacy page says information GreenGeeks collects is hosted on servers located in the United States unless otherwise provided, and the data-centre page says customers choose where their hosting is provisioned (Chicago, Montreal, Amsterdam, Singapore), so hosting is customer choice: US, CA, NL, SG."
 sources:
   - url: https://www.greengeeks.com/legal/privacy/
     updated_at: 2026-12-02

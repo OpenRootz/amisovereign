@@ -20,7 +20,8 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The privacy page says Hanko Cloud runs on AWS, Hetzner and adesso. The pricing FAQ says Hanko Cloud is currently hosted only in the AWS Frankfurt region; private cloud and other providers are available on request. Hanko also sells self-hosted software, which is not covered here."
+related: [hanko-self-hosted]
+notes: "The privacy page says Hanko Cloud runs on AWS, Hetzner and adesso. The pricing FAQ says Hanko Cloud is currently hosted only in the AWS Frankfurt region; private cloud and other providers are available on request. The self-hosted Hanko software is listed as a separate entry."
 sources:
   - url: https://www.hanko.io/privacy
     updated_at: 2026-11-30

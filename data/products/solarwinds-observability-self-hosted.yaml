@@ -1,0 +1,20 @@
+id: solarwinds-observability-self-hosted
+name: SolarWinds Observability Self-Hosted
+brands: [Hybrid Cloud Observability]
+categories: [monitoring]
+types: [observability]
+kind: software
+operator: solarwinds
+website: https://www.solarwinds.com/observability/self-hosted
+description: Self-hosted observability platform for monitoring hybrid IT, run behind the customer's firewall.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+related: [solarwinds]
+notes: "SolarWinds describes it as a self-hosted observability platform running behind the customer's firewall, with node-based subscription licensing. Its anomaly-based alerting is provided through Platform Connect, which links the installation to the SolarWinds Observability SaaS. Other SolarWinds on-premises products are not covered by this entry. End of sale is not stated in the cited sources."
+sources:
+  - url: https://www.solarwinds.com/observability/self-hosted
+    updated_at: 2026-12-17

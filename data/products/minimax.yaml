@@ -1,0 +1,23 @@
+id: minimax
+name: MiniMax
+brands: [MiniMax-M3, MiniMax-M3.1-Flash, MiniMax-M2.5, MiniMax-M4]
+categories: [ai]
+types: [ai-models]
+kind: software
+operator: minimax-group
+website: https://www.minimax.io
+description: Language and multimodal model family from MiniMax, with open weights for the M-series up to M3.1.
+dependencies: []
+hosting: []
+encryption: unknown
+self_hostable: true
+data_export: unknown
+open_source: none
+notes: "MiniMax-M3 (about 428 billion parameters, 23 billion active, 1 million token context) is on Hugging Face under the minimax-community licence, whose text is not reproduced in the cited sources. The website lists M4 (2.74 trillion parameters) as the newest language model; the cited sources do not say whether M4 weights are released. Training data is not published in the cited sources. MiniMax also runs hosted chat, audio and API products, not recorded as separate entries."
+sources:
+  - url: https://huggingface.co/MiniMaxAI
+    updated_at: 2026-12-17
+  - url: https://huggingface.co/MiniMaxAI/MiniMax-M3
+    updated_at: 2026-12-17
+  - url: https://www.minimax.io/
+    updated_at: 2026-12-17

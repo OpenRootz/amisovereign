@@ -148,6 +148,7 @@ types:
   - { id: rich-text-editor, category: developer, name: "Rich-text editors" }
   - { id: feature-flags, category: developer, name: "Feature flags" }
   - { id: low-code, category: developer, name: "Low-code app builders" }
+  - { id: model-hub, category: developer, name: "Model & dataset hubs" }
   # monitoring
   - { id: observability, category: monitoring, name: "Observability" }
   - { id: error-tracking, category: monitoring, name: "Error tracking" }
@@ -238,9 +239,9 @@ types:
   - { id: integration-platform, category: automation, name: "Integration platforms" }
   # ai
   - { id: ai-assistant, category: ai, name: "AI assistants" }
-  - { id: ai-models, category: ai, name: "AI model APIs" }
-  - { id: translation, category: ai, name: "Translation" }
-  - { id: translation-management, category: ai, name: "Translation management" }
+  - { id: ai-models, category: ai, name: "AI models & model APIs" }
+  - { id: translation, category: translation, name: "Translation" }
+  - { id: translation-management, category: translation, name: "Translation management" }
   - { id: ai-notetaker, category: ai, name: "AI meeting notes" }
   - { id: ai-writing, category: ai, name: "AI writing" }
   - { id: ai-media, category: ai, name: "AI image & video generation" }

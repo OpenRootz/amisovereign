@@ -1,9 +1,11 @@
 id: confiant
-name: Confiant
+name: "Confiant, Inc."
 country: US
 kind: company
 website: https://www.confiant.com
-notes: "New York headquarters, founded 2013, formerly ClarityAd. A secondary source shows an Acquired label that is not confirmed for Confiant itself. Legal name not confirmed. No owner identified."
+notes: "New York headquarters, founded 2013, formerly ClarityAd. A secondary source shows an Acquired label that is not confirmed for Confiant itself. The privacy policy names CONFIANT, Inc. and says the site and services are owned and operated in the United States; the terms of service are governed by New York law. No owner identified."
 sources:
+  - url: https://www.confiant.com/privacy-policy
+    updated_at: 2026-12-17
   - url: https://www.confiant.com/company
     updated_at: 2026-12-01

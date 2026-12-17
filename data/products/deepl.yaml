@@ -1,7 +1,7 @@
 id: deepl
 name: DeepL
 brands: [DeepL Translator, DeepL Pro]
-categories: [ai]
+categories: [translation]
 types: [translation]
 kind: service
 operator: deepl-se

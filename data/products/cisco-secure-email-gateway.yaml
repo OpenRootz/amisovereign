@@ -1,0 +1,20 @@
+id: cisco-secure-email-gateway
+name: Cisco Secure Email Gateway
+brands: [Cisco Secure Email Virtual Appliance]
+categories: [security]
+types: [email-security]
+kind: software
+operator: cisco
+website: https://www.cisco.com/site/us/en/products/security/secure-email/index.html
+description: Email security gateway from Cisco that customers run as an on-premises virtual appliance.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+related: [cisco-secure-email]
+notes: 'Cisco''s end-of-life announcement for the Secure Email Virtual Appliance C000v says the last date to receive service and support is May 31, 2024 and that "customers currently using C/M000v are encouraged to migrate to C/M100v". The cited sources do not give licence terms or cloud dependencies, and no end of sale is stated for the C100v.'
+sources:
+  - url: https://www.cisco.com/c/en/us/products/collateral/security/email-security-appliance/sec-email-virtual-appliance-c000v-m000v-eol.html
+    updated_at: 2026-12-17

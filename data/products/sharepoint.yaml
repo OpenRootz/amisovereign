@@ -7,7 +7,7 @@ kind: service
 operator: microsoft
 website: https://www.microsoft.com
 description: Microsoft intranet and document library service for sites and team files, part of Microsoft 365.
-hosting: [US, AU, AT, BR, CA, CL, DK, FR, DE, IN, ID, IL, IT, JP, MY, MX, NZ, NO, PL, QA, ZA, KR, ES, SE, CH, TW, AE, GB]
+hosting: [US, AU, AT, BR, CA, CL, DK, FR, DE, IN, ID, IL, IT, JP, MY, MX, NZ, "NO", PL, QA, ZA, KR, ES, SE, CH, TW, AE, GB]
 hosting_mode: customer-choice
 dependencies: []
 encryption: at-rest

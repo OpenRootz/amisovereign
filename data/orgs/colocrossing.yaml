@@ -4,9 +4,11 @@ country: "US"
 kind: company
 owners:
   - org: hostpapa
-    share: "presumed majority (acquired by HostPapa June 2023 per secondary sources)"
+    share: "presumed majority (Wikipedia: HostPapa acquired Deluxe's web hosting operations in 2023, including ColoCrossing's BUF1 data centre)"
     certainty: presumed
     sources:
+      - url: https://en.wikipedia.org/wiki/HostPapa
+        updated_at: 2026-12-17
       - url: https://www.colocrossing.com/?p=5
         updated_at: 2026-12-01
 website: https://www.colocrossing.com

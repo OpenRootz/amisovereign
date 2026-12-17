@@ -16,7 +16,7 @@ dependencies:
       - url: https://trust.personio.com/
         updated_at: 2026-11-26
       - url: https://www.personio.com/gdpr/
-        updated_at: 2026-11-26
+        updated_at: 2026-12-17
 encryption: unknown
 open_source: none
 self_hostable: false
@@ -28,6 +28,6 @@ sources:
   - url: https://trust.personio.com/
     updated_at: 2026-11-26
   - url: https://www.personio.com/gdpr/
-    updated_at: 2026-11-26
+    updated_at: 2026-12-17
   - url: https://support.personio.de/hc/en-us/articles/38476681365149
     updated_at: 2026-11-26
