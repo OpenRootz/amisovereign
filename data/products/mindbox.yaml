@@ -24,13 +24,13 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Offers a cloud (облако) and an on-premise option. Company pages cite Russian and GDPR compliance but name no storage location. Operator is OOO Mindbox, Moscow. The security page names Yandex.Cloud, Oxygen and ЦХД as infrastructure partners without saying which holds customer data or where. The EEA privacy policy (mindbox.cloud) says customer data is stored within the EU on servers rented from Microsoft Azure and AWS and in a Leaseweb data centre in Frankfurt. It covers the EU service only and gives no country-level statement for the Russian operator's hosting, so hosting is not recorded and the providers are recorded as dependencies."
+notes: "Offers a cloud (облако) and an on-premise option. The Russian privacy policy says personal data of Russian citizens is collected using databases located in the Russian Federation, but it covers only that group and not all customer data. Operator is OOO Mindbox, Moscow. The security page names Yandex.Cloud, Oxygen and ЦХД as infrastructure partners without saying which holds customer data or where. The EEA privacy policy (mindbox.cloud) says customer data is stored within the EU on servers rented from Microsoft Azure and AWS and in a Leaseweb data centre in Frankfurt. It covers the EU service only and gives no country-level statement for the Russian operator's hosting, so hosting is not recorded and the providers are recorded as dependencies."
 sources:
   - url: https://mindbox.cloud/documents/eu/policy
     updated_at: 2026-12-02
   - url: https://mindbox.ru/
     updated_at: 2026-12-01
-  - url: https://mindbox.ru/privacy
-    updated_at: 2026-12-01
+  - url: https://mindbox.ru/documents/policy/
+    updated_at: 2026-12-17
   - url: https://mindbox.ru/security/
     updated_at: 2026-12-02

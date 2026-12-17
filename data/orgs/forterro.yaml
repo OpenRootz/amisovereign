@@ -3,7 +3,11 @@ name: Forterro
 country: US
 kind: company
 owners:
-  - { org: partners-group, share: "majority" }
+  - org: partners-group
+    share: "majority"
+    sources:
+      - url: https://siliconcanals.com/?p=6950
+        updated_at: 2026-11-25
 website: https://forterro.com
 notes: "Group of European ERP companies. Partners Group acquired majority from Battery Ventures (2022); Battery retains minority. Legal seat per sources described as Texas-headquartered."
 sources:

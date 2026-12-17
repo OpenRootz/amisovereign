@@ -1,5 +1,6 @@
 id: transact-cashnet
 name: Transact CASHNet
+brands: [Transact Payments, Cashnet]
 categories: [payments]
 kind: service
 operator: transact-campus
@@ -11,7 +12,9 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Roper ownership and the Elavon processing partnership are confirmed. Hosting is not stated and no Transact CASHNet sub-processor list is published."
+notes: "Ohio University states that Cashnet was acquired by Transact in 2016 and has been rebranded as Transact Payments. A press release describes Transact Campus as a business unit of Roper Technologies. Hosting is not stated and no Transact CASHNet sub-processor list is published."
 sources:
-  - url: https://www.transact.com/privacy-policy
-    updated_at: 2026-12-02
+  - url: https://www.ohio.edu/finance/cashnet-now-transact-payments
+    updated_at: 2026-12-17
+  - url: https://www.silicon.co.uk/press-release/ellucian-awards-transact-cbord-verified-saas-badges-for-eight-integrated-payment-solutions
+    updated_at: 2026-12-17

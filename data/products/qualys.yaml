@@ -14,9 +14,9 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Platform list shows US, CA, EU, IN, AE, UK, AU and KSA regions; the EU platforms are not tied to one country and are not listed. Platform names only, not a data-location statement. Privacy policy and sub-processor page is not covered by the cited sources."
+notes: "Platform list shows US, CA, EU, IN, AE, UK, AU and KSA regions; the EU platforms are not tied to one country and are not listed. Platform names only, not a data-location statement."
 sources:
-  - url: https://www.qualys.com/subprocessors/
-    updated_at: 2026-11-25
+  - url: https://www.qualys.com/platform-identification
+    updated_at: 2026-12-17
   - url: https://www.qualys.com/privacy/
     updated_at: 2026-11-25

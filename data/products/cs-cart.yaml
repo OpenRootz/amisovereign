@@ -3,7 +3,7 @@ name: CS-Cart
 categories: [ecommerce]
 types: [marketplace-software, online-shop]
 kind: software
-operator: cs-cart-inc
+operator: bolide-network-llc
 website: https://www.cs-cart.com
 description: Multi-vendor and single-store e-commerce software sold as a commercial licence.
 hosting: []
@@ -11,13 +11,21 @@ dependencies:
   - org: simtech-development
     role: development
     data: none
-    notes: Development reported to be done in Ulyanovsk, Russia; can affect the software you install, not your data.
-    sources: [{ url: "https://www.cabinetm.com/company/cs-cart", updated_at: 2026-11-25 }]
+    notes: TAdviser lists Simtech Development as the developer of CS-Cart and a Practical Ecommerce interview names the developer as Simbirsk Technologies Ltd.; the company's own website now names Simtechdev LLC in Tashkent, Uzbekistan, as an official reseller and Gold Partner. Whether it still develops the software is not confirmed by a primary source. Can affect the software you install, not your data.
+    sources:
+      - url: https://www.tadviser.ru/index.php/%D0%9F%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82:CS-Cart
+        updated_at: 2026-12-17
+      - url: https://www.practicalecommerce.com/Cart-of-the-Week-CS-Cart
+        updated_at: 2026-12-17
 encryption: unknown
 open_source: none
 self_hostable: true
 data_export: unknown
-notes: "Commercial licence; details are not confirmed. Company HQ and ownership are unclear. Self-hosted on the merchant's server."
+notes: "Commercial licence; the licence agreement names Bolide Network LLC (San Diego, USA) as the licensor, and the About page describes a US-based company with a team working from various parts of the world. Owner not stated in the cited sources. Self-hosted on the merchant's server."
 sources:
   - url: https://www.cs-cart.com/about.html
-    updated_at: 2026-11-25
+    updated_at: 2026-12-17
+  - url: https://www.cs-cart.com/license
+    updated_at: 2026-12-17
+  - url: https://www.cs-cart.com/privacy-policy.html
+    updated_at: 2026-12-17

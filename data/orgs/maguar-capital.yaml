@@ -2,7 +2,9 @@ id: maguar-capital
 name: Maguar Capital
 country: DE
 kind: company
-notes: "Munich-based investment firm. Only as owner of TimeTac GmbH, presumed; not confirmed on its own site."
+notes: "Software investor for mid-sized B2B software companies; the imprint names Maguar Capital Management GmbH, Munich. Its website lists TimeTac in its portfolio."
 sources:
-  - url: https://www.cbinsights.com/investor/timetac
-    updated_at: 2026-11-30
+  - url: https://www.maguar.com/
+    updated_at: 2026-12-17
+  - url: https://www.maguar.com/impressum
+    updated_at: 2026-12-17

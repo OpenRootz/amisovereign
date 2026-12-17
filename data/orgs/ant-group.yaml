@@ -3,9 +3,9 @@ name: Ant Group Co., Ltd.
 country: CN
 kind: company
 website: https://www.antgroup.com
-notes: "Hangzhou-based parent of Alipay. Ant's January 2023 restructuring says no shareholder alone or jointly controls Ant (Jack Ma about 6.2%, Alibaba about 33% as of March 2023 per Alibaba filing), so no owners are recorded. No post-2023 stake data is documented in the cited sources."
+notes: "Hangzhou-based parent of Alipay. Ant's January 2023 restructuring says no shareholder alone or jointly controls Ant (Jack Ma about 6.2%, Alibaba about 33% on a fully diluted basis as of 31 March 2026, per Wikipedia), so no owners are recorded."
 sources:
   - url: https://en.wikipedia.org/wiki/Alipay
     updated_at: 2026-12-01
-  - url: https://www.sec.gov/Archives/edgar/data/1577552/000095017023033752/baba-20230331.htm
-    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Ant_Group
+    updated_at: 2026-12-17

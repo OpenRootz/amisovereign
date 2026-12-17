@@ -3,8 +3,10 @@ name: Harris Computer
 country: CA
 kind: company
 owners:
-  - { org: constellation-software, share: "100%" }
-notes: Ottawa-based. Acquired TouchBistro in July 2026 per BetaKit (article dated 13 July 2026). Subsidiary of Constellation Software per the same article.
+  - { org: constellation-software, share: "100%", sources: [{ url: "https://www.harriscomputer.com/constellation-software", updated_at: 2026-12-17 }] }
+notes: Based in Canada per its privacy policy. Its website names Constellation Software Inc. as its parent company.
 sources:
-  - url: https://betakit.com/touchbistro-acquired-by-subsidiary-of-constellation-software/
-    updated_at: 2026-11-25
+  - url: https://www.harriscomputer.com/privacy-policy
+    updated_at: 2026-12-17
+  - url: https://www.harriscomputer.com/constellation-software
+    updated_at: 2026-12-17

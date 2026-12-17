@@ -12,10 +12,10 @@ dependencies:
   - org: aws
     role: hosting
     data: content
-    notes: "DNS check: api.bloomerang.com resolves to AWS IP ranges (us-west-2). This shows where the web app is served from, not where data is stored."
+    notes: "The help article says the database is stored in Amazon's RDS, with backups in S3 and retained off-site using Amazon Web Services. It names no region."
     sources:
-      - url: https://ip-ranges.amazonaws.com/ip-ranges.json
-        updated_at: 2026-11-26
+      - url: https://help.bloomerang.com/en/articles/12632636-how-does-bloomerang-store-data
+        updated_at: 2026-12-17
 encryption: unknown
 open_source: none
 self_hostable: false

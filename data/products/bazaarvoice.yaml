@@ -10,7 +10,7 @@ dependencies:
   - org: aws
     role: hosting
     data: content
-    sources: [{ url: "https://www.bazaarvoice.com/company/trust/faq", updated_at: 2026-11-26 }]
+    sources: [{ url: "https://www.bazaarvoice.com/company/trust-faqs", updated_at: 2026-12-17 }]
 hosting: [US, EU]
 encryption: unknown
 open_source: none
@@ -20,7 +20,7 @@ notes: "Confirmed by the Bazaarvoice vendor list: AWS, North America and Europea
 sources:
   - url: "https://bazaarvoice.com/press/bazaarvoice-announces-majority-investment-from-thomas-h-lee-partners"
     updated_at: 2026-11-25
-  - url: "https://www.bazaarvoice.com/company/trust/faq"
-    updated_at: 2026-11-26
+  - url: "https://www.bazaarvoice.com/company/trust-faqs"
+    updated_at: 2026-12-17
   - url: "https://knowledge.bazaarvoice.com/wp-content/knowledge/en_US/vendorlist.html"
     updated_at: 2026-11-26

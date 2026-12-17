@@ -1,6 +1,6 @@
 id: kangaroo-bidco-as
 name: "Kangaroo BidCo AS"
-country: NO
+country: "NO"
 kind: company
 owners:
   - org: goldman-sachs
@@ -10,7 +10,5 @@ owners:
         updated_at: 2026-12-05
 notes: "Norwegian acquisition vehicle that took Kahoot! private in 2023-24 (compulsory acquisition of remaining shares completed January 2024); indirectly owned by funds managed by the private equity business of Goldman Sachs Asset Management, with co-investors incl. General Atlantic, KIRKBI Invest and Glitrafjord AS (Kahoot! CEO-controlled per one source). Individual stakes not disclosed."
 sources:
-  - url: https://am.gs.com/en-int/advisors/news/press-release/2024/kahoot-delisted-from-oslo-bors-following-successful-acquisition-led-by-goldman-sachs-asset-management
-    updated_at: 2026-11-26
   - url: https://live.euronext.com/en/products/equities/company-news/2024-01-15-kangaroo-bidco-announces-compulsory-acquisition-shares
     updated_at: 2026-11-26

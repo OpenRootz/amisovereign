@@ -7,14 +7,7 @@ operator: sezzle
 website: https://www.sezzle.com
 description: Buy-now-pay-later service for online shoppers and merchants in the US and Canada.
 hosting: []
-dependencies:
-  - org: aws
-    role: hosting
-    data: content
-    notes: "DNS check: my.sezzle.com and api.sezzle.com resolves to AWS IP ranges (us-west-2). This shows where the web app is served from, not where data is stored."
-    sources:
-      - url: https://ip-ranges.amazonaws.com/ip-ranges.json
-        updated_at: 2026-11-26
+dependencies: []
 encryption: unknown
 open_source: none
 self_hostable: false

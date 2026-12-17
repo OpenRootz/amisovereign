@@ -12,7 +12,8 @@ dependencies:
   - org: microsoft
     role: hosting
     data: content
-    sources: [{ url: "https://pages.netdocuments.com/rs/549-CKV-717/images/sml-brochure-datasheet-ndflexstore.pdf", updated_at: 2026-11-26 }]
+    notes: Microsoft Azure datacenters are used for ndFlexStore regional storage, an add-on to the core service.
+    sources: [{ url: "https://www.netdocuments.com/press-releases/ndflexstore", updated_at: 2026-12-17 }]
 encryption: unknown
 open_source: none
 self_hostable: false
@@ -24,6 +25,4 @@ sources:
   - url: "https://support.netdocuments.com/s/article/205217820"
     updated_at: 2026-11-26
   - url: "https://www.netdocuments.com/press-releases/ndflexstore"
-    updated_at: 2026-11-26
-  - url: "https://pages.netdocuments.com/rs/549-CKV-717/images/sml-brochure-datasheet-ndflexstore.pdf"
     updated_at: 2026-11-26

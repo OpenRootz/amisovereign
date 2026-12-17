@@ -14,8 +14,6 @@ self_hostable: false
 data_export: unknown
 notes: "Its data centre page says customer data is stored in the Perpetuus data centre in Bratislava (Devinska Nova Ves), with backups in a geographically separate Bratislava site (Mlynske nivy); recorded as SK. The privacy page names only Slack and InstaWP as US recipients, with no storage location for them. The privacy policy places Websupport in the team.blue group."
 sources:
-  - url: https://www.websupport.sk/en/terms
-    updated_at: 2026-12-01
   - url: https://www.websupport.sk/ochrana-osobnych-udajov
     updated_at: 2026-12-01
   - url: https://www.websupport.sk/o-nas/datacentrum/

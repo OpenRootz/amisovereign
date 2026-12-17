@@ -2,9 +2,7 @@ id: oakley-capital
 name: Oakley Capital
 country: GB
 kind: company
-notes: "Private equity firm (founded 2002 per secondary sources). Legal seat assumed London, not confirmed against a register. Holds World Host Group per Mergr."
+notes: "Private equity firm started in 2002 (per its own site); lists London among its offices. Legal seat assumed London, not confirmed against a register."
 sources:
-  - url: https://mergr.com/transaction/oakley-capital-acquires-world-host-group
-    updated_at: 2026-12-01
-  - url: https://chambers.com/articles/luther-advised-pe-investor-oakley-capital-on-the-merger-of-webcentral-and-world-host-group
-    updated_at: 2026-12-01
+  - url: https://www.oakleycapital.com/about/who-we-are
+    updated_at: 2026-12-17

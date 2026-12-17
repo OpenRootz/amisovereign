@@ -5,12 +5,13 @@ kind: company
 owners:
   - org: straker
     share: majority (stake not stated)
+    sources:
+      - url: https://multilingual.com/breaking-news-straker-acquires-lingotek/
+        updated_at: "2026-12-17"
 website: https://lingotek.com
 notes: Utah-based company acquired by Straker Translations in 2021. The product site shows a Lehi, Utah address, states that Lingotek is a Straker Group company and is now part of Arbitr, the new name of Straker.
 sources:
   - url: https://www.arbitr.ai/lingotek
     updated_at: "2026-12-17"
   - url: https://hollandhart.com/holland-hart-represents-lingotek-in-strategic-acquisition-by-straker
-    updated_at: "2026-12-17"
-  - url: https://www.arbitr.ai/
     updated_at: "2026-12-17"

@@ -1,6 +1,6 @@
 id: visma
 name: Visma Software International AS
-country: NO
+country: "NO"
 kind: company
 owners:
   - { org: hg-capital, share: "70.2%", control: true }
@@ -8,6 +8,4 @@ website: https://www.visma.com
 notes: "Headquartered in Oslo. Wikipedia lists GIC (14.2%) and ICG (3.1%) as minority holders; not recorded as separate entries."
 sources:
   - url: https://en.wikipedia.org/wiki/Visma
-    updated_at: 2026-11-25
-  - url: https://silverfin.com/about
     updated_at: 2026-11-25

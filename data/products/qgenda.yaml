@@ -10,12 +10,10 @@ dependencies:
   - org: aws
     role: hosting
     data: content
-    notes: "Sub-processor list names Amazon Web Services, Inc. as Hosting (location column: United States, the seat). DNS check: app.qgenda.com and api.qgenda.com resolves to AWS IP ranges (us-east-1). This shows where the web app is served from, not where data is stored."
+    notes: Sub-processor list names Amazon Web Services, Inc. as Hosting (location column United States, the sub-processor's seat).
     sources:
-      - url: https://ip-ranges.amazonaws.com/ip-ranges.json
-        updated_at: 2026-11-26
       - url: https://www.qgenda.com/qgenda-sub-processors/
-        updated_at: 2026-12-05
+        updated_at: 2026-12-17
 encryption: unknown
 open_source: none
 self_hostable: false

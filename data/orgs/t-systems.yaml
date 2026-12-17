@@ -1,0 +1,15 @@
+id: t-systems
+name: T-Systems
+country: DE
+kind: company
+owners:
+  - org: deutsche-telekom
+    share: "part of Deutsche Telekom (stake not stated)"
+    sources:
+      - url: https://www.t-systems.com/de/en/legal-notice
+        updated_at: 2026-12-17
+website: https://www.t-systems.com
+notes: "Digital services and cloud provider; describes itself as part of Deutsche Telekom."
+sources:
+  - url: https://www.t-systems.com/de/en/legal-notice
+    updated_at: 2026-12-17

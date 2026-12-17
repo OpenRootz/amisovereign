@@ -3,7 +3,9 @@ name: Axcel Management A/S
 country: DK
 kind: company
 website: https://www.axcel.com
-notes: "Private equity manager of the Axcel funds that own SuperOffice. Country from Danish management company name, not confirmed in registry."
+notes: "Private equity firm with offices in Copenhagen, Stockholm and Frankfurt; the website footer gives a Copenhagen address for Axcel Management A/S."
 sources:
-  - url: https://www.superoffice.com/news/press-release/accelerate-european-growth/
-    updated_at: 2026-11-30
+  - url: https://axcel.com/about
+    updated_at: 2026-12-17
+  - url: https://www.axcel.com/
+    updated_at: 2026-12-17

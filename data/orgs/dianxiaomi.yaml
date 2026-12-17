@@ -3,7 +3,9 @@ name: Dianxiaomi
 country: "CN"
 kind: company
 website: https://www.dianxiaomi.com
-notes: "Chinese e-commerce ERP software provider (店小秘); acquired 17TRACK in 2021 per the 17TRACK site. Legal entity name not confirmed."
+notes: "Chinese e-commerce ERP software provider (店小秘); acquired 17TRACK in 2021 per the 17TRACK about page. Legal entity name not confirmed."
 sources:
-  - url: https://www.17track.net/en/about/privacy
-    updated_at: 2026-12-02
+  - url: https://www.dianxiaomi.com/
+    updated_at: 2026-12-17
+  - url: https://www.17track.net/en/about
+    updated_at: 2026-12-17

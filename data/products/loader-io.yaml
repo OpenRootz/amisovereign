@@ -11,9 +11,9 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Copyright line on loader.io reads '© 2026 SendGrid, Inc.' and links to the SendGrid privacy policy. SendGrid is owned by Twilio. The homepage gives no storage location, and no loader.io sub-processor list is published. Hosting is not recorded."
+notes: "Copyright line on loader.io reads '© 2026 SendGrid, Inc.' and links to the SendGrid privacy policy. Per Wikipedia, SendGrid is owned by Twilio. The homepage gives no storage location, and no loader.io sub-processor list is published. Hosting is not recorded."
 sources:
   - url: https://loader.io/
     updated_at: 2026-12-02
-  - url: https://www.twilio.com/en-us/sendgrid
-    updated_at: 2026-12-02
+  - url: https://en.wikipedia.org/wiki/SendGrid
+    updated_at: 2026-12-17

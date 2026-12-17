@@ -3,7 +3,11 @@ name: "Administración Nacional de Telecomunicaciones (ANTEL)"
 country: UY
 kind: public-body
 owners:
-  - { org: government-of-uruguay, share: "100%" }
+  - org: government-of-uruguay
+    share: "100%"
+    sources:
+      - url: https://www.impo.com.uy/bases/decretos-leyes-originales/14235-1974
+        updated_at: 2026-12-02
 website: https://www.antel.com.uy
 notes: "Created by Decreto-Ley 14.235 (1974) as a decentralized public service (per the law text). Operates the Antel data centres in Pando and Montevideo."
 sources:

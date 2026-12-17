@@ -6,17 +6,19 @@ kind: service
 operator: block
 website: https://www.weebly.com
 description: Hosted website builder with online store features, owned by Block (formerly Square).
-hosting: []
+hosting: [US]
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
 dependencies: []
-notes: "Acquired by Square in 2018 (now Block, Inc.). Storage locations and sub-processors are not documented: weebly.com/privacy redirects to the Square privacy policy, which states no data location; only a 2016 archived privacy notice exists, and a community staff reply pointed users to a privacy-policy generator rather than naming a data centre. No sub-processor list is published. Export: third-party guides describe a site archive (ZIP) from Settings, sent by email, plus a WordPress WXR export for content. Users report the ZIP excludes blog posts and store products and cannot be re-imported, so data export is unknown. No official Weebly export documentation exists. Hosting is not recorded."
+notes: "Acquired by Square in 2018 (now Block, Inc.). weebly.com/privacy redirects to the Square privacy policy, which says personal information 'will primarily be processed and stored in the United States' and may be transferred to other countries where Square does business, including the UK, the EU, Australia and Japan. Square's community also says 'All Square systems and data are hosted in the United States, regardless of where the customer or transaction is located'. No sub-processor list is published. Export: third-party guides describe a site archive (ZIP) from Settings, sent by email, plus a WordPress WXR export for content. Users report the ZIP excludes blog posts and store products and cannot be re-imported, so data export is unknown. No official Weebly export documentation exists."
 sources:
   - url: https://block.xyz/inside/press-release-weebly-acquisition
     updated_at: 2026-11-25
-  - url: https://sellercommunity.com/t5/Weebly-Getting-Started/Where-is-Data-Stored/m-p/488777
-    updated_at: 2026-11-26
+  - url: https://community.squareup.com/customer-engagement-9/does-square-restrict-data-processing-to-specific-regions-133066?tid=133066&fid=9
+    updated_at: 2026-12-17
   - url: https://www.weebly.com/privacy
     updated_at: 2026-12-02
+  - url: https://squareup.com/us/en/legal/general/privacy
+    updated_at: 2026-12-17

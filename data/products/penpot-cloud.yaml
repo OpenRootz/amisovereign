@@ -14,9 +14,9 @@ open_source: full
 self_hostable: false
 data_export: unknown
 related: [penpot]
-notes: "Penpot's security page says the cloud runs in EU-based datacenters, but no country or provider is named, so hosting is recorded as EU. The privacy policy names none either. Google Analytics and PostHog are used for analytics."
+notes: "Penpot's security whitepaper says customer data is stored in EU-based data centers, but no country or provider is named, so hosting is recorded as EU. The privacy policy names none either. Google Analytics and PostHog are used for analytics."
 sources:
-  - url: https://penpot.app/security
-    updated_at: 2026-11-26
+  - url: https://penpot.app/security-whitepaper
+    updated_at: 2026-12-17
   - url: https://penpot.app/privacy-policy
     updated_at: 2026-11-25

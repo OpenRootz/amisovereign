@@ -2,7 +2,10 @@ id: elliott-management
 name: Elliott Management Corporation
 country: US
 kind: company
-notes: "Activist investment firm; co-sponsor with Vista of Cloud Software Group via Evergreen Coast Capital. Its fund structure is not traced further here."
+website: https://www.elliottmgmt.com
+notes: "Activist investment firm and investment manager, based in West Palm Beach, Florida (moved there from New York in 2020, per Wikipedia). The firm's site names Elliott Investment Management L.P. in its footer; the exact legal entity is not confirmed. Fund structure is not traced here."
 sources:
-  - url: https://techcrunch.com/2022/01/31/citrix-to-be-acquired-by-vista-and-evergreen-elliott-in-a-16-5b-all-cash-deal-will-be-merged-with-tibco-to-create-saas-powerhouse
-    updated_at: 2026-11-25
+  - url: https://en.wikipedia.org/wiki/Elliott_Investment_Management
+    updated_at: 2026-12-17
+  - url: https://www.elliottmgmt.com/
+    updated_at: 2026-12-17

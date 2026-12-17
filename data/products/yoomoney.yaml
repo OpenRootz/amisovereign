@@ -13,11 +13,11 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Operator and legal form are from the homepage footer. The privacy policy (yoomoney.ru/page?id=527708) says the operator uses databases located in the territory of the Russian Federation; no hosting provider or data centre is named, so no dependency is recorded. The owner chain is not documented in public sources. Trademark records (RBC Companies) name the operator as rights holder for ЮKassa marks."
+notes: "Operator and legal form are from the homepage footer. The privacy policy (yoomoney.ru/page?id=527708) says the operator uses databases located in the territory of the Russian Federation; no hosting provider or data centre is named, so no dependency is recorded. The owner chain is not documented in public sources. A trademark record (RBC Companies) names the rights holder as NPO YUMANI LLC (ООО НКО «ЮМани»)."
 sources:
   - url: https://yoomoney.ru/
     updated_at: 2026-12-01
   - url: https://companies.rbc.ru/trademark/84403/
-    updated_at: 2026-12-01
+    updated_at: 2026-12-17
   - url: https://yoomoney.ru/page?id=527708
     updated_at: 2026-12-02

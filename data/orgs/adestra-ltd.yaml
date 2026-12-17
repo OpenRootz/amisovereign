@@ -6,14 +6,16 @@ owners:
   - org: upland-software
     share: "majority (acquired by Upland Software; stake not stated)"
     sources:
+      - url: https://investor.uplandsoftware.com/news/2018/upland-software-acquires-adestra-raises-guidance-12-13-2018
+        updated_at: 2026-12-17
       - url: https://info.uplandsoftware.com/upland-acquires-adestra.html
         updated_at: 2026-12-05
       - url: https://thebusinessmagazine.co.uk/technology-innovation/oxford-based-adestra-snapped-up-by-usa-based-upland-software/
         updated_at: 2026-12-01
 website: https://www.adestra.com
-notes: "Oxford-based email marketing company, acquired by Upland Software (announced late 2018, completed around January 2019; dates differ between sources). Share not stated."
+notes: "Oxford-based email marketing company, acquired by Upland Software (announced 13 December 2018; Upland's release treats the deal as closed on 12 December 2018, for USD 56.0 million in cash plus a USD 4.2 million holdback). Share not stated."
 sources:
   - url: https://info.uplandsoftware.com/upland-acquires-adestra.html
     updated_at: 2026-12-01
-  - url: https://www.demandgenreport.com/?p=5461
-    updated_at: 2026-12-01
+  - url: https://investor.uplandsoftware.com/news/2018/upland-software-acquires-adestra-raises-guidance-12-13-2018
+    updated_at: 2026-12-17

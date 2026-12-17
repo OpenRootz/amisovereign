@@ -3,7 +3,11 @@ name: GoCardless Ltd
 country: GB
 kind: company
 owners:
-  - { org: mollie, share: "100%" }
+  - org: mollie
+    share: "100%"
+    sources:
+      - url: https://mollie.com/news/mollie-and-gocardless
+        updated_at: "2026-12-17"
 website: https://gocardless.com
 notes: 'Acquired by Mollie; the acquisition was completed on 1 September 2026 and GoCardless now operates as "GoCardless, a Mollie company". Share taken from the completion announcement, not confirmed as exactly 100%.'
 sources:

@@ -17,11 +17,9 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Hosting from Docebo's Spanish-language Regional Cloud brochure (Feb 2025, vendor marketing): Enterprise customers can specify where personal data is processed within the AWS network, listed as Ireland, Frankfurt, N. Virginia, Sydney and Montreal, so hosting is customer-choice with those countries. Singapore appears in a brochure diagram but not in that list, so it is not recorded. The 2018 brochure is outdated. AWS dependency from DPA Annex A, which says the services rely on AWS. Sources are a vendor brochure and a vendor DPA annex; no current sub-processor list with locations is published."
+notes: "Hosting from Docebo's Spanish-language Regional Cloud brochure (Feb 2025, vendor marketing): Enterprise customers can specify where personal data is processed within the AWS network, listed as Ireland, Frankfurt, N. Virginia, Sydney and Montreal, so hosting is customer-choice with those countries. Singapore appears in a brochure diagram but not in that list, so it is not recorded. AWS dependency from DPA Annex A, which says the services rely on AWS. Sources are a vendor brochure and a vendor DPA annex; no current sub-processor list with locations is published."
 sources:
   - url: https://en.wikipedia.org/wiki/Docebo
-    updated_at: 2026-11-26
-  - url: https://www.docebo.com/wp-content/uploads/2018/06/Docebo-LMS-Regional-Cloud.pdf
     updated_at: 2026-11-26
   - url: https://www.docebo.com/wp-content/uploads/2025/02/WP-Docebo-Regional-Cloud-ESP.pdf
     updated_at: 2026-11-26

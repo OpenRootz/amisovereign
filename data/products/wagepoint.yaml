@@ -26,10 +26,8 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The AWS dependency comes from a third-party business-school profile saying Wagepoint runs on AWS-hosted cloud infrastructure. The trust centre FAQ says 'Wagepoint Payroll stores customer data in Canada.' and 'We also keep backup and disaster recovery copies with the same providers in the United States.' Hosting is CA and US (backups included). Azure is a hosting dependency, and the same FAQ confirms AWS. Canadian company. The security page says data is stored encrypted at rest in its databases and servers, with no location. The privacy policy says service providers may be located in the US, Canada or other jurisdictions (generic, not recorded). Terms limit use to Canada and the US."
+notes: "The AWS dependency comes from a third-party business-school profile saying Wagepoint runs on AWS-hosted cloud infrastructure. The trust centre FAQ says 'Wagepoint Payroll stores customer data in Canada.' and 'We also keep backup and disaster recovery copies with the same providers in the United States.' Hosting is CA and US (backups included). Azure is a hosting dependency, and the same FAQ confirms AWS. Canadian company. The trust centre FAQ says data is protected with AES-256 and TLS 1.3+ in transit and storage. The privacy policy says service providers may be located in the US, Canada or other jurisdictions (generic, not recorded). Terms limit use to Canada and the US."
 sources:
-  - url: https://www.wagepoint.com/security
-    updated_at: 2026-11-26
   - url: https://www.wagepoint.com/privacy-policy
     updated_at: 2026-11-25
   - url: https://www.wagepoint.com/about-us

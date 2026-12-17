@@ -7,15 +7,13 @@ kind: service
 operator: oracle
 website: https://www.oracle.com/erp/
 description: Oracle's multi-tenant cloud ERP suite (finance, procurement, supply chain) run by Oracle on OCI.
-hosting: [US, DE, GB, ES, JP, AU, SG, AE, SA, BR]
+hosting: []
 dependencies: []
 encryption: at-rest
 open_source: none
 self_hostable: true
 data_export: unknown
-notes: "Hosting list is approximate, drawn from Oracle's commercial region table (26R1) and EU Sovereign Cloud datasheet (Frankfurt, Madrid); the ERP-specific region list and customer region choice are not confirmed. Self-hosting applies only as Oracle-operated Dedicated Region / SaaS@Customer, not customer-run software."
+notes: "Oracle's datasheet for Fusion Applications names an EU Sovereign Cloud option with regions in Frankfurt and Madrid. No list of the regions Fusion Cloud ERP runs in otherwise, or of the customer's region choice, is covered by the cited sources, so hosting is not recorded. Self-hosting applies only as Oracle-operated Dedicated Region / SaaS@Customer, not customer-run software."
 sources:
   - url: https://oracle.com/a/ocom/docs/cloud/oracle-eu-sovereign-cloud-for-fusion-apps-datasheet.pdf
-    updated_at: 2026-11-25
-  - url: https://docs.oracle.com/en/cloud/saas/analytics/26r1/fawag/region-availability.html
-    updated_at: 2026-11-25
+    updated_at: 2026-12-17

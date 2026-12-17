@@ -4,15 +4,15 @@ country: GB
 kind: company
 owners:
   - org: the-access-group
-    share: "presumed parent (accessalto.com redirects to The Access Group managed IT page; that page does not name Access Alto; stake not stated)"
+    share: "presumed parent (hosting division of The Access Group, rebranded from Stratogen in November 2016; stake not stated)"
     certainty: presumed
     sources:
+      - url: https://www.theaccessgroup.com/en-gb/company/news/chs-access-addresses-market-demand-with-rebrand-of-hosting-division-from-stratogen-to-access-alto
+        updated_at: 2026-12-17
       - url: https://www.accessalto.com/
         updated_at: 2026-11-26
 website: https://www.accessalto.com
-notes: "Hosting and colocation provider listed in Kaseya's sub-processor table for VSA (London, New Jersey, Ireland, Frankfurt). Its domain redirects to The Access Group's managed hosting page, which does not mention Access Alto by name; legal entity not confirmed."
+notes: "Hosting division of The Access Group: the Group's press release of 17 November 2016 says it is repositioning its hosting offering with a rebrand of its Stratogen business to Access Alto. Legal entity not confirmed."
 sources:
-  - url: https://www.kaseya.com/legal/subprocessors/
-    updated_at: 2026-11-26
-  - url: https://www.accessalto.com/
-    updated_at: 2026-11-26
+  - url: https://www.theaccessgroup.com/en-gb/company/news/chs-access-addresses-market-demand-with-rebrand-of-hosting-division-from-stratogen-to-access-alto
+    updated_at: 2026-12-17

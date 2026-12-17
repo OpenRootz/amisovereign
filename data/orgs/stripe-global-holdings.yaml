@@ -3,9 +3,7 @@ name: Stripe Global Holdings Inc.
 country: US
 kind: company
 website: https://stripe.com
-notes: "Ultimate parent of the Stripe group per Stripe's own FY2025 Spanish country-by-country tax report (domicile: United States). Entity records (LEI) list it as parent of Stripe, LLC (Delaware) and Stripe Technology Company Limited (Ireland). State of incorporation and shareholders not confirmed; no controlling individual or investor identified in sources."
+notes: "Ultimate parent of the Stripe group per Stripe's own FY2025 Spanish country-by-country tax report (domicile: United States). State of incorporation and shareholders not confirmed; no controlling individual or investor identified in sources."
 sources:
   - url: https://stripe.com/es/legal/spain-cbcr
-    updated_at: 2026-11-26
-  - url: https://www.lei-lookup.com/record/549300CLHGIPTCYHQ143/
     updated_at: 2026-11-26

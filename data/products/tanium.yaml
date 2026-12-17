@@ -7,7 +7,7 @@ kind: service
 operator: tanium
 website: https://www.tanium.com
 description: Endpoint management, security and IT operations platform, offered as Tanium Cloud or on-premise.
-hosting: [US, DE, JP, CA, GB, AU, BR]
+hosting: [US, EU, JP, CA, GB, AU, SG]
 hosting_mode: customer-choice
 dependencies:
   - org: aws
@@ -26,9 +26,9 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The sub-processor list refers to 'Global Data Regions' in the Tanium trust centre. Customer region choice is assumed from that wording, not confirmed. Anthropic provides AI features on Microsoft Azure. An on-premise option is not confirmed, so it is not recorded as self-hostable. Tanium Cloud overview: customer data is stored only in the single hosting region the customer selects: Americas (US), EMEA (Germany), Asia Pacific (Japan), Canada, Northwest Europe (England), Oceania (Australia), South America (Brazil); per-tenant keys stay in that region. AWS provides hosting and storage."
+notes: "The sub-processor list refers to 'Global Data Regions' in the Tanium trust centre. Customer region choice is assumed from that wording, not confirmed. Anthropic provides AI features on Microsoft Azure. An on-premise option is not confirmed, so it is not recorded as self-hostable. Tanium Cloud documentation lists the data host regions as United States, European Union, Japan, Canada, United Kingdom, Australia, South America and Singapore; the customer selects one region before onboarding, and customer data, backups and encryption keys stay in it. South America is not tied to a country and is not listed. AWS provides hosting and storage."
 sources:
   - url: "https://www.tanium.com/subprocessors"
     updated_at: 2026-11-25
-  - url: "https://docs.tanium.com/cloud/cloud/overview.html"
-    updated_at: 2026-11-26
+  - url: "https://docs.tanium.com/en/bundle/ug_cloud_cloud/page/cloud/trust_compliance.html"
+    updated_at: 2026-12-17

@@ -12,9 +12,9 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Reviews from 2025 say the brand no longer works as an independent storefront. Data location and sub-processors are not documented in public sources, so hosting is not recorded."
+notes: "Reviews from 2025 say the brand no longer works as an independent storefront. A TechRadar review calls Netfirms a Canadian provider launched in 1998 and mentions facilities in New York and Toronto; it is a secondary source and Netfirms publishes no data location or sub-processor list in the cited sources, so hosting is not recorded."
 sources:
-  - url: https://cira.ca/uploads/2023/05/00121-netfirm.ca_.pdf
-    updated_at: 2026-12-01
+  - url: https://www.techradar.com/reviews/netfirms
+    updated_at: 2026-12-17
   - url: https://www.g2.com/products/netfirms/
     updated_at: 2026-12-01

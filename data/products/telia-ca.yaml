@@ -12,11 +12,9 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Operator is from Telia's root inclusion discussion (Telia Finland Oyj, with a registration-authority team at Cygate AB in Sweden). Telia proposed v3 roots in an April 2026 CCADB discussion; the outcome is not recorded. Data location is not stated and no sub-processor list for Telia CA is published. Telia's article about the Telia Helsinki Data Center describes a data centre Telia sells to business customers (Katakri audit, ISO 27001); it does not say where the certificate authority's data is stored, so hosting is not recorded."
+notes: "Operator is from Telia's root inclusion discussion (Telia Finland Oyj, with a registration-authority team at Cygate AB in Sweden). Telia proposed v3 roots in an April 2026 CCADB discussion; the outcome is not recorded. Data location is not stated and no sub-processor list for Telia CA is published. The sources name no storage location for the certificate authority, so hosting is not recorded."
 sources:
   - url: https://bugzilla.mozilla.org/show_bug.cgi?id=1664161
     updated_at: 2026-12-01
   - url: https://juolukka.cover.telia.fi/index_en.html
     updated_at: 2026-12-01
-  - url: https://www.telia.fi/yrityksille/artikkelit/artikkeli/katakri-audited-data-center-space-meets-strict-security-criteria
-    updated_at: 2026-12-05
