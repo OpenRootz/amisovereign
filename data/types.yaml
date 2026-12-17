@@ -8,9 +8,6 @@ types:
   - { id: site-builder, category: cms, name: "Website builders" }
   - { id: forum, category: cms, name: "Forum software" }
   - { id: publishing, category: cms, name: "Blog & newsletter publishing" }
-  - { id: wp-performance, category: cms, name: "WordPress caching & performance" }
-  - { id: wp-page-builder, category: cms, name: "WordPress page builders" }
-  - { id: wp-slider, category: cms, name: "WordPress sliders" }
   - { id: site-translation, category: cms, name: "Website translation" }
   # ecommerce
   - { id: online-shop, category: ecommerce, name: "Online shop platforms" }
