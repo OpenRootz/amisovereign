@@ -11,8 +11,10 @@ dependencies:
   - org: aws
     role: hosting
     data: content
-    notes: "The EMEA terms say Lytho uses Amazon Web Services with an instruction to process data only inside the European Union."
+    notes: "The help centre says Lytho uses Amazon Web Services to host the application and all customer data; the EMEA terms add an instruction to process data only inside the European Union."
     sources:
+      - url: https://help.lytho.com/how-and-where-is-your-application-hosted
+        updated_at: 2026-12-17
       - url: https://www.lytho.com/terms-emea/
         updated_at: 2026-12-17
 encryption: unknown

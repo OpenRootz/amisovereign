@@ -10,9 +10,11 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: none
-self_hostable: false
+self_hostable: true
 data_export: unknown
-notes: "The plugin runs on your WordPress site; the Wordfence API/Central is run by Defiant Inc. (Seattle). A company statement says Defiant is 100% founder owned. No storage location is stated in the cited sources, so hosting is not recorded."
+notes: "The plugin runs inside WordPress on the site's own server, and scans run there. Firewall rules, malware signatures and the IP blocklist come from the Wordfence Threat Defense Feed run by Defiant Inc. (Seattle), delayed by 30 days in the free version. A company statement says Defiant is 100% founder owned. No storage location is stated in the cited sources, so hosting is not recorded."
 sources:
   - url: https://www.wordfence.com/about-wordfence/
     updated_at: 2026-12-01
+  - url: https://wordpress.org/plugins/wordfence/
+    updated_at: 2026-12-17

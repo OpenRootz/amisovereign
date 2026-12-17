@@ -11,9 +11,11 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: none
-self_hostable: false
+self_hostable: true
 data_export: unknown
-notes: "Treated as software because LockDown Browser is installed on student devices; the cloud-hosted monitoring component is not documented separately. Redmond, Washington."
+notes: "LockDown Browser is installed on student devices and runs exams inside the institution's learning system; the vendor says students create no Respondus account and no data is sent to a Respondus server during exam sessions. Respondus Monitor (webcam proctoring) is a hosted add-on whose hosting is not documented. Redmond, Washington."
 sources:
   - url: https://web.respondus.com/legal/
     updated_at: 2026-11-25
+  - url: https://web.respondus.com/lockdownbrowser/
+    updated_at: 2026-12-17

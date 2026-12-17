@@ -13,7 +13,9 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Operated by Bancontact Payconiq Company in Brussels. Owner banks are not confirmed by the source. No sub-processor list is published. Third-party payment pages name Worldline and Adyen as processors with no storage location. Hosting locations are not documented in public sources, so hosting is not recorded."
+notes: "Operated by Bancontact Payconiq Company in Brussels. Owner banks are not confirmed by the source. No sub-processor list is published. Third-party payment pages name Worldline and Adyen as processors with no storage location. The app privacy statement (May 2026) mentions data hosting providers and says some third parties are outside the European Economic Area, without naming a country, so hosting is not recorded."
 sources:
   - url: https://en.wikipedia.org/wiki/Bancontact
     updated_at: 2026-12-01
+  - url: https://assets-us-01.kc-usercontent.com:443/0d76cd9b-cf9d-007c-62ee-e50e20111691/df6f68e9-4ebb-48eb-b88e-7290bd04b9a0/260505%20Privacy%20Statement%20App%20Users%20ENG%20-%20FINAL.pdf
+    updated_at: 2026-12-17

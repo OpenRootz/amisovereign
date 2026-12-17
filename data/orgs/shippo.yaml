@@ -1,9 +1,12 @@
 id: shippo
-name: "Shippo, Inc."
+name: "Popout, Inc."
+aliases: [Shippo]
 country: US
 kind: company
 website: https://www.goshippo.com
-notes: "Legal name and seat not stated in the cited sources; the entity name and US seat are unconfirmed. No controlling owner identified."
+notes: "The privacy notice names Popout, Inc. d/b/a Shippo, 2261 Market St., San Francisco. State of incorporation not stated in the cited sources. Owner not stated in the cited sources."
 sources:
   - url: https://www.goshippo.com/
     updated_at: 2026-12-01
+  - url: https://privacy.goshippo.com/policies?name=privacy-notice
+    updated_at: 2026-12-17

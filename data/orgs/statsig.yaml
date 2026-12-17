@@ -1,17 +1,21 @@
 id: statsig
-name: Statsig, Inc.
+name: Statsig, LLC
+aliases: [Statsig, Inc.]
 country: US
 kind: company
 owners:
   - org: openai
-    share: "100% (acquisition completed per OpenAI announcement, September 2025)"
+    share: "presumed 100% (acquisition agreed 2 September 2025; no closing announcement cited)"
+    certainty: presumed
     sources:
       - url: https://openai.com/index/vijaye-raji-to-become-cto-of-applications-with-acquisition-of-statsig/
-        updated_at: 2026-12-05
+        updated_at: 2026-12-17
       - url: https://statsig.com/blog/openai-acquisition
-        updated_at: 2026-12-01
+        updated_at: 2026-12-17
+      - url: https://statsig.com/blog/statsig-amplitude-phase-1
+        updated_at: 2026-12-17
 website: https://www.statsig.com
-notes: "Seattle, Washington based per OpenAI announcement; OpenAI completed the acquisition in September 2025. The statsig.com privacy URL redirects to an Amplitude page that does not mention Statsig, so its entity name is not stated."
+notes: "Seattle, Washington. OpenAI announced an agreement to acquire Statsig on 2 September 2025, subject to regulatory approval; Statsig's blog later describes the original team as now at OpenAI, but no closing announcement is cited. On 1 May 2026 Amplitude bought from Statsig, LLC the customer contracts, the Statsig trade name and a perpetual non-exclusive licence to the technology (an asset purchase, not a purchase of the company), and since May 2026 Amplitude runs the Statsig platform."
 sources:
-  - url: https://openai.com/index/vijaye-raji-to-become-cto-of-applications-with-acquisition-of-statsig/
-    updated_at: 2026-12-01
+  - url: https://www.sec.gov/Archives/edgar/data/1866692/000119312526447817/ampl-20260930.htm
+    updated_at: 2026-12-17

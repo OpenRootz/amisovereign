@@ -9,14 +9,23 @@ operator: opencommerce-group-inc
 website: https://shopbase.com
 description: E-commerce platform for dropshipping and print on demand stores.
 hosting: []
-dependencies: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: The Vietnamese hosting page says ShopBase is built on Amazon Web Services infrastructure.
+    sources:
+      - url: https://www.shopbase.com/features-vn/hosting
+        updated_at: "2026-12-17"
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: The privacy policy says personal information is transferred to offices and servers located in the United States; it does not say where merchant store data is stored.
+notes: The Vietnamese hosting page says ShopBase is built on Amazon Web Services infrastructure, without naming a region. The privacy policy says personal information is transferred to offices and servers located in the United States; it does not say where merchant store data is stored.
 sources:
   - url: https://shopbase.com/privacy-policy
     updated_at: "2026-12-17"
   - url: https://www.shopbase.com/terms-of-service
+    updated_at: "2026-12-17"
+  - url: https://www.shopbase.com/features-vn/hosting
     updated_at: "2026-12-17"

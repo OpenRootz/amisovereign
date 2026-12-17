@@ -10,9 +10,11 @@ hosting: []
 dependencies: []
 encryption: at-rest
 open_source: none
-self_hostable: false
+self_hostable: true
 data_export: unknown
-notes: Desktop app with optional cloud services. Storage locations for cloud features are not specified in the privacy policy.
+notes: "Desktop app that runs locally; activation, periodic licence checks and some features (cloud storage, sharing, Send for Signature) use Adobe's servers. Storage locations for cloud features are not specified in the privacy policy."
 sources:
   - url: https://www.adobe.com/privacy/policy.html
     updated_at: 2026-11-25
+  - url: https://helpx.adobe.com/acrobat/faq.html
+    updated_at: 2026-12-17

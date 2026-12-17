@@ -11,10 +11,13 @@ dependencies: []
 encryption: transport
 open_source: full
 license: MPL-2.0
-self_hostable: false
+self_hostable: true
 data_export: open-format
+notes: "Desktop app that keeps messages, passwords and settings in a profile folder on the user's computer."
 sources:
   - url: https://www.mozilla.org/en-US/about/leadership/mzla-technologies-corp/
     updated_at: 2026-11-25
   - url: https://blog.thunderbird.net/2020/01/thunderbirds-new-home/
     updated_at: 2026-11-25
+  - url: https://support.mozilla.org/en-US/kb/profiles-where-thunderbird-stores-user-data
+    updated_at: 2026-12-17

@@ -10,11 +10,13 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: none
-self_hostable: false
+self_hostable: true
 data_export: unknown
-notes: "Self-hosting is the usual model in practice, but no cited SYSPRO source confirms on-premise options, so it is not recorded as self-hostable. Advent International majority owner since 2024."
+notes: "Installed on the customer's own application server with Microsoft SQL Server; the SYSPRO Deployment Service needs internet access to install, update and apply hotfixes. Advent International majority owner since 2024."
 sources:
   - url: https://itweb.africa/office/syspro/about
     updated_at: 2026-11-25
   - url: https://www.engineerit.co.za/article/syspro-gets-new-owner
     updated_at: 2026-11-25
+  - url: https://help.syspro.com/syspro-8-2025/i-installation/sys-8-installation-faqs/sys-8-installation-faqs.htm
+    updated_at: 2026-12-17

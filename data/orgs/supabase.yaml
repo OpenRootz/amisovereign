@@ -1,9 +1,14 @@
 id: supabase
-name: Supabase Inc.
-country: US
+name: Supabase Pte. Ltd.
+aliases: [Supabase]
+country: SG
 kind: company
 website: https://supabase.com
-notes: "Country not stated in the cited sources."
+notes: "The terms name Supabase Pte. Ltd., a Singapore corporate entity (65 Chulia Street, OCBC Centre, Singapore), as the default contracting entity. Contracts made through AWS Marketplace are with Supabase, Inc., a Delaware corporation. The relationship between the two entities is not stated in the cited sources."
 sources:
   - url: https://supabase.com/legal/subprocessors
     updated_at: 2026-11-25
+  - url: https://supabase.com/terms
+    updated_at: 2026-12-17
+  - url: https://supabase.com/privacy
+    updated_at: 2026-12-17

@@ -12,15 +12,15 @@ dependencies:
   - org: aws
     role: hosting
     data: content
-    sources: [{ url: "https://zenkit.com/gdpr/", updated_at: 2026-11-30 }]
+    sources: [{ url: "https://zenkit.com/en/trust-center/privacy/", updated_at: 2026-12-17 }]
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "GDPR page says servers are in Germany and content is stored exclusively in Germany, on Amazon Web Services in Frankfurt (AWS Luxembourg contractual partner). Zenkit is a venture of Axonic GmbH per site footer."
+notes: "The trust center says content is stored only in Germany, with storage location AWS Frankfurt and Amazon Web Services as data center operator; Axonic GmbH processes customer content as processor. Zenkit is a venture of Axonic GmbH per site footer."
 sources:
-  - url: https://zenkit.com/gdpr/
-    updated_at: 2026-11-30
+  - url: https://zenkit.com/en/trust-center/privacy/
+    updated_at: 2026-12-17
   - url: https://zenkit.com/security-practices/
     updated_at: 2026-11-30
   - url: https://zenkit.com/en/legal-notice

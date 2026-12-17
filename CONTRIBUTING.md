@@ -93,7 +93,10 @@ Templates: [`examples/product-service.yaml`](examples/product-service.yaml) and
 - `encryption`: `e2e` and `zero-access` limit what any compelled party can hand over to metadata.
 - `open_source`: `full` (everything needed to run it), `open-core` (open edition plus proprietary parts),
   `clients` (only apps are open), `none`. Add the licence under `license` if a source states it.
-- `self_hostable`: `true` if customers can run it on their own infrastructure.
+- `self_hostable`: `true` if customers can run it on their own infrastructure. An installed app counts when its core
+  works on the user's own machine without the vendor's servers, even with optional cloud features or a licence or
+  activation check; name those dependencies in `notes`. Thin clients, web wrappers and apps that need an online
+  account to work stay `false`. For a service, set `true` only if customers can run the same product themselves.
 - `data_export`: `open-format`, `proprietary`, `none` or `unknown`.
 - `notes`: short facts and caveats from the sources. They are shown on the site.
 

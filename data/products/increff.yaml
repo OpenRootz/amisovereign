@@ -9,12 +9,19 @@ operator: nextscm-solutions-private-limited
 website: https://www.increff.com
 description: Retail planning, order management and warehouse software.
 hosting: []
-dependencies: []
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    notes: The privacy policy calls Google Cloud the main cloud hosting provider of Increff.
+    sources:
+      - url: https://www.increff.com/privacy-policy
+        updated_at: "2026-12-17"
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The digital security statement names no storage location or hosting provider for customer data; it says personal data collected in a GDPR-compliant country is processed only in GDPR-compliant regions."
+notes: "The privacy policy calls Google Cloud the main cloud hosting provider of Increff, without naming a region. The digital security statement names no storage location for customer data; it says personal data collected in a GDPR-compliant country is processed only in GDPR-compliant regions."
 sources:
   - url: https://www.increff.com/privacy-policy
     updated_at: "2026-12-17"

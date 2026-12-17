@@ -11,11 +11,13 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: none
-self_hostable: false
+self_hostable: true
 data_export: open-format
-notes: "Desktop software with optional Bluebeam Cloud; owned by Nemetschek since 2014."
+notes: "Desktop software for Windows. Subscriptions sign in with a Bluebeam ID; Revu Offline runs without any internet connection, with collaboration tools disabled. Studio collaboration uses Bluebeam's servers. Owned by Nemetschek since 2014."
 sources:
   - url: https://www.bluebeam.com/legal/privacy-policy/
     updated_at: 2026-11-25
   - url: https://en.wikipedia.org/wiki/Bluebeam_Software
     updated_at: 2026-11-25
+  - url: https://support.bluebeam.com/revu/resources/offline-introduction.html
+    updated_at: 2026-12-17

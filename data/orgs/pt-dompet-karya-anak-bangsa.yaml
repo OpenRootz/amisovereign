@@ -1,0 +1,15 @@
+id: pt-dompet-karya-anak-bangsa
+name: PT Dompet Karya Anak Bangsa
+aliases: [PT DKAB]
+country: ID
+kind: company
+owners:
+  - org: pt-goto-gojek-tokopedia
+    share: "99.99%"
+    sources:
+      - url: https://content.goinfra.co.id/asts/InvestorRelation/AnnualReport/2026-04-27/GOTO_Laporan%20Tahunan_2025.pdf
+        updated_at: 2026-12-17
+notes: "Indonesian subsidiary of PT GoTo Gojek Tokopedia Tbk; GoTo's 2025 annual report lists it as 99.99% owned and as the holder of 99.99% of PT Midtrans."
+sources:
+  - url: https://content.goinfra.co.id/asts/InvestorRelation/AnnualReport/2026-04-27/GOTO_Laporan%20Tahunan_2025.pdf
+    updated_at: 2026-12-17

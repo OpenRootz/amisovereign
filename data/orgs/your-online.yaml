@@ -1,0 +1,23 @@
+id: your-online
+name: Your.Online
+aliases: [Total Webhosting Solutions B.V., TWS]
+country: NL
+kind: company
+owners:
+  - org: your-world
+    share: "parent ('Your.Online is part of Your.World'; stake not stated)"
+    certainty: presumed
+    sources:
+      - url: https://your.online/
+        updated_at: 2026-12-17
+      - url: https://www.dutchitchannel.nl/news/434852/strikwerda-investments-vormt-your-world
+        updated_at: 2026-12-17
+website: https://your.online
+notes: "Group of web hosting and domain brands, created in February 2023 when Gandi SAS and the Dutch Total Webhosting Solutions B.V. merged; the TWS group was renamed Your.Online. Its site says Your.Online is part of Your.World, backed by Strikwerda Investments. Legal name of the holding entity not stated in the cited sources; country NL is taken from TWS being a Dutch B.V."
+sources:
+  - url: https://your.online/
+    updated_at: 2026-12-17
+  - url: https://your.online/gandi-tws-join-forces-to-form-your-online/
+    updated_at: 2026-12-17
+  - url: https://www.computable.nl/?p=330629
+    updated_at: 2026-12-17

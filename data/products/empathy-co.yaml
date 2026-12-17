@@ -12,11 +12,11 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: none
-self_hostable: false
+self_hostable: true
 data_export: unknown
 notes: The privacy policy names no storage location or sub-processors. The documentation says core AI services run on dedicated hardware in Empathy's headquarters building and that the platform can also be deployed on premises or in commercial clouds; it gives no storage location for the hosted search service.
 sources:
   - url: https://empathy.co/privacy-policy/
     updated_at: "2026-12-17"
   - url: https://docs.empathy.co/understand-empathy-platform/about-empathy-platform/operate-ai-infrastructure.html
-    updated_at: "2026-12-17"
+    updated_at: 2026-12-17

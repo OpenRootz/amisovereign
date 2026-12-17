@@ -6,15 +6,23 @@ kind: service
 operator: dmarcian-inc
 website: https://dmarcian.com
 description: DMARC reporting and enforcement service from dmarcian, Inc.
-hosting: []
-dependencies: []
+hosting: [US, BE, TW, JP, DE, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    notes: "Google Cloud Platform, in the region of the customer's dmarcian account"
+    sources: [{ url: "https://dmarcian.com/wp-content/uploads/2025/04/dmarcian-DPA-JS-4.16.25.pdf", updated_at: 2026-12-17 }]
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The privacy page says servers are located in various regions around the world, with no countries named. The company says it is independent of venture capital. The April 2025 DPA points to a sub-processor list in Appendix 4, whose content is not documented. The homepage says 'dmarcian has regional data centers in the Americas, APAC, Australia, Canada, EU, and Japan that host our DMARC Management Platform and customer data' next to a 'Choose your region' button, and the EMEA page says 'Our platform is EMEA-hosted'. The list names regions rather than countries (Americas and APAC are not countries, and the US is not named), so it is treated as partial and hosting is not recorded. It could also be read as a customer-choice list of CA, AU, JP and EU."
+notes: "The company says it is independent of venture capital. The April 2025 DPA sub-processor table lists 'Google Cloud Platform | Cloud infrastructure | USA: (Iowa); EU: (Belgium); APAC: (Taiwan); Japan: (Tokyo); Cisco EU (Germany); AUS (Sydney) – depending on Customer's choice of its dmarcian account hosting'. The homepage offers a 'Choose your region' option for its regional data centres."
 sources:
   - url: https://dmarcian.com/privacy-policy/
     updated_at: 2026-12-01
   - url: https://dmarcian.com/
     updated_at: 2026-12-05
+  - url: https://dmarcian.com/wp-content/uploads/2025/04/dmarcian-DPA-JS-4.16.25.pdf
+    updated_at: 2026-12-17

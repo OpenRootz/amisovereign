@@ -10,11 +10,11 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: none
-self_hostable: false
+self_hostable: true
 data_export: open-format
-notes: "Free app; sites can be published to your own hosting, GitHub Pages or mobirisesite.com. Hosting location for mobirisesite.com and the Mobirise AI feature not stated. Operator name and country from the privacy notice."
+notes: "Free app that edits sites offline; signing in, publishing, AI features and updates need a connection. sites can be published to your own hosting, GitHub Pages or mobirisesite.com. Hosting location for mobirisesite.com and the Mobirise AI feature not stated. Operator name and country from the privacy notice."
 sources:
   - url: https://mobirise.com/
-    updated_at: 2026-12-02
+    updated_at: 2026-12-17
   - url: https://mobirise.com/privacy.html
     updated_at: 2026-12-02

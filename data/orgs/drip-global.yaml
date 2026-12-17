@@ -1,5 +1,6 @@
 id: drip-global
-name: Drip Global, Inc.
+name: Drip Software LLC
+aliases: ["Drip Global, Inc.", Drip]
 country: US
 kind: company
 owners:
@@ -11,7 +12,9 @@ owners:
       - url: https://www.mediapost.com/publications/article/419258/team-drip-growth-fund-acquires-emailsms-service.html
         updated_at: 2026-11-26
 website: https://www.drip.com
-notes: "Named data controller in Drip's privacy policy; a company profile places Drip in Minneapolis, Minnesota. Country US is taken from that. Drip and Sleeknote continue as one independent unit led by CEO Mogens Moller."
+notes: "Drip's terms and privacy policy (last modified 10 November 2026) name Drip Software LLC and are governed by Florida law; earlier versions named Drip Global, Inc. State of formation not stated in the cited sources. A company profile places Drip in Minneapolis, Minnesota. Drip and Sleeknote continue as one independent unit led by CEO Mogens Moller."
 sources:
   - url: https://www.drip.com/privacy
-    updated_at: 2026-11-26
+    updated_at: 2026-12-17
+  - url: https://www.drip.com/terms
+    updated_at: 2026-12-17

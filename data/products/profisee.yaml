@@ -15,7 +15,7 @@ dependencies:
     sources: [{ url: "https://profisee.com/security", updated_at: 2026-12-17 }]
 encryption: unknown
 open_source: none
-self_hostable: false
+self_hostable: true
 data_export: unknown
 notes: "The security overview says Profisee Cloud is hosted on Microsoft Azure in regional pairs and that Profisee keeps data only in the regions set by the customer, with data stored in the EEA remaining in EEA data centres. The cloud architecture page says the SaaS is available in the US, Canada, the UK, the EU and Australia, with a primary and secondary Azure region in each. The software can also be deployed by customers on Azure, AWS, Google Cloud or on premises."
 sources:

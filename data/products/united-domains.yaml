@@ -6,13 +6,16 @@ kind: service
 operator: united-domains-gmbh
 website: https://www.united-domains.de
 description: German domain registrar and web hosting brand run by united-domains GmbH in Starnberg.
-hosting: []
+hosting: [DE]
+hosting_mode: fixed
 dependencies: []
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The privacy statement (German) names no storage locations, data centres, hosting providers or sub-processors, and only mentions transfers to unspecified countries outside the EU. It mentions group data sharing with IONOS Group SE and United Internet AG. The 'Hosted in Germany' footer badge gives no location for customer data. The /hosting/ page says 'Datenschutz: Ausschließlich in Deutschland gehostet' for the web hosting packages sold alongside the registrar; that is website hosting the vendor sells, not the domain service's customer data. The brand is also described as a hosting brand, so the scope of the statement is uncertain. Hosting is not recorded. No sub-processor list is published."
+notes: "The homepage says 'Alle unsere Hosting-Server für E-Mail und Webspace stehen in Deutschland und unterliegen strengen deutschen Datenschutzstandards.' The privacy statement names no hosting provider or sub-processor and mentions group data sharing with IONOS Group SE and United Internet AG. No sub-processor list is published."
 sources:
   - url: https://www.united-domains.de/unternehmen/datenschutz/
     updated_at: 2026-12-01
+  - url: https://www.united-domains.de
+    updated_at: 2026-12-17

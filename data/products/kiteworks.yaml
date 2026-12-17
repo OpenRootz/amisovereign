@@ -18,9 +18,9 @@ dependencies:
     sources: [{ url: "https://www.kiteworks.com/regulatory-compliance/deployment-models-sovereignty-compliance-regulated/", updated_at: 2026-11-26 }]
 encryption: unknown
 open_source: none
-self_hostable: false
+self_hostable: true
 data_export: unknown
-notes: "Kiteworks acquired the Dutch firm Zivver in 2025 (a separate product, not covered here). Kiteworks-hosted instances are single-tenant clusters on AWS or Azure in the country the customer chooses (FedRAMP in the US, IRAP in Australia). No list of available countries is published, so hosting is not recorded. US and EU options appear only as deployment models. An older Kiteworks hosting terms summary names AWS and Microsoft Azure data centres, with transfers possibly within and outside the EU and no regions named. The privacy notice says data may be stored or processed outside the EEA and in the US without naming locations. The DPA is a 2020 Accellion USA addendum with no sub-processor list. It can also be self-hosted. Self-hosting is not confirmed, so it is not recorded as self-hostable."
+notes: "Kiteworks acquired the Dutch firm Zivver in 2025 (a separate product, not covered here). Kiteworks-hosted instances are single-tenant clusters on AWS or Azure in the country the customer chooses (FedRAMP in the US, IRAP in Australia). No list of available countries is published, so hosting is not recorded. US and EU options appear only as deployment models. An older Kiteworks hosting terms summary names AWS and Microsoft Azure data centres, with transfers possibly within and outside the EU and no regions named. The privacy notice says data may be stored or processed outside the EEA and in the US without naming locations. The DPA is a 2020 Accellion USA addendum with no sub-processor list. It can also run on-premises as a hardened appliance on the customer's own infrastructure."
 sources:
   - url: https://www.kiteworks.com/privacy-policy/
     updated_at: 2026-12-02
@@ -31,4 +31,4 @@ sources:
   - url: "https://www.kiteworks.com/aws/"
     updated_at: 2026-11-26
   - url: "https://www.kiteworks.com/regulatory-compliance/deployment-models-sovereignty-compliance-regulated/"
-    updated_at: 2026-11-26
+    updated_at: 2026-12-17

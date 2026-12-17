@@ -13,9 +13,9 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "YouTube's privacy page says it follows Google's privacy policy; policies.google.com/privacy names no storage countries or operating entity, so hosting is not recorded. Operator is taken as Google; YouTube LLC is not confirmed. No YouTube-specific sub-processor list exists; only 2020-2021 Google Ads sub-processor PDFs and third-party copies are available."
+notes: "YouTube's privacy page says it follows Google's privacy policy; Google's privacy policy says 'We maintain servers around the world and your information may be processed on servers located outside of the country where you live'. No storage countries are given for YouTube, and the policy names no operating entity, so hosting is not recorded. Operator is taken as Google; YouTube LLC is not confirmed. No YouTube-specific sub-processor list exists; only 2020-2021 Google Ads sub-processor PDFs and third-party copies are available."
 sources:
   - url: https://www.youtube.com/howyoutubeworks/our-commitments/protecting-user-data/
     updated_at: 2026-12-01
   - url: https://policies.google.com/privacy
-    updated_at: 2026-12-02
+    updated_at: 2026-12-17

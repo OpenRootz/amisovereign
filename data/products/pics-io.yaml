@@ -12,11 +12,13 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Files can sit in the customer's own Google Drive or Amazon S3 account; the privacy policy states no location for Pics.io's own storage. The GDPR page says Pics.io does not store users' digital assets and that payments are handled by Stripe."
+notes: "Files can sit in the customer's own Google Drive or Amazon S3 account, or, per the pricing page, in Pics.io storage (100 GB included, more for a fee). No cited source gives the location of Pics.io's own storage. The GDPR page, written before Pics.io storage was offered, says Pics.io does not store users' digital assets and that payments are handled by Stripe."
 sources:
   - url: https://pics.io/gdpr
     updated_at: 2026-12-17
   - url: https://pics.io/privacy-policy
     updated_at: 2026-12-17
   - url: https://pics.io/
+    updated_at: 2026-12-17
+  - url: https://pics.io/pricing
     updated_at: 2026-12-17

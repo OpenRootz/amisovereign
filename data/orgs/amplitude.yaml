@@ -3,9 +3,11 @@ name: Amplitude, Inc.
 country: US
 kind: company
 website: https://amplitude.com
-notes: Nasdaq-listed (AMPL) since a 2021 direct listing; no controlling owner in sources. Headquartered in San Francisco. Acquired Statsig's brand, customers and platform in May 2026 per Wikipedia.
+notes: Nasdaq-listed (AMPL) since a 2021 direct listing; no controlling owner in sources. Headquartered in San Francisco. On 1 May 2026 it bought the Statsig customer contracts, the Statsig trade name and a perpetual non-exclusive licence to the Statsig technology from Statsig, LLC (an asset purchase).
 sources:
   - url: https://amplitude.com/privacy
     updated_at: 2026-11-25
   - url: https://en.wikipedia.org/wiki/Amplitude_(company)
     updated_at: 2026-11-25
+  - url: https://www.sec.gov/Archives/edgar/data/1866692/000119312526447817/ampl-20260930.htm
+    updated_at: 2026-12-17

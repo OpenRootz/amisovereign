@@ -13,7 +13,9 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Hosting locations are not documented in public sources. No UPS sub-processor list is published."
+notes: "UPS's binding corporate rules summary for customer data names no storage country. No UPS sub-processor list is published."
 sources:
   - url: https://en.wikipedia.org/wiki/United_Parcel_Service
     updated_at: 2026-12-01
+  - url: https://ups.com/assets/resources/webcontent/et_EE/bcr-summary-customer-data.pdf
+    updated_at: 2026-12-17

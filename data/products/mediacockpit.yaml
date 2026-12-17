@@ -10,7 +10,7 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: none
-self_hostable: false
+self_hostable: true
 data_export: unknown
 notes: "The FAQ recommends mediacockpit as SaaS run by Bertsch Innovation, including database and search server, and says it can also run on-premises or in the customer's own cloud as Docker containers or a Kubernetes deployment. Neither the FAQ nor the privacy policy names a hosting location or provider for the SaaS platform."
 sources:

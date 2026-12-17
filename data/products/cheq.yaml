@@ -6,7 +6,8 @@ kind: service
 operator: cheq
 website: https://www.cheq.ai
 description: Cybersecurity platform for ad fraud, click fraud and digital identity verification.
-hosting: []
+hosting: [IE, US]
+hosting_mode: customer-choice
 dependencies:
   - org: aws
     role: hosting
@@ -28,8 +29,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Acquired ClickCease (2020) and Deduce (2025) per secondary sources. The sub-processor page lists AWS (hosting, 'US/EU') and Microsoft Azure (hosting, 'EU') plus Intercom and Zendesk for support; its 'Location of Processing' column is not stated to mean storage, so hosting is not recorded. The privacy Q&A page (cheq.ai/privacyqanda/) reportedly cites AWS for the CHEQ SaaS product, Ireland for EU data subjects and the US for others; this is not confirmed elsewhere."
+notes: "Acquired ClickCease (2020) and Deduce (2025) per secondary sources. The sub-processor page lists AWS (hosting, 'US/EU') and Microsoft Azure (hosting, 'EU') plus Intercom and Zendesk for support; The help centre says that, depending on the configuration, personal data is stored and processed in the EU (AWS eu-west-1, Ireland) or the US (AWS us-east-1). The privacy Q&A page says CHEQ SaaS uses AWS and stores personal information of EU data subjects in Ireland and of others in the US."
 sources:
+  - url: https://support.cheq.ai/en/articles/896805-how-cheq-complies-with-gdpr-and-ccpa
+    updated_at: 2026-12-17
+  - url: https://cheq.ai/privacyqanda/
+    updated_at: 2026-12-17
   - url: https://cheq.ai/sub-processors
     updated_at: 2026-12-02
   - url: https://weforum.org/organizations/cheq

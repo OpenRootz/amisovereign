@@ -16,9 +16,11 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Operator name and US seat are unconfirmed. The privacy Center at privacy.goshippo.com offers no policy text in public sources. The trust centre lists 'Infrastructure ... AWS' and, for 'Are you hosted only on one of the major cloud providers', answers 'AWS', but gives no region or country. AWS is therefore recorded as a hosting dependency, and hosting location is not recorded."
+notes: "The privacy notice names Popout, Inc. d/b/a Shippo (San Francisco). Its regional addenda (Australia, Brazil, Canada, China, EEA/UK) say 'Shippo processes your Personal Data within the United States'; that describes processing, not storage. The trust centre lists 'Infrastructure ... AWS' and, for 'Are you hosted only on one of the major cloud providers', answers 'AWS', but gives no region or country. AWS is therefore recorded as a hosting dependency, and hosting location is not recorded."
 sources:
   - url: https://www.goshippo.com/
     updated_at: 2026-12-01
+  - url: https://privacy.goshippo.com/policies?name=privacy-notice
+    updated_at: 2026-12-17
   - url: https://trust.goshippo.com/
     updated_at: 2026-12-05

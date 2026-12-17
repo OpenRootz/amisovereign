@@ -1,23 +1,28 @@
 id: microsoft-outlook
-name: Microsoft Outlook
-brands: [Outlook for Windows, Outlook for Mac, Outlook mobile]
+name: New Outlook
+brands: [New Outlook for Windows, New Outlook for Mac, Outlook for iOS, Outlook for Android]
 categories: [email-client]
 types: [email-client]
 kind: software
 operator: microsoft
 website: https://support.microsoft.com/outlook/getstarted/feature-comparison-between-new-outlook-and-classic-outlook
-description: Microsoft's email client for desktop and mobile, sold as classic and new Outlook.
+description: Microsoft's current email client for Windows, Mac and mobile, which syncs third-party accounts through the Microsoft cloud.
 hosting: []
 dependencies:
   - org: microsoft
     role: sync
     data: content
-    notes: New Outlook for Windows syncs mailboxes through Microsoft services (reported; not confirmed in official docs). Classic Outlook differs.
+    notes: "Microsoft's support page says a copy of the email, calendar and contacts of a connected account is synchronized between the email provider and Microsoft data centers. It names Gmail and Yahoo in new Outlook for Windows, and Gmail, Yahoo, iCloud and IMAP in Outlook for iOS, Outlook for Android and new Outlook for Mac. Storage locations are not stated."
 encryption: transport
 open_source: none
 self_hostable: false
-data_export: unknown
-notes: Two Windows clients exist. Classic Outlook (Office/MAPI) has more features; new Outlook is the rebuilt client and lacks some classic-only features such as VBA macros and PST support. Check the version in use.
+data_export: proprietary
+related: [microsoft-outlook-classic]
+notes: "The rebuilt Outlook client, sold alongside classic Outlook. Microsoft's comparison lists COM add-ins, VBA macros and the Outlook Object Model as not supported, and offline use as partly available. New Outlook for Windows can export email to a .pst file; per Microsoft, calendar and contact items in .pst files and importing a .pst into a mailbox are not available in new Outlook."
 sources:
   - url: https://support.microsoft.com/outlook/getstarted/feature-comparison-between-new-outlook-and-classic-outlook
-    updated_at: 2026-11-25
+    updated_at: 2026-12-17
+  - url: https://support.microsoft.com/en-us/outlook/getstarted/sync-your-account-in-outlook-to-the-microsoft-cloud
+    updated_at: 2026-12-17
+  - url: https://support.microsoft.com/en-us/office/export-emails-contacts-and-calendar-items-to-outlook-using-a-pst-file-14252b52-3075-4e9b-be4e-ff9ef1068f91
+    updated_at: 2026-12-17

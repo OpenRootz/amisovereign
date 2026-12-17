@@ -16,9 +16,11 @@ dependencies:
     sources: [{ url: https://www.jetbrains.com/legal/docs/privacy/third-parties/, updated_at: 2026-12-02 }]
 encryption: at-rest
 open_source: none
-self_hostable: false
+self_hostable: true
 data_export: unknown
-notes: "YouTrack Cloud: customer picks US West (N. California), EU (Ireland or Frankfurt) or Asia Pacific (Singapore). An on-premises version also exists."
+notes: "YouTrack Cloud: customer picks US West (N. California), EU (Ireland or Frankfurt) or Asia Pacific (Singapore). YouTrack Server can be installed on the customer's own server (Docker, ZIP or MSI)."
 sources:
   - url: https://www.jetbrains.com/legal/docs/privacy/third-parties/
     updated_at: 2026-12-02
+  - url: https://www.jetbrains.com/help/youtrack/server/installation-and-upgrade.html
+    updated_at: 2026-12-17

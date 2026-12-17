@@ -13,9 +13,9 @@ license: GPL-2.0-or-later
 self_hostable: true
 data_export: unknown
 dependencies: []
-notes: "The Drupal trademark is held by Dries Buytaert individually and licensed to the Drupal Association."
+notes: "Drupal is a registered trademark of Dries Buytaert, who keeps sole control of trademark licensing; licences are granted as sub-licences through his company Dries Buytaert BVBA. He also holds the drupal.org domain."
 sources:
   - url: https://www.drupal.org/trademark
-    updated_at: 2026-11-25
+    updated_at: 2026-12-17
   - url: https://www.drupal.org/association/faq
-    updated_at: 2026-11-25
+    updated_at: 2026-12-17

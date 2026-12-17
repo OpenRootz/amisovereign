@@ -10,11 +10,13 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: none
-self_hostable: false
+self_hostable: true
 data_export: unknown
-notes: "Controlling owner is unconfirmed (conflicting reports). Cloud terms (AGB, 2025; DE_Proalpha_Cloud-AGB_v1-1_072025.pdf) defer the data-centre site to the service description and let proALPHA move the data centre at its discretion within EU member states; the exact site is not stated. The website says German cloud partners run the infrastructure, but the operator is not named. The 'Open Telekom Cloud in Germany' sentence on the privacy page covers only the website appointment booking form. Hosting is not recorded. An on-premise option exists. Encryption and data export are not documented. No proALPHA sub-processor list is published, and the archived trust centre home page carries no location statement."
+notes: "Controlling owner is unconfirmed (conflicting reports). Cloud terms (AGB, 2025; DE_Proalpha_Cloud-AGB_v1-1_072025.pdf) defer the data-centre site to the service description and let proALPHA move the data centre at its discretion within EU member states; the exact site is not stated. The website says German cloud partners run the infrastructure, but the operator is not named. The 'Open Telekom Cloud in Germany' sentence on the privacy page covers only the website appointment booking form. Hosting is not recorded. The software is available as on-premises software or as a cloud solution. Encryption and data export are not documented. No proALPHA sub-processor list is published, and the archived trust centre home page carries no location statement."
 sources:
   - url: https://www.proalpha.com/en/about-us
     updated_at: 2026-11-25
   - url: https://trustcenter.proalpha.com/hubfs/TC_CMS/downloads/pdf_de/DE_Proalpha_Cloud-AGB_v1-1_072025.pdf
     updated_at: 2026-11-25
+  - url: https://www.proalpha.com/en/proalpha-erp/processes
+    updated_at: 2026-12-17

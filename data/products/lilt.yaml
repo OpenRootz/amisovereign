@@ -18,12 +18,12 @@ dependencies:
         updated_at: "2026-12-17"
 encryption: at-rest
 open_source: none
-self_hostable: false
+self_hostable: true
 data_export: unknown
-notes: The data processing agreement says the infrastructure runs on Google Cloud Platform and that customer data is encrypted at rest with AES-256; it names no storage region and allows transfers from the EEA and UK to the United States. The sub-processor list also names Microsoft Azure for cloud computing. The platform can also be deployed in private cloud or on premises.
+notes: "The data processing agreement says the infrastructure runs on Google Cloud Platform and that customer data is encrypted at rest with AES-256; it names no storage region and allows transfers from the EEA and UK to the United States. The sub-processor list also names Microsoft Azure for cloud computing. The security page says the platform can also be deployed in private cloud, on premises or on bare metal."
 sources:
   - url: https://lilt.com/security
-    updated_at: "2026-12-17"
+    updated_at: 2026-12-17
   - url: https://lilt.com/legal/dpa
     updated_at: "2026-12-17"
   - url: https://lilt.com/legal/lilt-subprocessors

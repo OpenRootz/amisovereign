@@ -10,11 +10,11 @@ hosting: [DE]
 dependencies: []
 encryption: unknown
 open_source: none
-self_hostable: false
+self_hostable: true
 data_export: unknown
-notes: "The vitero data-protection page (vitero.com/de/info/datenschutz/) states that vitero uses only servers in Germany (ISO 27001 and BSI C5 attested), that rented servers are 100 percent in Germany and that no data goes to redundant systems outside Germany. No hosting provider is named, so DE is recorded. An on-premises option is also offered where the customer runs the servers."
+notes: "The vitero data-protection page (vitero.com/de/info/datenschutz/) states that vitero uses only servers in Germany (ISO 27001 and BSI C5 attested), that rented servers are 100 percent in Germany and that no data goes to redundant systems outside Germany. No hosting provider is named, so DE is recorded. The home page says the full feature set is available in both the cloud and the on-premises version."
 sources:
   - url: https://www.vitero.com/de/
-    updated_at: 2026-12-02
+    updated_at: 2026-12-17
   - url: https://www.vitero.com/de/info/datenschutz/
     updated_at: 2026-12-02

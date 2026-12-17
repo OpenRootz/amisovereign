@@ -4,13 +4,20 @@ country: CA
 kind: company
 owners:
   - org: harvest-group
-    share: "parent ('Kashoo is a Harvest Group company'; stake not stated)"
+    share: "parent, stake not stated (Kashoo blog, March 2024: 'officially under the flagship of DataTax'; the site footer says 'Kashoo is a Harvest Group company')"
+    certainty: presumed
     sources:
+      - url: https://kashoo.com/blog/kashoo-trulysmall-are-now-apart-of-the-datatax-family/
+        updated_at: 2026-12-17
       - url: https://kashoo.com/about/
         updated_at: 2026-11-26
+      - url: https://kashoo.com/filing-taxes-can-be-stress-free
+        updated_at: 2026-12-17
 website: https://kashoo.com
-notes: "Vancouver, BC cloud accounting vendor. A Canadian federal corporation record belongs to another company (Calsoft Systems Canada Inc.) and is not Kashoo. The about-page footer says 'Kashoo is a Harvest Group company', linking to harvest-group.ca; it also says Kashoo has never raised venture funding. A Wikipedia mirror says Kashoo was acquired by Farm Business Consultants Inc. in 2009 (unconfirmed, likely outdated)."
+notes: "Vancouver, BC cloud accounting vendor. A Canadian federal corporation record belongs to another company (Calsoft Systems Canada Inc.) and is not Kashoo. The about-page footer says 'Kashoo is a Harvest Group company', linking to harvest-group.ca; it also says Kashoo has never raised venture funding. A Kashoo blog post of 5 March 2024 says Kashoo and TrulySmall are now officially under the flagship of DataTax, without naming legal entities or stakes; the DataTax website now redirects to Harvest, and the current site footer names Harvest Group. The legal name of the company behind kashoo.com is not stated on the site. A Wikipedia mirror says Kashoo was acquired by Farm Business Consultants Inc. in 2009 (unconfirmed, likely outdated)."
 sources:
+  - url: https://kashoo.com/blog/kashoo-trulysmall-are-now-apart-of-the-datatax-family/
+    updated_at: 2026-12-17
   - url: https://kashoo.com/press/
     updated_at: 2026-11-26
   - url: https://kashoo.com/about/

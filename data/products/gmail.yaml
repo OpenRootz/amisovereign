@@ -12,7 +12,7 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: open-format
-notes: "Export: Google Takeout includes Email; archive types zip or tgz; labels are kept in X-Gmail-Labels headers in the export; partial date-range export is not supported. Google operates data centres in about 19 countries (datacenters.google), but Gmail-specific storage locations for consumer accounts are not documented. The Google Workspace data regions help page (support.google.com/a/answer/9223653) lets Workspace admins choose United States or Europe for data at rest, covering Gmail subject line, body, senders, recipients and attachments. This applies to organisation accounts on eligible editions, not to consumer Gmail, and processing location is narrower (Enterprise Plus only). Google's Workspace sub-processor list (Core Services) names Google data-centre operations but gives no storage country. Hosting is not recorded."
+notes: "Export: Google Takeout includes Email; archive types zip or tgz; labels are kept in X-Gmail-Labels headers in the export; partial date-range export is not supported. Google operates data centres in about 19 countries (datacenters.google), but Gmail-specific storage locations for consumer accounts are not documented. The Google Workspace data regions help page (support.google.com/a/answer/9223653) lets Workspace admins choose United States or Europe for data at rest, covering Gmail subject line, body, senders, recipients and attachments. This applies to organisation accounts on eligible editions, not to consumer Gmail, and processing location is narrower (Enterprise Plus only). Google's Workspace sub-processor list (Core Services) names Google data-centre operations but gives no storage country. Google's privacy policy says 'We maintain servers around the world and your information may be processed on servers located outside of the country where you live'; no storage countries are given for consumer Gmail. Hosting is not recorded."
 sources:
   - url: https://en.wikipedia.org/wiki/Gmail
     updated_at: 2026-11-25
@@ -24,3 +24,5 @@ sources:
     updated_at: 2026-11-26
   - url: https://workspace.google.com/terms/subprocessors/
     updated_at: 2026-12-02
+  - url: https://policies.google.com/privacy
+    updated_at: 2026-12-17

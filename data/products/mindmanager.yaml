@@ -8,12 +8,14 @@ description: Mind mapping and visual work-planning desktop software, sold by Cor
 hosting: []
 encryption: unknown
 open_source: none
-self_hostable: false
+self_hostable: true
 data_export: open-format
-notes: "Corel Corporation is the controller for Corel products per its privacy policy. Installed software, so hosting is not applicable."
+notes: "Windows and Mac desktop installers; downloads need a MindManager account and licence key. Corel Corporation is the controller for Corel products per its privacy policy. Installed software, so hosting is not applicable."
 dependencies: []
 sources:
   - url: https://www.mindmanager.com/en/
     updated_at: 2026-12-01
   - url: https://www.corel.com/en/privacy/
     updated_at: 2026-12-01
+  - url: https://www.mindmanager.com/en/support/download-library/
+    updated_at: 2026-12-17

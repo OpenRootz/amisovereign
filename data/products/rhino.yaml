@@ -12,10 +12,13 @@ dependencies: []
 encryption: unknown
 open_source: none
 license: proprietary
-self_hostable: false
+self_hostable: true
 data_export: open-format
+notes: "Desktop software for Windows and Mac. Licences are tied to a Rhino Account or Team (Cloud Zoo), a LAN Zoo server run by the customer, or a single computer."
 sources:
   - url: https://en.wikipedia.org/wiki/Rhinoceros_3D
     updated_at: 2026-11-25
   - url: https://www.rhino3d.com/privacy/
     updated_at: 2026-11-25
+  - url: https://www.rhino3d.com/download/
+    updated_at: 2026-12-17

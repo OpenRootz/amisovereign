@@ -3,9 +3,11 @@ name: WPBeginner Growth Fund
 country: US
 kind: company
 website: https://www.wpbeginner.com/wpbeginner-growth-fund/
-notes: "Investment fund started by WPBeginner founder Syed Balkhi (sole investor, per the fund page); backed by Awesome Motive. Legal entity and country are not stated on the fund page; US is assumed from the Awesome Motive/WPBeginner context. The fund page shows no legal entity; the site footer reads WPBeginner LLC (not the fund)."
+notes: "Investment fund started by WPBeginner founder Syed Balkhi (sole investor, per the fund page); backed by Awesome Motive. Legal entity and country are not stated on the fund page; US is assumed from the Awesome Motive/WPBeginner context. The fund page shows no legal entity; the site footer reads WPBeginner LLC (not the fund). Since November 2026 Drip's terms name Drip Software LLC, governed by Florida law."
 sources:
   - url: https://www.wpbeginner.com/wpbeginner-growth-fund/
     updated_at: 2026-11-26
+  - url: https://www.drip.com/terms
+    updated_at: 2026-12-17
   - url: https://pulse2.com/wpbeginner-growth-fund-acquires-drip-and-sleeknote-to-expand-email-sms-and-conversion-marketing-software/
     updated_at: 2026-11-26

@@ -7,17 +7,28 @@ kind: service
 operator: trustpilot-group-plc
 website: https://www.trustpilot.com
 description: Review platform where customers post verified reviews of businesses, which businesses can display on their sites.
-hosting: []
-dependencies: []
+hosting: [IE]
+hosting_mode: fixed
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    notes: "Google Cloud, Dublin"
+    sources: [{ url: "https://corporate.trustpilot.com/legal/for-businesses/subprocessors", updated_at: 2026-12-17 }]
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Amazon Web Services, Dublin"
+    sources: [{ url: "https://corporate.trustpilot.com/legal/for-businesses/subprocessors", updated_at: 2026-12-17 }]
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Headquartered in Copenhagen; London listed. corporate.trustpilot.com/legal names no storage country, region or hosting provider. The sub-processor list gives entity locations only (AWS and Google Cloud EMEA listed with Dublin, which does not count as storage) and no storage statement. Hosting is not recorded."
+notes: "Headquartered in Copenhagen; London listed. The sub-processor list names Amazon Web Services and Google Cloud with location Dublin, Ireland."
 sources:
   - url: https://www.trustpilot.com/about
     updated_at: 2026-12-01
   - url: https://corporate.trustpilot.com/legal
     updated_at: 2026-12-02
-  - url: https://de.corporate.trustpilot.com/legal/for-businesses/subprocessors
-    updated_at: 2026-12-02
+  - url: https://corporate.trustpilot.com/legal/for-businesses/subprocessors
+    updated_at: 2026-12-17

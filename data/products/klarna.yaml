@@ -12,9 +12,11 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The international privacy page only links country-specific policies and names no storage location or cloud provider. No official sub-processor list is published. A 2019 press report says AWS is Klarna's preferred cloud provider; it names no region or vendor statement and is not recorded. The status page's Europe and North America components are status labels, not a storage statement. Hosting is not recorded. Sub-processors and data export are not documented."
+notes: "The international privacy page only links country-specific policies and names no storage location or cloud provider. The UK privacy notice says Klarna transfers personal data outside the EU/EEA through group companies and suppliers, without naming a storage country. No official sub-processor list is published. A 2019 press report says AWS is Klarna's preferred cloud provider; it names no region or vendor statement and is not recorded. The status page's Europe and North America components are status labels, not a storage statement. Hosting is not recorded. Sub-processors and data export are not documented."
 sources:
   - url: https://www.klarna.com/international/privacy-policy/
     updated_at: 2026-11-25
   - url: https://en.wikipedia.org/wiki/Klarna
     updated_at: 2026-11-25
+  - url: https://cdn.klarna.com/1.0/shared/content/legal/terms/en-GB/privacy
+    updated_at: 2026-12-17

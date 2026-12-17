@@ -3,8 +3,17 @@ name: Rithum Holdings, Inc.
 country: US
 kind: company
 owners:
+  - org: insight-partners
+    share: presumed majority (Wikipedia says Insight Partners acquired a majority stake in the predecessor CommerceHub in December 2020; the company release calls it a strategic investment and states no stake)
+    certainty: presumed
+    sources:
+      - url: https://en.wikipedia.org/wiki/Rithum
+        updated_at: "2026-12-17"
+      - url: https://www.rithum.com/press/rithum-announces-strategic-investment-from-insight-partners/
+        updated_at: "2026-12-17"
   - org: gtcr
-    share: presumed joint control (affiliates of GTCR and Sycamore Partners closed the acquisition of the predecessor CommerceHub in 2018; the December 2020 Insight Partners investment release says both continue as investors; no later ownership change is documented)
+    share: presumed minority (affiliates of GTCR and Sycamore Partners acquired the predecessor CommerceHub in 2018; the December 2020 Insight Partners investment release says both continue as investors)
+    control: false
     certainty: presumed
     sources:
       - url: https://rithum.com/blog/gtcr-and-sycamore-partners-complete-acquisition-of-rithum
@@ -12,7 +21,8 @@ owners:
       - url: https://www.rithum.com/press/rithum-announces-strategic-investment-from-insight-partners/
         updated_at: "2026-12-17"
   - org: sycamore-partners
-    share: presumed joint control (affiliates of GTCR and Sycamore Partners closed the acquisition of the predecessor CommerceHub in 2018; the December 2020 Insight Partners investment release says both continue as investors; no later ownership change is documented)
+    share: presumed minority (affiliates of GTCR and Sycamore Partners acquired the predecessor CommerceHub in 2018; the December 2020 Insight Partners investment release says both continue as investors)
+    control: false
     certainty: presumed
     sources:
       - url: https://rithum.com/blog/gtcr-and-sycamore-partners-complete-acquisition-of-rithum
@@ -20,7 +30,7 @@ owners:
       - url: https://www.rithum.com/press/rithum-announces-strategic-investment-from-insight-partners/
         updated_at: "2026-12-17"
 website: https://www.rithum.com
-notes: The website footer names Rithum Holdings, Inc. together with its subsidiaries. Formed from CommerceHub and ChannelAdvisor (acquired in 2022) and renamed Rithum in 2023. Insight Partners made a strategic investment in December 2020 (stake not stated). The terms of use say the website is controlled from offices in Morrisville, North Carolina.
+notes: The website footer names Rithum Holdings, Inc. together with its subsidiaries. Formed from CommerceHub and ChannelAdvisor (acquired in 2022) and renamed Rithum in 2023. Insight Partners made what the company calls a strategic investment in December 2020; Wikipedia describes it as a majority stake valued at an estimated USD 1.9 billion. The terms of use say the website is controlled from offices in Morrisville, North Carolina.
 sources:
   - url: https://www.rithum.com/privacy-policy
     updated_at: "2026-12-17"
@@ -29,4 +39,6 @@ sources:
   - url: https://www.rithum.com/press/rithum-announces-strategic-investment-from-insight-partners/
     updated_at: "2026-12-17"
   - url: https://www.rithum.com/terms-of-use/
+    updated_at: "2026-12-17"
+  - url: https://en.wikipedia.org/wiki/Rithum
     updated_at: "2026-12-17"

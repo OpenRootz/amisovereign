@@ -7,13 +7,14 @@ kind: service
 operator: inside-real-estate
 website: https://www.insiderealestate.com
 description: All-in-one real-estate CRM, website and lead-generation platform for agents and brokerages.
-hosting: []
+hosting: [US]
+hosting_mode: fixed
 dependencies: []
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The company's privacy policy says data may be stored in the US (not a hosting statement) and names Canada and US operations generically. It also says personal data may 'transfer, store, or access' in the United States, which is may-wording. Public descriptions say only 'cloud-based', with no provider or region. The help article 'BoldTrail security, privacy, data retention' says 'BoldTrail is hosted with cloud providers in the United States'. The article does not name kvCORE and no page links BoldTrail to kvCORE, so it is not applied; it may be the same platform under a new name. No sub-processor list is published. Hosting is not recorded."
+notes: "kvCORE was renamed BoldTrail in June 2024 ('kvCORE is now BoldTrail' on the BoldTrail site). The BoldTrail security help article says 'Data residency. BoldTrail is hosted with cloud providers in the United States.' Public descriptions name no cloud provider. No sub-processor list is published."
 sources:
   - url: https://www.insiderealestate.com/about
     updated_at: 2026-11-25
@@ -21,3 +22,7 @@ sources:
     updated_at: 2026-11-26
   - url: https://www.insiderealestate.com/privacy
     updated_at: 2026-12-02
+  - url: https://help.insiderealestate.com/en/articles/18182887-boldtrail-security-privacy-data-retention-reliability-compliance
+    updated_at: 2026-12-17
+  - url: https://boldtrail.com/landingpages/page/7
+    updated_at: 2026-12-17

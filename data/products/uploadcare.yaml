@@ -8,7 +8,8 @@ kind: service
 operator: uploadcare-inc
 website: https://uploadcare.com
 description: File upload, storage, transformation and CDN delivery service.
-hosting: []
+hosting: [US]
+hosting_mode: fixed
 dependencies:
   - org: aws
     role: hosting
@@ -26,7 +27,7 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: The sub-processor list names Amazon Web Services (cloud service provider, United States), Fastly (CDN), Zencoder and Zamzar (file conversion); it states no storage region. The security whitepaper says customer data is kept in multi-tenant storage encrypted with Amazon S3-managed keys, and the transfer impact assessment says regionalized storage is being implemented; neither names a region.
+notes: The sub-processor list in the trust centre names Amazon Web Services as cloud service provider with location United States (other rows give other countries), so hosting is US; it also names Fastly (CDN), Zencoder and Zamzar (file conversion). The security whitepaper says customer data is kept in multi-tenant storage encrypted with Amazon S3-managed keys, and the transfer impact assessment says regionalized storage is being implemented; neither names a region.
 sources:
   - url: https://trust.uploadcare.com/
     updated_at: "2026-12-17"

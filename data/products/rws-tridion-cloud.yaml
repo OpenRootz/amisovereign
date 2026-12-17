@@ -1,0 +1,34 @@
+id: rws-tridion-cloud
+name: RWS Tridion Cloud
+brands:
+  - Tridion Sites SaaS
+categories:
+  - cms
+types:
+  - enterprise-cms
+kind: service
+operator: rws-holdings
+website: https://www.rws.com/content-management/tridion/sites/
+description: Tridion Sites content management run by RWS as a cloud service.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: The AWS Marketplace listing sells Tridion Sites as SaaS deployed on AWS.
+    sources:
+      - url: https://aws.amazon.com/marketplace/pp/prodview-bmayd5rfzeowa
+        updated_at: "2026-12-17"
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [rws-tridion]
+notes: The cloud data sheet offers content management as a service and content as a service in the RWS cloud, and names an Alibaba Cloud web delivery endpoint for China. The AWS Marketplace listing, sold by RWS Holdings plc, says the SaaS is deployed on AWS. The storage region is not stated in the cited sources.
+sources:
+  - url: https://rws.com/media/images/tridion-sites-cloud-datasheet-rws-en-a4_tcm228-170405.pdf
+    updated_at: "2026-12-17"
+  - url: https://aws.amazon.com/marketplace/pp/prodview-bmayd5rfzeowa
+    updated_at: "2026-12-17"
+  - url: https://www.rws.com/content-management/tridion/sites/
+    updated_at: "2026-12-17"
