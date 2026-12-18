@@ -1,5 +1,7 @@
 id: t-systems
-name: T-Systems
+name: "T-Systems International GmbH"
+aliases:
+  - "T-Systems"
 country: DE
 kind: company
 owners:
@@ -9,7 +11,9 @@ owners:
       - url: https://www.t-systems.com/de/en/legal-notice
         updated_at: 2026-12-17
 website: https://www.t-systems.com
-notes: "Digital services and cloud provider; describes itself as part of Deutsche Telekom."
+notes: "Digital services and cloud provider; describes itself as part of Deutsche Telekom. The imprint names T-Systems International GmbH, Bonn address, registered office Frankfurt am Main."
 sources:
   - url: https://www.t-systems.com/de/en/legal-notice
     updated_at: 2026-12-17
+  - url: "https://www.t-systems.com/de/en/imprint"
+    updated_at: "2026-12-18"

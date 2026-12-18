@@ -3,8 +3,9 @@ name: DealHub Inc.
 country: US
 kind: company
 website: https://dealhub.io
-notes: Privacy policy covers DealHub Ltd and DealHub Inc., naming DealHub Inc. as owner of dealhub.io; country of incorporation is not stated. Investors (Alpha Wave Global, Riverwood Capital) are not controlling
-  owners per the cited sources.
+notes: "Privacy policy covers DealHub Ltd and DealHub Inc., naming DealHub Inc. as owner of dealhub.io. The data processing addendum lists DealHub Inc. as a wholly owned DealHub subsidiary with location United States; state of incorporation is not stated. Investors (Alpha Wave Global, Riverwood Capital) are not controlling owners per the cited sources."
 sources:
   - url: https://dealhub.io/privacy-policy/
     updated_at: "2026-12-17"
+  - url: https://dealhub.io/data-processing-addendum/
+    updated_at: 2026-12-18

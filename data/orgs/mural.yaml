@@ -3,7 +3,13 @@ name: Tactivos, Inc. (dba Mural)
 country: US
 kind: company
 website: https://www.mural.co
-notes: "Legal entity name from Mural's legal page. Country and ownership not confirmed in the cited sources (US is unconfirmed); no controlling owner identified."
+notes: "Legal entity name from Mural's legal page. The SEC EDGAR company record for Tactivos, Inc. lists state of incorporation DE and business address 650 California Street, San Francisco, CA; the GLEIF record for TACTIVOS, INC. gives jurisdiction US-DE. No controlling owner identified."
 sources:
   - url: https://www.mural.co/legal
-    updated_at: 2026-11-25
+    updated_at: 2026-12-18
+  - url: https://www.mural.co/terms
+    updated_at: 2026-12-18
+  - url: https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001782335&owner=include&count=10
+    updated_at: 2026-12-18
+  - url: https://search.gleif.org/#/record/984500BDD8DD483BF905
+    updated_at: 2026-12-18

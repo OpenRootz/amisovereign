@@ -1,5 +1,6 @@
 id: unzer
-name: Unzer GmbH
+name: "Unzer Group GmbH"
+aliases: ["Unzer GmbH"]
 country: DE
 kind: company
 website: https://www.unzer.com
@@ -9,3 +10,5 @@ sources:
     updated_at: 2026-12-01
   - url: https://news.bloomberglaw.com/mergers-and-acquisitions/kkr-said-to-hand-embattled-payments-firm-unzer-to-creditors
     updated_at: 2026-12-01
+  - url: https://www.unzer.com/de/impressum/
+    updated_at: "2026-12-18"

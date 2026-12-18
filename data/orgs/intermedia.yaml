@@ -1,11 +1,14 @@
 id: intermedia
-name: Intermedia Cloud Communications
+name: Intermedia.net, Inc.
+aliases: [Intermedia Cloud Communications]
 country: "US"
 kind: company
 owners:
   - { org: 26north-partners, share: "majority" }
 website: https://www.intermedia.com
-notes: "Acquired from Madison Dearborn Partners by 26North Partners; closing announced May 2026 per the Intermedia press release. Legal entity name and seat not confirmed."
+notes: "Acquired from Madison Dearborn Partners by 26North Partners; closing announced May 2026 per the Intermedia press release. Based in Sunnyvale, California."
 sources:
   - url: https://www.intermedia.com/press-release/26north-completes-acquisition-of-ai-powered-intermedia-intelligent-communications
     updated_at: 2026-12-01
+  - url: https://www.intermedia.com/about-us
+    updated_at: 2026-12-18

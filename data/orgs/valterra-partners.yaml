@@ -1,5 +1,6 @@
 id: valterra-partners
-name: Valterra Partners
+name: Valterra Partners LLC
+aliases: [Valterra Partners]
 country: US
 kind: company
 notes: "US infrastructure-focused private equity firm founded 2015. Headquarters given as New York in one source and Austin, Texas in another; country not in doubt but city unresolved. Holds Colohouse, which bought Hivelocity in 2024."
@@ -8,3 +9,5 @@ sources:
     updated_at: 2026-01-23
   - url: https://www.businesswire.com/news/home/20240402290109/en/
     updated_at: 2026-12-01
+  - url: https://valterrapartners.com/
+    updated_at: 2026-12-18

@@ -1,5 +1,6 @@
 id: gmo-makeshop
-name: GMO MAKESHOP Co., Ltd.
+name: "GMOメイクショップ株式会社 (GMO MAKESHOP Co., Ltd.)"
+aliases: ["GMO MAKESHOP Co., Ltd.", "GMOメイクショップ"]
 country: JP
 kind: company
 owners:
@@ -9,7 +10,9 @@ owners:
       - url: https://www.makeshop.jp/
         updated_at: 2026-12-05
 website: https://www.makeshop.jp
-notes: "Company name from the copyright line on makeshop.jp (English form). Japanese registered name and head office address not stated in the cited sources."
+notes: "Japanese Wikipedia gives the company as GMOメイクショップ株式会社 (GMO MAKESHOP Co., Ltd.), unlisted, head office in Cerulean Tower, Sakuragaoka-cho, Shibuya-ku, Tokyo."
 sources:
   - url: https://www.makeshop.jp/
     updated_at: 2026-12-02
+  - url: https://ja.wikipedia.org/wiki/GMO%E3%83%A1%E3%82%A4%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97
+    updated_at: 2026-12-18

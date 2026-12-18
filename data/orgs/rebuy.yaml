@@ -1,9 +1,13 @@
 id: rebuy
-name: Rebuy
+name: "Rebuy, Inc."
+aliases:
+  - Rebuy
 country: US
 kind: company
 website: https://www.rebuyengine.com
-notes: "Edina, Minnesota address in the Shopify App Store listing. Legal entity and registry not confirmed. No acquisition or owner documented in the cited sources."
+notes: "Terms of service name Rebuy, Inc. as the contracting entity, described there as a Delaware limited liability company. Shopify App Store listing gives a Salt Lake City, Utah address. No acquisition or owner documented in the cited sources."
 sources:
   - url: https://apps.shopify.com/rebuy
     updated_at: 2026-12-01
+  - url: https://rebuyengine.com/terms
+    updated_at: 2026-12-18

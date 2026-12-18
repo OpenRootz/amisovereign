@@ -10,9 +10,10 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: open-core
+license: AGPL-3.0
 self_hostable: true
 data_export: open-format
-notes: "Operator is Mattermost, Inc. The company also runs a cloud service that is not recorded as a separate product. Licence is not confirmed."
+notes: "Operator is Mattermost, Inc. The company also runs a cloud service that is not recorded as a separate product. The repository licence file says compiled versions produced by Mattermost, Inc. are licensed under MIT, and the source code is available under GNU AGPL v3.0 or under a commercial licence; admin tools and configuration files are Apache-2.0. The README calls it an open-core, self-hosted platform."
 sources:
   - url: https://mattermost.com/terms-of-use/
     updated_at: 2026-11-30
@@ -20,3 +21,5 @@ sources:
     updated_at: 2026-11-30
   - url: https://github.com/mattermost/mattermost
     updated_at: "2026-12-18"
+  - url: https://github.com/mattermost/mattermost/blob/master/LICENSE.txt
+    updated_at: 2026-12-18

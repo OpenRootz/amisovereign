@@ -3,7 +3,9 @@ name: Loja Integrada Tecnologia para Softwares S.A.
 country: BR
 kind: company
 website: https://lojaintegrada.com.br
-notes: "Legal name from the platform's data-subject-rights policy (sociedade anônima fechada). The CNPJ quoted there has one digit fewer than the usual format, so no CNPJ is recorded. Ownership not stated in the cited sources."
+notes: "Legal name from the platform's data-subject-rights policy (sociedade anônima fechada). The CNPJ quoted there has one digit fewer than the usual format, so no CNPJ is recorded. The platform's terms page gives the address as Av. Brigadeiro Faria Lima 4440, Itaim Bibi, São Paulo (SP), and names the company there as Loja Integrada Tecnologia para Softwares Ltda., a sociedade limitada with the same CNPJ. Ownership not stated in the cited sources."
 sources:
   - url: https://lojaintegrada.com.br/privacidade/politica-de-direito-dos-titulares-de-dados.pdf
+    updated_at: 2026-05-12
+  - url: https://web.archive.org/web/20260512093851/https://www.lojaintegrada.com.br/privacidade/
     updated_at: 2026-05-12

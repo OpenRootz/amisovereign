@@ -1,5 +1,6 @@
 id: dotloop-llc
 name: "dotloop, LLC"
+country: US
 kind: company
 owners:
   - org: zillow-group
@@ -8,7 +9,9 @@ owners:
       - url: https://www.dotloop.com/previous-privacy-policy/
         updated_at: 2026-12-17
 website: https://www.dotloop.com
-notes: "The dotloop privacy policy says it applies to websites operated by dotloop, LLC, including dotloop.com, and that dotloop is a Zillow Group company. Seat and country of incorporation are not stated in the cited sources."
+notes: "The dotloop privacy policy says it applies to websites operated by dotloop, LLC, including dotloop.com, and that dotloop is a Zillow Group company. The SEC EDGAR company record for DotLoop, LLC lists state of incorporation OH and business address 4445 Lake Forest Drive, Cincinnati, OH."
 sources:
   - url: https://www.dotloop.com/previous-privacy-policy/
     updated_at: 2026-12-17
+  - url: https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001504207&owner=include&count=10
+    updated_at: 2026-12-18

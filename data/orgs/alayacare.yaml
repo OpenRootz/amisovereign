@@ -1,9 +1,12 @@
 id: alayacare
-name: AlayaCare Inc.
+name: "Alaya Care Inc."
 country: CA
 kind: company
+aliases: ["AlayaCare Inc."]
 website: https://www.alayacare.com
-notes: "Country inferred from Canadian investors (CDPQ, Inovia, Investissement Quebec) and Canadian privacy references; headquarters and legal entity not confirmed. Reported PE owner (Klass Capital, one directory listing) is uncorroborated, so no owner recorded."
+notes: "Incorporated in the Province of Quebec, Canada per its privacy policy, which names the company Alaya Care Inc. Reported PE owner (Klass Capital, one directory listing) is uncorroborated, so no owner recorded."
 sources:
   - url: https://www.alayacare.com/
     updated_at: 2026-11-25
+  - url: https://alayacare.com/privacy-policy/
+    updated_at: 2026-12-18

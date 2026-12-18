@@ -1,5 +1,6 @@
 id: intermediate-capital-group
-name: Intermediate Capital Group plc
+name: "ICG plc"
+aliases: ["Intermediate Capital Group plc"]
 country: GB
 kind: company
 website: https://www.icgam.com
@@ -7,3 +8,7 @@ notes: "London-based listed alternative asset manager (publishes FCA-regulated a
 sources:
   - url: https://www.icgam.com/wp-content/uploads/2025/06/ICG_AR2025_ARFS.pdf
     updated_at: 2026-11-26
+  - url: https://www.icgam.com/
+    updated_at: "2026-12-18"
+  - url: https://en.wikipedia.org/wiki/Intermediate_Capital_Group
+    updated_at: "2026-12-18"

@@ -12,8 +12,7 @@ owners:
       - url: https://www.londonstockexchange.com/news-article/RWS/rws-agrees-to-acquire-acogroup/17717657
         updated_at: "2026-12-17"
 website: https://www.acolad.com
-notes: Footer of TextMaster reads "Acolad Group"; the Acolad site is labelled "Part of the RWS Group". RWS reported the acquisition of Acogroup as completed on 2 November 2026; earlier announcements expected
-  completion by March 2027.
+notes: 'Footer of TextMaster reads "Acolad Group"; the Acolad site is labelled "Part of the RWS Group". RWS reported the acquisition of Acogroup as completed on 2 November 2026; earlier announcements expected completion by March 2027. The privacy policy names NIKITA, a company incorporated under the laws of France with head office in Boulogne-Billancourt, as the mother entity of Acolad.'
 sources:
   - url: https://www.textmaster.com/
     updated_at: "2026-12-17"
@@ -21,3 +20,5 @@ sources:
     updated_at: "2026-12-17"
   - url: https://www.londonstockexchange.com/news-article/RWS/rws-agrees-to-acquire-acogroup/17717657
     updated_at: "2026-12-17"
+  - url: "https://www.acolad.com/en/legal-notices/website-privacy-policy"
+    updated_at: "2026-12-18"

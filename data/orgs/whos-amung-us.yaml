@@ -1,8 +1,9 @@
 id: whos-amung-us
 name: "whos.amung.us Inc."
+country: CA
 kind: company
 website: https://whos.amung.us
-notes: "The sources name the company but not its country of incorporation. The terms choose the law of Alberta, Canada."
+notes: "The terms state that the company is based in Calgary, Alberta, Canada, and choose the law of Alberta."
 sources:
   - url: https://whos.amung.us/legal/terms/
     updated_at: 2026-12-14

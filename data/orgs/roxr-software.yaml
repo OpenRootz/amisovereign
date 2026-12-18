@@ -1,8 +1,11 @@
 id: roxr-software
 name: "Roxr Software Ltd"
+country: US
 kind: company
 website: https://clicky.com
-notes: "The sources name the company but not its country of incorporation."
+notes: "The privacy policy gives Roxr Software Ltd a postal address in Milwaukie, Oregon. Country of incorporation not stated."
 sources:
   - url: https://clicky.com/terms/
     updated_at: 2026-12-14
+  - url: https://clicky.com/terms/privacy
+    updated_at: 2026-12-18

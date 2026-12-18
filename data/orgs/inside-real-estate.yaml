@@ -1,5 +1,6 @@
 id: inside-real-estate
-name: Inside Real Estate
+name: "InsideRE, LLC"
+aliases: [Inside Real Estate]
 country: US
 kind: company
 owners:
@@ -19,3 +20,5 @@ sources:
     updated_at: 2026-11-26
   - url: https://prnewswire.com/news-releases/nexphase-capital-announces-sale-of-inside-real-estate-300906318.html
     updated_at: 2026-11-26
+  - url: https://www.insiderealestate.com/terms
+    updated_at: 2026-12-18

@@ -1,8 +1,11 @@
 id: softnews-media-group
-name: SoftNews Media Group
+name: "Softnews Media Group LLC"
+aliases: ["SoftNews Media Group", "ООО «Софтньюс Медиа Групп»"]
 country: RU
 kind: company
 notes: "Russian company named in the footer of the DataLife Engine site (SoftNews Media Group LLC; ООО «Софтньюс Медиа Групп» on the Russian site). Register entry and owners not stated in the cited sources."
 sources:
   - url: https://dle-news.com/
     updated_at: 2026-12-14
+  - url: https://dle-news.com/terms.html
+    updated_at: 2026-12-18

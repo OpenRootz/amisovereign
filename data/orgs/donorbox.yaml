@@ -1,9 +1,12 @@
 id: donorbox
-name: Donorbox
+name: "Rebel Idealist Inc."
+aliases: ["Donorbox"]
 country: US
 kind: company
 website: https://donorbox.org
-notes: "Headquarters in Northern Virginia per secondary sources (Alexandria or Arlington); legal entity name and state of incorporation not confirmed. Donorbox states it is an independent company; no owner or acquisition documented in the cited sources."
+notes: "Legal name Rebel Idealist Inc., doing business as Donorbox, mailing address in Alexandria, Virginia per its privacy policy. Donorbox states it is an independent company; no owner or acquisition documented in the cited sources."
 sources:
   - url: https://donorbox.org/explore/about-us/
     updated_at: 2026-11-25
+  - url: https://donorbox.org/privacy
+    updated_at: 2026-12-18

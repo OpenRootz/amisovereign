@@ -1,7 +1,8 @@
 id: hypertec-group
-name: Hypertec Group
+name: "Hypertec Group Inc."
 country: CA
 kind: company
+aliases: [Hypertec Group]
 notes: "Canadian technology and AI infrastructure company (Hypertec Group Inc.). Founded 1984. Owners not confirmed."
 sources:
   - url: https://www.hypertec.com/
@@ -10,3 +11,5 @@ sources:
     updated_at: 2026-12-17
   - url: https://www.datacenterknowledge.com/vantage-acquired-digital-bridge/vantage-buys-hypertec-s-hyperscale-data-centers-montreal
     updated_at: 2026-11-25
+  - url: https://www.hypertec.com/terms-of-use
+    updated_at: 2026-12-18

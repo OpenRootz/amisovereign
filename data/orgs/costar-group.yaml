@@ -7,6 +7,8 @@ notes: "Headquartered in Arlington, Virginia (moved 2025). Publicly listed (Nasd
 sources:
   - url: https://en.wikipedia.org/wiki/CoStar_Group
     updated_at: 2026-11-25
+  - url: https://search.gleif.org/#/record/984500Q1D53D08E2E698
+    updated_at: 2026-12-18
 screening_cleared:
   - { regime: us-ofac-cons, reference: "NK-AwEHg6YRPPzsBEXEBwXx9x", note: "Chinese Costar Group Co., Ltd.; unrelated to the US CoStar Group" }
   - { regime: us-dod-1260h, reference: "NK-AwEHg6YRPPzsBEXEBwXx9x", note: "Chinese Costar Group Co., Ltd.; unrelated to the US CoStar Group" }

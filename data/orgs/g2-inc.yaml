@@ -1,5 +1,6 @@
 id: g2-inc
-name: G2, Inc.
+name: G2.com, Inc.
+aliases: ["G2, Inc."]
 country: US
 kind: company
 website: https://www.g2.com
@@ -7,3 +8,5 @@ notes: "Chicago-based software review platform (per Wikipedia). Bought Capterra,
 sources:
   - url: https://en.wikipedia.org/wiki/Capterra
     updated_at: 2026-12-01
+  - url: https://www.g2.com/legal
+    updated_at: 2026-12-18

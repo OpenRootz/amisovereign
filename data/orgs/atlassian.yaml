@@ -3,7 +3,9 @@ name: Atlassian Corporation
 country: US
 kind: company
 website: https://www.atlassian.com
-notes: "Publicly listed; no controlling shareholder. Country not stated in the cited sources."
+notes: "Publicly listed; no controlling shareholder. The GLEIF register records Atlassian Corporation with its legal address in Wilmington, Delaware."
 sources:
   - url: https://www.atlassian.com/blog/announcements/atlassian-acquires-loom
     updated_at: 2026-11-25
+  - url: https://search.gleif.org/#/record/549300V7ZY5P02D2MY38
+    updated_at: 2026-12-18

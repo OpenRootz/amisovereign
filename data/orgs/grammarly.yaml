@@ -1,6 +1,6 @@
 id: grammarly
-name: Grammarly, Inc. (now Superhuman)
-aliases: [Superhuman]
+name: "Superhuman Platform Inc. (formerly Grammarly, Inc.)"
+aliases: [Superhuman, "Grammarly, Inc."]
 country: US
 kind: company
 website: https://www.grammarly.com
@@ -10,3 +10,7 @@ sources:
     updated_at: 2026-11-25
   - url: https://techcrunch.com/2024/12/17/grammarly-acquires-productivity-startup-coda-brings-on-new-ceo/
     updated_at: 2026-11-25
+  - url: https://www.grammarly.com/terms
+    updated_at: 2026-12-18
+  - url: https://www.grammarly.com/contact
+    updated_at: 2026-12-18

@@ -1,9 +1,13 @@
 id: oyster-hr
-name: Oyster HR
+name: "Oyster HR, Inc."
+aliases:
+  - "Oyster HR"
 country: US
 kind: company
 website: https://www.oysterhr.com
-notes: "Legal entity name not confirmed. Headquarters city conflicts across sources (Charlotte, San Francisco, Wilmington); US is consistent. Venture-backed per secondary sources; no controlling owner documented in the cited sources."
+notes: "Headquarters city conflicts across sources (Charlotte, San Francisco, Wilmington); US is consistent. Venture-backed per secondary sources; no controlling owner documented in the cited sources. The sub-processor page names Oyster HR, Inc. at 307 W. Tremont Ave, Suite 200, Charlotte NC, USA."
 sources:
   - url: https://www.oysterhr.com/ai-info-page
     updated_at: 2026-11-25
+  - url: "https://legal.oysterhr.com/legal/subprocessors"
+    updated_at: "2026-12-18"

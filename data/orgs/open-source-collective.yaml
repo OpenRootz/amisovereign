@@ -3,7 +3,9 @@ name: Open Source Collective
 country: US
 kind: nonprofit
 website: https://opencollective.com
-notes: "Fiscal host that holds the Mautic trademarks and employs the Mautic project team on behalf of the project (per mautic.org governance page). Country not stated in the cited sources; legal seat not stated in the cited sources."
+notes: "Fiscal host that holds the Mautic trademarks and employs the Mautic project team on behalf of the project (per mautic.org governance page). Described as a 501(c)(6) nonprofit fiscal host (a US tax status); state not stated."
 sources:
   - url: https://mautic.org/governance
     updated_at: 2026-12-01
+  - url: https://opencollective.com/opensource
+    updated_at: 2026-12-18

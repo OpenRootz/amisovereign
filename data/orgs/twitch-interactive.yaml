@@ -1,5 +1,6 @@
 id: twitch-interactive
-name: Twitch Interactive
+name: "Twitch Interactive, Inc."
+aliases: ["Twitch Interactive"]
 country: US
 kind: company
 owners:
@@ -9,7 +10,9 @@ owners:
       - url: https://gameinformer.com/b/news/archive/2014/09/26/amazon-completes-acquisition-of-twitch-streaming-service-
         updated_at: 2026-12-05
 website: https://www.twitch.tv
-notes: "Headquartered in San Francisco per Wikipedia. Amazon completed its acquisition of Twitch Interactive in September 2014. Legal suffix and country of incorporation not stated; US assumed from the headquarters."
+notes: "Terms of service say Twitch Interactive, Inc. is registered in Delaware, with its office at 350 Bush Street, San Francisco. Amazon completed its acquisition of Twitch Interactive in September 2014."
 sources:
   - url: https://en.wikipedia.org/wiki/Twitch_(service)
     updated_at: 2026-12-01
+  - url: https://www.twitch.tv/p/en/legal/terms-of-service/
+    updated_at: 2026-12-18

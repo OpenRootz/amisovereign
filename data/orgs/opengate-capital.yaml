@@ -1,5 +1,6 @@
 id: opengate-capital
-name: "OpenGate Capital"
+name: OpenGate Capital Management, LLC
+aliases: ["OpenGate Capital"]
 country: US
 kind: company
 website: https://opengatecapital.com
@@ -7,3 +8,5 @@ notes: "Private equity firm. Headquarters in New York with a Paris office, per s
 sources:
   - url: https://opengatecapital.com/
     updated_at: 2026-12-17
+  - url: https://opengatecapital.com/privacy-policy/
+    updated_at: 2026-12-18

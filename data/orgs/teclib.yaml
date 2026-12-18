@@ -1,5 +1,6 @@
 id: teclib
-name: "Teclib'"
+name: TECLIB S.A.S.
+aliases: [Teclib']
 country: FR
 kind: company
 website: https://www.glpi-project.org/en/about-us/
@@ -7,3 +8,5 @@ notes: "Described as a French company on the GLPI site. City of registration and
 sources:
   - url: https://www.glpi-project.org/en/about-us/
     updated_at: 2026-12-01
+  - url: https://www.glpi-project.org/en/privacy-policy/
+    updated_at: 2026-12-18

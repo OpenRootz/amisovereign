@@ -3,9 +3,11 @@ name: Red Guava Pty Ltd
 country: AU
 kind: company
 website: https://www.cliniko.com
-notes: "Legal name Red Guava Pty Ltd (schema.org legalName on Cliniko's site). Australian proprietary company (Pty Ltd). Owners not identified. Founding year conflicts in sources (2010/2011). Melbourne location per review-site claim, not confirmed by the legal pages."
+notes: "Legal name Red Guava Pty Ltd (schema.org legalName on Cliniko's site). Australian proprietary company (Pty Ltd). Owners not identified. Founding year conflicts in sources (2010/2011). Melbourne location per review-site claim, not confirmed by the legal pages. The terms name Red Guava Pty. Ltd. as the company behind Cliniko, with Australia and an ABN given."
 sources:
   - url: https://www.cliniko.com/
     updated_at: 2026-12-17
   - url: https://www.cliniko.com/security/
     updated_at: 2026-11-25
+  - url: "https://www.cliniko.com/policies/terms/"
+    updated_at: "2026-12-18"

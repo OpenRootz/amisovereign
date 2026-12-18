@@ -1,5 +1,6 @@
 id: providence-equity-partners
-name: Providence Equity Partners LLC
+name: Providence Equity Partners L.L.C.
+aliases: [Providence Equity Partners LLC]
 country: US
 kind: company
 website: https://www.provequity.com
@@ -7,3 +8,5 @@ notes: "Private equity firm headquartered in Providence, Rhode Island; offices i
 sources:
   - url: https://en.wikipedia.org/wiki/Providence_Equity_Partners
     updated_at: 2026-12-01
+  - url: https://www.provequity.com/terms-conditions
+    updated_at: 2026-12-18

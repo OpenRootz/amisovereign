@@ -1,5 +1,6 @@
 id: qohash
-name: Qohash
+name: "Qohash Inc."
+aliases: ["Qohash"]
 country: CA
 kind: company
 website: https://qohash.com
@@ -9,3 +10,5 @@ sources:
     updated_at: 2026-11-25
   - url: https://qohash.com/about
     updated_at: 2026-11-25
+  - url: https://qohash.com/privacy-policy
+    updated_at: 2026-12-18

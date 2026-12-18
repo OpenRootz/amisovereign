@@ -1,5 +1,6 @@
 id: icompass-technologies
-name: iCompass Technologies
+name: "iCompass Technologies Inc."
+aliases: ["iCompass Technologies", "iCompass"]
 country: CA
 kind: company
 owners:
@@ -11,7 +12,9 @@ owners:
       - url: https://www.bctechnology.com/news/2018/2/7/Kelowna-based-Icompass-Technologies-Acquired-by-Large-US-based-Software-Company.cfm
         updated_at: 2019-09-23
 website: https://www.icompass.tech
-notes: "Municipal agenda and board management software from British Columbia (Kelowna per 2018 report; Kamloops per a secondary source). Acquired Feb 2018 by an unnamed large US software company; Diligent now lists iCompass as its brand."
+notes: "Government of Canada grant records list the recipient as ICOMPASS TECHNOLOGIES INC., Kamloops, British Columbia. Municipal agenda and board management software from British Columbia (Kelowna per 2018 report; Kamloops per a secondary source). Acquired Feb 2018 by an unnamed large US software company; Diligent now lists iCompass as its brand."
 sources:
   - url: https://www.bctechnology.com/news/2018/2/7/Kelowna-based-Icompass-Technologies-Acquired-by-Large-US-based-Software-Company.cfm
     updated_at: 2019-09-23
+  - url: https://search.open.canada.ca/grants/record/nrc-cnrc%2CGC-2010-Q1-16588%2Ccurrent
+    updated_at: 2026-12-18

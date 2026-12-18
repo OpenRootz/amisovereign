@@ -1,5 +1,6 @@
 id: writer
-name: WRITER
+name: WRITER Inc.
+aliases: [WRITER]
 country: US
 kind: company
 website: https://writer.com
@@ -7,3 +8,5 @@ notes: "Legal entity name not stated on the website. Headquarters San Francisco,
 sources:
   - url: https://writer.com/about/
     updated_at: 2026-11-25
+  - url: https://writer.com/privacy-policy/
+    updated_at: 2026-12-18

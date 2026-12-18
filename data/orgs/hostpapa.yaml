@@ -1,8 +1,11 @@
 id: hostpapa
-name: HostPapa
+name: HostPapa, Inc.
+aliases: ["HostPapa"]
 country: CA
 kind: company
-notes: "Canadian web hosting company described on Wikipedia as privately owned (founder-led; founder named in Wikipedia). No controlling owner recorded. Acquired Deluxe's hosting operations including the Buffalo BUF1 data centre in January 2023. Legal entity name not confirmed."
+notes: "Canadian web hosting company described on Wikipedia as privately owned (founder-led; founder named in Wikipedia). No controlling owner recorded. Acquired Deluxe's hosting operations including the Buffalo BUF1 data centre in January 2023. Terms of service are issued by HostPapa, Inc.; Wikipedia gives the headquarters as Burlington, Ontario."
 sources:
   - url: https://en.wikipedia.org/wiki/HostPapa
     updated_at: 2026-12-01
+  - url: https://web.archive.org/web/20261119044539/https://www.hostpapa.ca/terms/
+    updated_at: 2026-11-19

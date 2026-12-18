@@ -3,9 +3,11 @@ name: GENUI GmbH
 country: DE
 kind: company
 website: https://www.magnolia-cms.com/about.html
-notes: "Investment company named as Magnolia's majority owner (2022) on Magnolia's About page. The GmbH form and country are taken from an investor profile in secondary sources (not confirmed); sources differ on the HQ (Hamburg or Zurich). Treat the country as unconfirmed. No owner recorded."
+notes: "Investment company named as Magnolia's majority owner (2022) on Magnolia's About page. Registered in Hamburg (Amtsgericht Hamburg, HRB 131130); the group also lists GENUI AG, Zürich, as investment advisor. No owner recorded."
 sources:
   - url: https://www.magnolia-cms.com/about.html
     updated_at: 2026-12-02
   - url: https://www.newswire.com/news/genui-acquires-majority-stake-in-magnolia-and-invests-in-future-growth-21780238
     updated_at: 2026-12-02
+  - url: https://www.genui.de/impressum
+    updated_at: "2026-12-18"

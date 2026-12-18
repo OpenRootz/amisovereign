@@ -1,5 +1,6 @@
 id: mondial-relay
-name: Mondial Relay SAS
+name: "Mondial Relay SASU"
+aliases: ["Mondial Relay SAS", "Mondial Relay"]
 country: FR
 kind: company
 owners:
@@ -8,7 +9,9 @@ owners:
     sources:
       - url: https://bliskociebie.inpost.pl/en/news-inpost-completes-acquisition-mondial-relay
         updated_at: 2026-12-05
-notes: "Parcel-point network founded in 1997 as the parcel division of 3SI Group; sold by the Otto Group to InPost. Exact legal name not confirmed."
+notes: "Parcel-point network founded in 1997 as the parcel division of 3SI Group; sold by the Otto Group to InPost. A Mondial Relay document names the company as MONDIAL RELAY, SASU, registered office 1 avenue de l'Horizon, 59650 Villeneuve d'Ascq, RCS Lille Métropole no. 385 218 631."
 sources:
   - url: https://en.wikipedia.org/wiki/Mondial_Relay
     updated_at: 2026-12-01
+  - url: https://storage.mondialrelay.fr/18.10.2025%20-%20R%C3%A8glement%20jeux%20concours%20Challenge%20exp%C3%A9dition%20vfinale.pdf
+    updated_at: 2026-12-18

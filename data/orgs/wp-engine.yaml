@@ -1,5 +1,6 @@
 id: wp-engine
-name: WP Engine
+name: "WPEngine, Inc."
+aliases: ["WP Engine"]
 country: US
 kind: company
 owners:
@@ -18,3 +19,5 @@ sources:
     updated_at: 2026-11-25
   - url: https://www.silverlake.com/portfolio/wp-engine
     updated_at: 2026-11-25
+  - url: https://wpengine.com/legal/terms-of-service/
+    updated_at: "2026-12-18"

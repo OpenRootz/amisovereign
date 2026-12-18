@@ -1,14 +1,17 @@
 id: conga
-name: Conga
+name: "Conga Corporation"
 country: US
 kind: company
+aliases: [Conga]
 owners:
   - org: thoma-bravo
     share: majority (stake not stated)
 website: https://conga.com
-notes: Legal entity name is not stated on conga.com; Wikipedia lists Conga Corporation. Thoma Bravo took a majority stake in Apttus in 2018, which merged with Conga in 2020.
+notes: "Global headquarters in Broomfield, Colorado, per the privacy notice. Thoma Bravo took a majority stake in Apttus in 2018, which merged with Conga in 2020."
 sources:
   - url: https://conga.com/
     updated_at: "2026-12-17"
   - url: https://en.wikipedia.org/wiki/Conga_Corporation
     updated_at: "2026-12-17"
+  - url: https://conga.com/privacy
+    updated_at: 2026-12-18

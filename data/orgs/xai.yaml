@@ -4,9 +4,11 @@ country: US
 kind: company
 owners:
   - { org: spacex, share: "100%" }
-notes: "Legal seat not confirmed in sources; country set from US headquarters. Wholly owned SpaceX subsidiary since the 2026 all-stock acquisition (per Wikipedia)."
+notes: "Wholly owned SpaceX subsidiary since the 2026 all-stock acquisition (per Wikipedia). Wikipedia describes the operating company as a Nevada company headquartered in Austin, Texas; its legal name is listed as SpaceX Super Intelligence LLC (formerly X.AI Corp.)."
 sources:
   - url: https://en.wikipedia.org/wiki/SpaceX
     updated_at: 2026-11-25
   - url: https://en.wikipedia.org/wiki/Grok
     updated_at: 2026-11-25
+  - url: "https://en.wikipedia.org/wiki/XAI_(company)"
+    updated_at: "2026-12-18"

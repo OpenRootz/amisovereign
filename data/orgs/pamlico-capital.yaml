@@ -1,5 +1,6 @@
 id: pamlico-capital
-name: Pamlico Capital
+name: Pamlico Capital Management, LP
+aliases: ["Pamlico Capital"]
 country: US
 kind: company
 website: https://www.pamlicocapital.com
@@ -7,3 +8,5 @@ notes: Investment firm with an office address in Charlotte, North Carolina on it
 sources:
   - url: https://www.pamlicocapital.com/
     updated_at: "2026-12-17"
+  - url: https://www.pamlicocapital.com/privacy-policy
+    updated_at: 2026-12-18

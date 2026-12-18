@@ -23,5 +23,7 @@ sources:
     updated_at: 2026-12-01
   - url: https://cbr.ru/finorg/foinfo/?ogrn=1127711000031
     updated_at: 2026-12-01
+  - url: https://sbis.ru/contragents/7750005725
+    updated_at: 2026-12-18
 screening_cleared:
   - { regime: us-ofac, reference: "34597", note: "LLC YooMoney, INN 7736554890; a different legal entity from this NKO (INN 7750005725)" }

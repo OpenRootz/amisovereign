@@ -1,8 +1,11 @@
 id: esw-capital
-name: "ESW Capital"
+name: "ESW Capital, LLC"
 country: US
+aliases: [ESW Capital]
 kind: company
-notes: "Private investment firm; owner of IgniteTech per secondary sources. Country and legal form not confirmed in the cited sources."
+notes: "Private investment firm; owner of IgniteTech per secondary sources. Legal name and Dover, Delaware address from the firm website."
 sources:
   - url: https://crunchbase.com/organization/esw-capital
     updated_at: 2024-09-29
+  - url: https://www.eswcapital.com/
+    updated_at: 2026-12-18

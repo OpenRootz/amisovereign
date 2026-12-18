@@ -3,9 +3,11 @@ name: SiteGround Hosting EOOD
 country: BG
 kind: company
 website: https://www.siteground.com
-notes: "Registered in Sofia, Bulgaria (incorporated 2016 per a business database). Ownership not confirmed: a paid database shows 100% but does not name the owner. Brand describes itself as independently owned (self-claim). Founder Ivo Tzenov per Wikipedia."
+notes: "Registered in Sofia, Bulgaria (incorporated 2016 per a business database); the RIPE NCC member list gives 6 Olimpyiska street, floor 7, Sofia, Bulgaria. Ownership not confirmed: a paid database shows 100% but does not name the owner. Brand describes itself as independently owned (self-claim). Founder Ivo Tzenov per Wikipedia."
 sources:
   - url: https://en.wikipedia.org/wiki/SiteGround
     updated_at: 2026-11-25
   - url: https://eu.siteground.com/company
     updated_at: 2026-12-17
+  - url: https://www.ripe.net/membership/indices/data/bg.siteground.html
+    updated_at: 2026-12-18

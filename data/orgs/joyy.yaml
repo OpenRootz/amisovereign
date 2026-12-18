@@ -1,9 +1,11 @@
 id: joyy
 name: JOYY Inc.
-country: "SG"
+country: KY
 kind: company
 website: https://ir.joyy.com
-notes: "Nasdaq-listed social media and technology group headquartered in Singapore. Holds a controlling stake in SHOPLINE since 2022. Place of incorporation not confirmed here (often reported as the Cayman Islands); country set to the headquarters."
+notes: "Nasdaq-listed social media and technology group headquartered in Singapore and incorporated in the Cayman Islands; the GLEIF register gives its legal address in George Town and a headquarters address in Guangzhou, China. Holds a controlling stake in SHOPLINE since 2022."
 sources:
   - url: https://www.sec.gov/Archives/edgar/data/1530238/000110465922093121/tm2224267d1_6k.htm
     updated_at: 2026-12-17
+  - url: https://search.gleif.org/#/record/549300N6CHVU5CQZPW24
+    updated_at: 2026-12-18

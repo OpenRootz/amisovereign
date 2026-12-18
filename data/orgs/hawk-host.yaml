@@ -1,9 +1,12 @@
 id: hawk-host
-name: "Hawk Host"
+name: Hawk Host Inc.
+aliases: ["Hawk Host", "Hawkhost"]
 country: CA
 kind: company
 website: https://www.hawkhost.com
-notes: "Described as a Canada-based host. The legal company name and owner are not stated in the source."
+notes: "Described as a Canada-based host. Terms of service name Hawk Host Inc., a web hosting company formed under the laws of the Province of Ontario with its principal office in Canada. Owner is not stated."
 sources:
   - url: https://www.techradar.com/reviews/hawk-host
     updated_at: 2026-12-14
+  - url: https://web.archive.org/web/20230909121508/https://www.hawkhost.com/Legal/tos
+    updated_at: 2023-09-09

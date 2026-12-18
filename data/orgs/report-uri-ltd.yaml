@@ -3,7 +3,11 @@ name: Report URI Ltd
 country: GB
 kind: company
 website: https://report-uri.com
-notes: "UK company (copyright footer 'Report URI Ltd'; Clitheroe per a secondary source). Founded by an individual; the founder is not recorded as owner because no company ownership statement is documented."
+notes: "UK company; the GLEIF register records REPORT-URI LTD in Clitheroe, Lancashire. Founded by an individual; the founder is not recorded as owner because no company ownership statement is documented."
 sources:
   - url: https://report-uri.io/home/about
     updated_at: 2026-12-01
+  - url: https://search.gleif.org/#/record/8945008FMFZ72WP08M32
+    updated_at: 2026-12-18
+  - url: https://report-uri.com/terms-of-service
+    updated_at: 2026-12-18

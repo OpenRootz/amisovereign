@@ -3,7 +3,9 @@ name: "Asiatech Data Transmission"
 country: IR
 kind: company
 website: https://asiatech.ir
-notes: "Based in Tehran. Owner not stated in the source."
+notes: "Based in Tehran; the RIPE NCC member list gives No.37, Miremad, Motahari street, Tehran. Owner not stated in the source."
 sources:
   - url: https://en.wikipedia.org/wiki/Asiatech_Data_Transmission
     updated_at: 2026-12-14
+  - url: https://www.ripe.net/membership/member-support/list-of-members/ir/at/
+    updated_at: 2026-12-18

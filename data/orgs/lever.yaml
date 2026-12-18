@@ -1,10 +1,13 @@
 id: lever
-name: Lever
+name: "Lever, Inc."
+aliases: [Lever]
 country: US
 kind: company
 owners:
   - { org: employ-inc, share: "100%" }
-notes: "Acquired by Employ Inc. in August 2022 (undisclosed sum). Headquartered in San Francisco and Toronto per Wikipedia; country set to US by HQ, legal seat not confirmed."
+notes: "Acquired by Employ Inc. in August 2022 (undisclosed sum). Headquartered in San Francisco and Toronto per Wikipedia; terms of service give Lever, Inc. at 1125 Mission Street, San Francisco."
 sources:
   - url: https://en.wikipedia.org/wiki/Lever_(company)
     updated_at: 2026-11-25
+  - url: https://www.lever.co/legal/terms-of-service
+    updated_at: 2026-12-18

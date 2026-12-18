@@ -1,10 +1,12 @@
 id: just-eat-takeaway
-name: Just Eat Takeaway.com
+name: "Just Eat Takeaway.com N.V."
+aliases:
+  - "Just Eat Takeaway.com"
 country: NL
 kind: company
 owners:
   - { org: prosus, share: "100%" }
-notes: Dutch online food ordering company; SkipTheDishes (Canada) is its division. Taken over by Prosus; completed October 2025 per Wikipedia.
+notes: "Dutch online food ordering company; SkipTheDishes (Canada) is its division. Taken over by Prosus; completed October 2025 per Wikipedia. Wikipedia writes the name as Just Eat Takeaway.com N.V., headquartered in Amsterdam."
 sources:
   - url: https://en.wikipedia.org/wiki/Just_Eat_Takeaway
     updated_at: 2026-11-25

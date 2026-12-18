@@ -1,8 +1,13 @@
 id: expedient
-name: Expedient
+name: "Continental Broadband, LLC"
+aliases: ["Expedient"]
 kind: company
 website: https://www.expedient.com
-notes: Cloud service provider operating a network of data centers across the U.S. Owner and headquarters not stated in the cited sources.
+notes: "Cloud service provider operating a network of data centers across the U.S. The terms of use name Continental Broadband, LLC d/b/a Expedient; the privacy policy gives a mailing address in Pittsburgh, Pennsylvania. Owner not stated in the cited sources."
 sources:
   - url: https://www.expedient.com/
     updated_at: 2026-12-17
+  - url: https://www.expedient.com/terms-and-conditions
+    updated_at: "2026-12-18"
+  - url: https://www.expedient.com/privacy-policy
+    updated_at: "2026-12-18"

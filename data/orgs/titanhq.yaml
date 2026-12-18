@@ -1,11 +1,14 @@
 id: titanhq
-name: TitanHQ
+name: Copperfasten Technologies
+aliases: [TitanHQ]
 country: IE
 kind: company
 website: https://www.titanhq.com
-notes: "Headquarters in Salthill, Galway, Ireland, per the TitanHQ contact page. Investors include Livingbridge (2020) and Bregal Milestone (2025) per CB Insights; no controlling owner stated in a source, so no owner is recorded. Legal entity name and registration not confirmed."
+notes: "Headquarters in Salthill, Galway, Ireland, per the TitanHQ contact page. Investors include Livingbridge (2020) and Bregal Milestone (2025) per CB Insights; no controlling owner stated in a source, so no owner is recorded. The website footer states that TitanHQ is a trading name of Copperfasten Technologies, registered in Ireland under No. 263031."
 sources:
   - url: https://www.titanhq.com/contact/
     updated_at: 2026-12-17
   - url: https://www.cbinsights.com/company/titanhq
     updated_at: 2026-12-01
+  - url: https://www.titanhq.com/
+    updated_at: 2026-12-18

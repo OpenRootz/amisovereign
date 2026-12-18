@@ -1,5 +1,7 @@
 id: splunk
-name: Splunk Inc.
+name: Splunk LLC
+aliases:
+  - Splunk Inc.
 country: US
 kind: company
 owners:
@@ -9,3 +11,7 @@ notes: "Acquired by Cisco on 2024-03-18."
 sources:
   - url: https://investor.cisco.com/news/news-details/2024/Cisco-Completes-Acquisition-of-Splunk/default.aspx
     updated_at: 2026-12-17
+  - url: https://www.splunk.com/en_us/legal/terms/terms-of-use.html
+    updated_at: 2026-12-18
+  - url: https://search.gleif.org/#/record/549300XGDSGBP6UEI867
+    updated_at: 2026-12-18

@@ -1,10 +1,13 @@
 id: chevere
 name: "Chevere SpA"
+country: "CL"
 kind: company
 website: https://chevereto.com
-notes: "The sources name the company but not its country of incorporation."
+notes: "Chevereto is made by Chevere SpA, which gives its company address as Colo Colo 379, Oficina 706, Concepción, Chile."
 sources:
   - url: https://chevereto.com/
     updated_at: 2026-12-14
   - url: https://github.com/chevereto/chevereto
     updated_at: 2026-12-14
+  - url: https://chevereto.com/contact
+    updated_at: 2026-12-18

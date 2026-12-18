@@ -1,8 +1,12 @@
 id: leadventure
-name: "LeadVenture"
+name: "LeadVenture Inc."
+aliases:
+  - "LeadVenture"
 kind: company
 website: https://www.arinet.com
-notes: "The site calls ARI a LeadVenture brand. The sources name the company but not its country of incorporation."
+notes: "The site calls ARI a LeadVenture brand. The sources name the company but not its country of incorporation. The privacy policy names LeadVenture Inc. and says the services are operated in the United States."
 sources:
   - url: https://www.arinet.com/
     updated_at: 2026-12-14
+  - url: "https://www.leadventure.com/privacy/"
+    updated_at: "2026-12-18"

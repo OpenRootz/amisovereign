@@ -1,5 +1,6 @@
 id: zasilkovna
-name: Zasilkovna s.r.o.
+name: "Zásilkovna s.r.o."
+aliases: ["Zasilkovna s.r.o.", "Zasilkovna", "Packeta"]
 country: CZ
 kind: company
 owners:
@@ -18,7 +19,9 @@ owners:
       - url: https://www.cvc.com/media/news/2023/2023-12-22-cvc-funds-and-emma-capital-acquire-packeta/
         updated_at: 2026-12-17
 website: https://www.zasilkovna.cz
-notes: "Operating company of the Packeta Group (the group is the parent of Zasilkovna and Packeta eCommerce GmbH). The company page names Zasilkovna s.r.o. and gives no owner."
+notes: "Operating company of the Packeta Group (the group is the parent of Zasilkovna and Packeta eCommerce GmbH). The privacy policy names Zásilkovna s.r.o., registered office Českomoravská 2408/1a, Libeň, Prague 9, Id. No. 28408306, Municipal Court in Prague, Section C, File 139387. No owner is given on the company page."
 sources:
   - url: https://www.zasilkovna.cz/en/about
     updated_at: 2026-12-01
+  - url: https://www.packeta.com/privacy-policy
+    updated_at: 2026-12-18

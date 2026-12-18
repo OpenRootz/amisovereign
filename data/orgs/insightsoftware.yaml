@@ -1,5 +1,6 @@
 id: insightsoftware
-name: insightsoftware
+name: insightsoftware, LLC
+aliases: [insightsoftware]
 country: US
 kind: company
 owners:
@@ -8,10 +9,14 @@ owners:
   - org: hg-capital
     share: c.40% (joint control with TA)
 website: https://insightsoftware.com
-notes: Software group with headquarters in Raleigh, North Carolina. The legal entity name is not stated on its website. TA Associates and Hg share control after Hg's 2021 investment of about $1 billion;
+notes: Software group with headquarters in Raleigh, North Carolina. TA Associates and Hg share control after Hg's 2021 investment of about $1 billion;
   Genstar and ST6 remain minority shareholders.
 sources:
   - url: https://insightsoftware.com/
     updated_at: "2026-12-17"
   - url: https://www.ta.com/news/insightsoftware-attracts-c1bn-strategic-investment-from-hg-to-continue-to-scale-as-a-platform-and-leader-in-financial-reporting-and-epm-software/
     updated_at: "2026-12-17"
+  - url: https://search.gleif.org/#/record/549300ZBKYV2K89C4J13
+    updated_at: 2026-12-18
+  - url: https://www.insightsoftware.com/contact-us
+    updated_at: 2026-12-18

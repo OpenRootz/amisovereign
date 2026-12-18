@@ -3,7 +3,9 @@ name: "Big Post Pty Ltd"
 country: AU
 kind: company
 website: https://bigpost.com.au
-notes: "Australian proprietary company per its name and site. Owner not stated."
+notes: "Registered in the Australian Business Register as an Australian private company (ABN 19 145 428 002), main business location Victoria. Owner not stated."
 sources:
   - url: https://bigpost.com.au/privacy-policy/
     updated_at: 2026-12-14
+  - url: https://abr.business.gov.au/ABN/View/19145428002
+    updated_at: 2026-12-18

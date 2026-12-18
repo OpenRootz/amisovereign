@@ -3,9 +3,11 @@ name: ThinkOn Inc.
 country: CA
 kind: company
 website: https://thinkon.com
-notes: "Company says it is 100% Canadian-owned; not confirmed. Operates Canadian data centres (CBC reports 11 in Canada)."
+notes: "Head office in Etobicoke, Ontario, per the Canadian terms of service; the US terms give a Roswell, Georgia address. Company says it is 100% Canadian-owned; not confirmed. Operates Canadian data centres (CBC reports 11 in Canada)."
 sources:
   - url: https://www.cbc.ca/lite/story/1.7597092
     updated_at: 2026-11-25
   - url: https://thinkon.com
     updated_at: 2026-11-25
+  - url: https://thinkon.com/canada-terms-of-service/
+    updated_at: 2026-12-18

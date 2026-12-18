@@ -1,11 +1,14 @@
 id: kleep
-name: "Kleep"
+name: "Kleep SAS"
+aliases: ["Kleep"]
 country: FR
 kind: company
 website: https://www.kleep.ai
-notes: "The privacy page says Kleep is headquartered in Paris; the legal form is not given. Owner not stated."
+notes: "The privacy policy names Kleep SAS, a French société par actions simplifiée registered in Paris under 904 780 335, registered office 23 rue Blondel, 75002 Paris. Owner not stated."
 sources:
   - url: https://www.kleep.ai/
     updated_at: 2026-12-14
   - url: https://www.kleep.ai/website-privacy
     updated_at: 2026-12-14
+  - url: https://kleep.ai/privacy-policy
+    updated_at: 2026-12-18

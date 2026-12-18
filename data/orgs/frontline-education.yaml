@@ -1,5 +1,6 @@
 id: frontline-education
-name: Frontline Education
+name: Frontline Technologies Group LLC
+aliases: [Frontline Education]
 country: "US"
 kind: company
 owners:
@@ -11,7 +12,13 @@ owners:
       - url: https://www.sec.gov/Archives/edgar/data/882835/000119312522233743/d356123dex991.htm
         updated_at: 2026-12-17
 website: https://www.frontlineeducation.com
-notes: "Acquired from Thoma Bravo by Roper Technologies (agreement August 2022, closed later). Headquartered in Malvern, Pennsylvania, per the Roper 8-K. The exact legal entity name was not confirmed."
+notes: "Acquired from Thoma Bravo by Roper Technologies (agreement August 2022, closed later). The Frontline privacy policy and site footer name Frontline Technologies Group LLC; the Kentucky Secretary of State annual report (2023) for Frontline Technologies Group LLC gives state of origin Delaware and principal office 1400 Atwater Drive, Malvern, PA. Headquartered in Malvern, Pennsylvania, per the Roper 8-K."
 sources:
   - url: https://www.sec.gov/Archives/edgar/data/882835/000119312522233743/d356123dex991.htm
     updated_at: 2026-12-17
+  - url: https://web.sos.ky.gov/corpscans/38/1000638-06-99999-20230601-ARP-9730990-PU.pdf
+    updated_at: 2026-12-18
+  - url: https://www.frontlineeducation.com/pages/terms-of-use
+    updated_at: 2026-12-18
+  - url: https://www.frontlineeducation.com/contact/
+    updated_at: 2026-12-18

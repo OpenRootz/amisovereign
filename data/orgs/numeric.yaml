@@ -1,5 +1,6 @@
 id: numeric
-name: Numeric
+name: Velocity Labs Inc.
+aliases: ["Numeric"]
 country: US
 kind: company
 website: https://www.numeric.io
@@ -7,3 +8,5 @@ notes: "Legal entity name and ownership not confirmed; subprocessor page lists A
 sources:
   - url: https://help.numeric.io/articles/8337651077-subprocessors
     updated_at: 2026-11-25
+  - url: https://www.numeric.io/legal/platform-subscription-agreement
+    updated_at: 2026-12-18

@@ -3,9 +3,11 @@ name: Global-E Online Ltd.
 country: IL
 kind: company
 website: https://www.global-e.com
-notes: "Nasdaq-listed (GLBE) since IPO on 11 May 2021; no controlling shareholder documented in the cited sources, so no owners recorded. Headquarters Petah Tikva, Israel."
+notes: "Nasdaq-listed (GLBE) since IPO on 11 May 2021; no controlling shareholder documented in the cited sources, so no owners recorded. Headquarters Petah Tikva, Israel; the SEC company record gives 25 Basel Street, Petah Tikva, and Israel as state of incorporation."
 sources:
   - url: https://investors.global-e.com/ir-resources/faqs
     updated_at: 2026-12-01
   - url: https://www.global-e.com/privacy-policy
     updated_at: 2026-12-01
+  - url: https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=global-e+online&type=20-F&dateb=&owner=include&count=10
+    updated_at: 2026-12-18

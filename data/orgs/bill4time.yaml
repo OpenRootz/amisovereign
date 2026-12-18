@@ -1,6 +1,7 @@
 id: bill4time
-name: Bill4Time
+name: "Bill4Time, LLC"
 country: US
+aliases: [Bill4Time]
 kind: company
 owners:
   - org: paradigm
@@ -15,3 +16,5 @@ notes: "Legal time-and-billing software. Acquired by Alpine SG (parent of ASG Le
 sources:
   - url: https://www.abajournal.com/news/article/practice-panther-and-bill4time-combine-to-become-asg-legaltech
     updated_at: 2026-12-17
+  - url: https://www.bill4time.com/terms-of-service
+    updated_at: 2026-12-18

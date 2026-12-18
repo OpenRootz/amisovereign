@@ -1,9 +1,12 @@
 id: carto
-name: CARTO
+name: CartoDB Inc.
+aliases: [CARTO]
 country: US
 kind: company
 website: https://carto.com
-notes: "Legal entity not confirmed. Company says it is headquartered in New York with offices in Madrid and Seville (about-us page). Founded in Madrid in 2012 as CartoDB. Ownership not stated in the cited sources."
+notes: "CartoDB Inc., a Delaware corporation, owns and operates CARTO (privacy notice). Company says it is headquartered in New York with offices in Madrid and Seville (about-us page). Founded in Madrid in 2012 as CartoDB. Ownership not stated in the cited sources."
 sources:
   - url: https://carto.com/about-us/
     updated_at: 2026-12-01
+  - url: https://carto.com/privacy/
+    updated_at: 2026-12-18

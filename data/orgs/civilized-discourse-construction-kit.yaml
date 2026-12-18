@@ -3,9 +3,13 @@ name: Civilized Discourse Construction Kit, Inc.
 country: US
 kind: company
 website: https://www.discourse.org
-notes: "Company behind Discourse (software and hosting). The privacy policy names it as CDCK. Incorporation state and ownership not confirmed; no owner recorded."
+notes: "Company behind Discourse (software and hosting). The privacy policy names it as CDCK. Mailing address in Dover, Delaware; registered in Delaware per the GLEIF register. Ownership not confirmed; no owner recorded."
 sources:
   - url: https://discourse.org/privacy
     updated_at: 2026-12-01
   - url: https://github.com/discourse/discourse/blob/main/LICENSE.txt
     updated_at: 2026-12-01
+  - url: https://www.discourse.org/contact
+    updated_at: 2026-12-18
+  - url: https://search.gleif.org/#/record/254900R5J8A380Z0X062
+    updated_at: 2026-12-18

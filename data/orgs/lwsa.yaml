@@ -3,7 +3,11 @@ name: LWSA S.A.
 country: "BR"
 kind: company
 website: https://lwsa.tech
-notes: "Former Locaweb group holding; trades on B3 (ticker LWSA3) per site. Site footer: CNPJ 02.351.877/0001-52, Sao Paulo. Legal form not confirmed beyond the S.A. in press; no controlling shareholder stated on the site, so no owners recorded."
+notes: "Former Locaweb group holding; trades on B3 (ticker LWSA3) per site. Site footer: CNPJ 02.351.877/0001-52, Sao Paulo. Wikipedia and the public CNPJ record give the company name as LWSA S/A, a sociedade anônima aberta, seat Rua Itapaiuna 2434, São Paulo (SP); no controlling shareholder stated on the site, so no owners recorded."
 sources:
   - url: https://lwsa.tech/
     updated_at: 2026-12-01
+  - url: https://pt.wikipedia.org/wiki/Locaweb
+    updated_at: 2026-12-18
+  - url: https://monitorcnpj.com.br/cnpj/02351877000152/
+    updated_at: 2026-12-18

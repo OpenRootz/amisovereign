@@ -3,7 +3,9 @@ name: Shopify Inc.
 country: CA
 kind: company
 website: https://www.shopify.com
-notes: "Headquartered in Ottawa; listed on Nasdaq and TSX with no controlling shareholder. Incorporation jurisdiction not confirmed."
+notes: "Headquartered in Ottawa; listed on Nasdaq and TSX with no controlling shareholder. Incorporated in Canada. The terms name Shopify Inc., a Canadian corporation, with registered office at 151 O'Connor Street, Ottawa, Ontario."
 sources:
   - url: https://www.shopify.com/investors/resources
     updated_at: 2026-11-25
+  - url: "https://www.shopify.com/legal/terms"
+    updated_at: "2026-12-18"

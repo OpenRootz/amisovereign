@@ -1,9 +1,13 @@
 id: camerfirma
-name: Camerfirma S.A.
+name: "AC Camerfirma SA"
+aliases:
+  - "Camerfirma S.A."
 country: ES
 kind: company
 website: https://www.camerfirma.com
-notes: "Spanish eIDAS trust service provider. The site says the Chambers of Commerce participate in the company, but the stakes are not stated, so no owners are recorded. Legal name not confirmed against the Registro Mercantil."
+notes: "Spanish eIDAS trust service provider. The site says the Chambers of Commerce participate in the company, but the stakes are not stated, so no owners are recorded. The legal notice gives the address Calle Rodriguez Marin 88 and CIF A82743287 under the name AC Camerfirma SA."
 sources:
   - url: https://www.camerfirma.com/
     updated_at: 2026-12-01
+  - url: "https://www.camerfirma.com/politicas-y-aviso-legal/"
+    updated_at: "2026-12-18"

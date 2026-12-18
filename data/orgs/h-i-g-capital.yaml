@@ -1,5 +1,6 @@
 id: h-i-g-capital
-name: H.I.G. Capital
+name: H.I.G. Capital, LLC
+aliases: ["H.I.G. Capital"]
 country: US
 kind: company
 website: https://hig.com
@@ -9,3 +10,5 @@ sources:
     updated_at: 2026-12-17
   - url: https://en.wikipedia.org/wiki/H.I.G._Capital
     updated_at: 2026-12-17
+  - url: https://hig.com/privacy-policy
+    updated_at: 2026-12-18

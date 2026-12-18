@@ -1,11 +1,16 @@
 id: songtradr
-name: Songtradr
+name: "Songtradr, Inc."
+aliases: ["Songtradr"]
 country: US
 kind: company
 website: https://songtradr.com
-notes: "Music licensing company that bought Bandcamp from Epic Games in September 2023. Described as Australian-founded and Los Angeles-based in secondary sources; legal seat not confirmed, so US is presumed. Epic Games said it invested in Songtradr. No majority owner is stated in the cited sources."
+notes: "Music licensing company that bought Bandcamp from Epic Games in September 2023. Bandcamp terms refer to Songtradr, Inc.; the GLEIF record for SONGTRADR, INC. gives Delaware as jurisdiction and a Santa Monica, California head office. Epic Games said it invested in Songtradr. No majority owner is stated in the cited sources."
 sources:
   - url: https://en.wikipedia.org/wiki/Bandcamp
     updated_at: 2026-12-01
   - url: https://www.musicradar.com/news/bandcamp-epic-games-songtradr
     updated_at: 2026-12-01
+  - url: https://web.archive.org/web/20251231021328/https://bandcamp.com/terms_of_use
+    updated_at: "2025-12-31"
+  - url: https://search.gleif.org/#/record/2138009KG1KVIS6RFG40
+    updated_at: "2026-12-18"
