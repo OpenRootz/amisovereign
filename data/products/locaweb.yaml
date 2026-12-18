@@ -3,7 +3,7 @@ name: Locaweb
 categories: [hosting, mailbox]
 types: [web-hosting, servers, email-provider]
 kind: service
-operator: locaweb-servicos-de-internet
+operator: lwsa
 website: https://www.locaweb.com.br
 description: Brazilian web hosting, cloud, VPS and business email provider.
 hosting: [BR]

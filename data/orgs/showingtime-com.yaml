@@ -1,5 +1,7 @@
 id: showingtime-com
-name: ShowingTime.com, Inc.
+name: ShowingTime Plus, LLC
+aliases:
+  - ShowingTime.com, Inc.
 country: US
 kind: company
 owners:
@@ -9,3 +11,5 @@ notes: "Owned by Zillow Group since 2021 (acquisition completed 30 September 202
 sources:
   - url: https://housingwire.com/articles/zillows-purchase-of-showingtime-closes
     updated_at: 2026-12-17
+  - url: https://showingtime.com/privacy-policy/
+    updated_at: 2026-12-18

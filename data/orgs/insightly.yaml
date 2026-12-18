@@ -1,5 +1,6 @@
 id: insightly
-name: Insightly
+name: "Insightly, Inc."
+aliases: [Insightly]
 country: US
 kind: company
 owners:
@@ -15,3 +16,5 @@ sources:
     updated_at: 2026-12-17
   - url: https://betakit.com/unbounce-to-merge-with-california-based-insightly-following-ceo-change/
     updated_at: 2026-11-25
+  - url: https://www.insightly.com/terms-of-service/
+    updated_at: 2026-12-18

@@ -1,5 +1,6 @@
 id: toll-group
-name: "Toll Group"
+name: Toll Holdings Limited
+aliases: ["Toll Group"]
 country: AU
 kind: company
 owners:
@@ -9,7 +10,9 @@ owners:
     sources:
       - url: https://en.wikipedia.org/wiki/Toll_Group
         updated_at: 2026-12-01
-notes: "Melbourne-headquartered (dual HQ with Singapore per Wikipedia). Legal entity of operation not confirmed. toll.com.au is not covered by the cited sources."
+notes: "Melbourne-headquartered (dual HQ with Singapore per Wikipedia). Toll's privacy notice names Toll Holdings Limited, Level 7, 380 St Kilda Road, Melbourne, as the entity behind the policy. toll.com.au is not covered by the cited sources."
 sources:
   - url: https://en.wikipedia.org/wiki/Toll_Group
     updated_at: 2026-12-01
+  - url: https://m.tollgroup.com/about/policies-procedures/privacy-policy/privacy-notice-recruitment
+    updated_at: 2026-12-18

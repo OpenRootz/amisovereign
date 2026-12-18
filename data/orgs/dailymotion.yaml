@@ -1,5 +1,6 @@
 id: dailymotion
-name: Dailymotion
+name: Dailymotion SA
+aliases: [Dailymotion]
 country: FR
 kind: company
 owners:
@@ -10,7 +11,9 @@ owners:
       - url: https://en.wikipedia.org/wiki/Dailymotion
         updated_at: 2026-12-01
 website: https://www.dailymotion.com
-notes: "French video-sharing platform with head office in Paris. The Wikipedia text does not name the legal entity, so the name is the brand name."
+notes: "French video-sharing platform with head office in Paris. The legal notices name DAILYMOTION SA (société anonyme, RCS Nanterre B 483 487 112) with headquarters in Issy-les-Moulineaux, France."
 sources:
   - url: https://en.wikipedia.org/wiki/Dailymotion
     updated_at: 2026-12-01
+  - url: https://legal.dailymotion.com/en/legal-notices/
+    updated_at: 2026-12-18

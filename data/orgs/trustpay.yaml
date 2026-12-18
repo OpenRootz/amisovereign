@@ -1,8 +1,11 @@
 id: trustpay
 name: "TrustPay, a.s."
+country: SK
 kind: company
 website: https://www.finby.com
 notes: "The sources name the company but not its country of incorporation."
 sources:
   - url: https://www.finby.com/legal/
     updated_at: 2026-12-14
+  - url: https://www.finby.com/contact/
+    updated_at: 2026-12-18

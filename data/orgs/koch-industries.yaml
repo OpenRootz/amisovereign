@@ -1,5 +1,6 @@
 id: koch-industries
-name: Koch Industries, Inc.
+name: "Koch, Inc."
+aliases: ["Koch Industries, Inc."]
 country: US
 kind: company
 website: https://www.kochindustries.com
@@ -7,3 +8,5 @@ notes: "Privately held, controlled by the Koch family."
 sources:
   - url: https://www.infor.com/news/koch-industries-completes-infor-acquisition
     updated_at: 2026-11-25
+  - url: https://www.kochind.com/privacy-policy
+    updated_at: "2026-12-18"

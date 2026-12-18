@@ -9,14 +9,17 @@ description: Open source digital asset management system for storing, searching 
 hosting: []
 dependencies: []
 open_source: full
+license: "BSD-style licence with trademark restriction"
 self_hostable: true
 data_export: unknown
 encryption: unknown
-notes: "The company describes its source code as publicly available. The licence is not named on the website; the repository keeps licence files in a documentation folder."
+notes: "The company describes its source code as publicly available. The licence text in the repository (documentation/licenses/resourcespace.txt) is a BSD-style redistribution licence with a clause that derived products may not use the ResourceSpace trademark."
 sources:
   - url: https://www.resourcespace.com/
     updated_at: 2026-12-17
   - url: https://github.com/resourcespace/resourcespace
     updated_at: 2026-12-17
   - url: https://www.resourcespace.com/open-source
+    updated_at: 2026-12-18
+  - url: https://github.com/resourcespace/resourcespace/blob/master/documentation/licenses/resourcespace.txt
     updated_at: 2026-12-18

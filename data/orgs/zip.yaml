@@ -1,5 +1,6 @@
 id: zip
-name: Zip
+name: ZipHQ, Inc.
+aliases: ["Zip"]
 country: US
 kind: company
 website: https://www.zip.com
@@ -7,6 +8,8 @@ notes: "Headquartered in San Francisco per company site; legal entity name not s
 sources:
   - url: https://www.zip.com/about
     updated_at: 2026-11-25
+  - url: https://zip.com/terms-of-use
+    updated_at: 2026-12-18
 screening_cleared:
   - { regime: ua, reference: "NK-EQiX8EMdcxHGJXcmzE4Mpb", note: "Russian plant matched on the alias ZIP; unrelated" }
   - { regime: ua, reference: "NK-NKVAJttvw7FJp9bJGzQA6t", note: "Russian plant matched on the alias ZIP; unrelated" }

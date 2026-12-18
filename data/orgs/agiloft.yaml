@@ -1,11 +1,12 @@
 id: agiloft
-name: Agiloft
+name: "Agiloft, Inc."
+aliases: ["Agiloft"]
 country: US
 kind: company
 owners:
   - { org: kkr, share: "majority" }
 website: https://www.agiloft.com
-notes: "Headquartered in Redwood City, California (Wikipedia). KKR took a majority stake, announced 30 May 2024 and closed July 2024; FTV Capital (existing investor) and JMI Equity also invested per William Blair. Legal entity name not confirmed."
+notes: "Headquartered in Redwood City, California (Wikipedia). KKR took a majority stake, announced 30 May 2024 and closed July 2024; FTV Capital (existing investor) and JMI Equity also invested per William Blair."
 sources:
   - url: https://en.wikipedia.org/wiki/Agiloft
     updated_at: 2026-11-25

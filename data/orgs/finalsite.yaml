@@ -1,5 +1,8 @@
 id: finalsite
-name: Finalsite, Inc.
+name: "Active Internet Technologies, LLC"
+aliases:
+  - Finalsite, Inc.
+  - Finalsite
 country: US
 kind: company
 owners:
@@ -12,7 +15,9 @@ owners:
       - url: https://www.macquarie.com/it/en/insights/enhancing-connectivity-opportunities-in-education-globally.html
         updated_at: 2026-12-05
 website: https://www.finalsite.com
-notes: "Glastonbury, Connecticut. Acquired by Veritas Capital from Bridge Growth Partners (HarbourVest minority since 2020). Acquired Blackboard K-12 from Anthology in 2022, SchoolPointe in 2021 and RevTrak. Privacy policy and hosting details not confirmed."
+notes: "Operates as Finalsite (dba); the privacy policy names Active Internet Technologies, LLC dba Finalsite, 655 Winding Brook Drive, Glastonbury, Connecticut. Acquired by Veritas Capital from Bridge Growth Partners (HarbourVest minority since 2020). Acquired Blackboard K-12 from Anthology in 2022, SchoolPointe in 2021 and RevTrak. Hosting details not confirmed."
 sources:
   - url: https://mergr.com/company/finalsite
     updated_at: 2026-12-01
+  - url: https://web.archive.org/web/20260101005909/https://www.finalsite.com/privacy-policy
+    updated_at: 2026-01-01

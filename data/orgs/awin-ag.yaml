@@ -3,9 +3,11 @@ name: AWIN AG
 country: DE
 kind: company
 website: https://www.awin.com
-notes: "Country set from the German company name and group history; legal seat not confirmed in the cited sources. Awin's about pages (undated) describe Awin as part of the Axel Springer group. Press reports from March 2025 say Axel Springer was exploring a sale (about EUR 400m); no completed sale or new owner documented, so no owner recorded."
+notes: "Registered with a Berlin address in the privacy policy. Awin's about pages (undated) describe Awin as part of the Axel Springer group. Press reports from March 2025 say Axel Springer was exploring a sale (about EUR 400m); no completed sale or new owner documented, so no owner recorded."
 sources:
   - url: https://www.awin.com/gb/about-us
     updated_at: 2026-12-01
   - url: https://pe-insights.com/axel-springer-considers-sale-of-awin-as-private-equity-eyes-marketing-assets/
     updated_at: 2026-06-18
+  - url: https://www.awin.com/gb/privacy
+    updated_at: 2026-12-18

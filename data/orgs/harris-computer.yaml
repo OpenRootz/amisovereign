@@ -1,12 +1,16 @@
 id: harris-computer
-name: Harris Computer
+name: "N. Harris Computer Corporation"
+aliases:
+  - "Harris Computer"
 country: CA
 kind: company
 owners:
   - { org: constellation-software, share: "100%", sources: [{ url: "https://www.harriscomputer.com/constellation-software", updated_at: 2026-12-17 }] }
-notes: Based in Canada per its privacy policy. Its website names Constellation Software Inc. as its parent company.
+notes: "Based in Canada per its privacy policy. Its website names Constellation Software Inc. as its parent company. CityView, a division of N. Harris Computer Corporation, is a Harris company; the privacy policy gives the Ottawa address 1 Antares Drive, Suite 100."
 sources:
   - url: https://www.harriscomputer.com/privacy-policy
     updated_at: 2026-12-17
   - url: https://www.harriscomputer.com/constellation-software
     updated_at: 2026-12-17
+  - url: "https://www.municipalsoftware.com/"
+    updated_at: "2026-12-18"

@@ -11,7 +11,9 @@ owners:
       - url: https://www.cbinsights.com/company/campaign-monitor
         updated_at: 2026-12-01
 website: https://www.campaignmonitor.com
-notes: "Contracting party named in Campaign Monitor terms of use. Country inferred from the Pty Ltd name and New South Wales governing law; incorporation not stated on the page."
+notes: "Contracting party named in Campaign Monitor terms of use. Registered in the Australian Business Register as an Australian private company (ABN 42 094 533 445), main business location New South Wales."
 sources:
   - url: https://www.campaignmonitor.com/policies/
     updated_at: 2026-12-01
+  - url: https://abr.business.gov.au/ABN/View/42094533445
+    updated_at: 2026-12-18

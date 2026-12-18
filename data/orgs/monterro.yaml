@@ -1,5 +1,6 @@
 id: monterro
-name: "Monterro"
+name: "Monterro Software Investment AB"
+aliases: ["Monterro"]
 country: SE
 kind: company
 website: https://www.monterro.com
@@ -7,3 +8,5 @@ notes: "Swedish software growth investor with offices including Stockholm."
 sources:
   - url: https://www.monterro.com/
     updated_at: 2026-12-17
+  - url: https://www.monterro.com/privacy-policy
+    updated_at: 2026-12-18

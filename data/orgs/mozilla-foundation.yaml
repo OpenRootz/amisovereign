@@ -3,7 +3,9 @@ name: Mozilla Foundation
 country: US
 kind: nonprofit
 website: https://foundation.mozilla.org
-notes: Non-profit parent of Mozilla Corporation and MZLA Technologies Corporation.
+notes: "Non-profit parent of Mozilla Corporation and MZLA Technologies Corporation. Described by Mozilla as a California non-profit corporation exempt from federal income tax under IRC 501(c)(3)."
 sources:
   - url: https://www.mozilla.org/en-US/about/leadership/mzla-technologies-corp/
     updated_at: 2026-11-25
+  - url: https://www.mozilla.org/about/organizations.html
+    updated_at: 2026-12-18

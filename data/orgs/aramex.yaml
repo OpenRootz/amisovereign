@@ -9,7 +9,9 @@ owners:
       - url: https://www.thenationalnews.com/business/markets/2025/07/22/abu-dhabis-adq-completes-acquisition-of-majority-stake-in-aramex
         updated_at: 2026-12-05
 website: https://www.aramex.com
-notes: "Listed on the Dubai Financial Market (ARMX). Geopost holds a minority stake (20.15% per Wikipedia text, 28% per infobox; conflicting). AD Ports Group holds 22.69% per infobox. Legal seat not stated on the page; Fastway operations in Australia and New Zealand were acquired in 2016 and rebranded in 2019."
+notes: "Listed on the Dubai Financial Market (ARMX). Geopost holds a minority stake (20.15% per Wikipedia text, 28% per infobox; conflicting). AD Ports Group holds 22.69% per infobox. Registered office in Dubai per the 2023 integrated report. Fastway operations in Australia and New Zealand were acquired in 2016 and rebranded in 2019."
 sources:
   - url: https://en.wikipedia.org/wiki/Aramex
     updated_at: 2026-12-01
+  - url: "https://feeds.dfm.ae/documents/2024/Mar/05/b5250635-e797-4074-a16b-f84b84af381e/ARMX_Integrated%20Report_E_05_03_2024.pdf"
+    updated_at: 2026-12-18

@@ -1,8 +1,9 @@
 id: readme
 name: "ReadMe"
+country: US
 kind: company
 website: https://readme.com
-notes: 'The privacy policy calls the operator only "Company"; the terms choose California law. Legal company name, country and owner are not documented.'
+notes: 'The privacy policy calls the operator only "Company"; the terms choose California law. Legal company name and owner are not documented; the privacy policy gives a San Francisco address.'
 sources:
   - url: https://readme.com/privacy
     updated_at: 2026-12-14

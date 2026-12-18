@@ -1,8 +1,11 @@
 id: octopusapp
-name: "Octopusapp Inc"
+name: Octopusapp Inc.
+country: CA
 kind: company
 website: https://www.getjobber.com
 notes: "The sources name the company but not its country of incorporation. It is the App Store seller of the Jobber app."
 sources:
   - url: https://apps.apple.com/us/app/jobber-field-service-software/id1014146758
     updated_at: 2026-12-14
+  - url: https://www.getjobber.com/terms-of-service/
+    updated_at: 2026-12-18

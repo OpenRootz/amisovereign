@@ -1,9 +1,12 @@
 id: pagefly
-name: "PageFly"
+name: "SellerSmith Technology Joint Stock Company"
+aliases: ["PageFly"]
 country: VN
 kind: company
 website: https://pagefly.io
-notes: "Developer location given as Hanoi. The legal company name and owner are not stated."
+notes: "Operated by SellerSmith Technology Joint Stock Company, trading as PageFly, Ha Noi, Viet Nam (enterprise and tax code 0106980380) per its privacy policy. Owner not stated."
 sources:
   - url: https://apps.shopify.com/pagefly
     updated_at: 2026-12-14
+  - url: https://pagefly.io/pages/privacy-policy
+    updated_at: 2026-12-18

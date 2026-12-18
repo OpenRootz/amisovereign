@@ -3,7 +3,7 @@ name: Pinterest, Inc.
 country: US
 kind: company
 website: https://www.pinterest.com
-notes: "Headquartered in San Francisco. Went public on 18 April 2019 (Wikipedia). Incorporation state and stock exchange not confirmed in the cited sources. No controlling owner identified."
+notes: "Headquartered in San Francisco. Went public on 18 April 2019 (Wikipedia). Incorporated in Delaware. No controlling owner identified."
 sources:
   - url: https://en.wikipedia.org/wiki/Pinterest
     updated_at: 2026-12-01
@@ -11,3 +11,7 @@ sources:
     updated_at: 2026-12-17
   - url: https://policy.pinterest.com/en/privacy-policy
     updated_at: 2026-12-01
+  - url: https://policy.pinterest.com/en/terms-of-service
+    updated_at: 2026-12-18
+  - url: https://search.gleif.org/#/record/529900Y043CEBGO4HB65
+    updated_at: 2026-12-18

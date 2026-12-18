@@ -3,7 +3,9 @@ name: Leaseweb Netherlands B.V.
 country: NL
 kind: company
 website: https://www.leaseweb.com
-notes: "Dutch hosting and data-centre provider (Amsterdam). Named as production infrastructure provider in Digital Samba's security white paper. Ownership not confirmed, so no owner is recorded."
+notes: "Dutch hosting and data-centre provider (Amsterdam). Named as production infrastructure provider in Digital Samba's security white paper. Ownership not confirmed, so no owner is recorded. The LEI record lists LeaseWeb Netherlands B.V. (besloten vennootschap) with registered address Hessenbergweg 95, Amsterdam."
 sources:
   - url: "https://www.digitalsamba.com/hubfs/legal-and-compliance/Digital-Samba-Security-White-Paper.pdf"
     updated_at: 2026-12-01
+  - url: "https://lei.bloomberg.com/leis/view/72450035HURHH68XLR23"
+    updated_at: "2026-12-18"

@@ -1,9 +1,13 @@
 id: groupe-positive
-name: SAS Groupe Positive
+name: Groupe Positive SAS
+aliases:
+  - SAS Groupe Positive
 country: FR
 kind: company
 website: https://positivegroup.com
-notes: "Seat Hem per a secondary source. Shareholders not confirmed; the French register was not confirmed."
+notes: "The website footer gives Groupe Positive SAS, 3 avenue Antoine Pinay, 59510 Hem, France. Shareholders not confirmed; the French register was not confirmed."
 sources:
   - url: https://positivegroup.com/news/positive-strengthens-its-european-presence-with-signitic-in-germany
     updated_at: 2026-11-30
+  - url: https://positivegroup.com/
+    updated_at: 2026-12-18

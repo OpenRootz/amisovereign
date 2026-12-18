@@ -1,13 +1,16 @@
 id: rd-station
-name: RD Station (Resultados Digitais)
+name: "RD Gestão e Sistemas S.A."
 country: BR
 kind: company
+aliases: [RD Station, Resultados Digitais]
 owners:
   - { org: totvs, share: "100%" }
 website: https://www.rdstation.com
-notes: "Legal entity name not confirmed. TOTVS agreed to buy 92% in 2021 and exercised the option for the remaining shares in May 2024, per Brazilian business press."
+notes: "Legal entity named RD Gestão e Sistemas S.A. in the RD Station privacy notice; data protection officer address in Florianópolis, SC. TOTVS agreed to buy 92% in 2021 and exercised the option for the remaining shares in May 2024, per Brazilian business press."
 sources:
   - url: https://www.suno.com.br/noticias/?p=551936
     updated_at: 2026-12-01
   - url: https://www.totvs.com/rd-station/
     updated_at: 2026-06-06
+  - url: https://legal.rdstation.com/pt/privacy-policy/
+    updated_at: 2026-12-18

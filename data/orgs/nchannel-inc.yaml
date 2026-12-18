@@ -3,9 +3,11 @@ name: nChannel, Inc.
 country: US
 kind: company
 website: https://www.nchannel.com
-notes: The company's press releases describe nChannel, Inc. as based in Columbus, Ohio. Owner not stated in the cited sources.
+notes: "The company's press releases describe nChannel, Inc. as based in Columbus, Ohio. The SEC EDGAR company record for nChannel, Inc. lists state of incorporation DE and business address 8760 Orion Place, Columbus, OH. Owner not stated in the cited sources."
 sources:
   - url: https://www.nchannel.com/press-releases/page/4/
     updated_at: "2026-12-17"
   - url: https://www.nchannel.com/press-releases/
     updated_at: "2026-12-17"
+  - url: https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001547669&owner=include&count=10
+    updated_at: 2026-12-18

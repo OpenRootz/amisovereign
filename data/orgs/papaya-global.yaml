@@ -3,7 +3,7 @@ name: Papaya Global Ltd.
 country: IL
 kind: company
 website: https://www.papayaglobal.com
-notes: "Global payroll platform. Israel supported by secondary sources only: WEF profile lists Israel as headquarters, Calcalist describes it as an Israeli company, and a 2024 press release is datelined Tel Aviv. Some secondary sources list New York addresses. Legal name Papaya Global Ltd. comes from a third-party privacy listing and is not confirmed by a primary source. Ownership not stated in the cited sources (venture-backed, private)."
+notes: "Global payroll platform. The privacy policy of Papaya Global Ltd says its headquarters is in Israel. Ownership not stated in the cited sources (venture-backed, private)."
 sources:
   - url: https://weforum.org/organizations/papaya-global
     updated_at: 2026-11-26
@@ -11,3 +11,5 @@ sources:
     updated_at: 2026-11-26
   - url: https://explore.openli.com/privacy/papaya-global
     updated_at: 2026-11-25
+  - url: https://www.papayaglobal.com/privacy/
+    updated_at: 2026-12-18

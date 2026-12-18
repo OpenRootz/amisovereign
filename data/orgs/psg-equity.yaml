@@ -1,9 +1,13 @@
 id: psg-equity
-name: PSG Equity
+name: PSG Equity L.L.C.
+aliases:
+  - PSG Equity
 country: US
 kind: company
 website: https://www.psgequity.com
-notes: "Growth equity affiliate of Providence Equity, established 2014 and headquartered in Boston, Massachusetts (Wikipedia, Providence Equity article). Legal entity name not confirmed."
+notes: "Growth equity affiliate of Providence Equity, established 2014 and headquartered in Boston, Massachusetts (Wikipedia, Providence Equity article). Legal entity named on its own terms page is PSG Equity L.L.C., Boston."
 sources:
   - url: https://en.wikipedia.org/wiki/Providence_Equity
     updated_at: 2026-12-17
+  - url: https://psgequity.com/terms
+    updated_at: 2026-12-18

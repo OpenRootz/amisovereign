@@ -1,11 +1,16 @@
 id: grafana-labs
-name: Grafana Labs
+name: Grafana Labs Inc.
+aliases: [Grafana Labs]
 country: US
 kind: company
 website: https://grafana.com
-notes: "Headquarters New York per company page; legal entity not stated. Private company."
+notes: "The privacy policy names Grafana Labs Inc. with postal address 165 Broadway, 23rd Floor, New York, NY; the GLEIF record for GRAFANA LABS INC. gives jurisdiction US-DE. Private company."
 sources:
   - url: https://grafana.com/ai-info/
     updated_at: 2026-11-25
   - url: https://grafana.com/legal/list-of-subprocessors/
     updated_at: 2026-11-25
+  - url: https://grafana.com/legal/privacy-policy/
+    updated_at: 2026-12-18
+  - url: https://search.gleif.org/#/record/254900C887Y5T9RPKQ79
+    updated_at: 2026-12-18

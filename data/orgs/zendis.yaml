@@ -1,11 +1,13 @@
 id: zendis
-name: Zentrum fur Digitale Souveranitat der Offentlichen Verwaltung (ZenDiS) GmbH
+name: Zentrum für Digitale Souveränität der Öffentlichen Verwaltung (ZenDiS) GmbH
 country: DE
 kind: company
 owners:
   - { org: bundesrepublik-deutschland, share: "100%" }
 website: https://www.opendesk.eu
-notes: "Seat not stated on the page; Germany implied by federal ownership. Ownership taken from the page describing it as a federal GmbH."
+notes: "Seat in Bochum. Ownership taken from the page describing it as a federal GmbH."
 sources:
   - url: https://www.opendesk.eu/
     updated_at: 2026-11-30
+  - url: https://www.zendis.de/impressum
+    updated_at: 2026-12-18

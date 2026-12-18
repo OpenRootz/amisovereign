@@ -1,6 +1,7 @@
 id: long-path-partners
-name: Long Path Partners
+name: "Long Path Partners LP"
 country: US
+aliases: [Long Path Partners]
 kind: company
 website: https://www.longpathpartners.com
 notes: Employee-owned investment firm per its website, with offices in New York and Stamford, Connecticut.
@@ -9,3 +10,5 @@ sources:
     updated_at: 2026-12-17
   - url: https://www.longpathpartners.com/contact
     updated_at: 2026-12-17
+  - url: https://search.gleif.org/#/record/9845000EA0G3A8CO2F84
+    updated_at: 2026-12-18

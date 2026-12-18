@@ -3,9 +3,11 @@ name: SIRSOFT Co., Ltd.
 country: KR
 kind: company
 website: https://www.sir.kr
-notes: "Korean developer of Gnuboard; the footer of sir.kr names SIRSOFT. Seat and owners not stated in the cited sources."
+notes: "Korean developer of Gnuboard; the footer of sir.kr names SIRSOFT. Seat in Seoul per the company page. Owners not stated in the cited sources."
 sources:
   - url: https://sir.kr/
     updated_at: 2026-12-14
   - url: https://github.com/gnuboard/gnuboard5
     updated_at: 2026-12-01
+  - url: https://sir.kr/about/company
+    updated_at: 2026-12-18

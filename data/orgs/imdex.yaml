@@ -3,7 +3,9 @@ name: Imdex Limited
 country: AU
 kind: company
 website: https://www.imdex.com
-notes: ASX-listed (ASX:IMD); no controlling shareholder.
+notes: "ASX-listed (ASX:IMD); no controlling shareholder. Registered in the Australian Business Register as IMDEX LTD, an Australian public company (ABN 78 008 947 813), main business location Western Australia."
 sources:
   - url: https://www.imdex.com/privacy-policy/
     updated_at: 2026-11-25
+  - url: https://abr.business.gov.au/ABN/View/78008947813
+    updated_at: 2026-12-18

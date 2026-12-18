@@ -1,5 +1,6 @@
 id: fundthrough
-name: FundThrough
+name: "FundThrough Inc."
+aliases: ["FundThrough"]
 country: CA
 kind: company
 website: https://fundthrough.com
@@ -7,3 +8,5 @@ notes: "Toronto-based (also Houston); acquired BlueVine's invoice factoring busi
 sources:
   - url: https://builtin.com/articles/fundthrough-acquires-ampla-25m-funding-20250422
     updated_at: 2026-11-25
+  - url: https://fundthrough.com/privacy-policy
+    updated_at: 2026-12-18

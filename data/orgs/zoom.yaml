@@ -1,5 +1,6 @@
 id: zoom
-name: Zoom Video Communications, Inc.
+name: "Zoom Communications, Inc."
+aliases: ["Zoom Video Communications, Inc."]
 country: US
 kind: company
 website: https://zoom.us
@@ -7,3 +8,5 @@ notes: "Publicly listed (NASDAQ ticker ZM). Ownership by founder voting control 
 sources:
   - url: https://media.zoom.com/download/assets/zoom-regional-infrastructure-fact-sheet.pdf/3677a57a63ef11f1a9c5ea4a884c415f
     updated_at: 2026-11-25
+  - url: https://explore.zoom.us/en/privacy/
+    updated_at: 2026-12-18

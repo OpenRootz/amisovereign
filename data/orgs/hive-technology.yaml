@@ -3,7 +3,9 @@ name: Hive Technology, Inc.
 country: US
 kind: company
 website: https://hive.com
-notes: "Operator of Hive project management. US jurisdiction stated in privacy policy (FTC). Founding year and city of HQ conflict between third-party sources (New York most cited), not confirmed."
+notes: "Operator of Hive project management. The SEC EDGAR company record for Hive Technology, Inc. lists state of incorporation DE and business address 222 Broadway, New York, NY (Form D filed 2016). The terms are governed by New York law."
 sources:
   - url: https://www.hive.com/privacy-policy/
     updated_at: 2026-11-25
+  - url: https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001664240&owner=include&count=10
+    updated_at: 2026-12-18

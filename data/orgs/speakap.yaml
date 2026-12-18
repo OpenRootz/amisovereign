@@ -1,8 +1,11 @@
 id: speakap
-name: Speakap
+name: "Speakap B.V."
 country: NL
 kind: company
-notes: "Imprint gives Pedro de Medinalaan 5, Amsterdam and KvK 51753847; legal form not stated on the page, so the company name is unconfirmed (probably a B.V.). Dutch PE backers reported by directories (Connected Capital) are not confirmed; no owner recorded."
+aliases: [Speakap]
+notes: "The imprint gives Pedro de Medinalaan 5, Amsterdam and KvK 51753847; the privacy statement names Speakap B.V. Dutch PE backers reported by directories (Connected Capital) are not confirmed; no owner recorded."
 sources:
   - url: https://www.speakap.com/impressum
     updated_at: 2026-11-30
+  - url: https://www.speakap.com/privacy-statement
+    updated_at: 2026-12-18

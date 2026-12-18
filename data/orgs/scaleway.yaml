@@ -5,7 +5,9 @@ kind: company
 owners:
   - { org: iliad, share: "majority" }
 website: https://www.scaleway.com
-notes: "Legal name suffix not confirmed. Former names Online SAS and Online.net. Majority-owned subsidiary of the iliad group."
+notes: "Scaleway's general terms of service describe it as a French S.A.S. with registered office 8 rue de la Ville l'Evêque, 75008 Paris, Paris Trade and Companies Register no. 433 115 904. Former names Online SAS and Online.net. Majority-owned subsidiary of the iliad group."
 sources:
   - url: https://en.wikipedia.org/wiki/Scaleway
     updated_at: 2026-11-25
+  - url: https://www-uploads.scaleway.com/GTS_Scaleway_0fb192e9b9.pdf
+    updated_at: 2026-12-18

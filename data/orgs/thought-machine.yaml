@@ -1,11 +1,12 @@
 id: thought-machine
-name: Thought Machine
+name: "Thought Machine Group Limited"
+aliases: ["Thought Machine"]
 country: GB
 kind: company
 website: https://www.thoughtmachine.net
 notes: "London-based cloud banking company (Vault Core). Legal entity name not confirmed from the privacy page. Investors include Lloyds Banking Group as a minority partner; no controlling owner identified."
 sources:
   - url: https://www.thoughtmachine.net/privacy
-    updated_at: 2026-11-25
+    updated_at: 2026-12-18
   - url: https://en.wikipedia.org/wiki/Thought_Machine
     updated_at: 2026-11-25

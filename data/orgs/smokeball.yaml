@@ -1,5 +1,6 @@
 id: smokeball
-name: Smokeball
+name: "Smokeball Incorporated"
+aliases: ["Smokeball"]
 country: US
 kind: company
 website: https://smokeball.com
@@ -11,3 +12,5 @@ sources:
     updated_at: 2026-11-25
   - url: https://www.lawnext.com/2024/09/the-shrinking-ownership-of-law-practice-management-technology-part-2-of-4-a-scorecard-of-who-owns-what.html
     updated_at: 2026-11-26
+  - url: https://www.smokeball.com/terms
+    updated_at: 2026-12-18

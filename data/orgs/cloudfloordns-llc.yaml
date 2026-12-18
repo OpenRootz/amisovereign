@@ -3,7 +3,11 @@ name: "CloudFloorDNS, LLC (d/b/a Microtech USA)"
 country: "US"
 kind: company
 website: https://www.cloudfloordns.com
-notes: "Footer names CloudFloorDNS, LLC, dba Microtech USA. Address in Newburyport, Massachusetts with a US phone code; state of organisation not stated. No parent recorded."
+notes: "Footer names CloudFloorDNS, LLC, dba Microtech USA, with an address in Newburyport, Massachusetts. State of organisation not stated. No parent recorded."
 sources:
   - url: https://www.cloudfloordns.com/
     updated_at: 2026-12-01
+  - url: https://www.cloudfloordns.com/contact/
+    updated_at: 2026-12-18
+  - url: https://www.cloudfloordns.com/terms-of-service/
+    updated_at: 2026-12-18

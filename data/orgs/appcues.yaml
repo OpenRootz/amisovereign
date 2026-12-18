@@ -1,8 +1,14 @@
 id: appcues
-name: Appcues
+name: "Appcues, Inc."
+country: US
+aliases: ["Appcues"]
 kind: company
 website: https://www.appcues.com
-notes: "Customer engagement platform. Legal entity, country and owner are not stated in the cited sources."
+notes: "Customer engagement platform. The privacy policy and terms name Appcues, Inc. (Boston, Massachusetts mailing address); the GLEIF record gives Delaware as jurisdiction. Owner not stated in the cited sources."
 sources:
   - url: https://www.appcues.com/about
     updated_at: 2026-12-17
+  - url: https://www.appcues.com/privacy
+    updated_at: "2026-12-18"
+  - url: https://search.gleif.org/#/record/2549000QQINFXUHZ5O87
+    updated_at: "2026-12-18"

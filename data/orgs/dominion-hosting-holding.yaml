@@ -1,9 +1,12 @@
 id: dominion-hosting-holding
-name: Dominion Hosting Holding
+name: "Dominion Hosting Holding S.p.A."
 country: IT
 kind: company
+aliases: [Dominion Hosting Holding]
 website: https://www.dhh.it
-notes: "Listed on Euronext Growth Milan per Seeweb group page. No controlling shareholder documented; no owner recorded. Legal form not confirmed."
+notes: "Listed on Euronext Growth Milan per Seeweb group page. The GLEIF register records the company as an Italian S.p.A. in Milan. No controlling shareholder documented; no owner recorded."
 sources:
   - url: https://www.seeweb.it/en/company/the-dhh-group
     updated_at: 2026-11-30
+  - url: https://search.gleif.org/#/record/8156007A808A360DF320
+    updated_at: 2026-12-18

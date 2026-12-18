@@ -1,9 +1,11 @@
 id: interserver-inc
-name: InterServer
+name: "InterServer, Inc."
 country: US
 kind: company
 website: https://www.interserver.net
-notes: "US hosting company in business since 1999 per its site; data centres in New York City metro, Dallas and Los Angeles. No controlling owner documented in the cited sources, so none recorded. Legal name and state not confirmed."
+notes: "US hosting company in business since 1999 per its site; data centres in New York City metro, Dallas and Los Angeles. No controlling owner documented in the cited sources, so none recorded."
 sources:
   - url: https://www.interserver.net/
     updated_at: 2026-12-01
+  - url: https://www.interserver.net/privacy.html
+    updated_at: 2026-12-18

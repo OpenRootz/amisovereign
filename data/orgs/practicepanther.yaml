@@ -1,7 +1,8 @@
 id: practicepanther
-name: PracticePanther, Inc.
+name: "Panther Software, LLC"
 country: US
 kind: company
+aliases: ["PracticePanther, Inc."]
 owners:
   - org: paradigm
     share: "100% (Paradigm is the parent of PracticePanther)"
@@ -9,7 +10,7 @@ owners:
       - url: https://www.lawnext.com/2022/02/paradigm-acquires-trustbooks-adding-accounting-to-its-suite-of-practice-management-products.html
         updated_at: 2026-11-26
 website: https://www.practicepanther.com
-notes: "Miami-based. Acquired 2018 and part of Paradigm (with Bill4Time); Francisco Partners acquired/invested in Paradigm in October 2021. Legal name not confirmed."
+notes: "Miami-based. The PracticePanther terms of service name Panther Software, LLC, Miami, as the provider. Acquired 2018 and part of Paradigm (with Bill4Time); Francisco Partners acquired/invested in Paradigm in October 2021."
 sources:
   - url: https://techindex.law.stanford.edu/companies/practicepanther
     updated_at: 2026-11-25
@@ -19,3 +20,5 @@ sources:
     updated_at: 2026-11-26
   - url: https://franciscopartners.com/news/paradigm-announces-strategic-growth-investment-from-francisco-partners
     updated_at: 2026-11-26
+  - url: https://www.practicepanther.com/terms/
+    updated_at: 2026-12-18

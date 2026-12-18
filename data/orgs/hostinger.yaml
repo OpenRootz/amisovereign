@@ -1,11 +1,18 @@
 id: hostinger
-name: Hostinger
+name: "HOSTINGER, UAB"
+aliases: ["Hostinger"]
 country: LT
 kind: company
 website: https://www.hostinger.com
-notes: "Privately held, never publicly listed. Official About page says a private equity firm holds a minority stake of 'around 30%' (firm not named); founders and team hold the rest. Legal entity name and registration not confirmed; HQ stated as Vilnius, founded in Kaunas."
+notes: "Privately held, never publicly listed. Official About page says a private equity firm holds a minority stake of 'around 30%' (firm not named); founders and team hold the rest. The privacy policy names HOSTINGER, UAB (code 302710386), Vilnius; the terms make Hostinger International Limited (Cyprus) the contracting company in many countries, including the EU. HQ stated as Vilnius, founded in Kaunas."
 sources:
   - url: https://www.hostinger.com/about
     updated_at: 2026-11-25
   - url: https://www.hostinger.com/entitymap
     updated_at: 2026-11-25
+  - url: https://www.hostinger.com/legal/privacy-policy
+    updated_at: 2026-12-18
+  - url: https://www.hostinger.com/universal-terms-of-service-agreement
+    updated_at: 2026-12-18
+  - url: https://search.gleif.org/#/record/254900RUFNPSZGPS5402
+    updated_at: 2026-12-18

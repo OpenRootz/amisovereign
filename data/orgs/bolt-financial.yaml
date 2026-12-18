@@ -3,9 +3,11 @@ name: Bolt Financial, Inc.
 country: US
 kind: company
 website: https://www.boltapp.com
-notes: "Footer of the checkout page names Bolt Financial, Inc. The state of incorporation (Delaware per one tear sheet) was not confirmed from a registry; San Francisco headquarters per CB Insights. Privately held, no controlling owner identified; founder not recorded as owner."
+notes: "Footer of the checkout page names Bolt Financial, Inc. The SEC EDGAR company record for Bolt Financial, Inc. lists state of incorporation DE and business address 77 Geary Street, San Francisco, CA. Privately held, no controlling owner identified; founder not recorded as owner."
 sources:
   - url: https://www.boltapp.com/checkout
     updated_at: 2026-12-02
   - url: https://www.cbinsights.com/company/boltcom
     updated_at: 2026-12-02
+  - url: https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001795002&owner=include&count=10
+    updated_at: 2026-12-18

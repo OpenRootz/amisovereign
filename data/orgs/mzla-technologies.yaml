@@ -5,9 +5,11 @@ kind: company
 owners:
   - { org: mozilla-foundation, share: "100%" }
 website: https://www.thunderbird.net
-notes: "Wholly owned subsidiary of the Mozilla Foundation (per Thunderbird project). Country of incorporation not confirmed; assumed US."
+notes: "Wholly owned subsidiary of the Mozilla Foundation (per Thunderbird project). A 2020 CalConnect news item says the Thunderbird project operates from MZLA Technologies Corporation in Mountain View, California."
 sources:
   - url: https://blog.thunderbird.net/2020/01/thunderbirds-new-home/
     updated_at: 2026-11-25
   - url: https://www.mozilla.org/en-US/about/leadership/mzla-technologies-corp/
     updated_at: 2026-11-25
+  - url: https://calconnect.org/news/2020-03-15-thunderbird-joins-calconnect
+    updated_at: 2026-12-18

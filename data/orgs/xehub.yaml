@@ -1,8 +1,12 @@
 id: xehub
-name: "Xehub Corp."
+name: "엑스이허브 주식회사"
+country: KR
+aliases: ["Xehub Corp.", "XEHub"]
 kind: company
 website: https://www.xpressengine.com
-notes: "Named as copyright holder of XpressEngine 3. The source does not state the country of incorporation."
+notes: "Named as copyright holder of XpressEngine 3 (Xehub Corp.). The company site gives its address as Gasan Digital 1-ro 168, Geumcheon-gu, Seoul, with a Korean business registration number."
 sources:
   - url: https://github.com/xpressengine/xpressengine
     updated_at: 2026-12-14
+  - url: https://www.xpressengine.com/php2shell/contact
+    updated_at: 2026-12-18

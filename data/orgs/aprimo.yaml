@@ -1,7 +1,8 @@
 id: aprimo
-name: Aprimo
+name: "Aprimo US LLC"
 country: US
 kind: company
+aliases: [Aprimo]
 website: https://www.aprimo.com
 owners:
   - org: marlin-equity-partners
@@ -10,7 +11,9 @@ owners:
     sources:
       - url: https://en.wikipedia.org/wiki/Aprimo
         updated_at: 2026-12-17
-notes: "Headquartered in Indianapolis, United States, per the company's about page. The legal entity name is not stated on the pages read."
+notes: "Headquartered in Indianapolis, United States, per the company's about page. The website terms name Aprimo US LLC as operator."
 sources:
   - url: https://www.aprimo.com/about
     updated_at: 2026-12-17
+  - url: https://www.aprimo.com/website-terms
+    updated_at: 2026-12-18

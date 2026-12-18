@@ -1,8 +1,11 @@
 id: ta-associates
-name: TA Associates
+name: "TA Associates Management, L.P."
+aliases: ["TA Associates"]
 country: US
 kind: company
 website: https://www.ta.com
 sources:
   - url: https://en.wikipedia.org/wiki/TA_Associates
-    updated_at: 2026-12-17
+    updated_at: 2026-12-18
+  - url: https://www.ta.com/privacy-policy/
+    updated_at: 2026-12-18

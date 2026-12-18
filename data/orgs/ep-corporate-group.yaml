@@ -1,8 +1,9 @@
 id: ep-corporate-group
-name: EP Corporate Group (EP Group)
+name: "EP Group, a.s."
 country: CZ
 kind: company
-notes: "Prague-based holding company, now named EP Group (registered in 2019 as EP Group Investments, renamed EP Corporate Group in 2020). Controlled by Daniel Křetínský (a natural person, not recorded as an owner). Its exact legal entity name was not confirmed."
+aliases: ["EP Corporate Group, a.s."]
+notes: "Prague-based holding company, now named EP Group, a.s. (registered in 2019 as EP Group Investments, renamed EP Corporate Group in 2020). Controlled by Daniel Křetínský (a natural person, not recorded as an owner)."
 sources:
   - url: https://en.wikipedia.org/wiki/EP_Group
     updated_at: 2026-12-17

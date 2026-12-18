@@ -1,9 +1,12 @@
 id: axeptio
-name: Axeptio (aka Agilitation)
+name: "Agilitation SAS"
+aliases: ["Axeptio", "Agilitation"]
 country: FR
 kind: company
 website: https://www.axept.io
-notes: "Legal entity name, legal form and registered seat not confirmed. Founded in Montpellier per third-party review. Investors ISAI, OVNI Capital, Evolem, 1stKind by Peugeot Family. Montreal subsidiary since 2025."
+notes: "Publisher of the Axeptio software suite: a French simplified joint-stock company located at 15 rue du Général Campredon, 34000 Montpellier, registered at the Montpellier commercial court (Siren 821 947 009) per the Axeptio contract. Investors ISAI, OVNI Capital, Evolem, 1stKind by Peugeot Family. Montreal subsidiary since 2025."
 sources:
   - url: https://axept.io/about-us
     updated_at: 2026-11-25
+  - url: https://client.axept.io/content/624d5e22e4776e1f019014e2/contracts/630cb675a91c28c451ca03aa/2.3.3.pdf
+    updated_at: 2026-12-18

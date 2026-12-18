@@ -1,11 +1,14 @@
 id: summit-hosting
-name: "Summit Hosting"
+name: "Summit Hosting LLC"
+aliases: [Summit Hosting]
 country: US
 kind: company
 website: https://summithq.com
-notes: "Headquartered in Alpharetta, Georgia (press release datelines). Acquirer of Deft (Feb 2024) and HorizonIQ (Dec 2025). Backed by Silver Oak Services Partners, LLC; the sources do not claim Silver Oak controls Summit, so no owner recorded. Full legal name not confirmed."
+notes: "Headquartered in Alpharetta, Georgia (press release datelines). Acquirer of Deft (Feb 2024) and HorizonIQ (Dec 2025). Backed by Silver Oak Services Partners, LLC; the sources do not claim Silver Oak controls Summit, so no owner recorded."
 sources:
   - url: https://summithq.com/summitacquiresdeft/
     updated_at: 2026-12-02
   - url: https://www.globenewswire.com/news-release/2025/12/01/3197172/0/en/Summit-Expands-Data-Center-and-Cloud-Scale-with-Acquisition-of-HorizonIQ.html
     updated_at: 2026-12-02
+  - url: https://summithq.com/legal/privacy-policy/
+    updated_at: 2026-12-18

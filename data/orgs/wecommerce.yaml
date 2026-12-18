@@ -1,9 +1,14 @@
 id: wecommerce
-name: WeCommerce
-country: AU
+name: WeCommerce Holdings Limited Partnership
+aliases: [WeCommerce, WeCommerce Holdings Ltd.]
+country: CA
 kind: company
-website: https://techcouver.com
-notes: "Australian (Victoria) company that agreed to acquire Stamped.io in 2021 (reported up to USD 110m). Legal name and listing status not confirmed; no official site is confirmed."
+website: https://wecommerce.co
+notes: "Stamped's privacy policy names WeCommerce Holdings Limited Partnership, doing business as Stamped, with headquarters in Vancouver, Canada. The GLEIF register lists the partnership as active in British Columbia, with its address in Vancouver. The acquisition of Stamped.io was announced in March 2021 (reported up to USD 110m). Owners not stated in the cited sources."
 sources:
+  - url: https://stamped.io/privacy
+    updated_at: 2026-12-18
+  - url: https://search.gleif.org/#/record/5493000D1QMXA0WTAU72
+    updated_at: 2026-12-18
   - url: https://techcouver.com/2021/03/05/wecommerce-acquires-stamped/
-    updated_at: 2026-11-25
+    updated_at: 2026-12-18

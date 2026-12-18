@@ -1,8 +1,11 @@
 id: interlude-us
 name: "Interlude US, Inc."
+country: US
 kind: company
 website: https://eko.com
-notes: "The sources name the company but not its country of incorporation."
+notes: "The privacy notice says Interlude US Inc. (Eko) is a registered company in Delaware with its principal office in Brooklyn, NY."
 sources:
   - url: https://eko.com/terms-of-service
     updated_at: 2026-12-14
+  - url: https://eko.com/legal-terms
+    updated_at: 2026-12-18

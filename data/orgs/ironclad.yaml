@@ -1,11 +1,13 @@
 id: ironclad
-name: Ironclad
+name: "Ironclad, Inc."
 country: US
 kind: company
 website: https://ironcladapp.com
-notes: "Headquartered in San Francisco, founded 2014. Venture-backed; no controlling owner documented in the cited sources. Legal entity name not confirmed."
+notes: "Headquartered in San Francisco, founded 2014. Venture-backed; no controlling owner documented in the cited sources."
 sources:
   - url: https://ironcladapp.com/about-us
     updated_at: 2026-11-25
   - url: https://ironcladapp.com/security
     updated_at: 2026-11-25
+  - url: https://ironcladapp.com/subprocessors
+    updated_at: 2026-12-18

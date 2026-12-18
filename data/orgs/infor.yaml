@@ -5,8 +5,11 @@ kind: company
 owners:
   - { org: koch-industries, share: "100%" }
 website: https://www.infor.com
+notes: "Infor, Inc. is named as a Delaware corporation with principal executive offices at 641 Avenue of the Americas, New York, on the cover of its 10-K/A filed with the SEC in 2019. The Infor contact page gives the global headquarters as 244 Perimeter Center Pkwy NE, Atlanta, GA."
 sources:
   - url: https://www.infor.com/news/koch-industries-completes-infor-acquisition
     updated_at: 2026-11-25
   - url: https://techcrunch.com/2020/04/06/koch-industries-closes-nearly-13b-infor-acquisition
     updated_at: 2026-11-25
+  - url: https://www.sec.gov/Archives/edgar/data/1556148/000119312519200959/d765056d10ka.htm
+    updated_at: 2026-12-18

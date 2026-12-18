@@ -1,9 +1,14 @@
 id: hggc
-name: HGGC
+name: "HGGC, LLC"
 country: US
+aliases: [HGGC]
 kind: company
 website: https://www.hggc.com
 notes: US private equity firm (Palo Alto, California). Co-investor with Bain Capital Tech Opportunities in Buildertrend (Dec 2020).
 sources:
   - url: https://buildertrend.com/press-releases/bain-capital-tech-opportunities/
     updated_at: 2026-11-26
+  - url: https://www.hggc.com/contact-us
+    updated_at: 2026-12-18
+  - url: https://www.hggc.com/legal
+    updated_at: 2026-12-18

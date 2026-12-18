@@ -1,5 +1,6 @@
 id: ifs-ab
 name: IFS AB
+aliases: ["Industrial and Financial Systems, IFS Aktiebolag"]
 country: SE
 kind: company
 owners:
@@ -13,3 +14,5 @@ sources:
     updated_at: 2026-11-25
   - url: https://ifs.com/news/corporate/ifs-attracts-eur-15-billion-valuation
     updated_at: 2026-11-25
+  - url: https://search.gleif.org/#/record/549300QKTKWNIZPHOP49
+    updated_at: 2026-12-18

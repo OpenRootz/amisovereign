@@ -3,9 +3,11 @@ name: GFin Services (S) Pte. Ltd.
 country: SG
 kind: company
 website: https://www.grab.com
-notes: "Contracting entity for PayLater in Singapore per the PayLater terms; described there as an affiliate of GrabTaxi Holdings Pte. Ltd. Grab Holdings Limited is Cayman-incorporated with its principal executive office in Singapore (20-F). No controlling owner is stated for the group, so no owner is recorded."
+notes: "Contracting entity for PayLater in Singapore per the PayLater terms; described there as an affiliate of GrabTaxi Holdings Pte. Ltd. The Singapore company register data lists it as a local private company limited by shares (UEN 201803248H) at 3 Media Close, #01-03/06. Grab Holdings Limited is Cayman-incorporated with its principal executive office in Singapore (20-F). No controlling owner is stated for the group, so no owner is recorded."
 sources:
   - url: https://www.grab.com/sg/terms-policies/paylater/
     updated_at: 2026-12-01
   - url: https://www.sec.gov/Archives/edgar/data/1855612/000185561225000013/ck0001855612-20241231.htm
     updated_at: 2026-12-17
+  - url: https://opencorporates.com/companies/sg/201803248H
+    updated_at: 2026-12-18

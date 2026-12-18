@@ -1,10 +1,16 @@
 id: anubisnetworks
-name: "AnubisNetworks"
+name: "Mailspike Technologies, Lda."
+aliases: ["AnubisNetworks"]
+country: PT
 kind: company
 website: https://mailspike.io
-notes: "The sources name the company but not its country of incorporation."
+notes: "AnubisNetworks is a brand of Mailspike Technologies, a company founded in Portugal; its main office is in Almada, Portugal."
 sources:
   - url: https://mailspike.io/ip_verify
     updated_at: 2026-12-14
   - url: https://www.anubisnetworks.com/
-    updated_at: 2026-12-14
+    updated_at: 2026-12-18
+  - url: https://www.anubisnetworks.com/about_mailspike
+    updated_at: 2026-12-18
+  - url: https://www.anubisnetworks.com/contacts
+    updated_at: 2026-12-18

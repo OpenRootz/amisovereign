@@ -5,9 +5,11 @@ kind: company
 owners:
   - { org: adobe, share: "100%" }
 website: https://www.semrush.com
-notes: "Acquired by Adobe, completed 28 April 2026. Headquartered in Boston per Wikipedia; state of incorporation not stated in the cited sources."
+notes: "Acquired by Adobe, completed 28 April 2026. Headquartered in Boston per Wikipedia; the GLEIF record gives Delaware as jurisdiction. The terms of service name Semrush Inc., a Delaware corporation with its principal place of business in Boston, as the contracting entity."
 sources:
   - url: https://en.wikipedia.org/wiki/Semrush
     updated_at: 2026-11-25
   - url: https://news.adobe.com/news/2026/04/adobe-completes-semrush-acquisition
     updated_at: 2026-11-25
+  - url: https://search.gleif.org/#/record/254900WQEX0OLGK16D27
+    updated_at: 2026-12-18

@@ -1,9 +1,11 @@
 id: troii-software-gmbh
 name: troii Software GmbH
-country: DE
+country: AT
 kind: company
 website: https://www.timr.com
-notes: "Footer on timr.com reads 'troii Software GmbH'; GmbH legal form implies a German seat, but the registered seat is not stated on the page. Owner not stated."
+notes: "The legal notice of timr.com names troii Software GmbH at Salzburger Strasse 2, 5280 Braunau am Inn, Austria, with Austrian commercial register number 319303p (Landesgericht Ried im Innkreis). Owner not stated."
 sources:
   - url: https://www.timr.com/
     updated_at: 2026-11-30
+  - url: https://www.timr.com/p/impressum/
+    updated_at: "2026-12-18"

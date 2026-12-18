@@ -12,9 +12,11 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Owner per JOYY's SEC 6-K (JOYY consolidates SHOPLINE). The contracting entity varies by country and is not confirmed. The DPA allows sub-processors without naming them. The SHOPLINE privacy statement on shopline.my says 'Where we store personal information: in principle we will store your personal information in Singapore', with transfers to other regions for statistical purposes. It concerns personal information and comes from a regional domain, but the wording appears platform-wide, so Singapore is recorded with that uncertainty. AWS Virginia is named only for a third-party migration plugin."
+notes: "The parent company JOYY is incorporated in the Cayman Islands and headquartered in Singapore; the GLEIF register gives a headquarters address in Guangzhou, China. Owner per JOYY's SEC 6-K (JOYY consolidates SHOPLINE). The contracting entity varies by country and is not confirmed. The DPA allows sub-processors without naming them. The SHOPLINE privacy statement on shopline.my says 'Where we store personal information: in principle we will store your personal information in Singapore', with transfers to other regions for statistical purposes. It concerns personal information and comes from a regional domain, but the wording appears platform-wide, so Singapore is recorded with that uncertainty. AWS Virginia is named only for a third-party migration plugin."
 sources:
   - url: https://www.sec.gov/Archives/edgar/data/1530238/000110465922093121/tm2224267d1_6k.htm
     updated_at: 2026-12-17
   - url: https://www.shopline.my/privacy
     updated_at: 2026-12-05
+  - url: https://search.gleif.org/#/record/549300N6CHVU5CQZPW24
+    updated_at: 2026-12-18

@@ -1,9 +1,14 @@
 id: trustico-online-limited
-name: Trustico Online Limited
-country: GB
+name: Secure Click Pty Ltd
+aliases: [Trustico, Trustico Online Limited]
+country: AU
 kind: company
 website: https://www.trustico.com
-notes: "UK SSL certificate reseller (Croydon address per a secondary source). Company numbers come only from a secondary source, not confirmed at Companies House. No owner documented in the cited sources."
+notes: "SSL certificate reseller. The contact page names Secure Click Pty Ltd, Southport, Queensland, Australia. Trustico Online Limited (07415234) is an active company in the UK register. No owner documented in the cited sources."
 sources:
   - url: https://en.wikipedia.com/wiki/Trustico
     updated_at: 2026-12-01
+  - url: https://shop.trustico.com/pages/contact
+    updated_at: 2026-12-18
+  - url: https://find-and-update.company-information.service.gov.uk/company/07415234
+    updated_at: 2026-12-18

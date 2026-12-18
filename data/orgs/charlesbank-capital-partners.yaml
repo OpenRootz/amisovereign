@@ -1,11 +1,13 @@
 id: charlesbank-capital-partners
-name: "Charlesbank Capital Partners"
+name: "Charlesbank Capital Partners, LLC"
 country: US
 kind: company
 website: https://www.charlesbank.com
-notes: "Private equity firm based in Boston and New York City (Wikipedia)."
+notes: "Private equity firm with offices in Boston (200 Clarendon Street) and New York City."
 sources:
   - url: https://en.wikipedia.org/wiki/Charlesbank_Capital_Partners
     updated_at: 2026-12-17
   - url: https://www.charlesbank.com/
     updated_at: 2026-12-17
+  - url: https://www.charlesbank.com/terms
+    updated_at: 2026-12-18

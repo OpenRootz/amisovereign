@@ -1,5 +1,7 @@
 id: ilkka-oyj
-name: Ilkka-Yhtymä Oyj
+name: Ilkka Oyj
+aliases:
+  - Ilkka-Yhtymä Oyj
 country: FI
 kind: company
 website: https://www.ilkka.fi
@@ -7,3 +9,5 @@ notes: "Finnish media group named as owner of Liana Technologies on the company'
 sources:
   - url: https://www.lianatech.com/resources/about-us/facts-and-figures.html
     updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/Ilkka-Yhtym%C3%A4
+    updated_at: 2026-12-18

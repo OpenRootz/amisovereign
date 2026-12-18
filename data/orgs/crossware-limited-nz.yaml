@@ -3,9 +3,11 @@ name: "Crossware Limited"
 country: NZ
 kind: company
 website: https://www.crossware365.com
-notes: "Site copyright reads '© Crossware Limited 2026'; the privacy statement is under New Zealand Privacy Act 2020 and lists 8 George Street, Auckland as the address (structured data on the NZ site). This New Zealand company is not confirmed as the same entity as the UK Companies House company CROSSWARE LIMITED (03328113, Melbourne, UK). Owners not stated in the cited sources."
+notes: "Site copyright reads '© Crossware Limited 2026'; the privacy statement is under New Zealand Privacy Act 2020 and lists 8 George Street, Auckland as the address (structured data on the NZ site). This New Zealand company is not confirmed as the same entity as the UK Companies House company CROSSWARE LIMITED (03328113, Melbourne, UK). The NZ Companies Office lists CROSSWARE LIMITED (company 1040901, NZBN 9429037233556) as a registered NZ limited company with its registered office at BDO Auckland, Level 4, 4 Graham Street, Auckland. Owners not stated in the cited sources."
 sources:
   - url: https://www.crossware365.com/privacy-policy
     updated_at: 2026-12-02
   - url: https://www.crossware.co.nz/
     updated_at: 2026-12-02
+  - url: https://app.companiesoffice.govt.nz/companies/app/ui/pages/companies/1040901/detail
+    updated_at: 2026-12-18

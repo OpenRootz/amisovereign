@@ -3,9 +3,11 @@ name: Swell Commerce Corp.
 country: US
 kind: company
 website: https://www.swell.is
-notes: "Legal name Swell Commerce Corp. confirmed by the privacy policy. Headquarters reported in Denver, Colorado (secondary sources). Investors listed on the company About page (VMG Catalyst, Headline, Bonfire, Willow, Commerce Ventures) appear to be minority VC/growth investors; no controlling owner identified, so no owners recorded."
+notes: "Legal name Swell Commerce Corp. confirmed by the privacy policy. The SEC EDGAR company record for Swell Commerce Corp. lists state of incorporation DE and business address 44 Montgomery Street, San Francisco, CA; headquarters also reported in Denver, Colorado (secondary sources). Investors listed on the company About page (VMG Catalyst, Headline, Bonfire, Willow, Commerce Ventures) appear to be minority VC/growth investors; no controlling owner identified, so no owners recorded."
 sources:
   - url: https://www.swell.is/privacy
     updated_at: 2026-11-25
   - url: https://www.swell.is/about
     updated_at: 2026-11-25
+  - url: https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001795324&owner=include&count=10
+    updated_at: 2026-12-18

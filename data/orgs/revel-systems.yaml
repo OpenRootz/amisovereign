@@ -4,9 +4,11 @@ country: US
 kind: company
 owners:
   - { org: shift4-payments, share: "100%" }
-notes: Atlanta, Georgia HQ. Previously controlled by Welsh, Carson, Anderson & Stowe until Shift4 acquired it in June 2024 (about USD 245 million per the Shift4 SEC filing).
+notes: "Atlanta, Georgia HQ. The SEC EDGAR company record for Revel Systems, Inc. lists state of incorporation DE and business address 600 Peachtree St NE, Atlanta, GA. Previously controlled by Welsh, Carson, Anderson & Stowe until Shift4 acquired it in June 2024 (about USD 245 million per the Shift4 SEC filing)."
 sources:
   - url: https://en.wikipedia.org/wiki/Revel_Systems
     updated_at: 2026-11-25
   - url: https://www.sec.gov/Archives/edgar/data/1794669/000179466925000011/four-20241231.htm
     updated_at: 2026-11-13
+  - url: https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001698191&owner=include&count=10
+    updated_at: 2026-12-18

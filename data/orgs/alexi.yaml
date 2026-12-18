@@ -1,9 +1,15 @@
 id: alexi
-name: Alexi
+name: Alexi Technologies Inc.
+aliases:
+  - Alexi
 country: CA
 kind: company
 website: https://www.alexi.ai
-notes: "Toronto-based legal AI company founded 2017 (CEO Mark Doble per 2024 press release). Legal entity name and ownership not confirmed; the company website's privacy pages are not covered by the cited sources."
+notes: "Toronto-based legal AI company founded 2017 (CEO Mark Doble per 2024 press release). Contracting entity named in its terms of service is Alexi Technologies Inc."
 sources:
   - url: https://www.businesswire.com/news/home/20241022919279/en
     updated_at: 2026-11-25
+  - url: https://alexi.com/
+    updated_at: 2026-12-18
+  - url: https://alexi.com/terms-of-service
+    updated_at: 2026-12-18

@@ -1,9 +1,12 @@
 id: cyberimpact
-name: Cyberimpact
+name: Cyberimpact Inc.
+aliases: ["Cyberimpact"]
 country: CA
 kind: company
 website: https://www.cyberimpact.com
-notes: "Legal entity name not stated on its site; described as a Canadian company based in the Montreal area. Ownership not confirmed."
+notes: "Privacy policy names Cyberimpact Inc. as owner and operator of the service, with a mailing address in Terrebonne, Quebec. Ownership not confirmed."
 sources:
   - url: https://www.cyberimpact.com/en/
     updated_at: 2026-11-25
+  - url: https://app.cyberimpact.com/privacy-policy?l=en_ca
+    updated_at: 2026-12-18

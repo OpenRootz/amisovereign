@@ -1,8 +1,11 @@
 id: conva-ventures
 name: "Conva Ventures Inc."
+country: CA
 kind: company
 website: https://usefathom.com
-notes: "The sources name the company but not its country of incorporation. The terms choose the law of British Columbia, Canada."
+notes: "The privacy policy gives Conva Ventures Inc., 26 Bastion Square, Victoria, British Columbia, Canada, as its address; the terms choose the law of British Columbia."
 sources:
   - url: https://usefathom.com/legal/terms
     updated_at: 2026-12-14
+  - url: https://usefathom.com/legal/privacy
+    updated_at: 2026-12-18

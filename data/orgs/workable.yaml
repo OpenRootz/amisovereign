@@ -1,8 +1,14 @@
 id: workable
-name: Workable
-country: US
+name: Workable Software Limited
+aliases: [Workable]
+country: GB
 kind: company
-notes: "Founded 2012 in Athens; Wikipedia gives headquarters as Boston, Massachusetts. Legal entity name and seat not confirmed. Investors include Balderton Capital and Zouk Capital (no controlling owner stated)."
+website: https://www.workable.com
+notes: "The privacy policy names Workable Software Limited, registered in England and Wales (08125469) with its office in London, as operator of the website; services are hosted and operated in the United States through Workable Inc. Founded 2012 in Athens; Wikipedia gives headquarters as Boston, Massachusetts. Investors include Balderton Capital and Zouk Capital (no controlling owner stated)."
 sources:
   - url: https://en.wikipedia.org/wiki/Workable_(software)
     updated_at: 2026-11-25
+  - url: https://www.workable.com/privacy
+    updated_at: 2026-12-18
+  - url: https://find-and-update.company-information.service.gov.uk/company/08125469
+    updated_at: 2026-12-18

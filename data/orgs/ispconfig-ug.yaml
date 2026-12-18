@@ -1,9 +1,12 @@
 id: ispconfig-ug
-name: ISPConfig UG (haftungsbeschränkt)
+name: "projektfarm GmbH"
 country: DE
+aliases: [ISPConfig UG (haftungsbeschränkt)]
 kind: company
 website: https://www.ispconfig.org
-notes: "Developer of ISPConfig per Wikipedia. Country inferred from the German UG legal form; seat, register entry and owners not confirmed. Project began 2005 with Till Brehm."
+notes: "Operator of the ISPConfig website and project per its imprint (Reinstorf, Germany, register entry HRB 2125 Lüneburg). Wikipedia names ISPConfig UG (haftungsbeschränkt) as developer. Owners not documented."
 sources:
   - url: https://en.wikipedia.org/wiki/ISPConfig
     updated_at: 2026-12-01
+  - url: https://www.ispconfig.org/imprint/
+    updated_at: 2026-12-18

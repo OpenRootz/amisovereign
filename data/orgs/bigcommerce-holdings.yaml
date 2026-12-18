@@ -1,9 +1,12 @@
 id: bigcommerce-holdings
-name: BigCommerce Holdings, Inc.
+name: Commerce.com, Inc.
+aliases: ["BigCommerce Holdings, Inc.", "BigCommerce"]
 country: US
 kind: company
 website: https://www.bigcommerce.com
-notes: "Austin, Texas headquarters per 10-K cover page. Nasdaq-listed; no controlling shareholder identified."
+notes: "Delaware corporation, renamed from BigCommerce Holdings, Inc. on 31 July 2025; parent of the BigCommerce, Feedonomics and Makeswift products. Worldwide corporate headquarters in Austin, Texas per the 10-K. Nasdaq-listed; no controlling shareholder identified."
 sources:
   - url: https://www.bigcommerce.com/about/
     updated_at: 2026-11-25
+  - url: https://www.sec.gov/Archives/edgar/data/1626450/000119312526085687/bigc-20251231.htm
+    updated_at: 2026-12-18

@@ -1,6 +1,7 @@
 id: payplug
-name: PayPlug
+name: "Payplug Enterprise SAS"
 country: FR
+aliases: [PayPlug]
 kind: company
 owners:
   - { org: natixis, share: "majority (per PayPlug's own about page: Natixis became majority shareholder in April 2017)", sources: [{ url: https://www.payplug.com/about, updated_at: 2026-12-01 }] }
@@ -11,3 +12,5 @@ sources:
     updated_at: 2026-12-01
   - url: https://newsroom-en.groupebpce.fr/news/natixis-completes-the-acquisition-of-payplug-and-confirms-its-ambitions-on-the-e-commerce-market-4413-53927.html
     updated_at: 2026-12-01
+  - url: https://www.payplug.com/privacy-policy
+    updated_at: 2026-12-18

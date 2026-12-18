@@ -3,9 +3,11 @@ name: N-able, Inc.
 country: US
 kind: company
 website: https://www.n-able.com
-notes: "Publicly listed on NYSE (NABL), spun off from SolarWinds in 2021. Silver Lake and Thoma Bravo were large holders in older secondary sources (about 33 and 27 percent); no controlling shareholder is stated in the cited sources, so no owner is recorded. Privacy notice names N-able Technologies Ltd. and N-able Solutions ULC as entities; HQ country not stated there (US assumed from the listing). The 2025 take-private was SolarWinds, not N-able."
+notes: "Publicly listed on NYSE (NABL), spun off from SolarWinds in 2021. Silver Lake and Thoma Bravo were large holders in older secondary sources (about 33 and 27 percent); no controlling shareholder is stated in the cited sources, so no owner is recorded. The annual report on Form 10-K names N-able, Inc. as a Delaware corporation with principal executive offices in Burlington, Massachusetts. Privacy notice names N-able Technologies Ltd. and N-able Solutions ULC as entities. The 2025 take-private was SolarWinds, not N-able."
 sources:
   - url: https://www.n-able.com/legal/privacy
     updated_at: 2026-12-17
   - url: https://simplywall.st/stocks/us/software/nyse-nabl/n-able/ownership
     updated_at: 2026-12-17
+  - url: https://www.sec.gov/Archives/edgar/data/1834488/000183448826000007/nabl-20251231.htm
+    updated_at: 2026-12-18

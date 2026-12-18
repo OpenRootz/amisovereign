@@ -3,9 +3,13 @@ name: Epik.com LLC
 country: US
 kind: company
 website: https://www.epik.com
-notes: "Based in Sheridan, Wyoming, founded 2009 by Rob Monster (Wikipedia). The Epik privacy policy refers to a parent company without naming it. No corporate owner recorded."
+notes: "Based in Sheridan, Wyoming, founded 2009 by Rob Monster (Wikipedia). The Epik terms of service give the mailing address of Epik LLC as 30 N Gould St Ste E, Sheridan, WY 82801 and the contact page lists the same address; the privacy policy names Epik.com LLC. The Epik privacy policy refers to a parent company without naming it. No corporate owner recorded."
 sources:
   - url: https://www.epik.com/privacy
     updated_at: 2026-12-01
   - url: https://en.wikipedia.org/wiki/Epik_(company)
     updated_at: 2026-12-01
+  - url: https://www.epik.com/terms
+    updated_at: 2026-12-18
+  - url: https://www.epik.com/contact
+    updated_at: 2026-12-18

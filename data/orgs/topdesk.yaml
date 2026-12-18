@@ -1,9 +1,10 @@
 id: topdesk
-name: TOPdesk B.V.
+name: "TOP Informatie Systemen B.V."
+aliases: ["TOPdesk", "TOPdesk B.V."]
 country: NL
 kind: company
 website: https://www.topdesk.com
-notes: "Delft-based. Founder-owned since 1997; the founders keep the majority (individuals, so no owner is recorded above the minority investor). CVC Growth Funds took a minority stake (about EUR 200 million, announced 2023-12-12). The Dutch competition regulator (ACM) describes CVC SIF and Old John Founders B.V. as jointly controlling TOPdesk; the company announcement calls CVC a minority investor, which is followed here. Legal name not confirmed."
+notes: "Delft-based. Founder-owned since 1997; the founders keep the majority (individuals, so no owner is recorded above the minority investor). CVC Growth Funds took a minority stake (about EUR 200 million, announced 2023-12-12). The Dutch competition regulator (ACM) describes CVC SIF and Old John Founders B.V. as jointly controlling TOPdesk; the company announcement calls CVC a minority investor, which is followed here. The Dutch competition regulator names the company as Top Informatie Systemen B.V. (TOPdesk), based in Delft; the TOPdesk German imprint gives TOP Informatie Systemen B.V., Westlandseweg 40, 2624 AD Delft."
 owners:
   - org: cvc-capital-partners
     share: minority stake (CVC Growth Funds, about EUR 200 million, 2023)
@@ -16,3 +17,5 @@ sources:
     updated_at: 2026-12-01
   - url: https://www.acm.nl/nl/node/24825
     updated_at: 2026-12-01
+  - url: https://www.topdesk.com/de/impressum/
+    updated_at: 2026-12-18

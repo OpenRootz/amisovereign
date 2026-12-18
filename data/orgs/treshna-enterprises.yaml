@@ -1,5 +1,5 @@
 id: treshna-enterprises
-name: Treshna Enterprises
+name: "Treshna Enterprises Ltd."
 country: NZ
 kind: company
 website: https://www.gymmaster.com
@@ -7,3 +7,5 @@ notes: Developer of GymMaster per its privacy policy. Founder-led (managing dire
 sources:
   - url: https://www.gymmaster.com/privacy-policy
     updated_at: 2026-11-25
+  - url: https://www.gymmaster.com/
+    updated_at: 2026-12-18

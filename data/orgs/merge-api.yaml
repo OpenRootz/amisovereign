@@ -3,7 +3,9 @@ name: Merge API, Inc.
 country: US
 kind: company
 website: https://www.merge.dev
-notes: "Unified API company. Legal name from privacy policy. Country not confirmed: directory lists offices in San Francisco, New York and Berlin. No owner documented in the cited sources."
+notes: "Unified API company. Legal name from privacy policy. The Merge Subscriber Agreement names Merge API, Inc. as a Delaware corporation with its principal place of business at 353 Sacramento St., Floor 21, San Francisco. No owner documented in the cited sources."
 sources:
   - url: https://www.merge.dev/privacy-policy
-    updated_at: 2026-11-25
+    updated_at: 2026-12-18
+  - url: https://merge.dev/legal/subscriber-agreement
+    updated_at: 2026-12-18

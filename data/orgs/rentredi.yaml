@@ -1,9 +1,12 @@
 id: rentredi
-name: RentRedi
+name: "RentRedi, Inc."
+aliases: [RentRedi]
 country: US
 kind: company
 website: https://rentredi.com
-notes: "Headquarters conflicting across secondary sources (Latham, NY; New York City; Scottsdale). Legal entity name and ownership not confirmed."
+notes: "Headquarters conflicting across secondary sources (Latham, NY; New York City; Scottsdale). The terms of use name RentRedi, Inc., with a legal-notice address in Latham, New York. Ownership not confirmed."
 sources:
   - url: https://builtin.com/company/rentredi
     updated_at: 2026-12-17
+  - url: https://rentredi.com/terms
+    updated_at: 2026-12-18

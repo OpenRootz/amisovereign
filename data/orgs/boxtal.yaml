@@ -3,9 +3,11 @@ name: "Boxtal SAS"
 country: FR
 kind: company
 website: https://www.boxtal.com
-notes: "SIREN 489 553 081, legal form SAS (INSEE sirene notice). Seat listed as Paris by a secondary source, not confirmed on the registry extract. No shareholder or controlling owner documented; capital and shareholders are not stated in the cited sources."
+notes: "Legal notice: Boxtal, société par actions simplifiée unipersonnelle, RCS Paris B 489 553 081, registered office 69 boulevard Haussmann, 75008 Paris. No shareholder or controlling owner documented in the cited sources."
 sources:
   - url: https://www.boxtal.com/
     updated_at: 2026-12-01
   - url: https://api-avis-situation-sirene.insee.fr/identification/pdf/48955308100030
     updated_at: 2026-12-17
+  - url: https://legal.boxtal.com/fr/fr/mentions-legales
+    updated_at: 2026-12-18

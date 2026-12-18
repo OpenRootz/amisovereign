@@ -3,9 +3,11 @@ name: Hi Bob Limited
 country: GB
 kind: company
 website: https://www.hibob.com
-notes: "Privacy policy names Hi Bob Limited with a London address (Hi Bob (UK) Limited) and describes Hi Bob, Inc. as its US subsidiary. Founded in Tel Aviv per Wikipedia. Registration number and shareholders not confirmed."
+notes: "Privacy policy names Hi Bob Limited and gives a London address (Hi Bob (UK) Limited, 5 New Street Square); the UK register lists Hi Bob Limited (company 09787994) at 5 New Street Square. The policy also names Hi Bob Ltd. as the database controller under Israeli law, and Hi Bob, Inc. as a US subsidiary. Founded in Tel Aviv per Wikipedia. Shareholders not confirmed."
 sources:
   - url: https://www.hibob.com/privacy-policy/
     updated_at: 2026-11-25
   - url: https://en.wikipedia.org/wiki/HiBob
     updated_at: 2026-11-25
+  - url: https://find-and-update.company-information.service.gov.uk/company/09787994
+    updated_at: 2026-12-18

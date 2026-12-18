@@ -1,11 +1,13 @@
 id: dianxiaomi
-name: Dianxiaomi
+name: 深圳美云集网络科技有限责任公司
+aliases:
+  - Dianxiaomi
 country: "CN"
 kind: company
 website: https://www.dianxiaomi.com
 notes: "Chinese e-commerce ERP software provider (店小秘); acquired 17TRACK in 2021 per the 17TRACK about page. Legal entity name not confirmed."
 sources:
   - url: https://www.dianxiaomi.com/
-    updated_at: 2026-12-17
+    updated_at: 2026-12-18
   - url: https://www.17track.net/en/about
     updated_at: 2026-12-17

@@ -1,9 +1,12 @@
 id: gi-partners
-name: GI Partners
+name: "GI Manager L.P."
+aliases: ["GI Partners"]
 country: US
 kind: company
 website: https://www.gipartners.com
-notes: "Private equity firm with offices in San Francisco, New York, Dallas, Chicago, Greenwich, Scottsdale and London. San Francisco listed first; not stated as headquarters."
+notes: "Private equity firm. The website operator GI Manager L.P., together with its affiliated funds, separate accounts and management entities, is referred to as GI Partners; its privacy policy gives 4 Embarcadero Center, San Francisco. Offices in San Francisco, New York, Dallas, Chicago, Greenwich, Scottsdale and London."
 sources:
   - url: https://www.gipartners.com/
     updated_at: 2026-11-25
+  - url: https://www.gipartners.com/privacy-policy
+    updated_at: 2026-12-18

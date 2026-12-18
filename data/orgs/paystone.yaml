@@ -1,5 +1,6 @@
 id: paystone
-name: Paystone
+name: Paystone Inc.
+aliases: [Paystone]
 country: CA
 kind: company
 owners:
@@ -14,9 +15,11 @@ owners:
       - url: https://betakit.com/paystone-secures-30-million-from-credit-mutuel-equity-as-part-of-plan-to-expand-beyond-north-america/
         updated_at: 2026-11-26
 website: https://www.paystone.com
-notes: "London, Ontario and Montreal; founder-led, VC-backed, acquisitive (CPS 2022, Ackroo). Crédit Mutuel Equity is a minority shareholder; other investors Canadian Business Growth Fund and National Bank of Canada; no controlling owner. Legal entity name not confirmed."
+notes: "London, Ontario and Montreal; founder-led, VC-backed, acquisitive (CPS 2022, Ackroo). Crédit Mutuel Equity is a minority shareholder; other investors Canadian Business Growth Fund and National Bank of Canada; no controlling owner. Terms and privacy policy name Paystone Inc., London, Ontario."
 sources:
   - url: https://betakit.com/marking-its-sixth-acquisition-paystone-acquires-canadian-payment-services/
     updated_at: 2026-11-25
   - url: https://betakit.com/paystone-secures-30-million-from-credit-mutuel-equity-as-part-of-plan-to-expand-beyond-north-america/
     updated_at: 2026-11-26
+  - url: https://paystone.com/legal
+    updated_at: 2026-12-18

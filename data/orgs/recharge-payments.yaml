@@ -1,9 +1,13 @@
 id: recharge-payments
-name: Recharge Payments
+name: Recharge LLC
+aliases:
+  - Recharge Payments
 country: US
 kind: company
 website: https://getrecharge.com
-notes: Headquartered in Santa Monica, CA (site footer). Legal entity name and ownership not stated on the site.
+notes: "Terms of service state that the services are offered by Recharge LLC, located at 2218 Main Street, Santa Monica, CA; the same terms name Recharge Inc. as copyright agent at that address. Ownership not stated on the site."
 sources:
   - url: https://www.getrecharge.com/
     updated_at: 2026-11-25
+  - url: https://getrecharge.com/terms-of-service/
+    updated_at: 2026-12-18

@@ -1,5 +1,6 @@
 id: freewheel
-name: FreeWheel
+name: "FreeWheel Media, Inc."
+aliases: [FreeWheel]
 country: US
 kind: company
 owners:
@@ -9,3 +10,5 @@ notes: "Comcast subsidiary headquartered in New York per job listings and compan
 sources:
   - url: https://www.freewheel.com/about
     updated_at: 2026-12-01
+  - url: https://www.freewheel.com/privacy-policy
+    updated_at: 2026-12-18

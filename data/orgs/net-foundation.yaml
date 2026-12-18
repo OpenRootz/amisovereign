@@ -3,7 +3,9 @@ name: .NET Foundation
 country: US
 kind: foundation
 website: https://dotnetfoundation.org
-notes: "Holds the open source DNN Platform (formerly DotNetNuke) community edition under the .NET Foundation, per Wikipedia. Legal seat not confirmed on a primary page; US is the presumed seat."
+notes: "Holds the open source DNN Platform (formerly DotNetNuke) community edition under the .NET Foundation, per Wikipedia. Wikipedia describes the .NET Foundation as a 501(c)(6) organization incorporated in 2014, with headquarters in Redmond, Washington."
 sources:
   - url: https://en.wikipedia.org/wiki/DNN_(software)
     updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/.NET_Foundation
+    updated_at: 2026-12-18

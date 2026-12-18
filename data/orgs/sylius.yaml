@@ -1,9 +1,14 @@
 id: sylius
-name: Sylius
+name: Sylius sp. z o.o.
+aliases: [Sylius]
 country: PL
 kind: company
 website: https://sylius.com
-notes: "Headquarters Wierzbięcice 1B, 61-569 Poznań per sylius.com. Legal entity name not stated in the cited sources. Footer links to cyber_Pixel Group; the relationship is not described there. Cyber_Pixel holds PrestaShop with cyber_Folks (79%) and Sylius and BitBag as minority holders as noted for PrestaShop SA."
+notes: "Headquarters Wierzbięcice 1B, 61-569 Poznań per sylius.com. The terms name Sylius sp. z o.o. with registered office in Białe Błota, Poland; the privacy policy gives a registered office in Łódź. Footer links to cyber_Pixel Group; the relationship is not described there. Cyber_Pixel holds PrestaShop with cyber_Folks (79%) and Sylius and BitBag as minority holders as noted for PrestaShop SA."
 sources:
   - url: https://sylius.com/
     updated_at: 2026-12-01
+  - url: https://sylius.com/terms-and-conditions/
+    updated_at: 2026-12-18
+  - url: https://sylius.com/privacy-policy/
+    updated_at: 2026-12-18

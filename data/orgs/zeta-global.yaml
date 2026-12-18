@@ -1,11 +1,15 @@
 id: zeta-global
-name: "Zeta Global"
+name: "Zeta Global Holdings Corp."
+aliases:
+  - Zeta Global
 country: US
 kind: company
 website: https://www.zetaglobal.com/sailthru/
-notes: "Address in New York. Marigold states that its enterprise products were acquired by Zeta Global. Controlling owner not stated."
+notes: "Delaware corporation per the GLEIF record, headquartered at 3 Park Avenue, New York, the address given in the privacy policy. Marigold states that its enterprise products were acquired by Zeta Global. Controlling owner not stated."
 sources:
   - url: https://www.zetaglobal.com/sailthru/
     updated_at: 2026-12-14
   - url: https://www.zetaglobal.com/privacy-policy/
     updated_at: 2026-12-14
+  - url: https://search.gleif.org/#/record/2549008P9XSJQHGQ9S27
+    updated_at: 2026-12-18
