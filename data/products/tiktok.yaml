@@ -13,7 +13,9 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Privacy policy names servers in the United States, Malaysia and Singapore and no storage partners. Affiliates and service providers may get remote access or process data outside the user's country. Ireland is named only as the controller's location. EEA controller."
+notes: "TikTok's parent company ByteDance is incorporated in the Cayman Islands but has its operating headquarters in Beijing, China; Chinese state-linked funds hold a 1% golden share in one of its Chinese subsidiaries. Privacy policy names servers in the United States, Malaysia and Singapore and no storage partners. Affiliates and service providers may get remote access or process data outside the user's country. Ireland is named only as the controller's location. EEA controller."
 sources:
   - url: https://www.tiktok.com/legal/page/global/privacy-policy/en
     updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/ByteDance
+    updated_at: 2026-12-18

@@ -1,6 +1,6 @@
 id: forterro
 name: Forterro
-country: US
+country: GB
 kind: company
 owners:
   - org: partners-group
@@ -9,9 +9,13 @@ owners:
       - url: https://siliconcanals.com/?p=6950
         updated_at: 2026-11-25
 website: https://forterro.com
-notes: "Group of European ERP companies. Partners Group acquired majority from Battery Ventures (2022); Battery retains minority. Legal seat per sources described as Texas-headquartered."
+notes: "Group of European ERP companies. Partners Group acquired majority from Battery Ventures (2022); Battery retains minority. Headquarters in London per the company website, which also lists Forterro Group AB (Stockholm, Sweden) among its corporate entities; it does not state which company heads the group."
 sources:
   - url: https://www.businesswire.com/news/home/20220822005130/en/Battery-Ventures-Announces-Significant-Reinvestment-in-European-ERP-Software-Leader-Forterro
     updated_at: 2026-04-21
   - url: https://forterro.com/en/news/forterro-acquires-abas
     updated_at: 2026-11-25
+  - url: https://www.forterro.com/de/investoren
+    updated_at: 2026-12-18
+  - url: https://www.forterro.com/en/company/trading-entities
+    updated_at: 2026-12-18
