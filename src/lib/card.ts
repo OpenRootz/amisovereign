@@ -1,7 +1,7 @@
 // Directory card markup, shared by the server (first page of results) and the browser (the rest, on demand).
 import { DIMENSIONS, type Dimension } from './evaluate.ts';
 import { flagUrl } from './flags.ts';
-import type { Code, ProductView } from './types.ts';
+import type { Code, Dependency, ProductView } from './types.ts';
 
 /** Perspective-independent facts a directory card shows and filters on. */
 export interface CardData {
@@ -33,6 +33,8 @@ export interface CardData {
 export interface DirectoryEntry {
   card: CardData;
   view: ProductView;
+  /** Role of each dependency, aligned with the view's dependencies. Omitted when there are none. */
+  roles?: Dependency['role'][];
 }
 
 export interface CardContext {

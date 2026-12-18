@@ -1,0 +1,176 @@
+---
+import '../styles/check.css';
+import Base from '../layouts/Base.astro';
+import PerspectiveBar from '../components/PerspectiveBar.astro';
+import { inlineJson } from '../lib/json.ts';
+import { loadDataset } from '../lib/load.ts';
+
+const lawIds = Object.fromEntries(Object.values(loadDataset().laws).map((l) => [l.short, l.id]));
+---
+
+<Base
+  title="Check my tools"
+  description="List the tools you use and see together which laws reach them, what they all depend on, which are hard to leave and what is not documented. Runs in your browser."
+>
+  <h1>Check my tools</h1>
+  <p class="lead">
+    List the tools you use and get one report: the laws that reach your data, sanctions listings, shared dependencies,
+    tools that are hard to leave, and what is not documented.
+  </p>
+  <PerspectiveBar />
+
+  <noscript>
+    <p>The report is put together in your browser and needs JavaScript.</p>
+  </noscript>
+
+  <div id="check" data-md="skip" hidden>
+    <section class="check-entry" aria-labelledby="check-tools-title">
+      <div class="check-bar">
+        <h2 id="check-tools-title" tabindex="-1">
+          Add your tools
+        </h2>
+        <p id="check-saved" class="small muted"></p>
+        <div class="check-actions">
+          <button type="button" class="btn btn-small" data-do="edit" aria-expanded="true" aria-controls="check-form">
+            Edit list
+          </button>
+          <button type="button" class="btn btn-small" data-do="save">
+            Save in this browser
+          </button>
+          <button type="button" class="btn btn-small" data-do="link">
+            Copy link
+          </button>
+          <button type="button" class="btn btn-small" data-do="load">
+            Open saved list
+          </button>
+          <button type="button" class="btn btn-small" data-do="delete">
+            Delete saved list
+          </button>
+        </div>
+      </div>
+      <div id="check-form">
+        <ul id="check-chips" aria-label="Your tools"></ul>
+        <div class="check-inputs">
+          <div>
+            <label for="check-search">Search the directory</label>
+            <input
+              id="check-search"
+              type="search"
+              placeholder="e.g. Nextcloud"
+              autocomplete="off"
+              autocapitalize="off"
+              spellcheck="false"
+              disabled
+            />
+            <p id="check-found" class="small muted" aria-live="polite"></p>
+            <ul id="check-results"></ul>
+          </div>
+          <div>
+            <label for="check-paste">Or paste a list</label>
+            <textarea
+              id="check-paste"
+              rows="4"
+              placeholder="One tool per line, or separated by commas"
+              autocomplete="off"
+              autocapitalize="off"
+              spellcheck="false"
+              disabled
+            ></textarea>
+            <button id="check-paste-add" type="button" class="btn btn-small btn-primary" disabled>
+              Add these tools
+            </button>
+          </div>
+        </div>
+        <p class="small muted">
+          Your list stays in your browser: it is not sent to us or anyone else and not part of the{' '}
+          <a href="/privacy/#visits">visit count</a>.
+        </p>
+      </div>
+      <div id="check-load-error" class="load-error" role="alert" hidden>
+        <p>The directory could not be loaded, so no report can be made.</p>
+        <button type="button" class="btn">
+          Try again
+        </button>
+      </div>
+      <p id="check-status" class="check-status" role="status"></p>
+      <div id="check-open" class="check-open" role="group" aria-label="Names not added" hidden></div>
+    </section>
+
+    <div id="check-report" hidden>
+      <h2 id="findings">What stands out</h2>
+      <ul id="check-findings"></ul>
+      <p id="check-quiet" class="small muted"></p>
+
+      <div class="check-columns">
+        <section aria-labelledby="common">
+          <h2 id="common">In common</h2>
+          <p class="small muted">Select a line to see only those tools.</p>
+          <div id="check-common"></div>
+        </section>
+        <section aria-labelledby="overview">
+          <h2 id="overview" tabindex="-1">
+            Tool by tool
+          </h2>
+          <p id="check-filter" class="small muted" role="status"></p>
+          <div id="check-table"></div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <section class="sx-section check-method" aria-labelledby="method">
+    <h2 id="method">How the report works</h2>
+    <p>
+      It adds up what this directory records about each tool, with the same rules as the tool pages; see{' '}
+      <a href="/about/">How it works</a>. It covers the product as listed, not your contract, plan or settings, and it
+      is not legal advice.
+    </p>
+    <p>
+      With a perspective chosen, tools are listed from the worst fit to the best, with the same score that sorts the
+      directory by best fit.
+    </p>
+    <h3>Names</h3>
+    <p>
+      A pasted name is added only if it is the name or a brand of exactly one listed tool. Upper and lower case,
+      accents, spaces and punctuation make no difference. All other names are shown to you and left out of the report
+      until you pick a tool.
+    </p>
+    <h3>Laws</h3>
+    <p>
+      A law counts once per tool, with the most it can reach there: content, metadata or only the vendor of software you
+      run yourself. Reach that depends on an unconfirmed owner is listed as possible. Where you choose the storage
+      region, laws that apply because of the storage location are not counted.
+    </p>
+    <h3>Shared dependencies</h3>
+    <p>
+      “Run on” counts hosting, CDN, DNS, email delivery, AI, sync and payments. Support desks, analytics, development
+      and other sub-processors are counted apart. Many vendors publish no list of their providers, so all counts are
+      minimums. Owners are counted at the top of the confirmed ownership chain.
+    </p>
+    <h3 id="hard-to-leave">Hard to leave</h3>
+    <p>A tool counts as hard to leave when all three are documented:</p>
+    <ul>
+      <li>you cannot run it on your own infrastructure,</li>
+      <li>it is not open source, not even its apps,</li>
+      <li>its sources say that it has no data export, or only one in a proprietary format.</li>
+    </ul>
+    <p>
+      If the first two hold but the sources say nothing about export, the tool is listed as “export not documented”
+      instead. Both match the Exit verdict on the tool's page. Prices, contract terms and the work of moving are not
+      recorded, so they do not count.
+    </p>
+    <h3>Saving and sharing</h3>
+    <p>
+      Nothing is saved unless you press “Save in this browser”. A copied link holds your list after the # sign, the part
+      of an address that browsers do not send to the server. Anyone who has the link can read the list. If you open a
+      tool's page from the report, our server delivers that page as on any other visit.
+    </p>
+  </section>
+
+  <script is:inline type="application/json" id="check-laws" set:html={inlineJson(lawIds)} slot="data" />
+</Base>
+
+<script>
+  import { initCheck } from '../lib/check-client.ts';
+  initCheck();
+</script>

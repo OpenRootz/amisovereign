@@ -1,0 +1,451 @@
+/* "Check my tools" page. Most of its markup is made in the browser (check-client.ts). */
+.check-entry {
+  margin-top: 1.6rem;
+  padding: 1.2rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+.check-entry h2 {
+  margin-top: 0;
+}
+.check-inputs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.2rem 2rem;
+}
+.check-inputs label {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-weight: 600;
+}
+.check-inputs :is(input, textarea) {
+  width: 100%;
+  font: inherit;
+  /* iOS zooms into fields with smaller text. */
+  font-size: 1rem;
+}
+.check-inputs textarea {
+  display: block;
+  margin-bottom: 0.6rem;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--control);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--text);
+  resize: vertical;
+}
+.check-inputs textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+#check-found {
+  margin: 0.4rem 0;
+}
+#check :is(#check-results, #check-chips, #check-findings, .check-bars, .check-open ul) {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+#check-results button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+  min-height: 44px;
+  padding: 0.3rem 0.6rem;
+  border: 0;
+  border-top: 1px solid var(--line);
+  background: none;
+  color: var(--text);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+#check-results button:hover {
+  background: var(--bg-soft);
+}
+#check-results button > span:last-child {
+  flex: none;
+  color: var(--accent);
+  font-weight: 600;
+}
+#check-results button[aria-disabled='true'] {
+  cursor: default;
+}
+#check-results button[aria-disabled='true'] > span:last-child {
+  color: var(--muted);
+}
+.check-status {
+  margin: 0;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.check-open {
+  margin-top: 0.8rem;
+  padding: 0.8rem 1rem;
+  border-radius: var(--radius-sm);
+  background: var(--partial-bg);
+}
+.check-open h3,
+.check-open p {
+  margin: 0 0 0.4rem;
+}
+.check-open li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.6rem;
+  position: relative;
+  min-height: 44px;
+  padding: 0.4rem 44px 0.4rem 0;
+}
+.check-open .check-x {
+  position: absolute;
+  top: 4px;
+  right: 0;
+}
+.check-open li strong {
+  overflow-wrap: anywhere;
+}
+.check-open .btn {
+  background: var(--surface);
+  text-align: left;
+}
+.check-x {
+  flex: none;
+  width: 36px;
+  height: 36px;
+  margin-left: auto;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: none;
+  color: var(--muted);
+  font-size: 1.3rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.check-x:hover {
+  color: var(--bad);
+}
+
+.check-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+}
+.check-bar :is(h2, p) {
+  margin: 0;
+}
+.check-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-left: auto;
+}
+#check-form {
+  margin-top: 1rem;
+}
+#check #check-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 1.2rem;
+}
+#check-chips li {
+  display: inline-flex;
+  align-items: center;
+  padding-left: 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+  font-size: 0.92rem;
+}
+#check-chips .check-clear {
+  padding: 0 0.4rem;
+  border-color: transparent;
+  background: none;
+}
+.check-all {
+  min-height: 36px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--accent);
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* Findings */
+#check-report > h2 {
+  margin-top: 2.2rem;
+}
+#check-findings {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+  gap: 0.6rem;
+}
+.check-finding {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+  width: 100%;
+  height: 100%;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  text-align: left;
+}
+.check-finding > .icon {
+  width: 1.7rem;
+  height: 1.7rem;
+  font-size: 0.95rem;
+}
+.check-finding > span:last-child {
+  display: grid;
+  gap: 0.15rem;
+}
+.check-finding strong {
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+button:is(.check-finding, .check-bar-row) {
+  cursor: pointer;
+}
+button:is(.check-finding, .check-bar-row):hover {
+  border-color: var(--accent);
+}
+button:is(.check-finding, .check-bar-row)[aria-pressed='true'] {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+#check-quiet {
+  margin: 0.8rem 0 0;
+}
+
+/* In common, and tool by tool */
+.check-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 19rem) minmax(0, 1fr);
+  gap: 2rem;
+  align-items: start;
+  margin-top: 2.2rem;
+}
+.check-columns h2 {
+  margin: 0 0 0.3rem;
+  scroll-margin-top: 5.5rem;
+}
+.check-columns h2 + p {
+  margin: 0 0 0.8rem;
+}
+.check-columns h3 {
+  margin: 1.1rem 0 0.3rem;
+  font-size: 0.95rem;
+}
+.check-bars {
+  display: grid;
+  gap: 0.2rem;
+}
+.check-bar-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.2rem 0.6rem;
+  width: 100%;
+  padding: 0.45rem 0.6rem;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  background: none;
+  color: var(--text);
+  font: inherit;
+  font-size: 0.92rem;
+  text-align: left;
+}
+.check-bar-name {
+  overflow-wrap: anywhere;
+}
+.check-bar-n {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.check-bar-row svg {
+  grid-column: 1 / -1;
+  display: block;
+  width: 100%;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--bg-soft);
+}
+.check-bar-row[aria-pressed='true'] svg {
+  background: var(--surface);
+}
+.check-bar-row rect {
+  fill: var(--accent);
+  stroke: none;
+}
+.check-bar-row > .small {
+  grid-column: 1 / -1;
+}
+
+.check-table {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-collapse: collapse;
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  font-size: 0.92rem;
+}
+.check-table :is(th, td) {
+  padding: 0.35rem 0.6rem;
+  text-align: left;
+  font-weight: inherit;
+}
+.check-table thead th {
+  padding-block: 0.55rem;
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+.check-table thead th:first-child {
+  padding-left: 2.1rem;
+}
+.check-row {
+  border-top: 1px solid var(--line);
+  cursor: pointer;
+}
+.check-row:hover {
+  background: var(--surface-2);
+}
+.check-row button {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 40px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text);
+  font: inherit;
+  font-weight: 600;
+  text-align: left;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+.check-row button svg {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  color: var(--muted);
+}
+.check-row button[aria-expanded='true'] svg {
+  transform: rotate(90deg);
+}
+.check-cell {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.check-detail td {
+  padding: 0.2rem 1rem 1rem 2.1rem;
+}
+.check-detail dl {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6rem 1.6rem;
+  margin: 0 0 0.8rem;
+}
+.check-detail dt {
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+.check-detail dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.check-method {
+  max-width: 46rem;
+}
+.check-method h3 {
+  margin: 1.2rem 0 0.2rem;
+  scroll-margin-top: 5rem;
+}
+
+@media (max-width: 68rem) {
+  .check-columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  #check-common {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+    gap: 0 2rem;
+  }
+}
+@media (max-width: 46rem) {
+  .check-entry {
+    padding: 1rem;
+  }
+  .check-actions {
+    margin-left: 0;
+  }
+  .check-inputs {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  /* Each tool becomes a card: the columns do not fit. */
+  .check-table {
+    display: block;
+    border: 0;
+    background: none;
+  }
+  .check-table thead {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+  .check-table tbody {
+    display: block;
+  }
+  .check-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-top: 0.6rem;
+    padding: 0.3rem 0.2rem 0.5rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+    background: var(--surface);
+  }
+  .check-row th {
+    grid-column: 1 / -1;
+  }
+  .check-row .check-nothing {
+    display: none;
+  }
+  .check-row td::before {
+    content: attr(data-label);
+    display: block;
+    color: var(--muted);
+    font-size: 0.8rem;
+  }
+  .check-detail:not([hidden]) {
+    display: block;
+    margin-top: -1px;
+    border: 1px solid var(--line);
+    border-radius: 0 0 var(--radius-sm) var(--radius-sm);
+    background: var(--surface);
+  }
+  .check-detail td {
+    display: block;
+    padding: 0.8rem;
+  }
+  .check-detail dl {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

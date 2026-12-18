@@ -216,6 +216,7 @@ location and legal reach in short
 ## Background
 
 - [How it works](${page('/about.md')}): facts, perspectives, the six verdicts, accuracy and limits
+- [Check my tools](${page('/check.md')}): how the report on all the tools a visitor uses works; it runs in the browser
 - [Laws](${page('/laws.md')}): ${counts.laws} laws that let governments compel access, what triggers them, and the tools each one can reach
 - [Sanctions](${page('/sanctions.md')}): sanctions and restriction listings of operators, owners and providers
 

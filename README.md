@@ -50,6 +50,8 @@ sources only point to are marked as presumed and never count as fact.
   triggers) and whether they count as foreign from your perspective; one page per law with the tools it can reach,
   the path that leads to each and whether content or only metadata is exposed.
 - **Sanctions**: organisations on sanctions and restriction lists, grouped by the tools they affect.
+- **Check my tools**: one report on all the tools you use, put together in the browser. The list of tools is never
+  sent anywhere; it can be saved in the browser or shared as a link.
 - **About**: how the verdicts work, their limits and the site's own providers.
 
 For AI agents and other tools that read text, every page also exists as markdown, with the facts and, on tool

@@ -51,8 +51,8 @@ import Base from '../layouts/Base.astro';
     <p>
       To see whether and which pages of this site are used, we run Plausible Community Edition, an open source web
       analytics program, on the same Hetzner server. The data is not passed on to Plausible or anyone else. When you
-      open a page, it reports its own address to our server, without your perspective, search or filters. No cookies are
-      set, and the report contains nothing read from your device. We record:
+      open a page, it reports its own address to our server, without your perspective, search, filters or list of tools.
+      No cookies are set, and the report contains nothing read from your device. We record:
     </p>
     <ul>
       <li>the time and the page,</li>
@@ -78,7 +78,7 @@ import Base from '../layouts/Base.astro';
     </p>
 
     <h2>Storage in your browser</h2>
-    <p>Three settings can be stored in your browser's local storage. The visit count never includes them:</p>
+    <p>Four things can be stored in your browser's local storage. The visit count never includes them:</p>
     <ul>
       <li>
         <strong>Perspective</strong> (key <code>amisovereign.perspective</code>): to suggest a perspective, the page
@@ -92,10 +92,24 @@ import Base from '../layouts/Base.astro';
       <li>
         <strong>Theme</strong> (key <code>amisovereign.theme</code>): your choice of light or dark mode.
       </li>
+      <li>
+        <strong>Your tools</strong> (key <code>amisovereign.tools</code>): the tools you listed on{' '}
+        <a href="/check/">Check my tools</a>, stored only when you press “Save in this browser” and until you delete it
+        there.
+      </li>
     </ul>
     <p>
       This storage is strictly necessary to provide the function you asked for (§ 25 Abs. 2 Nr. 2 TDDDG). You can delete
       it at any time through your browser settings.
+    </p>
+
+    <h2 id="tools">Check my tools</h2>
+    <p>
+      The report on your tools is put together in your browser. The names you enter, the tools you pick and the report
+      are not sent to us or anyone else. While you use the page, your browser keeps the list with the open tab, so that
+      it survives a reload. A link you copy contains the list after the # sign; browsers do not send that part of an
+      address to the server, but anyone you give the link to can read it. If you open a tool's page from the report, our
+      server receives and counts that visit like any other, without learning that the tool is on your list.
     </p>
 
     <h2>Contact by email</h2>
