@@ -114,7 +114,10 @@ export function slimView(view: ProductView): ProductView {
 export const directoryEntries = (views: Record<string, ProductView>): DirectoryEntry[] =>
   Object.values(views)
     .sort((a, b) => a.product.name.localeCompare(b.product.name))
-    .map((v) => ({ card: cardData(v), view: slimView(v) }));
+    .map((v) => {
+      const roles = v.product.dependencies.map((d) => d.role);
+      return { card: cardData(v), view: slimView(v), ...(roles.length > 0 ? { roles } : {}) };
+    });
 
 const byType = new WeakMap<object, Map<string, Alternative[]>>();
 

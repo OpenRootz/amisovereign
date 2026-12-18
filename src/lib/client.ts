@@ -6,7 +6,7 @@ import type { ProductView } from './types.ts';
 
 const STORAGE_KEY = 'amisovereign.perspective';
 const DISMISS_KEY = 'amisovereign.suggestion-dismissed';
-const ICON: Record<Light, string> = { good: '✓', partial: '◐', bad: '✕', unknown: '?', self: '⌂' };
+export const ICON: Record<Light, string> = { good: '✓', partial: '◐', bad: '✕', unknown: '?', self: '⌂' };
 const WORD: Record<Light, string> = {
   good: 'good',
   partial: 'partial',
