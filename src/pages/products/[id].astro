@@ -9,6 +9,7 @@ import { inlineJson } from '../../lib/json.ts';
 import { DIMENSIONS } from '../../lib/evaluate.ts';
 import { issueUrl, mailUrl, SITE } from '../../site.ts';
 import Cc from '../../components/Cc.astro';
+import ToolFaq from '../../components/ToolFaq.astro';
 import { formatDate, pageSources, STALE_MONTHS } from '../../lib/freshness.ts';
 import { alternativeHtml, rankGroups } from '../../lib/alternatives.ts';
 import { alternativesOf, cardData, slimView } from '../../lib/directory-data.ts';
@@ -492,6 +493,8 @@ const altContext = { countryName: (c: string) => ds.countries[c] ?? ds.blocs[c]?
         ))}
       </section>
     )}
+
+    <ToolFaq view={view} />
   </article>
   <script
     type="application/json"
