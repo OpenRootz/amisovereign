@@ -40,7 +40,8 @@ sources only point to are marked as presumed and never count as fact.
 ## Pages
 
 - **Directory** (home page): every tool, A–Z, with its verdicts from your perspective; one page per tool with the
-  full ownership chain, hosting, dependencies and the legal paths that reach it.
+  full ownership chain, hosting, dependencies and the legal paths that reach it, and answers to common questions, such
+  as whether it is sovereign for the EU or the US (`src/lib/faq.ts`).
 - **Categories**: every category at a glance, and a page for each (`/categories/<id>/`) with its tools by narrower
   type, their facts in short, and figures that are the same from every perspective (open source, self-hostable, reach
   of each law). The introductions are in `src/lib/category-intros.ts`.
@@ -53,8 +54,9 @@ sources only point to are marked as presumed and never count as fact.
   own the most tools. Shares of hosted tools are minimums, since many vendors publish no provider list.
 - **About**: how the verdicts work, their limits and the site's own providers.
 
-For AI agents and other tools that read text, every page also exists as markdown, with the facts and without the
-verdicts: `/about/` at `/about.md`, a tool at `/products/<id>.md`, and the whole directory at `/index.md`.
+For AI agents and other tools that read text, every page also exists as markdown, with the facts and, on tool
+pages, short answers for the EU and the US, but without the verdicts for your own perspective: `/about/` at
+`/about.md`, a tool at `/products/<id>.md`, and the whole directory at `/index.md`.
 [`/llms.txt`](https://amisovereign.org/llms.txt) lists them, and `/directory.json` holds the directory's data. The
 build writes the markdown from the finished HTML (`src/lib/markdown.ts`), and the web server returns it for
 `Accept: text/markdown`.

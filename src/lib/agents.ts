@@ -174,7 +174,8 @@ export function llmsText(counts: SiteCounts): string {
 
 > ${SITE.tagline} An open directory of ${counts.products} digital tools: who runs and owns them, where \
 their data lives, which providers they depend on and which laws can compel access. Facts come from public sources, \
-dated on each entry. Verdicts depend on the jurisdictions a visitor trusts, so the markdown pages state the facts only.
+dated on each entry. Verdicts depend on the jurisdictions a visitor trusts, so the markdown pages state the facts \
+and, for each tool, short answers for the EU and the US only.
 
 Every page is also available as markdown: add \`.md\` to its address without the closing slash (\`/about/\` → \
 \`/about.md\`, a tool at \`/products/<id>/\` → \`/products/<id>.md\`), or request it with \`Accept: text/markdown\`. \

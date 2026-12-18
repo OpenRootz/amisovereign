@@ -1,0 +1,44 @@
+---
+import { jsonLdScript } from '../lib/agents.ts';
+import { alternativesOf } from '../lib/directory-data.ts';
+import { faqJsonLd, toolFaq } from '../lib/faq.ts';
+import { loadDataset } from '../lib/load.ts';
+import type { ProductView } from '../lib/types.ts';
+import { allViews } from '../lib/views.ts';
+import { SITE } from '../site.ts';
+
+interface Props {
+  view: ProductView;
+}
+const { view } = Astro.props;
+const { product } = view;
+const ds = loadDataset();
+const items = toolFaq(view, {
+  blocs: ds.blocs,
+  countryName: (c) => ds.countries[c] ?? ds.blocs[c]?.name ?? c,
+  lawCount: Object.keys(ds.laws).length,
+  related: (product.related ?? []).flatMap((id) => ds.products[id] ?? []),
+  peers: (product.types ?? []).flatMap((type) => alternativesOf(type, allViews())),
+});
+const pageUrl = new URL(`/products/${product.id}/`, SITE.url).href;
+---
+
+<section aria-labelledby="faq" class="block faq">
+  <h2 id="faq">Questions about {product.name}</h2>
+  <p class="muted faq-note">
+    Answered from the facts on this page. “Sovereign” looks at owner, operator, data location and legal reach. “Not
+    documented” means that the record does not say; it is neither a yes nor a no.
+  </p>
+  {items.map((item) => (
+    <details class="faq-item" id={`faq-${item.id}`}>
+      <summary>
+        <h3>{item.question}</h3>
+      </summary>
+      <p>
+        <strong>{item.lead}</strong>{' '}
+        {item.details.map((part) => (typeof part === 'string' ? part : <a href={part.href}>{part.text}</a>))}
+      </p>
+    </details>
+  ))}
+  <script is:inline type="application/ld+json" set:html={jsonLdScript(faqJsonLd(pageUrl, items))} />
+</section>
