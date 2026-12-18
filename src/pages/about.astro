@@ -2,6 +2,12 @@
 import Base from '../layouts/Base.astro';
 import { mailUrl, SITE } from '../site.ts';
 import { STALE_MONTHS } from '../lib/freshness.ts';
+import { loadDataset } from '../lib/load.ts';
+import { providerShares } from '../lib/provider-filter.ts';
+
+const shares = providerShares(loadDataset(), 'US', 'EU');
+const n = (x: number) => x.toLocaleString('en');
+const pct = (x: number, of = shares.documented) => `${Math.round((x / of) * 100)}%`;
 ---
 
 <Base title="How it works">
@@ -104,6 +110,21 @@ import { STALE_MONTHS } from '../lib/freshness.ts';
       <a href={mailUrl('Correction')}>{SITE.email}</a>. Say which entry is wrong and, if you can, link a source for the
       correct information.
     </p>
+
+    <h2 id="providers">How much rests on a few providers</h2>
+    <p>
+      Of the {n(shares.documented)} hosted tools with a documented provider they run on, {pct(shares.inCountry)} rely on
+      at least one US company. Among those run from the EU it is {pct(shares.fromBlocInCountry, shares.fromBloc)}.
+      {shares.top && ` ${shares.top.org.name} alone is behind ${pct(shares.top.tools)}.`} For the other{' '}
+      {n(shares.hosted - shares.documented)} hosted tools the cited sources state none, so the shares may differ there.
+    </p>
+    {shares.top && (
+      <p>
+        The directory can be filtered by provider, for example for the{' '}
+        <a href={`/?provider=${shares.top.org.id}`}>tools that use {shares.top.org.name}</a> or those{' '}
+        <a href={`/?provider=${shares.top.org.id}&names=others`}>documented without it</a>.
+      </p>
+    )}
 
     <h2>Limits</h2>
     <ul>

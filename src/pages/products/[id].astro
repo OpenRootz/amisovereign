@@ -16,13 +16,16 @@ import { alternativesOf, cardData, slimView } from '../../lib/directory-data.ts'
 import { lights } from '../../lib/card.ts';
 import { productSummary, productTitle } from '../../lib/summary.ts';
 import { productJsonLd } from '../../lib/agents.ts';
+import { providerOptions } from '../../lib/provider-filter.ts';
 import type { ProductView } from '../../lib/types.ts';
 
 export function getStaticPaths() {
-  return Object.values(allViews()).map((view) => ({ params: { id: view.product.id }, props: { view } }));
+  // Providers the directory can be filtered by.
+  const filterable = new Set(providerOptions(loadDataset()).map(({ org }) => org.id));
+  return Object.values(allViews()).map((view) => ({ params: { id: view.product.id }, props: { view, filterable } }));
 }
 
-const { view } = Astro.props as { view: ProductView };
+const { view, filterable } = Astro.props as { view: ProductView; filterable: Set<string> };
 const { product, chain, reaches, sanctions } = view;
 const ds = loadDataset();
 const card = cardData(view);
@@ -367,7 +370,12 @@ const altContext = { countryName: (c: string) => ds.countries[c] ?? ds.blocs[c]?
                   <li>
                     <span class="dep-role">{ROLE[d.role] ?? d.role}</span>
                     <span class="dep-org">
-                      <Cc code={o?.country} /> {o?.name}
+                      <Cc code={o?.country} /> {o && !filterable.has(o.id) && o.name}
+                      {o && filterable.has(o.id) && (
+                        <a href={`/?provider=${o.id}`} title={`All tools that use ${o.name}`}>
+                          {o.name}
+                        </a>
+                      )}
                     </span>
                     <span class:list={['dep-data', `dep-${d.data}`]}>
                       {d.data === 'none' ? 'no data access' : `access: ${d.data}`}

@@ -40,7 +40,6 @@ export function indexMarkdown(): string {
     `- [How it works](${page('/about.md')}): facts, perspectives, the six verdicts, accuracy and limits`,
     `- [Laws](${page('/laws.md')}): laws that let governments compel access, what triggers them, and the tools each one can reach`,
     `- [Sanctions](${page('/sanctions.md')}): sanctions and restriction listings of operators, owners and providers`,
-    `- [Dependencies](${page('/dependencies.md')}): the providers that the most tools rely on`,
     `- [All data as JSON](${page('/directory.json')}), source and data: ${SITE.repo}`,
     '',
     '## Categories',

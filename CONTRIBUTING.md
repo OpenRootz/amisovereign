@@ -87,9 +87,9 @@ Templates: [`examples/product-service.yaml`](examples/product-service.yaml) and
 - `dependencies`: infrastructure and sub-processors, with `data: content | metadata | none` describing what
   they can access in the clear. A payment processor that never sees user content is `none`. Use
   `role: development` for a contracted developer that builds the software (it can affect updates even with
-  `data: none`). The Dependencies page counts `hosting`, `cdn`, `dns`, `email-delivery`, `ai`, `sync` and
-  `payments` as infrastructure the product runs on, and `support`, `analytics`, `development` and `other` as
-  back-office sub-processors. Name the provider the tool actually uses (AWS, not Amazon).
+  `data: none`). `hosting`, `cdn`, `dns`, `email-delivery`, `ai`, `sync` and `payments` are infrastructure the
+  product runs on; `support`, `analytics`, `development` and `other` are back-office sub-processors. Name the
+  provider the tool actually uses (AWS, not Amazon).
 - `encryption`: `e2e` and `zero-access` limit what any compelled party can hand over to metadata.
 - `open_source`: `full` (everything needed to run it), `open-core` (open edition plus proprietary parts),
   `clients` (only apps are open), `none`. Add the licence under `license` if a source states it.

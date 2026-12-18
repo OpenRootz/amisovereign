@@ -9,6 +9,7 @@ import { cardHtml, type CardContext } from '../lib/card.ts';
 import { PAGE_SIZE } from '../lib/directory.ts';
 import { homeJsonLd } from '../lib/agents.ts';
 import { STALE_MONTHS } from '../lib/freshness.ts';
+import { providerOptions } from '../lib/provider-filter.ts';
 
 const ds = loadDataset();
 const views = allViews();
@@ -36,7 +37,8 @@ for (const v of all) {
 }
 const countries = [...countryCounts]
   .map(([code, count]) => ({ code, count, name: ds.countries[code] ?? code }))
-  .sort((a, b) => a.name.localeCompare(b.name));
+  .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name, 'en'));
+const providers = providerOptions(ds);
 // Only the first page of cards ships in the HTML; the browser loads /directory.json for filtering and the rest.
 const catNames = new Map(ds.categories.map((c) => [c.id, c.name]));
 const ctx: CardContext = {
@@ -243,6 +245,32 @@ const stats = [
             <input type="radio" name="in" value="data" /> Data stored there
           </label>
           <p class="filters-note">Owners count only when confirmed; presumed owners are left out.</p>
+        </fieldset>
+        <fieldset>
+          <legend>Provider</legend>
+          <label class="sr-only" for="provider">
+            Provider
+          </label>
+          <div class="select-wrap">
+            <select id="provider" name="provider">
+              <option value="">Any provider</option>
+              {providers.map(({ org, count }) => (
+                <option value={org.id} data-name={org.name}>
+                  {org.name} ({count})
+                </option>
+              ))}
+            </select>
+          </div>
+          <label class="opt">
+            <input type="radio" name="names" value="" checked /> Uses it
+          </label>
+          <label class="opt">
+            <input type="radio" name="names" value="others" /> Documented without it
+          </label>
+          <p class="filters-note">
+            Hosting, CDN, support desk and other documented services. “Without” shows tools with only other providers
+            documented and software you run yourself; services with no documented provider are left out.
+          </p>
         </fieldset>
         <button type="button" class="btn btn-ghost reset" hidden>
           Reset filters

@@ -1,5 +1,6 @@
 // Directory page: category tree, search, filters and sorting. State lives in the URL hash-free query
-// (cat, type, q, kind, f, country, in, sort) next to the perspective params, so filtered views can be shared.
+// (cat, type, q, kind, f, country, in, provider, names, sort) next to the perspective params, so filtered views can be
+// shared.
 // The HTML carries only the first page of cards. All filtering, sorting and verdicts run on /directory.json,
 // and cards beyond the first page are rendered on demand ("Show more").
 import cfg from 'virtual:site-config';
@@ -7,6 +8,7 @@ import { cardHtml, type CardContext, type DirectoryEntry } from './card.ts';
 import { paintVerdicts } from './client.ts';
 import { contentOutOfReach, evaluate, expandTrust, sortScore, type Evaluation } from './evaluate.ts';
 import { isStale, STALE_MONTHS } from './freshness.ts';
+import { matchesProvider } from './provider-filter.ts';
 
 /** Cards per page, server-rendered and per "Show more". Divisible by 2, 3 and 4 columns. */
 export const PAGE_SIZE = 48;
@@ -67,6 +69,9 @@ interface State {
   checks: Set<Check>;
   country: string;
   scope: Scope;
+  /** Org id of a provider, and whether to show the tools that name only others instead of those that name it. */
+  provider: string;
+  others: boolean;
   sort: 'fit' | 'name';
 }
 
@@ -104,6 +109,7 @@ export function initDirectory() {
   const retry = loadError.querySelector<HTMLButtonElement>('button')!;
   const resets = [...root.querySelectorAll<HTMLButtonElement>('.reset')];
   const countrySelect = root.querySelector<HTMLSelectElement>('#country')!;
+  const providerSelect = root.querySelector<HTMLSelectElement>('#provider')!;
 
   const p = new URLSearchParams(location.search);
   const state: State = {
@@ -115,11 +121,14 @@ export function initDirectory() {
     checks: new Set((p.get('f') ?? '').split(',').filter((x): x is Check => (CHECKS as readonly string[]).includes(x))),
     country: (p.get('country') ?? '').toUpperCase(),
     scope: ((SCOPES as readonly string[]).includes(p.get('in') ?? '') ? p.get('in') : '') as Scope,
+    provider: p.get('provider') ?? '',
+    others: p.get('names') === 'others',
     // A–Z unless asked: best fit reorders only on request, so nothing moves while the page loads.
     sort: p.get('sort') === 'fit' ? 'fit' : 'name',
   };
   // Ignore a country the list does not offer (e.g. an old link).
   if (state.country && ![...countrySelect.options].some((o) => o.value === state.country)) state.country = '';
+  if (![...providerSelect.options].some((o) => o.value === state.provider)) state.provider = '';
 
   const sync = () => {
     search.value = state.q;
@@ -159,6 +168,11 @@ export function initDirectory() {
       r.checked = r.value === state.scope;
       r.disabled = !state.country;
     });
+    providerSelect.value = state.provider;
+    filters.querySelectorAll<HTMLInputElement>('input[name="names"]').forEach((r) => {
+      r.checked = (r.value === 'others') === state.others;
+      r.disabled = !state.provider;
+    });
     CHECKS.forEach((k) => {
       const box = filters.querySelector<HTMLInputElement>(`input[name="${k}"]`);
       if (box) box.checked = state.checks.has(k);
@@ -175,6 +189,8 @@ export function initDirectory() {
     set('f', [...state.checks].join(','));
     set('country', state.country);
     set('in', state.country ? state.scope : '');
+    set('provider', state.provider);
+    set('names', state.provider && state.others ? 'others' : '');
     set('sort', state.sort === 'fit' ? 'fit' : '');
     history.replaceState(null, '', url.toString().replace(/%2C/g, ','));
   };
@@ -215,7 +231,12 @@ export function initDirectory() {
   const apply = () => {
     const hasPerspective = document.body.dataset.perspective === 'set';
     const active =
-      state.checks.size + state.cats.size + (state.type ? 1 : 0) + (state.kind ? 1 : 0) + (state.country ? 1 : 0);
+      state.checks.size +
+      state.cats.size +
+      (state.type ? 1 : 0) +
+      (state.kind ? 1 : 0) +
+      (state.country ? 1 : 0) +
+      (state.provider ? 1 : 0);
     badge.hidden = active === 0;
     badge.textContent = String(active);
     resets.forEach((r) => (r.hidden = active === 0 && !state.q && r.closest('.filters') !== null));
@@ -230,6 +251,7 @@ export function initDirectory() {
         (!state.type || e.card.types?.includes(state.type)) &&
         (!state.kind || e.card.kind === state.kind) &&
         (!state.country || inCountry(e, state.country, state.scope)) &&
+        (!state.provider || matchesProvider(e.view, state.provider, state.others)) &&
         words.every((w) => e.card.search.includes(w)) &&
         [...state.checks].every((k) => (NEEDS_PERSPECTIVE.includes(k) && !hasPerspective) || TESTS[k](e)),
     );
@@ -258,7 +280,13 @@ export function initDirectory() {
         : state.cats.size > 1
           ? ` in ${state.cats.size} categories`
           : '';
-    count.textContent = `${shown} ${shown === 1 ? 'tool' : 'tools'}${where}`;
+    const providerName = providerSelect.selectedOptions[0]?.dataset.name;
+    const using = state.provider
+      ? state.others
+        ? ` documented without ${providerName}`
+        : ` using ${providerName}`
+      : '';
+    count.textContent = `${shown} ${shown === 1 ? 'tool' : 'tools'}${where}${using}`;
     done.textContent = `Show ${shown} ${shown === 1 ? 'tool' : 'tools'}`;
     empty.hidden = shown > 0;
   };
@@ -337,6 +365,10 @@ export function initDirectory() {
       state.country = input.value;
       sync();
     } else if (input.name === 'in') state.scope = input.value as Scope;
+    else if (input.name === 'provider') {
+      state.provider = input.value;
+      sync();
+    } else if (input.name === 'names') state.others = input.value === 'others';
     else if ((CHECKS as readonly string[]).includes(input.name)) {
       if (input.checked) state.checks.add(input.name as Check);
       else state.checks.delete(input.name as Check);
@@ -353,6 +385,8 @@ export function initDirectory() {
         checks: new Set(),
         country: '',
         scope: '',
+        provider: '',
+        others: false,
         sort: state.sort,
       });
       sync();
