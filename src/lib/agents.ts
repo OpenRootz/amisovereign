@@ -108,7 +108,7 @@ export function productJsonLd(p: ProductPage) {
   };
   const crumbs = [
     { name: 'Directory', item: page('/') },
-    ...(p.category ? [{ name: p.category.name, item: page(`/?cat=${p.category.id}`) }] : []),
+    ...(p.category ? [{ name: p.category.name, item: page(`/categories/${p.category.id}/`) }] : []),
     { name: p.name, item: url },
   ];
   return {

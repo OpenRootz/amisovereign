@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { categoryGroups, categoryMarkdown, indexMarkdown, productsMarkdown } from '../src/lib/directory-markdown.ts';
+import { categoryGroups } from '../src/lib/categories.ts';
+import { categoryMarkdown, indexMarkdown, productsMarkdown } from '../src/lib/directory-markdown.ts';
 import { loadDataset } from '../src/lib/load.ts';
 import { MARKDOWN_LIMIT } from '../src/lib/markdown.ts';
 import { SITE } from '../src/site.ts';

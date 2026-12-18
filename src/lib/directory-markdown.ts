@@ -1,36 +1,23 @@
 // The directory as markdown, for AI agents and other tools that read text. Split so that every page fits an agent's
 // context window (MARKDOWN_LIMIT in markdown.ts): /index.md is the overview with every category,
 // /categories/<id>.md lists a category's tools with their facts in short, /products.md names every tool with its id.
-import { cardData } from './directory-data.ts';
+import {
+  categoryGroups,
+  categoryPage,
+  categoryUrl,
+  figuresNote,
+  sortedViews,
+  toolCount,
+  toolSummary,
+} from './categories.ts';
 import { loadDataset } from './load.ts';
 import { markdownFooter } from './markdown.ts';
-import { productSummary } from './summary.ts';
 import type { Category } from './types.ts';
-import { allViews } from './views.ts';
 import { SITE } from '../site.ts';
 
 const md = (s: string) => s.replace(/([\\`*_[\]<>|])/g, '\\$1');
 const page = (path: string) => new URL(path, SITE.url).href;
 export const categoryPath = (id: string) => `/categories/${id}.md`;
-
-const sortedViews = () => Object.values(allViews()).sort((a, b) => a.product.name.localeCompare(b.product.name, 'en'));
-
-/** The tools in a category, main category or not, as the directory's category filter shows them. */
-const toolsIn = (category: string) => sortedViews().filter((v) => v.product.categories.includes(category));
-
-/** Categories with at least one tool, in their groups. */
-export function categoryGroups() {
-  const ds = loadDataset();
-  return ds.categoryGroups
-    .map((g) => ({
-      group: g,
-      categories: ds.categories
-        .filter((c) => c.group === g.id)
-        .map((c) => ({ category: c, count: toolsIn(c.id).length }))
-        .filter((c) => c.count > 0),
-    }))
-    .filter((g) => g.categories.length > 0);
-}
 
 /** /index.md: what the directory is, and every category with its number of tools. */
 export function indexMarkdown(): string {
@@ -73,24 +60,33 @@ export function indexMarkdown(): string {
 
 /** /categories/<id>.md: the tools of one category with their documented facts in short. */
 export function categoryMarkdown(category: Category): string {
-  const ds = loadDataset();
-  const countryName = (c: string) => ds.countries[c] ?? ds.blocs[c]?.name ?? c;
-  const group = ds.categoryGroups.find((g) => g.id === category.group);
-  const tools = toolsIn(category.id);
+  const { heading, intro, figures, group, sections } = categoryPage(category);
   const lines = [
-    `# ${md(category.name)}`,
+    `# ${md(heading)}`,
     '',
-    ...(category.description ? [md(category.description), ''] : []),
-    `${tools.length} tools${group ? ` in ${md(group.name)}` : ''}. All categories: [the directory](${page('/index.md')}). ` +
+    md(intro),
+    '',
+    `${toolCount(figures.total)} in ${md(group.name)}. All categories: [the directory](${page('/index.md')}). ` +
       `To see verdicts for your perspective: ${SITE.url}/?cat=${category.id}`,
     '',
+    '## In figures',
+    '',
+    `- Fully open source: ${figures.open} of ${figures.total}`,
+    `- Self-hostable: ${figures.selfHostable} of ${figures.total}`,
+    ...figures.laws.map(({ law, count }) => `- Data within reach of ${md(law.short)}: ${count} of ${figures.total}`),
+    '',
+    figuresNote(figures),
   ];
-  for (const v of tools) {
-    const summary = productSummary(cardData(v), v.reaches, countryName);
-    const kind = v.product.kind === 'software' ? 'self-hosted software' : 'service';
-    lines.push(`- [${md(v.product.name)}](${page(`/products/${v.product.id}.md`)}) (${kind}): ${md(summary)}`);
+  for (const { type, tools } of sections) {
+    const name = sections.length > 1 ? (type?.name ?? 'Other tools') : 'All tools';
+    lines.push('', `## ${md(name)}`, '');
+    for (const v of tools) {
+      const kind = v.product.kind === 'software' ? 'self-hosted software' : 'service';
+      const link = page(`/products/${v.product.id}.md`);
+      lines.push(`- [${md(v.product.name)}](${link}) (${kind}): ${md(toolSummary(v))}`);
+    }
   }
-  lines.push('', markdownFooter(`${SITE.url}/?cat=${category.id}`));
+  lines.push('', markdownFooter(page(categoryUrl(category.id))));
   return lines.join('\n');
 }
 

@@ -121,7 +121,7 @@ describe('tool page JSON-LD', () => {
     const items = nodes()[1].itemListElement as Array<Record<string, unknown>>;
     expect(items.map((i) => [i.position, i.name, i.item])).toEqual([
       [1, 'Directory', `${SITE.url}/`],
-      [2, 'Chat', `${SITE.url}/?cat=chat`],
+      [2, 'Chat', `${SITE.url}/categories/chat/`],
       [3, 'Example', url],
     ]);
   });

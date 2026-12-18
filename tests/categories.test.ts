@@ -1,0 +1,144 @@
+import { describe, expect, it } from 'vitest';
+import {
+  categoryFigures,
+  categoryGroups,
+  categoryJsonLd,
+  categoryPage,
+  figuresNote,
+  toolSections,
+  toolsIn,
+} from '../src/lib/categories.ts';
+import { CATEGORY_INTROS } from '../src/lib/category-intros.ts';
+import { categoryMarkdown } from '../src/lib/directory-markdown.ts';
+import { loadDataset } from '../src/lib/load.ts';
+import type { Law, ProductView, Reach, ToolType } from '../src/lib/types.ts';
+import { SITE } from '../src/site.ts';
+
+const ds = loadDataset();
+const categories = categoryGroups().flatMap((g) => g.categories.map((c) => c.category));
+
+const law = (id: string) => ({ id, short: id.toUpperCase() }) as Law;
+const reach = (id: string, over: Partial<Reach> = {}) =>
+  ({ law: id, lawShort: id.toUpperCase(), jurisdiction: 'US', exposes: 'content', ...over }) as Reach;
+const view = (product: Partial<ProductView['product']>, reaches: Reach[] = []) =>
+  ({
+    product: { kind: 'service', open_source: 'none', self_hostable: false, hosting: ['DE'], ...product },
+    reaches,
+  }) as ProductView;
+
+describe('category introductions', () => {
+  it('has one for every category, and none left over', () => {
+    expect(Object.keys(CATEGORY_INTROS).sort()).toEqual(ds.categories.map((c) => c.id).sort());
+  });
+
+  it('says something of its own about each category, without figures that would need a source', () => {
+    expect(new Set(Object.values(CATEGORY_INTROS)).size).toBe(ds.categories.length);
+    for (const [id, text] of Object.entries(CATEGORY_INTROS)) {
+      expect(text.length, id).toBeGreaterThan(120);
+      expect(text.length, id).toBeLessThan(350);
+      expect(text.replace('3D', ''), id).not.toMatch(/\d/);
+    }
+  });
+});
+
+describe('category figures', () => {
+  it('counts a tool once per law, only through confirmed paths that reach data', () => {
+    const { laws } = categoryFigures(
+      [
+        view({}, [reach('a'), reach('a', { exposes: 'metadata' })]),
+        view({}, [reach('a', { presumed: true }), reach('b', { exposes: 'metadata' })]),
+        view({ kind: 'software' }, [reach('a', { exposes: 'software-supply' })]),
+        view({}, [reach('b', { presumed: true }), reach('b', { exposes: 'metadata' })]),
+      ],
+      [law('c'), law('a'), law('b')],
+    );
+    expect(laws.map((l) => [l.law.id, l.count])).toEqual([
+      ['b', 2],
+      ['a', 1],
+      ['c', 0],
+    ]);
+  });
+
+  it('counts open source, self-hostable and undocumented data locations', () => {
+    const figures = categoryFigures(
+      [
+        view({ open_source: 'full', self_hostable: true, kind: 'software', hosting: [] }),
+        view({ open_source: 'open-core', self_hostable: true }),
+        view({ hosting: [] }),
+      ],
+      [],
+    );
+    expect(figures).toMatchObject({ total: 3, services: 2, open: 1, selfHostable: 2, noLocation: 1 });
+    expect(figuresNote(figures)).toContain('For 1 of 2 hosted services');
+    expect(figuresNote(figures)).toContain('Software you host yourself');
+    expect(figuresNote({ ...figures, total: 2 })).not.toContain('Software you host yourself');
+    expect(figuresNote({ ...figures, noLocation: 0 })).not.toContain('not documented');
+  });
+
+  it('agrees with the laws named on each tool', () => {
+    for (const c of categories) {
+      const tools = toolsIn(c.id);
+      for (const { law: l, count } of categoryPage(c).figures.laws)
+        expect(count, `${c.id}: ${l.id}`).toBe(
+          tools.filter((v) => v.reaches.some((r) => r.law === l.id && !r.presumed && r.exposes !== 'software-supply'))
+            .length,
+        );
+    }
+  });
+});
+
+describe('narrower types', () => {
+  const type = (id: string, category = 'x') => ({ id, category, name: id }) as ToolType;
+  const [a, b, both, none] = [view({ types: ['a'] }), view({ types: ['b'] }), view({ types: ['a', 'b'] }), view({})];
+
+  it('lists a tool under each of its types and the rest last', () => {
+    const tools = [a, b, both, none];
+    expect(toolSections('x', tools, [type('a'), type('b'), type('empty'), type('c', 'y')])).toEqual([
+      { type: type('a'), tools: [a, both] },
+      { type: type('b'), tools: [b, both] },
+      { tools: [none] },
+    ]);
+  });
+
+  it('does not split a category with a single type', () => {
+    expect(toolSections('x', [a, none], [type('a')])).toEqual([{ tools: [a, none] }]);
+  });
+
+  it('leaves no tool of a category out', () => {
+    for (const c of categories) {
+      const listed = new Set(categoryPage(c).sections.flatMap((s) => s.tools.map((v) => v.product.id)));
+      expect([...listed].sort(), c.id).toEqual(
+        Object.values(ds.products)
+          .filter((p) => p.categories.includes(c.id))
+          .map((p) => p.id)
+          .sort(),
+      );
+    }
+  });
+});
+
+describe('category page', () => {
+  it('has a title and description of its own that fit a search result', () => {
+    const pages = categories.map(categoryPage);
+    expect(new Set(pages.map((p) => p.title)).size).toBe(pages.length);
+    for (const p of pages) expect(p.description.length, p.title).toBeLessThanOrEqual(160);
+  });
+
+  it('names its own address and breadcrumb in the JSON-LD', () => {
+    const c = categories[0]!;
+    const url = `${SITE.url}/categories/${c.id}/`;
+    const [node, crumbs] = categoryJsonLd(c, categoryPage(c))['@graph'];
+    expect(node).toMatchObject({ '@type': 'CollectionPage', url, name: categoryPage(c).title });
+    expect(crumbs!.itemListElement!.map((i) => i.item)).toEqual([`${SITE.url}/`, `${SITE.url}/categories/`, url]);
+  });
+
+  it('gives the same introduction and figures in its markdown version', () => {
+    for (const c of categories) {
+      const { figures } = categoryPage(c);
+      const md = categoryMarkdown(c);
+      expect(md, c.id).toContain(CATEGORY_INTROS[c.id]);
+      expect(md).toContain(`- Self-hostable: ${figures.selfHostable} of ${figures.total}\n`);
+      expect(md).toContain(`${SITE.url}/categories/${c.id}/`);
+    }
+  });
+});

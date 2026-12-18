@@ -495,7 +495,7 @@ input[type='radio']:disabled {
   display: none !important;
 }
 /* Below this width the links do not fit next to the name: they move into a menu. */
-@media (max-width: 62rem) {
+@media (max-width: 70rem) {
   .header-row {
     gap: 0 8px;
     padding-top: 8px;
