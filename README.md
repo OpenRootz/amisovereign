@@ -41,7 +41,8 @@ sources only point to are marked as presumed and never count as fact.
 
 - **Directory** (home page): every tool, A–Z, with its verdicts from your perspective; one page per tool with the
   full ownership chain, hosting, dependencies and the legal paths that reach it, and answers to common questions, such
-  as whether it is sovereign for the EU or the US (`src/lib/faq.ts`).
+  as whether it is sovereign for the EU or the US (`src/lib/faq.ts`). Filters include the providers a tool uses, or is
+  documented without.
 - **Categories**: every category at a glance, and a page for each (`/categories/<id>/`) with its tools by narrower
   type, their facts in short, and figures that are the same from every perspective (open source, self-hostable, reach
   of each law). The introductions are in `src/lib/category-intros.ts`.
@@ -49,9 +50,6 @@ sources only point to are marked as presumed and never count as fact.
   triggers) and whether they count as foreign from your perspective; one page per law with the tools it can reach,
   the path that leads to each and whether content or only metadata is exposed.
 - **Sanctions**: organisations on sanctions and restriction lists, grouped by the tools they affect.
-- **Dependencies**: the providers most tools rely on, split into infrastructure the tools run on (hosting, CDN,
-  DNS, email delivery, …) and back-office sub-processors (support, analytics, development), plus the companies that
-  own the most tools. Shares of hosted tools are minimums, since many vendors publish no provider list.
 - **About**: how the verdicts work, their limits and the site's own providers.
 
 For AI agents and other tools that read text, every page also exists as markdown, with the facts and, on tool

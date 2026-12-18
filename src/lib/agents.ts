@@ -218,7 +218,6 @@ location and legal reach in short
 - [How it works](${page('/about.md')}): facts, perspectives, the six verdicts, accuracy and limits
 - [Laws](${page('/laws.md')}): ${counts.laws} laws that let governments compel access, what triggers them, and the tools each one can reach
 - [Sanctions](${page('/sanctions.md')}): sanctions and restriction listings of operators, owners and providers
-- [Dependencies](${page('/dependencies.md')}): the providers that the most tools rely on
 
 ## Optional
 
