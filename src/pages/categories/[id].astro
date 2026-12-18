@@ -1,0 +1,144 @@
+---
+// One category: what it is about, figures over its tools and the full list, all in the HTML. The directory's filter
+// (/?cat=<id>) shows the same tools with verdicts; this page states facts only, so it is the same for every visitor.
+import '../../styles/category.css';
+import Base from '../../layouts/Base.astro';
+import {
+  categoryGroups,
+  categoryJsonLd,
+  categoryPage,
+  categoryUrl,
+  figuresNote,
+  toolCount,
+  toolSummary,
+} from '../../lib/categories.ts';
+import type { Category } from '../../lib/types.ts';
+
+export function getStaticPaths() {
+  return categoryGroups().flatMap(({ categories }) =>
+    categories.map(({ category }) => ({ params: { id: category.id }, props: { category } })),
+  );
+}
+
+const { category } = Astro.props as { category: Category };
+const page = categoryPage(category);
+const { heading, title, description, intro, figures, sections, group, siblings } = page;
+const filter = `/?cat=${category.id}`;
+const anchor = (id?: string) => `type-${id ?? 'other'}`;
+const byType = sections.length > 1;
+const listedTwice = sections.reduce((n, s) => n + s.tools.length, 0) > figures.total;
+---
+
+<Base title={title} description={description} jsonLd={categoryJsonLd(category, page)}>
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="/">Directory</a>
+    <span aria-hidden="true">/</span>
+    <a href="/categories/">Categories</a>
+    <span aria-hidden="true">/</span>
+    <span aria-current="page">{heading}</span>
+  </nav>
+  <h1 class="cat-title">{heading}</h1>
+  <p class="lead">{intro}</p>
+  <p class="cat-action">
+    <a class="btn btn-primary" href={filter}>
+      See verdicts for your perspective
+    </a>
+  </p>
+
+  <section class="block" aria-labelledby="figures">
+    <h2 id="figures">In figures</h2>
+    <ul class="stats cat-stats">
+      <li>
+        <strong>{figures.total}</strong> <span>{figures.total === 1 ? 'tool' : 'tools'}</span>
+      </li>
+      <li>
+        <strong>{figures.open}</strong>{' '}
+        <span>{figures.open > 0 ? <a href={`${filter}&f=open`}>fully open source</a> : 'fully open source'}</span>
+      </li>
+      <li>
+        <strong>{figures.selfHostable}</strong>{' '}
+        <span>{figures.selfHostable > 0 ? <a href={`${filter}&f=selfhost`}>self-hostable</a> : 'self-hostable'}</span>
+      </li>
+    </ul>
+    <h3>Tools whose data each law reaches</h3>
+    <ul class="cat-laws">
+      {figures.laws.map(({ law, count }) => (
+        <li>
+          <a href={`/laws/#${law.id}`}>{law.short}</a>
+          <span class="cat-law-count">
+            {count} of {figures.total}
+          </span>
+          <svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true">
+            <rect width={(count / figures.total) * 100} height="1" />
+          </svg>
+        </li>
+      ))}
+    </ul>
+    <p class="muted small cat-note">{figuresNote(figures)}</p>
+  </section>
+
+  {byType && (
+    <nav class="block" aria-labelledby="types">
+      <h2 id="types">Narrower types</h2>
+      <ul class="cat-links">
+        {sections.map(({ type, tools }) => (
+          <li>
+            <a href={`#${anchor(type?.id)}`}>{type?.name ?? 'Other tools'}</a>
+            <span class="muted">{tools.length}</span>
+          </li>
+        ))}
+      </ul>
+      {listedTwice && <p class="muted small">A tool that fits several types is listed under each of them.</p>}
+    </nav>
+  )}
+
+  {sections.map(({ type, tools }) => (
+    <section class="block" aria-labelledby={anchor(type?.id)}>
+      <div class="block-head">
+        <h2 id={anchor(type?.id)}>{byType ? (type?.name ?? 'Other tools') : 'All tools'}</h2>
+        <p class="muted">
+          {toolCount(tools.length)}
+          {type && (
+            <>
+              {' '}
+              ·{' '}
+              <a href={`/?type=${type.id}&sort=fit`}>
+                Rank by your perspective<span class="sr-only">: {type.name}</span>
+              </a>
+            </>
+          )}
+        </p>
+      </div>
+      <ul class="cat-tools">
+        {tools.map((v) => (
+          <li>
+            <div class="cat-tool-name">
+              <a href={`/products/${v.product.id}/`}>{v.product.name}</a>
+              <span class="cat-tool-tags">
+                <span class:list={['tag', v.product.kind === 'software' ? 'tag-software' : 'tag-service']}>
+                  {v.product.kind === 'software' ? 'Self-hosted' : 'Service'}
+                </span>
+                {v.product.open_source === 'full' && <span class="tag tag-open">Open source</span>}
+              </span>
+            </div>
+            <p>{toolSummary(v)}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+
+  {siblings.length > 0 && (
+    <nav class="block" aria-labelledby="siblings">
+      <h2 id="siblings">More in {group.name}</h2>
+      <ul class="cat-links">
+        {siblings.map(({ category: c, count }) => (
+          <li>
+            <a href={categoryUrl(c.id)}>{c.name}</a>
+            <span class="muted">{count}</span>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  )}
+</Base>

@@ -168,6 +168,9 @@ const stats = [
               </li>
             ))}
           </ul>
+          <p class="cat-all">
+            <a href="/categories/">Overview of all categories</a>
+          </p>
         </fieldset>
         <fieldset>
           <legend>Type</legend>
@@ -253,9 +256,14 @@ const stats = [
 
       <section class="results" aria-labelledby="result-count">
         <h2 class="sr-only">Tools</h2>
-        <p class="result-count" id="result-count" aria-live="polite">
-          {all.length} tools
-        </p>
+        <div class="result-head">
+          <p class="result-count" id="result-count" aria-live="polite">
+            {all.length} tools
+          </p>
+          <a class="cat-about" href="/categories/" hidden>
+            About this category
+          </a>
+        </div>
         <div class="load-error" role="alert" hidden>
           <p>
             <strong>The full list could not be loaded.</strong>
@@ -300,3 +308,21 @@ const stats = [
     initDirectory();
   </script>
 </Base>
+
+<style>
+  .cat-all {
+    margin: 0.5rem 0 0;
+    font-size: 0.9rem;
+  }
+  .result-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0 1rem;
+    margin-bottom: 0.8rem;
+    font-size: 0.9rem;
+  }
+  .result-head .result-count {
+    margin: 0;
+  }
+</style>

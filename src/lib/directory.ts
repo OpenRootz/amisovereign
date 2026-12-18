@@ -97,6 +97,7 @@ export function initDirectory() {
   const filters = root.querySelector<HTMLElement>('#filters')!;
   const toggle = root.querySelector<HTMLButtonElement>('.filter-toggle')!;
   const count = root.querySelector<HTMLElement>('#result-count')!;
+  const about = root.querySelector<HTMLAnchorElement>('.cat-about')!;
   const badge = root.querySelector<HTMLElement>('.filter-count')!;
   const empty = root.querySelector<HTMLElement>('.empty')!;
   const loadError = root.querySelector<HTMLElement>('.load-error')!;
@@ -247,6 +248,9 @@ export function initDirectory() {
         'Show more tools <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>';
     }
     const [firstCat] = state.cats;
+    // With one category chosen: its page, with an introduction and figures.
+    about.hidden = !firstCat || state.cats.size > 1;
+    if (firstCat) about.href = `/categories/${firstCat}/`;
     const where = state.type
       ? ` in ${typeNames.get(state.type)}`
       : firstCat && state.cats.size === 1

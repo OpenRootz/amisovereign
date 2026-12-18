@@ -107,7 +107,7 @@ const altContext = { countryName: (c: string) => ds.countries[c] ?? ds.blocs[c]?
       {categories.map((c) => (
         <>
           <span aria-hidden="true">/</span>
-          <a href={`/?cat=${c.id}`}>{c.name}</a>
+          <a href={`/categories/${c.id}/`}>{c.name}</a>
         </>
       ))}
     </nav>
