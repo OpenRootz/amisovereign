@@ -216,7 +216,7 @@ const altContext = { countryName: (c: string) => ds.countries[c] ?? ds.blocs[c]?
             {reachesByLaw(reaches).map((l) => (
               <li data-reach-jurisdiction={l.jurisdiction} class:list={['reach', { presumed: l.presumed }]}>
                 <div class="reach-head">
-                  <a class="reach-law" href={`/laws/#${l.law}`}>
+                  <a class="reach-law" href={`/laws/${l.law}/`}>
                     {l.lawShort}
                   </a>
                   <span class="trust-tag" />

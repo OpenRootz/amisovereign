@@ -12,14 +12,20 @@ import { SITE } from '../site.ts';
 /** Address of a category page. */
 export const categoryUrl = (id: string) => `/categories/${id}/`;
 
+// Kept after the first call: every category page asks for all tools and all categories again.
+let sorted: ProductView[] | undefined;
+let groups: ReturnType<typeof groupCategories> | undefined;
+
 export const sortedViews = () =>
-  Object.values(allViews()).sort((a, b) => a.product.name.localeCompare(b.product.name, 'en'));
+  (sorted ??= Object.values(allViews()).sort((a, b) => a.product.name.localeCompare(b.product.name, 'en')));
 
 /** The tools in a category, main category or not, as the directory's category filter shows them. */
 export const toolsIn = (category: string) => sortedViews().filter((v) => v.product.categories.includes(category));
 
 /** Categories with at least one tool, in their groups. */
-export function categoryGroups() {
+export const categoryGroups = () => (groups ??= groupCategories());
+
+function groupCategories() {
   const ds = loadDataset();
   return ds.categoryGroups
     .map((g) => ({

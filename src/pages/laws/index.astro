@@ -1,0 +1,50 @@
+---
+import Base from '../../layouts/Base.astro';
+import PerspectiveBar from '../../components/PerspectiveBar.astro';
+import { jurisdictionName, lawCounts, lawPath, toolsUnder, TRIGGER_TEXT } from '../../lib/laws.ts';
+import { loadDataset } from '../../lib/load.ts';
+import { allViews } from '../../lib/views.ts';
+
+const ds = loadDataset();
+const laws = Object.values(ds.laws)
+  .sort((a, b) => a.jurisdiction.localeCompare(b.jurisdiction) || a.year - b.year)
+  .map((law) => ({ ...law, reached: lawCounts(toolsUnder(law.id, Object.values(allViews()))).confirmed }));
+---
+
+<Base title="Laws" description="Laws that let governments compel access to data held by service providers.">
+  <h1>Laws that reach data</h1>
+  <p class="lead">
+    These laws let a government compel a provider to hand over or give access to data. A law counts as foreign when its
+    jurisdiction is outside your chosen trust list. Each law has a page with the tools it can reach.
+  </p>
+  <PerspectiveBar />
+  <ul class="laws">
+    {laws.map((l) => (
+      <li id={l.id} data-reach-jurisdiction={l.jurisdiction}>
+        <h2>
+          <a class="reach-law" href={lawPath(l.id)}>
+            {l.short}
+          </a>{' '}
+          <span class="trust-tag" />
+        </h2>
+        <p class="muted">
+          {l.name} · {jurisdictionName(l, ds)} · {l.year}
+          {l.citation && <> · {l.citation}</>}
+        </p>
+        <p>{l.summary}</p>
+        <p>
+          <strong>Applies to:</strong> {l.triggers.map((t) => TRIGGER_TEXT[t]).join('; ')}.
+        </p>
+        {l.notes && <p class="muted">{l.notes}</p>}
+        <p>
+          <a href={lawPath(l.id)}>
+            <strong>
+              See the {l.reached} tools {l.short} can reach
+            </strong>
+          </a>{' '}
+          · <a href={l.url}>Text of the law</a>
+        </p>
+      </li>
+    ))}
+  </ul>
+</Base>

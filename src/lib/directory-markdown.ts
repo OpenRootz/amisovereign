@@ -10,8 +10,9 @@ import {
   toolCount,
   toolSummary,
 } from './categories.ts';
+import { lawPath } from './laws.ts';
 import { loadDataset } from './load.ts';
-import { markdownFooter } from './markdown.ts';
+import { markdownFooter, markdownPath } from './markdown.ts';
 import type { Category } from './types.ts';
 import { SITE } from '../site.ts';
 
@@ -37,7 +38,7 @@ export function indexMarkdown(): string {
     `- [All tools A–Z](${page('/products.md')}): every tool's name and id; its page is at ` +
       `${SITE.url}/products/<id>.md`,
     `- [How it works](${page('/about.md')}): facts, perspectives, the six verdicts, accuracy and limits`,
-    `- [Laws](${page('/laws.md')}): laws that let governments compel access, and what triggers them`,
+    `- [Laws](${page('/laws.md')}): laws that let governments compel access, what triggers them, and the tools each one can reach`,
     `- [Sanctions](${page('/sanctions.md')}): sanctions and restriction listings of operators, owners and providers`,
     `- [Dependencies](${page('/dependencies.md')}): the providers that the most tools rely on`,
     `- [All data as JSON](${page('/directory.json')}), source and data: ${SITE.repo}`,
@@ -73,7 +74,10 @@ export function categoryMarkdown(category: Category): string {
     '',
     `- Fully open source: ${figures.open} of ${figures.total}`,
     `- Self-hostable: ${figures.selfHostable} of ${figures.total}`,
-    ...figures.laws.map(({ law, count }) => `- Data within reach of ${md(law.short)}: ${count} of ${figures.total}`),
+    ...figures.laws.map(
+      ({ law, count }) =>
+        `- Data within reach of [${md(law.short)}](${page(markdownPath(lawPath(law.id)))}): ${count} of ${figures.total}`,
+    ),
     '',
     figuresNote(figures),
   ];
