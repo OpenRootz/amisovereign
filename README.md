@@ -45,7 +45,8 @@ sources only point to are marked as presumed and never count as fact.
   type, their facts in short, and figures that are the same from every perspective (open source, self-hostable, reach
   of each law). The introductions are in `src/lib/category-intros.ts`.
 - **Laws**: the laws that let a government compel access to data, whom they reach (`control` or `location`
-  triggers) and whether they count as foreign from your perspective.
+  triggers) and whether they count as foreign from your perspective; one page per law with the tools it can reach,
+  the path that leads to each and whether content or only metadata is exposed.
 - **Sanctions**: organisations on sanctions and restriction lists, grouped by the tools they affect.
 - **Dependencies**: the providers most tools rely on, split into infrastructure the tools run on (hosting, CDN,
   DNS, email delivery, …) and back-office sub-processors (support, analytics, development), plus the companies that

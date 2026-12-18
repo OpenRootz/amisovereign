@@ -12,6 +12,7 @@ import {
   toolCount,
   toolSummary,
 } from '../../lib/categories.ts';
+import { lawPath } from '../../lib/laws.ts';
 import type { Category } from '../../lib/types.ts';
 
 export function getStaticPaths() {
@@ -64,7 +65,7 @@ const listedTwice = sections.reduce((n, s) => n + s.tools.length, 0) > figures.t
     <ul class="cat-laws">
       {figures.laws.map(({ law, count }) => (
         <li>
-          <a href={`/laws/#${law.id}`}>{law.short}</a>
+          <a href={lawPath(law.id, count > 0 ? category.id : undefined)}>{law.short}</a>
           <span class="cat-law-count">
             {count} of {figures.total}
           </span>

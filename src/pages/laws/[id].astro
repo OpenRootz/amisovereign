@@ -1,0 +1,325 @@
+---
+// One law and every tool it can reach, with the path that leads there and what it exposes.
+import Base from '../../layouts/Base.astro';
+import PerspectiveBar from '../../components/PerspectiveBar.astro';
+import {
+  byRoute,
+  EXPOSES,
+  jurisdictionName,
+  LAW_LIMITS,
+  lawCounts,
+  lawJsonLd,
+  lawSummary,
+  lawTitle,
+  toolsUnder,
+  TRIGGER_TEXT,
+} from '../../lib/laws.ts';
+import { loadDataset } from '../../lib/load.ts';
+import type { Law } from '../../lib/types.ts';
+import { allViews } from '../../lib/views.ts';
+
+export function getStaticPaths() {
+  return Object.values(loadDataset().laws).map((law) => ({ params: { id: law.id }, props: { law } }));
+}
+
+const { law } = Astro.props as { law: Law };
+const ds = loadDataset();
+const tools = toolsUnder(law.id, Object.values(allViews()));
+const counts = lawCounts(tools);
+const sections = byRoute(tools);
+const summary = lawSummary(law, tools, ds);
+const categories = ds.categoryGroups
+  .map((g) => ({
+    name: g.name,
+    items: ds.categories
+      .filter((c) => c.group === g.id)
+      .map((c) => ({ ...c, n: tools.filter((t) => t.categories.includes(c.id)).length }))
+      .filter((c) => c.n > 0),
+  }))
+  .filter((g) => g.items.length > 0);
+---
+
+<Base title={lawTitle(law)} description={summary} jsonLd={lawJsonLd(law, summary)}>
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="/">Directory</a>
+    <span aria-hidden="true">/</span>
+    <a href="/laws/">Laws</a>
+    <span aria-hidden="true">/</span>
+    <span aria-current="page">{law.short}</span>
+  </nav>
+  <h1 class="law-title">{law.short}</h1>
+  <p class="lead">{law.summary}</p>
+  <PerspectiveBar />
+
+  <ul class="laws">
+    <li data-reach-jurisdiction={law.jurisdiction}>
+      <p class="law-name">
+        <strong>{law.name}</strong> <span class="trust-tag"></span>
+      </p>
+      <p class="muted">
+        {jurisdictionName(law, ds)} · {law.year}
+        {law.citation && <> · {law.citation}</>} · <a href={law.url}>Text of the law</a>
+      </p>
+      <p>
+        <strong>Applies to:</strong> {law.triggers.map((t) => TRIGGER_TEXT[t]).join('; ')}.
+      </p>
+      {law.notes && <p class="muted">{law.notes}</p>}
+    </li>
+  </ul>
+
+  <h2 id="tools">Tools it can reach</h2>
+  <ul class="stats sx-stats">
+    <li>
+      <strong>{counts.confirmed}</strong>
+      <span>of {Object.keys(ds.products).length} tools</span>
+    </li>
+    <li>
+      <strong>{counts.content}</strong>
+      <span>content exposed</span>
+    </li>
+    <li>
+      <strong>{counts.metadata}</strong>
+      <span>metadata only</span>
+    </li>
+    <li>
+      <strong>{counts.software}</strong>
+      <span>only the software's developer</span>
+    </li>
+  </ul>
+
+  <nav class="sx-nav" aria-label="On this page">
+    {sections.map((s) => (
+      <a href={`#${s.route}`}>
+        {s.heading}
+        <span class="sx-count" data-route={s.route}>
+          {s.tools.length}
+        </span>
+      </a>
+    ))}
+    <a href="#method">How to read this</a>
+  </nav>
+
+  <div class="law-filter">
+    <label for="law-category">Category</label>
+    <div class="select-wrap">
+      <select id="law-category" autocomplete="off">
+        <option value="">All categories</option>
+        {categories.map((g) => (
+          <optgroup label={g.name}>
+            {g.items.map((c) => (
+              <option value={c.id}>
+                {c.name} ({c.n})
+              </option>
+            ))}
+          </optgroup>
+        ))}
+      </select>
+    </div>
+    <span id="law-status" class="small muted" role="status"></span>
+    <a id="law-category-page" class="small" href="/categories/" hidden>
+      About this category
+    </a>
+  </div>
+
+  {sections.map((s) => (
+    <section class="sx-section law-route" aria-labelledby={s.route} data-route={s.route}>
+      <h2 id={s.route}>
+        {s.heading} <span class="sx-count">{s.tools.length}</span>
+      </h2>
+      <p class="sx-intro">{s.intro}</p>
+      <ul class="law-tools">
+        {s.tools.map((t) => (
+          <li data-c={t.categories.join(' ')}>
+            <a href={`/products/${t.id}/`}>{t.name}</a>
+            <span>
+              {t.path}
+              {t.more > 0 && <i>{` +${t.more} more ${t.more === 1 ? 'path' : 'paths'}`}</i>}
+            </span>
+            <b>{EXPOSES[t.exposes]}</b>
+          </li>
+        ))}
+      </ul>
+      <button type="button" class="btn btn-ghost law-all" hidden>
+        Show all {s.tools.length} tools
+      </button>
+    </section>
+  ))}
+
+  <section class="sx-section" aria-labelledby="method">
+    <h2 id="method">How to read this</h2>
+    <ul class="law-limits">
+      {LAW_LIMITS.map((l) => (
+        <li>{l}</li>
+      ))}
+    </ul>
+    <p>
+      <a href="/about/">How it works</a> explains the facts, verdicts and limits of the directory.
+    </p>
+  </section>
+</Base>
+
+<style is:global>
+  .law-title {
+    margin-top: 0.4rem;
+  }
+  .law-name {
+    margin-top: 0;
+  }
+  .law-filter {
+    display: none;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.8rem;
+    margin-top: 1.4rem;
+  }
+  [data-js] .law-filter {
+    display: flex;
+  }
+  .law-filter label {
+    font-weight: 550;
+  }
+  .law-filter .select-wrap,
+  .law-filter select {
+    max-width: 100%;
+  }
+  .law-route > h2 {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.3rem 0.6rem;
+  }
+  .law-tools {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    border-top: 1px solid var(--line);
+  }
+  .law-tools > li {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 4fr) 8.5rem;
+    align-items: baseline;
+    gap: 0.1rem 1.2rem;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid var(--line);
+    overflow-wrap: anywhere;
+  }
+  .law-tools > li[hidden] {
+    display: none;
+  }
+  /* Long lists start short; the button, or a category, shows the rest. */
+  [data-js] .law-tools:not([data-all]) > li:nth-child(n + 41) {
+    display: none;
+  }
+  .law-tools a {
+    font-weight: 550;
+  }
+  .law-tools span {
+    font-size: 0.9rem;
+    color: var(--text-2);
+  }
+  .law-tools i {
+    color: var(--muted);
+    font-style: normal;
+    white-space: nowrap;
+  }
+  .law-tools b {
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--muted);
+  }
+  .law-all {
+    margin-top: 0.9rem;
+  }
+  .law-limits {
+    max-width: 46rem;
+    padding-left: 1.2rem;
+  }
+  .law-limits li {
+    margin: 0.35rem 0;
+  }
+  @media (max-width: 46rem) {
+    .law-tools > li {
+      grid-template-columns: minmax(0, 1fr) auto;
+    }
+    .law-tools span {
+      grid-row: 2;
+      grid-column: 1 / -1;
+    }
+    .law-tools a {
+      padding: 0.15rem 0;
+    }
+  }
+</style>
+
+<script>
+  /** Rows shown before "Show all", as in the style above. */
+  const FIRST = 40;
+  const select = document.querySelector<HTMLSelectElement>('#law-category')!;
+  let categoryPage = document.querySelector<HTMLAnchorElement>('#law-category-page')!;
+  const status = document.querySelector<HTMLElement>('#law-status')!;
+  const sections = [...document.querySelectorAll<HTMLElement>('.law-route')].map((el) => ({
+    el,
+    list: el.querySelector<HTMLElement>('.law-tools')!,
+    rows: [...el.querySelectorAll<HTMLElement>('.law-tools > li')],
+    more: el.querySelector<HTMLButtonElement>('.law-all')!,
+    counts: document.querySelectorAll<HTMLElement>(
+      `.sx-nav [data-route="${el.dataset.route}"], .law-route[data-route="${el.dataset.route}"] .sx-count`,
+    ),
+    link: document.querySelector<HTMLElement>(`.sx-nav a[href="#${el.dataset.route}"]`)!,
+    expanded: false,
+  }));
+
+  function apply() {
+    const category = select.value;
+    let total = 0;
+    /** Tools whose data a confirmed path reaches: the figure on the category page. */
+    let data = 0;
+    for (const s of sections) {
+      let shown = 0;
+      for (const row of s.rows) {
+        row.hidden = category !== '' && !row.dataset.c!.split(' ').includes(category);
+        if (!row.hidden) shown++;
+      }
+      total += shown;
+      if (s.el.dataset.route !== 'software' && s.el.dataset.route !== 'possible') data += shown;
+      const all = category !== '' || s.expanded || s.rows.length <= FIRST;
+      s.list.toggleAttribute('data-all', all);
+      s.more.hidden = all;
+      s.counts.forEach((c) => (c.textContent = String(shown)));
+      s.el.hidden = s.link.hidden = shown === 0;
+    }
+    const tools = `${total} ${total === 1 ? 'tool' : 'tools'} in this category`;
+    status.textContent = !category ? '' : data < total ? `${tools}, ${data} with data in reach` : tools;
+    // A new element each time: client.ts remembers the first address of a link it has added the perspective to.
+    const link = categoryPage.cloneNode(true) as HTMLAnchorElement;
+    link.hidden = !category;
+    link.setAttribute('href', `/categories/${category ? `${category}/` : ''}`);
+    categoryPage.replaceWith(link);
+    categoryPage = link;
+  }
+
+  /** Keeps the category in the address, so a filtered list can be shared. */
+  function remember() {
+    const url = new URL(location.href);
+    if (select.value) url.searchParams.set('cat', select.value);
+    else url.searchParams.delete('cat');
+    history.replaceState(null, '', url.toString().replace(/%2C/g, ','));
+  }
+
+  select.addEventListener('change', () => {
+    apply();
+    remember();
+  });
+  // Picking a perspective rewrites the address.
+  document.addEventListener('perspective-chosen', remember);
+  for (const s of sections)
+    s.more.addEventListener('click', () => {
+      s.expanded = true;
+      apply();
+      s.rows[FIRST]?.querySelector('a')?.focus();
+    });
+
+  const asked = new URLSearchParams(location.search).get('cat');
+  if (asked && [...select.options].some((o) => o.value === asked)) select.value = asked;
+  apply();
+</script>
