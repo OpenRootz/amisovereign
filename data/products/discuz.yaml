@@ -3,6 +3,7 @@ name: "Discuz!"
 categories: [cms]
 types: [forum]
 kind: software
+operator: tencent-technology-beijing
 website: https://www.discuz.vip
 description: "Chinese self-hosted forum software."
 hosting: []
@@ -11,7 +12,7 @@ encryption: unknown
 open_source: none
 self_hostable: true
 data_export: unknown
-notes: "Originally developed by Comsenz, which Tencent acquired in 2010. The current operator of the project is not named in the sources, so none is recorded. Wikipedia lists the licence as proprietary, free for non-commercial use."
+notes: "Originally developed by Comsenz, which Tencent acquired in 2010. The DiscuzX repository page states '版权所有 © 2001-2026，合肥贰道网络科技有限公司、腾讯科技（北京）有限公司' (copyright held by Hefei Erdao Network Technology Co., Ltd. and Tencent Technology (Beijing) Co., Ltd.); Tencent Technology (Beijing) is recorded as operator. Wikipedia lists the licence as proprietary, free for non-commercial use."
 sources:
   - url: https://en.wikipedia.org/wiki/Discuz!
     updated_at: 2026-12-14

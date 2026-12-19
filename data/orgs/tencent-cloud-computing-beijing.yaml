@@ -1,0 +1,17 @@
+id: tencent-cloud-computing-beijing
+name: Tencent Cloud Computing (Beijing) Company Limited
+country: CN
+kind: company
+owners:
+  - org: tencent-holdings
+    share: "100% (held by the Group)"
+    certainty: confirmed
+    sources:
+      - url: https://static.www.tencent.com/uploads/2026/04/09/62d786fcf3d3c8cb7e54791ee95439ac.pdf
+        updated_at: 2026-12-19
+notes: "Listed among the principal subsidiaries in Tencent's 2025 annual report (RMB1,042,500,000 paid-in capital, 100% equity interest held by the Group). The Tencent Cloud Terms of Service name it as the provider of the services in the PRC service region."
+sources:
+  - url: https://static.www.tencent.com/uploads/2026/04/09/62d786fcf3d3c8cb7e54791ee95439ac.pdf
+    updated_at: 2026-12-19
+  - url: https://www.tencentcloud.com/document/product/301/9248
+    updated_at: 2026-12-19

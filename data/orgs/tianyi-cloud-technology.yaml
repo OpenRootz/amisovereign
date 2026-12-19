@@ -1,0 +1,24 @@
+id: tianyi-cloud-technology
+name: 天翼云科技有限公司 (Tianyi Cloud Technology Co., Ltd.)
+aliases: ["Tianyi Cloud Technology Co., Ltd."]
+country: CN
+kind: company
+restrictions:
+  - regime: us-dod-1260h
+    since: 2026-06-08
+    program: "Section 1260H list: Pentagon procurement ban. Listed as Tianyi Cloud Technology Co., Ltd."
+    sources:
+      - url: https://www.war.gov/News/Releases/Release/Article/4511232/dow-releases-list-of-chinese-military-companies-in-accordance-with-section-1260/
+        updated_at: 2026-12-19
+owners:
+  - org: china-telecom
+    share: "presumed majority (83.96% per company register data on a secondary source)"
+    certainty: presumed
+    sources:
+      - url: https://pitchhub.36kr.com/project/2279778434525062
+        updated_at: 2026-12-19
+website: https://www.ctyun.cn
+notes: "The ctyun.cn footer reads '©2026 天翼云科技有限公司版权所有' with ICP filing 京ICP备2021034386号 and carrier licence A2.B1.B2-20090001; the user agreement and privacy policy are not covered by the cited sources."
+sources:
+  - url: https://www.ctyun.cn/
+    updated_at: 2026-12-19

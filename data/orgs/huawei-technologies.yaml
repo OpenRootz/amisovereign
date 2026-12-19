@@ -10,6 +10,7 @@ restrictions:
       - url: https://www.bis.gov/entity-list
         updated_at: 2026-12-02
   - regime: us-ofac-cons
+    since: 2021-08-02
     program: "Non-SDN Chinese Military-Industrial Complex Companies List (EO 14032): ban on buying its securities"
     sources:
       - url: https://ofac.treasury.gov/consolidated-sanctions-list-non-sdn-lists
@@ -21,12 +22,22 @@ restrictions:
       - url: https://www.fcc.gov/supplychain/coveredlist
         updated_at: 2026-12-02
   - regime: us-dod-1260h
+    since: 2021-06-03
     program: "Section 1260H list: Pentagon procurement ban"
     sources:
       - url: https://www.war.gov/News/Releases/Release/Article/4511232/dow-releases-list-of-chinese-military-companies-in-accordance-with-section-1260/
         updated_at: 2026-12-02
-notes: "Operator of Huawei Cloud. Ownership by employees through a trade union holding is company-described but was not confirmed in the cited sources, so no owner is recorded."
+owners:
+  - org: huawei-investment-holding
+    share: "100%"
+    certainty: confirmed
+    sources:
+      - url: https://www-file.huawei.com/dam/asset/view/dec782afd1544f558c32fc76e3141334.pdf
+        updated_at: 2026-12-19
+notes: "Wholly owned by Huawei Investment & Holding Co., Ltd., which is owned by its employees through the Union of Huawei Investment & Holding Co., Ltd. and the founder, per the 2025 annual report."
 sources:
+  - url: https://www-file.huawei.com/dam/asset/view/dec782afd1544f558c32fc76e3141334.pdf
+    updated_at: 2026-12-19
   - url: https://www.huaweicloud.com/intl/en-us/global/
     updated_at: 2026-12-01
   - url: https://en.wikipedia.org/wiki/Huawei

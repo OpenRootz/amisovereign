@@ -12,7 +12,15 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Operator from the site copyright line and Shenzhen address. The site lists the affiliated brand WoSign; its browser-trust history is not covered here. Owner is not documented. No sub-processor list is published, so hosting is not recorded."
+notes: "Operator from the site copyright line and Shenzhen address. The site footer states that WoSign is a registered trademark of WoTrus CA Limited. Mozilla found in 2016 that WoSign had acquired full ownership of the CA StartCom without disclosing it and decided to distrust certificates with a notBefore date after 21 October 2016 chaining to the WoSign and StartCom roots; Google Chrome did the same from version 56. PCWorld reported in October 2016 that Qihoo 360 owned a majority stake in WoSign; the current owner is not stated in the cited sources. No sub-processor list is published, so hosting is not recorded."
 sources:
   - url: https://www.wotrus.com/
     updated_at: 2026-12-01
+  - url: https://www.wotrus.com/about/contact.html
+    updated_at: 2026-12-19
+  - url: https://blog.mozilla.org/security/2016/10/24/distrusting-new-wosign-and-startcom-certificates/
+    updated_at: 2026-12-19
+  - url: https://security.googleblog.com/2016/10/distrusting-wosign-and-startcom.html
+    updated_at: 2026-12-19
+  - url: https://www.pcworld.com/article/410640/certificate-policy-violations-force-reform-at-startcom-and-wosign.html
+    updated_at: 2026-12-19

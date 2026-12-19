@@ -1,6 +1,6 @@
 id: beijing-zhipu-huazhang-technology
-name: Beijing Zhipu Huazhang Technology Co., Ltd.
-aliases: ["Zhipu AI", "Z.ai", "Beijing Knowledge Atlas Technology Co., Ltd."]
+name: Beijing Zhipu Huazhang Technology Joint Stock Company Limited
+aliases: ["Beijing Zhipu Huazhang Technology Co., Ltd.", "Z.AI Co., Ltd.", "Knowledge Atlas Technology Joint Stock Company Limited", "Zhipu AI", "Z.ai", "Beijing Knowledge Atlas Technology Co., Ltd."]
 country: CN
 kind: company
 restrictions:
@@ -14,9 +14,15 @@ restrictions:
       - url: https://www.govinfo.gov/content/pkg/FR-2025-01-16/html/2025-00704.htm
         updated_at: 2026-12-17
 website: https://z.ai
-notes: "Listed on the US Entity List on 16 January 2025 with the aliases Zhipu AI and Beijing Knowledge Atlas Technology Co., Ltd.; the same rule lists six affiliates with Zhipu in their names (not recorded here). The company behind the Hong Kong stock listing (code 2513) is Knowledge Atlas Technology Joint Stock Company Limited, renamed Z.AI Co., Ltd. in July 2026; the cited sources do not state how it relates to this entity, so no owner is recorded."
+notes: "Established in 2019 as Beijing Zhipu Huazhang Technology Limited and converted into a joint stock company on 26 March 2025; its Hong Kong filings carry the Chinese name 北京智譜華章科技股份有限公司 throughout, with only the English name changed from Knowledge Atlas Technology Joint Stock Company Limited to Z.AI Co., Ltd. (July 2026). Stock code 2513. Named as the provider in the bigmodel.cn user agreement and privacy policy. The US Entity List rule of 16 January 2025 names it (aliases Zhipu AI, Beijing Knowledge Atlas Technology Co., Ltd.) and six affiliates with Zhipu in their names. A June 2026 HKEX announcement names Beijing Lianpai Technology Development Center (Limited Partnership), Zhuhai Hengqin Huihui and Zhideng partnerships and four individuals as a concert-party Controlling Shareholders Group holding 27.6% of the shares; no single owner is recorded."
 sources:
   - url: https://www.govinfo.gov/content/pkg/FR-2025-01-16/html/2025-00704.htm
     updated_at: 2026-12-17
   - url: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0601/2026060104110.pdf
     updated_at: 2026-12-17
+  - url: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0331/2026033101549.pdf
+    updated_at: 2026-12-19
+  - url: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0714/2026071400984.pdf
+    updated_at: 2026-12-19
+  - url: https://docs.bigmodel.cn/cn/terms/user-agreement.md
+    updated_at: 2026-12-19

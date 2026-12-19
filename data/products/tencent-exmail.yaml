@@ -3,7 +3,7 @@ name: Tencent Exmail
 categories: [mailbox]
 types: [email-provider]
 kind: service
-operator: tencent-holdings
+operator: shenzhen-tencent-computer-systems
 website: https://exmail.qq.com
 description: Business email service from Tencent for enterprises in China and abroad.
 hosting: [CN]
@@ -13,7 +13,7 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Tencent's general privacy statement says personal information is processed on servers located in the People's Republic of China, but that covers Tencent's corporate website, not Exmail. It also says 'We will store users personal information collected within mainland China within the territory', which covers only data collected in mainland China. The Exmail privacy guideline (2022-06-30, section 2.1) says '我们会按照法律法规规定，将在中国境内收集和产生的个人信息存储于中国境内' (personal information collected and generated in China is stored in China); it says nothing about data of users outside China. No Exmail sub-processor list is published. Hong Kong regions are mentioned only in third-party marketing text."
+notes: "Tencent's general privacy statement says personal information is processed on servers located in the People's Republic of China, but that covers Tencent's corporate website, not Exmail. It also says 'We will store users personal information collected within mainland China within the territory', which covers only data collected in mainland China. The Exmail privacy guideline (2022-06-30, section 2.1) says '我们会按照法律法规规定，将在中国境内收集和产生的个人信息存储于中国境内' (personal information collected and generated in China is stored in China); it says nothing about data of users outside China. The privacy guideline names Shenzhen Tencent Computer Systems Co., Ltd. as the provider. No Exmail sub-processor list is published. Hong Kong regions are mentioned only in third-party marketing text."
 sources:
   - url: https://www.tencent.com/en-us/esg/data-privacy.html
     updated_at: 2026-12-17

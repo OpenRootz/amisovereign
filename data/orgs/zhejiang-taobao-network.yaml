@@ -4,11 +4,15 @@ country: "CN"
 kind: company
 owners:
   - org: alibaba-group
-    share: "majority (Taobao listed among Alibaba Group businesses on alibabagroup.com; stake not stated)"
+    share: "control by contractual arrangements (VIE; equity held by other shareholders)"
     sources:
+      - url: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0520/2026052001340.pdf
+        updated_at: 2026-12-19
       - url: https://www.alibabagroup.com/en-US/about-taobao
         updated_at: 2026-12-05
-notes: "Named as a Taobao service provider in the Taobao privacy policy. Registered country not stated in that policy; CN assumed from the Chinese company name. Wikipedia says Taobao.com was registered in 2003 by Alibaba Cloud Computing (Beijing) Co., Ltd."
+notes: "Named as a Taobao service provider in the Taobao privacy policy. Registered country not stated in that policy; CN assumed from the Chinese company name. Alibaba Group's annual report (Form 20-F for the year to 31 March 2026) names it as a representative variable interest entity consolidated through contractual arrangements. Wikipedia says Taobao.com was registered in 2003 by Alibaba Cloud Computing (Beijing) Co., Ltd."
 sources:
+  - url: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0520/2026052001340.pdf
+    updated_at: 2026-12-19
   - url: https://terms.alicdn.com/legal-agreement/terms/suit_bu1_taobao/suit_bu1_taobao201703241622_61002.html
     updated_at: 2026-12-01

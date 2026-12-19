@@ -4,6 +4,7 @@ country: "CN"
 kind: company
 restrictions:
   - regime: us-ofac-cons
+    since: 2021-08-02
     program: "Non-SDN Chinese Military-Industrial Complex Companies List (EO 14032): ban on buying its securities"
     sources:
       - url: https://ofac.treasury.gov/consolidated-sanctions-list-non-sdn-lists

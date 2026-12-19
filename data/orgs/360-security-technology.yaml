@@ -1,0 +1,17 @@
+id: 360-security-technology
+name: 360 Security Technology Inc.
+aliases: ["三六零安全科技股份有限公司", "Qihoo 360"]
+country: CN
+kind: company
+restrictions:
+  - regime: us-dod-1260h
+    since: 2022-10-05
+    program: "Section 1260H list: Pentagon procurement ban. Listed as 360 Security Technology Inc. (Qihoo 360)"
+    sources:
+      - url: https://www.war.gov/News/Releases/Release/Article/4511232/dow-releases-list-of-chinese-military-companies-in-accordance-with-section-1260/
+        updated_at: 2026-12-19
+website: https://www.360.cn
+notes: "Chinese internet security company known as Qihoo 360. The Section 1260H list names 360 Security Technology Inc. with the alias Qihoo 360. The US Entity List names Qihoo 360 Technology Co. Ltd (since 5 June 2020, with Cayman Islands and Beijing addresses), the former US-listed holding company of the group, which is a separate legal entity."
+sources:
+  - url: https://www.war.gov/News/Releases/Release/Article/4511232/dow-releases-list-of-chinese-military-companies-in-accordance-with-section-1260/
+    updated_at: 2026-12-19
