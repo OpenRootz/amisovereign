@@ -1,13 +1,11 @@
 ---
 import Base from '../layouts/Base.astro';
+import { PAGES } from '../lib/page-meta.ts';
 import { issueUrl, mailUrl, OPERATOR, SITE } from '../site.ts';
 const { address } = OPERATOR;
 ---
 
-<Base
-  title="Contact"
-  description={`How to reach the people behind ${SITE.name}: corrections, missing tools, security.`}
->
+<Base title={PAGES.contact.title} description={PAGES.contact.description}>
   <article class="prose">
     <h1>Contact</h1>
     <p>

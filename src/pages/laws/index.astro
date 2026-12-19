@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import { PAGES } from '../../lib/page-meta.ts';
 import PerspectiveBar from '../../components/PerspectiveBar.astro';
 import { jurisdictionName, lawCounts, lawPath, toolsUnder, TRIGGER_TEXT } from '../../lib/laws.ts';
 import { loadDataset } from '../../lib/load.ts';
@@ -11,7 +12,7 @@ const laws = Object.values(ds.laws)
   .map((law) => ({ ...law, reached: lawCounts(toolsUnder(law.id, Object.values(allViews()))).confirmed }));
 ---
 
-<Base title="Laws" description="Laws that let governments compel access to data held by service providers.">
+<Base title={PAGES.laws.title} description={PAGES.laws.description}>
   <h1>Laws that reach data</h1>
   <p class="lead">
     These laws let a government compel a provider to hand over or give access to data. A law counts as foreign when its

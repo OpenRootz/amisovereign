@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import { PAGES } from '../lib/page-meta.ts';
 import { mailUrl, SITE } from '../site.ts';
 import { STALE_MONTHS } from '../lib/freshness.ts';
 import { loadDataset } from '../lib/load.ts';
@@ -10,7 +11,7 @@ const n = (x: number) => x.toLocaleString('en');
 const pct = (x: number, of = shares.documented) => `${Math.round((x / of) * 100)}%`;
 ---
 
-<Base title="How it works">
+<Base title={PAGES.about.title} description={PAGES.about.description}>
   <article class="prose">
     <h1>How it works</h1>
     <p>

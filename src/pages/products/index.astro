@@ -1,10 +1,19 @@
 ---
 // Every tool A–Z as plain links: the fallback when the directory cannot load more cards, and a full index for crawlers.
 import Base from '../../layouts/Base.astro';
+import { PAGES } from '../../lib/page-meta.ts';
 import { loadDataset } from '../../lib/load.ts';
 
 const ds = loadDataset();
 const products = Object.values(ds.products).sort((a, b) => a.name.localeCompare(b.name));
+// Tools that share a name (Alma, Augure, Zip) get their category, so each link says where it goes.
+const nameCount = new Map<string, number>();
+for (const p of products) nameCount.set(p.name.toLowerCase(), (nameCount.get(p.name.toLowerCase()) ?? 0) + 1);
+const categoryName = new Map(ds.categories.map((c) => [c.id, c.name]));
+const label = (p: (typeof products)[number]) =>
+  (nameCount.get(p.name.toLowerCase()) ?? 0) > 1 && p.categories[0]
+    ? `${p.name} (${categoryName.get(p.categories[0]) ?? p.categories[0]})`
+    : p.name;
 const groups = new Map<string, typeof products>();
 for (const p of products) {
   const first = p.name.charAt(0).toUpperCase();
@@ -13,7 +22,7 @@ for (const p of products) {
 }
 ---
 
-<Base title="All tools A–Z" description="Every tool in the directory, A–Z.">
+<Base title={PAGES.products.title} description={PAGES.products.description(products.length)}>
   <h1>All tools A–Z</h1>
   <p class="lead">
     {products.length} tools. To filter them and see verdicts for your perspective, use{' '}
@@ -30,7 +39,7 @@ for (const p of products) {
       <ul class="az-list">
         {ps.map((p) => (
           <li>
-            <a href={`/products/${p.id}/`}>{p.name}</a>
+            <a href={`/products/${p.id}/`}>{label(p)}</a>
           </li>
         ))}
       </ul>

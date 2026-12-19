@@ -1,6 +1,7 @@
 ---
 import '../styles/check.css';
 import Base from '../layouts/Base.astro';
+import { PAGES } from '../lib/page-meta.ts';
 import PerspectiveBar from '../components/PerspectiveBar.astro';
 import { inlineJson } from '../lib/json.ts';
 import { loadDataset } from '../lib/load.ts';
@@ -8,10 +9,7 @@ import { loadDataset } from '../lib/load.ts';
 const lawIds = Object.fromEntries(Object.values(loadDataset().laws).map((l) => [l.short, l.id]));
 ---
 
-<Base
-  title="Check my tools"
-  description="List the tools you use and see together which laws reach them, what they all depend on, which are hard to leave and what is not documented. Runs in your browser."
->
+<Base title={PAGES.check.title} description={PAGES.check.description}>
   <h1>Check my tools</h1>
   <p class="lead">
     List the tools you use and get one report: the laws that reach your data, sanctions listings, shared dependencies,

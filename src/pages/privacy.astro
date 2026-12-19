@@ -1,8 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
+import { PAGES } from '../lib/page-meta.ts';
 ---
 
-<Base title="Privacy">
+<Base title={PAGES.privacy.title} description={PAGES.privacy.description}>
   <article class="prose">
     <h1>Privacy</h1>
     <p>

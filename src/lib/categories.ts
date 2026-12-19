@@ -119,7 +119,7 @@ export function categoryPage(category: Category) {
     heading,
     title: `${heading}: owners, data location and legal reach`,
     description:
-      `${toolCount(figures.total)} compared by operator, owner, data location and the laws that reach them. ` +
+      `${toolCount(figures.total)} compared by operator, owner, data location and the laws that can reach them. ` +
       `${figures.open} fully open source, ${figures.selfHostable} self-hostable.`,
     intro: CATEGORY_INTROS[category.id] ?? category.description ?? '',
     figures,

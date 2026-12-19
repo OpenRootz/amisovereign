@@ -2,16 +2,14 @@
 // Every category in its group, with its number of tools: the way into the category pages.
 import '../../styles/category.css';
 import Base from '../../layouts/Base.astro';
+import { PAGES } from '../../lib/page-meta.ts';
 import { categoryGroups, categoryUrl, toolCount } from '../../lib/categories.ts';
 
 const groups = categoryGroups();
 const total = groups.reduce((n, g) => n + g.categories.length, 0);
 ---
 
-<Base
-  title="Categories"
-  description={`${total} categories of digital tools, from email and web hosting to payments and AI: who runs the tools, where their data is stored and which laws reach them.`}
->
+<Base title={PAGES.categories.title} description={PAGES.categories.description(total)}>
   <h1>Categories</h1>
   <p class="lead">
     Pick what you need a tool for. Each page introduces the category, shows how many of its tools are open source,
