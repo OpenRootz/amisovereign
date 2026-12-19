@@ -15,7 +15,7 @@ open_source: none
 self_hostable: false
 data_export: unknown
 related: [tableau-server]
-notes: "Tableau Cloud regions named in Tableau's security help page: Asia Pacific (Australia, India, Indonesia, Japan, Singapore, South Korea), Europe (Germany, Switzerland, UK), North America (Canada/Quebec, US-East, US-West). The customer picks a region at site setup and can migrate later through a migration request. Tableau Cloud is hosted on Salesforce Hyperforce; the underlying cloud provider per region is not stated. The Ireland (Dublin) region is listed in a January 2024 blog but the current help page maps it to Germany, so Ireland is not listed. Tableau Server, the on-premises option, is listed as a separate entry. Operator is the parent, Salesforce. Encryption and data export not confirmed."
+notes: "Tableau Cloud regions named in Tableau's security help page: Asia Pacific (Australia, India, Indonesia, Japan, Singapore, South Korea), Europe (Germany, Switzerland, UK), North America (Canada/Quebec, US-East, US-West). The customer picks a region at site setup and can migrate later through a migration request. Tableau Cloud is hosted on Salesforce Hyperforce; the underlying cloud provider per region is not stated. Tableau Server, the on-premises option, is listed as a separate entry. Operator is the parent, Salesforce. Encryption and data export not confirmed."
 sources:
   - url: https://help.tableau.com/current/online/en-us/to_security.htm
     updated_at: 2026-12-14

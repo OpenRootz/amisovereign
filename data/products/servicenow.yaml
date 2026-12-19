@@ -12,8 +12,10 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: open-format
-notes: "ServiceNow hosts customer instances in paired data centres across Asia, Australia, Europe, North America and South America (no country list). A 2020 press release names a UK pair (London, Newport) and an EU pair (Amsterdam, Dublin), and a Singapore protected platform on Azure in Singapore. The Advanced High Availability white paper (v20.1, July 2025) says production data is hosted in pairs of colocation facilities (38+) in regional pairs spanning those regions, with separate pairs for US Federal and Swiss banking customers; the instance stays within its regional pair. The text gives no country list (map only). Instance location is shown in the support portal and order forms, so countries cannot be stated generally and hosting is not recorded. ServiceNow says some of its own data centres will be sunset by end of 2028 with moves to hyperscalers. Lists export to Excel, CSV, JSON, XML and PDF."
+notes: "ServiceNow hosts customer instances in paired data centres across Asia, Australia, Europe, North America and South America (no country list). A June 2020 press release names a UK-sovereign pair (London, Newport) and an EU-sovereign pair (Amsterdam, Dublin). The Advanced High Availability white paper (v20.1, July 2025) says production data is hosted in pairs of colocation facilities (38+) in regional pairs spanning those regions, with separate pairs for US Federal and Swiss banking customers; the instance stays within its regional pair. The text gives no country list (map only). Instance location is shown in the support portal and order forms, so countries cannot be stated generally and hosting is not recorded. ServiceNow says some of its own data centres will be sunset by end of 2028 with moves to hyperscalers. Lists export to Excel, CSV, JSON, XML and PDF."
 sources:
+  - url: https://newsroom.servicenow.com/press-releases/details/2020/ServiceNow-Boosts-Data-Centre-Capacity-in-Europe-06-25-2020-12-00-AM/default.aspx
+    updated_at: 2026-12-19
   - url: https://en.wikipedia.org/wiki/ServiceNow
     updated_at: 2026-11-25
   - url: https://www.servicenow.com/docs/r/zurich/platform-administration/table-administration-and-data-management/c_ExportData.html

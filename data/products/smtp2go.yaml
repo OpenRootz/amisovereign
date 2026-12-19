@@ -21,7 +21,7 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Privacy page says EEA users' personal data is stored within the EEA, but gives no general hosting location. The homepage mentions a 'multi data center infrastructure' without naming locations, and a marketing flyer mentions US and European data centres without a stated customer storage location. The Worldwide Server Locations article says data centres in Chicago, Reston, Amsterdam and Sydney 'store your account information', that sign-up location sets the data centre and that customers may request Amsterdam, Sydney or US placement. The Sub-Processor List gives per-vendor data locations. Hosting is set to AU, NL, US as customer-choice, and AWS and Google are recorded as hosting dependencies."
+notes: "Privacy page says EEA users' personal data is stored within the EEA, but gives no general hosting location. The homepage mentions a 'multi data center infrastructure' without naming locations, and a marketing flyer mentions US and European data centres without a stated customer storage location. The Worldwide Server Locations article says data centres in Chicago, Reston, Amsterdam and Sydney 'store your account information', that sign-up location sets the data centre and that customers may request Amsterdam, Sydney or US placement. The Sub-Processor List names vendors and their purpose, with no location column; it lists Amazon Web Services and Google as cloud hosting (alongside Deft, CoreSite, Leaseweb, Linode, Vultr and Elastic Cloud). Hosting is set to AU, NL, US as customer-choice from the Worldwide Server Locations article, and AWS and Google are recorded as hosting dependencies."
 sources:
   - url: https://www.smtp2go.com/legal/
     updated_at: 2026-12-01

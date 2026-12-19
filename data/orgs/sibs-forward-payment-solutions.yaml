@@ -1,0 +1,18 @@
+id: sibs-forward-payment-solutions
+name: "SIBS - Forward Payment Solutions, S.A."
+country: PT
+kind: company
+owners:
+  - org: sibs
+    share: "100%"
+    certainty: confirmed
+    sources:
+      - url: https://www.corporate.sibs.com/wp-content/uploads/2026/06/RC_Grupo-SIBS_2025_Final.pdf
+        updated_at: 2026-12-19
+website: https://www.sibs.com
+notes: "Named as controller in the Multibanco privacy policy (registered office Alfrapark, Edifício E, Estrada de Alfragide, Amadora; NIPC 505.107.546). The SIBS group annual report 2025 lists SIBS FPS as a company of the SIBS group, responsible for payment processing and network management, with 100% held by SIBS SGPS, S.A."
+sources:
+  - url: https://www.multibanco.pt/politica-de-privacidade/
+    updated_at: 2026-12-19
+  - url: https://www.corporate.sibs.com/wp-content/uploads/2026/06/RC_Grupo-SIBS_2025_Final.pdf
+    updated_at: 2026-12-19

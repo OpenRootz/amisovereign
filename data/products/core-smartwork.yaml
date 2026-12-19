@@ -5,8 +5,13 @@ kind: service
 operator: core-smartwork-gmbh
 website: https://www.core-smartwork.com
 description: Employer communication and recruiting platform for finding and retaining staff.
-hosting: [AT]
+hosting: [AT, NL]
 dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: The privacy policy gives the server location as Azure Europe West.
+    sources: [{ url: https://www.core-smartwork.com/en/privacy-policy, updated_at: 2026-12-19 }]
   - org: microsoft
     role: analytics
     data: content
@@ -16,9 +21,11 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The English privacy policy says Clarity data is stored on Microsoft Azure servers in the United States and that backups are stored by Infotech EDV-Systeme GmbH in Austria. The location of the primary application servers is not stated. An earlier privacy page version said the server location was coming soon; the current page does not repeat that wording."
+notes: "The English privacy policy says Clarity data is stored on Microsoft Azure servers in the United States and that backups are stored by Infotech EDV-Systeme GmbH in Austria. The privacy policy also gives the server location as 'Azure Europe West' (Netherlands region), without saying which data it covers. An earlier privacy page version said the server location was coming soon; the current page does not repeat that wording."
 sources:
   - url: https://www.core-smartwork.com/de/impressum
     updated_at: 2026-11-30
   - url: https://www.core-smartwork.com/de/datenschutz
     updated_at: 2026-11-30
+  - url: https://www.core-smartwork.com/en/privacy-policy
+    updated_at: 2026-12-19

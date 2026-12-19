@@ -1,0 +1,18 @@
+id: rostec
+name: Rostec State Corporation
+aliases:
+  - Ростех
+  - Госкорпорация «Ростех»
+country: RU
+kind: company
+owners:
+  - org: government-of-russia
+    share: "100% (state corporation; Wikipedia lists the Federal Agency for State Property Management as owner)"
+    sources:
+      - url: https://en.wikipedia.org/wiki/Rostec
+        updated_at: 2026-12-19
+website: https://rostec.ru
+notes: "Russian state corporation established in 2007, headquartered in Moscow."
+sources:
+  - url: https://en.wikipedia.org/wiki/Rostec
+    updated_at: 2026-12-19

@@ -3,10 +3,10 @@ name: OpenTable, Inc.
 country: US
 kind: company
 owners:
-  - { org: booking-holdings, share: "100%" }
-notes: Acquired by the Priceline Group in 2014 (USD 2.6 billion). Priceline Group is now Booking Holdings (ticker change 2018). OpenTable is listed among Booking Holdings brands. Wholly-owned status not stated explicitly in the source; treated as subsidiary.
+  - { org: booking-holdings, share: "majority (stake not stated)" }
+notes: Acquired by the Priceline Group in 2014 (USD 2.6 billion). Priceline Group is now Booking Holdings (ticker change 2018). OpenTable is listed among Booking Holdings brands. Wikipedia lists Booking Holdings as parent; the stake is not stated.
 sources:
   - url: https://en.wikipedia.org/wiki/OpenTable
-    updated_at: 2026-11-25
+    updated_at: 2026-12-19
   - url: https://en.wikipedia.org/wiki/Booking_Holdings
-    updated_at: 2026-11-25
+    updated_at: 2026-12-19

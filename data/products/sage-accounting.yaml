@@ -17,6 +17,11 @@ dependencies:
     data: content
     notes: Listed as a sub-processor for Sage Business Cloud Accounting (USA).
     sources: [{ url: "https://web.archive.org/web/20251013100105/https://www.sage.com/en-gb/trust-security/privacy/customer-due-diligence/", updated_at: 2025-10-13 }]
+  - org: activecampaign
+    role: email-delivery
+    data: content
+    notes: Postmark (Sage Business Cloud Accounting, USA), used for sending invoices, payment reminders and customer statements.
+    sources: [{ url: "https://web.archive.org/web/20251013100105/https://www.sage.com/en-gb/trust-security/privacy/customer-due-diligence/", updated_at: 2025-10-13 }]
   - org: pendo
     role: analytics
     data: metadata

@@ -6,7 +6,7 @@ kind: service
 operator: absorb-software
 website: https://www.absorblms.com
 description: Cloud learning management system.
-hosting: [CA, US, IE, AU]
+hosting: [CA, US, IE, AU, CN]
 hosting_mode: customer-choice
 dependencies:
   - org: aws

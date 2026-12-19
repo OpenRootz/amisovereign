@@ -6,12 +6,16 @@ operator: fruux-gmbh
 website: https://fruux.com
 description: Calendar and contact sync service over CalDAV and CardDAV.
 hosting: [DE]
-dependencies: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://fruux.com/privacy/, updated_at: 2026-12-19 }]
 encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: open-format
-notes: "Security page: 'Our infrastructure is exclusively on servers within Germany'. The privacy text also names Amazon Web Services among providers without stating its role, so there is no dependency entry."
+notes: 'Security page: ''Our infrastructure is exclusively on servers within Germany''. The privacy policy names Amazon Web Services (AWS) as a trusted third party "which provides our technical infrastructure"; it does not state a region for it.'
 sources:
   - url: https://fruux.com/imprint
     updated_at: 2026-11-30
