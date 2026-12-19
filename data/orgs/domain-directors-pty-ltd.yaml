@@ -1,0 +1,19 @@
+id: domain-directors-pty-ltd
+name: Domain Directors Pty Ltd
+country: AU
+kind: company
+owners:
+  - org: team-internet-group
+    share: "100% (listed as a subsidiary of CentralNic Australia Pty Ltd, a Team Internet group company)"
+    sources:
+      - url: https://teaminternet.com/aim-rule-26/
+        updated_at: 2026-12-19
+website: https://www.iwantmyname.com
+notes: "Trades as IWANTMYNAME.COM; address PO Box 5515, Mordialloc VIC 3195, Australia in the privacy policy, where it is a joint controller with Team Internet Group PLC. Registered in Australia under 100 504 596 per the Team Internet subsidiary list."
+sources:
+  - url: https://www.iwantmyname.com/terms
+    updated_at: 2026-12-19
+  - url: https://www.iwantmyname.com/privacy
+    updated_at: 2026-12-19
+  - url: https://teaminternet.com/aim-rule-26/
+    updated_at: 2026-12-19

@@ -1,0 +1,15 @@
+id: nielsen-consumer-llc
+name: Nielsen Consumer LLC
+country: US
+kind: company
+owners:
+  - { org: niq-global-intelligence-plc, share: "majority (stake not stated)" }
+website: https://nielseniq.com
+notes: 'Named as data controller in the NIQ privacy notice (postal address NielsenIQ, 200 W Jackson Blvd, Chicago, IL 60606, USA) and in the copyright line "© 2026 Nielsen Consumer LLC" of the NIQ and Brandbank pages. Listed as a United States subsidiary of NIQ Global Intelligence plc in the subsidiaries exhibit of its 10-K.'
+sources:
+  - url: https://nielseniq.com/global/en/legal/privacy-policy/
+    updated_at: 2026-12-19
+  - url: https://nielseniq.com/global/en/about-us/brandbank/
+    updated_at: 2026-12-19
+  - url: https://www.sec.gov/Archives/edgar/data/2054696/000162828026012572/exhibit211-subsidiaries.htm
+    updated_at: 2026-12-19

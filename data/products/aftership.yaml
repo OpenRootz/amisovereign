@@ -24,9 +24,13 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "GDPR page says services run on Google Cloud and AWS infrastructure in the United States. Subprocessor list shows Alibaba Cloud (Hong Kong) used only for SMS in China."
+notes: "GDPR page says services run on Google Cloud and AWS infrastructure in the United States. Subprocessor list shows Alibaba Cloud (Hong Kong) used only for SMS in China. The terms of service define AfterShip as Automizely Pte. Ltd. (Singapore), and the end-user privacy policy gives a Singapore address for it; automizely.com now redirects to aftership.com."
 sources:
   - url: https://aftership.com/legal/gdpr
     updated_at: 2026-12-01
   - url: https://aftership.com/legal/privacy-for-end-users
     updated_at: 2026-12-01
+  - url: https://web.archive.org/web/20261207213509/https://www.aftership.com/legal/terms-of-service
+    updated_at: 2026-12-07
+  - url: https://web.archive.org/web/20261113164936/https://www.aftership.com/legal/privacy-for-end-users
+    updated_at: 2026-11-13

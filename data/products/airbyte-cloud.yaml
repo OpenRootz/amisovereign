@@ -19,3 +19,5 @@ notes: "Region is chosen per workspace (US or EU). The control plane runs in the
 sources:
   - url: https://airbyte.com/security
     updated_at: 2026-11-25
+  - url: https://airbyte.com/company/terms
+    updated_at: 2026-12-19

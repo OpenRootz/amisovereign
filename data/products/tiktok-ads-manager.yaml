@@ -17,7 +17,7 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "TikTok's parent company ByteDance is incorporated in the Cayman Islands but has its operating headquarters in Beijing, China; Chinese state-linked funds hold a 1% golden share in one of its Chinese subsidiaries. Hosting from TikTok's general privacy policy (servers in the United States, Malaysia and Singapore); it does not name advertising-specific storage. Oracle's cloud role is reported by Wikipedia for US user traffic; TikTok USDS Joint Venture (2026) owns the US business with Oracle holding 15%. EEA and UK controllers are TikTok Technology Limited (Ireland) and TikTok Information Technologies UK Limited."
+notes: "TikTok's parent company ByteDance is incorporated in the Cayman Islands but has its operating headquarters in Beijing, China; Chinese state-linked funds hold a 1% golden share in one of its Chinese subsidiaries. Hosting from TikTok's general privacy policy (servers in the United States, Malaysia and Singapore); it does not name advertising-specific storage. Oracle's cloud role is reported by Wikipedia for US user traffic; TikTok USDS Joint Venture (2026) owns the US business with Oracle holding 15%. EEA and UK controllers are TikTok Technology Limited (Ireland) and TikTok Information Technologies UK Limited. TikTok's global terms say the contract is with TikTok Pte. Ltd. (Singapore); US users contract with TikTok USDS Joint Venture LLC."
 sources:
   - url: https://www.tiktok.com/legal/page/global/privacy-policy/en
     updated_at: 2026-12-01
@@ -25,3 +25,5 @@ sources:
     updated_at: 2026-12-01
   - url: https://en.wikipedia.org/wiki/ByteDance
     updated_at: 2026-12-18
+  - url: https://www.tiktok.com/legal/page/row/terms-of-service/en
+    updated_at: 2026-12-19

@@ -3,7 +3,7 @@ name: Libro
 categories: [hospitality]
 types: [restaurant-reservations]
 kind: service
-operator: opentable
+operator: application-libro-inc
 website: https://www.libroreserve.com
 description: Montreal-based restaurant reservation and table-management platform.
 hosting: [US, CA]
@@ -12,7 +12,7 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Acquired by OpenTable (Booking Holdings) on 20 April 2026; continues as a standalone brand with infrastructure and security integration planned in phases. Libro's terms of service name the legal entity as Application Libro Inc., a Quebec corporation based in Montreal; OpenTable is recorded as operator following the acquisition. The privacy policy says data is stored in data centers located in the United States and Canada, which sets hosting to US and CA; it names cloud computing and hosting providers only generically, and no hosting provider is named. No sub-processor list is published."
+notes: "Acquired by OpenTable (Booking Holdings) on 20 April 2026; continues as a standalone brand with infrastructure and security integration planned in phases. Libro's terms of service name the legal entity as Application Libro Inc., a Quebec corporation based in Montreal; it is owned by OpenTable following the acquisition. The privacy policy says data is stored in data centers located in the United States and Canada, which sets hosting to US and CA; it names cloud computing and hosting providers only generically, and no hosting provider is named. No sub-processor list is published."
 sources:
   - url: https://www.globenewswire.com/news-release/2026/04/20/3277506/0/en/opentable-acquires-canadian-reservation-platform-libro-expanding-presence-in-quebec-and-beyond.html
     updated_at: 2026-12-17

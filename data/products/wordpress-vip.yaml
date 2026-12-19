@@ -4,7 +4,7 @@ brands: [VIP]
 categories: [hosting]
 types: [managed-wordpress]
 kind: service
-operator: automattic
+operator: wpvip-inc
 website: https://wpvip.com
 description: Enterprise managed hosting and platform for WordPress sites, run by Automattic.
 hosting: [NL, US]
@@ -33,3 +33,7 @@ sources:
     updated_at: 2026-12-02
   - url: https://wpvip.com/faq/
     updated_at: 2026-12-05
+  - url: https://wpvip.com/terms-of-service/
+    updated_at: 2026-12-19
+  - url: https://wpvip.com/privacy/
+    updated_at: 2026-12-19

@@ -1,5 +1,6 @@
 id: fieldwire
-name: Fieldwire, Inc.
+name: "Hilti Fieldwire, Inc."
+aliases: ["Fieldwire, Inc."]
 country: US
 kind: company
 owners:
@@ -11,3 +12,5 @@ sources:
     updated_at: 2026-11-25
   - url: https://www.hilti.ae/content/hilti/META/AE/en/company/media-relations/press-releases/fieldwire.html
     updated_at: 2026-12-17
+  - url: https://www.fieldwire.com/privacy-notice/
+    updated_at: 2026-12-19

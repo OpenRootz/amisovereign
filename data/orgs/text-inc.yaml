@@ -1,0 +1,13 @@
+id: text-inc
+name: Text, Inc.
+country: US
+kind: company
+owners:
+  - { org: text-sa, share: "majority (stake not stated)" }
+website: https://www.text.com
+notes: 'Text S.A.''s about page lists "US subsidiary Text, Inc." with the U.S. office at 101 Arch Street, 8th Floor, Boston MA 02110. The LiveChat privacy policy names Text, Inc. as the Data Controller at that address.'
+sources:
+  - url: https://www.text.com/about/
+    updated_at: 2026-12-19
+  - url: https://www.livechat.com/legal/privacy-policy/
+    updated_at: 2026-12-19

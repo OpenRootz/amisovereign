@@ -15,9 +15,13 @@ open_source: full
 license: BSD-3-Clause
 self_hostable: true
 data_export: open-format
-notes: The GitHub page names Nebulab as main contributor and director and lists Super Good Software as an ambassador.
+notes: "The GitHub page names Nebulab as main contributor and director and lists Super Good Software as an ambassador. The solidus.io privacy policy (updated August 2023) names Nebulab, Inc. (Delaware, US) as owner and data controller of the website; nebulab.com names Nebulab S.r.l. (Pescara)."
 sources:
   - url: https://solidus.io/
     updated_at: "2026-12-17"
   - url: https://github.com/solidusio/solidus
     updated_at: "2026-12-17"
+  - url: https://solidus.io/privacy-policy
+    updated_at: 2026-12-19
+  - url: https://github.com/solidusio/solidus/blob/main/GOVERNANCE.md
+    updated_at: 2026-12-19

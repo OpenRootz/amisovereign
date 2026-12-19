@@ -1,5 +1,6 @@
 id: podium
-name: "Podium Inc."
+name: "Podium Corporation, Inc."
+aliases: ["Podium Inc."]
 country: US
 kind: company
 website: https://www.podium.com
@@ -7,3 +8,5 @@ notes: "Private; headquartered in Lehi, Utah; venture-backed (Accel, Summit Part
 sources:
   - url: https://en.wikipedia.org/wiki/Podium_(company)
     updated_at: 2026-11-25
+  - url: https://legal.podium.com/
+    updated_at: 2026-12-19

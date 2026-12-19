@@ -3,7 +3,7 @@ name: "Satispay"
 categories: [payments]
 types: [payment-method]
 kind: service
-operator: satispay-spa
+operator: satispay-europe-sa
 website: https://www.satispay.com
 description: "Italian mobile payment app for payments and money transfers between consumers and merchants."
 hosting: []
@@ -12,7 +12,9 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Founder-controlled via a holding (Momentum S.p.A.). The consumer privacy policy names no hosting provider or storage location, and no Satispay sub-processor list is published. A help-centre article on Tessere says card-scan data is stored on servers in the EU; this covers one feature only, not the app's customer data as a whole. The 'How do you keep my data' article names no location and points to the privacy policy. Hosting is not recorded."
+notes: "Payment services are provided by Satispay Europe S.A. (Luxembourg) per the Satispay legal hub. The Italian company Satispay S.p.A. is founder-controlled via a holding (Momentum S.p.A.). The consumer privacy policy names no hosting provider or storage location, and no Satispay sub-processor list is published. A help-centre article on Tessere says card-scan data is stored on servers in the EU; this covers one feature only, not the app's customer data as a whole. The 'How do you keep my data' article names no location and points to the privacy policy. Hosting is not recorded."
 sources:
   - url: https://en.ilsole24ore.com/art/satispay-capital-increase-of-up-to-120-million-AIpOnfbD
     updated_at: 2026-12-01
+  - url: https://www.satispay.com/it-it/legal-hub/
+    updated_at: 2026-12-19

@@ -1,0 +1,15 @@
+id: dynamic-yield-ltd
+name: Dynamic Yield Ltd.
+country: IL
+kind: company
+owners:
+  - { org: mastercard, share: "majority (stake not stated)" }
+website: https://www.dynamicyield.com
+notes: 'Privacy notice: "This Privacy Notice (the “Notice”) is provided by Dynamic Yield Ltd.", postal address One Tower, Abba Hillel Silver Rd 21, Ramat Gan, Israel; it shares data with "subsidiaries and affiliates that are part of the Mastercard group of companies". Mastercard completed its acquisition of Dynamic Yield in April 2022. The UK company Dynamic Yield UK Limited (09099120) lists Mastercard/Europay U.K. Limited as its person with significant control.'
+sources:
+  - url: https://web.archive.org/web/20261005233256/https://www.mastercard.com/global/en/dynamic-yield-privacy-policy.html
+    updated_at: 2026-10-05
+  - url: https://www.businesswire.com/news/home/20220404005316/en/Mastercard-Strengthens-Consumer-Engagement-Services-With-Close-of-Dynamic-Yield-Acquisition
+    updated_at: 2026-12-19
+  - url: https://find-and-update.company-information.service.gov.uk/company/09099120/persons-with-significant-control
+    updated_at: 2026-12-19

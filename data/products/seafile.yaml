@@ -3,7 +3,7 @@ name: "Seafile"
 categories: [cloud-storage]
 types: [cloud-storage]
 kind: software
-operator: seatable
+operator: seacloud-labs-pte-ltd
 website: https://www.seafile.com
 description: "File sync and share server for self-hosting, with a community and a professional edition."
 hosting: []
@@ -23,3 +23,9 @@ sources:
     updated_at: 2026-12-18
   - url: https://www.seafile.com/en/download/
     updated_at: 2026-12-18
+  - url: https://www.seafile.com/en/terms_of_service/
+    updated_at: 2026-12-19
+  - url: https://www.seafile.com/en/privacy_policy/
+    updated_at: 2026-12-19
+  - url: https://www.seafile.com/en/about/
+    updated_at: 2026-12-19

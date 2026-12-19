@@ -1,9 +1,12 @@
 id: bonfire-com
-name: "Bonfire.com"
+name: "Bonfire Funds, Inc."
+aliases: [Bonfire.com]
 country: US
 kind: company
 website: https://www.bonfire.com
-notes: 'The site footer says "Based in Richmond, VA". The legal company name and owner are not stated.'
+notes: 'The site footer says "Based in Richmond, VA". The privacy policy is issued by Bonfire Funds, Inc. (doing business as Bonfire and Bonfire Pro). Owner not stated in the cited sources.'
 sources:
   - url: https://www.bonfire.com/
     updated_at: 2026-12-14
+  - url: https://www.bonfire.com/privacy-policy/
+    updated_at: 2026-12-19

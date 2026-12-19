@@ -37,4 +37,6 @@ sources:
     note: archived snapshot
   - url: https://www.sage.com/en-gb/trust-security/privacy/customer-due-diligence/
     updated_at: 2026-12-17
+  - url: https://en.wikipedia.org/wiki/Sage_Accounting
+    updated_at: 2026-12-19
 notes: "Hosting is set by the customer's country, not chosen. The UK due-diligence page  lists Sage Business Cloud Accounting on AWS with data hosted in Ireland (Amazon Web Services, Inc., USA, hosting in Ireland), and also lists Cloudflare, Pendo, Postmark (email) and Twilio SendGrid (all USA) as sub-processors. The Canada, South Africa and US pages list AWS hosting in the USA."

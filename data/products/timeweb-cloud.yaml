@@ -4,7 +4,7 @@ brands: [Timeweb]
 categories: [hosting]
 types: [cloud-platform, servers]
 kind: service
-operator: timeweb
+operator: timeweb-cloud-llc
 website: https://timeweb.cloud
 description: Russian cloud and hosting provider with virtual servers and managed hosting.
 hosting: []
@@ -21,3 +21,5 @@ sources:
     updated_at: 2026-12-17
   - url: https://www.timeweb.com/en/
     updated_at: 2026-12-02
+  - url: https://timeweb.cloud/legal
+    updated_at: 2026-12-19

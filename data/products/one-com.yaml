@@ -4,7 +4,7 @@ brands: [group.ONE]
 categories: [dns, hosting]
 types: [domain-registrar, web-hosting]
 kind: service
-operator: one-com
+operator: group-one
 website: https://www.one.com
 description: Danish domain registrar and web hosting provider, part of the group.ONE group.
 hosting: [EU]
@@ -21,3 +21,5 @@ sources:
     updated_at: 2026-11-26
   - url: https://www.one.com/en/help
     updated_at: 2026-11-26
+  - url: https://www.one.com/en-gb/legal/terms/
+    updated_at: 2026-12-19

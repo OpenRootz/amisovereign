@@ -23,7 +23,7 @@ data_export: unknown
 notes: "The privacy page says encrypted cloud copies are hosted 'in the region closest to you (in the EU by default)', and that OVH and DigitalOcean host storage and servers; the regions are not listed in full, so hosting is not recorded. Transfers are peer-to-peer between browsers, so files are normally not stored on servers; only files the user uploads to the cloud option are stored, and no location is stated for those. No sub-processor list is published."
 sources:
   - url: https://terashare.net/en/privacy
-    updated_at: 2026-12-02
+    updated_at: 2026-12-19
   - url: https://terashare.net/privacy
     updated_at: 2026-12-02
   - url: "https://terashare.net/en/technology"

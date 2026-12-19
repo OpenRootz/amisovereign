@@ -1,0 +1,15 @@
+id: plum-io-inc
+name: Plum.io Inc.
+country: CA
+kind: company
+owners:
+  - org: phenom
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://www.phenom.com/blog/phenom-acquires-plum
+        updated_at: 2026-12-19
+website: https://www.plum.io
+notes: "Kitchener, Ontario address in the Plum privacy policy. Acquired by Phenom per a Phenom announcement dated 28 April 2026."
+sources:
+  - url: https://legal.plum.io/privacy
+    updated_at: 2026-12-19

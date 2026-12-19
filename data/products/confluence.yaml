@@ -19,9 +19,15 @@ open_source: none
 self_hostable: false
 data_export: unknown
 related: [confluence-data-center]
-notes: "Atlassian data residency (Jira and Confluence): pinned data can be placed in US, EU, Germany, UK, Switzerland, Canada, Australia, Japan, Singapore, South Korea or India (AWS regions: US East/West, Frankfurt, Dublin, London, Zurich, Canada Central, Sydney, Tokyo, Singapore, Seoul, Mumbai); the default 'Global' setting is dynamically placed in any AWS region. Hosting lists the countries of the pinnable regions (IE for the EU option via Dublin). Self-hosted Confluence Data Center is listed as a separate entry. Encryption and export are not documented."
+notes: "Atlassian data residency (Jira and Confluence): pinned data can be placed in US, EU, Germany, UK, Switzerland, Canada, Australia, Japan, Singapore, South Korea or India (AWS regions: US East/West, Frankfurt, Dublin, London, Zurich, Canada Central, Sydney, Tokyo, Singapore, Seoul, Mumbai); the default 'Global' setting is dynamically placed in any AWS region. Hosting lists the countries of the pinnable regions (IE for the EU option via Dublin). Self-hosted Confluence Data Center is listed as a separate entry. Encryption and export are not documented. Atlassian's legal notice names Atlassian Pty Ltd (Australia) as service provider, and its privacy policy names Atlassian Pty Ltd and Atlassian, Inc. as controllers; the operator is recorded as the group parent, Atlassian Corporation."
 sources:
   - url: https://www.atlassian.com/legal/sub-processors
     updated_at: 2026-11-25
   - url: https://support.atlassian.com/security-and-access-policies/docs/understand-data-residency/
     updated_at: 2026-11-26
+  - url: https://en.wikipedia.org/wiki/Atlassian
+    updated_at: 2026-12-19
+  - url: https://www.atlassian.com/legal/impressum
+    updated_at: 2026-12-19
+  - url: https://www.atlassian.com/legal/privacy-policy
+    updated_at: 2026-12-19

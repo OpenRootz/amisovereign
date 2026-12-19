@@ -17,9 +17,13 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Part of the K-12 business sold to Francisco Partners in 2021. Follett-hosted Destiny runs on Microsoft Azure (since 2020 per vendor pages: Follett's cloud page and 2020 release). The Azure region or country is not published, and the Follett Data Security page names no region or sub-processor list, so hosting is not recorded."
+notes: "Part of the K-12 business sold to Francisco Partners in 2021. Follett-hosted Destiny runs on Microsoft Azure (since 2020 per vendor pages: Follett's cloud page and 2020 release). The Azure region or country is not published, and the Follett Data Security page names no region or sub-processor list, so hosting is not recorded. The Destiny end user terms name Follett School Solutions, LLC as the company; the follettsoftware.com privacy policy names Follett Software, LLC."
 sources:
   - url: https://shawlocal.com/northwest-herald/news/local/2021/09/02/mchenry-based-follett-school-solutions-sold-to-new-private-equity-owner
     updated_at: 2026-11-25
   - url: https://follettsoftware.com/cloud-hosting/
     updated_at: 2026-11-26
+  - url: https://customers.follettsoftware.com/_files/fsc/file/cms/DestinyEndUserTerms.pdf
+    updated_at: 2026-12-19
+  - url: https://follettsoftware.com/privacy-policy/
+    updated_at: 2026-12-19

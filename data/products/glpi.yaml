@@ -17,6 +17,8 @@ notes: "Open source. Teclib' is the developer and also runs GLPI Network."
 dependencies: []
 sources:
   - url: https://www.glpi-project.org/en/about-us/
-    updated_at: 2026-12-01
+    updated_at: 2026-12-19
   - url: https://github.com/glpi-project/glpi
     updated_at: 2026-12-18
+  - url: https://www.glpi-project.org/en/privacy-policy/
+    updated_at: 2026-12-19

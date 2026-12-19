@@ -3,7 +3,7 @@ name: Sendheap
 categories: [marketing, email-sending]
 types: [shop-marketing, newsletter]
 kind: service
-operator: tekrom-teknoloji
+operator: sendheap-yazilim-as
 website: https://www.sendheap.com
 description: Omnichannel marketing automation SaaS for e-commerce sites that sends email, SMS, WhatsApp and push messages on order and cart events.
 hosting: []
@@ -17,4 +17,4 @@ sources:
   - url: https://www.sendheap.com/hakkimizda
     updated_at: 2026-12-02
   - url: https://www.sendheap.com/kvkk-aydinlatma-metni
-    updated_at: 2026-12-02
+    updated_at: 2026-12-19

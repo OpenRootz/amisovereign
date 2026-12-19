@@ -3,18 +3,22 @@ name: Act-On
 categories: [marketing, email-sending]
 types: [marketing-automation, newsletter]
 kind: service
-operator: banzai-international
+operator: act-on-software-inc
 website: https://www.act-on.com
-description: Marketing automation and email marketing platform, acquired by Banzai in 2025.
+description: Marketing automation and email marketing platform, headquartered in Portland, Oregon.
 hosting: []
 dependencies: []
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Wikipedia says Boston Capital Ventures acquired Act-On in February 2024. No other source confirms this, so the claim is treated as unconfirmed; the 2025 Banzai deal is documented. The privacy policy (act-on.com/privacy-policy/) says 'All information processed by us may be transferred, processed, and stored anywhere in the world', which names no location. An Act-On GDPR FAQ says it keeps a sub-processor list and a Data Processing Addendum, neither stating a hosting location. An older 2014 security PDF is reported to name the US, Germany and Ireland, but this is not confirmed. Hosting is not recorded."
+notes: "Wikipedia says Boston Capital Ventures acquired Act-On in February 2024; the other cited sources state no owner. A planned 2025 acquisition by Banzai International was terminated in June 2025. The privacy policy (act-on.com/privacy-policy/) says 'All information processed by us may be transferred, processed, and stored anywhere in the world', which names no location. An Act-On GDPR FAQ says it keeps a sub-processor list and a Data Processing Addendum, neither stating a hosting location. Hosting is not recorded."
 sources:
   - url: https://www.geekwire.com/2025/banzai-to-buy-act-on-software-for-53-2m-in-latest-acquisition-for-seattle-marketing-tech-company/
     updated_at: 2026-12-01
   - url: https://www.demandgenreport.com/industry-news/news-brief/banzai-international-acquires-act-on-software/48816/
     updated_at: 2026-12-01
+  - url: https://act-on.com/privacy-policy/
+    updated_at: 2026-12-19
+  - url: https://siliconflorist.com/2025/06/16/act-off-act-on-acquisition-by-banzai-is-no-more/
+    updated_at: 2026-12-19

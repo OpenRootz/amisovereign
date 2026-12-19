@@ -1,5 +1,6 @@
 id: tradedoubler-ab
-name: TradeDoubler AB
+name: "NYORDA AB"
+aliases: ["TradeDoubler AB"]
 country: SE
 kind: company
 owners:
@@ -14,3 +15,5 @@ notes: "Founded in Stockholm in 1999, listed on Nasdaq Stockholm since 2005 (Wik
 sources:
   - url: https://en.wikipedia.org/wiki/Tradedoubler
     updated_at: 2026-12-01
+  - url: https://www.tradedoubler.com/en/privacy-policy/
+    updated_at: 2026-12-19

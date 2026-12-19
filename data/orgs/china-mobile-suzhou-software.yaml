@@ -1,0 +1,16 @@
+id: china-mobile-suzhou-software
+name: 中移（苏州）软件技术有限公司 (China Mobile (Suzhou) Software Technology Co., Ltd.)
+country: CN
+kind: company
+owners:
+  - org: china-mobile-communications-group
+    share: "presumed majority (described on a China Mobile article as a China Mobile subsidiary set up in 2014; the controlling China Mobile entity and the stake are not stated)"
+    certainty: presumed
+    sources:
+      - url: http://www.sasac.gov.cn/n4470048/n13461446/n15390485/n15769618/c27765596/content.html
+        updated_at: 2026-12-19
+website: https://ecloud.10086.cn
+notes: "Described as a China Mobile subsidiary (set up 2014) that has run the Mobile Cloud (移动云) business since 2019 under the name China Mobile Cloud Capability Centre (中国移动云能力中心)."
+sources:
+  - url: http://www.sasac.gov.cn/n4470048/n13461446/n15390485/n15769618/c27765596/content.html
+    updated_at: 2026-12-19

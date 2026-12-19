@@ -22,7 +22,7 @@ data_export: unknown
 notes: "Regions: US, EU and Australia. Self-serve sign-up offers US or EU, and Australia is set up by contract with sales. The Sinch sub-processor list places Mailgun's EU hosting on Google Cloud in Belgium (europe-west1), US hosting in Oregon and N. Virginia, and Australia in Sydney (effective 2026-11-10). Mailgun's own pages name regions but not countries. Account data is global, while message data, event logs, analytics and backups stay in the chosen region. Mailgun Technologies Inc. (US) provides support and can access data. Owned by Sinch since 2021 (bought from Thoma Bravo as part of Pathwire)."
 sources:
   - url: https://sinch.com/news/sinch-acquires-mailgun-and-mailjet/
-    updated_at: 2026-11-25
+    updated_at: 2026-12-19
   - url: https://www.mailgun.com/blog/company/sinch-to-acquire-pathwire/
     updated_at: 2026-11-25
   - url: https://www.mailgun.com/regions

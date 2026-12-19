@@ -1,0 +1,18 @@
+id: logik-systems-inc
+name: Logik Systems, Inc.
+country: US
+kind: company
+owners:
+  - org: reveal-data
+    share: "presumed majority (named as a U.S. subsidiary of Reveal Data Corporation; stake not stated)"
+    certainty: presumed
+    sources:
+      - url: https://www.revealdata.com/privacy-policy
+        updated_at: 2026-12-19
+website: https://www.logikcull.com
+notes: "Owner and operator of the Logikcull website and service per its privacy policy; San Francisco contact address. Reveal acquired Logikcull in August 2023."
+sources:
+  - url: https://www.logikcull.com/privacy-policy
+    updated_at: 2026-12-19
+  - url: https://www.logikcull.com/terms-of-use
+    updated_at: 2026-12-19

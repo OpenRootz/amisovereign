@@ -1,0 +1,16 @@
+id: satispay-europe-sa
+name: Satispay Europe S.A.
+country: LU
+kind: company
+owners:
+  - org: satispay-spa
+    share: "presumed majority (provides Satispay payment services under the Satispay brand per the Satispay legal hub; the group link is not stated)"
+    certainty: presumed
+    sources:
+      - url: https://www.satispay.com/it-it/legal-hub/
+        updated_at: 2026-12-19
+website: https://www.satispay.com
+notes: "The Satispay legal hub states that payment services are provided by Satispay Europe S.A., registered as an electronic money institution with the Commission de Surveillance du Secteur Financier (no. W00000010) and in the Luxembourg commercial register (no. B229149), registered office 53 Boulevard Royal, L-2449 Luxembourg. Shareholders are not stated in the cited sources."
+sources:
+  - url: https://www.satispay.com/it-it/legal-hub/
+    updated_at: 2026-12-19
