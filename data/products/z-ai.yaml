@@ -1,0 +1,22 @@
+id: z-ai
+name: Z.ai
+brands: [Z.ai Chat, Z.ai API]
+categories: [ai]
+types: [ai-assistant, ai-models]
+kind: service
+operator: jingsheng-hengxing-technology
+website: https://z.ai
+description: Hosted AI assistant and API for the GLM models.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [glm]
+notes: "The terms of use and privacy policy name Jingsheng Hengxing Technology Pte. Ltd. (Singapore) as the contracting party and controller. The privacy policy says the Services are generally provided from Singapore and personal data is generally processed in Singapore; it names no storage location. The Chinese service bigmodel.cn is provided by Beijing Zhipu Huazhang Technology Joint Stock Company Limited."
+sources:
+  - url: https://docs.z.ai/legal-agreement/terms-of-use
+    updated_at: 2026-12-19
+  - url: https://docs.z.ai/legal-agreement/privacy-policy
+    updated_at: 2026-12-19

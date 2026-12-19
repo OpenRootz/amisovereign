@@ -1,6 +1,6 @@
 id: glm
 name: GLM
-brands: [GLM-5.3, GLM-5.2, GLM-5, GLM-4.7, Z.ai]
+brands: [GLM-5.3, GLM-5.2, GLM-5, GLM-4.7]
 categories: [ai]
 types: [ai-models]
 kind: software
@@ -13,11 +13,14 @@ encryption: unknown
 self_hostable: true
 data_export: unknown
 open_source: none
-notes: "GLM-5.3 (753 billion parameters, text; GLM-5.3-Flash 321 billion, image-text) is published on Hugging Face by the zai-org organisation under the glm-5.3 licence, whose text is not reproduced in the cited sources. Training data is not published in the cited sources. The model card does not name the legal entity behind zai-org; the operator is recorded as the US Entity List entry whose aliases include Zhipu AI. Z.ai also runs a hosted chat and API service, not recorded as a separate entry."
+notes: 'GLM-5.3 (753 billion parameters, text; GLM-5.3-Flash 321 billion, image-text) is published on Hugging Face by the zai-org organisation under the glm-5.3 licence, whose text begins "Copyright (c) 2026 Z.AI" and gives glmlicense@z.ai as contact without naming a legal entity. Training data is not published in the cited sources. Z.AI Co., Ltd. is the English name of Beijing Zhipu Huazhang Technology Joint Stock Company Limited, which provides bigmodel.cn. The hosted chat and API service at z.ai is listed as Z.ai.'
+related: [z-ai]
 sources:
   - url: https://huggingface.co/zai-org
     updated_at: 2026-12-17
   - url: https://huggingface.co/zai-org/GLM-5.3
     updated_at: 2026-12-17
-  - url: https://www.govinfo.gov/content/pkg/FR-2025-01-16/html/2025-00704.htm
-    updated_at: 2026-12-17
+  - url: https://docs.z.ai/legal-agreement/terms-of-use
+    updated_at: 2026-12-19
+  - url: https://huggingface.co/zai-org/GLM-5.3/raw/main/LICENSE
+    updated_at: 2026-12-19

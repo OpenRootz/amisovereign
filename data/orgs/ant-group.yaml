@@ -2,9 +2,18 @@ id: ant-group
 name: Ant Group Co., Ltd.
 country: CN
 kind: company
+owners:
+  - org: alibaba-group
+    share: "33% (fully diluted, as of 31 March 2026; minority stake, no control)"
+    control: false
+    sources:
+      - url: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0520/2026052001340.pdf
+        updated_at: 2026-12-19
 website: https://www.antgroup.com
-notes: "Hangzhou-based parent of Alipay. Ant's January 2023 restructuring says no shareholder alone or jointly controls Ant (Jack Ma about 6.2%, Alibaba about 33% on a fully diluted basis as of 31 March 2026, per Wikipedia), so no owners are recorded."
+notes: "Hangzhou-based parent of Alipay. Alibaba's annual report (Form 20-F for the year to 31 March 2026) states that Alibaba holds 33% of Ant Group, that Junhan and Junao hold about 32% and 22%, and that neither Alibaba nor any other shareholder has control over Ant Group, so no controlling owner is recorded."
 sources:
+  - url: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0520/2026052001340.pdf
+    updated_at: 2026-12-19
   - url: https://en.wikipedia.org/wiki/Alipay
     updated_at: 2026-12-01
   - url: https://en.wikipedia.org/wiki/Ant_Group

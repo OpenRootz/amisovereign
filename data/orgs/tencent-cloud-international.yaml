@@ -1,0 +1,15 @@
+id: tencent-cloud-international
+name: Tencent Cloud International Pte. Ltd.
+country: SG
+kind: company
+owners:
+  - org: tencent-holdings
+    share: "presumed (Tencent Cloud Terms of Service name Tencent Holdings Limited as the parent of the Tencent group; shareholding not stated in the cited sources)"
+    certainty: presumed
+    sources:
+      - url: https://www.tencentcloud.com/document/product/301/9248
+        updated_at: 2026-12-19
+notes: "Named in the Tencent Cloud Terms of Service as the contracting entity for the rest of the world: 'a Singapore registered company located at 10 Anson Road, #21-07, International Plaza, Singapore 079903'. Other contracting entities in the terms: Tencent Cloud Europe B.V. (EEA, UK, Switzerland), Tencent Cloud LLC (North America), Tencent Korea Yuhan Hoesa (South Korea). Services in the PRC service region are provided by Tencent Cloud Computing (Beijing) Co., Ltd."
+sources:
+  - url: https://www.tencentcloud.com/document/product/301/9248
+    updated_at: 2026-12-19

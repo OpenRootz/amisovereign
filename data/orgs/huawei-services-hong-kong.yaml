@@ -1,0 +1,15 @@
+id: huawei-services-hong-kong
+name: Huawei Services (Hong Kong) Co., Limited
+country: HK
+kind: company
+owners:
+  - org: huawei-technologies
+    share: "presumed (named in the Huawei Cloud Customer Agreement as the Huawei entity that contracts with customers; shareholding not stated in the cited sources)"
+    certainty: presumed
+    sources:
+      - url: https://www.huaweicloud.com/intl/en-us/declaration/sa_cua.html
+        updated_at: 2026-12-19
+notes: "Named as the Huawei Cloud contracting party for customers in all countries and regions other than India, Pakistan and Kuwait in the Huawei Cloud Customer Agreement. Its shareholding is not stated in the cited sources, so the link to Huawei Technologies is presumed."
+sources:
+  - url: https://www.huaweicloud.com/intl/en-us/declaration/sa_cua.html
+    updated_at: 2026-12-19

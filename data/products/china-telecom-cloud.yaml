@@ -4,8 +4,8 @@ brands: [Tianyi Cloud]
 categories: [hosting]
 types: [cloud-platform]
 kind: service
-operator: china-telecom
-website: https://www.ctamericas.com
+operator: tianyi-cloud-technology
+website: https://www.ctyun.cn
 description: Cloud computing and hosting service run by China Telecom.
 hosting: [CN]
 dependencies: []
@@ -13,8 +13,10 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Hosting in CN is derived from China Telecom's statement that it operates 450+ on-net data centres in mainland China; the cloud's region list is not documented. The website is the operator's own page because no product page exists."
+notes: "Hosting in CN is derived from China Telecom's statement that it operates 450+ on-net data centres in mainland China; the cloud's region list is not documented. The ctyun.cn footer names 天翼云科技有限公司 as the copyright holder."
 sources:
+  - url: https://www.ctyun.cn/
+    updated_at: 2026-12-19
   - url: https://www.ctamericas.com/?p=18459
     updated_at: 2026-12-01
   - url: https://en.wikipedia.org/wiki/China_Telecom

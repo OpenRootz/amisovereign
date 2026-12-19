@@ -1,0 +1,30 @@
+id: china-mobile-limited
+name: China Mobile Limited
+country: HK
+kind: company
+restrictions:
+  - regime: us-ofac-cons
+    since: 2021-08-02
+    program: "Non-SDN Chinese Military-Industrial Complex Companies List (EO 14032): ban on buying its securities"
+    sources:
+      - url: https://ofac.treasury.gov/consolidated-sanctions-list-non-sdn-lists
+        updated_at: 2026-12-19
+  - regime: us-dod-1260h
+    since: 2021-06-03
+    program: "Section 1260H list: Pentagon procurement ban"
+    sources:
+      - url: https://www.war.gov/News/Releases/Release/Article/4511232/dow-releases-list-of-chinese-military-companies-in-accordance-with-section-1260/
+        updated_at: 2026-12-19
+owners:
+  - org: china-mobile-hong-kong-bvi
+    share: "68.79% (31 December 2025; China Mobile Communications Group also holds 0.0018% directly)"
+    sources:
+      - url: https://www.chinamobileltd.com/en/ir/reports/ar2025.pdf
+        updated_at: 2026-12-19
+website: https://www.chinamobileltd.com
+notes: "Hong Kong-listed telecom operator (HKEX 941), incorporated in Hong Kong in 1997; its 2025 annual report names China Mobile Hong Kong (BVI) Limited as immediate and China Mobile Communications Group as ultimate holding company. Listed by name on the OFAC non-SDN list (address 60th Floor, The Center, 99 Queens Road Central) and the Section 1260H list."
+sources:
+  - url: https://www.chinamobileltd.com/en/ir/reports/ar2025.pdf
+    updated_at: 2026-12-19
+  - url: https://www.chinamobileltd.com/en/ir/reports.php
+    updated_at: 2026-12-19

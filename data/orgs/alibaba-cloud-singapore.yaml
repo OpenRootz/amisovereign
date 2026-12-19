@@ -3,10 +3,16 @@ name: Alibaba Cloud (Singapore) Private Limited
 country: SG
 kind: company
 owners:
-  - { org: alibaba-group, share: "100%" }
+  - org: alibaba-group
+    share: "subsidiary (listed among Alibaba Group's subsidiaries and consolidated entities; stake not stated)"
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1577552/000119312526231755/baba-ex8_1.htm
+        updated_at: 2026-12-19
 website: https://www.alibabacloud.com
-notes: "Default contracting entity for Alibaba Cloud International customers outside Europe and the US (except Malaysia). Europe uses Alibaba Cloud (Europe) Limited (England) or Alibaba (Netherlands) B.V. Mainland China customers contract with Alibaba Cloud Computing Co. Ltd. (Aliyun), which is not recorded here. Share is indirect and was not confirmed against filings."
+notes: "Default contracting entity for Alibaba Cloud International customers outside Europe and the US (except Malaysia). Europe uses Alibaba Cloud (Europe) Limited (England) or Alibaba (Netherlands) B.V. Mainland China customers contract with Alibaba Cloud Computing Co. Ltd. (Aliyun), which is not recorded here. Alibaba Group lists it in the subsidiaries and consolidated entities exhibit to its annual report (Form 20-F for the year to 31 March 2026)."
 sources:
+  - url: https://www.sec.gov/Archives/edgar/data/1577552/000119312526231755/baba-ex8_1.htm
+    updated_at: 2026-12-19
   - url: https://www.alibabacloud.com/help/en/legal/latest/vendorterms
     updated_at: 2026-11-25
   - url: https://en.wikipedia.org/wiki/Alibaba_Cloud

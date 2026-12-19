@@ -1,0 +1,17 @@
+id: china-unicom-digital-technology
+name: China Unicom Digital Technology Co., Ltd.
+aliases: ["联通数字科技有限公司"]
+country: CN
+kind: company
+owners:
+  - org: china-united-network-communications
+    share: "presumed controlling (company name and cucloud.cn presenting Unicom Cloud as a China Unicom brand; shareholding not stated in the cited sources)"
+    certainty: presumed
+    sources:
+      - url: https://www.cucloud.cn/
+        updated_at: 2026-12-19
+website: https://www.cucloud.cn
+notes: "Named as copyright holder in the cucloud.cn footer ('Copyright © 2026 China Unicom Digital Technology Co., Ltd.', Beijing ICP Registration No. 14028664-8)."
+sources:
+  - url: https://www.cucloud.cn/
+    updated_at: 2026-12-19

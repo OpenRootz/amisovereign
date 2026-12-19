@@ -1,0 +1,19 @@
+id: beijing-ruixun-lingtong-technology
+name: Beijing Ruixun Lingtong Technology Co., Ltd.
+aliases: ["北京锐讯灵通科技有限公司"]
+country: CN
+kind: company
+owners:
+  - org: alibaba-group
+    share: "presumed (Umeng reported as acquired by Alibaba; shareholders of this company not stated in the cited sources)"
+    certainty: presumed
+    sources:
+      - url: https://techcrunch.com/?p=918041
+        updated_at: 2026-12-01
+website: https://www.umeng.com
+notes: "Named with Umeng Tongxin (Beijing) Technology Co., Ltd. as operator of Umeng+ in the Umeng+ terms of service, and as personal-information handler in the Umeng privacy policy (registered address Haidian District, Beijing). The privacy policy gives a contact address at the Alibaba Chaoyang Science and Technology Park. TechCrunch reports Umeng confirmed its acquisition by Alibaba; its shareholders are not stated in the cited sources, so the owner link is presumed."
+sources:
+  - url: https://www.umeng.com/terms
+    updated_at: 2026-12-19
+  - url: https://developer.umeng.com/docs/147377/detail/3038360
+    updated_at: 2026-12-19

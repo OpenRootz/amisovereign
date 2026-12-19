@@ -1,0 +1,18 @@
+id: jingsheng-hengxing-technology
+name: Jingsheng Hengxing Technology Pte. Ltd.
+country: SG
+kind: company
+owners:
+  - org: beijing-zhipu-huazhang-technology
+    share: "presumed group company (the Z.ai terms refer to affiliates in the Z.ai Group; shareholding not stated in the cited sources)"
+    certainty: presumed
+    sources:
+      - url: https://docs.z.ai/legal-agreement/privacy-policy
+        updated_at: 2026-12-19
+website: https://z.ai
+notes: "Named as the controller of the Services and the contracting party in the Z.ai privacy policy and terms of use, with registered address 10 Anson Road, #26-03, International Plaza, Singapore 079903; the policy says the Services are generally provided from Singapore. The cited sources do not state who owns it."
+sources:
+  - url: https://docs.z.ai/legal-agreement/privacy-policy
+    updated_at: 2026-12-19
+  - url: https://docs.z.ai/legal-agreement/terms-of-use
+    updated_at: 2026-12-19

@@ -1,0 +1,13 @@
+id: china-mobile-hong-kong-group
+name: China Mobile (Hong Kong) Group Limited
+kind: company
+owners:
+  - org: china-mobile-communications-group
+    share: "controlling (stake not stated; shown directly below China Mobile Communications Group in China Mobile Limited's organisational structure chart)"
+    sources:
+      - url: https://www.chinamobileltd.com/en/ir/reports/ar2025.pdf
+        updated_at: 2026-12-19
+notes: "Intermediate holding company between China Mobile Communications Group and China Mobile Hong Kong (BVI) Limited, per China Mobile Limited's 2025 annual report, which reports it as indirectly holding 68.79% of China Mobile Limited. Place of incorporation not stated in the cited sources."
+sources:
+  - url: https://www.chinamobileltd.com/en/ir/reports/ar2025.pdf
+    updated_at: 2026-12-19

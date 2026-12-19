@@ -1,0 +1,28 @@
+id: qwen-chat
+name: Qwen Chat
+brands: [Qwen app]
+categories: [ai]
+types: [ai-assistant]
+kind: service
+operator: nth-power-global-tech-singapore
+website: https://qwen.ai
+description: Hosted AI assistant app and website for the Qwen models.
+hosting: []
+dependencies:
+  - org: alibaba-cloud-singapore
+    role: ai
+    data: content
+    sources:
+      - url: https://qwen.ai/privacypolicy
+        updated_at: 2026-12-19
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [qwen]
+notes: "The terms of service and privacy policy name Nth Power Global Tech Singapore Pte. Ltd. as the company that operates the Qwen service and as data controller. The privacy policy says input to AI features is sent to Alibaba Cloud (Singapore) Private Limited, which processes it as data processor. No storage location is stated in the cited sources."
+sources:
+  - url: https://qwen.ai/termsservice
+    updated_at: 2026-12-19
+  - url: https://qwen.ai/privacypolicy
+    updated_at: 2026-12-19

@@ -4,11 +4,22 @@ aliases: ["百度网讯科技有限公司"]
 country: CN
 kind: company
 website: https://map.baidu.com
-notes: "Seller named on the Baidu Maps App Store listing. Baidu Maps is described as provided by Baidu, Inc. (NASDAQ-listed, incorporated in Cayman Islands per structure described in Wikipedia). Parent relationship and shareholding of this entity not confirmed, so no owner recorded."
+owners:
+  - org: baidu-inc
+    share: "control by contractual arrangements (VIE; equity held by nominee shareholders)"
+    certainty: confirmed
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1329099/000119312526109289/d38065d20f.htm
+        updated_at: 2026-12-19
+notes: "Seller named on the Baidu Maps App Store listing; the Baidu Maps privacy policy names it as the operator of Baidu Maps, and Baidu's general privacy policy uses 'Baidu' for this company. Baidu, Inc.'s 2025 annual report (Form 20-F) lists it as a variable interest entity consolidated through contractual arrangements, with Baidu, Inc. as primary beneficiary; Baidu, Inc. holds no equity in it."
 sources:
   - url: https://apps.apple.com/app/id452186370
     updated_at: 2026-12-01
   - url: https://en.wikipedia.org/wiki/Baidu_Maps
     updated_at: 2026-12-01
   - url: https://map.baidu.com/zt/client/privacy/index.html
-    updated_at: "2026-12-18"
+    updated_at: "2026-12-19"
+  - url: https://privacy.baidu.com/policy
+    updated_at: "2026-12-19"
+  - url: https://www.sec.gov/Archives/edgar/data/1329099/000119312526109289/d38065d20f.htm
+    updated_at: 2026-12-19

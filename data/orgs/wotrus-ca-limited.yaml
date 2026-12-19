@@ -2,8 +2,15 @@ id: wotrus-ca-limited
 name: "沃通电子认证服务有限公司 (WoTrus CA Limited)"
 country: "CN"
 kind: company
+owners:
+  - org: 360-security-technology
+    share: "presumed majority (Qihoo 360 was reported in October 2016 as owning a majority stake in WoSign; current shareholding not stated in the cited sources)"
+    certainty: presumed
+    sources:
+      - url: https://www.pcworld.com/article/410640/certificate-policy-violations-force-reform-at-startcom-and-wosign.html
+        updated_at: 2026-12-19
 website: https://www.wotrus.com
-notes: "Address on wotrus.com is in Shenzhen (Nanshan district). The page lists affiliated site wosign.com but does not state the parent company; no owner entered."
+notes: "Address on wotrus.com is in Shenzhen (Nanshan district). The site footer states that WoSign and 沃通 are registered trademarks of WoTrus CA Limited and lists wosign.com as an affiliated site. The pages do not state the parent company. PCWorld reported in October 2016 that Qihoo 360 owned a majority stake in WoSign; no later source on the shareholding is cited, so the owner link is presumed."
 sources:
   - url: https://www.wotrus.com/
     updated_at: 2026-12-01

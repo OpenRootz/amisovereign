@@ -4,15 +4,19 @@ country: KY
 kind: company
 owners:
   - org: bytedance
-    share: "presumed majority (parent company of TikTok Ltd; no primary source linking the Cayman entity to ByteDance is documented)"
-    certainty: presumed
+    share: "100% (TikTok Ltd. is a wholly owned subsidiary of ByteDance Ltd.)"
+    certainty: confirmed
     sources:
-      - url: https://en.wikipedia.org/wiki/TikTok
-        updated_at: 2026-12-01
+      - url: https://www.supremecourt.gov/DocketPDF/24/24A587/335257/20241216144658388_TikTok%20Inc.%20v.%20Garland%20-%20SCOTUS%20Application%20for%20Injunction.pdf
+        updated_at: 2026-12-19
 website: https://www.tiktok.com
-notes: "Incorporated in the Cayman Islands and based in Singapore and Los Angeles (per Wikipedia). EEA and UK users are handled by TikTok Technology Limited (Ireland) and TikTok Information Technologies UK Limited as joint controllers (privacy policy)."
+notes: "Incorporated in the Cayman Islands and based in Singapore and Los Angeles (per Wikipedia). EEA and UK users are handled by TikTok Technology Limited (Ireland) and TikTok Information Technologies UK Limited as joint controllers (privacy policy). The US privacy policy states that the Services are operated by TikTok USDS Joint Venture LLC."
 sources:
   - url: https://en.wikipedia.org/wiki/TikTok
     updated_at: 2026-12-01
   - url: https://www.tiktok.com/legal/page/global/privacy-policy/en
     updated_at: 2026-12-01
+  - url: https://www.tiktok.com/legal/page/us/privacy-policy/en
+    updated_at: 2026-12-19
+  - url: https://www.supremecourt.gov/DocketPDF/24/24A587/335257/20241216144658388_TikTok%20Inc.%20v.%20Garland%20-%20SCOTUS%20Application%20for%20Injunction.pdf
+    updated_at: 2026-12-19
