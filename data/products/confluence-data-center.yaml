@@ -13,9 +13,15 @@ open_source: none
 self_hostable: true
 data_export: unknown
 related: [confluence]
-notes: "Atlassian lists Confluence among the Data Center products. Atlassian announced that Data Center end of sale for new licenses is on March 30, 2026 and that Data Center end of life is on March 28, 2029, when subscriptions and associated Marketplace app licenses expire. All dates take effect at 23:59 PST. Not stated in the cited sources: licence terms and activation checks."
+notes: "Atlassian lists Confluence among the Data Center products. Atlassian announced that Data Center end of sale for new licenses is on March 30, 2026 and that Data Center end of life is on March 28, 2029, when subscriptions and associated Marketplace app licenses expire. All dates take effect at 23:59 PST. Not stated in the cited sources: licence terms and activation checks. Atlassian's legal notice names Atlassian Pty Ltd (Australia) as service provider, and its privacy policy names Atlassian Pty Ltd and Atlassian, Inc. as controllers; the operator is recorded as the group parent, Atlassian Corporation."
 sources:
   - url: https://www.atlassian.com/enterprise/data-center
     updated_at: 2026-12-18
   - url: https://www.atlassian.com/migration
     updated_at: 2026-12-18
+  - url: https://en.wikipedia.org/wiki/Atlassian
+    updated_at: 2026-12-19
+  - url: https://www.atlassian.com/legal/impressum
+    updated_at: 2026-12-19
+  - url: https://www.atlassian.com/legal/privacy-policy
+    updated_at: 2026-12-19

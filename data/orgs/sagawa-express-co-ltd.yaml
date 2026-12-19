@@ -1,0 +1,18 @@
+id: sagawa-express-co-ltd
+name: Sagawa Express Co., Ltd.
+country: JP
+kind: company
+owners:
+  - org: sg-holdings
+    share: "presumed majority (subsidiary of SG Holdings; stake not stated)"
+    certainty: presumed
+    sources:
+      - url: https://en.wikipedia.org/wiki/Sagawa_Express
+        updated_at: 2026-12-19
+website: https://www.sagawa-exp.co.jp
+notes: "Operates the Sagawa Express website and parcel service (佐川急便株式会社, SG Holdings group)."
+sources:
+  - url: https://www.sagawa-exp.co.jp/
+    updated_at: 2026-12-19
+  - url: https://en.wikipedia.org/wiki/Sagawa_Express
+    updated_at: 2026-12-19

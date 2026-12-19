@@ -8,7 +8,7 @@ categories:
 types:
   - product-information
 kind: service
-operator: niq-global-intelligence-plc
+operator: nielsen-consumer-llc
 website: https://nielseniq.com/brandbank
 description: Digital product content for consumer goods and tech retailers, with content licensing, syndication and retailer connectors.
 hosting: []
@@ -17,7 +17,7 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: Brandbank is part of NIQ; the brandbank.com site redirects to nielseniq.com/brandbank. The NIQ privacy policy names Nielsen Consumer LLC as data controller. It names no storage location.
+notes: Brandbank is part of NIQ; the brandbank.com site redirects to nielseniq.com/brandbank. The NIQ privacy policy names Nielsen Consumer LLC as data controller, and the Brandbank page carries "© 2026 Nielsen Consumer LLC". It names no storage location.
 sources:
   - url: https://nielseniq.com/global/en/about-us/brandbank/
     updated_at: "2026-12-17"

@@ -1,5 +1,6 @@
 id: elevenlabs
-name: ElevenLabs Inc.
+name: "Eleven Labs Inc."
+aliases: ["ElevenLabs Inc."]
 country: US
 kind: company
 website: https://elevenlabs.io
@@ -9,3 +10,5 @@ sources:
     updated_at: 2026-11-25
   - url: https://en.wikipedia.org/wiki/ElevenLabs
     updated_at: 2026-11-25
+  - url: https://elevenlabs.io/terms-of-use
+    updated_at: 2026-12-19

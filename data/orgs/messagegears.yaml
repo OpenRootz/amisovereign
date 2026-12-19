@@ -1,5 +1,6 @@
 id: messagegears
-name: "MessageGears"
+name: "MessageGears, LLC"
+aliases: [MessageGears]
 country: US
 kind: company
 website: https://messagegears.com
@@ -9,3 +10,5 @@ sources:
     updated_at: 2026-12-14
   - url: https://techcrunch.com/2022/12/12/messagegears-a-cloud-customer-engagement-platform-raises-62m/
     updated_at: 2026-12-14
+  - url: https://web.archive.org/web/20260109183103/https://messagegears.com/privacy-policy/
+    updated_at: 2026-01-09

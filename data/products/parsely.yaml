@@ -3,7 +3,7 @@ name: Parse.ly
 categories: [analytics]
 types: [publisher-analytics]
 kind: service
-operator: automattic
+operator: wpvip-inc
 website: https://www.parse.ly
 description: Audience analytics and content analytics for publishers.
 hosting: [US]
@@ -13,9 +13,11 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Privacy policy (redirected to the WPVIP page) says WPVIP Inc collects information for Parse.ly and names Automattic as WPVIP's parent. WPVIP Inc country and entity are not confirmed, so the operator is recorded as Automattic. The Parse.ly privacy documentation says 'Data is immediately processed in a distributed infrastructure located in several data centers in the United States (located in the states of Virginia and Oregon), where it is archived and stored long-term', with backups in Virginia and Ohio. parse.ly/subprocessors redirects to the WPVIP list (AWS, Google Cloud, Automattic), which gives no location."
+notes: "Privacy policy (redirected to the WPVIP page) says WPVIP Inc collects information for Parse.ly and names Automattic as WPVIP's parent. The Parse.ly privacy documentation says 'Data is immediately processed in a distributed infrastructure located in several data centers in the United States (located in the states of Virginia and Oregon), where it is archived and stored long-term', with backups in Virginia and Ohio. parse.ly/subprocessors redirects to the WPVIP list (AWS, Google Cloud, Automattic), which gives no location."
 sources:
   - url: https://wpvip.com/privacy/
     updated_at: 2026-12-01
   - url: https://docs.parse.ly/privacy/#h-how-and-where-is-visitor-data-securely-stored
     updated_at: 2026-12-17
+  - url: https://wpvip.com/terms-of-service/
+    updated_at: 2026-12-19

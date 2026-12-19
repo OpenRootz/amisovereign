@@ -4,7 +4,7 @@ brands: [Nexcess, Servers.com by Nexcess]
 categories: [hosting]
 types: [servers, managed-cloud]
 kind: service
-operator: servers-com
+operator: servers-com-bv
 website: https://www.servers.com
 description: Bare metal, private cloud and managed Kubernetes provider with 31 data centres, now under the Nexcess brand.
 hosting: [US, NL, GB, LU, BR, HK, SG]
@@ -14,9 +14,15 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The site lists locations Dallas, Lansing, Miami, New York, San Francisco, Washington, Amsterdam, London, Luxembourg, Sao Paulo, Hong Kong and Singapore. It offers private data centres in any location a customer chooses. Owned by CloudOne Digital (One Equity Partners) since July 2023. Operator Servers.com, Inc. (a B.V. entity is not confirmed)."
+notes: "The site lists locations Dallas, Lansing, Miami, New York, San Francisco, Washington, Amsterdam, London, Luxembourg, Sao Paulo, Hong Kong and Singapore. It offers private data centres in any location a customer chooses. Owned by CloudOne Digital (One Equity Partners) since July 2023. The Internet Service Master Agreement is concluded with Servers.com B.V., Amsterdam; Servers.com Inc., Lansing, is named as an operating entity in the privacy policy and as an office on the about page."
 sources:
   - url: https://www.servers.com/
     updated_at: 2026-12-01
   - url: https://www.servers.com/legal
     updated_at: 2026-12-01
+  - url: https://www.servers.com/legal/internet-master-agreement
+    updated_at: 2026-12-19
+  - url: https://www.servers.com/legal/legal-notice-for-servers
+    updated_at: 2026-12-19
+  - url: https://www.servers.com/privacy-policy
+    updated_at: 2026-12-19

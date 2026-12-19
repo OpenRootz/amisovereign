@@ -1,0 +1,13 @@
+id: wpvip-inc
+name: WPVIP Inc.
+country: US
+kind: company
+owners:
+  - { org: automattic, share: "majority (stake not stated)" }
+website: https://wpvip.com
+notes: "Offers WordPress VIP and Parse.ly. Its privacy policy gives a San Francisco, California address and calls Automattic its parent company."
+sources:
+  - url: https://wpvip.com/privacy/
+    updated_at: 2026-12-19
+  - url: https://wpvip.com/terms-of-service/
+    updated_at: 2026-12-19

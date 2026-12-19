@@ -16,9 +16,11 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Operator per Qonto legal page: Olinda SAS trades as Qonto, RCS Paris 819 489 626. Other Qonto pages name QONTO SA and give different share capital figures, so the legal name is not settled. The security-measures page says 'The Qonto application is actively running in three AWS datacenters around the Paris region' and 'Customer data is backed up in AWS S3' (no S3 region stated). Paris region maps to FR, so hosting is FR with AWS as hosting provider. No sub-processor list is published."
+notes: "Operator per Qonto legal page: Qonto SA (formerly Olinda SAS), RCS Paris 819 489 626. The security-measures page says 'The Qonto application is actively running in three AWS datacenters around the Paris region' and 'Customer data is backed up in AWS S3' (no S3 region stated). Paris region maps to FR, so hosting is FR with AWS as hosting provider. No sub-processor list is published."
 sources:
   - url: https://legal.qonto.com/fr
     updated_at: 2026-11-30
   - url: https://docs.qonto.com/security-and-compliance/security-measures
     updated_at: 2026-12-05
+  - url: https://fr.wikipedia.org/wiki/Qonto
+    updated_at: 2026-12-19

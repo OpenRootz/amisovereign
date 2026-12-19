@@ -2,7 +2,7 @@ id: flockler
 name: Flockler
 categories: [marketing]
 kind: service
-operator: flockler-oy
+operator: flockler-commerce-inc
 website: https://flockler.com
 description: Tool that shows social media posts on websites for marketers.
 hosting: [DE]
@@ -21,3 +21,5 @@ sources:
     updated_at: 2026-12-01
   - url: https://flockler.com/gdpr
     updated_at: 2026-12-05
+  - url: https://flockler.com/terms-and-conditions
+    updated_at: 2026-12-19

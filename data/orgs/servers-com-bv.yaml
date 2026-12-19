@@ -1,0 +1,22 @@
+id: servers-com-bv
+name: Servers.com B.V.
+country: NL
+kind: company
+owners:
+  - org: cloudone-digital
+    share: "presumed majority (the Servers.com brand was acquired by CloudOne Digital in July 2023; the privacy policy lists Servers.com B.V. as an affiliate of the group)"
+    certainty: presumed
+    sources:
+      - url: https://www.servers.com/privacy-policy
+        updated_at: 2026-12-19
+      - url: https://datacenterdynamics.com/en/news/cloudone-digital-acquires-bare-metal-provider-serverscom
+        updated_at: 2025-07-24
+website: https://www.servers.com
+notes: "Party to the Internet Service Master Agreement, Keienbergweg 22, 1101 GB Amsterdam, registration number (RSIN) 854268339. The privacy policy names Servers.com B.V. and/or Servers.com Inc. as the entities operating Servers.com; the public API terms say services provided by Servers.com Inc are governed by Delaware law."
+sources:
+  - url: https://www.servers.com/legal/internet-master-agreement
+    updated_at: 2026-12-19
+  - url: https://www.servers.com/legal/legal-notice-for-servers
+    updated_at: 2026-12-19
+  - url: https://www.servers.com/privacy-policy
+    updated_at: 2026-12-19

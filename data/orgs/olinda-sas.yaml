@@ -1,9 +1,10 @@
 id: olinda-sas
-name: Olinda SAS
+name: "Qonto SA"
+aliases: [Olinda SAS]
 country: FR
 kind: company
 website: https://qonto.com
-notes: "Qonto's legal page names Olinda SAS, a societe par actions simplifiee, trading as Qonto, RCS Paris 819 489 626, seat 18 rue de Navarin 75009 Paris (per legal.qonto.com). Share capital differs across Qonto pages; Belgian support and privacy pages name QONTO SA instead. Owner not stated."
+notes: "Qonto's legal page (version effective November 2026) names Qonto SA, a societe anonyme, RCS Paris 819 489 626, seat 6 impasse Bonne Nouvelle, Paris. The company was formerly named Olinda SAS (RCS number unchanged). Owner not stated."
 sources:
   - url: https://legal.qonto.com/fr
     updated_at: 2026-11-30

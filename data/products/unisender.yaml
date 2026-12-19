@@ -3,7 +3,7 @@ name: Unisender
 categories: [email-sending]
 types: [transactional-email, newsletter]
 kind: service
-operator: yuni-platforma-llc
+operator: unisender-smart-llc
 website: https://www.unisender.com
 description: Email and SMS marketing and transactional email service, operated from Russia.
 hosting: [RU]
@@ -18,3 +18,5 @@ sources:
     updated_at: 2026-12-01
   - url: https://www.unisender.com/ru/about/secured/
     updated_at: 2026-12-02
+  - url: https://www.unisender.com/ru/terms/
+    updated_at: 2026-12-19

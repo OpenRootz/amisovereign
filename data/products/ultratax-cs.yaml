@@ -15,4 +15,6 @@ self_hostable: true
 sources:
   - url: https://www.thomsonreuters.com/en-us/help/ultratax-cs/get-started/set-up/data-locations
     updated_at: 2026-11-25
+  - url: https://www.thomsonreuters.com/en/privacy-statement.html
+    updated_at: 2026-12-19
 notes: "Also an installed product; hosted options via Thomson Reuters or third parties. Data locations not stated."

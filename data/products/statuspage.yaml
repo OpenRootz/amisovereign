@@ -15,7 +15,7 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Atlassian sub-processor list shows Statuspage hosted by Amazon Web Services. Statuspage sits in the AWS row, whose 'Location of Processing' is a multi-country list shared by about two dozen Atlassian products (EEA, UK, Canada, USA, India, Japan, Brazil and others). That is a sub-processor location column, not a stated Statuspage storage location. The Statuspage product page does not state storage either, so hosting is not recorded."
+notes: "Atlassian sub-processor list shows Statuspage hosted by Amazon Web Services. Statuspage sits in the AWS row, whose 'Location of Processing' is a multi-country list shared by about two dozen Atlassian products (EEA, UK, Canada, USA, India, Japan, Brazil and others). That is a sub-processor location column, not a stated Statuspage storage location. The Statuspage product page does not state storage either, so hosting is not recorded. Atlassian's legal notice names Atlassian Pty Ltd (Australia) as service provider, and its privacy policy names Atlassian Pty Ltd and Atlassian, Inc. as controllers; the operator is recorded as the group parent, Atlassian Corporation."
 sources:
   - url: https://www.statuspage.io/privacy
     updated_at: 2026-12-01
@@ -23,3 +23,9 @@ sources:
     updated_at: 2026-12-01
   - url: https://www.atlassian.com/software/statuspage
     updated_at: 2026-12-02
+  - url: https://en.wikipedia.org/wiki/Atlassian
+    updated_at: 2026-12-19
+  - url: https://www.atlassian.com/legal/impressum
+    updated_at: 2026-12-19
+  - url: https://www.atlassian.com/legal/privacy-policy
+    updated_at: 2026-12-19

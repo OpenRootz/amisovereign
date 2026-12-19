@@ -3,7 +3,7 @@ name: Cafe24
 categories: [ecommerce]
 types: [online-shop]
 kind: service
-website: https://stockanalysis.com/quote/kosdaq/042000/company
+website: https://www.cafe24.com
 operator: cafe24-corp
 description: Korean hosted e-commerce platform for online shops, headquartered in Seoul.
 hosting: []
@@ -18,3 +18,7 @@ sources:
     updated_at: 2026-11-25
   - url: https://www.cafe24.com/privacy
     updated_at: 2026-11-26
+  - url: https://www.cafe24corp.com/en/
+    updated_at: 2026-12-19
+  - url: https://en.wikipedia.org/wiki/Cafe24
+    updated_at: 2026-12-19

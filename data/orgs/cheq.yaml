@@ -1,9 +1,12 @@
 id: cheq
-name: CHEQ Ltd.
+name: "CHEQ AI Technologies (2018) Ltd."
+aliases: ["CHEQ Ltd."]
 country: IL
 kind: company
 website: https://www.cheq.ai
-notes: "Tel Aviv headquarters per multiple sources. Legal name not confirmed. Funding of USD 150M in 2022 with investors not named in sources. No owner identified."
+notes: "Tel Aviv headquarters per multiple sources. Funding of USD 150M in 2022 with investors not named in sources. No owner identified."
 sources:
   - url: https://weforum.org/organizations/cheq
     updated_at: 2026-12-01
+  - url: https://cheq.ai/privacy-policy/
+    updated_at: 2026-12-19

@@ -7,9 +7,9 @@ categories:
 types:
   - shop-upsell
 kind: service
-operator: mastercard
+operator: dynamic-yield-ltd
 website: https://www.dynamicyield.com
-description: Personalisation and experience optimisation platform, owned by Mastercard since April 2022.
+description: Personalisation and experience optimisation platform, owned by Mastercard since April 2022, provided by Dynamic Yield Ltd.
 hosting: [US, EU]
 dependencies:
   - org: aws
@@ -46,7 +46,7 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The developer documentation says Dynamic Yield works through two data centres, in the US and in the EU, for latency and regulatory purposes, that they share no data, and that each account uses the one matching it. An AWS Marketplace listing says the product is deployed on AWS. Mastercard's sub-processor list for Dynamic Yield names Amazon Web Services (cloud computing and AI services), Redis Ltd. and Snowflake Inc. (software services), each in the U.S. or E.U., and Twilio (communication services, U.S.), with Standard Contractual Clauses; Dynamic Yield and Mastercard group entities in Israel, the UK, Germany, Latvia, the U.S. and Belgium process data under Mastercard's Binding Corporate Rules."
+notes: "The privacy notice says it is provided by Dynamic Yield Ltd. (Ramat Gan, Israel), which is also the data controller for the EEA, UK and Switzerland. The developer documentation says Dynamic Yield works through two data centres, in the US and in the EU, for latency and regulatory purposes, that they share no data, and that each account uses the one matching it. An AWS Marketplace listing says the product is deployed on AWS. Mastercard's sub-processor list for Dynamic Yield names Amazon Web Services (cloud computing and AI services), Redis Ltd. and Snowflake Inc. (software services), each in the U.S. or E.U., and Twilio (communication services, U.S.), with Standard Contractual Clauses; Dynamic Yield and Mastercard group entities in Israel, the UK, Germany, Latvia, the U.S. and Belgium process data under Mastercard's Binding Corporate Rules."
 sources:
   - url: https://www.mastercard.com/global/en/business/consumer-acquisition-and-engagement/personalization/legal/sub-processors.html
     updated_at: "2026-12-17"
@@ -56,3 +56,5 @@ sources:
     updated_at: "2026-12-17"
   - url: https://dy.dev/docs/experience-api-basics
     updated_at: "2026-12-17"
+  - url: https://web.archive.org/web/20261005233256/https://www.mastercard.com/global/en/dynamic-yield-privacy-policy.html
+    updated_at: 2026-10-05

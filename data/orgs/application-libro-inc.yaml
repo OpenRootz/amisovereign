@@ -1,0 +1,13 @@
+id: application-libro-inc
+name: Application Libro Inc.
+country: CA
+kind: company
+owners:
+  - { org: opentable, share: "majority (stake not stated)" }
+website: https://www.libroreserve.com
+notes: 'Terms of service: "Libro" means Application Libro Inc., a Quebec Corporation, having its principal place of business located at 350-4260 Girouard, Montreal Québec, H4A 3C9. Libro''s site says "Libro is now part of OpenTable"; OpenTable announced the acquisition on 20 April 2026.'
+sources:
+  - url: https://librorez.com/terms-of-service/
+    updated_at: 2026-12-19
+  - url: https://web.archive.org/web/20260422174221/https://www.globenewswire.com/news-release/2026/04/20/3277506/0/en/opentable-acquires-canadian-reservation-platform-libro-expanding-presence-in-quebec-and-beyond.html
+    updated_at: 2026-04-22

@@ -14,7 +14,13 @@ open_source: none
 self_hostable: true
 data_export: unknown
 related: [bitrix24]
-notes: "Bitrix24's self-hosted price page offers Business (50 users) and Enterprise (1,000+ users) editions with an annual price, full source code access (excluding the mobile app and Bitrix24 Messenger) and a 12-month maintenance subscription. Renewal is annual; after expiry a 14-day grace period applies before the product copy is locked. No end of sale is stated in the cited source."
+notes: "Bitrix24's self-hosted price page offers Business (50 users) and Enterprise (1,000+ users) editions with an annual price, full source code access (excluding the mobile app and Bitrix24 Messenger) and a 12-month maintenance subscription. Renewal is annual; after expiry a 14-day grace period applies before the product copy is locked. No end of sale is stated in the cited source. The Bitrix24 terms name Alaio Cloud Limited as contracting party for Europe and Alaio Inc. (US) for all other countries."
 sources:
   - url: https://www.bitrix24.com/prices/self-hosted.php
     updated_at: 2026-12-17
+  - url: https://www.bitrix24.com/about/contacts.php
+    updated_at: 2026-12-19
+  - url: https://www.bitrix24.com/privacy/
+    updated_at: 2026-12-19
+  - url: https://www.bitrix24.com/terms/
+    updated_at: 2026-12-19

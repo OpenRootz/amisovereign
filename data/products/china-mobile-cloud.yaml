@@ -4,7 +4,7 @@ brands: [ecloud, Mobile Cloud]
 categories: [hosting]
 types: [cloud-platform]
 kind: service
-operator: china-mobile-communications-group
+operator: china-mobile-suzhou-software
 website: https://ecloud.10086.cn
 description: "Public and enterprise cloud of China Mobile (mobile cloud, ecloud), with data centres in China and international cloud-network services."
 hosting: []
@@ -13,7 +13,9 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Operator is the China Mobile group, which provides enterprise and international cloud services; the subsidiary that signs ecloud contracts is not identified. Hosting countries are not stated. No sub-processor list is published; a CSA STAR registry entry exists. Directory listings show China Mobile International overseas data centres (Frankfurt, Hong Kong, Singapore, London), but not an ecloud customer region list."
+notes: "China Mobile Cloud is run by China Mobile (Suzhou) Software Technology Co., Ltd., the China Mobile Cloud Capability Centre, per a China Mobile article (2023). Hosting countries are not stated. No sub-processor list is published; a CSA STAR registry entry exists. Directory listings show China Mobile International overseas data centres (Frankfurt, Hong Kong, Singapore, London), but not an ecloud customer region list."
 sources:
   - url: https://en.wikipedia.org/wiki/China_Mobile
     updated_at: 2026-12-02
+  - url: http://www.sasac.gov.cn/n4470048/n13461446/n15390485/n15769618/c27765596/content.html
+    updated_at: 2026-12-19

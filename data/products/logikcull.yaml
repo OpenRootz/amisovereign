@@ -3,7 +3,7 @@ name: Logikcull
 categories: [legal]
 types: [e-discovery]
 kind: service
-operator: reveal-data
+operator: logik-systems-inc
 website: https://www.logikcull.com
 description: Self-service eDiscovery platform for document collection, review and production, owned by Reveal.
 hosting: [US, EU]
@@ -24,3 +24,7 @@ sources:
     updated_at: 2026-11-25
   - url: https://www.businesswire.com/news/home/20230829922415/en
     updated_at: 2026-11-25
+  - url: https://www.logikcull.com/privacy-policy
+    updated_at: 2026-12-19
+  - url: https://www.revealdata.com/privacy-policy
+    updated_at: 2026-12-19
