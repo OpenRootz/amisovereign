@@ -1,9 +1,12 @@
 id: enviopack
-name: "Enviopack"
+name: "ENVIOPACK S.A."
+aliases: [Enviopack]
 country: AR
 kind: company
 website: https://www.enviopack.com
-notes: "Developer address in Buenos Aires. The legal company name and owner are not stated."
+notes: "Developer address in Buenos Aires. The terms and conditions name ENVIOPACK S.A. as the holder of the website www.enviopack.com. The owner is not stated in the cited sources."
 sources:
   - url: https://apps.shopify.com/enviopack
     updated_at: 2026-12-14
+  - url: https://ayuda.enviopack.com/es/articles/10581712-terminos-y-condiciones
+    updated_at: 2026-12-19

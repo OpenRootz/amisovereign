@@ -12,13 +12,11 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Ownership is in transition: BMO and RBC agreed on 10 August 2026 to sell Moneris to Francisco Partners (closing pending in the cited sources). The privacy notice says service providers in Canada, the United States or other jurisdictions host data and that personal information may be collected, stored, accessed, used or disclosed outside the individual's home province and outside Canada (e.g. the United States, the United Kingdom, the European Union, India or the Philippines). That is generic and gives no definite storage location, so hosting is not recorded. A Moneris blog describes Canada-resident technology infrastructure, which is not a hosting statement for customer data."
+notes: "Ownership is in transition: BMO and RBC agreed on 10 August 2026 to sell Moneris to Francisco Partners (closing pending in the cited sources). The privacy statement says personal information may be collected, stored, accessed, used or disclosed by Moneris or its service providers outside the individual's home province and in countries outside Canada (e.g. the United States, the United Kingdom, the European Union, India or the Philippines), and that technology providers include cloud providers for infrastructure, webhosting and storing data. That is generic and gives no definite storage location, so hosting is not recorded. A Moneris blog describes Canada-resident technology infrastructure, which is not a hosting statement for customer data."
 sources:
   - url: https://en.wikipedia.org/wiki/Moneris
     updated_at: 2026-11-25
-  - url: https://www.fintechfutures.com/m-a/bmo-and-rbc-sell-moneris-to-francisco-partners
-    updated_at: 2026-11-25
-  - url: https://www.moneris.com/-/media/Files/Legal/Moneris-Privacy-Notice---EN.pdf
-    updated_at: 2026-11-26
-  - url: "https://www.moneris.com/en/legal/privacy-statement"
-    updated_at: 2026-12-02
+  - url: https://web.archive.org/web/20260921053008/https://www.fintechfutures.com/m-a/bmo-and-rbc-sell-moneris-to-francisco-partners
+    updated_at: 2026-09-21
+  - url: https://web.archive.org/web/20261112002915/https://www.moneris.com/en/legal/privacy-statement
+    updated_at: 2026-11-12

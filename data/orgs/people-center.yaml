@@ -3,9 +3,11 @@ name: People Center, Inc.
 country: US
 kind: company
 website: https://www.rippling.com
-notes: "Operates Rippling (dba Rippling); HQ San Francisco. Ownership not stated in the cited sources (venture-backed, private)."
+notes: "Operates Rippling (dba Rippling); HQ San Francisco. The SEC EDGAR company record for People Center, Inc. gives State of Inc. DE and a San Francisco business address. Ownership not stated in the cited sources (venture-backed, private)."
 sources:
   - url: https://cloudsecurityalliance.org/star/registry/people-center-inc-dba-rippling
     updated_at: 2026-11-25
   - url: https://www.rippling.com/privacy
     updated_at: 2026-11-25
+  - url: "https://www.sec.gov/cgi-bin/browse-edgar?company=people+center&type=D&action=getcompany"
+    updated_at: 2026-12-19

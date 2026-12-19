@@ -1,9 +1,16 @@
 id: harvest-partners
-name: Harvest Partners
+name: "Harvest Partners, LP"
 country: US
 kind: company
 website: https://harvestpartners.com
-notes: "Private equity firm. Country inferred as US from its investment activity."
+aliases: [Harvest Partners]
+notes: "Private equity firm. The website legal page names Harvest Partners, LP as owner of the site content and are governed by New York law; the contact page gives its headquarters as 280 Park Avenue, New York, NY."
 sources:
   - url: https://www.businesswire.com/news/home/20201217005709/en/Granicus-Announces-Joint-Investment-From-Harvest-Partners-and-Vista-Equity-Partners
     updated_at: 2025-09-14
+  - url: https://harvestpartners.com/privacy-policy
+    updated_at: 2026-12-19
+  - url: https://harvestpartners.com/legal/
+    updated_at: 2026-12-19
+  - url: https://harvestpartners.com/contact-us
+    updated_at: 2026-12-19

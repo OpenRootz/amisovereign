@@ -3,7 +3,7 @@ name: iCompass
 categories: [legal, government]
 types: [board-portal, civic-communication]
 kind: service
-operator: icompass-technologies
+operator: diligent
 website: https://www.icompass.tech
 description: Meeting, agenda and board management software for municipalities and boards.
 hosting: []
@@ -12,7 +12,11 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Hosting is not documented. The icompass.tech domain now serves a different compliance product (iCompaas), and its sub-processor page lists that product, which is a different product. No iCompass Technologies list is published, so hosting is not recorded."
+notes: "Diligent's product-terms page lists iCompass among the Diligent services, and Diligent's order-form addendum applies to the 'Diligent Service identified as iCompass'; the operator is therefore recorded as Diligent. Hosting is not documented. The icompass.tech domain now serves a different compliance product (iCompaas), and its sub-processor page lists that product, which is a different product. No iCompass Technologies list is published, so hosting is not recorded."
 sources:
-  - url: https://www.bctechnology.com/news/2018/2/7/Kelowna-based-Icompass-Technologies-Acquired-by-Large-US-based-Software-Company.cfm
-    updated_at: 2026-11-25
+  - url: https://web.archive.org/web/20190923184227/https://www.bctechnology.com/news/2018/2/7/Kelowna-based-Icompass-Technologies-Acquired-by-Large-US-based-Software-Company.cfm
+    updated_at: 2019-09-23
+  - url: https://www.diligent.com/legal/product-terms
+    updated_at: 2026-12-19
+  - url: https://www.diligent.com/cdn/files/33u1mixi/production/eb16e601cd35a5627535eb830255d55c3f8a9b76.pdf
+    updated_at: 2026-12-19

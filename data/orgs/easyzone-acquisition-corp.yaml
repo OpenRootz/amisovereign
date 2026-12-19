@@ -4,7 +4,13 @@ country: CA
 kind: company
 website: https://zoneedit.com
 owners:
-  - { org: easydns-technologies-inc, share: "majority (stake not stated)" }
+  - org: easydns-technologies-inc
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://www.zoneedit.com/about/
+        updated_at: 2026-12-19
+      - url: https://en.wikipedia.org/wiki/EasyDNS
+        updated_at: 2026-12-19
 notes: "The ZoneEdit footer reads 'easyZone Acquisition Corp - a division of easyBrand'; the contact page gives the address c/o The easyZone Acquisition Corp., Etobicoke, ON, Canada. The About page states that easyDNS acquired Zoneedit from EIG in 2014."
 sources:
   - url: https://www.zoneedit.com/contact-us/

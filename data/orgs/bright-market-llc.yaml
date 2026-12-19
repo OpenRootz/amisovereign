@@ -4,15 +4,17 @@ country: US
 kind: company
 owners:
   - org: accel-kkr
-    share: presumed majority (2018 acquisition reported by a deal database; no later sale documented)
+    share: presumed majority (Accel-KKR lists FastSpring in its portfolio; 2018 majority investment reported by trade press; stake not stated; no later sale documented)
     certainty: presumed
     sources:
+      - url: https://www.accel-kkr.com/portfolio
+        updated_at: 2026-12-19
       - url: https://mergr.com/transaction/accel-kkr-acquires-bright-market
         updated_at: "2026-12-17"
       - url: https://fintech.global/2018/02/15/accel-kkr-picks-up-majority-investment-in-fastspring/
         updated_at: "2026-12-17"
 website: https://fastspring.com
-notes: Privacy policy names Bright Market, LLC d/b/a FastSpring, Santa Barbara, California, as controller. Accel-KKR is reported to have acquired it in February 2018; current ownership is not confirmed by a primary source.
+notes: Privacy policy names Bright Market, LLC d/b/a FastSpring, Santa Barbara, California, as controller. Accel-KKR is reported to have acquired it in February 2018; the Accel-KKR portfolio page lists FastSpring without a stake.
 sources:
   - url: https://fastspring.com/privacy/
     updated_at: "2026-12-17"

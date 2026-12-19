@@ -5,7 +5,7 @@ categories: [payments]
 types: [payment-gateway]
 kind: service
 operator: barclays-bank-plc
-website: https://www.barclaycard.co.uk/business/payments
+website: https://www.barclaycard.co.uk/business/accepting-payments
 description: Card acceptance and payment services for UK businesses under the Barclaycard brand.
 hosting: []
 dependencies: []

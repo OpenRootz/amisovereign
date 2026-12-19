@@ -1,19 +1,28 @@
 id: paradigm
-name: "Paradigm (formerly ASG LegalTech)"
+name: "LegalTech, LLC"
 country: US
 kind: company
 owners:
   - org: francisco-partners
-    share: "controlling"
+    share: "presumed majority (reported as acquired by Francisco Partners; its own release calls it a strategic growth investment, stake not stated)"
+    certainty: presumed
     sources:
+      - url: https://www.franciscopartners.com/investments/paradigm
+        updated_at: 2026-12-19
       - url: https://www.lawnext.com/2021/10/paradigm-parent-to-three-practice-management-platforms-acquired-by-francisco-partners.html
         updated_at: 2026-11-26
       - url: https://franciscopartners.com/news/paradigm-announces-strategic-growth-investment-from-francisco-partners
         updated_at: 2026-11-26
-website: https://www.paradigm.co
-notes: "Legal practice management software group; parent of PracticePanther, Bill4Time, MerusCase and Headnote. Francisco Partners made a strategic growth investment in October 2021 (Alpine Investors exited)."
+website: https://joinparadigm.com
+notes: "The website terms and privacy notice name LegalTech, LLC (“Paradigm”) as owner and operator (addresses given: 154 W 14th, New York, NY and 418 Broadway, Albany, NY). Legal practice management software group; parent of PracticePanther, Bill4Time, MerusCase and Headnote. Francisco Partners made a strategic growth investment in October 2021 (Alpine Investors exited)."
 sources:
   - url: https://www.lawnext.com/2021/10/paradigm-parent-to-three-practice-management-platforms-acquired-by-francisco-partners.html
     updated_at: 2026-11-26
   - url: https://franciscopartners.com/news/paradigm-announces-strategic-growth-investment-from-francisco-partners
     updated_at: 2026-11-26
+  - url: https://joinparadigm.com/terms
+    updated_at: 2026-12-19
+  - url: https://joinparadigm.com/privacy
+    updated_at: 2026-12-19
+  - url: https://www.franciscopartners.com/investments/paradigm
+    updated_at: 2026-12-19

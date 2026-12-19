@@ -1,9 +1,13 @@
 id: wagepoint-inc
-name: Wagepoint Inc.
+name: Wagepoint Holdings Inc.
 country: CA
 kind: company
 website: https://www.wagepoint.com
-notes: 'Canadian payroll company; copyright notice on the site reads "Wagepoint Inc. 2026". Shareholders not confirmed.'
+notes: 'Canadian payroll company based in Calgary, Alberta. The terms of service and privacy policy name Wagepoint Holdings Inc. as the contracting entity and controller; the site footer copyright reads "Wagepoint Inc. 2026". Shareholders not confirmed.'
 sources:
   - url: https://www.wagepoint.com/about-us
     updated_at: 2026-11-25
+  - url: https://www.wagepoint.com/terms-of-service
+    updated_at: 2026-12-19
+  - url: https://www.wagepoint.com/privacy-policy
+    updated_at: 2026-12-19

@@ -3,7 +3,7 @@ name: Stamped.io
 categories: [marketing]
 types: [customer-reviews, loyalty]
 kind: service
-operator: stamped
+operator: wecommerce
 website: https://stamped.io
 description: Product reviews, loyalty and referral tools for ecommerce.
 hosting: []
@@ -12,7 +12,9 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Owned by WeCommerce since 2021 (per press reports). No Stamped sub-processor list is published. An archived privacy policy (snapshot dated 2025-11-09) has only generic transfer language with no storage location. Hosting locations are not documented in public sources."
+notes: "Stamped's privacy policy names WeCommerce Holdings Limited Partnership, doing business as Stamped, with headquarters in Vancouver, Canada; WeCommerce acquired Stamped.io in 2021 (company blog). No Stamped sub-processor list is published. An archived privacy policy (snapshot dated 2025-11-09) has only generic transfer language with no storage location. Hosting locations are not documented in public sources."
 sources:
   - url: https://blog.stamped.io/stamped-blog/blog/wecommerce-acquisition-of-stamped-io
     updated_at: 2026-11-25
+  - url: https://web.archive.org/web/20251001061805/https://stamped.io/privacy
+    updated_at: 2025-10-01

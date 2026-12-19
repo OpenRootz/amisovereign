@@ -6,7 +6,7 @@ kind: service
 operator: jumpseller-lda
 website: https://www.jumpseller.com
 description: Hosted e-commerce platform for small and medium merchants.
-hosting: []
+hosting: [EU]
 dependencies:
   - org: aws
     role: hosting
@@ -16,7 +16,7 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The operating company named in the terms is Jumpseller Lda. (Portugal). The terms mention hosting partners without naming them or their locations. The privacy policy sub-processor table lists Amazon Web Services for cloud infrastructure and storage with 'EU' in a Country column, which is the sub-processor's country and not a stated storage location. AWS is a hosting provider; hosting is not recorded."
+notes: "The operating company named in the terms is Jumpseller Lda. (Portugal). The terms mention hosting partners without naming them or their locations. The privacy policy sub-processor table lists Amazon Web Services for cloud infrastructure and storage with 'EU' in its location column, while other rows name the USA or Ireland or USA, so hosting is set to the EU bloc with AWS as hosting provider."
 sources:
   - url: https://jumpseller.com/terms/privacy/
     updated_at: 2026-12-05

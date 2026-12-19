@@ -7,7 +7,7 @@ kind: service
 operator: shopify
 website: https://www.shopify.com
 description: Hosted e-commerce platform for building online stores.
-hosting: [CA, US]
+hosting: [EEA, GB, CH]
 hosting_mode: customer-choice
 dependencies:
   - org: aws
@@ -23,7 +23,7 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: Merchants can choose a European hosting location for store, order and customer data (EEA, UK or Switzerland, exact country not named); otherwise North America. The EEA is not a single country, so it is noted here only. Processing can occur in Canada and the US regardless.
+notes: The onward-transfers page says Shopify stores merchant and customer personal data in Europe (the EEA, UK and/or Switzerland), and new merchants in Europe have their store, order and customer data stored at rest in Europe by default; exact countries are not named. Storage between Google Cloud Platform regions is rebalanced. A US or Canadian storage location is not stated in the cited sources; the US and Canada appear there only for international transfers and processing.
 sources:
   - url: https://help.shopify.com/en/manual/privacy-and-security/privacy/international-data-transfers/onward-transfers
     updated_at: 2026-11-25

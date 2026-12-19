@@ -13,7 +13,11 @@ dependencies:
     role: hosting
     data: content
     notes: Listed as third-party data hosting for the Toast platform, location United States, on Toast's sub-processor list (lists differ between locale versions).
-    sources: [{ url: https://pos.toasttab.com/sub-processor-list, updated_at: 2026-11-25 }]
+    sources:
+      - url: https://pos.toasttab.com/sub-processor-list
+        updated_at: 2026-11-25
+      - url: https://trustcenter.toasttab.com/
+        updated_at: 2026-12-19
 encryption: unknown
 open_source: none
 self_hostable: false

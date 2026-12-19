@@ -6,21 +6,25 @@ kind: service
 operator: tawk-to-inc
 website: https://www.tawk.to
 description: Free live chat widget for websites, operated by tawk.to inc.
-hosting: [US, IE]
+hosting: [US]
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Operator tawk.to inc. (Nevada, US). The privacy policy says 'we do all processing in the United States', which is processing wording, not a storage statement. The current sub-processor list names DigitalOcean (data hosting) and AWS (data hosting and email, in USA and Ireland) as the data-hosting locations, so hosting is US and IE."
+notes: "Operator tawk.to inc. (Nevada, US). The privacy policy says 'we do all processing in the United States', which is processing wording, not a storage statement. The current sub-processor list gives USA as the data processing location of the infrastructure and hosting vendors: Google Cloud Platform (cloud hosting), Amazon Web Services (email sending, file storage) and DigitalOcean (outbound email delivery), so hosting is US."
 dependencies:
   - org: digitalocean
-    role: hosting
+    role: email-delivery
     data: content
-    sources: [{ url: "https://www.tawk.to/data-protection/sub-processors/", updated_at: 2026-12-02 }]
+    sources: [{ url: "https://www.tawk.to/data-protection/sub-processors/", updated_at: 2026-12-19 }]
   - org: aws
     role: hosting
     data: content
-    sources: [{ url: "https://www.tawk.to/data-protection/sub-processors/", updated_at: 2026-12-02 }]
+    sources: [{ url: "https://www.tawk.to/data-protection/sub-processors/", updated_at: 2026-12-19 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.tawk.to/data-protection/sub-processors/", updated_at: 2026-12-19 }]
 sources:
   - url: https://www.tawk.to/terms-of-service/
     updated_at: 2026-12-01
@@ -29,4 +33,4 @@ sources:
   - url: https://www.tawk.to/privacy-policy/
     updated_at: 2026-12-02
   - url: https://www.tawk.to/data-protection/sub-processors/
-    updated_at: 2026-12-02
+    updated_at: 2026-12-19

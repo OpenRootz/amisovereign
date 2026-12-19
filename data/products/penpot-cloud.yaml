@@ -18,7 +18,7 @@ related: [penpot]
 notes: "Penpot's security whitepaper says customer data is stored in EU-based data centers, but no country or provider is named, so hosting is recorded as EU. The privacy policy names none either. Google Analytics and PostHog are used for analytics."
 sources:
   - url: https://penpot.app/security-whitepaper
-    updated_at: 2026-12-17
+    updated_at: 2026-12-19
   - url: https://penpot.app/privacy-policy
     updated_at: 2026-11-25
   - url: https://github.com/penpot/penpot

@@ -4,12 +4,16 @@ country: IE
 kind: company
 owners:
   - org: huawei-technologies
-    share: "presumed (named in the Huawei Cloud Customer Agreement as the Huawei Cloud contracting party; shareholding not stated in the cited sources)"
+    share: "presumed majority (described on its own site as a subsidiary of Huawei Cloud and named in the Huawei Cloud Customer Agreement as the contracting party; shareholding not stated in the cited sources)"
     certainty: presumed
     sources:
-      - url: https://www.huaweicloud.com/intl/en-us/declaration/sa_cua.html
+      - url: https://www.huaweicloud.com/eu/about/our-company.html
         updated_at: 2026-12-19
-notes: "Named in section 15.4 of the Huawei Cloud Customer Agreement, as shown to visitors from Europe, as the Huawei Cloud contracting party. The version of the agreement shown elsewhere names Huawei Services (Hong Kong) Co., Limited for most countries. Country taken from the company name; incorporation not confirmed by a primary source."
+      - url: https://www.huaweicloud.com/eu/declaration/sa_cua.html
+        updated_at: 2026-12-19
+notes: "Named in section 15.4 of the Huawei Cloud Customer Agreement, as the Huawei Cloud contracting party. The version of the agreement shown elsewhere names Huawei Services (Hong Kong) Co., Limited for most countries. The company's own page gives the name Sparkoo Technologies Ireland Co. Limited, a private company limited by shares, with company address 2nd Floor, Mespil Court, Mespil Road, Ballsbridge, Dublin 4, Ireland and company registration number 709764."
 sources:
-  - url: https://www.huaweicloud.com/intl/en-us/declaration/sa_cua.html
+  - url: https://www.huaweicloud.com/eu/about/our-company.html
+    updated_at: 2026-12-19
+  - url: https://www.huaweicloud.com/eu/declaration/sa_cua.html
     updated_at: 2026-12-19

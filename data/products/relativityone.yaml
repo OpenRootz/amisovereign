@@ -13,7 +13,7 @@ dependencies:
   - org: microsoft
     role: hosting
     data: content
-    sources: [{ url: "https://help.relativity.com/RelativityaiR/Content/Getting_Started/RelativityOne_downtime_windows.htm", updated_at: 2026-11-26 }]
+    sources: [{ url: "https://help.relativity.com/RelativityaiR/Content/Getting_Started/RelativityOne_downtime_windows.htm", updated_at: 2026-11-26 }, { url: "https://help.relativity.com/RelativityOne/Content/Relativity/AI_Products_and_Features.htm", updated_at: 2026-12-19 }]
 encryption: unknown
 open_source: none
 self_hostable: false

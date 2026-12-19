@@ -12,7 +12,9 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Hosting, sub-processors and legal entity are not documented in public sources, so hosting is not recorded. Diligent Corporation is a different company."
+notes: "The privacy policy names Diligen Inc. (Toronto) as the company behind the service. Hosting and sub-processors are not stated in the cited sources, so hosting is not recorded. Diligent Corporation is a different company."
 sources:
   - url: https://www.diligen.com/
     updated_at: 2026-12-17
+  - url: https://www.diligen.com/privacypolicy
+    updated_at: 2026-12-19

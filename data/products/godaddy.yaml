@@ -7,25 +7,27 @@ kind: service
 operator: godaddy
 website: https://www.godaddy.com
 description: Domain registrar, web hosting and website builder for small businesses.
-hosting: [US, NL, FR]
+hosting: [US, NL, FR, DE]
 dependencies:
   - org: aws
     role: hosting
     data: content
-    sources: [{ url: "https://web.archive.org/web/20260723024927/https://www.godaddy.com/legal/agreements/subprocessor-list", updated_at: 2026-07-23 }]
+    sources: [{ url: "https://web.archive.org/web/20260814060718/https://www.godaddy.com/en/legal/agreements/subprocessor-list", updated_at: 2026-08-14 }]
   - org: cloudflare
     role: cdn
     data: content
-    sources: [{ url: "https://web.archive.org/web/20260723024927/https://www.godaddy.com/legal/agreements/subprocessor-list", updated_at: 2026-07-23 }]
+    sources: [{ url: "https://web.archive.org/web/20260814060718/https://www.godaddy.com/en/legal/agreements/subprocessor-list", updated_at: 2026-08-14 }]
+  - org: ovhcloud
+    role: hosting
+    data: content
+    sources: [{ url: "https://web.archive.org/web/20260814060718/https://www.godaddy.com/en/legal/agreements/subprocessor-list", updated_at: 2026-08-14 }]
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "GoDaddy's sub-processor list (archived copy dated 2026-07-23) lists AWS (US), Cloudflare, Equinix (NL) and Datadock (FR) for data centre and hosting roles, so hosting is recorded as US, NL, FR. This is a weak basis: the list does not tie each product to one facility, and Singapore is not on the vendor page. A HeartInternet document quoting GoDaddy affiliate disclosures says GoDaddy Operating Company runs data centres for selected products in the Netherlands, Singapore and the USA; this is not confirmed on a GoDaddy page. OVH (colocation, Germany/France) is also reported on the list but is not confirmed. A 2018 announcement said infrastructure would migrate to AWS, but the current status is not documented, so no dependency is listed."
+notes: "GoDaddy's sub-processor list (archived copy, last revised 04/05/2026) lists AWS (cloud data centre provider), Cloudflare, Equinix (data centre colocation in the Netherlands), Datadock (data centre colocation in France) and OVH (data centre colocation in Germany), so hosting is recorded as US, NL, FR, DE. This is a weak basis: the list does not tie each product to one facility, and Singapore is not on the vendor page. A HeartInternet document quoting GoDaddy affiliate disclosures says GoDaddy Operating Company runs data centres for selected products in the Netherlands, Singapore and the USA; this is not confirmed on a GoDaddy page."
 sources:
   - url: https://en.wikipedia.org/wiki/GoDaddy
     updated_at: 2026-11-25
-  - url: https://www.godaddy.com/en/legal/agreements/subprocessor-list
-    updated_at: 2026-11-26
-  - url: https://web.archive.org/web/20260723024927/https://www.godaddy.com/legal/agreements/subprocessor-list
-    updated_at: 2026-07-23
+  - url: https://web.archive.org/web/20260814060718/https://www.godaddy.com/en/legal/agreements/subprocessor-list
+    updated_at: 2026-08-14

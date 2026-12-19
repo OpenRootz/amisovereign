@@ -14,8 +14,8 @@ self_hostable: false
 data_export: unknown
 notes: "The privacy policy names no hosting location. The vendor status page (status.entrata.com) has component groups named 'Entrata Ireland' (Standard and Rapid), which indicates an Ireland-hosted environment, but this is derived from component names, not from a hosting statement. Other environments (numbered 'Entrata' instances and US-named components) carry no stated region, so US hosting is not recorded. The component names show an Irish environment but not where most customers are stored. The EU privacy policy says data 'may be stored and processed in any country where we have facilities' with no country named, and the security page gives no region. The privacy policy says personal information 'will be used, stored and/or accessed' outside Canada, including the United States; this is a transfer statement with no storage location. No sub-processor list is published. Hosting is not recorded."
 sources:
-  - url: https://www.businesswire.com/news/home/20250515919823/en/Entrata-Receives-%24200-Million-Investment-from-Blackstone
-    updated_at: 2026-11-25
+  - url: https://web.archive.org/web/20260607181456/https://www.businesswire.com/news/home/20250515919823/en/Entrata-Receives-%24200-Million-Investment-from-Blackstone
+    updated_at: 2026-06-07
   - url: https://www.entrata.com/privacy-policy
     updated_at: 2026-11-26
   - url: https://status.entrata.com

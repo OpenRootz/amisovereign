@@ -5,8 +5,8 @@ types: [consumer-banking]
 kind: service
 operator: wealthsimple
 website: https://www.wealthsimple.com
-description: "Canadian consumer app for investing, chequing, tax filing and crypto, run by Wealthsimple Inc."
-hosting: [US]
+description: "Canadian consumer app for investing, chequing, tax filing and crypto, run by Wealthsimple Technologies Inc."
+hosting: []
 dependencies:
   - org: plaid
     role: other
@@ -27,3 +27,5 @@ sources:
     updated_at: 2026-11-25
   - url: https://www.wealthsimple.com/en-ca/security
     updated_at: 2026-11-25
+  - url: https://www.wealthsimple.com/en-ca/legal/terms
+    updated_at: 2026-12-19

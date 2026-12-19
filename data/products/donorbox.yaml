@@ -8,23 +8,17 @@ website: https://donorbox.org
 description: Donation forms and donor management platform for nonprofits.
 hosting: [US]
 dependencies:
-  - org: aws
-    role: hosting
-    data: content
-    sources:
-      - url: https://trust.donorbox.org/subprocessors
-        updated_at: 2026-12-05
   - org: heroku
     role: hosting
     data: content
     sources:
       - url: https://trust.donorbox.org/subprocessors
-        updated_at: 2026-12-05
+        updated_at: 2026-12-19
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The privacy policy says personal information may be stored and processed in other countries, including the United States; this is a possibility rather than a stated storage location. The Trust Centre FAQ answers 'Where is customer data stored?' with 'At Donorbox, customer data is primarily stored in secure data centers located in the United States.' The sub-processor list names AWS as hosting 'core application servers, databases, and primary data storage' and Heroku for application hosting. Hosting is set to US ('primarily' leaves room for other places, but no other country is named); AWS and Heroku are recorded as hosting providers. The Data Processing Addendum is referenced but not published."
+notes: "The privacy policy says personal information may be stored and processed in other countries, including the United States; this is a possibility rather than a stated storage location. The Trust Centre FAQ answers 'Where is customer data stored?' with 'At Donorbox, customer data is primarily stored in secure data centers located in the United States.' The sub-processor list names Heroku (US) as managed application hosting, 'the platform environment where application web services run'; it does not name Amazon Web Services. Hosting is set to US ('primarily' leaves room for other places, but no other country is named); Heroku is recorded as the hosting provider. The Data Processing Addendum is referenced but not published."
 sources:
   - url: https://donorbox.org/explore/about-us/
     updated_at: 2026-11-25

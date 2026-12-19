@@ -3,7 +3,13 @@ name: Afterpay US, Inc.
 country: US
 kind: company
 owners:
-  - { org: block, share: "100%" }
+  - org: block
+    share: "100%"
+    sources:
+      - url: https://block.xyz/inside/press-release-afterpay-acquisition
+        updated_at: 2026-12-19
+      - url: https://en.wikipedia.org/wiki/Afterpay
+        updated_at: 2026-12-19
 website: https://www.afterpay.com
 notes: Afterpay was acquired by Block (completed 31 January 2022). Legal entity name taken from the privacy notice ("Afterpay US, Inc. and affiliates"); the country is inferred from that US entity.
 sources:

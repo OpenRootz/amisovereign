@@ -1,11 +1,14 @@
 id: battery-ventures
-name: Battery Ventures
+name: "Battery Management Corp."
+aliases: [Battery Ventures]
 country: US
 kind: company
 website: https://www.battery.com
-notes: US technology-focused investment firm (offices in Boston, San Francisco and Menlo Park among others).
+notes: "US technology-focused investment firm (offices in Boston, San Francisco and Menlo Park among others). The website privacy notice sets out the privacy policies of Battery Management Corp. (Battery Ventures)."
 sources:
   - url: https://www.battery.com/about/
     updated_at: 2026-12-17
+  - url: https://www.battery.com/privacy-policy/
+    updated_at: 2026-12-19
   - url: https://en.wikipedia.org/wiki/Battery_Ventures
     updated_at: 2026-12-17

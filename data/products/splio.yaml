@@ -12,9 +12,13 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Legal notice names Splio SAS, Paris. No parent or shareholder stated. The privacy page (donnees-personnelles) says the servers on which Splio processes and stores data are located exclusively in the European Union, with some data possibly transiting or stored outside the EU via sub-processors; recorded as EU. The website itself is hosted in France by WP Serveur. The sub-processor list (a PDF) is not covered by the cited sources, so no dependencies are recorded."
+notes: "Legal notice names Splio SAS, Paris. No parent or shareholder stated. The privacy page (donnees-personnelles) says the servers on which Splio processes and stores data are located exclusively in the European Union, with some data possibly transiting or stored outside the EU via sub-processors; recorded as EU. The website itself is hosted in France by WP Serveur. The sub-processor list (a PDF, last updated August 2026) names hosting providers with European locations: Amazon Web Services (Paris, Dublin and Frankfurt data centres), Google Cloud (Belgium) and OVHcloud (Roubaix and Gravelines, France), each for the databases of certain customers; dependencies are not recorded because the list does not say which customers use which provider."
 sources:
   - url: https://splio.com/mentions-legales/
     updated_at: 2026-12-01
   - url: https://splio.com/donnees-personnelles/
     updated_at: 2026-12-02
+  - url: https://splio.com/en/subprocessors-list/
+    updated_at: 2026-12-19
+  - url: https://splio.com/wp-content/uploads/2026/10/EN_261019_Sub-Processors_Splio_Group.pdf
+    updated_at: 2026-12-19

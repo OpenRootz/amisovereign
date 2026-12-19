@@ -3,11 +3,17 @@ name: Bynder B.V.
 country: NL
 kind: company
 owners:
-  - { org: thomas-h-lee-partners, share: "58% (reported, majority)" }
+  - org: thomas-h-lee-partners
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://www.bynder.com/en/press-media/bynder-announces-majority-investment-from-thomas-h-lee
+        updated_at: 2026-12-19
+      - url: https://www.thl.com/portfolio/bynder
+        updated_at: 2026-12-19
 website: https://www.bynder.com
-notes: "Amsterdam-based DAM vendor. Privacy policy lists Bynder BV (Amsterdam) as first controller within an international group (US, AU, UK, ES, AE entities). THL majority stake reported; the announcement date was not confirmed."
+notes: "Amsterdam-based DAM vendor. Privacy policy lists Bynder BV (Amsterdam) as first controller within an international group (US, AU, UK, ES, AE entities). Bynder announced a majority investment from THL on 20 December 2022; the THL portfolio page lists Bynder as a current investment (2023). The stake is not stated in the cited sources."
 sources:
   - url: https://www.bynder.com/en/privacy-policy/
     updated_at: 2026-11-25
-  - url: https://www.techzine.eu/news/applications/97928/thl-acquires-digital-asset-management-vendor-bynder-for-e330-million/
-    updated_at: 2026-12-17
+  - url: https://www.bynder.com/en/press-media/bynder-announces-majority-investment-from-thomas-h-lee
+    updated_at: 2026-12-19

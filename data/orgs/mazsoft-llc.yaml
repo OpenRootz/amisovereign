@@ -3,7 +3,9 @@ name: MazSoft LLC
 country: "AM"
 kind: company
 website: https://www.nopcommerce.com
-notes: "Company behind nopCommerce, Yerevan, Armenia."
+notes: "Company behind nopCommerce. Wikipedia says development started in 2008 in Yaroslavl, Russia, and the company later moved to Yerevan, Armenia. The conditions of use say the nopCommerce web site is owned by MazSoft LLC. The registered office is not stated in the cited sources."
 sources:
-  - url: https://www.nopcommerce.com/en/contact-us
-    updated_at: 2026-12-02
+  - url: https://en.wikipedia.org/wiki/NopCommerce
+    updated_at: 2026-12-19
+  - url: https://web.archive.org/web/20260215214152/https://www.nopcommerce.com/en/conditions-of-use
+    updated_at: 2026-02-15

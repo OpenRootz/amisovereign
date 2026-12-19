@@ -5,11 +5,18 @@ aliases:
 country: CH
 kind: company
 owners:
-  - { org: swiss-post, share: "majority", control: true }
+  - org: swiss-post
+    share: "majority"
+    control: true
+    sources:
+      - url: https://tresorit.com/about
+        updated_at: 2026-12-19
 website: https://tresorit.com
 notes: "The terms give Tresorit AG, registered seat Pfingstweidstrasse 60b, Zurich. Headquartered in Zurich; founded in Budapest. Swiss Post took a majority stake in July 2021 (share exact figure not confirmed)."
 sources:
   - url: https://en.wikipedia.org/wiki/Tresorit
     updated_at: 2026-11-25
+  - url: https://tresorit.com/about
+    updated_at: 2026-12-19
   - url: https://tresorit.com/terms-of-use
     updated_at: 2026-12-18

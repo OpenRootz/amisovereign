@@ -14,9 +14,7 @@ self_hostable: false
 data_export: unknown
 notes: "The privacy policy states no storage locations or hosting providers. It says data may be held or processed outside Canada, which is not a storage location statement, so hosting is not recorded. Website analytics tags are not treated as dependencies. No Questrade sub-processor list is published."
 sources:
-  - url: https://www.questrade.com/privacy
-    updated_at: 2026-11-25
-  - url: "https://www.questrade.com/disclosure/privacy-policy-and-security/privacy-policy"
-    updated_at: 2026-11-26
+  - url: "https://web.archive.org/web/20261004040351/https://www.questrade.com/disclosure/privacy-policy-and-security/privacy-policy"
+    updated_at: 2026-10-04
   - url: https://web.archive.org/web/20261115182717/https://www.questrade.com/disclosure/legal-notice-and-disclosures
     updated_at: 2026-11-15

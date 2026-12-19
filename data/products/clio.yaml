@@ -13,15 +13,15 @@ dependencies:
     role: hosting
     data: content
     sources:
-      - url: https://www.clio.com/security/
-        updated_at: 2026-11-25
+      - url: https://web.archive.org/web/20261206143600/https://www.clio.com/security/
+        updated_at: 2026-12-06
 encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
 notes: "Security page says Clio offers hosting choices in Canada, the US, Europe and Australia; the European country is not named in the cited sources, so it is recorded as EU. Uses geo-redundant AWS infrastructure."
 sources:
-  - url: https://www.clio.com/security/
-    updated_at: 2026-11-25
-  - url: https://www.clio.com/privacy/
-    updated_at: 2026-11-25
+  - url: https://web.archive.org/web/20261206143600/https://www.clio.com/security/
+    updated_at: 2026-12-06
+  - url: https://web.archive.org/web/20261218001457/https://www.clio.com/privacy/
+    updated_at: 2026-12-18

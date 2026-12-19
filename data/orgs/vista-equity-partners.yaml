@@ -1,10 +1,14 @@
 id: vista-equity-partners
-name: Vista Equity Partners
+name: "Vista Equity Partners Management, LLC"
+aliases: [Vista Equity Partners]
 country: US
 kind: company
 website: https://www.vistaequitypartners.com
+notes: "The website privacy notice is issued by Vista Equity Partners Management, LLC and its affiliates (together, Vista), which is named as data controller."
 sources:
   - url: https://www.vistaequitypartners.com/about/
     updated_at: "2026-12-17"
+  - url: https://www.vistaequitypartners.com/privacy/
+    updated_at: 2026-12-19
   - url: https://en.wikipedia.org/wiki/Vista_Equity_Partners
     updated_at: "2026-12-17"

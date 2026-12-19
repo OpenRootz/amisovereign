@@ -3,9 +3,13 @@ name: Barracuda Networks, Inc.
 country: US
 kind: company
 owners:
-  - { org: kkr, share: "majority" }
+  - org: kkr
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://www.barracuda.com/company/news/2022/857
+        updated_at: 2026-12-19
 website: https://www.barracuda.com
-notes: "HQ Campbell, California. Thoma Bravo bought the company in 2018; KKR agreed to buy it from Thoma Bravo in April 2022 and the sale completed in August 2022 (Wikipedia). Share given as majority, not a stated percentage."
+notes: "HQ Campbell, California. Thoma Bravo bought the company in 2018; KKR agreed to buy it from Thoma Bravo in April 2022 and the sale completed in August 2022 (Wikipedia). The company's release says KKR's investment funds completed an acquisition of Barracuda from Thoma Bravo; no percentage is stated."
 sources:
   - url: https://en.wikipedia.org/wiki/Barracuda_Networks
     updated_at: 2026-12-01

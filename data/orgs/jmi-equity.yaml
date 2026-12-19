@@ -1,10 +1,14 @@
 id: jmi-equity
-name: JMI Equity
+name: "JMI Management, L.P."
 country: US
 kind: company
 website: https://www.jmi.com
-aliases: ["JMI Management, L.P."]
-notes: "Private equity firm. The website footer reads '©2026 JMI Management, L.P.' and lists offices at 7776 Ivanhoe Avenue, La Jolla, CA, Washington, D.C. and Baltimore, MD; no register entry is cited, so the legal entity behind the JMI Equity name is not confirmed. Country based on those US addresses."
+aliases: ["JMI Equity"]
+notes: "Private equity firm. The privacy notice names JMI Management, L.P. as the controller, and the terms of use say JMI Management, L.P. provides investment advisory services to the JMI Equity funds (for example JMI Equity Fund IX-A, L.P.). Offices at 7776 Ivanhoe Avenue, La Jolla, CA, Washington, D.C. and Baltimore, MD per the website footer; country based on those US addresses, state of formation not stated."
 sources:
   - url: https://www.jmi.com/
-    updated_at: 2026-12-17
+    updated_at: 2026-12-19
+  - url: https://www.jmi.com/privacy-policy
+    updated_at: 2026-12-19
+  - url: https://www.jmi.com/terms-of-use
+    updated_at: 2026-12-19

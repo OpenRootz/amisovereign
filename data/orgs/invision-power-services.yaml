@@ -3,9 +3,7 @@ name: Invision Power Services, Inc.
 country: US
 kind: company
 website: https://invisioncommunity.com
-notes: "Name from the company's About page and USPTO-derived trademark records. Headquarters conflict between sources (Forest or Richmond, Virginia). Founded 2002. Owners not identified."
+notes: 'The About page calls the company "IPS, Inc. Or Invision Power Services, to use our full name" and says its head office is located in Virginia. Founded 2002. Owners not identified.'
 sources:
-  - url: https://invisioncommunity.com/about-us
+  - url: https://web.archive.org/web/20250709133925/https://invisioncommunity.com/about-us/
     updated_at: 2025-07-09
-  - url: https://trademark.justia.com/owners/invision-power-services-inc-1928115
-    updated_at: 2026-12-02

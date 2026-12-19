@@ -13,9 +13,7 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The 2026 contract text says the software is hosted on the company's own servers, but no country is named, so hosting is not recorded. No sub-processor list is published."
+notes: "The terms of service say the rented software is hosted on IDEASOFT's own servers and renews for one year at a time, but name no country, so hosting is not recorded. No sub-processor list is published."
 sources:
-  - url: https://www.ideasoft.com.tr/sayfa/about-us/
-    updated_at: 2026-12-01
-  - url: https://www.ideasoft.com.tr/wp-content/uploads/2026/07/2026-Standart-Paket-Sozlesmesi.pdf
-    updated_at: 2026-12-01
+  - url: https://web.archive.org/web/20220517001225/https://www.ideasoft.com.tr/sayfa/hizmet-ve-kullanim-sartlari/
+    updated_at: 2022-05-17

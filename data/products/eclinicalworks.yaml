@@ -13,7 +13,9 @@ dependencies:
     role: hosting
     data: content
     notes: "The vendor's own page, 'The eClinicalWorks Cloud Powered by Microsoft Azure', says the EHR, patient portal and Healow apps are hosted on Azure. No region or country is named in the cited sources."
-    sources: [{ url: "https://www.eclinicalworks.com/?p=22230", updated_at: 2026-11-26 }]
+    sources:
+      - { url: "https://www.eclinicalworks.com/?p=22230", updated_at: 2026-11-26 }
+      - { url: "https://www.eclinicalworks.com/26-provider-fairview-community-health-center-transitions-to-intelligent-eclinicalworks-cloud/", updated_at: 2026-12-19 }
 encryption: unknown
 open_source: none
 self_hostable: false

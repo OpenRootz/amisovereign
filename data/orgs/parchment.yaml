@@ -5,7 +5,9 @@ kind: company
 owners:
   - { org: instructure, share: "100%" }
 website: https://www.parchment.com
-notes: "Acquired by Instructure, completed 1 February 2024. Legal entity name not confirmed."
+notes: "Acquired by Instructure, completed 1 February 2024. Instructure's FY2023 annual report describes the acquired company as 'PCS Holdings, LLC (“Parchment”)'; the Parchment site names no legal form, so the contracting entity is not confirmed."
 sources:
   - url: https://www.parchment.com/privacy-policy
     updated_at: 2026-11-25
+  - url: https://www.sec.gov/Archives/edgar/data/1841804/000095017024017904/inst-20231231.htm
+    updated_at: 2026-12-19

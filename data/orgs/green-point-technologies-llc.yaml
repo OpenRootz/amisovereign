@@ -3,7 +3,9 @@ name: Green Point Technologies LLC
 country: US
 kind: company
 website: https://www.wetracked.io
-notes: "Terms state 'Our websites and services are provided by: Green Point Technologies LLC'; governed by the laws of the United States of America. US state of organisation, address and owner not stated in the cited sources. Country inferred from the LLC form and US governing law."
+notes: "Terms state 'Our websites and services are provided by: Green Point Technologies LLC'; governed by the laws of the United States of America. US state of organisation, address and owner not stated in the cited sources. Country inferred from the LLC form and US governing law. The privacy policy names wetracked.io Ltd. as the company responsible for processing, without a seat."
 sources:
   - url: https://www.wetracked.io/terms-of-service
     updated_at: 2026-12-02
+  - url: https://www.wetracked.io/privacy-policy
+    updated_at: 2026-12-19

@@ -1,8 +1,11 @@
 id: mci-capital
-name: MCI Capital
+name: MCI Capital ASI S.A.
 country: PL
 kind: company
-notes: "Polish private equity group named as owner of IAI S.A. by one secondary source and as investor by another. Legal entity and seat not confirmed on a primary source."
+website: https://mci.pl
+notes: "Polish private equity group. The contact page names MCI Capital ASI S.A., seat Rondo Ignacego Daszyńskiego 1, Warsaw, KRS 0000004542. Its news page says MCI Capital signed an agreement with Montagu Private Equity to sell all its shares in IAI Group."
 sources:
-  - url: https://app.dealroom.co/companies/idosell
-    updated_at: 2026-12-01
+  - url: https://mci.pl/en/contact/
+    updated_at: 2026-12-19
+  - url: https://mci.pl/en/?s=IAI
+    updated_at: 2026-12-19

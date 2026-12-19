@@ -1,8 +1,11 @@
 id: emh-partners
-name: EMH Partners
+name: EMH Partners GmbH
+website: https://www.emh.com
 country: DE
 kind: company
-notes: German private equity firm.
+notes: "German private equity firm. Its legal notice names EMH Partners GmbH at Alter Hof, Dienerstr. 12, 80331 Munich, registered in Munich (HRB 214234); it advises funds that hold investments."
 sources:
+  - url: https://www.emh.com/impressum
+    updated_at: 2026-12-19
   - url: https://grow.cleverbridge.com/news/funds-advised-by-emh-partners-acquire-65-stake-in-cleverbridge-ag
     updated_at: "2026-12-17"

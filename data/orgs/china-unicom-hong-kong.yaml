@@ -1,0 +1,15 @@
+id: china-unicom-hong-kong
+name: China Unicom (Hong Kong) Limited
+country: HK
+kind: company
+owners:
+  - org: china-united-network-communications
+    share: "80.67% (indirectly, 31 December 2025)"
+    sources:
+      - url: https://www.chinaunicom.com.hk/en/ir/reports/ar2025.pdf
+        updated_at: 2026-12-19
+website: https://www.chinaunicom.com.hk
+notes: "Hong Kong-listed holding company (incorporated 8 February 2000) that principally holds controlling interests in China United Network Communications Corporation Limited and China Unicom Global Limited. Its 2025 annual report names China Unicom (BVI) Limited as immediate holding company and China United Network Communications Group Company Limited, a state-owned enterprise established in the PRC, as ultimate holding company; registered office 75th Floor, The Center, 99 Queen's Road Central, Hong Kong."
+sources:
+  - url: https://www.chinaunicom.com.hk/en/ir/reports/ar2025.pdf
+    updated_at: 2026-12-19

@@ -3,8 +3,10 @@ name: 33Across, Inc.
 country: US
 kind: company
 website: https://www.33across.com
-notes: "Sunnyvale, California per Wikipedia. Legal name not confirmed. Acquired Tynt in January 2012. No owner identified."
+notes: "Sunnyvale, California per Wikipedia. Privacy policy names 33Across, Inc.; its seat is not stated in the cited sources. Acquired Tynt in January 2012. No owner identified."
 sources:
+  - url: https://web.archive.org/web/20261218113000/https://www.33across.com/privacy-policy
+    updated_at: 2026-12-18
   - url: https://en.wikipedia.org/wiki/33Across
     updated_at: 2026-12-01
   - url: https://www.adweek.com/digital/33across-acquires-publishing-data-gold-mine-tynt-137705/

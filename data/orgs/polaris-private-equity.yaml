@@ -1,9 +1,12 @@
 id: polaris-private-equity
-name: Polaris Private Equity
+name: "Polaris Management A/S"
+aliases: [Polaris Private Equity, Polaris]
 country: DK
 kind: company
 website: https://www.polarisequity.dk
-notes: Danish private equity firm.
+notes: "Danish private equity firm. The website privacy notice names Polaris Management A/S (CVR 28 50 17 65), Malmøgade 3, Copenhagen, as data controller."
 sources:
   - url: https://privateequitywire.com/news/polaris-takes-stake-software-company-configit
     updated_at: "2026-12-17"
+  - url: https://polarisequity.dk/privacy-notice/
+    updated_at: 2026-12-19

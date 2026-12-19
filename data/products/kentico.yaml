@@ -26,13 +26,13 @@ encryption: unknown
 open_source: none
 self_hostable: true
 data_export: unknown
-notes: "SaaS: Azure hosts the whole Xperience SaaS. Portal applications are in West Europe (Netherlands) and customer infrastructure is in a customer-specific region. The SaaS docs list US Azure regions (East US, East US 2, West US, West US 2); marketing says North America, Europe and Asia Pacific regions are offered, with the full list at trust.kentico.com, so only NL and US are recorded. The portal database sits in Europe. Auth0 by Okta handles user management (West Europe, Germany per the same page). Self-hosting of the Xperience product is assumed, not confirmed."
+notes: "SaaS: Azure hosts the whole Xperience SaaS. Portal applications are in West Europe (Netherlands) and customer infrastructure is in a customer-specific region. The SaaS docs list the Azure regions the service supports: East US, East US 2, West US, West US 2, North Central US, Canada Central, Canada East, West Europe, North Europe, Germany West Central, Switzerland North, UK South, UK West, East Asia, Southeast Asia, Japan East, Japan West, Australia East, Australia Southeast and UAE North; marketing says North America, Europe and Asia Pacific regions are offered. Only the Netherlands and US are recorded as hosting; the other regions are listed as supported, not as storage locations. The portal database sits in Europe. Auth0 by Okta handles user management (West Europe, Germany per the same page). Self-hosting of the Xperience product is assumed, not confirmed."
 sources:
   - url: https://www.kentico.com/privacy-policy
     updated_at: 2026-11-25
   - url: https://www.kentico.com/privacy-policy/personal-data-in-xperience-by-kentico-saas
     updated_at: 2026-11-26
   - url: https://docs.kentico.com/x/saas_overview_xp
-    updated_at: 2026-11-26
+    updated_at: 2026-12-19
   - url: https://xperience.io/
     updated_at: 2026-12-18

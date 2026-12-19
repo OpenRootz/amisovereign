@@ -4,9 +4,13 @@ aliases: [SugarCRM Inc., SugarCRM]
 country: US
 kind: company
 owners:
-  - { org: accel-kkr, share: "majority" }
+  - org: accel-kkr
+    share: "majority (Accel-KKR portfolio company since 2018; stake not stated)"
+    sources:
+      - url: https://www.accel-kkr.com/portfolio-company/sugarai/
+        updated_at: 2026-12-19
 website: https://www.sugarai.com
-notes: "Renamed from SugarCRM to SugarAI. Legal name taken from the site footer; state of incorporation and address not confirmed. Owned by Accel-KKR since 2018 (acquired from Goldman Sachs Merchant Banking per deal databases)."
+notes: "Renamed from SugarCRM to SugarAI. Legal name taken from the site footer; the terms say the owner of the site is based in the State of California. Accel-KKR lists SugarAI (Cupertino, CA) in its portfolio with year invested 2018; acquired from Goldman Sachs Merchant Banking per deal databases."
 sources:
   - url: https://www.sugarai.com/
     updated_at: 2026-11-25

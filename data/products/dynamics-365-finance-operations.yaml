@@ -18,6 +18,8 @@ notes: "Data residency follows the geography chosen for the environment (Lifecyc
 sources:
   - url: https://learn.microsoft.com/fr-fr/dynamics365/fin-ops-core/dev-itpro/deployment/deployment-options-geo
     updated_at: 2026-11-25
+  - url: https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/deployment/deployment-options-geo
+    updated_at: 2026-12-19
   - url: https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/deployment/environment-migration-process
     updated_at: 2026-11-25
   - url: https://www.microsoft.com/en-us/privacy/privacystatement

@@ -12,9 +12,11 @@ encryption: e2e
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Threema says it runs redundant server infrastructure in Switzerland; the statement covers Threema generally, not Threema Work specifically. Encryption is e2e per the vendor's marketing."
+notes: "The Threema Work page says its servers are operated in a data center of an ISO 27001-certified colocation partner in Zurich. Encryption is e2e per the vendor's marketing."
 sources:
   - url: https://threema.com/
     updated_at: 2026-11-30
   - url: https://threema.com/en/impressum
     updated_at: 2026-11-30
+  - url: https://threema.com/en/work
+    updated_at: 2026-12-19

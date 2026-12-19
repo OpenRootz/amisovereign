@@ -3,10 +3,18 @@ name: Boomi, LP
 country: US
 kind: company
 owners:
-  - { org: francisco-partners, share: "not disclosed (joint with TPG)" }
-  - { org: tpg, share: "not disclosed (joint with Francisco Partners)" }
+  - org: francisco-partners
+    share: "not disclosed (joint with TPG)"
+    sources:
+      - url: https://ec.europa.eu/competition/mergers/cases1/202133/m10322_84_3.pdf
+        updated_at: 2026-12-19
+  - org: tpg
+    share: "not disclosed (joint with Francisco Partners)"
+    sources:
+      - url: https://ec.europa.eu/competition/mergers/cases1/202133/m10322_84_3.pdf
+        updated_at: 2026-12-19
 website: https://boomi.com
-notes: "Bought from Dell Technologies in 2021 for USD 4 billion by Francisco Partners and TPG. Split between the two buyers not stated in the cited sources; data as of 2021, later changes not confirmed."
+notes: "Bought from Dell Technologies in 2021 for USD 4 billion by Francisco Partners and TPG. The European Commission's non-opposition decision says TPG and Francisco Partners acquire joint control over Boomi, Inc. The split between the two buyers is not stated in the cited sources; data as of 2021, later changes not confirmed."
 sources:
   - url: https://boomi.com/resources/resources-library/francisco-partners-and-tpg-to-acquire-boomi-from-dell-technologies/
     updated_at: 2026-11-25

@@ -16,4 +16,6 @@ data_export: unknown
 notes: "Hosting is JP, based on the operator's statement that its in-house data centre is in Keihanna Science City, Kyoto Prefecture. Region choice per service is not documented."
 sources:
   - url: https://www.kagoya.jp/
-    updated_at: 2026-12-01
+    updated_at: 2026-12-19
+  - url: https://www.kagoya.jp/datacenter/
+    updated_at: 2026-12-19

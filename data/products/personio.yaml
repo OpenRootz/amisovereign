@@ -21,7 +21,7 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Hosting in Frankfurt (DE) on AWS is taken from Personio's Trust Center (AWS as infrastructure) and GDPR page (AWS region Frankfurt). A help-centre article on AI features says data is stored in Frankfurt, with models via AWS Bedrock in the EU. The official sub-processor list and DPA annex are not documented in public sources, so other sub-processors and data export formats remain unknown."
+notes: "Hosting in Frankfurt (DE) on AWS is taken from Personio's Trust Center (AWS as infrastructure) and GDPR page (AWS region Frankfurt). The official sub-processor list and DPA annex are not documented in public sources, so other sub-processors and data export formats remain unknown."
 sources:
   - url: https://en.wikipedia.org/wiki/Personio
     updated_at: 2026-11-25
@@ -29,5 +29,3 @@ sources:
     updated_at: 2026-11-26
   - url: https://www.personio.com/gdpr/
     updated_at: 2026-12-17
-  - url: https://support.personio.de/hc/en-us/articles/38476681365149
-    updated_at: 2026-11-26

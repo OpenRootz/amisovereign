@@ -6,8 +6,10 @@ owners:
   - org: tucows-inc
     share: "majority (stake not stated)"
 website: https://www.enom.com
-notes: "The site says Enom is part of Tucows; reseller terms are under Washington law."
+notes: "The site says Enom is part of Tucows; reseller terms are under Washington law. The Tucows annual report subsidiary list (Exhibit 21.1) describes eNom, LLC as a Delaware limited liability company and a wholly owned subsidiary of Tucows (Emerald), LLC. No street address is stated in the cited sources."
 sources:
+  - url: https://www.sec.gov/Archives/edgar/data/909494/000143774926008009/ex_883967.htm
+    updated_at: 2026-12-19
   - url: https://www.enom.com/
     updated_at: 2026-12-14
   - url: https://www.enom.com/reseller/legal-policy-agreements/certified-reseller-terms-and-conditions/

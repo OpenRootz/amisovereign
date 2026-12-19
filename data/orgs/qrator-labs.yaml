@@ -1,10 +1,13 @@
 id: qrator-labs
-name: Qrator Labs
+name: "Qrator Labs CZ s.r.o."
+aliases: [Qrator Labs]
 country: CZ
 kind: company
 website: https://qrator.net
-notes: "Headquarters Prague per CB Insights (founded 2009). Site lists offices in Prague, Dubai and Cyprus; the registered seat was not stated. Owner not stated in the cited sources. A Russian-market brand named Curator appeared in December 2024 and its relationship to the company was not confirmed. Legal entity name not confirmed."
+notes: "Headquarters Prague per CB Insights (founded 2009). Site lists offices in Prague, Dubai and Cyprus; the privacy policy names QRATOR LABS CZ S.R.O (registration No. 036 20 174), incorporated under the laws of the Czech Republic, located at Růžová 1416/17, Nové Město, Praha 1. Owner not stated in the cited sources. A Russian-market brand named Curator appeared in December 2024 and its relationship to the company was not confirmed."
 sources:
+  - url: https://web.archive.org/web/20260218033304/https://qrator.net/privacy.pdf
+    updated_at: 2026-02-18
   - url: https://qrator.net/
     updated_at: 2026-02-18
   - url: https://www.cbinsights.com/company/qrator-labs

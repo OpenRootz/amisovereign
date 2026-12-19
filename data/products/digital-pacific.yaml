@@ -14,7 +14,7 @@ self_hostable: false
 data_export: unknown
 notes: "Network page: 'Digital Pacific operate a vast network across 5 Data Centres on the eastern coast of Australia.' The privacy policy says customer information is disclosed to authorities in Australia; no sub-processor list is named. Owner is not confirmed."
 sources:
-  - url: https://www.digitalpacific.com.au/network/
-    updated_at: 2026-12-01
-  - url: https://digitalpacific.com.au/about/agreements/privacy-policy
-    updated_at: 2026-12-01
+  - url: https://web.archive.org/web/20260809062644/https://www.digitalpacific.com.au/network/
+    updated_at: 2026-08-09
+  - url: https://web.archive.org/web/20260511055710/https://www.digitalpacific.com.au/about/agreements/privacy-policy/
+    updated_at: 2026-05-11

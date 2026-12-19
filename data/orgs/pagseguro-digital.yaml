@@ -6,10 +6,14 @@ website: https://investors.pagbank.com
 owners:
   - org: universo-online
     sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1712807/000162828025020406/pags-20241231.htm
+        updated_at: 2026-12-19
       - url: https://investors.pagbank.com/
         updated_at: 2026-12-02
-notes: "Listed holding company of PagBank (NYSE: PAGS); legal domicile Cayman Islands, operations in Sao Paulo. Controlled by UOL per the investor site."
+notes: "Listed holding company of PagBank (NYSE: PAGS); legal domicile Cayman Islands, operations in Sao Paulo. UOL (Universo Online S.A.) is described as the controlling shareholder in the FY2024 annual report (Form 20-F)."
 sources:
+  - url: https://www.sec.gov/Archives/edgar/data/1712807/000162828025020406/pags-20241231.htm
+    updated_at: 2026-12-19
   - url: https://investors.pagbank.com/
     updated_at: 2026-12-02
   - url: https://en.wikipedia.org/wiki/PagSeguro

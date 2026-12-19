@@ -18,7 +18,7 @@ dependencies:
     role: email-delivery
     data: content
     notes: "Postmark (AC PM LLC), optional, USA"
-    sources: [{ url: https://trust.zitadel.com/subprocessors, updated_at: 2026-12-02 }]
+    sources: [{ url: https://trust.zitadel.com/subprocessors, updated_at: 2026-12-02 }, { url: https://www.activecampaign.com/legal/privacy-policy, updated_at: 2026-12-19 }]
   - org: twilio
     role: other
     data: content

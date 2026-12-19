@@ -4,11 +4,15 @@ country: CZ
 kind: company
 owners:
   - org: aruba
-    share: "presumed majority (third-party review says Aruba acquired Forpsi in 2005; Forpsi and Aruba pages do not confirm it)"
+    share: "presumed majority (Aruba presents Forpsi as its brand for the Czech Republic, Poland, Slovakia and Hungary; the entity INTERNET CZ, a.s. is not named on the Aruba pages)"
     certainty: presumed
     sources:
+      - url: https://www.aruba.it/chi-siamo.aspx
+        updated_at: 2026-12-19
+      - url: https://en.wikipedia.org/wiki/Aruba_S.p.A.
+        updated_at: 2026-12-19
       - url: https://www.websiteplanet.com/web-hosting/forpsi/
-        updated_at: 2026-12-01
+        updated_at: 2026-12-19
 website: https://www.forpsi.com
 notes: "Operating company of the Forpsi brand (IC 26043319 per Forpsi terms). Seat in Ktis, Czech Republic. Directory sources give the entity as Forpsi s.r.o. in some places; the terms name INTERNET CZ, a.s."
 sources:

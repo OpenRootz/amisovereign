@@ -11,8 +11,12 @@ owners:
         updated_at: 2026-12-01
       - url: https://company.g2.com/news/g2-acquires-capterra-software-advice-getapp
         updated_at: 2026-12-05
+      - url: https://web.archive.org/web/20261102185101/https://www.capterra.com/legal/terms-of-use/
+        updated_at: 2026-11-02
 website: https://www.capterra.com
-notes: "Founded 1999; acquired by Gartner in 2015 and sold to G2 in 2026 per Wikipedia. Virginia location per Wikipedia categories; current headquarters not stated in sources."
+notes: "Founded 1999; acquired by Gartner in 2015 and sold to G2 in 2026 per Wikipedia. Virginia location per Wikipedia categories; current headquarters not stated in sources. The site's user terms name Capterra Inc. as the operating entity of the Capterra site and say it is affiliated with G2.com, Inc., headquartered in Chicago, Illinois; Capterra Inc.'s own seat is not stated there."
 sources:
   - url: https://en.wikipedia.org/wiki/Capterra
     updated_at: 2026-12-01
+  - url: https://web.archive.org/web/20261102185101/https://www.capterra.com/legal/terms-of-use/
+    updated_at: 2026-11-02

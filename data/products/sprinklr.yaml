@@ -6,7 +6,7 @@ kind: service
 operator: sprinklr
 website: https://www.sprinklr.com
 description: "Unified customer experience and social media management platform for enterprises."
-hosting: [US, DE, CH, SA, AU, NZ]
+hosting: [US, DE, CH, SA, AU, AE]
 hosting_mode: customer-choice
 dependencies:
   - org: aws
@@ -20,11 +20,15 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Hosting region is chosen on the Order Form; default is US. Regions named in press releases: Germany and Saudi Arabia (Google Cloud), Switzerland (Azure), Australia and New Zealand. Access may occur from other regions (support teams in US, UAE, Singapore, India)."
+notes: "Hosting region is chosen on the Order Form; default is US. Regions named in press releases: Germany and Saudi Arabia (Google Cloud), Switzerland (Azure), Australia (announced for the Australia and New Zealand market, with data hosted in Australia), and the UAE, which a 2023 release lists among the hosting locations alongside the US and Europe. Access may occur from other regions (support teams in US, UAE, Singapore, India)."
 sources:
   - url: https://www.sprinklr.com/subprocessors/
     updated_at: 2026-11-25
-  - url: https://www.businesswire.com/news/home/20240310284681/en
-    updated_at: 2026-11-25
-  - url: https://www.businesswire.com/news/home/20230301005015/en
-    updated_at: 2026-11-25
+  - url: https://www.sprinklr.com/newsroom/sprinklr-announces-local-data-hosting-solution-in-the-kingdom-of-saudi/
+    updated_at: 2026-12-19
+  - url: https://www.sprinklr.com/newsroom/sprinklr-local-data-hosting-solution-in-switzerland-microsoft-azure/
+    updated_at: 2026-12-19
+  - url: https://www.sprinklr.com/newsroom/sprinklr-announces-local-data-hosting-solution-in-germany-via-google-cloud/
+    updated_at: 2026-12-19
+  - url: https://web.archive.org/web/20230328123027/http://www.businesswire.com/news/home/20230301005015/en/
+    updated_at: 2023-03-28

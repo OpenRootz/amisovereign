@@ -4,11 +4,13 @@ country: DE
 kind: company
 owners:
   - org: lime-technologies-ab
-    share: "presumed majority (Lime announced an agreement to acquire Userlike UG, Apr 2021; completion and later stake not stated)"
+    share: "presumed majority (Lime announced an agreement to acquire Userlike UG, Apr 2021; completion and later stake not stated; Lime lists Lime Connect among its own products)"
     certainty: presumed
     sources:
       - url: https://news.cision.com/lime-technologies-ab/r/lime-sharpens-its-offering-through-the-acquisition-of-the-german-company--userlike--and-opens-a-new-,c3333533
         updated_at: 2026-11-30
+      - url: https://www.lime-technologies.com/en/about-us/
+        updated_at: 2026-12-19
 website: https://www.userlike.com
 notes: "Former Userlike UG, now Lime Connect (Userlike) GmbH, Cologne. Imprint: Kolnturm, Im Mediapark 8, 50670 Koln; Amtsgericht Koln HRB 73211; authorised representatives named on imprint (not recorded here)."
 sources:

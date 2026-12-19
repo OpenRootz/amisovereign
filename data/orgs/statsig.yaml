@@ -15,7 +15,11 @@ owners:
       - url: https://statsig.com/blog/statsig-amplitude-phase-1
         updated_at: 2026-12-17
 website: https://www.statsig.com
-notes: "Seattle, Washington. OpenAI announced an agreement to acquire Statsig on 2 September 2025, subject to regulatory approval; Statsig's blog later describes the original team as now at OpenAI, but no closing announcement is cited. On 1 May 2026 Amplitude bought from Statsig, LLC the customer contracts, the Statsig trade name and a perpetual non-exclusive licence to the technology (an asset purchase, not a purchase of the company), and since May 2026 Amplitude runs the Statsig platform."
+notes: 'Bellevue, Washington (site footer: "Hello from Bellevue, WA"); the terms are governed by the laws of the State of Washington. OpenAI announced an agreement to acquire Statsig on 2 September 2025, subject to regulatory approval; Statsig''s blog later describes the original team as now at OpenAI, but no closing announcement is cited. On 1 May 2026 Amplitude bought from Statsig, LLC the customer contracts, the Statsig trade name and a perpetual non-exclusive licence to the technology (an asset purchase, not a purchase of the company), and since May 2026 Amplitude runs the Statsig platform.'
 sources:
+  - url: https://www.statsig.com/terms
+    updated_at: 2026-12-19
+  - url: https://www.statsig.com/blog/openai-acquisition
+    updated_at: 2026-12-19
   - url: https://www.sec.gov/Archives/edgar/data/1866692/000119312526447817/ampl-20260930.htm
     updated_at: 2026-12-17

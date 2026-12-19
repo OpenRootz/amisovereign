@@ -3,7 +3,9 @@ name: "Syncee"
 country: HU
 kind: company
 website: https://syncee.com
-notes: "Developer address Debrecen, Hungary per Shopify app listings. Legal name (Kft.) and registration not confirmed: company registry is not covered by the cited sources. Owner not stated in the cited sources."
+notes: "The terms of use give the contact address Syncee Debrecen, Füredi út 98, 4032 Debrecen, Hungary. The legal form and registration number are not stated in the cited sources. Owner not stated in the cited sources."
 sources:
+  - url: https://syncee.com/terms-of-use
+    updated_at: 2026-12-19
   - url: https://syncee.com/page/career
     updated_at: 2026-12-01

@@ -4,17 +4,18 @@ country: GB
 kind: company
 owners:
   - org: gmo-internet-group
-    share: "indirect, via GMO GlobalSign K.K. (presumed chain)"
-    certainty: presumed
+    share: "indirect, via GMO GlobalSign Holdings K.K. (52.002% held by GMO Internet Group, Inc.)"
     sources:
       - url: https://www.gmogshd.com/english/aboutus/group/
-        updated_at: 2026-12-01
-      - url: https://www.globalsign.com/en/repository/GMO_Internet_Group_UK_Tax_Strategy.pdf
-        updated_at: 2026-12-01
+        updated_at: 2026-12-19
+      - url: https://www.gmogshd.com/english/ir/stock/situation/
+        updated_at: 2026-12-19
 website: https://www.globalsign.com
-notes: "UK company in the GMO Internet Group. Owns GlobalSign NV (Belgium) per group structure. Chain Japan K.K. to UK Ltd to NV is taken from Japanese filings and the group page; not stated as one diagram. Wikipedia gives 2007 for the acquisition; filings say 2006."
+notes: "UK company in the GMO Internet Group. Owns GlobalSign NV (Belgium) per group structure. The GMO GlobalSign Holdings K.K. group page lists GMO GlobalSign Ltd. (United Kingdom) and GlobalSign NV (Belgium) as international subsidiaries; its shareholder page shows GMO Internet Group, Inc. holding 52.002% of the voting rights. Wikipedia gives 2007 for the acquisition; filings say 2006."
 sources:
   - url: https://www.gmogshd.com/english/aboutus/group/
-    updated_at: 2026-12-01
+    updated_at: 2026-12-19
+  - url: https://www.gmogshd.com/english/ir/stock/situation/
+    updated_at: 2026-12-19
   - url: https://www.globalsign.com/en/repository/GMO_Internet_Group_UK_Tax_Strategy.pdf
     updated_at: 2026-12-01

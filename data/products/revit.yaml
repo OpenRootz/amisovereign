@@ -14,8 +14,8 @@ self_hostable: true
 data_export: open-format
 notes: "Proprietary desktop software; a named-user subscription needs internet on first use and works offline for up to 30 days between licence checks. Project files are stored locally or in Autodesk cloud services, depending on configuration. Exports to open formats such as IFC are supported."
 sources:
-  - url: https://www.autodesk.com/products/revit
-    updated_at: 2026-11-25
+  - url: https://web.archive.org/web/20261216192425/https://www.autodesk.com/products/revit/overview
+    updated_at: 2026-12-16
   - url: https://www.autodesk.com/support/account/admin/licensing-faq/authorization
     updated_at: 2026-12-17
   - url: https://en.wikipedia.org/wiki/Autodesk_Revit

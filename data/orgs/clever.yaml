@@ -5,9 +5,11 @@ kind: company
 owners:
   - { org: kahoot, share: "100%" }
 website: https://www.clever.com
-notes: Acquired by Kahoot! in May 2021 for about USD 500 million (per Wikipedia). Headquarters San Francisco.
+notes: Acquired by Kahoot! in May 2021 for about USD 500 million (per Wikipedia). Headquarters San Francisco per Wikipedia. The Clever data sharing agreement names Clever, Inc. as the entity; its state of incorporation is not stated in the cited sources.
 sources:
   - url: https://en.wikipedia.org/wiki/Clever_(company)
     updated_at: 2026-11-25
   - url: https://www.clever.com/privacy-policy-2
     updated_at: 2026-11-25
+  - url: https://clever.com/universal-dsa
+    updated_at: 2026-12-19

@@ -2,7 +2,9 @@ id: sepi
 name: Sociedad Estatal de Participaciones Industriales (SEPI)
 country: ES
 kind: public-body
-notes: "Spanish state holding company that owns Correos per Wikipedia. Its own parent was not confirmed, so no owner recorded."
+notes: "Spanish state holding company that owns Correos per Wikipedia. Its legal notice gives its registered name and address as Sociedad Estatal de Participaciones Industriales, C/Velázquez, 134, 28006 Madrid, and says it is attached to the Ministry of Finance (Ministerio de Hacienda); no owner organisation is recorded."
 sources:
   - url: https://en.wikipedia.org/wiki/Correos
     updated_at: 2026-12-01
+  - url: https://www.sepi.es/en/aviso-legal
+    updated_at: 2026-12-19

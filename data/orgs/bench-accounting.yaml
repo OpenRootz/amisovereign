@@ -4,9 +4,11 @@ country: US
 kind: company
 owners:
   - org: employer-com
-    share: "presumed majority (Employer.com announced acquisition of Bench, Dec 2024; closing and parent of Bench Accounting USA Inc. not confirmed on a primary page)"
+    share: "presumed majority (Employer.com announced acquisition of Bench, Dec 2024; the press release does not name Bench Accounting USA Inc. or state the closing)"
     certainty: presumed
     sources:
+      - url: https://www.bench.co/press-release
+        updated_at: 2026-12-19
       - url: https://techcrunch.com/2024/12/30/bench-to-be-acquired-after-abruptly-shutting-down
         updated_at: 2026-11-26
       - url: https://www.cpapracticeadvisor.com/2024/12/30/employer-com-set-to-acquire-bench-accounting/153755/

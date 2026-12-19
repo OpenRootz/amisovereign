@@ -14,10 +14,10 @@ open_source: full
 license: GPL-2.0
 self_hostable: true
 data_export: unknown
-notes: "Operator name comes from secondary sources."
+notes: "The site footer and the privacy notice name Zen Ventures, LLC as copyright holder and trademark owner of Zen Cart."
 sources:
-  - url: https://www.zen-cart.com/
-    updated_at: 2026-12-01
+  - url: https://web.archive.org/web/20261120082236/https://www.zen-cart.com/
+    updated_at: 2026-11-20
   - url: https://github.com/drbyte/zencart
     updated_at: 2026-12-18
   - url: https://github.com/zencart/zencart/blob/main/license.txt

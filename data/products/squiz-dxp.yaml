@@ -15,10 +15,16 @@ dependencies:
     role: hosting
     data: content
     notes: Squiz-managed hosting runs on AWS in a single region chosen by the customer.
+    sources:
+      - url: https://web.archive.org/web/20251012071056/https://www.squiz.net/security/squiz-saas-platform
+        updated_at: "2025-10-12"
   - org: cloudflare
     role: cdn
     data: content
     notes: Sites are served through Squiz Edge on the Cloudflare CDN, which also provides the web application firewall and DDoS protection.
+    sources:
+      - url: https://web.archive.org/web/20251012071056/https://www.squiz.net/security/squiz-saas-platform
+        updated_at: "2025-10-12"
 encryption: at-rest
 open_source: none
 self_hostable: false

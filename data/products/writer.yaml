@@ -30,10 +30,10 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The sub-processor list (Writer legal hub) names AWS, Google Cloud and Microsoft Azure as infrastructure, plus Cloudflare, Baseten, Parasail and others, with a 'Location' column (mostly United States, some European Union). The page does not say the Location column is where data is stored or processed. The privacy notice says data may be stored in countries where Writer or its providers operate, including the US (generic; not recorded). The company states it never retains or trains on customer data. The vendor status page (status.writer.com) names components for US-1 and EU-1 deployments on AWS and Google Cloud regions, so hosting is US and EU (bloc, not a single country)."
+notes: "The sub-processor list (Writer legal hub) names AWS, Google Cloud and Microsoft Azure as infrastructure, plus Cloudflare, Baseten, Parasail and others, with a 'Location' column (mostly United States, some European Union). The page does not say the Location column is where data is stored or processed. The privacy notice says data may be stored in countries where Writer or its providers operate, including the US (generic; not recorded). The company states it never retains or trains on customer data. The vendor status page (archived snapshot) names separate components for US-1 and EU-1 (API and Web App), so hosting is recorded as US and EU (bloc, not a single country); the page names no provider or region."
 sources:
-  - url: https://status.writer.com/
-    updated_at: 2026-11-26
+  - url: https://web.archive.org/web/20260302045340/https://status.writer.com/
+    updated_at: 2026-03-02
   - url: https://writer.com/legal/subprocessors
     updated_at: 2026-11-26
   - url: https://writer.com/privacy-policy/

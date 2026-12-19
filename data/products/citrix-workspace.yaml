@@ -9,17 +9,27 @@ description: Cloud-hosted virtual apps, desktops and file access service from Ci
 hosting: [US]
 hosting_mode: customer-choice
 dependencies:
-  - org: aws
+  - org: microsoft
     role: hosting
     data: content
+    notes: Azure is listed for storage and diagnostics for several Citrix Cloud services including DaaS; the list does not map it to a region.
     sources:
-      - url: https://www.citrix.com/buy/licensing/subprocessor-list.html
-        updated_at: 2026-11-25
+      - url: https://www.cloud.com/trust-center/sub-processor-list-rss
+        updated_at: 2026-12-19
+  - org: aws
+    role: ai
+    data: content
+    notes: Listed as a machine learning service provider for DaaS, Sharefile and other services.
+    sources:
+      - url: https://www.cloud.com/trust-center/sub-processor-list-rss
+        updated_at: 2026-12-19
 encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Region is chosen at onboarding (United States, European Union or Asia Pacific South) and cannot be changed. Customer content and logs are stored in the chosen region. The EU and Asia Pacific South regions are not listed as hosting countries because the country is not stated in sources (EU region is in the EU; APAC South country not confirmed); networking services use the US region. Subprocessor list shows AWS hosting in the US."
+notes: "Region is chosen at onboarding (United States, European Union or Asia Pacific South) and cannot be changed. Customer content and logs are stored in the chosen region. The EU and Asia Pacific South regions are not listed as hosting countries because the country is not stated in sources (EU region is in the EU; APAC South country not confirmed); networking services use the US region. The sub-processor list for Citrix Cloud (cloud.com) names Amazon Web Services for a machine learning service and Microsoft Azure for storage and diagnostics, all with United States headquarters locations; it covers Cloud Software Group, Inc. and its subsidiaries that may have access to customer content when providing cloud or support services."
 sources:
   - url: https://docs.citrix.com/en-us/citrix-cloud/overview/signing-up-for-citrix-cloud/geographical-considerations.html
     updated_at: 2026-11-25
+  - url: https://www.cloud.com/trust-center/sub-processor-list-rss
+    updated_at: 2026-12-19

@@ -3,9 +3,9 @@ name: M247 Ltd
 country: GB
 kind: company
 website: https://www.m247.com
-notes: "UK company number 04968341 per Companies House listing quoted in secondary sources. Secondary sources give conflicting controllers (Manchester Metronet Limited as PSC per Endole; Moco Bidco Limited for M247 Global Limited). Owner not recorded."
+notes: "UK company number 04968341 per Companies House. Companies House lists one active person with significant control, Manchester Metronet Limited (company 07875953), ownership of shares 75% or more, notified 11 October 2016. Its own owners are not stated in the cited sources, so no owner is recorded."
 sources:
   - url: https://find-and-update.company-information.service.gov.uk/company/04968341
-    updated_at: 2026-12-01
-  - url: https://open.endole.co.uk/insight/company/04968341-m247-ltd
-    updated_at: 2026-12-01
+    updated_at: 2026-12-19
+  - url: https://find-and-update.company-information.service.gov.uk/company/04968341/persons-with-significant-control
+    updated_at: 2026-12-19

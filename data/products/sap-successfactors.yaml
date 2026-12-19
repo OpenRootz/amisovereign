@@ -14,7 +14,7 @@ data_export: unknown
 notes: "SAP audit reports list many primary SuccessFactors sites (for example Grove Village IL, Virginia, Toronto, Sao Paulo, Frankfurt, St. Leon-Rot, Singapore, Sydney, Tokyo, Dubai, Riyadh, Shanghai), with Azure or Google Cloud in some cases. Hosting is not recorded because the sites are not tied to a single customer region; customer choice is not confirmed for SuccessFactors. The sub-processor list is in SAP knowledge base article 2796649, which requires an SAP for Me login."
 dependencies: []
 sources:
-  - url: https://www.sap.com/about/trust-center/data-center.html
-    updated_at: 2026-12-01
+  - url: https://web.archive.org/web/20260930062942/https://www.sap.com/about/trust-center/data-center.html
+    updated_at: 2026-09-30
   - url: https://en.wikipedia.org/wiki/SuccessFactors
     updated_at: 2026-12-19

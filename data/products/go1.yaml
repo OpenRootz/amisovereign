@@ -19,8 +19,8 @@ self_hostable: false
 data_export: unknown
 notes: "The Go1 FAQ says the platform is hosted on Microsoft Azure; customers can choose to store PII in Australia, the United States or the EU (Ireland), while processing mainly happens in Australia. The (older) privacy policy says data is stored in the US and Australia by default."
 sources:
-  - url: "https://advance.qld.gov.au/innovation-in-queensland/innovation-stories/igniting-innovation-the-go1-journey-from-logan-startup-to-brisbanes-first-unicorn"
-    updated_at: 2026-11-25
+  - url: "https://web.archive.org/web/20261128002512/https://innovation.qld.gov.au/innovation-in-queensland/innovation-stories/igniting-innovation-the-go1-journey-from-logan-startup-to-brisbanes-first-unicorn"
+    updated_at: 2026-11-28
   - url: "https://go1.com/en-au/terms/privacy-policy"
     updated_at: 2026-11-26
   - url: "https://www.go1.com/faqs"

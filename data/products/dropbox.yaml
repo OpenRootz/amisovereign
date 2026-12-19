@@ -6,7 +6,7 @@ kind: service
 operator: dropbox
 website: https://www.dropbox.com
 description: Cloud file storage and sync with sharing and collaboration.
-hosting: [US, AU, JP, GB]
+hosting: [US, AU, EU, JP, GB]
 hosting_mode: customer-choice
 dependencies:
   - org: aws

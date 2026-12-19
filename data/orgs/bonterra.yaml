@@ -1,13 +1,19 @@
 id: bonterra
-name: Bonterra Tech, Inc.
+name: Bonterra LLC
 country: US
 kind: company
 owners:
-  - { org: apax-partners, share: "majority" }
+  - org: apax-partners
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://apax.com/partnerships/bonterra
+        updated_at: 2026-12-19
 website: https://www.bonterratech.com
-notes: "Formed in 2021 by combining EveryAction, Social Solutions and CyberGrants under Apax Partners."
+notes: "Formed in 2021 by combining EveryAction, Social Solutions and CyberGrants under Apax Partners. The privacy notice is issued by Bonterra LLC (10901 Stonelake Blvd, Suite 199, Austin, TX) and names Bonterra Tech LLC and EveryAction, Inc. as US-based subsidiaries. Apax lists Bonterra as a current partnership without stating a stake."
 sources:
   - url: https://apax.com/partnerships/bonterra
     updated_at: 2026-11-25
   - url: https://www.bonterratech.com/blog/network-for-good
     updated_at: 2026-11-25
+  - url: https://www.bonterratech.com/legal/privacy-policy
+    updated_at: 2026-12-19

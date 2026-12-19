@@ -14,15 +14,15 @@ dependencies:
     data: content
     notes: "Hosting, storage, global CDN and AI support; Ireland, USA"
     sources:
-      - url: https://support.demandbase.com/hc/en-us/articles/360000384823-Demandbase-Sub-Processor-List
-        updated_at: 2026-12-17
+      - url: https://web.archive.org/web/20250906123729/https://support.demandbase.com/hc/en-us/articles/360000384823-Demandbase-Sub-Processor-List
+        updated_at: 2025-09-06
   - org: box
     role: hosting
     data: content
     notes: Storage, USA
     sources:
-      - url: https://support.demandbase.com/hc/en-us/articles/360000384823-Demandbase-Sub-Processor-List
-        updated_at: 2026-12-17
+      - url: https://web.archive.org/web/20250906123729/https://support.demandbase.com/hc/en-us/articles/360000384823-Demandbase-Sub-Processor-List
+        updated_at: 2025-09-06
 encryption: unknown
 open_source: none
 self_hostable: false
@@ -31,5 +31,5 @@ notes: "The sub-processor list names 'Amazon Web Services, Inc. | Hosting, Stora
 sources:
   - url: https://www.demandbase.com/privacy-policy/
     updated_at: 2026-12-01
-  - url: https://support.demandbase.com/hc/en-us/articles/360000384823-Demandbase-Sub-Processor-List
-    updated_at: 2026-12-17
+  - url: https://web.archive.org/web/20250906123729/https://support.demandbase.com/hc/en-us/articles/360000384823-Demandbase-Sub-Processor-List
+    updated_at: 2025-09-06

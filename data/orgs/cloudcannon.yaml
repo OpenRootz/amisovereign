@@ -3,9 +3,11 @@ name: Cloud Cannon Limited
 country: NZ
 kind: company
 website: https://cloudcannon.com
-notes: The privacy policy and terms describe Cloud Cannon Limited as complying with the New Zealand Privacy Act 2020; the data processing addendum says "We are located in New Zealand".
+notes: 'The New Zealand Companies Office register lists Cloud Cannon Limited (company number 3234469) with its registered office in Dunedin, New Zealand. The privacy policy and terms describe Cloud Cannon Limited as complying with the New Zealand Privacy Act 2020; the data processing addendum says "We are located in New Zealand".'
 sources:
   - url: https://cloudcannon.com/privacy/
     updated_at: "2026-12-17"
   - url: https://cloudcannon.com/gdpr/
     updated_at: "2026-12-17"
+  - url: https://app.companiesoffice.govt.nz/companies/app/ui/pages/companies/3234469/detail
+    updated_at: 2026-12-19

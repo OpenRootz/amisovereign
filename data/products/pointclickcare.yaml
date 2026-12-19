@@ -14,7 +14,5 @@ data_export: unknown
 notes: "Privacy policy (pointclickcare.com/privacy-policy): the production database is hosted in the customer's country of residence. Canadian customers' backups may be hosted in the US (encrypted); US customers' data is hosted in Canada during disaster recovery. Hosting provider and data-centre locations are not named. Ownership is investor-backed rather than single-controlled."
 dependencies: []
 sources:
-  - url: https://pointclickcare.com/?p=34286
-    updated_at: 2026-11-25
   - url: https://pointclickcare.com/privacy-policy/
-    updated_at: 2026-11-26
+    updated_at: 2026-12-19

@@ -3,11 +3,11 @@ name: Tailscale Inc.
 country: CA
 kind: company
 website: https://tailscale.com
-notes: "The terms name Tailscale Inc., a Canadian business corporation with registered address in Toronto, for accounts opened before 3 September 2024; new accounts from that date contract with Tailscale US Inc., a Delaware corporation (San Francisco). The relationship between the two entities is not stated. Privately held, venture-backed (Accel, CRV, Insight Partners, Heavybit, Uncork). Acquired Border0 (Vancouver) in March 2026 per Bloomberg."
+notes: "The terms name Tailscale Inc., a Canadian business corporation with registered address in Toronto, for accounts opened before 3 September 2024; new accounts from that date contract with Tailscale US Inc., a Delaware corporation (San Francisco). The relationship between the two entities is not stated. Privately held, venture-backed (Accel, CRV, Insight Partners, Heavybit, Uncork). Acquired Border0 in March 2026 per Border0's announcement."
 sources:
   - url: https://tailscale.com/terms
     updated_at: 2026-12-17
   - url: https://en.wikipedia.org/wiki/Tailscale
     updated_at: 2026-11-25
-  - url: https://www.bloomberg.com/news/articles/2026-03-17/canada-cyber-startup-tailscale-buys-border0-as-ai-agents-spill-onto-servers
-    updated_at: 2026-11-25
+  - url: https://www.border0.com/blogs/border0-is-joining-tailscale
+    updated_at: 2026-12-19

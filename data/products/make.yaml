@@ -8,12 +8,13 @@ operator: celonis-inc
 website: https://www.make.com
 description: Visual no-code automation platform for building multi-step workflows across apps.
 hosting: [DE, IE, US]
+hosting_mode: customer-choice
 dependencies: []
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Operated by Celonis, Inc. (New York, the contracting entity named in the privacy notice), a subsidiary of Celonis SE (Munich). The privacy notice names no hosting regions. Make's published sub-processor list (a PDF) is reported to give hosting for European customers as Ireland (Dublin) or Germany (Frankfurt) and for non-European customers as Ireland or US (North Virginia); whether customers choose is not stated and the cloud provider is not confirmed."
+notes: "Operated by Celonis, Inc. (New York, the contracting entity named in the privacy notice), a subsidiary of Celonis SE (Munich). The privacy notice names no hosting regions. Make's sub-processor list (a PDF, last revised 5 January 2022) names Amazon Web Services Inc. (Seattle, United States) for hosting the make.com Cloud Service and says the hosting location can be selected by the customer: Ireland (Dublin) or United States (North Virginia) for non-European customers, Ireland (Dublin) or Germany (Frankfurt) for European customers."
 sources:
   - url: https://make.com/sub-processors.pdf
     updated_at: 2026-11-26

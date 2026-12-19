@@ -1,9 +1,12 @@
 id: edsby
-name: Edsby Inc.
+name: CoreFour Inc.
+aliases: [Edsby Inc.]
 country: CA
 kind: company
 website: https://www.edsby.com
-notes: Ontario company (Richmond Hill or Toronto; sources differ). Series A 2020. No owner identified.
+notes: "The Edsby site states that Edsby and the Edsby logos are registered trademarks of CoreFour Inc., and the Privacy Commissioner of Canada's 2021 findings name CoreFour Incorporated as the company behind Edsby. Ontario company (Richmond Hill or Toronto; sources differ). Series A 2020. No owner identified."
 sources:
+  - url: https://priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-businesses/2021/pipeda-2021-002
+    updated_at: 2026-12-19
   - url: https://www.edsby.com/privacy-policies-updated/company-news/
     updated_at: 2026-11-25

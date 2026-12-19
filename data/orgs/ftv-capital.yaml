@@ -1,11 +1,16 @@
 id: ftv-capital
-name: FTV Capital
+name: "FTV Management Company, L.P."
+aliases: [FTV Capital]
 country: US
 kind: company
 website: https://ftvcapital.com
-notes: US growth-equity firm (San Francisco and New York offices).
+notes: "US growth-equity firm (San Francisco and New York offices). The website terms of use and privacy policy are issued by FTV Management Company, L.P. and its affiliates (together, FTV)."
 sources:
   - url: https://ftvcapital.com/
     updated_at: 2026-12-17
   - url: https://ftvcapital.com/contact/
     updated_at: 2026-12-17
+  - url: https://ftvcapital.com/terms-of-use/
+    updated_at: 2026-12-19
+  - url: https://ftvcapital.com/privacy-cookie-policy/
+    updated_at: 2026-12-19

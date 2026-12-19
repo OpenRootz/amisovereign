@@ -5,10 +5,15 @@ kind: company
 owners:
   - org: united-parcel-service
     share: "majority (stake not stated)"
+    sources:
+      - url: https://happyreturns.com/press
+        updated_at: 2026-12-19
 website: https://happyreturns.com
-notes: 'The site calls it "a UPS company"; terms under California law.'
+notes: 'The press page asks for the caption "Source: Happy Returns, A UPS Company"; terms under California law. The privacy policy says Happy Returns is established in the United States of America and names Happy Returns LLC with an address at 28790 Chase Place, Valencia, CA 91505.'
 sources:
   - url: https://happyreturns.com/
     updated_at: 2026-12-14
   - url: https://happyreturns.com/terms
     updated_at: 2026-12-14
+  - url: https://privacypolicy.happyreturns.com/
+    updated_at: 2026-12-19

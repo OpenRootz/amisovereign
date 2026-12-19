@@ -12,13 +12,15 @@ dependencies:
   - org: aws
     role: hosting
     data: content
-    notes: "Weak evidence: taken from a Neon One status-page entry mirrored on a third-party site. No region is stated."
-    sources: [{ url: "https://isdown.app/status/neon-one/incidents/461603-aws-us-east-1-data-center-experiencing-degraded-functionality", updated_at: 2026-11-26 }]
+    notes: "Neon One's sub-processor list names Amazon Web Services for hosting of product servers. No region is stated."
+    sources: [{ url: "https://neonone.com/security/", updated_at: 2026-12-19 }]
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Not the same product as the Neon Postgres database. AWS is the hosting provider per a Neon One status-page entry mirrored on a third-party site (weak evidence). The status incident references AWS us-east-1, but the CRM's primary region is not confirmed, so hosting is not recorded. The neon.com/subprocessors page belongs to Neon Inc. (the Postgres database product) and does not apply here."
+notes: "Not the same product as the Neon Postgres database. Neon One's security page lists Amazon Web Services for hosting of product servers; no storage region is stated, so hosting is not recorded. The neon.com/subprocessors page belongs to Neon Inc. (the Postgres database product) and does not apply here."
 sources:
   - url: https://neonone.com/products/neon-crm-overview/
     updated_at: 2026-11-25
+  - url: https://neonone.com/security/
+    updated_at: 2026-12-19

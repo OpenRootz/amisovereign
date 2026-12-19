@@ -3,7 +3,9 @@ name: BPCE S.A.
 country: FR
 kind: company
 website: https://groupebpce.com
-notes: "Parent of the French cooperative banking group formed by the 2009 merger of Banque Populaire and Caisse d'Epargne; headquartered in Paris and fully owned by the local cooperative banks (Wikipedia). No single controlling shareholder, so no owners are listed."
+notes: "Parent of the French cooperative banking group formed by the 2009 merger of Banque Populaire and Caisse d'Epargne; registered office at 7 promenade Germaine Sablon, 75013 Paris (company's legal notice), and fully owned by the local cooperative banks (Wikipedia). No single controlling shareholder, so no owners are listed."
 sources:
   - url: https://en.wikipedia.org/wiki/BPCE
     updated_at: 2026-12-17
+  - url: https://www.groupebpce.com/mentions-legales/mentions-reglementaires/
+    updated_at: 2026-12-19

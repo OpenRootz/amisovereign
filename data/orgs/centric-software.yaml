@@ -3,7 +3,11 @@ name: "Centric Software, Inc."
 country: US
 kind: company
 owners:
-  - { org: dassault-systemes, share: "majority" }
+  - org: dassault-systemes
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://www.centricsoftware.com/about-us/
+        updated_at: 2026-12-19
 website: https://www.centricsoftware.com
 notes: "The privacy policy names Centric Software, Inc., a Delaware corporation in Campbell, CA, as controller. Dassault Systemes acquired a majority stake in 2018 per press coverage."
 sources:
@@ -11,3 +15,5 @@ sources:
     updated_at: 2026-12-17
   - url: https://www.cimdata.com/en/resources/complimentary-reports-research/commentaries/item/10348-dassault-systemes-acquires-majority-stake-in-centric-software-highlight
     updated_at: 2026-12-17
+  - url: https://www.centricsoftware.com/about-us/
+    updated_at: 2026-12-19

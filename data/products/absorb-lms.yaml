@@ -12,16 +12,22 @@ dependencies:
   - org: aws
     role: hosting
     data: content
-    sources: [{ url: "https://support.absorblms.com/hc/en-us/articles/53677872546323-Data-Hosting-Locations-and-AWS-Regions", updated_at: 2026-11-26 }]
+    sources:
+      - url: "https://support.absorblms.com/hc/en-us/articles/53677872546323-Data-Hosting-Locations-and-AWS-Regions"
+        updated_at: 2026-11-26
+      - url: https://www.absorblms.com/features/tech-specs
+        updated_at: 2026-12-19
 encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The Absorb help centre says the LMS runs on AWS and clients pick a region at onboarding: Canada Central (Montreal), US East (N. Virginia), Ireland (Dublin) or Australia (Sydney). The same article also mentions AWS China as a fifth region. It is not hosted in GovCloud."
+notes: "The Absorb help centre says the LMS runs on AWS and clients pick a region at onboarding: Canada Central (Montreal), US East (N. Virginia), Ireland (Dublin) or Australia (Sydney). The same article also mentions AWS China as a fifth region. It is not hosted in GovCloud. The tech-specs page says the AWS environments are located in the United States, Canada, Ireland, China and Australia."
 sources:
   - url: "https://prnewswire.com/news-releases/welsh-carson-anderson--stowe-completes-acquisition-of-absorb-software-301302081.html"
     updated_at: 2026-11-25
   - url: "https://support.absorblms.com/hc/en-us/articles/53677872546323-Data-Hosting-Locations-and-AWS-Regions"
     updated_at: 2026-11-26
   - url: https://www.absorbai.com/
+    updated_at: 2026-12-19
+  - url: https://www.absorblms.com/features/tech-specs
     updated_at: 2026-12-19

@@ -2,19 +2,12 @@ id: nth-power-global-tech-singapore
 name: Nth Power Global Tech Singapore Pte. Ltd.
 country: SG
 kind: company
-owners:
-  - org: alibaba-group
-    share: "presumed (owner not stated in the cited sources; Qwen is an Alibaba Group business)"
-    certainty: presumed
-    sources:
-      - url: https://qwen.ai/termsservice
-        updated_at: 2026-12-19
-      - url: https://huggingface.co/Qwen/Qwen4-35B-A3B
-        updated_at: 2026-12-19
 website: https://qwen.ai
-notes: "Named in the Qwen terms of service as the company that contracts with users of the Qwen service, at 51 Bras Basah Road, #03-06 Lazada One, Singapore 189554. The Qwen privacy policy names Alibaba Cloud (Singapore) Private Limited as its cloud infrastructure provider and data processor. The Qwen4-35B-A3B model card names Alibaba Group as the institution. No source states who owns the company, so the owner link is presumed."
+notes: "Named in the Qwen terms of service as the company that contracts with users of the Qwen service, at 51 Bras Basah Road, #03-06 Lazada One, Singapore 189554. The Qwen privacy policy names Alibaba Cloud (Singapore) Private Limited as its cloud infrastructure provider and data processor. The Qwen4-35B-A3B model card names Alibaba Group as the institution. The terms footer reads 'Powered by Alibaba Cloud' and the model card names Alibaba Group as the institution behind the Qwen models; no cited source states who owns the company, so no owner is recorded."
 sources:
   - url: https://qwen.ai/termsservice
     updated_at: 2026-12-19
   - url: https://qwen.ai/privacypolicy
+    updated_at: 2026-12-19
+  - url: https://huggingface.co/Qwen/Qwen4-35B-A3B
     updated_at: 2026-12-19

@@ -12,9 +12,9 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Sources do not support Switzerland as the operator's country; registrar directories name a German operator. No Joker.com sub-processor list is published. A Joker blog statement about escrow data in Germany covers escrow only, so hosting is not recorded."
+notes: "Sources do not support Switzerland as the operator's country; the Joker.com imprint and registrar directories name a German operator in Düsseldorf. No Joker.com sub-processor list is published. A Joker blog statement about escrow data in Germany covers escrow only, so hosting is not recorded."
 sources:
   - url: https://domaindetails.com/registrars/csl-computer-service-langenbach-gmbh-d-b-a-joker-com
     updated_at: 2026-12-01
-  - url: https://tld-list.com/registrars/joker
-    updated_at: 2026-12-01
+  - url: https://joker.com/imprint
+    updated_at: 2026-12-19

@@ -3,9 +3,11 @@ name: Zen Ventures, LLC
 country: US
 kind: company
 website: https://www.zen-cart.com
-notes: "Named in the zen-cart.com footer as holder of the content copyright (2003-2026) and of the Zen Cart trademark. Ownership not stated."
+notes: "Named in the zen-cart.com footer as holder of the content copyright (2003-2026) and of the Zen Cart trademark. The conditions of use are governed by the laws of the State of Oregon; no registered office is stated. Ownership not stated."
 sources:
-  - url: https://www.zen-cart.com/
-    updated_at: 2026-10-28
+  - url: https://www.zen-cart.com/privacy
+    updated_at: 2026-12-19
+  - url: https://www.zen-cart.com/conditions
+    updated_at: 2026-12-19
   - url: https://github.com/drbyte/zencart
     updated_at: 2026-12-01

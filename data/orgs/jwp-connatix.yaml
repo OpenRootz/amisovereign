@@ -4,11 +4,15 @@ aliases: [JWP Connatix]
 country: US
 kind: company
 website: https://www.jwplayer.com
-notes: "Created by the merger of JW Player and Connatix, announced 9 October 2024; headquartered in New York City per the announcement. The jwplayer.com footer reads © 2026 JWP, Inc. Backed by LLR Partners and Court Square Capital Partners; no single controlling owner is confirmed, so no owner is recorded."
+notes: "Created by the merger of JW Player and Connatix, announced 9 October 2024; headquartered in New York City per the announcement. The jwplayer.com footer reads © 2026 JWP, Inc.; the SaaS terms define “Company” as JWP, Inc. d/b/a JWX and the privacy policy lists JWP, Inc. among the companies conducting business as JWP Connatix (JWX), with an address at 530 7th Avenue, New York. Backed by LLR Partners and Court Square Capital Partners; no single controlling owner is confirmed, so no owner is recorded."
 sources:
   - url: https://jwplayer.com/?p=25056
     updated_at: 2026-12-01
   - url: https://en.wikipedia.org/wiki/JW_Player
     updated_at: 2026-12-01
   - url: https://www.jwplayer.com/
+    updated_at: 2026-12-19
+  - url: https://jwx.com/legal/saas-tos
+    updated_at: 2026-12-19
+  - url: https://jwx.com/legal/privacy/
     updated_at: 2026-12-19

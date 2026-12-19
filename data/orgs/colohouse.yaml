@@ -1,5 +1,5 @@
 id: colohouse
-name: ColoHouse
+name: "Colohouse, LLC"
 country: US
 kind: company
 owners:
@@ -13,7 +13,9 @@ owners:
         updated_at: 2026-12-01
       - url: https://www.1547realty.com/resource/valterra-partners-invests-in-miami-based-colohouse/
         updated_at: 2026-12-05
-notes: "Miami-based colocation company. Acquired Hivelocity in April 2024."
+notes: "Colocation company whose privacy policy names Colohouse, LLC and its affiliated entities, with a Miami, Florida data centre listed first. Its homepage says Hivelocity was recently acquired by Colohouse."
 sources:
-  - url: https://www.businesswire.com/news/home/20240402290109/en/
-    updated_at: 2026-12-01
+  - url: https://web.archive.org/web/20241126185123/https://colohouse.com/privacy-policy/
+    updated_at: 2024-11-26
+  - url: https://web.archive.org/web/20241204145224/https://colohouse.com/
+    updated_at: 2024-12-04

@@ -19,6 +19,8 @@ dependencies:
     sources:
       - url: https://www.connectwise.com/globalassets/media/documents/soc3/connectwise-asio-2023-soc3-type-ii-report-final.pdf
         updated_at: "2026-12-17"
+      - url: https://docs.connectwise.com/ConnectWise_Business_Knowledge/200/ConnectWise_Sub-Processors
+        updated_at: 2026-12-19
 encryption: at-rest
 open_source: none
 self_hostable: false
@@ -31,3 +33,5 @@ sources:
     updated_at: "2026-12-17"
   - url: https://web.archive.org/web/20250512055011/https://www.connectwise.com/company/announcements/quosal-now-connectwise-sell
     updated_at: 2025-05-12
+  - url: https://docs.connectwise.com/ConnectWise_Business_Knowledge/200/ConnectWise_Sub-Processors
+    updated_at: 2026-12-19

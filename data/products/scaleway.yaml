@@ -14,11 +14,11 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Paris-area sites are documented on Wikipedia. Amsterdam and Warsaw regions come from a third-party cloud directory; Italy from a Scaleway news item. Dependencies are not recorded."
+notes: "Paris-area sites are documented on Wikipedia. Scaleway's product availability page lists the regions Paris, Amsterdam and Warsaw, plus a Milan availability zone (MIL1). Dependencies are not recorded."
 sources:
   - url: https://en.wikipedia.org/wiki/Scaleway
     updated_at: 2026-11-25
-  - url: https://www.scaleway.com/news/scaleway-part-of-the-iliad-group-launches-a-new-cloud-region-in-italy/
-    updated_at: 2026-11-25
+  - url: https://web.archive.org/web/20260810193450/https://www.scaleway.com/en/docs/account/reference-content/products-availability/
+    updated_at: 2026-08-10
   - url: https://www.scaleway.com/
     updated_at: 2026-12-19

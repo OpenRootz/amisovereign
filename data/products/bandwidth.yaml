@@ -14,7 +14,7 @@ self_hostable: false
 data_export: unknown
 notes: "Per Bandwidth's transfer-impact FAQ, customer data is stored in the EU (Belgium, Germany, Ireland) for global services and in the US for domestic/North American services; the FAQ does not state that customers can choose. Staff in several countries (including Singapore) may access data for support. Canadian storage is not confirmed. No sub-processor list is available."
 sources:
-  - url: https://www.bandwidth.com/legal/bandwidth-transfer-impact-assessment-faqs/
-    updated_at: 2026-11-25
+  - url: https://web.archive.org/web/20250908212109/https://www.bandwidth.com/legal/bandwidth-transfer-impact-assessment-faqs/
+    updated_at: 2025-09-08
   - url: https://en.wikipedia.org/wiki/Bandwidth_Inc.
     updated_at: 2026-11-25

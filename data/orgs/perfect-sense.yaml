@@ -1,8 +1,11 @@
 id: perfect-sense
 name: "Perfect Sense, Inc."
+country: US
 kind: company
 website: https://www.brightspot.com
-notes: "Doing business as Brightspot. The sources name the company but not its country of incorporation."
+notes: "Doing business as Brightspot. The SEC EDGAR company record for Perfect Sense, Inc. gives State of Inc. DE and a business address in Reston, Virginia."
 sources:
   - url: https://www.brightspot.com/privacy-policy
     updated_at: 2026-12-14
+  - url: "https://www.sec.gov/cgi-bin/browse-edgar?company=perfect+sense&type=D&action=getcompany"
+    updated_at: 2026-12-19

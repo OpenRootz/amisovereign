@@ -4,13 +4,13 @@ country: US
 kind: company
 owners:
   - org: bread-financial-holdings
-    share: "100%"
+    share: "majority (stake not stated; the Bread Financial site says the bank is part of Bread Financial)"
     sources:
       - url: https://www.breadfinancial.com/
-        updated_at: 2026-12-02
-notes: "Utah state-chartered bank. The Bread Pay page says it is 'a Bread Financial company'. Utah state charter is named on the page."
+        updated_at: 2026-12-19
+notes: "Utah state-chartered bank. The Bread Pay page says it is 'a Bread Financial company'. Utah state charter is named on the page. The Bread Financial site says Bread Savings is a product of Comenity Capital Bank, which is part of Bread Financial."
 sources:
   - url: https://www.breadfinancial.com/en/legal/terms-of-service.html
-    updated_at: 2026-12-02
+    updated_at: 2026-12-19
   - url: https://search.gleif.org/#/record/549300N7V1Z1DZSRV556
     updated_at: 2026-12-18

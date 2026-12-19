@@ -13,7 +13,7 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Government stake percentage is uncertain. The privacy page (post.japanpost.jp/privacy/) says personal data is handled in foreign countries but names none. The overseas-handling privacy page lists storage countries (Hong Kong, United States, Switzerland, EU countries, Norway) only for side services such as international courier, customs data, a generative AI feature and the Post Office app, and names no general hosting provider. These are noted only; hosting is not recorded."
+notes: "The service site and its privacy policy are published by Japan Post Co., Ltd. (日本郵便株式会社), a subsidiary of Japan Post Holdings; the operator is recorded at group level. Government stake percentage is uncertain. The privacy page (post.japanpost.jp/privacy/) says personal data is handled in foreign countries but names none. The overseas-handling privacy page lists storage countries (Hong Kong, United States, Switzerland, EU countries, Norway) only for side services such as international courier, customs data, a generative AI feature and the Post Office app, and names no general hosting provider. These are noted only; hosting is not recorded."
 sources:
   - url: https://www.post.japanpost.jp/privacy/
     updated_at: 2026-12-02

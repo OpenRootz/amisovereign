@@ -4,7 +4,7 @@ country: US
 kind: company
 owners:
   - { org: news-corp, share: "80%" }
-  - { org: rea-group, share: "20%", control: false, sources: [{ url: "https://announcements.asx.com.au/asxpdf/20260806/pdf/072gll4f7pt49b.pdf", updated_at: 2026-11-26 }] }
+  - { org: rea-group, share: "20%", control: false, sources: [{ url: "https://announcements.asx.com.au/asxpdf/20260806/pdf/072gll4f7pt49b.pdf", updated_at: 2026-12-19 }] }
 website: https://www.realtor.com
 notes: "Operator of realtor.com. Headquartered in Austin, Texas (moved from Santa Clara in Feb 2025). REA Group holds the remaining 20% (2014 deal; still reported as a 20% shareholding in a 2026 ASX filing); News Corp's 80% is from the 2014 press release and Wikipedia. Acquired Avail on 15 Dec 2020."
 sources:
@@ -13,4 +13,4 @@ sources:
   - url: https://www.sec.gov/Archives/edgar/data/1564708/000119312514358158/d797313dex995.htm
     updated_at: 2026-12-17
   - url: https://announcements.asx.com.au/asxpdf/20260806/pdf/072gll4f7pt49b.pdf
-    updated_at: 2026-11-26
+    updated_at: 2026-12-19

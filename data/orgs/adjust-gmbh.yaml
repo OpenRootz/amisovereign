@@ -3,13 +3,17 @@ name: adjust GmbH
 country: DE
 kind: company
 owners:
-  - { org: applovin, share: "majority" }
+  - org: applovin
+    share: majority
+    sources:
+      - url: https://martechseries.com/technology/applovin-completes-acquisition-adjust-mobile-app-measurement-market-leader-expand-global-technology-platform/
+        updated_at: 2026-12-19
 website: https://www.adjust.com
 notes: "Berlin-based mobile measurement company. AppLovin's acquisition was announced February 2021 and completed April 2021; the percentage stake is not stated in the cited sources."
 sources:
-  - url: https://www.businesswire.com/news/home/20210203005880/en/
-    updated_at: 2026-12-01
-  - url: https://www.adjust.com/blog/a-look-at-the-gdpr
+  - url: https://web.archive.org/web/20210216003515/https://www.businesswire.com/news/home/20210203005880/en/
+    updated_at: 2021-02-16
+  - url: https://web.archive.org/web/20240422013048/https://www.adjust.com/blog/a-look-at-the-gdpr/
     updated_at: 2024-04-22
   - url: https://search.gleif.org/#/record/529900S6SQUFLIEWSB58
     updated_at: 2026-12-18

@@ -9,9 +9,13 @@ owners:
     sources:
       - url: https://www.sec.gov/Archives/edgar/data/1530238/000110465922093121/tm2224267d1_6k.htm
         updated_at: 2026-12-17
-notes: "E-commerce platform group headquartered in Singapore per a 2026 press release (local entities such as SHOPLINE Japan K.K.). Legal name of the group entity not confirmed. JOYY agreed in 2022 to buy Series B preferred stock for about USD 182.89 million, and its 6-K states SHOPLINE's financial results will be consolidated by JOYY."
+notes: "E-commerce platform group headquartered in Singapore per a 2026 press release (local entities such as SHOPLINE Japan K.K.). The terms of use say the contracting party depends on the billing address and, unless specified otherwise, are governed by Singapore law; the privacy policy lists SHOPLINE COMMERCE PTE. LTD. (Singapore) and several other group companies, and no single parent entity is named. The about page says SHOPLINE is headquartered in Singapore. JOYY agreed in 2022 to buy Series B preferred stock for about USD 182.89 million, and its 6-K states SHOPLINE's financial results will be consolidated by JOYY."
 sources:
-  - url: https://www.shopline.com/about
+  - url: https://web.archive.org/web/20260501182715/https://www.shopline.com/about
     updated_at: 2026-05-01
   - url: https://www.sec.gov/Archives/edgar/data/1530238/000110465922093121/tm2224267d1_6k.htm
     updated_at: 2026-12-17
+  - url: https://web.archive.org/web/20261207013249/https://www.shopline.com/terms
+    updated_at: 2026-12-07
+  - url: https://web.archive.org/web/20261207013251/https://www.shopline.com/privacy
+    updated_at: 2026-12-07

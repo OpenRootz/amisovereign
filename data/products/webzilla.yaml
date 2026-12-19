@@ -12,9 +12,13 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The cited sources do not say where customer data is stored."
+notes: "The cited sources do not say where customer data is stored. Webzilla is a brand used by several independent companies, each contracting in its own area; the legal notice names WEBZILLA B.V. (Amsterdam, the Netherlands) and the privacy policy names Webzilla Inc as the EU-U.S. Data Privacy Framework participant. Which of them contracts with a given customer is not stated in the cited sources."
 sources:
   - url: https://webzilla.com/
     updated_at: 2026-12-14
   - url: https://webzilla.com/legal.html
     updated_at: 2026-12-14
+  - url: https://webzilla.com/legal/website-legal-structure
+    updated_at: 2026-12-19
+  - url: https://webzilla.com/legal/privacy
+    updated_at: 2026-12-19

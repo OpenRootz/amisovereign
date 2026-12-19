@@ -3,7 +3,9 @@ name: SimplePractice, LLC
 country: US
 kind: company
 website: https://www.simplepractice.com
-notes: "Country inferred from the Santa Monica, CA footer; not stated explicitly. A reported Vista Equity Partners investment comes only from secondary sources and is unconfirmed, so no owner is recorded."
+notes: "The terms of service give notices to SimplePractice, LLC at 520 Broadway #200, Santa Monica, CA 90401 and are governed by the laws of the State of California. A reported Vista Equity Partners investment comes only from secondary sources and is unconfirmed, so no owner is recorded."
 sources:
   - url: https://www.simplepractice.com/
     updated_at: 2026-11-25
+  - url: https://www.simplepractice.com/terms/
+    updated_at: 2026-12-19

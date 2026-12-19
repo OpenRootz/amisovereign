@@ -12,7 +12,7 @@ dependencies:
     role: hosting
     data: content
     notes: "A 2016 DonorPerfect fact sheet says it relies on Amazon Web Services. This is the only source and is not confirmed for current infrastructure."
-    sources: [{ url: "https://uploads.donorperfect.com/PDF/AmazonWS-DP-2016.pdf", updated_at: 2026-11-26 }]
+    sources: [{ url: "https://web.archive.org/web/20210414013935/https://uploads.donorperfect.com/PDF/AmazonWS-DP-2016.pdf", updated_at: 2021-04-14 }]
 encryption: at-rest
 open_source: none
 self_hostable: false

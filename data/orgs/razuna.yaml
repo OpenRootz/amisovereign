@@ -1,12 +1,13 @@
 id: razuna
-name: Razuna
+name: "Razuna, LLC"
+aliases: [Razuna]
 country: US
 kind: company
 website: https://razuna.com
-notes: "The GDPR page says Razuna is headquartered in the United States, with offices and data centres in the EU. The terms and privacy policy name no legal entity or address; the terms apply New York law with courts in Delaware, and the privacy policy says data entered is transferred to the United States. The about page says the founder also built Helpmonks."
+notes: "The GDPR page says Razuna is headquartered in the United States, with offices and data centres in the EU. The GDPR page's data processing agreement names Razuna, LLC as the provider; the terms and privacy policy name no legal entity or address; the terms apply New York law with courts in Delaware, and the privacy policy says data entered is transferred to the United States. The about page says the founder also built Helpmonks."
 sources:
   - url: https://razuna.com/gdpr/
-    updated_at: 2026-12-17
+    updated_at: 2026-12-19
   - url: https://razuna.com/terms-of-service
     updated_at: 2026-12-17
   - url: https://razuna.com/privacy-policy

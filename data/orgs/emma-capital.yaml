@@ -1,8 +1,15 @@
 id: emma-capital
-name: EMMA Capital
+name: EMMA Capital a.s.
+website: https://www.emmacapital.cz
 country: CZ
 kind: company
-notes: "Czech private investment firm; part of the consortium that acquired Packeta Group with CVC. Legal entity name and seat are not stated in the cited sources."
+notes: "Czech private investment firm; part of the consortium that acquired Packeta Group with CVC. The group's website lists EMMA Capital a.s. with an office at Na Zátorce 672/24, Prague, and a second office at 48 Themistokli Dervi Ave, Nicosia, Cyprus; Wikipedia gives Nicosia as the registered office. Which entity holds the Packeta stake is not stated in the cited sources."
 sources:
+  - url: https://www.emmacapital.cz/
+    updated_at: 2026-12-19
+  - url: https://www.emmacapital.cz/contact
+    updated_at: 2026-12-19
+  - url: https://en.wikipedia.org/wiki/Emma_Capital
+    updated_at: 2026-12-19
   - url: https://www.cvc.com/media/news/2023/2023-12-22-cvc-funds-and-emma-capital-acquire-packeta/
     updated_at: 2026-12-17

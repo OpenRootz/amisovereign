@@ -13,10 +13,12 @@ dependencies:
     role: hosting
     data: content
     notes: Platform runs on AWS regions (US East and West, Canada, Australia, EU Germany).
+    sources: [{ url: https://knowledge.hubspot.com/account-security/hubspot-cloud-infrastructure-and-data-hosting-frequently-asked-questions, updated_at: 2026-12-19 }]
   - org: google
     role: hosting
     data: content
     notes: Listed by HubSpot as regional data-processing sub-processor.
+    sources: [{ url: https://legal.hubspot.com/sub-processors-page, updated_at: 2026-12-19 }]
 encryption: at-rest
 open_source: none
 self_hostable: false

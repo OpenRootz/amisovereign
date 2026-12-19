@@ -3,7 +3,9 @@ name: Instabox Norway AS
 country: "NO"
 kind: company
 website: https://www.porterbuddy.com
-notes: "Named as the operator in a footer link on the Porterbuddy site. The group parent (the site links to instabee.com) is not confirmed, so no owner entered."
+notes: "Named as the operator in a footer link on the Porterbuddy site. The Norwegian business register lists INSTABOX NORWAY AS (organisation number 923 459 758, aksjeselskap) with business address Haraldrudveien 11, 0581 Oslo. The group parent (the site links to instabee.com) is not confirmed, so no owner entered."
 sources:
   - url: https://www.porterbuddy.com/
     updated_at: 2026-12-01
+  - url: https://virksomhet.brreg.no/en/oppslag/enheter/923459758
+    updated_at: 2026-12-19

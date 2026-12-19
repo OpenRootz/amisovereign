@@ -4,14 +4,13 @@ country: NL
 kind: company
 owners:
   - org: naspers
-    share: "presumed majority (Naspers holds roughly 40%+ per AFM filings; no control statement)"
-    certainty: presumed
+    share: "majority (Naspers holds 42.92% of the ordinary N shares and all ordinary B shares)"
     sources:
       - url: https://www.prosus.com/~/media/Files/P/prosus-corp-v2/investors/agm/fy2026/fy2026-shares-per-class-issued.pdf
         updated_at: 2026-11-25
       - url: https://www.afm.nl/en/sector/registers/meldingenregisters/substantiele-deelnemingen/details?id=145311
         updated_at: 2026-11-25
-notes: Amsterdam-listed. Acquired Just Eat Takeaway in October 2025.
+notes: Amsterdam-listed; its own shareholder document says it is "majority owned by Naspers". Acquired Just Eat Takeaway in October 2025.
 sources:
   - url: https://www.prosus.com/~/media/Files/P/prosus-corp-v2/investors/agm/fy2026/fy2026-shares-per-class-issued.pdf
     updated_at: 2026-11-25

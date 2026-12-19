@@ -14,11 +14,13 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Operated by GMO Internet, Inc. per GMO Internet's announcements. Namuwiki (a secondary source) gives data-centre regions Tokyo (JP), Singapore and San Jose (US); a 2015 article likewise names Tokyo, Singapore and US West. Neither is a ConoHa statement. Other third-party listings name Japan, Singapore and US locations. No ConoHa sub-processor list is published."
+notes: "Operated by GMO Internet, Inc. per GMO Internet's announcements. The ConoHa VPS FAQ says ConoHa uses data centres in Japan; the ConoHa support page on private networks lists Tokyo, US and Singapore regions. Namuwiki (a secondary source) gives data-centre regions Tokyo (JP), Singapore and San Jose (US); a 2015 article likewise names Tokyo, Singapore and US West. Neither is a ConoHa statement. Other third-party listings name Japan, Singapore and US locations. No ConoHa sub-processor list is published."
 sources:
   - url: https://internet.gmo/en/news/article/51/
     updated_at: 2026-12-01
-  - url: https://vps.conoha.jp/pdf/vswj005s/conoha_spec_ja.pdf
-    updated_at: 2026-12-01
+  - url: https://support.conoha.jp/vps/faq/vps-q/
+    updated_at: 2026-12-19
+  - url: https://support.conoha.jp/v/dbnetwork/
+    updated_at: 2026-12-19
   - url: "https://en.namu.wiki/w/ConoHa"
     updated_at: 2026-12-02

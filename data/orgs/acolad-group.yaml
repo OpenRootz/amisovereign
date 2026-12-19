@@ -4,9 +4,10 @@ country: FR
 kind: company
 owners:
   - org: rws-holdings
-    share: presumed majority (Acolad site labelled part of the RWS Group; acquisition of Acogroup by RWS)
-    certainty: presumed
+    share: majority (stake not stated)
     sources:
+      - url: https://www.acolad.com/
+        updated_at: 2026-12-19
       - url: https://www.acolad.com/en/legal-notices
         updated_at: "2026-12-17"
       - url: https://www.londonstockexchange.com/news-article/RWS/rws-agrees-to-acquire-acogroup/17717657

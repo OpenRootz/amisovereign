@@ -1,8 +1,21 @@
 id: malomo
-name: "Malomo"
+name: "Malomo, Inc."
+country: US
 kind: company
+owners:
+  - org: redo-tech
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://redo.com/en/blogs/redo-acquires-malomo-to-enhance-the-post-purchase-customer-journey
+        updated_at: 2026-12-19
 website: https://gomalomo.com
-notes: "The Shopify listing names only the brand. Legal company name, country and owner are not documented."
+notes: "The privacy policy names Malomo, Inc., Indianapolis, Indiana, and the terms are governed by Indiana law. The site banner says Malomo has been acquired by Redo; Redo announced on 11 February 2026 that Malomo is joining the Redo team (stake not stated)."
 sources:
   - url: https://apps.shopify.com/malomo
     updated_at: 2026-12-14
+  - url: https://web.archive.org/web/20260711060149/https://gomalomo.com/privacy
+    updated_at: 2026-07-11
+  - url: https://web.archive.org/web/20260813153745/https://gomalomo.com/terms
+    updated_at: 2026-08-13
+  - url: https://redo.com/en/blogs/redo-acquires-malomo-to-enhance-the-post-purchase-customer-journey
+    updated_at: 2026-12-19

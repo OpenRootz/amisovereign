@@ -16,9 +16,11 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Site: 'Your data is stored on AWS in Ireland', ISO 27001 certified. Operator Timely AS, Oslo."
+notes: "The privacy page says data is stored in AWS data centers in Ireland; the security page says Timely is built on AWS using EU-based data centres. ISO 27001 certified. Operator Timely AS, Oslo."
 sources:
   - url: https://www.timelyapp.com/security
     updated_at: 2026-11-30
   - url: https://memory.ai/timely
     updated_at: 2026-11-30
+  - url: https://www.timely.com/privacy-at-timely/
+    updated_at: 2026-12-19

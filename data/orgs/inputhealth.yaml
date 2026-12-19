@@ -2,8 +2,17 @@ id: inputhealth
 name: Inputhealth Systems
 country: CA
 kind: company
+owners:
+  - org: telus
+    share: "presumed majority (the inputhealth.com privacy policy is the TELUS Health and Payment Solutions policy and the product help centre names it the TELUS Collaborative Health Record; acquisition not stated in the cited sources)"
+    certainty: presumed
+    sources:
+      - url: https://help.inputhealth.com/en/articles/6418526-chr-release-notes-version-22-14
+        updated_at: 2026-12-19
+      - url: https://page.telushealth.com/rs/655-URY-133/images/thps-business-customer-privacy-policy-en.pdf
+        updated_at: 2026-12-19
 website: https://www.inputhealth.com
-notes: "Vancouver-based. BDC Capital is a reported investor; no controlling owner identified. Legal name not confirmed."
+notes: "Vancouver-based. BDC Capital is a reported investor; the product is now sold as the TELUS Collaborative Health Record. Legal name not confirmed."
 sources:
   - url: https://www.canhealth.com/2020/05/27/input-health-releases-new-app-for-patients/
     updated_at: 2026-11-25

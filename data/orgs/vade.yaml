@@ -1,13 +1,16 @@
 id: vade
-name: "VADE"
+name: "HORNETSECURITY"
+aliases: ["VADE", "Vade"]
 country: FR
 kind: company
 owners:
   - org: hornetsecurity
     share: "majority (stake not stated)"
 website: https://www.vadesecure.com/en/
-notes: "Registered office in Hem, France. Hornetsecurity states that Vade now forms part of it."
+notes: "The French company formerly named VADE. The Vade legal notice names HORNETSECURITY as publisher, with headquarters at 2 bis avenue Antoine Pinay, Hem (59510), France, RCS Lille Métropole 509 568 416. Hornetsecurity states that Vade now forms part of it."
 sources:
+  - url: https://www.vadesecure.com/en/legal-notices
+    updated_at: 2026-12-19
   - url: https://www.vadesecure.com/en/privacy
     updated_at: 2026-12-14
   - url: https://www.vadesecure.com/en/

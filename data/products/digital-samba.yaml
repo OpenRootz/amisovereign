@@ -6,7 +6,7 @@ kind: service
 operator: digital-samba
 website: https://www.digitalsamba.com
 description: Embeddable video conferencing platform from Spain.
-hosting: [NL, EU]
+hosting: [NL, FR, PL, DE]
 dependencies:
   - org: leaseweb
     role: hosting
@@ -20,7 +20,7 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The data-privacy and legal pages say the service is EU-hosted, with no application or session data stored outside the EU/EEA and no US sub-processors. Operator confirmed by the legal information page (Digital Samba, S.L.). The security white paper says production infrastructure is at Leaseweb Netherlands B.V. (Amsterdam) and Scaleway SAS (multiple EU countries, not named), so NL plus EU is listed."
+notes: "The data-privacy and legal pages say the service is EU-hosted, with no application or session data stored outside the EU/EEA and no US sub-processors. Operator confirmed by the legal information page (Digital Samba, S.L.). The security white paper says production infrastructure is at Leaseweb Netherlands B.V. (Amsterdam) and Scaleway SAS (France, Netherlands and Poland), and backups at Leaseweb Deutschland GmbH in Frankfurt, so NL, FR, PL and DE are listed. Exoscale / Akenes SA (Switzerland) is named as secondary overflow capacity only."
 sources:
   - url: https://www.digitalsamba.com/legal-information
     updated_at: 2026-11-30

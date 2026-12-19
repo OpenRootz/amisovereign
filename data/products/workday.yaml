@@ -13,27 +13,29 @@ dependencies:
     role: hosting
     data: content
     notes: "Hosting countries combine the Nov 2026 sub-processor list (AWS data centres in the EEA, UK, US, Australia, Canada, Singapore; Google in the EEA and US; MongoDB for Workday HiredScore) with Workday's blog naming own European centres in Belgium, Germany and Ireland, and a 2025 India data centre on AWS. The list gives 'EEA' without countries, so only the blog-named EU countries are recorded. Which provider and location applies to a given customer depends on the product line and tenant (Workday points customers to a per-tenant lookup); no customer region choice is documented. Customers can limit access to staff in Europe or adequacy countries. Export formats are not documented. Scope is the financial-management ERP product; HCM is not covered here."
-    sources: [{ url: https://www.workday.com/content/dam/web/en-us/documents/legal/workday-subprocessors.pdf, updated_at: 2026-11-26 }]
+    sources: [{ url: https://www.workday.com/content/dam/web/en-us/documents/legal/workday-subprocessors.pdf, updated_at: 2026-12-19 }]
   - org: google
     role: hosting
     data: content
     notes: Hosting for several product lines (EEA and United States).
-    sources: [{ url: https://www.workday.com/content/dam/web/en-us/documents/legal/workday-subprocessors.pdf, updated_at: 2026-11-26 }]
+    sources: [{ url: https://www.workday.com/content/dam/web/en-us/documents/legal/workday-subprocessors.pdf, updated_at: 2026-12-19 }]
   - org: cloudflare
     role: cdn
     data: metadata
-    sources: [{ url: https://www.workday.com/content/dam/web/en-us/documents/legal/workday-subprocessors.pdf, updated_at: 2026-11-26 }]
+    sources: [{ url: https://www.workday.com/content/dam/web/en-us/documents/legal/workday-subprocessors.pdf, updated_at: 2026-12-19 }]
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Hosting countries are not confirmed, so hosting is not recorded. Workday's blog names European hosting centres in Belgium, Germany and Ireland (examples, not a full list) and says core data for EU-headquartered customers resides within the region; customers can limit access to staff in Europe or adequacy countries. A 2025 Workday newsroom release announces an India data center run on AWS. The enterprise sub-processor list (PDF at workday.com/content/dam/web/en-us/documents/legal/workday-subprocessors.pdf) is not covered by the cited sources, so no dependencies are recorded. Scope is the financial-management ERP product; HCM is not covered here."
+notes: "The sub-processor list (updated December 1, 2026) names AWS (EEA, UK, Australia, Canada, Singapore, United States) and Google (EEA, United States) as hosting sub-processors, and Cloudflare for content delivery; which provider and location applies depends on the products purchased and the tenant. Workday's blog names European hosting centres in Belgium, Germany and Ireland (examples, not a full list) and says core data for EU-headquartered customers resides within the region; customers can limit access to staff in Europe or adequacy countries. A 2025 Workday newsroom release announces an India data centre on AWS, available for provisioning new customers from December 2025. Scope is the financial-management ERP product; HCM is not covered here."
 sources:
   - url: https://www.workday.com/content/dam/web/en-us/documents/legal/workday-subprocessors.pdf
-    updated_at: 2026-11-26
+    updated_at: 2026-12-19
   - url: https://www.workday.com/en-us/legal/subprocessors.html
     updated_at: 2026-11-25
   - url: https://blog.workday.com/en-us/our-commitment-to-our-european-customers.html
     updated_at: 2026-11-25
-  - url: https://en-sg.newsroom.workday.com/2025-07-03-Workday-Deepens-India-Commitment-with-New-Local-Data-Center-and-Expanded-Team?asPDF=1
-    updated_at: 2026-11-25
+  - url: https://web.archive.org/web/20260216233951/https://en-sg.newsroom.workday.com/2025-07-03-Workday-Deepens-India-Commitment-with-New-Local-Data-Center-and-Expanded-Team
+    updated_at: 2026-02-16
+  - url: https://web.archive.org/web/20260521050402/https://en-sg.newsroom.workday.com/workday-strengthens-commitment-to-india-as-a-strategic-growth-and-innovation-hub
+    updated_at: 2026-05-21

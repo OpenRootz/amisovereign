@@ -4,11 +4,13 @@ country: "GB"
 kind: company
 owners:
   - org: insight-partners
-    share: "presumed majority (Insight Partners invested $133m in 2020; stake and control not stated)"
+    share: "presumed majority (Insight Partners announced an investment of over £100m in December 2020; stake and control not stated)"
     certainty: presumed
     sources:
-      - url: https://www.exclaimer.com/company/about-us
-        updated_at: 2026-12-05
+      - url: https://www.insightpartners.com/ideas/exclaimer-secures-over-100-million-in-strategic-investment-to-bring-email-signature-management-software-to-the-global-business-ecosystem/
+        updated_at: 2026-12-19
+      - url: https://www.insightpartners.com/portfolio/exclaimer/
+        updated_at: 2026-12-19
 website: https://www.exclaimer.com
 notes: "UK email signature company. Acquired Customer Thermometer (2021). Ownership not confirmed from a primary source."
 sources:

@@ -11,7 +11,7 @@ dependencies:
   - org: aws
     role: hosting
     data: content
-    notes: "The FY25 SOC 3 report names AWS for client data storage. Third-party analysis also lists Microsoft Azure, Equinix and Alibaba Cloud (China, Saudi Arabia instances); this is not confirmed in primary text."
+    notes: "The FY25 SOC 3 report says WiseTech uses AWS to provide client data storage services. The same report also names Equinix (co-location), Microsoft Azure (data backup and storage) and Alibaba Cloud as subservice organisations; they are not listed as dependencies here."
     sources:
       - url: https://www.wisetechglobal.com/media/ihvndig3/fy25-wtg-cargowise-soc-3-type-2-report.pdf
         updated_at: 2026-11-25

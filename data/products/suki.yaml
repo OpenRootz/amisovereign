@@ -6,13 +6,13 @@ kind: service
 operator: suki-ai
 website: https://www.suki.ai
 description: AI voice assistant that drafts clinical notes for physicians.
-hosting: [US]
+hosting: []
 dependencies: []
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: The privacy policy says data may be transferred to company offices and servers and to third parties located in the US. No cloud provider or sub-processors named; the Trust Portal is not covered by the cited sources.
+notes: The privacy policy says personal data may be transferred to the offices and servers of the company and of authorized third parties located in the United States; it does not state where customer data is stored. No cloud provider or sub-processors are named in the cited sources; the Trust Portal is not covered by the cited sources.
 sources:
   - url: https://www.suki.ai/privacy-policy
     updated_at: 2026-11-25

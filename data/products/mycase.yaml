@@ -19,7 +19,7 @@ self_hostable: false
 data_export: unknown
 notes: "The MyCase privacy page redirects to 8am's privacy policy. The security page says data is stored in Amazon facilities with nightly backups to Amazon S3; no region is named. Hosting regions are not documented."
 sources:
-  - url: "https://www.businesswire.com/news/home/20220609005267/en/AffiniPay-Parent-Company-of-LawPay-Acquires-MyCase-from-Apax-Funds"
-    updated_at: 2026-11-25
+  - url: https://www.mycase.com/news/affinipay-parent-company-of-lawpay-announces-mycase-acquisition/
+    updated_at: 2026-12-19
   - url: "https://www.mycase.com/features/security/"
     updated_at: 2026-11-26

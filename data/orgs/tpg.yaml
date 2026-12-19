@@ -1,7 +1,11 @@
 id: tpg
-name: TPG Capital L.P.
+name: "TPG Inc."
+aliases: [TPG, TPG Capital]
 country: US
 kind: company
+notes: "The TPG website privacy policy says the term TPG refers to TPG Inc. and its affiliates and subsidiaries; the website footer is copyrighted to Tarrant Capital IP, LLC, owner of the TPG marks."
 sources:
+  - url: https://www.tpg.com/website-privacy-policy/
+    updated_at: 2026-12-19
   - url: https://www.businesswire.com/news/home/20231107859219/en/Francisco-Partners-and-TPG-Complete-Acquisition-of-New-Relic
     updated_at: 2026-06-17

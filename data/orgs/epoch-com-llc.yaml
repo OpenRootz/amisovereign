@@ -3,9 +3,11 @@ name: Epoch.com, LLC
 country: "US"
 kind: company
 website: https://www.epoch.com
-notes: "Payment processor for online merchants (Epoch Payment Solutions). Legal page gives an address in Wilson, Wyoming. No owner recorded."
+notes: 'Payment processor for online merchants (Epoch Payment Solutions). The legal page and privacy policy give the address Summit Building, 3415 North Pines Way, Suite 206, Wilson, Wyoming 83014 for "Epoch". The legal form and state of organisation of the operating company are not stated in the cited sources. No owner recorded.'
 sources:
   - url: https://www.epoch.com/
-    updated_at: 2026-12-02
-  - url: https://pitchbook.com/profiles/company/53948-08
-    updated_at: 2026-12-02
+    updated_at: 2026-12-19
+  - url: https://epoch.com/legal_docs/legal.html
+    updated_at: 2026-12-19
+  - url: https://epoch.com/legal_docs/privacy_policy.html
+    updated_at: 2026-12-19

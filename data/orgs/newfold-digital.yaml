@@ -3,13 +3,27 @@ name: Newfold Digital, Inc.
 country: US
 kind: company
 owners:
-  - { org: clearlake-capital, share: "joint control with Siris (split not confirmed)" }
-  - { org: siris-capital, share: "joint control with Clearlake (split not confirmed)" }
+  - org: clearlake-capital
+    share: "joint control with Siris (split not confirmed)"
+    sources:
+      - url: https://web.archive.org/web/20260715005857/https://clearlake.com/news/newfold-digital-completes-sale-of-markmonitor-to-com-laude/
+        updated_at: 2026-07-15
+      - url: https://siris.com/news/clearlake-completes-acquisition-of-endurance-international-group-and-strategic-investment-transactions-with-web-com-and-affiliates-of-siris-announces-formation-of-newfold-digital
+        updated_at: 2026-12-19
+  - org: siris-capital
+    share: "joint control with Clearlake (split not confirmed)"
+    sources:
+      - url: https://web.archive.org/web/20260715005857/https://clearlake.com/news/newfold-digital-completes-sale-of-markmonitor-to-com-laude/
+        updated_at: 2026-07-15
+      - url: https://siris.com/news/clearlake-completes-acquisition-of-endurance-international-group-and-strategic-investment-transactions-with-web-com-and-affiliates-of-siris-announces-formation-of-newfold-digital
+        updated_at: 2026-12-19
 website: https://www.newfold.com
 notes: "Jointly owned by Clearlake Capital and Siris Capital Group, per public reporting. Dec 2025 USD 100M recapitalisation reported as not changing ownership. Legal entity name and country of incorporation not confirmed in the cited sources. The privacy notice gives 5335 Gate Pkwy, Jacksonville, FL as the address of Newfold Digital Inc."
 sources:
-  - url: https://clearlake.com/news/newfold-digital-completes-sale-of-markmonitor-to-com-laude/
-    updated_at: 2026-12-17
+  - url: https://web.archive.org/web/20260715005857/https://clearlake.com/news/newfold-digital-completes-sale-of-markmonitor-to-com-laude/
+    updated_at: 2026-07-15
+  - url: https://siris.com/news/clearlake-completes-acquisition-of-endurance-international-group-and-strategic-investment-transactions-with-web-com-and-affiliates-of-siris-announces-formation-of-newfold-digital
+    updated_at: 2026-12-19
   - url: https://www.newfold.com/
     updated_at: 2026-12-17
   - url: "https://www.newfold.com/privacy"
