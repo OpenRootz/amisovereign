@@ -1887,6 +1887,10 @@ input[type='radio']:disabled {
 .owner-card > div {
   display: grid;
 }
+.owner-notes {
+  margin: 0.4rem 0 0 0.9rem;
+  max-width: 70ch;
+}
 .owner-links {
   list-style: none;
   margin: 0.4rem 0 0 0.9rem;

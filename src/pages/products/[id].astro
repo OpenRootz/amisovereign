@@ -320,6 +320,7 @@ const altContext = { countryName: (c: string) => ds.countries[c] ?? ds.blocs[c]?
                     </span>
                   </div>
                 </div>
+                {o.notes && <p class="muted small owner-notes">{o.notes}</p>}
                 {(o.owners ?? []).length > 0 && (
                   <ul class="owner-links">
                     {(o.owners ?? []).map((link) => (
