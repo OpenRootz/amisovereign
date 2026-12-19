@@ -1,0 +1,26 @@
+id: deepseek-chat
+name: DeepSeek Chat
+brands: [DeepSeek app, DeepSeek API, DeepSeek Open Platform]
+categories: [ai]
+types: [ai-assistant, ai-models]
+kind: service
+operator: hangzhou-deepseek
+website: https://chat.deepseek.com
+description: Hosted AI assistant and developer API for the DeepSeek models.
+hosting: [CN]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [deepseek]
+notes: "The Terms of Use say DeepSeek products and services are owned and operated by Hangzhou DeepSeek Artificial Intelligence Co., Ltd. The privacy policy names the same company as data controller, with its registered address in China, and says 'To provide you with our services, we directly collect, process and store your Personal Data in People's Republic of China.' The Chinese version says personal information collected in mainland operations is stored within the People's Republic of China and is currently not transferred abroad. The policy names Prighter Group as privacy representative for the EU and the UK. It names no individual service providers, only categories (communication, search API, analytics, support and safety monitoring), and says entities within the corporate group support the Services, for example for storage and content delivery. The API (DeepSeek Open Platform) has the same operator: its terms apply together with the Terms of Use and refer to the same privacy policy, which does not cover end users of applications that developers build on the platform."
+sources:
+  - url: https://cdn.deepseek.com/policies/en-US/deepseek-terms-of-use.html
+    updated_at: 2026-12-19
+  - url: https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-terms-of-service.html
+    updated_at: 2026-12-19
+  - url: https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html
+    updated_at: 2026-12-19
+  - url: https://cdn.deepseek.com/policies/zh-CN/deepseek-privacy-policy.html
+    updated_at: 2026-12-19

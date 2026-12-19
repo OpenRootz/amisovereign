@@ -1,0 +1,24 @@
+id: minimax-agent
+name: MiniMax Code
+brands: [MiniMax Agent, MiniMax AI App]
+categories: [ai]
+types: [ai-assistant]
+kind: service
+operator: nanonoble
+website: https://agent.minimax.io
+description: Desktop and web AI agent app from MiniMax for coding, everyday tasks and automation.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [minimax, minimax-api-platform]
+notes: "The MiniMax AI App and Web terms of service (updated 19 January 2026) and privacy policy (updated 20 November 2026) name Nanonoble Pte. Ltd. as the company providing the services, including the agent product MiniMax Code. The privacy policy says data collected through the browser operator is transmitted to its servers for task processing. No storage location and no service providers are named in the cited sources."
+sources:
+  - url: https://code.minimax.io/doc/en/privacy-policy.html
+    updated_at: 2026-12-19
+  - url: https://code.minimax.io/doc/en/terms-of-service.html
+    updated_at: 2026-12-19
+  - url: https://agent.minimax.io/docs/code/welcome
+    updated_at: 2026-12-19

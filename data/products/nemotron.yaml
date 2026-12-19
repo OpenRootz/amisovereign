@@ -14,6 +14,7 @@ encryption: unknown
 open_source: none
 self_hostable: true
 data_export: unknown
+related: [nvidia-nim]
 notes: Nemotron 3 (for example Nemotron 3 Ultra, 550B parameters with 55B active, June 2026) and Nemotron 3.5 (November 2026) have downloadable weights on Hugging Face. The Ultra model card names the OpenMDW-1.1 licence; other Nemotron repositories are marked "other" or OpenMDW-1.1. OpenMDW is not an OSI-approved licence. The model card lists NVIDIA's pre-training and post-training datasets on Hugging Face.
 sources:
   - url: https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-NVFP4

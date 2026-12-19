@@ -1,0 +1,19 @@
+id: beijing-volcano-engine-technology
+name: Beijing Volcano Engine Technology Co., Ltd.
+aliases: ["北京火山引擎科技有限公司"]
+country: CN
+kind: company
+owners:
+  - org: bytedance
+    share: "presumed majority (shareholding not stated)"
+    certainty: presumed
+    sources:
+      - url: https://www.volcengine.com/docs/6256/64903
+        updated_at: 2026-12-19
+website: https://www.volcengine.com
+notes: "The Volcano Engine terms of service say the website is operated by this company. The same terms list ByteDance (字节跳动), Doubao and Volcano Engine among the brand marks owned by 'us or our affiliated companies'. The cited sources do not state the shareholding of the company."
+sources:
+  - url: https://www.volcengine.com/docs/6256/64903
+    updated_at: 2026-12-19
+  - url: https://www.volcengine.com/docs/6256/64902
+    updated_at: 2026-12-19

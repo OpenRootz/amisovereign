@@ -1,0 +1,22 @@
+id: minimax-api-platform
+name: MiniMax API Platform
+brands: [MiniMax Open Platform, MiniMax API]
+categories: [ai]
+types: [ai-models]
+kind: service
+operator: nanonoble
+website: https://platform.minimax.io
+description: Developer API platform for MiniMax language, speech, image and video models.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [minimax, minimax-agent]
+notes: 'The API platform privacy policy (effective 2 December 2026) says personal data "are stored in the data center located in the United States and processed by us or third-party vendors". The policy names no cloud or other service providers. The Chinese version of the platform (platform.minimaxi.com) is a separate service whose privacy policy names Shanghai Xiyu Jizhi Technology Co., Ltd. as operator and says personal information collected in China is stored within the People''s Republic of China.'
+sources:
+  - url: https://platform.minimax.io/protocol/privacy-policy
+    updated_at: 2026-12-19
+  - url: https://platform.minimax.io/protocol/terms-of-service
+    updated_at: 2026-12-19

@@ -13,7 +13,8 @@ encryption: unknown
 self_hostable: true
 data_export: unknown
 open_source: none
-notes: "MiniMax-M3 (about 428 billion parameters, 23 billion active, 1 million token context) is on Hugging Face under the minimax-community licence, whose text is not reproduced in the cited sources. The website lists M4 (2.74 trillion parameters) as the newest language model; the cited sources do not say whether M4 weights are released. Training data is not published in the cited sources. MiniMax also runs hosted chat, audio and API products, not recorded as separate entries."
+related: [minimax-agent, minimax-api-platform]
+notes: "MiniMax-M3 (about 428 billion parameters, 23 billion active, 1 million token context) is on Hugging Face under the minimax-community licence, whose text is not reproduced in the cited sources. The website lists M4 (2.74 trillion parameters) as the newest language model; the cited sources do not say whether M4 weights are released. Training data is not published in the cited sources. The hosted agent app and API are listed as MiniMax Code and MiniMax API Platform."
 sources:
   - url: https://huggingface.co/MiniMaxAI
     updated_at: 2026-12-18

@@ -15,6 +15,7 @@ open_source: full
 license: Apache-2.0
 self_hostable: true
 data_export: unknown
+related: [watsonx-ai]
 notes: Granite 4.0 (September 2025), the Granite 4.1 and 4.2 variants (October to December 2026) and the Granite 5.0 vision and speech models (October to December 2026) are published on Hugging Face under Apache-2.0. Training data is not published.
 sources:
   - url: https://huggingface.co/ibm-granite/granite-4.0-h-small

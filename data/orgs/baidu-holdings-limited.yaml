@@ -1,0 +1,24 @@
+id: baidu-holdings-limited
+name: Baidu Holdings Limited
+country: VG
+kind: company
+website: https://intl.cloud.baidu.com
+owners:
+  - org: baidu-inc
+    share: "wholly owned subsidiary"
+    certainty: confirmed
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1329099/000119312526109289/d38065d20f.htm
+        updated_at: 2026-12-19
+screening_cleared:
+  - { regime: us-dod-1260h, reference: "NK-8CVBfnrjaREmGBVkAkNtBu", note: "The list names the parent Baidu, Inc., not this subsidiary" }
+notes: "Named as the Baidu AI Cloud International entity in the international terms of use, user service agreement and privacy policy, and as the provider of the international Baidu Qianfan platform; the terms give a Hong Kong address (Great Eagle Centre, Wan Chai) and the privacy policy a Singapore contact address. Baidu, Inc.'s 2025 annual report (Form 20-F) lists a Baidu Holdings Limited incorporated in the British Virgin Islands as a wholly owned subsidiary. The agreements do not state the place of incorporation."
+sources:
+  - url: https://intl.cloud.baidu.com/en/doc/Agreements/s/Plr0fi68q-intl-en
+    updated_at: 2026-12-19
+  - url: https://intl.cloud.baidu.com/en/doc/Agreements/s/ymesahnxx-intl-en
+    updated_at: 2026-12-19
+  - url: https://intl.cloud.baidu.com/en/doc/qianfan/s/Cmn5zc5tn
+    updated_at: 2026-12-19
+  - url: https://www.sec.gov/Archives/edgar/data/1329099/000119312526109289/d38065d20f.htm
+    updated_at: 2026-12-19
