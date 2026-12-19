@@ -1,10 +1,88 @@
 id: rostec
 name: Rostec State Corporation
 aliases:
+  - Rostec
+  - State Corporation Rostec
+  - Russian Technologies State Corporation
   - Ростех
   - Госкорпорация «Ростех»
 country: RU
 kind: company
+sanctions:
+  - regime: us-ofac
+    since: 2022-06-28
+    program: "RUSSIA-EO14024; UKRAINE-EO13662. Listed as State Corporation Rostec, INN 7704274402"
+    reference: "17260"
+    sources:
+      - url: https://sanctionssearch.ofac.treas.gov/Details.aspx?id=17260
+        updated_at: 2026-12-19
+      - url: https://ofac.treasury.gov/recent-actions/20220628
+        updated_at: 2026-12-19
+  - regime: gb
+    since: 2022-02-24
+    program: "The Russia (Sanctions) (EU Exit) Regulations 2019. Listed with OGRN 1077799030847"
+    reference: "RUS0238"
+    sources:
+      - url: https://www.gov.uk/government/publications/the-uk-sanctions-list
+        updated_at: 2026-12-19
+  - regime: ch
+    since: 2022-03-04
+    program: "Ordinance on Measures connected with the Situation in Ukraine: annex 2 (export restrictions on final recipients), annex 11 (money and capital market restrictions) and, since 2022-03-25, annex 15 (ban on transactions with certain state-owned companies). Not in annex 8 (financial sanctions)"
+    reference: "50649, 50735, 52782"
+    sources:
+      - url: https://www.sesam.search.admin.ch/sesam-search-web/pages/search.xhtml
+        updated_at: 2026-12-19
+  - regime: ua
+    program: "Ukraine NSDC State Register of Sanctions. INN 7704274402"
+    sources:
+      - url: https://www.opensanctions.org/entities/NK-kNULoiM7XfTYeWLtTZ4UHg/
+        updated_at: 2026-12-19
+  - regime: ca
+    since: 2022-02-24
+    program: "Special Economic Measures (Russia) Regulations, Schedule 1 Part 2"
+    sources:
+      - url: https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng
+        updated_at: 2026-12-19
+  - regime: au
+    since: 2022-02-25
+    program: "Autonomous Sanctions (Designated Persons and Entities and Declared Persons – Ukraine) Amendment (No. 2) Instrument 2022"
+    reference: "F2022L00187"
+    sources:
+      - url: https://www.legislation.gov.au/F2022L00187/latest/text
+        updated_at: 2026-12-19
+  - regime: jp
+    since: 2022-10-07
+    program: "Asset freeze, Russian entities and individuals other than specified banks"
+    reference: "028-000046"
+    sources:
+      - url: https://www.mof.go.jp/policy/international_policy/gaitame_kawase/gaitame/economic_sanctions/list.html
+        updated_at: 2026-12-19
+  - regime: nz
+    program: "Russia Sanctions Act 2022; Russia Sanctions Regulations 2022, Schedule 2 Part 1"
+    sources:
+      - url: https://www.mfat.govt.nz/assets/Countries-and-Regions/Europe/Ukraine/Russia-Sanctions-Rostec-Designation-Notice-2022-No-15.pdf
+        updated_at: 2026-12-19
+      - url: https://www.mfat.govt.nz/en/countries-and-regions/europe/ukraine/russian-invasion-of-ukraine/sanctions/russia-sanctions-register
+        updated_at: 2026-12-19
+restrictions:
+  - regime: us-ofac-cons
+    since: 2014-09-12
+    program: "Sectoral Sanctions Identifications List (EO 13662, Directive 3). Listed with INN 7704274402"
+    reference: "17260"
+    sources:
+      - url: https://ofac.treasury.gov/consolidated-sanctions-list-non-sdn-lists
+        updated_at: 2026-12-19
+      - url: https://ofac.treasury.gov/recent-actions/20140912
+        updated_at: 2026-12-19
+  - regime: us-bis-entity
+    since: 2022-02-24
+    program: "Export Administration Regulations, Supplement No. 4 to part 744 (87 FR 12240): policy of denial, food and medicine reviewed case by case"
+    reference: "87 FR 12240"
+    sources:
+      - url: https://www.bis.gov/entity-list
+        updated_at: 2026-12-19
+      - url: https://www.govinfo.gov/content/pkg/FR-2022-03-03/html/2022-04300.htm
+        updated_at: 2026-12-19
 owners:
   - org: government-of-russia
     share: "100% (state corporation; Wikipedia lists the Federal Agency for State Property Management as owner)"
@@ -12,7 +90,9 @@ owners:
       - url: https://en.wikipedia.org/wiki/Rostec
         updated_at: 2026-12-19
 website: https://rostec.ru
-notes: "Russian state corporation established in 2007, headquartered in Moscow."
+notes: "Russian state corporation established in 2007, headquartered in Moscow. INN 7704274402 and OGRN 1077799030847 as given on the US OFAC and Ukraine NSDC lists. The EU named Rostec in Annex XIX of Regulation (EU) No 833/2014, the ban on transactions with certain state-owned companies, through Council Regulation (EU) 2022/428 of March 2022."
 sources:
   - url: https://en.wikipedia.org/wiki/Rostec
+    updated_at: 2026-12-19
+  - url: https://eur-lex.europa.eu/eli/reg/2022/428/oj
     updated_at: 2026-12-19
