@@ -2,6 +2,7 @@
 // machine-readable download and prints candidate matches for a person to review: the official UN, US OFAC SDN,
 // EU, UK and Swiss files, and for the other lists (`screening: opensanctions`) the OpenSanctions export of the
 // official list. OpenSanctions entries also match on registry numbers (INN, OGRN, …) found in an org's notes.
+// If the official EU address fails, the copy of the EU file kept by OpenSanctions is used, with a warning.
 // Downloads stay in .cache/sanctions/ (git-ignored). It never edits data: confirmed listings are added by hand to
 // `sanctions:` or `restrictions:` in data/orgs, citing the official source.
 //
@@ -22,32 +23,53 @@ const OFFLINE = process.argv.includes('--offline');
 const STRICT = process.argv.includes('--strict');
 const PARTIAL = process.argv.includes('--partial');
 
-const DOWNLOADS: Record<string, string> = {
+/** Where to get each file. Several addresses are tried in order, so a copy steps in if the official one fails. */
+const DOWNLOADS: Record<string, string | string[]> = {
   'ofac-sdn.csv': 'https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV',
   'ofac-alt.csv': 'https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/ALT.CSV',
-  'eu.csv': 'https://webgate.ec.europa.eu/fsd/fsf/public/files/csvFullSanctionsList_1_1/content?token=dG9rZW4tMjAxNw',
+  'eu.xml': [
+    'https://webgate.ec.europa.eu/fsd/fsf/public/files/xmlFullSanctionsList_1_1/content?token=dG9rZW4tMjAxNw',
+    // the same file as published by the EU, kept by OpenSanctions; the official address can ask for an EU Login
+    'https://data.opensanctions.org/datasets/latest/eu_fsf/source.xml',
+  ],
   'uk.csv': 'https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.csv',
   'un.xml': 'https://scsanctions.un.org/resources/xml/en/consolidated.xml',
   'ch.xml':
     'https://www.sesam.search.admin.ch/sesam-search-web/pages/downloadXmlGesamtliste.xhtml?lang=en&action=downloadXmlGesamtlisteAction',
 };
 
+async function download(url: string): Promise<Buffer> {
+  const res = await fetch(url, { headers: { 'user-agent': 'amisovereign sanctions screening' } });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const body = Buffer.from(await res.arrayBuffer());
+  // a login or error page sent with status 200
+  if (/^\s*<(!doctype )?html/i.test(body.toString('utf8', 0, 200))) throw new Error('got a web page, not the list');
+  return body;
+}
+
 async function file(name: string): Promise<string> {
   const path = join(CACHE, name);
   if (!OFFLINE) {
     mkdirSync(CACHE, { recursive: true });
-    const res = await fetch(DOWNLOADS[name] ?? osUrl(name), {
-      headers: { 'user-agent': 'amisovereign sanctions screening' },
-    });
-    if (!res.ok) throw new Error(`${name}: HTTP ${res.status}`);
-    writeFileSync(path, Buffer.from(await res.arrayBuffer()));
+    const errors: string[] = [];
+    for (const url of [DOWNLOADS[name] ?? osUrl(name)].flat()) {
+      try {
+        writeFileSync(path, await download(url));
+        if (errors.length > 0) console.warn(`! ${name}: ${errors.join('; ')}. Using ${url}`);
+        errors.length = 0;
+        break;
+      } catch (e) {
+        errors.push(`${new URL(url).host}: ${(e as Error).message}`);
+      }
+    }
+    if (errors.length > 0) throw new Error(`${name}: ${errors.join('; ')}`);
   }
   if (!existsSync(path)) throw new Error(`${name}: not cached, run without --offline`);
   return readFileSync(path, 'utf8').replace(/^\uFEFF/, '');
 }
 
-/** RFC 4180 CSV with a configurable delimiter (quoted fields may contain delimiters and newlines). */
-function parseCsv(text: string, delimiter = ','): string[][] {
+/** RFC 4180 CSV (quoted fields may contain delimiters and newlines). */
+function parseCsv(text: string): string[][] {
   const rows: string[][] = [];
   let row: string[] = [];
   let field = '';
@@ -61,7 +83,7 @@ function parseCsv(text: string, delimiter = ','): string[][] {
       } else if (c === '"') quoted = false;
       else field += c;
     } else if (c === '"') quoted = true;
-    else if (c === delimiter) {
+    else if (c === ',') {
       row.push(field);
       field = '';
     } else if (c === '\n' || c === '\r') {
@@ -119,25 +141,6 @@ async function ofac(): Promise<Entry[]> {
           },
         ],
   );
-}
-
-async function eu(): Promise<Entry[]> {
-  const rows = records(parseCsv(await file('eu.csv'), ';'), {
-    id: 'Entity_LogicalId',
-    type: 'Entity_SubjectType_ClassificationCode',
-    name: 'NameAlias_WholeName',
-    reference: 'Entity_EU_ReferenceNumber',
-    program: 'Entity_Regulation_Programme',
-    since: 'Entity_Regulation_PublicationDate',
-  });
-  const byId = new Map<string, Entry>();
-  for (const { id, type, name, reference, program, since } of rows) {
-    if (type !== 'enterprise' || !name) continue;
-    const e = byId.get(id);
-    if (e) e.aliases.push(name);
-    else byId.set(id, { source: 'eu-fsf', name, aliases: [], reference, program, since });
-  }
-  return [...byId.values()];
 }
 
 async function uk(): Promise<Entry[]> {
@@ -201,6 +204,30 @@ async function un(): Promise<Entry[]> {
     program: String(e.UN_LIST_TYPE ?? ''),
     since: String(e.LISTED_ON ?? ''),
   }));
+}
+
+async function eu(): Promise<Entry[]> {
+  const doc = xml.parse(await file('eu.xml'));
+  const entities = asArray(doc.export?.sanctionEntity);
+  if (entities.length === 0) throw new Error('eu.xml: no entries found; has the format of the list changed?');
+  console.log(`EU list of ${String(doc.export['@generationDate']).slice(0, 10)}`);
+  return entities.flatMap((e: any) => {
+    const [name, ...aliases] = asArray(e.nameAlias)
+      .map((n: any) => String(n['@wholeName'] ?? ''))
+      .filter(Boolean);
+    if (e.subjectType?.['@code'] !== 'enterprise' || name === undefined) return [];
+    const [regulation] = asArray(e.regulation) as any[];
+    return [
+      {
+        source: 'eu-fsf' as const,
+        name,
+        aliases,
+        reference: String(e['@euReferenceNumber']),
+        program: regulation?.['@programme'],
+        since: regulation?.['@publicationDate'],
+      },
+    ];
+  });
 }
 
 async function ch(): Promise<Entry[]> {
