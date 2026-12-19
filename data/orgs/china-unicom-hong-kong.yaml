@@ -2,6 +2,24 @@ id: china-unicom-hong-kong
 name: China Unicom (Hong Kong) Limited
 country: HK
 kind: company
+restrictions:
+  - regime: us-ofac-cons
+    since: 2021-08-02
+    program: "Non-SDN Chinese Military-Industrial Complex Companies List (CMIC-EO13959). Linked to China United Network Communications Group Co., Ltd."
+    reference: "30924"
+    sources:
+      - url: https://ofac.treasury.gov/consolidated-sanctions-list-non-sdn-lists
+        updated_at: 2026-12-20
+      - url: https://ofac.treasury.gov/recent-actions/20210603
+        updated_at: 2026-12-20
+  - regime: us-dod-1260h
+    since: 2021-06-28
+    program: "Section 1260H list of Chinese military companies. Named as a subsidiary of China United Network Communications Group Co., Ltd."
+    sources:
+      - url: https://www.govinfo.gov/content/pkg/FR-2026-06-10/html/2026-11571.htm
+        updated_at: 2026-12-20
+      - url: https://www.govinfo.gov/content/pkg/FR-2021-06-28/html/2021-13753.htm
+        updated_at: 2026-12-20
 owners:
   - org: china-united-network-communications
     share: "80.67% (indirectly, 31 December 2025)"
