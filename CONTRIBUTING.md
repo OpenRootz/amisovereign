@@ -125,7 +125,8 @@ decision, never to a downloaded copy.
 
 `pnpm screen-sanctions` downloads the official UN, US (OFAC SDN), EU, UK and Swiss lists, plus the
 [OpenSanctions](https://www.opensanctions.org/) exports of the other lists (`screening: opensanctions`, screening
-input only), into the git-ignored `.cache/sanctions/`, and prints matches against all orgs: by name, and for
+input only), into the git-ignored `.cache/sanctions/`. If the EU address fails, it reads the copy of the EU file that
+OpenSanctions keeps and says so. It then prints matches against all orgs: by name, and for
 OpenSanctions lists also by registry numbers that appear in an org's notes. It never edits data. A name match is not
 proof of identity, so review each one: record confirmed listings as above, and look-alikes so they stop showing up:
 
