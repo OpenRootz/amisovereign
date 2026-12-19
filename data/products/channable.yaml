@@ -23,8 +23,6 @@ self_hostable: false
 data_export: unknown
 notes: The privacy policy says personal data is transferred to servers in the European Union to be stored and processed there, so hosting is EU; non-personal data may be stored elsewhere, including the United States. The sub-processor list names Google LLC (country of residence United States) for cloud services; it gives the residence of each company, not a Google Cloud region.
 sources:
-  - url: https://www.channable.com/privacy-policy
-    updated_at: "2026-12-17"
   - url: https://www.channable.com/gdpr/subprocessors
     updated_at: "2026-12-17"
   - url: https://web.archive.org/web/20260716140125/https://www.channable.com/privacy-policy

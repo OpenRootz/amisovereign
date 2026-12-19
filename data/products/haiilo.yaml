@@ -6,24 +6,25 @@ kind: service
 operator: haiilo-gmbh
 website: https://haiilo.com
 description: German employee communication and intranet platform.
-hosting: [EU]
+hosting: [EU, DE, US, IE]
+hosting_mode: customer-choice
 dependencies:
   - org: google
     role: hosting
     data: content
-    sources: [{ url: "https://trust.haiilo.com/subprocessors", updated_at: 2026-12-17 }]
+    sources: [{ url: "https://trust.haiilo.com/subprocessors", updated_at: 2026-12-17 }, { url: "https://irp.cdn-website.com/b54f258b/files/uploaded/DPA_EN_Haiilo_Amplify_2025.pdf", updated_at: 2026-12-19 }]
   - org: zendesk
     role: support
     data: content
-    sources: [{ url: "https://trust.haiilo.com/subprocessors", updated_at: 2026-12-17 }]
+    sources: [{ url: "https://trust.haiilo.com/subprocessors", updated_at: 2026-12-17 }, { url: "https://irp.cdn-website.com/b54f258b/files/uploaded/DPA_EN_Haiilo_Amplify_2025.pdf", updated_at: 2026-12-19 }]
   - org: twilio
     role: email-delivery
     data: content
-    sources: [{ url: "https://trust.haiilo.com/subprocessors", updated_at: 2026-12-17 }]
+    sources: [{ url: "https://trust.haiilo.com/subprocessors", updated_at: 2026-12-17 }, { url: "https://irp.cdn-website.com/b54f258b/files/uploaded/DPA_EN_Haiilo_Amplify_2025.pdf", updated_at: 2026-12-19 }]
   - org: intuit
     role: email-delivery
     data: content
-    sources: [{ url: "https://trust.haiilo.com/subprocessors", updated_at: 2026-12-17 }]
+    sources: [{ url: "https://trust.haiilo.com/subprocessors", updated_at: 2026-12-17 }, { url: "https://irp.cdn-website.com/b54f258b/files/uploaded/DPA_EN_Haiilo_Amplify_2025.pdf", updated_at: 2026-12-19 }]
   - org: imagekit
     role: cdn
     data: content
@@ -43,19 +44,25 @@ dependencies:
   - org: sisense
     role: analytics
     data: content
-    sources: [{ url: "https://trust.haiilo.com/subprocessors", updated_at: 2026-12-17 }]
+    sources: [{ url: "https://trust.haiilo.com/subprocessors", updated_at: 2026-12-17 }, { url: "https://irp.cdn-website.com/b54f258b/files/uploaded/DPA_EN_Haiilo_Amplify_2025.pdf", updated_at: 2026-12-19 }]
   - org: merge-api
     role: sync
     data: content
     sources: [{ url: "https://trust.haiilo.com/subprocessors", updated_at: 2026-12-17 }]
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://irp.cdn-website.com/b54f258b/files/uploaded/DPA_EN_Haiilo_Amplify_2025.pdf", updated_at: 2026-12-19 }]
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The sub-processor list names Google Cloud (Google Cloud EMEA) for hosting, plus optional AI features, in the EU (USA for US customers), and T-Systems (Germany) for external key management, with an EU Sovereign Cloud option. Zendesk (EEA) handles service desk tickets for back-office support. Add-on and optional services: ImageKit (Germany, CDN, Haiilo Align); Twilio (USA, email, Amplify add-on); Mailchimp (USA, Amplify); Gainsight/Skilljar (USA, optional training); Appcues (USA, Amplify); Sisense (Germany, analytics, Amplify); Merge API (EU, USA for US customers, Engage add-on)."
+notes: "The security page says customers choose between EU and US hosting locations and shows 'Hosted in Germany'. The Amplify data processing agreement lists Amazon Web Services EMEA (database hosting, Ireland) and Google Cloud EMEA (service hosting, EU), and also names Zendesk, Twilio, Sisense, Gainsight and The Rocket Science Group (Mailchimp). The sub-processor list names Google Cloud (Google Cloud EMEA) for hosting, plus optional AI features, in the EU (USA for US customers), and T-Systems (Germany) for external key management, with an EU Sovereign Cloud option. Zendesk (EEA) handles service desk tickets for back-office support. Add-on and optional services: ImageKit (Germany, CDN, Haiilo Align); Twilio (USA, email, Amplify add-on); Mailchimp (USA, Amplify); Gainsight/Skilljar (USA, optional training); Appcues (USA, Amplify); Sisense (Germany, analytics, Amplify); Merge API (EU, USA for US customers, Engage add-on)."
 sources:
-  - url: https://haiilo.com/de/platform/security
-    updated_at: 2026-11-30
+  - url: https://web.archive.org/web/20261118083355/https://haiilo.com/platform/security
+    updated_at: 2026-11-18
+  - url: https://irp.cdn-website.com/b54f258b/files/uploaded/DPA_EN_Haiilo_Amplify_2025.pdf
+    updated_at: 2026-12-19
   - url: https://trust.haiilo.com/subprocessors
     updated_at: 2026-12-17
   - url: https://web.archive.org/web/20261019215117/https://haiilo.com/legal/imprint

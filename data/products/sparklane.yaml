@@ -12,13 +12,15 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "No sub-processor list is published; the French legal notice and homepage do not state where data is stored. The French homepage (sparklane-group.com/fr/) says Sparklane 'héberge et maintient ses solutions en France'. Hosting is set to FR. The statement is the company's own wording about its solutions, not a separate sub-processor."
+notes: "No sub-processor list is published; the French legal notice and homepage do not state where data is stored. The French homepage, in an archived 2024 version, says Sparklane 'héberge et maintient ses solutions en France'. Hosting is set to FR. The statement is the company's own wording about its solutions, not a separate sub-processor. The current French homepage says Sparklane has been part of Ellisphere since 2021."
 sources:
   - url: https://www.sparklane-group.com/fr/mentions-legales/
     updated_at: 2026-12-02
   - url: https://www.sparklane-group.com/
     updated_at: 2026-12-02
   - url: https://www.sparklane-group.com/fr/
-    updated_at: 2026-12-05
+    updated_at: 2026-12-19
+  - url: https://web.archive.org/web/20240205101809/https://www.sparklane-group.com/fr/
+    updated_at: 2024-02-05
   - url: https://web.archive.org/web/20240205101810/https://www.sparklane-group.com/fr/mentions-legales/
     updated_at: 2024-02-05

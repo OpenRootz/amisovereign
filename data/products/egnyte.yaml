@@ -6,7 +6,7 @@ kind: service
 operator: egnyte
 website: https://www.egnyte.com
 description: Enterprise file sharing and governance platform that can use a customer-chosen storage region.
-hosting: [US, CA, AU, GB, CH]
+hosting: [US, CA, AU, GB, CH, SG, FI]
 hosting_mode: customer-choice
 dependencies:
   - org: microsoft
@@ -14,15 +14,15 @@ dependencies:
     data: content
     notes: "Egnyte allocates storage from cloud providers; its help article uses Azure as the example for the residency options."
     sources:
-      - url: https://helpdesk.egnyte.com/hc/en-us/articles/17391112602637-Customize-Your-Cloud-Storage-on-Egnyte
-        updated_at: 2026-11-25
+      - url: https://web.archive.org/web/20260109190323/https://helpdesk.egnyte.com/hc/en-us/articles/17391112602637-Customize-Your-Cloud-Storage-on-Egnyte
+        updated_at: 2026-01-09
 encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: open-format
-notes: "Storage location is set in the Public Cloud Connector. US accounts can choose Canada or Australia, and EU accounts can choose the UK or Switzerland. Moving content between locations is not supported. Egnyte also runs European data centers and regional architecture for the Middle East. Region list is partial."
+notes: "Storage location is set in the Public Cloud Connector. US accounts can choose Canada or Australia, and EU accounts can choose the UK, Switzerland, Singapore or Finland (the Egnyte-managed Azure option lists the UK and Switzerland). Moving content between locations is not supported. Egnyte also runs European data centers and regional architecture for the Middle East. Region list is partial."
 sources:
-  - url: https://helpdesk.egnyte.com/hc/en-us/articles/17391112602637-Customize-Your-Cloud-Storage-on-Egnyte
-    updated_at: 2026-11-25
+  - url: https://web.archive.org/web/20260109190323/https://helpdesk.egnyte.com/hc/en-us/articles/17391112602637-Customize-Your-Cloud-Storage-on-Egnyte
+    updated_at: 2026-01-09
   - url: https://egnyte.com/blog/post/3-reasons-egnyte-built-a-european-data-center-back-in-2008-2
     updated_at: 2026-11-25

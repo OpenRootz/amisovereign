@@ -5,10 +5,12 @@ aliases:
 country: US
 kind: company
 owners:
-  - { org: zillow-group, share: "100%" }
+  - { org: zillow-group, share: "majority (stake not stated; acquisition completed 30 September 2021)" }
 website: https://showingtime.com
-notes: "Owned by Zillow Group since 2021 (acquisition completed 30 September 2021 per press report)."
+notes: "Owned by Zillow Group since 2021 (acquisition completed 30 September 2021 per press report and Zillow's annual report); the stake acquired is not stated in the cited sources."
 sources:
+  - url: https://www.sec.gov/Archives/edgar/data/1617640/000161764022000013/z-20211231.htm
+    updated_at: 2026-12-19
   - url: https://housingwire.com/articles/zillows-purchase-of-showingtime-closes
     updated_at: 2026-12-17
   - url: https://showingtime.com/privacy-policy/

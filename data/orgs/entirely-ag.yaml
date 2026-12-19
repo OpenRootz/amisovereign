@@ -1,10 +1,12 @@
 id: entirely-ag
 name: Entirely AG
-country: DE
+country: CH
 kind: company
-website: https://www.elaine.io/en/company/entirely-open-martech-ecosystem/
-notes: Marketing-technology group that bundles ELAINE, censhare, Facelift, Marmind and epoq. Per its own announcement the group was set up by DuMont to bundle its marketing technology units; DuMont's stake is not stated in the cited sources, so no owner is recorded.
+website: https://www.entirely.com
+notes: "The legal disclosure on entirely.com names Entirely AG, registered office Neuhofstraße 12, 6340 Baar, Switzerland, commercial register of the Canton of Zug (CH-170.3.051.264-1), a joint-stock company under Swiss law. Marketing-technology group that bundles ELAINE, censhare, Facelift, Marmind and epoq. Per its own announcement the group was set up by DuMont to bundle its marketing technology units; DuMont's stake is not stated in the cited sources, so no owner is recorded."
 sources:
+  - url: https://entirely.com/legal-disclosure
+    updated_at: 2026-12-19
   - url: https://www.epoq.de/en/company/entirely/
     updated_at: "2026-12-17"
   - url: https://www.elaine.io/en/entirely-ag-founded/

@@ -14,7 +14,7 @@ self_hostable: false
 data_export: unknown
 notes: "Developed by Zycomp Systems (Victoria, British Columbia). Trade press reports that Acturis Group acquired Zycomp in 2019 (Canadian Underwriter; Insurance Business reports the same deal, which is the stronger secondary source). Operator is set to acturis on that basis. No hosting location or privacy terms are documented in public sources, and no vendor sub-processor list is published. Hosting is not recorded."
 sources:
-  - url: https://www.canadianunderwriter.ca/insurance/u-k-tech-company-acquires-canadian-broker-software-provider-1004165639/
-    updated_at: 2026-11-25
+  - url: https://web.archive.org/web/20220808021445/https://www.canadianunderwriter.ca/insurance/u-k-tech-company-acquires-canadian-broker-software-provider-1004165639/
+    updated_at: 2022-08-08
   - url: https://insurancebusinessmag.com/ca/news/technology/acturis-group-acquires-canadian-broker-software-provider-zycomp-171906.aspx
     updated_at: 2026-11-26

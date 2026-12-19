@@ -4,9 +4,11 @@ country: "JP"
 kind: company
 owners:
   - org: gmo-internet-group
-    share: "presumed majority (consolidated subsidiary per JPX disclosure; percentage not confirmed)"
+    share: "presumed majority (named major shareholder on the company overview page; consolidated subsidiary per JPX disclosure; percentage not confirmed)"
     certainty: presumed
     sources:
+      - url: https://pepabo.com/company/overview/
+        updated_at: 2026-12-19
       - url: https://www2.jpx.co.jp/disc/36330/140120250321597580.pdf
         updated_at: 2026-12-01
       - url: https://pdf.pepabo.com/other/pepabo_company_information_e.pdf
@@ -20,5 +22,7 @@ sources:
     updated_at: 2026-12-01
   - url: https://netshop.impress.co.jp/r/prtimes/items/000005602.000000136
     updated_at: 2026-12-01
+  - url: https://pepabo.com/company/overview/
+    updated_at: 2026-12-19
   - url: https://pepabo.com/en/company/access/
     updated_at: 2026-12-18

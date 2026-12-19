@@ -4,13 +4,14 @@ country: IT
 kind: company
 owners:
   - org: government-of-italy
-    share: "presumed majority (29.26% direct via Ministry of Economy and Finance plus about 35% via Cassa Depositi e Prestiti)"
-    certainty: presumed
+    share: "majority (23.70% held by the Ministry of Economy and Finance plus 28.36% held by Cassa Depositi e Prestiti, which the ministry controls)"
     sources:
-      - url: https://en.wikipedia.org/wiki/Poste_Italiane
-        updated_at: 2026-12-01
+      - url: https://posteitaliane.it/en/about-us.html
+        updated_at: 2026-12-19
 website: https://www.posteitaliane.it
-notes: "Wikipedia infobox and body text give different state percentages (body: 64.696% held by the ministry before a 35% sale). The CDP control chain was not confirmed on a primary page, so the presumed share is kept unconfirmed."
+notes: "Poste Italiane states that its main shareholders are the Ministry of Economy and Finance (23.70%) and Cassa Depositi e Prestiti (28.36%), which is controlled by the ministry; free float 41.86%. Older Wikipedia figures (29.26% and 35%) predate later share sales."
 sources:
+  - url: https://posteitaliane.it/en/about-us.html
+    updated_at: 2026-12-19
   - url: https://en.wikipedia.org/wiki/Poste_Italiane
     updated_at: 2026-12-01

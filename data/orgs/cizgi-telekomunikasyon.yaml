@@ -4,12 +4,18 @@ country: TR
 kind: company
 owners:
   - org: team-blue
-    share: "presumed majority (team.blue announced it would acquire 100% of Natro shares, June 2020; Cizgi as Natro operator not confirmed by a primary source)"
+    share: "presumed 100% (team.blue announced in June 2020 that it would acquire 100% of the Natro shares; Natro is listed among team.blue's brands; the shareholding of Çizgi Telekomünikasyon A.Ş. itself is not stated)"
     certainty: presumed
     sources:
+      - url: https://press.team.blue/189157-natro-acquisition-launches-team-blue-in-turkey
+        updated_at: 2026-12-19
+      - url: https://www.team.blue/our-brands
+        updated_at: 2026-12-19
       - url: https://www.dailysabah.com/business/tech/turkish-hosting-provider-natro-acquired-by-teamblue
-        updated_at: 2026-12-02
-notes: "Operator of the Natro brand per a third-party copy of the Natro service agreement and a Turkish job-site profile (Şişli, Istanbul). Not confirmed on a Natro page or in the Turkish trade registry."
+        updated_at: 2026-12-19
+notes: "Operator of the Natro brand: the Natro contact page names Çizgi Telekomünikasyon A.Ş. (trade registry no. 421249-0) with its address in Şişli, Istanbul, Türkiye, and the Natro about page and privacy terms are issued by Çizgi Telekomünikasyon A.Ş. The 2020 acquisition announcement and the brands list refer to Natro and do not name Çizgi Telekomünikasyon A.Ş."
 sources:
-  - url: https://www.dailysabah.com/business/tech/turkish-hosting-provider-natro-acquired-by-teamblue
-    updated_at: 2026-12-02
+  - url: https://web.archive.org/web/20241214125501/https://www.natro.com/kurumsal/iletisim
+    updated_at: 2024-12-14
+  - url: https://web.archive.org/web/20241214125501/https://www.natro.com/kurumsal/hakkimizda
+    updated_at: 2024-12-14

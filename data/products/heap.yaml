@@ -11,7 +11,7 @@ dependencies:
   - org: aws
     role: hosting
     data: content
-    sources: [{ url: "https://www.heap.io/trust-center", updated_at: 2026-11-26 }]
+    sources: [{ url: "https://www.heap.io/trust-center", updated_at: 2026-11-26 }, { url: "https://www.heap.io/heap-sub-processors", updated_at: 2026-12-19 }]
 encryption: unknown
 open_source: none
 self_hostable: false
@@ -25,4 +25,6 @@ sources:
   - url: "https://www.heap.io/trust-center"
     updated_at: 2026-11-26
   - url: "https://www.heap.io/privacy"
+    updated_at: 2026-12-19
+  - url: "https://www.heap.io/heap-sub-processors"
     updated_at: 2026-12-19

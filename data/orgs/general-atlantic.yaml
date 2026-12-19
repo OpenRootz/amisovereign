@@ -1,13 +1,14 @@
 id: general-atlantic
-name: General Atlantic
+name: "General Atlantic Service Company L.P."
+aliases: [General Atlantic]
 country: US
 kind: company
 website: https://www.generalatlantic.com
-notes: Global growth-equity investment firm headquartered in New York. Private; no controlling owner modelled.
+notes: "Global growth-equity investment firm headquartered in New York. The privacy notice is issued by General Atlantic Service Company L.P., with its principal place of business at 55 East 52nd Street, New York, NY. Private; no controlling owner modelled."
 sources:
   - url: https://en.wikipedia.org/wiki/General_Atlantic
     updated_at: 2026-12-17
   - url: https://www.generalatlantic.com/
     updated_at: 2026-12-17
   - url: https://www.generalatlantic.com/privacy-notice/
-    updated_at: 2026-12-18
+    updated_at: 2026-12-19

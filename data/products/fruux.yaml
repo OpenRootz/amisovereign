@@ -11,9 +11,11 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: open-format
-notes: "Privacy page: 'Our infrastructure is exclusively on servers within Germany'. The privacy text also names Amazon Web Services among providers without stating its role, so there is no dependency entry."
+notes: "Security page: 'Our infrastructure is exclusively on servers within Germany'. The privacy text also names Amazon Web Services among providers without stating its role, so there is no dependency entry."
 sources:
   - url: https://fruux.com/imprint
     updated_at: 2026-11-30
   - url: https://fruux.com/privacy
     updated_at: 2026-11-30
+  - url: https://fruux.com/security/
+    updated_at: 2026-12-19

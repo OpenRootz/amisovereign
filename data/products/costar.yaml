@@ -5,8 +5,7 @@ kind: service
 operator: costar-group
 website: https://www.costar.com
 description: Commercial real estate information, analytics and marketplace platform.
-hosting: [US]
-hosting_mode: fixed
+hosting: []
 dependencies:
   - org: aws
     role: hosting
@@ -16,11 +15,11 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "An AWS case study says CoStar uses AWS native services for its data plane. No AWS region or CoStar data-centre location is stated, so hosting is not recorded. The CoStar DPA incorporates a sub-processor list by reference (Matterport measures). A 2023 archived DPA names no hosting location. Matterport trust-page statements (AWS with an unnamed region) are not CoStar statements. The CoStar Global Modular DPA (costar.com/en-gb/about/terms-conditions-costar-dpa) is said to hold the sub-processor list in its schedules. The privacy notice says personal data may be provided directly in, transferred to or stored in the United States, where CoStar is headquartered, or stored in other countries where affiliates or processors operate. Besides the US, CoStar regularly processes personal data in the UK, Australia, New Zealand, Switzerland, India and the Philippines (processing, not storage)."
+notes: "An AWS case study says CoStar uses AWS native services for its data plane. No AWS region or CoStar data-centre location is stated, so hosting is not recorded. The DPA (2023 version) names no hosting location and offers a sub-processor list on request. The privacy notice says personal data may be provided directly in, transferred to or stored in the United States, where CoStar is headquartered, or stored in other countries where affiliates or processors operate. Besides the US, CoStar regularly processes personal data in the UK, Australia, New Zealand, Switzerland, India and the Philippines (processing, not storage)."
 sources:
   - url: https://en.wikipedia.org/wiki/CoStar_Group
     updated_at: 2026-11-25
-  - url: https://www.costar.com/about/terms-conditions-costar-dpa
-    updated_at: 2026-11-26
-  - url: "https://www.costar.com/de-de/ueber/datenschutzerklarung"
-    updated_at: 2026-12-02
+  - url: https://web.archive.org/web/20230806080334/https://www.costar.com/about/terms-conditions-costar-dpa
+    updated_at: 2023-08-06
+  - url: "https://web.archive.org/web/20260623025931/https://www.costar.com/de-de/ueber/datenschutzerklarung"
+    updated_at: 2026-06-23

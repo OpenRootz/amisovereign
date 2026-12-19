@@ -4,9 +4,11 @@ aliases: ["Podium Inc."]
 country: US
 kind: company
 website: https://www.podium.com
-notes: "Private; headquartered in Lehi, Utah; venture-backed (Accel, Summit Partners, GV, among others). No controlling owner documented in the cited sources."
+notes: "Private; headquartered in Lehi, Utah; venture-backed (Accel, Summit Partners, GV, among others). No controlling owner documented in the cited sources. The Terms of Service say the service is owned and operated by Podium Corporation, Inc.; the SEC EDGAR company record gives State of Inc. DE."
 sources:
   - url: https://en.wikipedia.org/wiki/Podium_(company)
     updated_at: 2026-11-25
   - url: https://legal.podium.com/
+    updated_at: 2026-12-19
+  - url: "https://www.sec.gov/cgi-bin/browse-edgar?company=podium+corp&type=&action=getcompany"
     updated_at: 2026-12-19

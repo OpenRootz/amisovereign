@@ -1,11 +1,16 @@
 id: marlin-equity-partners
-name: "Marlin Equity Partners, LLC"
+name: "Marlin Management Company, LLC"
+aliases: [Marlin Equity Partners]
 country: US
 kind: company
 website: https://www.marlinequity.com
-notes: "Growth investor. Controls Linnworks (majority investment 2021) and is a joint majority owner of nShift with Francisco Partners. Legal seat taken from firm name/press boilerplate, not confirmed."
+notes: "Growth investor. Controls Linnworks (majority investment 2021) and is a joint majority owner of nShift with Francisco Partners. The firm's site lists its Los Angeles office at 1301 Manhattan Avenue, Hermosa Beach, CA 90254, USA and a London office (Marlin Equity Partners Limited); the website terms say the site content is owned by Marlin Management Company, LLC or its affiliates, and the site footer is copyrighted to it. The state of formation is not stated in the cited sources."
 sources:
   - url: https://www.linnworks.com/news/linnworks-investment-marlin-equity-partners/
     updated_at: 2026-12-01
   - url: https://www.marlinequity.com/?p=4401
     updated_at: 2026-12-01
+  - url: https://www.marlinequity.com/
+    updated_at: 2026-12-19
+  - url: https://www.marlinequity.com/terms/
+    updated_at: 2026-12-19

@@ -12,12 +12,12 @@ dependencies:
     role: hosting
     data: content
     notes: "Google Cloud sites in Dublin, Brussels and Frankfurt per SAP SOC 2 report (2024 H1)."
-    sources: [{ url: "https://www.sap.com/about/trust-center/certification-compliance/sap-emarsys-soc-2-2024-h1.html", updated_at: 2026-12-02 }]
+    sources: [{ url: "https://web.archive.org/web/20260123062515/https://www.sap.com/about/trust-center/certification-compliance/sap-emarsys-soc-2-2024-h1.html", updated_at: 2026-01-23 }]
   - org: aws
     role: hosting
     data: content
     notes: "AWS sites in Dublin, Frankfurt, Northern Virginia and Singapore per SAP SOC 2 report (2024 H1)."
-    sources: [{ url: "https://www.sap.com/about/trust-center/certification-compliance/sap-emarsys-soc-2-2024-h1.html", updated_at: 2026-12-02 }]
+    sources: [{ url: "https://web.archive.org/web/20260123062515/https://www.sap.com/about/trust-center/certification-compliance/sap-emarsys-soc-2-2024-h1.html", updated_at: 2026-01-23 }]
 encryption: unknown
 open_source: none
 self_hostable: false
@@ -30,3 +30,5 @@ sources:
     updated_at: 2026-12-01
   - url: https://www.emarsys.com/privacy-policy/
     updated_at: 2026-12-17
+  - url: https://web.archive.org/web/20260123062515/https://www.sap.com/about/trust-center/certification-compliance/sap-emarsys-soc-2-2024-h1.html
+    updated_at: 2026-01-23

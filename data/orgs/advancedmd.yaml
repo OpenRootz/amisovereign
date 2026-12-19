@@ -3,9 +3,16 @@ name: AdvancedMD, Inc.
 country: US
 kind: company
 owners:
-  - { org: francisco-partners, share: "100%" }
+  - org: francisco-partners
+    share: "presumed majority (acquisition from Global Payments signed October 2024 per Francisco Partners; completion in December 2024 per Wikipedia only; stake not stated)"
+    certainty: presumed
+    sources:
+      - url: https://www.franciscopartners.com/media/francisco-partners-to-acquire-advancedmd-from-global-payments
+        updated_at: 2026-12-19
+      - url: https://en.wikipedia.org/wiki/AdvancedMD
+        updated_at: 2026-12-19
 website: https://www.advancedmd.com
-notes: Headquartered in South Jordan, Utah. Francisco Partners re-acquired the company in December 2024 (about USD 1.1 billion), after Global Payments (2018-2024).
+notes: Headquartered in South Jordan, Utah. Francisco Partners signed the acquisition in October 2024 (about USD 1.1 billion); Wikipedia reports completion in December 2024, after Global Payments (2018-2024).
 sources:
   - url: https://en.wikipedia.org/wiki/AdvancedMD
     updated_at: 2026-11-25

@@ -13,11 +13,11 @@ open_source: clients
 license: GPL-3.0
 self_hostable: false
 data_export: unknown
-notes: "The interface is operated by Uniswap Labs (Universal Navigation Inc.). The underlying Uniswap protocol contracts are on public blockchains and not run by one operator. Hosting of the front end, sub-processors and the governing law (New York per a third-party tracker, unconfirmed) are not documented. The web interface source is public on GitHub under GPL-3.0 (Uniswap/interface); routing APIs are not, so only the client source is open. No Uniswap sub-processor list is published. developers.uniswap.org says the quote server 'is located in AWS US-EAST-2', a statement about filler latency, not storage of customer data, so hosting is not recorded."
+notes: "The interface is operated by Uniswap Labs (Universal Navigation Inc.); the App Store lists Universal Navigation Inc. as seller of the Uniswap Wallet app. The underlying Uniswap protocol contracts are on public blockchains and not run by one operator. Hosting of the front end, sub-processors and the governing law (New York per a third-party tracker, unconfirmed) are not documented. The web interface source is public on GitHub under GPL-3.0 (Uniswap/interface); routing APIs are not, so only the client source is open. No Uniswap sub-processor list is published. developers.uniswap.org says the quote server 'is located in AWS US-EAST-2', a statement about filler latency, not storage of customer data, so hosting is not recorded."
 sources:
   - url: https://github.com/Uniswap/interface
     updated_at: 2026-12-02
-  - url: https://app.uniswap.org/terms-of-service
-    updated_at: 2026-12-02
+  - url: https://apps.apple.com/us/app/uniswap-crypto-nft-wallet/id6443944476
+    updated_at: 2026-12-19
   - url: https://support.uniswap.org/hc/en-us/articles/30935100859661-Uniswap-Labs-Terms-of-Service
     updated_at: 2026-12-02

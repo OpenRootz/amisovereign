@@ -3,9 +3,16 @@ name: Benevity, Inc.
 country: CA
 kind: company
 owners:
-  - { org: hg-capital, share: "majority" }
+  - org: hg-capital
+    share: "presumed majority (Hg announced a controlling stake in December 2020; the Hg portfolio page lists Benevity, partnered 2020, without a stake)"
+    certainty: presumed
+    sources:
+      - url: https://betakit.com/british-private-equity-investor-hg-to-acquire-controlling-stake-in-benevity/
+        updated_at: 2026-12-19
+      - url: https://hgcapital.com/portfolio/benevity
+        updated_at: 2026-12-19
 website: https://benevity.com
-notes: "Calgary, Alberta. Hg Capital became majority owner in December 2020. Minority investors include The Rise Fund, Generation Investment Management and JMI/General Atlantic. Incorporation state not stated on the source pages."
+notes: "Calgary, Alberta. Hg Capital announced the acquisition of a controlling stake in December 2020. Minority investors include The Rise Fund, Generation Investment Management and JMI/General Atlantic. Incorporation state not stated on the source pages."
 sources:
   - url: https://betakit.com/british-private-equity-investor-hg-to-acquire-controlling-stake-in-benevity/
     updated_at: 2026-11-25

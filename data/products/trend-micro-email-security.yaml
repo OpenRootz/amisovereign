@@ -6,8 +6,7 @@ kind: service
 operator: trend-micro
 website: https://www.trendmicro.com
 description: Cloud email security from Trend Micro, filtering mail for Microsoft 365 and Google Workspace and similar systems.
-hosting: [US, DE, AU, JP, SG, IN, AE, ZA, ID]
-hosting_mode: customer-choice
+hosting: [US, DE, AU, JP, SG, IN, AE, GB, CA, ZA, ID]
 dependencies:
   - org: aws
     role: hosting
@@ -17,9 +16,11 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Operator is Trend Micro Incorporated (Tokyo, Japan). Product naming is not stated in the cited sources. The Email Security data-centre table (AWS) lists sites in US, DE, AU, JP, SG, IN, AE, ZA and ID; the UK and Canada sites are listed as available only from the Licensing Management Platform and are left out. The page does not state that customers choose the site, so no customer choice is recorded. The product is now branded TrendAI Email Security."
+notes: "Operator is Trend Micro Incorporated (Tokyo, Japan). Product naming is not stated in the cited sources. The Email Security data-centre table (AWS) lists sites in US, DE, AU, JP, SG, IN, AE, GB, CA, ZA and ID; the UK and Canada sites are noted as available to customers from the Licensing Management Platform only. The page does not state that customers choose the site, so no customer choice is recorded. The product is now branded TrendAI Email Security."
 sources:
   - url: https://en.wikipedia.org/wiki/Trend_Micro
     updated_at: 2026-12-01
   - url: "https://www.trendmicro.com/"
+    updated_at: 2026-12-19
+  - url: "https://docs.trendmicro.com/en-us/documentation/article/trend-micro-email-security-online-help-data-center-geograph"
     updated_at: 2026-12-19

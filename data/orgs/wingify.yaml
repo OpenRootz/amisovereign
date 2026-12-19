@@ -3,13 +3,18 @@ name: Wingify Software Private Limited
 country: IN
 kind: company
 owners:
-  - { org: everstone-capital, share: "majority", control: true }
+  - org: everstone-capital
+    share: "majority"
+    control: true
+    sources:
+      - url: https://vwo.com/news/everstone-capital-acquires-majority-stake-in-wingify
+        updated_at: 2026-12-19
 website: https://vwo.com
 notes: "Operator of VWO. Everstone acquired a majority stake in January 2025 (press release). A DealStreetAsia report puts Everstone at 76.84 percent as of March 2025, not confirmed by the company. Reported in January 2026 that Wingify is combining with AB Tasty under Everstone; funding figures come from press reports. Country from the company name used in its privacy policy (Pvt. Ltd.)."
 sources:
   - url: https://vwo.com/news/everstone-capital-acquires-majority-stake-in-wingify
-    updated_at: 2026-12-01
-  - url: https://www.businesswire.com/news/home/20250124810184/en
+    updated_at: 2026-12-19
+  - url: https://web.archive.org/web/20250126033103/https://www.businesswire.com/news/home/20250124810184/en
     updated_at: 2025-01-26
   - url: https://www.wingify.com/privacy-policy
     updated_at: 2026-12-01

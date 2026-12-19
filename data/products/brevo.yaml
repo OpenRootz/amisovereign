@@ -15,7 +15,7 @@ self_hostable: false
 data_export: open-format
 notes: "Brevo help-centre article says primary hosting is in France and Germany with backups on Google Cloud in Belgium. A third-party vendor list names IONOS in Germany instead; conflict unresolved."
 sources:
-  - url: https://help.brevo.com/hc/en-us/articles/360001005510-Data-storage-location
-    updated_at: 2026-11-25
+  - url: https://web.archive.org/web/20261212161507/https://help.brevo.com/hc/en-us/articles/360001005510-Data-storage-location
+    updated_at: 2026-12-12
   - url: https://www.brevo.com/legal/privacypolicy/
     updated_at: 2026-12-19

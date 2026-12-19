@@ -4,8 +4,13 @@ country: MY
 kind: company
 owners:
   - org: axiata-group
-    share: "majority (about 63% held through the holding company Axiata Digital Services Sdn Bhd)"
+    share: "presumed majority (Axiata lists ADA among its operating companies; Wikipedia lists it as a digital services subsidiary; Axiata's stake in the holding company Axiata Digital Services Sdn Bhd is not stated)"
+    certainty: presumed
     sources:
+      - url: https://www.axiata.com/
+        updated_at: 2026-12-19
+      - url: https://en.wikipedia.org/wiki/Axiata
+        updated_at: 2026-12-19
       - url: https://www.thestar.com.my/business/business-news/2023/11/03/mitsui-investing-in-axiata-digital--analytics
         updated_at: "2026-12-17"
 website: https://adaglobal.com

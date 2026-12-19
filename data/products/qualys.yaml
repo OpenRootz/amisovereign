@@ -7,16 +7,26 @@ kind: service
 operator: qualys
 website: https://www.qualys.com
 description: Cloud-based vulnerability management, compliance and security analytics platform with regional platforms.
-hosting: [US, CA, IN, AE, GB, AU, SA]
+hosting: [CA, IN, AE, GB, AU, SA]
 hosting_mode: customer-choice
 dependencies: []
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Platform list shows US, CA, EU, IN, AE, UK, AU and KSA regions; the EU platforms are not tied to one country and are not listed. Platform names only, not a data-location statement."
+notes: "Platform list shows US, CA, EU, IN, AE, UK, AU and KSA regions; the EU platforms are not tied to one country and are not listed. The US platforms are named on the platform page; the US storage location is not stated in the cited sources. Regional platforms for Canada, the UK and Australia, the UAE, Saudi Arabia and India are described in vendor press releases as local platforms for data residency or sovereignty."
 sources:
   - url: https://www.qualys.com/platform-identification
     updated_at: 2026-12-17
   - url: https://www.qualys.com/privacy/
     updated_at: 2026-11-25
+  - url: https://www.qualys.com/company/newsroom/news-releases/usa/qualys-expands-global-cloud-platform-to-canadian-market/
+    updated_at: 2026-12-19
+  - url: https://www.qualys.com/company/newsroom/news-releases/usa/qualys-expands-its-global-presence-with-new-cloud-platform-deployments
+    updated_at: 2026-12-19
+  - url: https://www.qualys.com/company/newsroom/news-releases/uk/qualys-expands-its-global-cloud-platform-with-launch-of-uae-cloud-dubai
+    updated_at: 2026-12-19
+  - url: https://www.qualys.com/company/newsroom/news-releases/uae/qualys-announces-deploment-of-new-cloud-platform-in-saudi-arabia
+    updated_at: 2026-12-19
+  - url: https://www.qualys.com/company/newsroom/news-releases/india/kpmg-india-and-qualys-strategic-alliance-to-offer-managed-security-service
+    updated_at: 2026-12-19

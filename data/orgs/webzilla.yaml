@@ -1,9 +1,16 @@
 id: webzilla
-name: "Webzilla"
+name: Webzilla B.V.
+country: NL
 kind: company
 website: https://webzilla.com
-notes: "The website names the brand but not which company contracts with customers. Country and owner are not documented."
+notes: "Webzilla is a brand used by separate regional companies (Webzilla B.V. in the Netherlands, Webzilla Limited in Cyprus, Webzilla Inc. in the US). The website legal notice names WEBZILLA B.V., Keienbergweg, Amsterdam, and the general terms address notices to WEBZILLA B.V., Haarlem; they are governed by Dutch law unless a separate master agreement is signed. Owner not stated in the cited sources."
 sources:
+  - url: https://webzilla.com/legal/website-legal-structure
+    updated_at: 2026-12-19
+  - url: https://webzilla.com/legal/tnc
+    updated_at: 2026-12-19
+  - url: https://webzilla.com/contacts
+    updated_at: 2026-12-19
   - url: https://webzilla.com/
     updated_at: 2026-12-14
   - url: https://webzilla.com/legal.html

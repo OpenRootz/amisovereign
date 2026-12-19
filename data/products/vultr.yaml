@@ -18,7 +18,7 @@ notes: "Region countries from Vultr's published region list (33 regions, includi
 sources:
   - url: https://blogs.vultr.com/milan-cloud-data-center-region
     updated_at: 2026-11-25
-  - url: https://www.vultr.com/company/about-us/
-    updated_at: 2026-11-25
+  - url: https://web.archive.org/web/20261128001726/https://www.vultr.com/company/about-us/
+    updated_at: 2026-11-28
   - url: https://api.vultr.com/v2/regions
     updated_at: 2026-11-26

@@ -4,9 +4,13 @@ country: US
 kind: company
 owners:
   - { org: lightspeed-commerce, share: "100%" }
-notes: "Acquired by Lightspeed, closed 1 Oct 2021 (about 500M USD cash and shares announced). Legal seat US not confirmed."
+notes: "Acquired by Lightspeed, closed 1 Oct 2021 (about 500M USD cash and shares announced). The Lightspeed Service Agreement names Ecwid, Inc. as contracting entity for Lightspeed eCom (E-Series) worldwide, governed by Delaware law; the Ecwid imprint gives 251 Little Falls Drive, Wilmington, DE as head office, and the Lightspeed privacy policy lists Ecwid, Inc. among its US group entities."
 sources:
-  - url: https://morganstanley.com/im/en-us/financial-advisor/about-us/newsroom/press-release/lightspeed-announces-closing-acquisition-ecwid.html
-    updated_at: 2026-11-25
+  - url: https://web.archive.org/web/20250113071806/https://www.morganstanley.com/im/en-us/financial-advisor/about-us/newsroom/press-release/lightspeed-announces-closing-acquisition-ecwid.html
+    updated_at: 2025-01-13
+  - url: https://www.ecwid.com/terms-of-service
+    updated_at: 2026-12-19
+  - url: https://www.ecwid.com/privacy-policy
+    updated_at: 2026-12-19
   - url: https://www.ecwid.com/impressum
     updated_at: 2026-12-18

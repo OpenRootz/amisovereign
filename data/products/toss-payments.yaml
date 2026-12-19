@@ -4,7 +4,7 @@ brands: [토스페이먼츠]
 categories: [payments]
 types: [payment-gateway]
 kind: service
-operator: toss-payments
+operator: viva-republica
 website: https://www.tosspayments.com
 description: South Korean online payment gateway and merchant payment service.
 hosting: []
@@ -13,7 +13,9 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Operator is named in the site footer as 토스페이먼츠 주식회사 (Seoul). A planned merger into Viva Republica is reported but not confirmed as completed. No sub-processor list is published; a cross-border consent page names no recipients. Hosting is not recorded."
+notes: "The site footer names 토스페이먼츠 주식회사 (Seoul), a wholly owned subsidiary of Viva Republica that was to be merged into it on 30 November 2026 (Herald, July 2026); the operator is therefore recorded as Viva Republica. No sub-processor list is published; a cross-border consent page names no recipients. Hosting is not recorded."
 sources:
   - url: https://www.tosspayments.com/
     updated_at: 2026-12-02
+  - url: https://biz.heraldcorp.com/article/10823346
+    updated_at: 2026-12-19

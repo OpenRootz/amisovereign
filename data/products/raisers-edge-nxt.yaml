@@ -14,6 +14,10 @@ dependencies:
     sources:
       - url: https://hello.blackbaud.com/rs/053-MXJ-131/images/Blackbaud%20Cloud%20Operations%20in%20a%20Microsoft%20Azure%20Environment_Canada.pdf
         updated_at: 2026-11-26
+      - url: https://www.blackbaud.ca/industry-insights/resources/blackbaud-raiser-s-edge-nxt-in-a-microsoft-azure-environment
+        updated_at: 2026-12-19
+      - url: https://www.blackbaud.com/newsroom/article/microsoft-azure-to-power-blackbaud-s-nxt-solution-line
+        updated_at: 2026-12-19
 encryption: unknown
 open_source: none
 self_hostable: false

@@ -4,15 +4,15 @@ country: US
 kind: company
 owners:
   - org: psg-equity
-    share: presumed majority (Searchspring Holdings LP described as a PSG Equity portfolio company in deal announcements; stake not stated)
+    share: presumed majority (Searchspring Holdings LP listed on the PSG portfolio page, year invested 2022; stake not stated)
     certainty: presumed
     sources:
-      - url: https://www.businesswire.com/news/home/20250113743474/en
-        updated_at: "2026-12-17"
-      - url: https://www.jsalaw.com/?p=53737
-        updated_at: "2026-12-17"
+      - url: https://psgequity.com/portfolio/athos_commerce
+        updated_at: 2026-12-19
+      - url: https://athoscommerce.com/news/klevu-joins-forces-with-searchspring-to-form-athos-commerce/
+        updated_at: 2026-12-19
 website: https://athoscommerce.com
-notes: Trades as Athos Commerce, the brand under which Searchspring and Klevu operate in North America (EMEA and APAC contracts run through Intelligent Reach entities). Searchspring Holdings LP is described in deal announcements as a PSG Equity portfolio company.
+notes: "Trades as Athos Commerce, the brand under which Searchspring and Klevu operate in North America (EMEA and APAC contracts run through Intelligent Reach entities). The PSG portfolio page lists Athos Commerce (invested 2022, San Antonio, TX) and the January 2025 announcement calls Searchspring a portfolio company of PSG; no stake is stated. Privacy policy contact address: San Antonio, Texas."
 sources:
   - url: https://athoscommerce.com/legal/privacy-policy/
-    updated_at: "2026-12-17"
+    updated_at: 2026-12-19

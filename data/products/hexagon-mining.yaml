@@ -15,9 +15,7 @@ self_hostable: false
 data_export: unknown
 notes: "Product line name is HxGN MinePlan; the Mining division is part of Hexagon AB. Deployment model is not documented, so it is not recorded as self-hostable."
 sources:
-  - url: https://hexagon.com/products/product-groups/hxgn-mineplan
-    updated_at: 2026-11-25
-  - url: https://hexagon.com/products/hxgn-mineplan-quarry-pro
-    updated_at: 2026-11-25
+  - url: https://web.archive.org/web/20240416233112/https://hexagon.com/products/hxgn-mineplan-quarry-pro
+    updated_at: 2024-04-16
   - url: https://web.archive.org/web/20261030150333/https://hexagon.com/products/product-groups/hxgn-mineplan
     updated_at: 2026-10-30

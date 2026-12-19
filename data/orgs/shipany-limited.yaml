@@ -3,7 +3,9 @@ name: ShipAny Limited
 country: "HK"
 kind: company
 website: https://www.shipany.io
-notes: "Legal name from the site footer. Hong Kong is inferred from the HK phone number and the markets served; incorporation not confirmed in a registry. No parent stated."
+notes: "The terms of service name ShipAny Limited as the operator of shipany.io and are governed by the law of the Hong Kong Special Administrative Region, with exclusive jurisdiction of the Hong Kong courts; the contact page gives a Hong Kong phone number. Incorporation is not confirmed in a registry. No parent stated."
 sources:
   - url: https://www.shipany.io/
     updated_at: 2026-12-01
+  - url: https://www.shipany.io/terms/
+    updated_at: 2026-12-19

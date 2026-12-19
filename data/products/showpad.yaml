@@ -7,7 +7,7 @@ kind: service
 operator: showpad-nv
 website: https://www.showpad.com
 description: Sales enablement platform for content, coaching and buyer engagement.
-hosting: [DE]
+hosting: [EU]
 dependencies:
   - org: aws
     role: hosting
@@ -17,15 +17,13 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Privacy policy names no hosting countries or cloud provider; it names Zoom (meetings) and Google reCAPTCHA as third-party recipients. Vector Capital completed the acquisition on 2025-10-30 after buying Bigtincan in April 2025; the combined company operates as Showpad. Privacy principles: main hosting is on AWS in two separate EU regions; the Salesforce connection guide maps EU instances to eu-central-1 (Frankfurt) and lists us-west-2 (Oregon) as a future US region. CDN via AWS CloudFront."
+notes: "Privacy policy names no hosting countries or cloud provider; it names Zoom (meetings) and Google reCAPTCHA as third-party recipients. Vector Capital completed the acquisition on 2025-10-30 after buying Bigtincan in April 2025; the combined company operates as Showpad. Privacy principles: 'principle hosting infrastructure is located within the EU' at AWS in two separate EU regions; the regions' countries are not stated in the cited sources, so hosting is the EU bloc. CDN via AWS CloudFront."
 sources:
   - url: "https://www.showpad.com/privacy-policy"
     updated_at: 2026-11-25
-  - url: "https://www.businesswire.com/news/home/20251030544013/en/Vector-Capital-Completes-Acquisition-of-Showpad"
-    updated_at: 2026-11-25
+  - url: "https://web.archive.org/web/20260905092716/https://www.businesswire.com/news/home/20251030544013/en/Vector-Capital-Completes-Acquisition-of-Showpad"
+    updated_at: 2026-09-05
   - url: "https://www.showpad.com/privacy-principles"
-    updated_at: 2026-11-26
-  - url: "https://help.showpad.com/hc/en-us/articles/20852004361234-Guide-to-connecting-Salesforce-and-Showpad-instances"
     updated_at: 2026-11-26
   - url: "https://www.showpad.com/subprocessors"
     updated_at: 2026-11-26

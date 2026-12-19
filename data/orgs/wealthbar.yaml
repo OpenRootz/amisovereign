@@ -3,13 +3,11 @@ name: WealthBar Financial Services Inc.
 country: CA
 kind: company
 owners:
-  - { org: ci-financial, share: "100%", sources: [{ url: "https://www.advisor.ca/news/industry-news/ci-acquires-100-of-wealthbar-announces-plans-for-ci-direct-investing/", updated_at: 2026-11-26 }] }
+  - { org: ci-financial, share: "100%", sources: [{ url: "https://www.investmentexecutive.com/news/industry/ci-takes-full-control-of-wealthbar-plans-launch-of-ci-direct-investing/", updated_at: 2026-12-19 }] }
 website: https://www.wealthbar.com
 notes: "Vancouver-based online financial planning platform (Investment Executive). CI Financial acquired the remaining 25% to hold 100%."
 sources:
-  - url: https://www.advisor.ca/news/industry-news/ci-acquires-100-of-wealthbar-announces-plans-for-ci-direct-investing/
-    updated_at: 2026-11-26
   - url: https://www.investmentexecutive.com/news/industry/ci-takes-full-control-of-wealthbar-plans-launch-of-ci-direct-investing/
-    updated_at: 2026-12-17
+    updated_at: 2026-12-19
   - url: https://search.gleif.org/#/record/984500395ED3EJC4F894
     updated_at: 2026-12-18

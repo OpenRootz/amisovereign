@@ -2,7 +2,9 @@ id: dnsever-inc
 name: "DNSEver Inc."
 kind: company
 website: https://www.dnsever.com
-notes: "The sources name the company but not its country of incorporation."
+notes: "The terms of service name DNSEver Inc., doing business as DNSEver.com, and are governed by the laws of South Korea with disputes brought before South Korean courts. They state no registered office, so the country of incorporation is not stated in the cited sources."
 sources:
+  - url: https://www.dnsever.com/index.html?selected_menu=termsofservice
+    updated_at: 2026-12-19
   - url: https://www.dnsever.com/
     updated_at: 2026-12-14

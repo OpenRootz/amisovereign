@@ -6,7 +6,7 @@ kind: service
 operator: freshworks
 website: https://www.freshworks.com
 description: Cloud help desk and customer support ticketing software from Freshworks.
-hosting: [US, AU, IN]
+hosting: [US, AU, IN, AE]
 hosting_mode: customer-choice
 dependencies:
   - org: aws
@@ -27,7 +27,9 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: Hosted data sits on AWS in the US, EU, Australia, India and the Middle East (EU and ME not listed as country codes); the customer region follows their location or plan, and other arrangements can be agreed. The Middle East region is not mapped to a country code here.
+notes: Hosted data sits on AWS in the US, EU, Australia, India and the Middle East (EU and ME not listed as country codes); the customer region follows their location or plan, and other arrangements can be agreed. The Freshdesk help article lists data centres in the US, EEA, UAE, India and Australia and says the customer chooses the location at sign-up. The EEA country is not named.
 sources:
   - url: https://www.freshworks.com/privacy/sub-processor/
     updated_at: 2026-11-25
+  - url: https://support.freshdesk.com/support/solutions/articles/235810-where-is-your-data-servers-located-
+    updated_at: 2026-12-19

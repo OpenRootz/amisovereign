@@ -12,9 +12,11 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "A blog post says 'Natro is the brand of Cizgi Telecommunication' and that Cizgi Telekomünikasyon A.Ş. is controlled by team.blue Topco Sarl; Daily Sabah says team.blue acquires 100% of Natro shares. Operator is taken from the blog post (a secondary source) and is presumed. No hosting statement or sub-processor list is documented in public sources, so hosting is not recorded."
+notes: "A blog post says 'Natro is the brand of Cizgi Telecommunication' and that Cizgi Telekomünikasyon A.Ş. is controlled by team.blue Topco Sarl; Daily Sabah says team.blue acquires 100% of Natro shares. The Natro contact page (archived December 2024) lists the company title (Ünvan) as Çizgi Telekomünikasyon A.Ş., trade registry no. 421249-0. No hosting statement or sub-processor list is documented in public sources, so hosting is not recorded."
 sources:
   - url: https://www.sendgb.com/en/blog/turhost-is-acquired-by-natro
     updated_at: 2026-12-17
   - url: https://www.dailysabah.com/business/tech/turkish-hosting-provider-natro-acquired-by-teamblue
     updated_at: 2026-12-02
+  - url: https://web.archive.org/web/20241214125501/https://www.natro.com/kurumsal/iletisim
+    updated_at: "2024-12-14"

@@ -5,9 +5,9 @@ kind: company
 owners:
   - { org: repay, share: "100%" }
 website: https://www.kubra.com
-notes: Previously 80% owned by Hearst (2014) with Clairvest. Acquired by Repay Holdings for USD 372 million, completed 1 June 2026. Canadian incorporation (Ontario HQ) per company name suffix and deal counsel; Ontario seat not independently confirmed.
+notes: Previously 80% owned by Hearst (2014) with Clairvest. Acquired by Repay Holdings for USD 372 million, completed 1 June 2026. Repay's Form 8-K describes KUBRA Data Transfer Ltd. as an Ontario corporation and says KUBRA became an indirect wholly owned subsidiary of Repay.
 sources:
-  - url: https://investors.repay.com/news-releases/news-release-details/repay-completes-acquisition-kubra/
-    updated_at: 2026-12-17
+  - url: https://www.sec.gov/Archives/edgar/data/0001720592/000119312526251442/rpay-20260601.htm
+    updated_at: 2026-12-19
   - url: https://www.mccarthy.ca/en/experience/repay-holdings-corporation-acquires-kubra-data-transfer-ltd-for-us-372m
     updated_at: 2026-11-25

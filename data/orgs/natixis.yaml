@@ -3,9 +3,11 @@ name: Natixis S.A.
 country: FR
 kind: company
 owners:
-  - { org: bpce, share: "99.994% (per BPCE, as of 31 December 2024)", sources: [{ url: https://www.federalreserve.gov/supervisionreg/resolution-plans/bpce-3g-20250701.pdf, updated_at: 2026-12-01 }] }
+  - { org: bpce, share: "99.994% (per BPCE, as of 31 December 2024)", sources: [{ url: https://www.federalreserve.gov/supervisionreg/resolution-plans/bpce-3g-20250701.pdf, updated_at: 2026-12-19 }] }
 website: https://www.natixis.com
-notes: "Investment and corporate bank of Groupe BPCE. Owner share taken from the BPCE resolution plan; not confirmed line by line."
+notes: "Investment and corporate bank of Groupe BPCE. The legal notice describes Natixis as a joint-stock company under French law, registered office 7 promenade Germaine Sablon, 75013 Paris, Paris trade register no. 542 044 524. The BPCE resolution plan states that as of 31 December 2024 Natixis is 99.994% owned by BPCE."
 sources:
   - url: https://www.federalreserve.gov/supervisionreg/resolution-plans/bpce-3g-20250701.pdf
-    updated_at: 2026-12-01
+    updated_at: 2026-12-19
+  - url: https://www.natixis.com/en/mentions-legales
+    updated_at: 2026-12-19

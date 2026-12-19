@@ -11,9 +11,11 @@ restrictions:
         updated_at: 2026-12-19
 owners:
   - org: china-mobile-hong-kong-group
-    share: "controlling (stake not stated; shown directly above it in China Mobile Limited's organisational structure chart)"
+    share: "controlling (stake not stated; the 2025 annual report says it and China Mobile Communications Group control one-third or more of the voting rights in the shareholders' meetings of China Mobile Hong Kong (BVI) Limited)"
     sources:
       - url: https://www.chinamobileltd.com/en/ir/reports/ar2025.pdf
+        updated_at: 2026-12-19
+      - url: https://www.chinamobileltd.com/en/ir/reports/ar2004.pdf
         updated_at: 2026-12-19
 notes: "Immediate holding company of China Mobile Limited, incorporated in the British Virgin Islands, per China Mobile Limited's 2025 annual report."
 sources:

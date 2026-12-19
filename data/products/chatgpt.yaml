@@ -7,7 +7,7 @@ kind: service
 operator: openai
 website: https://chatgpt.com
 description: OpenAI's chat assistant for consumers and businesses.
-hosting: [US, CA, AU, IN, JP, SG, KR, AE, GB, CH, AT, BE, BG, HR, CY, CZ, DK, EE, FI, FR, DE, GR, HU, IE, IT, LV, LT, LU, MT, NL, PL, PT, RO, SK, SI, ES, SE, IS, LI, "NO"]
+hosting: [US, CA, AU, IN, JP, SG, KR, AE, GB, CH, EEA]
 hosting_mode: customer-choice
 dependencies:
   - org: microsoft

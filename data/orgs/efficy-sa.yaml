@@ -3,9 +3,7 @@ name: Efficy SA
 country: BE
 kind: company
 website: https://www.efficy.com
-notes: "Belgian CRM vendor (Brussels area). Owner not stated in the cited sources; no owner recorded. Legal form (SA vs BV) not confirmed against the register."
+notes: "Belgian CRM vendor; the terms state that the website is published by efficy SA, registered office Mechelsesteenweg 455/5th Floor, 1950 Kraainem, Belgium. Owner not stated in the cited sources; no owner recorded."
 sources:
-  - url: https://www.efficy.com/features/digital-sovereignty/
-    updated_at: 2026-11-30
-  - url: https://www.efficy.com/terms-and-conditions/
-    updated_at: 2026-12-18
+  - url: https://web.archive.org/web/20261112133227/https://www.efficy.com/terms-and-conditions/
+    updated_at: 2026-11-12

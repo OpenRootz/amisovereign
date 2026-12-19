@@ -13,8 +13,10 @@ open_source: none
 data_export: unknown
 self_hostable: true
 sources:
-  - url: https://www.sage.com/en-ca/trust-security/privacy/customer-due-diligence/
-    updated_at: 2026-11-25
+  - url: https://communityhub.sage.com/ca/sage_50/sage-50-canada-welcome-centre/w/cloud-customers/4346/tips-and-faq
+    updated_at: 2026-12-19
+  - url: https://web.archive.org/web/20251013100105/https://www.sage.com/en-gb/trust-security/privacy/customer-due-diligence/
+    updated_at: 2025-10-13
   - url: https://www.sage.com/en-gb/shop/downloads/sage-50-accounts-technical-information.pdf
     updated_at: "2026-12-18"
   - url: https://en.wikipedia.org/wiki/Sage_50

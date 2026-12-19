@@ -11,13 +11,13 @@ dependencies:
   - org: google
     role: hosting
     data: content
-    notes: "MEDITECH's cloud platform page reportedly describes it as running on Google Cloud. No region is stated."
+    notes: "MEDITECH's cloud platform page says its cloud-native solutions are built on Google Cloud and patient data is hosted on Google Cloud Platform. No region is stated."
     sources:
-      - url: https://ehr.meditech.com/ehr-solutions/cloud-platform
-        updated_at: 2026-11-26
+      - url: "https://web.archive.org/web/20250907174457/https://ehr.meditech.com/ehr-solutions/cloud-platform"
+        updated_at: 2025-09-07
       - url: https://cloud.google.com/customers/meditech
         updated_at: 2026-11-26
-notes: "Hosting location for customer-facing MEDITECH hosting is not confirmed. The cloud-platform page is said to name Google Cloud, with no region stated. The AWS hosting named in public sources was a single hospital's own Expanse migration, not a MEDITECH service. A UK hosted service uses a third-party public cloud whose provider is not named. The privacy policy says service providers are 'responsible for hosting the data' only for website usage analytics. Founded 1969, privately held, Westwood, Massachusetts. Hardware partners such as Dell, Pure Storage and Nutanix are not hosting providers. Hosting is not recorded."
+notes: "Hosting location for customer-facing MEDITECH hosting is not confirmed. The cloud-platform page names Google Cloud, with no region stated. The AWS hosting named in public sources was a single hospital's own Expanse migration, not a MEDITECH service. A UK hosted service uses a third-party public cloud whose provider is not named. The privacy policy says service providers are 'responsible for hosting the data' only for website usage analytics. Founded 1969, privately held, Westwood, Massachusetts. Hardware partners such as Dell, Pure Storage and Nutanix are not hosting providers. Hosting is not recorded."
 encryption: unknown
 open_source: none
 self_hostable: false
@@ -25,5 +25,5 @@ data_export: unknown
 sources:
   - url: https://en.wikipedia.org/wiki/Meditech
     updated_at: 2026-11-25
-  - url: https://ehr.meditech.com/ehr-solutions/cloud-platform
-    updated_at: 2026-11-26
+  - url: "https://web.archive.org/web/20250907174457/https://ehr.meditech.com/ehr-solutions/cloud-platform"
+    updated_at: 2025-09-07

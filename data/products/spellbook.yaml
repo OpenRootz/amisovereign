@@ -11,14 +11,18 @@ dependencies:
   - org: aws
     role: hosting
     data: content
-    sources: [{ url: https://www.spellbook.com/security, updated_at: 2026-11-26 }]
+    sources:
+      - { url: https://www.spellbook.com/security, updated_at: 2026-11-26 }
+      - { url: https://trust.spellbook.com, updated_at: 2026-12-19 }
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Trust Center FAQ (spellbook.com/security): 'Spellbook uses Amazon Web Services (AWS) as the primary cloud provider' and 'uses cloud providers with data centers in Canada and US for storing and processing customer data'. Full sub-processor list and locations are in the Trust Center, which is not covered by the cited sources. Privacy policy: headquartered in Canada, may use service providers in other countries."
+notes: "Trust Center FAQ (spellbook.com/security): 'Spellbook uses Amazon Web Services (AWS) as the primary cloud provider' and 'uses cloud providers with data centers in Canada and US for storing and processing customer data'. The Trust Center sub-processor list gives Canada as the location of Amazon Web Services (primary hosting) and MongoDB Atlas (primary database). Privacy policy: headquartered in Canada, may use service providers in other countries."
 sources:
   - url: https://www.spellbook.com/privacy-policy
     updated_at: 2026-11-25
   - url: https://www.spellbook.com/security
     updated_at: 2026-11-26
+  - url: https://web.archive.org/web/20261123060540/https://spellbook.com/security
+    updated_at: 2026-11-23

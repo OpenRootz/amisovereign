@@ -12,7 +12,9 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Buffalo headquarters and BUF1 data centre per company site and directories. Acquired by HostPapa in June 2023 per the company site."
+notes: "Buffalo, New York is listed among its data centres on the company site, which names Velocity Servers Inc. as its parent company. The cited company pages name no legal entity for ColoCrossing itself."
 sources:
-  - url: https://www.colocrossing.com/?p=5
-    updated_at: 2026-12-01
+  - url: https://web.archive.org/web/20251230051310/https://www.colocrossing.com/
+    updated_at: 2025-12-30
+  - url: https://web.archive.org/web/20251230051310/https://www.colocrossing.com/company/
+    updated_at: 2025-12-30

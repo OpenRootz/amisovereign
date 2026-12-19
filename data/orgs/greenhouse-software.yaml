@@ -3,7 +3,11 @@ name: Greenhouse Software, Inc.
 country: US
 kind: company
 owners:
-  - { org: tpg, share: "majority" }
+  - org: tpg
+    share: "majority"
+    sources:
+      - url: https://www.tpg.com/news-and-insights/tpg-growth-and-rise-fund-make-major-investment-greenhouse
+        updated_at: 2026-12-19
 website: https://www.greenhouse.com
 sources:
   - url: https://en.wikipedia.org/wiki/Greenhouse_Software

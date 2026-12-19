@@ -14,6 +14,8 @@ dependencies:
     sources:
       - url: https://web.archive.org/web/20260210154558/https://unito.io/sub-processors/
         updated_at: 2026-02-10
+      - url: https://unito.io/sub-processors
+        updated_at: 2026-12-19
 encryption: unknown
 open_source: none
 self_hostable: false
@@ -25,6 +27,6 @@ sources:
   - url: https://unito.io/about-us/
     updated_at: 2026-11-25
   - url: https://unito.io/sub-processors
-    updated_at: 2026-11-26
+    updated_at: 2026-12-19
   - url: https://unito.io/terms/
     updated_at: 2026-12-19

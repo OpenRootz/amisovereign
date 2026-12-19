@@ -3,7 +3,9 @@ name: "Carts Guru Inc."
 country: "US"
 kind: company
 website: https://www.carts.guru
-notes: 'Contracting party per the terms of service, with offices at 23-25 Carrer de Tuset, Barcelona; state of incorporation not stated (country from the "Inc." form). Spanish affiliate Carts Guru ESP. S.L. Owners not stated in the cited sources.'
+notes: "Contracting party per the terms of service, with offices at 23-25 Carrer de Tuset, Barcelona; state of incorporation not stated. The privacy policy says Carts Guru, Inc. participates in the EU-US and Swiss-US Privacy Shield Framework, a US Department of Commerce scheme (country set to US on that basis; the Barcelona offices are in Spain). Spanish affiliate Carts Guru ESP. S.L. Owners not stated in the cited sources."
 sources:
   - url: https://www.carts.guru/terms-of-service
-    updated_at: 2026-12-02
+    updated_at: 2026-12-19
+  - url: https://www.carts.guru/privacy-policy
+    updated_at: 2026-12-19

@@ -21,8 +21,8 @@ self_hostable: false
 data_export: unknown
 notes: "AWS's SAP guidance describes SAP Commerce Cloud as a fully managed SaaS with hosting location determined by SAP, and does not name the hyperscaler. SAP's SOC 1 2024 H2 report page (archived 5 March 2026) lists the Azure data centers where SAP Commerce Cloud is offered; hosting lists their countries (HK coded separately from CN). Earlier SOC summaries mixed in Cloud for Customer and list Azure locations (Netherlands, UK, USA California) that differ between years; the 2024 H2 table is specific to Commerce Cloud. A code-replication data center zone lets customers mirror production in another data center; it is not confirmed as a customer region choice."
 sources:
-  - url: https://www.sap.com/about/trust-center/data-center.html
-    updated_at: 2026-11-26
+  - url: https://web.archive.org/web/20260930062942/https://www.sap.com/about/trust-center/data-center.html
+    updated_at: 2026-09-30
   - url: https://docs.aws.amazon.com/sap/latest/general/rise-commerce-cloud.html
     updated_at: 2026-11-26
   - url: https://www.sap.com/about/trust-center/certification-compliance/sap-cc-ma-c4c-aws-soc-1-2024-h1.html

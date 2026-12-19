@@ -17,9 +17,11 @@ notes: "Oracle's NetSuite help confirms the service is hosted from OCI data cent
 sources:
   - url: https://us-approval.netsuite.com/portal/collateral/public/ds-netsuite-data-center.pdf
     updated_at: 2026-11-25
-  - url: https://www.netsuite.com/portal/resource/articles/cloud-saas/why-is-netsuite-moving-to-oracle-cloud-infrastructure.shtml
-    updated_at: 2026-11-25
+  - url: https://web.archive.org/web/20251211065113/https://www.netsuite.com/portal/resource/articles/cloud-saas/why-is-netsuite-moving-to-oracle-cloud-infrastructure.shtml
+    updated_at: 2025-12-11
   - url: https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/article_34140437468.html
     updated_at: 2026-11-25
   - url: https://en.wikipedia.org/wiki/Oracle_Corporation
+    updated_at: 2026-12-19
+  - url: https://www.baguete.com.br/noticias/netsuite-agora-tem-data-centers-no-brasil
     updated_at: 2026-12-19

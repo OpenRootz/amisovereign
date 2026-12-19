@@ -14,7 +14,5 @@ data_export: unknown
 dependencies: []
 notes: "Data-centre locations are not documented in public sources, so hosting is not recorded. Press reports of a November 2026 cyberattack and an EU sanctions claim are not confirmed. The sub-processor page (beget.com/subprocessors) lists nothing, and the only privacy policy available is an archived 2019-2020 version with no storage location. beget.com/en/security says 'Our equipment is hosted in data centers certified by PCI DSS, ISO.' and the Russian hosting FAQ names no country."
 sources:
-  - url: https://companies.rbc.ru/id/1077847645590-ooo-beget/
-    updated_at: 2026-12-01
   - url: https://beget.com/ru/contacts
     updated_at: 2026-12-19

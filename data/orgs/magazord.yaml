@@ -1,8 +1,11 @@
 id: magazord
 name: "Magazord"
+country: BR
 kind: company
 website: https://www.magazord.com.br
-notes: "The website names only the brand. Legal company name, country and owner are not documented."
+notes: "The website names only the brand. The privacy policy is governed by Brazilian law and names the courts of Rio do Sul, Santa Catarina; the legal company name and owner are not stated in the cited sources."
 sources:
   - url: https://www.magazord.com.br/
-    updated_at: 2026-12-14
+    updated_at: 2026-12-19
+  - url: https://www.magazord.com.br/politica-de-privacidade
+    updated_at: 2026-12-19

@@ -3,12 +3,24 @@ name: Entrata, Inc.
 country: US
 kind: company
 owners:
-  - { org: blackstone, share: "minority (amount not disclosed)", control: false }
-  - { org: silver-lake, share: "minority (amount not disclosed)", control: false }
+  - org: blackstone
+    share: "minority (amount not disclosed)"
+    control: false
+    sources:
+      - url: https://entrata.com/press/blackstone
+        updated_at: 2026-12-19
+  - org: silver-lake
+    share: "minority (amount not disclosed)"
+    control: false
+    sources:
+      - url: https://silverlake.com/entrata-raises-507m-led-by-silver-lake-ryan-smith-and-todd-pedersen
+        updated_at: 2026-12-19
+      - url: https://www.ksl.com/article/50200433/this-utah-tech-company-just-scored-a-507m-venture-funding-deal
+        updated_at: 2026-12-19
 notes: "Headquartered in Lehi, Utah. Formerly Property Solutions International. Blackstone announced a $200M minority investment in May 2025 at a $4.3B valuation. Silver Lake led a $507M round in 2021. Co-founder Dave Bateman was reported in 2021 to remain a majority owner (individual, not recorded); no controlling corporate owner documented."
 sources:
-  - url: https://www.businesswire.com/news/home/20250515919823/en/Entrata-Receives-%24200-Million-Investment-from-Blackstone
-    updated_at: 2026-06-07
+  - url: https://entrata.com/press/blackstone
+    updated_at: 2026-12-19
   - url: https://silverlake.com/entrata-raises-507m-led-by-silver-lake-ryan-smith-and-todd-pedersen
     updated_at: 2026-11-25
   - url: https://www.ksl.com/article/50200433/this-utah-tech-company-just-scored-a-507m-venture-funding-deal

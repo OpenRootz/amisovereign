@@ -2,9 +2,11 @@ id: micrologic
 name: Micrologic
 country: CA
 kind: company
-notes: "Legal name not confirmed. Headquartered in Quebec City per The Logic. Self-described 100% Canadian-owned; not confirmed."
+notes: "Legal form not stated in the cited sources. Head office 2786 chemin Sainte-Foy, Québec (Québec) G1V 1V8 per the company contact page. Self-described 100% Canadian-owned; not confirmed."
 sources:
   - url: https://thelogic.co/briefing/micrologic-raises-45m-to-expand-cloud-services-for-clients-seeking-sovereignty/
     updated_at: 2026-11-25
   - url: https://www.cio.com/article/472431/micro-logics-projet-cirrus-bringing-sovereign-cloud-to-canada.html
     updated_at: 2026-11-25
+  - url: https://micrologic.ca/en/contact-us
+    updated_at: 2026-12-19

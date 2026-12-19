@@ -1,11 +1,14 @@
 id: one-equity-partners
-name: One Equity Partners
+name: "OEP Capital Advisors, L.P."
+aliases: [One Equity Partners]
 country: US
 kind: company
 website: https://www.oneequity.com
-notes: "Private equity firm investing in middle market businesses in North America and Europe; Wikipedia lists headquarters in New York City and Chicago. Legal entity name not stated in the cited sources."
+notes: "Private equity firm investing in middle market businesses in North America and Europe; Wikipedia lists headquarters in New York City and Chicago. The website terms name OEP Capital Advisors, L.P. as the provider of the site; no legal entity named One Equity Partners is stated in the cited sources."
 sources:
   - url: https://www.oneequity.com/
     updated_at: 2026-12-17
   - url: https://en.wikipedia.org/wiki/One_Equity_Partners
     updated_at: 2026-12-17
+  - url: https://www.oneequity.com/terms/
+    updated_at: 2026-12-19

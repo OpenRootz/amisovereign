@@ -15,13 +15,15 @@ owners:
     share: "presumed major stake (co-investor in the Dec 2020 growth investment; split not disclosed)"
     certainty: presumed
     sources:
+      - url: https://www.hggc.com/portfolio
+        updated_at: 2026-12-19
       - url: https://buildertrend.com/press-releases/bain-capital-tech-opportunities/
         updated_at: 2026-11-26
   - org: serent-capital
     share: "existing investor, reinvested in 2020/2021"
     sources:
-      - url: https://buildertrend.com/press-releases/bain-capital-tech-opportunities/
-        updated_at: 2026-11-26
+      - url: https://buildertrend.com/press-releases/coconstruct-acquisition
+        updated_at: 2026-12-19
 website: https://buildertrend.com
 notes: "HQ Omaha, Nebraska. First institutional financing: Bain Capital Tech Opportunities and HGGC made a growth investment in Dec 2020 (terms undisclosed, used partly to buy CoConstruct); Serent Capital reinvested as an existing investor. Bain and HGGC are recorded as presumed owners because no source states a majority. An asset-manager profile claiming Clearlake Capital majority ownership is not confirmed by any primary source."
 sources:

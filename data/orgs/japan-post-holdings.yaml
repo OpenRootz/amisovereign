@@ -4,13 +4,13 @@ country: JP
 kind: company
 owners:
   - org: government-of-japan
-    share: "38.8% (largest shareholder per Wikipedia; sources conflict and the state no longer holds a majority)"
+    share: "36.43% (largest shareholder; Minister of Finance, as of 30 September 2026 per Japan Post Holdings)"
     control: false
     sources:
-      - url: https://en.wikipedia.org/wiki/Japan_Post_Holdings
-        updated_at: 2026-12-01
+      - url: https://www.japanpost.jp/en/ir/stock/index10.html
+        updated_at: 2026-12-19
 website: https://www.japanpost.jp
-notes: "Listed on the Tokyo Stock Exchange (6178) since 2015. Wikipedia: the government gave up its majority in October 2021 and still holds the largest share; the percentage is not dated and the other figure in the article is 57%, so treat as uncertain."
+notes: "Listed on the Tokyo Stock Exchange (6178) since 2015. The company's shareholder page lists the Minister of Finance as the largest shareholder with 36.43% of issued shares (30 September 2026). Wikipedia reports that the government gave up its majority in October 2021 (57% at the end of 2019)."
 sources:
   - url: https://en.wikipedia.org/wiki/Japan_Post_Holdings
     updated_at: 2026-12-01

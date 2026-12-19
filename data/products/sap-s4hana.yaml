@@ -13,28 +13,32 @@ dependencies:
     role: hosting
     data: content
     notes: "SAP's SOC 1 and SOC 2 reports for Enterprise Cloud Services say services are hosted on SAP infrastructure, customer data centers, AWS, Azure or Google Cloud. Which hyperscaler hosts a given tenant is not documented."
-    sources: [{ url: "https://www.sap.com/about/trust-center/certification-compliance/sap-ecs-soc-1-2024-h1.html", updated_at: 2026-11-25 }]
+    sources: [{ url: "https://web.archive.org/web/20260807222849/https://www.sap.com/about/trust-center/certification-compliance/sap-ecs-soc-1-2024-h1.html", updated_at: 2026-08-07 }]
   - org: microsoft
     role: hosting
     data: content
     notes: "Named in SAP's reports among possible hosts; which hyperscaler hosts a given tenant is not documented."
-    sources: [{ url: "https://www.sap.com/about/trust-center/certification-compliance/sap-ecs-soc-1-2024-h1.html", updated_at: 2026-11-25 }]
+    sources: [{ url: "https://web.archive.org/web/20260807222849/https://www.sap.com/about/trust-center/certification-compliance/sap-ecs-soc-1-2024-h1.html", updated_at: 2026-08-07 }]
   - org: alphabet
     role: hosting
     data: content
     notes: "Named in SAP's reports among possible hosts; C5 report lists a GCP location for RISE with SAP S/4HANA Cloud Private Edition."
-    sources: [{ url: "https://www.sap.com/cz/about/trust-center/certification-compliance/sap-ecs-c5-2024-h1.html", updated_at: 2026-11-25 }]
+    sources:
+      - url: "https://www.sap.com/cz/about/trust-center/certification-compliance/sap-ecs-c5-2024-h1.html"
+        updated_at: 2026-11-25
+      - url: "https://web.archive.org/web/20260807222849/https://www.sap.com/about/trust-center/certification-compliance/sap-ecs-soc-1-2024-h1.html"
+        updated_at: 2026-08-07
 encryption: at-rest
 open_source: none
 self_hostable: true
 data_export: unknown
 notes: "Self-hosting is possible: on-premise and private-cloud editions exist (RISE Private Edition on hyperscalers or customer DC). SAP's list of data centers for cloud services (v.9, 2026) is a per-service PDF, and hosting countries for S/4HANA Cloud are not recorded. For some SAP cloud services the customer can select the data center during implementation; this is not confirmed for S/4HANA Cloud. The S/4HANA sub-processor list is published behind an SAP support login. Dependencies are the hyperscalers named in SAP's reports, not a per-tenant mapping."
 sources:
-  - url: https://www.sap.com/about/trust-center/data-center.html
-    updated_at: 2026-11-25
+  - url: https://web.archive.org/web/20260930062942/https://www.sap.com/about/trust-center/data-center.html
+    updated_at: 2026-09-30
   - url: https://www.sap.com/israel/docs/download/agreements/product-use-and-support-terms/cls/en/list-of-data-centers-for-sap-cloud-services-english-v.9-2026.pdf
     updated_at: 2026-11-25
-  - url: https://www.sap.com/about/trust-center/certification-compliance/sap-ecs-soc-1-2024-h1.html
-    updated_at: 2026-11-25
+  - url: https://web.archive.org/web/20260807222849/https://www.sap.com/about/trust-center/certification-compliance/sap-ecs-soc-1-2024-h1.html
+    updated_at: 2026-08-07
   - url: https://en.wikipedia.org/wiki/SAP_S/4HANA
     updated_at: 2026-12-18

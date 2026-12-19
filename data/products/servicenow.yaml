@@ -12,13 +12,11 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: open-format
-notes: "ServiceNow hosts customer instances in paired data centres across Asia, Australia, Europe, North America and South America (community article, no country list). A 2020 press release names a UK pair (London, Newport) and an EU pair (Amsterdam, Dublin), and a Singapore protected platform on Azure in Singapore. The Advanced High Availability white paper (v20.1, July 2025) says production data is hosted in pairs of colocation facilities (38+) in regional pairs spanning those regions, with separate pairs for US Federal and Swiss banking customers; the instance stays within its regional pair. The text gives no country list (map only). Instance location is shown in the support portal and order forms, so countries cannot be stated generally and hosting is not recorded. ServiceNow says some of its own data centres will be sunset by end of 2028 with moves to hyperscalers. Lists export to Excel, CSV, JSON, XML and PDF."
+notes: "ServiceNow hosts customer instances in paired data centres across Asia, Australia, Europe, North America and South America (no country list). A 2020 press release names a UK pair (London, Newport) and an EU pair (Amsterdam, Dublin), and a Singapore protected platform on Azure in Singapore. The Advanced High Availability white paper (v20.1, July 2025) says production data is hosted in pairs of colocation facilities (38+) in regional pairs spanning those regions, with separate pairs for US Federal and Swiss banking customers; the instance stays within its regional pair. The text gives no country list (map only). Instance location is shown in the support portal and order forms, so countries cannot be stated generally and hosting is not recorded. ServiceNow says some of its own data centres will be sunset by end of 2028 with moves to hyperscalers. Lists export to Excel, CSV, JSON, XML and PDF."
 sources:
   - url: https://en.wikipedia.org/wiki/ServiceNow
     updated_at: 2026-11-25
-  - url: https://www.servicenow.com/community/developer-articles/servicenow-datacenters/ta-p/2330303
-    updated_at: 2026-11-26
   - url: https://www.servicenow.com/docs/r/zurich/platform-administration/table-administration-and-data-management/c_ExportData.html
     updated_at: 2026-12-17
-  - url: "https://www.servicenow.com/content/dam/servicenow-assets/public/en-us/doc-type/resource-center/white-paper/wp-sn-advanced-high-availability-architecture.pdf"
-    updated_at: 2026-12-02
+  - url: "https://web.archive.org/web/20250920174006/https://www.servicenow.com/content/dam/servicenow-assets/public/en-us/doc-type/resource-center/white-paper/wp-sn-advanced-high-availability-architecture.pdf"
+    updated_at: 2025-09-20

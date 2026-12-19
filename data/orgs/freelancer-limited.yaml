@@ -2,7 +2,9 @@ id: freelancer-limited
 name: Freelancer Limited
 country: AU
 kind: company
-notes: "Australian company, headquarters Sydney (Wikipedia, which names the operating company Freelancer International Pty Limited); acquired Escrow.com in 2015. Controlling shareholder not confirmed."
+notes: "Australian company listed on the Australian Securities Exchange (ASX: FLN) per its investor page; headquarters Sydney (Wikipedia, which names the operating company Freelancer International Pty Limited); acquired Escrow.com in 2015. Controlling shareholder not confirmed."
 sources:
   - url: https://en.wikipedia.org/wiki/Freelancer.com
     updated_at: 2026-12-02
+  - url: https://www.freelancer.com/investor
+    updated_at: 2026-12-19

@@ -4,8 +4,10 @@ aliases: [TBS Internet, TBS Internet SAS]
 country: IM
 kind: company
 website: https://www.tbs-internet.com
-notes: "Registered in the Isle of Man (139351C) per the GLEIF register. The website lists offices in Caen, France, and on the Isle of Man; a 2012 supplier sheet names a French SAS with its head office in Caen. No owner documented in the cited sources."
+notes: "The website's organisation data names TBS INTERNET LIMITED (LEI 984500LA01TC2GO5CA89); registered in the Isle of Man (139351C) per the GLEIF register. The website lists offices in Caen, France, and on the Isle of Man; a 2012 supplier sheet names a French SAS with its head office in Caen. No owner documented in the cited sources."
 sources:
+  - url: https://www.tbs-internet.com/
+    updated_at: 2026-12-19
   - url: https://www.tbs-internet.com/mentions-legales
     updated_at: 2026-12-01
   - url: https://www.tbs-certificates.co.uk/FicheFournisseur2012.pdf

@@ -13,18 +13,18 @@ dependencies:
     data: content
     notes: "Sage's customer due diligence pages list Amazon Web Services for Sage Intacct data hosting and cloud infrastructure: US page (AWS, USA), UK page (AWS, Ireland). Canada: AWS Canada (Central) since 2021."
     sources:
-      - { url: "https://www.sage.com/en-us/trust-security/privacy/customer-due-diligence/", updated_at: 2026-11-26 }
-      - { url: "https://www.sage.com/en-gb/trust-security/privacy/customer-due-diligence/", updated_at: 2026-11-26 }
-      - { url: "https://www.sage.com/en-ca/news/press-releases/2021/05/sage-launches-its-first-sage-intacct-data-centre-presence-in-canada/", updated_at: 2026-11-26 }
+      - { url: "https://web.archive.org/web/20250915123940/https://www.sage.com/en-us/trust-security/privacy/customer-due-diligence/", updated_at: 2025-09-15 }
+      - { url: "https://web.archive.org/web/20251013100105/https://www.sage.com/en-gb/trust-security/privacy/customer-due-diligence/", updated_at: 2025-10-13 }
+      - { url: "https://web.archive.org/web/20251009211449/https://www.sage.com/en-ca/news/press-releases/2021/05/sage-launches-its-first-sage-intacct-data-centre-presence-in-canada/", updated_at: 2025-10-09 }
 encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
 notes: "Headquarters San Jose, California (a secondary source). Hosting countries US, Ireland and Canada come from Sage's regional due-diligence pages and the 2021 Canadian launch (AWS). Sage's pages are per-region and sometimes conflict, and which region serves a given customer is not confirmed, so the region is treated as fixed. Data export is not confirmed."
 sources:
-  - url: https://www.sage.com/investors/investor-downloads/press-releases/2017/07/25/sage-announces-the-acquisition-of-intacct/
-    updated_at: 2026-11-25
-  - url: https://www.sage.com/en-us/trust-security/privacy/customer-due-diligence/
-    updated_at: 2026-11-25
+  - url: https://web.archive.org/web/20260724115618/https://www.sage.com/investors/investor-downloads/press-releases/2017/07/25/sage-announces-the-acquisition-of-intacct/
+    updated_at: 2026-07-24
+  - url: https://web.archive.org/web/20250915123940/https://www.sage.com/en-us/trust-security/privacy/customer-due-diligence/
+    updated_at: 2025-09-15
   - url: https://en.wikipedia.org/wiki/Sage_Intacct
     updated_at: 2026-12-19

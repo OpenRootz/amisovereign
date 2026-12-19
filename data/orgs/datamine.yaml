@@ -4,9 +4,11 @@ country: GB
 kind: company
 owners:
   - org: constellation-software
-    share: "presumed majority (Vela / Datamine naming on Datamine's docs; Constellation parent link not stated by a primary source)"
+    share: "presumed majority (trade press reports CAE sold Datamine to Constellation Software in 2015; Constellation parent link not stated by a primary source)"
     certainty: presumed
     sources:
+      - url: https://www.worldcoal.com/mining/30072015/Datamine-under-new-control-2653/
+        updated_at: 2026-12-19
       - url: https://docs.dataminesoftware.com/Minemax/MSM/Latest/B-Introduction-Topics/About-Minemax.htm
         updated_at: 2026-11-25
       - url: https://en.wikipedia.org/wiki/Constellation_Software

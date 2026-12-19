@@ -3,7 +3,7 @@ name: Rentalutions, Inc.
 country: US
 kind: company
 owners:
-  - { org: move-inc, share: "100%", sources: [{ url: "https://www.avail.com/about", updated_at: 2026-11-26 }, { url: "https://inman.com/2020/12/15/move-inc-acquires-rental-platform-avail", updated_at: 2026-11-26 }] }
+  - { org: move-inc, share: "100%", sources: [{ url: "https://www.avail.com/about", updated_at: 2026-11-26 }] }
 website: https://www.avail.com
 notes: "Delaware corporation doing business as Avail (901 E. 6th St., Austin, TX). Acquired by Move, Inc. in December 2020."
 sources:

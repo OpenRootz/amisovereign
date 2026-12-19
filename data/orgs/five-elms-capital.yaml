@@ -1,10 +1,13 @@
 id: five-elms-capital
-name: "Five Elms Capital"
+name: Five Elms Capital
 country: US
 kind: company
-notes: "Software-focused growth investor with a Kansas City, Missouri address; lists OnBoard (Passageways) as an exited portfolio company."
+website: https://www.fiveelms.com
+notes: "Software-focused growth investor; lists OnBoard (Passageways) as an exited portfolio company. The website terms and conditions name Five Elms Capital as the contracting party; the legal entity name and seat are not stated in the cited sources."
 sources:
   - url: https://www.fiveelms.com/portfolio
     updated_at: 2026-12-17
   - url: https://www.fiveelms.com/contact
     updated_at: 2026-12-17
+  - url: https://www.fiveelms.com/terms-and-conditions/
+    updated_at: 2026-12-19

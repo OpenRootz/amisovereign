@@ -5,7 +5,11 @@ country: SE
 kind: company
 owners:
   - { org: eqt, share: "joint control with Hg" }
-  - { org: hg-capital, share: "joint control with EQT" }
+  - org: hg-capital
+    share: "joint control with EQT"
+    sources:
+      - url: https://ifs.com/news/corporate/ifs-attracts-eur-15-billion-valuation
+        updated_at: 2026-12-19
   - { org: ta-associates, share: minority, control: false }
 website: https://www.ifs.com
 notes: "Since April 2025 co-controlled by EQT and Hg after a minority stake sale; TA Associates and ADIA/CPP Investments hold minority stakes."

@@ -12,10 +12,12 @@ dependencies:
     role: hosting
     data: content
     notes: Sub-processor list entry for delivery and temporary storage; scope not fully documented.
+    sources: [{ url: https://mailchimp.com/legal/subprocessors/, updated_at: 2026-12-19 }]
   - org: twilio
     role: other
     data: content
     notes: Twilio runs an SMS program for Mailchimp per Intuit's sub-processor list; not the core email path.
+    sources: [{ url: https://mailchimp.com/legal/subprocessors/, updated_at: 2026-12-19 }]
 encryption: at-rest
 open_source: none
 self_hostable: false
@@ -23,6 +25,6 @@ data_export: open-format
 notes: Mailchimp's FAQ says it runs its own servers in US data centers and third-party vendors process data in the US and elsewhere. Sub-processor list dated Feb 2024.
 sources:
   - url: https://mailchimp.com/legal/subprocessors/
-    updated_at: 2026-11-25
+    updated_at: 2026-12-19
   - url: https://mailchimp.com/en/help/mailchimp-intuit-privacy-faq/
     updated_at: 2026-11-25

@@ -1,11 +1,14 @@
 id: silver-lake
-name: Silver Lake Partners
+name: "Silver Lake Technology Management, L.L.C."
+aliases: [Silver Lake, Silver Lake Partners]
 country: US
 kind: company
 website: https://www.silverlake.com
-notes: "Global private equity firm focused on technology investments, with offices in New York City and Menlo Park (Wikipedia). Wikipedia names Silver Lake Technology Management, L.L.C.; the exact legal entity is not confirmed."
+notes: 'Global private equity firm focused on technology investments, with offices in New York City and Menlo Park (Wikipedia). The privacy policy says it applies to the internet sites of Silver Lake Technology Management, L.L.C. ("Silver Lake"), with a US address at 2775 Sand Hill Road, Menlo Park, CA.'
 sources:
   - url: https://en.wikipedia.org/wiki/Silver_Lake_(investment_firm)
     updated_at: 2026-12-17
   - url: https://www.silverlake.com/
     updated_at: 2026-12-17
+  - url: https://www.silverlake.com/privacy-policy/
+    updated_at: 2026-12-19

@@ -1,14 +1,17 @@
 id: transact-campus
-name: Transact Campus, Inc.
+name: "Illumia, LLC"
+aliases: ["Transact Campus", "Transact Campus, LLC", "Transact Campus Payments, LLC"]
 country: "US"
 kind: company
-website: https://www.transact.com
+website: https://www.transactcampus.com
 owners:
   - org: roper-technologies
     sources:
-      - url: https://www.transact.com/privacy-policy
-        updated_at: 2026-12-02
-notes: "Campus payments and credentials company; a Roper Technologies subsidiary (acquired 2024)."
+      - url: https://www.transactcampus.com/about-us
+        updated_at: 2026-12-19
+notes: "Campus payments and credentials company; a Roper Technologies subsidiary (acquired 2024). The transactcampus.com footer reads '© 2026 Illumia, LLC' and its privacy notice names Illumia, LLC as controller, listing Transact Campus, LLC and Transact Campus Payments, LLC among legacy brand names or legal entities."
 sources:
-  - url: https://www.transact.com/privacy-policy
-    updated_at: 2026-12-02
+  - url: https://www.transactcampus.com/about-us
+    updated_at: 2026-12-19
+  - url: https://www.transactcampus.com/privacy-policy
+    updated_at: 2026-12-19

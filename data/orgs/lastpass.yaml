@@ -3,8 +3,16 @@ name: LastPass US LP
 country: US
 kind: company
 owners:
-  - { org: francisco-partners, share: "joint control, shares not stated" }
-  - { org: elliott-management, share: "joint control, shares not stated" }
+  - org: francisco-partners
+    share: "joint control, shares not stated"
+    sources:
+      - url: https://www.lastpass.com/company/newsroom/b948ad48-3268-4c9e-8b45-0d6d02d0b4e7
+        updated_at: 2026-12-19
+  - org: elliott-management
+    share: "joint control, shares not stated"
+    sources:
+      - url: https://www.lastpass.com/company/newsroom/b948ad48-3268-4c9e-8b45-0d6d02d0b4e7
+        updated_at: 2026-12-19
 notes: "Legal entity LastPass US LP (site footer '© 2026 LastPass US LP'). Headquartered in Boston, Massachusetts. Spun off from GoTo in May 2024. Wikipedia states it is directly controlled by Francisco Partners and Elliott Investment Management. Place of incorporation not confirmed."
 sources:
   - url: https://en.wikipedia.org/wiki/LastPass

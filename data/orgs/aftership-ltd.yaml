@@ -1,11 +1,15 @@
 id: aftership-ltd
 name: AfterShip Ltd
+aliases:
+  - AfterShip
 country: "HK"
 kind: company
 website: https://www.aftership.com
-notes: "Name as the contracting party in the end-user privacy policy; Hong Kong because Wikipedia says it was founded there. Company registry not confirmed. Private company; investors include Tiger Global (minority), no controlling owner stated."
+notes: "The AfterShip terms of service define AfterShip as Automizely Pte. Ltd.; the mobile application privacy policy names Automizely Pte Ltd at 120 Robinson Road #13-01, Singapore 068913. Private company; Wikipedia says AfterShip was founded in Hong Kong, and lists Tiger Global as a minority investor; no controlling owner stated."
 sources:
-  - url: https://aftership.com/legal/privacy-for-end-users
-    updated_at: 2026-12-01
+  - url: https://web.archive.org/web/20261207213509/https://www.aftership.com/legal/terms-of-service
+    updated_at: 2026-12-07
+  - url: https://web.archive.org/web/20261113164936/https://www.aftership.com/legal/privacy-for-end-users
+    updated_at: 2026-11-13
   - url: https://en.wikipedia.org/wiki/AfterShip
     updated_at: 2026-12-01

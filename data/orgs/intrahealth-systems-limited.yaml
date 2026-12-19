@@ -6,14 +6,12 @@ owners:
   - org: healwell-ai
     share: "100%"
     sources:
-      - url: https://seekingalpha.com/pr/19611087-healwell-ai-completes-acquisition-of-intrahealth
-        updated_at: 2026-11-26
-      - url: https://www.fasken.com/en/experience/2024/02/healwell-ai-inc,-d-,-completes-acquisition-of-intrahealth-systems-limited
-        updated_at: 2025-08-15
+      - url: https://web.archive.org/web/20250711095509/https://www.globenewswire.com/en/news-release/2024/02/01/2822534/0/en/HEALWELL-AI-Completes-Acquisition-of-Intrahealth.html
+        updated_at: 2025-07-11
 website: https://www.intrahealth.com
 notes: EHR vendor operating through country entities (Intrahealth Canada, New Zealand, Australia). Bought by WELL Health in 2021, sold to HEALWELL AI in Feb 2024.
 sources:
-  - url: https://seekingalpha.com/pr/19611087-healwell-ai-completes-acquisition-of-intrahealth
-    updated_at: 2026-11-26
+  - url: https://web.archive.org/web/20250711095509/https://www.globenewswire.com/en/news-release/2024/02/01/2822534/0/en/HEALWELL-AI-Completes-Acquisition-of-Intrahealth.html
+    updated_at: 2025-07-11
   - url: https://www.intrahealth.com/termsandconditions
     updated_at: 2026-12-18

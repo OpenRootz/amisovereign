@@ -44,9 +44,11 @@ self_hostable: false
 data_export: unknown
 related:
   - vespa
-notes: The zones page lists production zones by region identifier only; the countries are derived from those identifiers.
+notes: The zones page lists production zones by region identifier only; the countries are derived from those identifiers, with AWS's availability zone ID table mapping the AWS ones to countries.
 sources:
   - url: https://docs.vespa.ai/en/cloud/zones.html
     updated_at: "2026-12-17"
   - url: https://vespa.ai/privacy-policy/
     updated_at: "2026-12-17"
+  - url: https://docs.aws.amazon.com/global-infrastructure/latest/regions/aws-availability-zones.html
+    updated_at: 2026-12-19

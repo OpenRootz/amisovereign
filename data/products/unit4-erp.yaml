@@ -14,7 +14,9 @@ dependencies:
     role: hosting
     data: content
     notes: "Unit4 ERP CR cloud service description (2026 Q1) says Unit4 SaaS is deployed on Microsoft Azure or a Nordic data centre operated by Conapto AB. Stated for the ERP CR product; Business World not confirmed."
-    sources: [{ url: "https://info.unit4.com/rs/400-HYB-295/images/Unit4-ERP-CR-Cloud-Service-Description-V.2026.Q1.pdf", updated_at: 2026-11-25 }]
+    sources:
+      - { url: "https://info.unit4.com/rs/400-HYB-295/images/Unit4-ERP-CR-Cloud-Service-Description-V.2026.Q1.pdf", updated_at: 2026-11-25 }
+      - { url: "https://info.unit4.com/rs/400-HYB-295/images/Unit4-ERP-CR-Cloud-Service%20Description-V.2026.Q2.pdf", updated_at: 2026-12-19 }
 encryption: unknown
 open_source: none
 self_hostable: false
@@ -26,6 +28,6 @@ sources:
   - url: "https://news.bloomberglaw.com/private-equity/ta-is-said-to-consider-4-billion-sale-of-software-firm-unit4"
     updated_at: 2026-11-25
   - url: "https://info.unit4.com/rs/400-HYB-295/images/Unit4-ERP-CR-Cloud-Service%20Description-V.2026.Q2.pdf"
-    updated_at: 2026-11-26
+    updated_at: 2026-12-19
   - url: https://info.unit4.com/rs/400-HYB-295/images/Announcement_Letter_Unit4_Transition_to_Cloud_Oct_17_2023_Direct_ENG.pdf
     updated_at: 2026-12-17

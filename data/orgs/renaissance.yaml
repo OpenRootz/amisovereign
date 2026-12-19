@@ -3,7 +3,13 @@ name: Renaissance Learning, Inc.
 country: US
 kind: company
 owners:
-  - { org: francisco-partners, share: "majority" }
+  - org: francisco-partners
+    share: "majority"
+    sources:
+      - url: https://en.wikipedia.org/wiki/Renaissance_Learning
+        updated_at: 2026-12-19
+      - url: https://franciscopartners.com/news/francisco-partners-to-acquire-renaissance
+        updated_at: 2026-12-19
 website: https://www.renaissance.com
 notes: Owner of Nearpod (acquired February 2021, per Wikipedia). Acquired by Francisco Partners in May 2018.
 sources:

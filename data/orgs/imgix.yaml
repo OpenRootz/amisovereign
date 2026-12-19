@@ -3,9 +3,11 @@ name: Imgix, Inc.
 country: US
 kind: company
 website: https://imgix.com
-notes: "Image processing CDN. Country taken from secondary sources (San Francisco, formerly Zebrafish Labs Inc.); the privacy page names the entity but not its seat. Owner not confirmed (one weak directory names a parent; not recorded)."
+notes: "Image processing CDN. The terms of service name Imgix, Inc. and give its address as 535 Mission St, 14th Floor, San Francisco, CA 94105. Owner not confirmed (one weak directory names a parent; not recorded)."
 sources:
   - url: https://imgix.com/legal/privacy
     updated_at: 2026-12-01
   - url: https://www.acquia.com/partners/imgix
     updated_at: 2026-12-17
+  - url: https://imgix.com/legal/terms-of-service
+    updated_at: 2026-12-19

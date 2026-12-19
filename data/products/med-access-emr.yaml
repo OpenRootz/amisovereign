@@ -14,10 +14,12 @@ data_export: unknown
 notes: "Hosting locations are not documented in public sources. Canada Health Infoway National Class certified (version 4). TELUS states neither where Med Access data is stored nor which provider hosts it. The BC medical practice application requirements describe vendor-hosted EMRs with a dedicated TELUS circuit to the provincial extranet, which is a requirement rather than a location. Providers listed for TELUS generally (AWS, Azure, GCP, Snowflake) have no location tied to Med Access. Hosting is not recorded."
 dependencies: []
 sources:
-  - url: https://www.telus.com/en/health/health-professionals/clinics/med-access
-    updated_at: 2026-11-25
-  - url: https://www.beckershospitalreview.com/healthcare-information-technology/telus-health-acquires-emr-vendor-med-access/
-    updated_at: 2026-11-25
+  - url: https://web.archive.org/web/20261019172313/https://www.telus.com/en/health/health-professionals/clinics/med-access
+    updated_at: 2026-10-19
+    note: archived snapshot
+  - url: https://web.archive.org/web/20250917121045/https://www.beckershospitalreview.com/healthcare-information-technology/telus-health-acquires-emr-vendor-med-access/
+    updated_at: 2025-09-17
+    note: archived snapshot
   - url: https://www2.gov.bc.ca/gov/content/health/practitioner-professional-resources/software/conformance-standards/medical-practice-application-requirements
     updated_at: 2026-11-26
   - url: https://www.privateequityinternational.com/telus-health-acquires-emr-provider-med-access/

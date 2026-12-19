@@ -3,7 +3,9 @@ name: A Medium Corporation
 country: US
 kind: company
 website: https://medium.com
-notes: "Wikipedia: Medium 'is owned by A Medium Corporation', privately held; founder Evan Williams listed as chairperson; raised venture funding. No controlling owner named in the cited sources, so no owner is recorded. Acquired Embedly in 2016."
+notes: "Wikipedia: Medium 'is owned by A Medium Corporation', privately held; founder Evan Williams listed as chairperson; raised venture funding. No controlling owner named in the cited sources, so no owner is recorded. Terms of service name A Medium Corporation as provider, with a notice address in Dover, Delaware, and California governing law. Acquired Embedly in 2016."
 sources:
+  - url: https://web.archive.org/web/20261217155808/https://medium.com/policy/medium-terms-of-service-9db0094a1e0f
+    updated_at: 2026-12-17
   - url: https://en.wikipedia.org/wiki/Medium_(website)
     updated_at: 2026-12-02

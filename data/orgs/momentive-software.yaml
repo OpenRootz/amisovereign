@@ -5,19 +5,14 @@ country: US
 kind: company
 owners:
   - org: ta-associates
-    share: "presumed majority (TA Associates described as backer in 2026 deal coverage; control not stated)"
-    certainty: presumed
+    share: "majority (stake not stated)"
     sources:
-      - url: https://www.ropesgray.com/en/news-and-events/news/2026/01/ropes-gray-advised-on-momentive-softwares-acquisition-of-personify
-        updated_at: 2026-11-26
-      - url: https://www.pamlicocapital.com/news/momentive-software-accelerates-mission-driven-innovation-with-strategic-acquisition-of-personify
-        updated_at: 2026-11-26
+      - url: https://www.ta.com/portfolio/investments/momentive-software/
+        updated_at: 2026-12-19
 website: https://momentivesoftware.com
-notes: "Association and nonprofit software group (formerly Community Brands); acquired Personify in January 2026. Backed by TA Associates per Ropes & Gray; Pamlico Capital retains a minority rollover stake in Momentive."
+notes: "Association and nonprofit software group (formerly Community Brands); acquired Personify in January 2026. TA Associates lists Momentive Software in its portfolio; the stake is not stated in the cited sources."
 sources:
   - url: https://www.pamlicocapital.com/news/momentive-software-accelerates-mission-driven-innovation-with-strategic-acquisition-of-personify
-    updated_at: 2026-11-26
-  - url: https://www.ropesgray.com/en/news-and-events/news/2026/01/ropes-gray-advised-on-momentive-softwares-acquisition-of-personify
-    updated_at: 2026-11-26
+    updated_at: 2026-12-19
   - url: https://momentivesoftware.com/privacy-policy/
-    updated_at: 2026-12-18
+    updated_at: 2026-12-19

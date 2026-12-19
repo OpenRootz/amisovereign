@@ -11,12 +11,12 @@ dependencies:
   - org: aws
     role: hosting
     data: content
-    sources: [{ url: https://gdpr.encharge.io/, updated_at: 2026-12-02 }]
+    sources: [{ url: https://gdpr.encharge.io/subprocessors, updated_at: 2026-12-19 }]
   - org: twilio
     role: email-delivery
     data: content
     notes: "Twilio SendGrid"
-    sources: [{ url: https://gdpr.encharge.io/, updated_at: 2026-12-02 }]
+    sources: [{ url: https://gdpr.encharge.io/subprocessors, updated_at: 2026-12-19 }]
 encryption: at-rest
 open_source: none
 self_hostable: false

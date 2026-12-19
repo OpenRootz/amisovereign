@@ -13,7 +13,7 @@ dependencies:
     role: hosting
     data: content
     notes: "Google Cloud Platform, in the region of the customer's dmarcian account"
-    sources: [{ url: "https://dmarcian.com/wp-content/uploads/2025/04/dmarcian-DPA-JS-4.16.25.pdf", updated_at: 2026-12-17 }]
+    sources: [{ url: "https://web.archive.org/web/20250519111413/https://dmarcian.com/wp-content/uploads/2025/04/dmarcian-DPA-JS-4.16.25.pdf", updated_at: 2025-05-19 }]
 encryption: unknown
 open_source: none
 self_hostable: false
@@ -24,5 +24,5 @@ sources:
     updated_at: 2026-12-01
   - url: https://dmarcian.com/
     updated_at: 2026-12-05
-  - url: https://dmarcian.com/wp-content/uploads/2025/04/dmarcian-DPA-JS-4.16.25.pdf
-    updated_at: 2026-12-17
+  - url: https://web.archive.org/web/20250519111413/https://dmarcian.com/wp-content/uploads/2025/04/dmarcian-DPA-JS-4.16.25.pdf
+    updated_at: 2025-05-19

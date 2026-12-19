@@ -13,6 +13,9 @@ dependencies:
     role: sync
     data: content
     notes: "Microsoft's support page says a copy of the email, calendar and contacts of a connected account is synchronized between the email provider and Microsoft data centers. It names Gmail and Yahoo in new Outlook for Windows, and Gmail, Yahoo, iCloud and IMAP in Outlook for iOS, Outlook for Android and new Outlook for Mac. Storage locations are not stated."
+    sources:
+      - url: https://support.microsoft.com/en-us/outlook/getstarted/sync-your-account-in-outlook-to-the-microsoft-cloud
+        updated_at: 2026-12-19
 encryption: transport
 open_source: none
 self_hostable: false

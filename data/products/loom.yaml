@@ -24,8 +24,8 @@ self_hostable: false
 data_export: unknown
 notes: "Acquired by Atlassian in November 2023. Atlassian's Loom data residency page lists Germany (Frankfurt) and United States (Oregon) as regions, launched May 2026; the region is chosen when a net-new workspace is provisioned and cannot be changed afterwards. Default region for existing or legacy workspaces not stated; Australia not confirmed as available. Loom sub-processor list not confirmed. The Loom privacy policy (effective 17 August 2026) names Atlassian Pty Ltd and Atlassian US, Inc., and lists Loom, Inc. as an Atlassian subsidiary; Loom's terms are the Atlassian Customer Agreement."
 sources:
-  - url: https://www.businesswire.com/news/home/20231129694662/en/Atlassian-Completes-Acquisition-of-Loom
-    updated_at: 2026-11-25
+  - url: https://web.archive.org/web/20260722175138/https://www.businesswire.com/news/home/20231129694662/en/Atlassian-Completes-Acquisition-of-Loom
+    updated_at: 2026-07-22
   - url: https://support.atlassian.com/loom/docs/understand-loom-data-residency/
     updated_at: 2026-11-26
   - url: https://www.loom.com/privacy

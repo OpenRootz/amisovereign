@@ -4,11 +4,13 @@ country: DK
 kind: company
 owners:
   - org: stibo-holding-as
-    share: "presumed majority (the group's holding structure is described in the holding company's annual report; no stake percentage stated)"
+    share: "presumed majority (a company register aggregator names Stibo Holding A/S as the parent company; no stake percentage stated)"
     certainty: presumed
     sources:
       - url: https://issuu.com/stibo/docs/stibo_holding_annual_report_2024-25
         updated_at: 2026-12-17
+      - url: https://www.proff.dk/firma/stibo-software-group-as/hc3b8jbjerg/hovedkontortjenester/1ASQGZI10NZ
+        updated_at: 2026-12-19
 website: https://www.stibo.com
 notes: "Stibo Software Group A/S comprises Stibo Systems and Stibo DX, per the group's website."
 sources:

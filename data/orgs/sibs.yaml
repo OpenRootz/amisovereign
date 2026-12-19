@@ -1,9 +1,11 @@
 id: sibs
-name: SIBS, S.A.
+name: "SIBS SGPS, S.A."
 country: PT
 kind: company
 website: https://www.sibs.com
-notes: "Operator of the Multibanco network. Wikipedia says the bank members of Multibanco control SIBS; no single controlling bank or stake recorded."
+notes: "Operator of the Multibanco network. The privacy policy on sibs.com names SIBS SGPS, S.A. as controller, with head office at Alfrapark, Estrada de Alfragide, Amadora, Portugal (legal person number 501 408 819). Wikipedia says the bank members of Multibanco control SIBS; no single controlling bank or stake recorded."
 sources:
   - url: https://en.wikipedia.org/wiki/Multibanco
     updated_at: 2026-12-01
+  - url: https://www.sibs.com/privacy-policy/
+    updated_at: 2026-12-19

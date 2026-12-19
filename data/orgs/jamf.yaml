@@ -3,7 +3,11 @@ name: Jamf Holding Corp.
 country: US
 kind: company
 owners:
-  - { org: francisco-partners, share: "majority" }
+  - org: francisco-partners
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://www.finanznachrichten.de/nachrichten-2026-01/67579310-francisco-partners-completes-acquisition-of-jamf-004.htm
+        updated_at: 2026-12-19
 website: https://www.jamf.com
 notes: Taken private by Francisco Partners; purchase agreed October 2025 and completed 30 January 2026 per Wikipedia. Share not stated in source.
 sources:

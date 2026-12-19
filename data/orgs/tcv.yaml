@@ -1,9 +1,14 @@
 id: tcv
-name: TCV (Technology Crossover Ventures)
+name: "TCMI, Inc."
+aliases: [TCV, Technology Crossover Ventures]
 country: US
 kind: company
 website: https://www.tcv.com
-notes: US growth-equity and venture investor headquartered in Menlo Park, California; invests mainly in growth-stage technology companies.
+notes: "The terms of use and privacy policy name TCMI, Inc. (together with its affiliates, TCV) as operating the website; the state of incorporation is not stated. US growth-equity and venture investor headquartered in Menlo Park, California; invests mainly in growth-stage technology companies."
 sources:
+  - url: https://www.tcv.com/terms-of-use/
+    updated_at: 2026-12-19
+  - url: https://www.tcv.com/privacy-policy/
+    updated_at: 2026-12-19
   - url: https://en.wikipedia.org/wiki/TCV_(investment_firm)
     updated_at: 2026-12-17

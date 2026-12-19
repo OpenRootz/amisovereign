@@ -1,9 +1,12 @@
 id: sequoia-capital
-name: "Sequoia Capital"
+name: "Sequoia Capital Operations, LLC"
+aliases: [Sequoia Capital]
 country: US
 kind: company
 website: https://www.sequoiacap.com
-notes: "Venture capital firm headquartered in Menlo Park, California."
+notes: "Venture capital firm headquartered in Menlo Park, California. The website terms say the site is operated by Sequoia Capital Operations, LLC, which provides administrative services to various Sequoia Capital entities, and that there is no single Sequoia entity: each entity of the firm has its own legal existence."
 sources:
   - url: https://en.wikipedia.org/wiki/Sequoia_Capital
     updated_at: 2026-12-17
+  - url: https://www.sequoiacap.com/legal/
+    updated_at: 2026-12-19

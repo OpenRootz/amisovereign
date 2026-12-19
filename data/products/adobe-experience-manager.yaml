@@ -16,8 +16,12 @@ dependencies:
   - org: aws
     role: hosting
     data: content
-    notes: "Adobe sub-processor list names AWS for hosting Adobe applications across Experience, Creative and Document Cloud. AEM is not named by product."
-    sources: [{ url: "https://www.adobe.com/privacy/sub-processors.html", updated_at: 2026-12-17 }]
+    notes: "Adobe sub-processor list names AWS for hosting Adobe applications across Experience, Creative and Document Cloud; AEM is not named by product there. An AWS Partner Network post says the AEM managed service deploys on the AWS Cloud."
+    sources:
+      - url: "https://www.adobe.com/privacy/sub-processors.html"
+        updated_at: 2026-12-17
+      - url: https://aws.amazon.com/blogs/apn/optimizing-cross-channel-content-experiences-with-adobe-experience-manager-and-aws
+        updated_at: 2026-12-19
   - org: fastly-inc
     role: cdn
     data: content

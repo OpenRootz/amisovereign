@@ -19,15 +19,11 @@ dependencies:
     role: support
     data: content
     sources: [{ url: "https://sharegate.com/sub-processors", updated_at: 2026-12-02 }]
-  - org: zendesk
-    role: support
-    data: content
-    sources: [{ url: "https://sharegate.com/sub-processors", updated_at: 2026-12-02 }]
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The privacy policy names no hosting regions or cloud providers. It says information may be shared with Workleap affiliates in Canada and the United States and may be transferred, processed and stored in unnamed other countries; this is not recorded as hosting. The sub-processor page (sharegate.com/sub-processors, last updated 2026-09-11) lists Microsoft cloud hosting with the location USA and Canada by default and Netherlands and Republic of Ireland (backup) for the Europe residency option. The Microsoft data-hosting row for all products says USA and Canada; the Netherlands with Ireland backup applies only to ShareGate Protect when its Europe residency option is chosen, so hosting is US and CA without customer choice. MongoDB, Intercom and Zendesk are recorded as dependencies. The desktop product includes Microsoft Defender SmartScreen and WebView2 components, which may send data to Microsoft."
+notes: "The privacy policy names no hosting regions or cloud providers. It says information may be shared with Workleap affiliates in Canada and the United States and may be transferred, processed and stored in unnamed other countries; this is not recorded as hosting. The sub-processor page (sharegate.com/sub-processors, last updated 2026-09-11) lists Microsoft cloud hosting with the location USA and Canada by default and Netherlands and Republic of Ireland (backup) for the Europe residency option. The Microsoft data-hosting row for all products says USA and Canada; the Netherlands with Ireland backup applies only to ShareGate Protect when its Europe residency option is chosen, so hosting is US and CA without customer choice. MongoDB and Intercom are recorded as dependencies; the same list also names Slack and Atlassian for customer support and troubleshooting, and no Zendesk entry. The desktop product includes Microsoft Defender SmartScreen and WebView2 components, which may send data to Microsoft."
 sources:
   - url: https://sharegate.com/privacy-policy
     updated_at: 2026-12-02

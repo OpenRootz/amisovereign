@@ -8,11 +8,11 @@ owners:
     certainty: presumed
     sources:
       - url: https://en.wikipedia.org/wiki/HostPapa
-        updated_at: 2026-12-17
-      - url: https://www.colocrossing.com/?p=5
-        updated_at: 2026-12-01
+        updated_at: 2026-12-19
 website: https://www.colocrossing.com
-notes: "Buffalo, New York data centre operator; was an arm of Velocity Servers Inc. before the HostPapa acquisition. Legal entity name not confirmed."
+notes: "Colocation provider with data centres in Buffalo, New York and other US cities per its site. Legal entity name and seat are not stated in the cited sources."
 sources:
-  - url: https://www.colocrossing.com/?p=5
-    updated_at: 2026-12-01
+  - url: https://en.wikipedia.org/wiki/HostPapa
+    updated_at: 2026-12-19
+  - url: https://web.archive.org/web/20261120230307/https://www.colocrossing.com/
+    updated_at: 2026-11-20

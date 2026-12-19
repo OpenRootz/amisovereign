@@ -61,11 +61,13 @@ restrictions:
       - url: https://ofac.treasury.gov/consolidated-sanctions-list-non-sdn-lists
         updated_at: 2026-12-02
 owners:
-  - { org: government-of-russia, share: "50%+1 voting shares, held via the Russian National Wealth Fund" }
+  - { org: government-of-russia, share: "50% of the capital, 52.32% of the voting shares (bought by the Ministry of Finance in 2020 with National Wealth Fund funds)" }
 website: https://www.sberbank.com
-notes: "Headquartered in Moscow. Majority held by the Russian National Wealth Fund, managed by the Government of Russia, per Wikipedia (Central Bank held the stake until 2020). Ukraine lists several Sberbank subsidiaries but not PJSC Sberbank itself."
+notes: "Headquartered in Moscow. Controlling stake bought from the Central Bank by the Ministry of Finance of Russia in April 2020 as part of a National Wealth Fund placement, per Sberbank's announcement; Wikipedia gives 50%+1 share held via the National Wealth Fund. Ukraine lists several Sberbank subsidiaries but not PJSC Sberbank itself."
 sources:
   - url: https://en.wikipedia.org/wiki/Sberbank
-    updated_at: 2026-12-01
+    updated_at: 2026-12-19
+  - url: https://www.finanznachrichten.de/nachrichten-2020-04/49353662-sberbank-sberbank-announces-its-controlling-stake-sold-to-russian-ministry-of-finance-as-part-of-national-wealth-fund-placement-015.htm
+    updated_at: 2026-12-19
 screening_cleared:
   - { regime: us-ofac-cons, reference: "NK-aaC24ZNjyjpsbJCy3UySv6", note: "JSC Sberbank, the former Ukrainian subsidiary; not PJSC Sberbank" }

@@ -12,9 +12,13 @@ encryption: unknown
 open_source: none
 self_hostable: true
 data_export: unknown
-notes: "Vendor describes solutions for over 2,000 sites. Parent group is not confirmed on a primary source."
+notes: "Vendor describes solutions for over 2,000 sites. Parent group is not confirmed on a primary source. The privacy policy names Datamine Corporate Limited (United Kingdom) and its group of companies; the website terms name Datamine Software (ABN 91006677425) as owner of the website."
 sources:
   - url: https://www.dataminesoftware.com/
     updated_at: 2026-11-25
   - url: https://www.dataminesoftware.com/support/
     updated_at: 2026-12-18
+  - url: https://www.dataminesoftware.com/privacy-policy/
+    updated_at: 2026-12-19
+  - url: https://www.dataminesoftware.com/terms-and-conditions/
+    updated_at: 2026-12-19

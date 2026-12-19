@@ -33,7 +33,7 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The privacy policy says data may be moved, processed and stored in the United States and any other country where Algolia operates. The infrastructure page lists AWS, Google, Microsoft, OVH and Cloudflare as providers with only their headquarters countries, and algolia.com/subprocessors (updated January 2026) lists AWS, Google, Microsoft and server providers with corporate locations only, so these give no customer data region. EEA data stays in region only under DPA conditions. The help article 'Where are classic clusters and servers located' says you can pick the region when you create your account, and lists the cluster regions (US, France, Germany, UK, Canada, Singapore, Brazil, Japan, Australia, India, Hong Kong, South Africa); the Netherlands and Middle East entries are DSN-only and not listed. Hosting is set as customer-choice; free and pay-as-you-go plans have region restrictions. The operator entity is not confirmed."
+notes: "The privacy policy says data may be moved, processed and stored in the United States and any other country where Algolia operates. The infrastructure page lists AWS, Google, Microsoft, OVH and Cloudflare as providers with only their headquarters countries, and algolia.com/subprocessors (updated January 2026) lists AWS, Google, Microsoft and server providers with corporate locations only, so these give no customer data region. EEA data stays in region only under DPA conditions. The documentation page 'Servers and clusters' says the app is hosted in the region chosen when it was created, and lists the cluster regions (US, France, Germany, UK, Canada, Singapore, Brazil, Japan, Australia, India, Hong Kong, South Africa); the Netherlands and Middle East entries are DSN-only and not listed. Hosting is set as customer-choice; free and pay-as-you-go plans have region restrictions. The operator entity is not confirmed."
 sources:
   - url: https://www.algolia.com/policies/privacy/
     updated_at: 2026-12-01
@@ -41,5 +41,5 @@ sources:
     updated_at: 2026-12-02
   - url: https://www.algolia.com/subprocessors
     updated_at: 2026-12-02
-  - url: https://support.algolia.com/hc/en-us/articles/4406981912977-Where-are-classic-clusters-and-servers-located
-    updated_at: 2026-12-05
+  - url: https://www.algolia.com/doc/guides/scaling/infrastructure/classic/servers-clusters
+    updated_at: 2026-12-19

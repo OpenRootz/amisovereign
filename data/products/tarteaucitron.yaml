@@ -13,9 +13,7 @@ open_source: full
 license: MIT
 self_hostable: true
 data_export: unknown
-notes: Maintained by an individual (AmauriC). A hosted product by the same author is not stated in the cited sources. A kevinpollet fork exists. Current npm version 1.34.0 per listings.
+notes: Maintained by an individual (AmauriC). A hosted product by the same author is not stated in the cited sources. A kevinpollet fork exists.
 sources:
   - url: https://github.com/AmauriC/tarteaucitron.js
-    updated_at: 2026-11-25
-  - url: https://www.npmjs.com/package/tarteaucitronjs
-    updated_at: 2026-11-25
+    updated_at: 2026-12-19

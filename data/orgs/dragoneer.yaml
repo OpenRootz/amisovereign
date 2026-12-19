@@ -1,9 +1,13 @@
 id: dragoneer
-name: Dragoneer Investment Group
+name: Dragoneer Investment Group, LLC
 country: US
 kind: company
 website: https://www.dragoneer.com
-notes: US growth investor (San Francisco). Co-investor with KKR in the 2024 take-private of Instructure.
+notes: US growth investor. Its data privacy notice names Dragoneer Investment Group, LLC at One Letterman Dr., Bldg. D, Suite M500, San Francisco, CA; the GLEIF record lists it as a Delaware (US-DE) entity. Co-investor with KKR in the 2024 take-private of Instructure.
 sources:
+  - url: https://cdn.prod.website-files.com/67d468571abba14b3eeb3ed0/69bae6e3286eb74a8c845b54_Dragoneer%20Data%20Privacy%20Notice%20%5BFinal%5D.pdf
+    updated_at: 2026-12-19
+  - url: https://search.gleif.org/#/record/549300VIMI1H3XTG2V19
+    updated_at: 2026-12-19
   - url: https://en.wikipedia.org/wiki/Instructure
     updated_at: 2026-11-26

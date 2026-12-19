@@ -7,12 +7,18 @@ operator: troii-software-gmbh
 website: https://www.timr.com
 description: Time tracking and workforce management software from Germany.
 hosting: [DE]
-dependencies: []
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.timr.com/en/p/trust-security/", updated_at: 2026-12-19 }]
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The site shows badges 'Serverstandort Deutschland' and 'Software Hosted in Germany'; there is no full sentence and no hosting provider is named, so DE rests on the badge labels only. The imprint does not state the seat."
+notes: "The Trust & Security page says timr is operated on servers in data centers located in Germany and names Hetzner for physical access control of the data center. The home page also shows the badges 'Serverstandort Deutschland' and 'Software Hosted in Germany'. The imprint does not state the seat."
 sources:
   - url: https://www.timr.com/
     updated_at: 2026-11-30
+  - url: https://www.timr.com/en/p/trust-security/
+    updated_at: 2026-12-19

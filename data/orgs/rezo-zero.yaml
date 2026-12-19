@@ -10,9 +10,13 @@ owners:
     sources:
       - url: https://annuaire-entreprises.data.gouv.fr/entreprise/rezo-zero-rezo-zero-790863104
         updated_at: "2026-12-17"
-notes: Digital agency at 25 rue du Bat d'Argent, Lyon, registered in 2013 (SIREN 790863104). The French business register lists it as an SAS with the holding company BBLOCKS HOLDING as president and the companies A3LU and LES MATINAUX as managing directors; shareholders are not stated in the cited sources.
+      - url: https://www.societe.com/societe/rezo-zero-790863104.html
+        updated_at: "2026-12-19"
+notes: Digital agency at 25 rue du Bat d'Argent, Lyon, registered in 2013 (SIREN 790863104). The French business register lists it as an SAS with the holding company BBLOCKS HOLDING as president and the companies A3LU and LES MATINAUX as managing directors; shareholders are not stated in the cited sources. The legal notice on the company's website says "Rezo Zero SARL" while the register entry gives the legal form as société par actions simplifiée.
 sources:
   - url: https://annuaire-entreprises.data.gouv.fr/entreprise/rezo-zero-rezo-zero-790863104
     updated_at: "2026-12-17"
   - url: https://rezo-zero.com/fr/mentions-legales
     updated_at: "2026-12-17"
+  - url: https://www.societe.com/societe/rezo-zero-790863104.html
+    updated_at: "2026-12-19"

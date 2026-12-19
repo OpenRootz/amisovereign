@@ -4,15 +4,15 @@ country: RU
 kind: company
 owners:
   - org: sberbank
-    share: "presumed majority (80% stake announced by Sber in 2021 per ComNews; insales.ru says it is now part of the Sber2B business services system; completion not confirmed)"
-    certainty: presumed
+    share: "80% (the founders and top managers kept the other 20%)"
+    certainty: confirmed
     sources:
-      - url: https://www.insales.ru/
-        updated_at: 2026-12-02
-      - url: https://www.comnews.ru/content/214093/2021-04-13/2021-w15/sber-priobretaet-80-kompanii-insales
-        updated_at: 2026-12-05
+      - url: https://sberbusiness.live/news/sber-zakryl-sdelku-po-pokupke-platformy-dlia-upravleniia-onlain-torgovlei-insales
+        updated_at: 2026-12-19
+      - url: https://www.comnews.ru/content/215279/2021-07-01/2021-w26/sber-zakryl-sdelku-priobreteniyu-insales
+        updated_at: 2026-12-19
 website: https://www.insales.ru
-notes: "Operator named in the insales.ru footer (OGRN 1117746506514, INN 7714843760), registered in Moscow. The site says the business is now Sber2B; that Sber2B is in the Sberbank group is not stated in the cited sources, so the owner is presumed."
+notes: "Operator named in the insales.ru footer (OGRN 1117746506514, INN 7714843760), registered in Moscow. Sber announced on 1 July 2021 that it had closed the purchase of 80% of InSales; the insales.ru site now says the business is part of Sber2B."
 sources:
   - url: https://www.insales.ru/
     updated_at: 2026-12-02

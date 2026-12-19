@@ -11,22 +11,17 @@ dependencies:
   - org: aws
     role: hosting
     data: content
-    sources: [{ url: "https://www.sage.com/en-gb/trust-security/privacy/customer-due-diligence/", updated_at: 2026-12-17 }]
+    sources: [{ url: "https://web.archive.org/web/20251013100105/https://www.sage.com/en-gb/trust-security/privacy/customer-due-diligence/", updated_at: 2025-10-13 }]
   - org: cloudflare
     role: cdn
     data: content
     notes: Listed as a sub-processor for Sage Business Cloud Accounting (USA).
-    sources: [{ url: "https://www.sage.com/en-gb/trust-security/privacy/customer-due-diligence/", updated_at: 2026-12-17 }]
+    sources: [{ url: "https://web.archive.org/web/20251013100105/https://www.sage.com/en-gb/trust-security/privacy/customer-due-diligence/", updated_at: 2025-10-13 }]
   - org: pendo
     role: analytics
     data: metadata
     notes: Listed as a sub-processor for Sage Business Cloud Accounting (USA).
-    sources: [{ url: "https://www.sage.com/en-gb/trust-security/privacy/customer-due-diligence/", updated_at: 2026-12-17 }]
-  - org: sendgrid
-    role: email-delivery
-    data: content
-    notes: Twilio SendGrid listed as a sub-processor for Sage Business Cloud Accounting (USA).
-    sources: [{ url: "https://www.sage.com/en-gb/trust-security/privacy/customer-due-diligence/", updated_at: 2026-12-17 }]
+    sources: [{ url: "https://web.archive.org/web/20251013100105/https://www.sage.com/en-gb/trust-security/privacy/customer-due-diligence/", updated_at: 2025-10-13 }]
 encryption: unknown
 open_source: none
 data_export: unknown
@@ -35,8 +30,6 @@ sources:
   - url: https://web.archive.org/web/20251013100105/https://www.sage.com/en-gb/trust-security/privacy/customer-due-diligence/
     updated_at: 2025-10-13
     note: archived snapshot
-  - url: https://www.sage.com/en-gb/trust-security/privacy/customer-due-diligence/
-    updated_at: 2026-12-17
   - url: https://en.wikipedia.org/wiki/Sage_Accounting
     updated_at: 2026-12-19
-notes: "Hosting is set by the customer's country, not chosen. The UK due-diligence page  lists Sage Business Cloud Accounting on AWS with data hosted in Ireland (Amazon Web Services, Inc., USA, hosting in Ireland), and also lists Cloudflare, Pendo, Postmark (email) and Twilio SendGrid (all USA) as sub-processors. The Canada, South Africa and US pages list AWS hosting in the USA."
+notes: "Hosting is set by the customer's country, not chosen. The UK due-diligence page  lists Sage Business Cloud Accounting on AWS with data hosted in Ireland (Amazon Web Services, Inc., USA, hosting in Ireland), and also lists Cloudflare, Pendo, Postmark (email), Stripe (payments) and Twilio (messaging) (all USA) as sub-processors. The Canada, South Africa and US pages list AWS hosting in the USA."

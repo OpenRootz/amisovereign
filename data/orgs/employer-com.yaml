@@ -1,10 +1,14 @@
 id: employer-com
-name: Employer.com
+name: "Employer.com, Inc."
 country: US
 kind: company
 website: https://www.employer.com
-notes: "HR/payroll company headquartered in San Francisco (TechCrunch, Wikipedia); legal entity name not stated in its press release."
+notes: 'HR/payroll company headquartered in San Francisco (TechCrunch, Wikipedia); the website footer reads "© 2026 Employer.com, Inc. Employer.com is a MainStreet company." with the address 2261 Market St. #5056, San Francisco, CA 94114. The privacy policy names "MainStreet USA Inc., Recruiter.com Ventures Inc. (dba Employer.com) and our affiliates" as the group. The state of incorporation is not stated in the cited sources.'
 sources:
+  - url: https://www.employer.com/
+    updated_at: 2026-12-19
+  - url: https://www.employer.com/privacy
+    updated_at: 2026-12-19
   - url: https://www.bench.co/press-release
     updated_at: 2026-11-26
   - url: https://techcrunch.com/2024/12/30/bench-to-be-acquired-after-abruptly-shutting-down

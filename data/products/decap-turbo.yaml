@@ -14,19 +14,34 @@ dependencies:
     role: hosting
     data: content
     notes: Authentication and application database, hosted in the EU (Ireland).
+    sources:
+      - url: https://decapcms.org/turbo/privacy/
+        updated_at: 2026-12-19
   - org: netlify
     role: hosting
     data: content
     notes: Hosts the application and sees every request.
+    sources:
+      - url: https://decapcms.org/turbo/privacy/
+        updated_at: 2026-12-19
   - org: brevo
     role: email-delivery
     data: metadata
+    sources:
+      - url: https://decapcms.org/turbo/privacy/
+        updated_at: 2026-12-19
   - org: anthropic
     role: support
     data: metadata
+    sources:
+      - url: https://decapcms.org/turbo/privacy/
+        updated_at: 2026-12-19
   - org: paddle
     role: payments
     data: none
+    sources:
+      - url: https://decapcms.org/turbo/privacy/
+        updated_at: 2026-12-19
 encryption: at-rest
 open_source: none
 self_hostable: false
@@ -39,6 +54,6 @@ sources:
   - url: https://decapcms.org/turbo/terms/
     updated_at: 2026-12-17
   - url: https://decapcms.org/turbo/privacy/
-    updated_at: 2026-12-17
+    updated_at: 2026-12-19
   - url: https://decapcms.org/turbo/dpa/
     updated_at: 2026-12-17

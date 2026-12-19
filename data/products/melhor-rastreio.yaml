@@ -3,7 +3,7 @@ name: "Melhor Rastreio"
 categories: [shipping]
 types: [parcel-tracking]
 kind: service
-operator: melhor-envio
+operator: lwsa
 website: https://www.melhorrastreio.com.br
 description: "Parcel tracking across Brazilian carriers, linked to Melhor Envio."
 hosting: []
@@ -12,8 +12,10 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Melhor Envio describes Melhor Rastreio as a parcel-tracking tool developed by Melhor Envio. The cited sources do not say where customer data is stored."
+notes: "The Melhor Envio terms of use name the contracting party as LWSA S/A - Melhor Envio (CNPJ 02.351.877/0013-96, a branch number of the LWSA CNPJ 02.351.877). Melhor Envio describes Melhor Rastreio as a parcel-tracking tool developed by Melhor Envio. The cited sources do not say where customer data is stored."
 sources:
+  - url: https://melhorenvio.com.br/termos-de-uso
+    updated_at: 2026-12-19
   - url: https://melhorenvio.com.br/blog/sobre-nos/o-que-e-o-melhor-rastreio-e-como-acompanhar-o-frete-pelo-melhor-envio/
     updated_at: 2026-12-17
   - url: https://www.melhorenvio.com.br/

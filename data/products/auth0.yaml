@@ -16,6 +16,8 @@ dependencies:
     sources:
       - url: https://en.wikipedia.org/wiki/Auth0
         updated_at: 2026-11-25
+      - url: https://auth0.com/platform/cloud-deployment
+        updated_at: 2026-12-19
 encryption: unknown
 open_source: none
 self_hostable: false
@@ -28,3 +30,5 @@ sources:
     updated_at: 2026-11-25
   - url: https://en.wikipedia.org/wiki/Auth0
     updated_at: 2026-11-25
+  - url: https://auth0.com/platform/cloud-deployment
+    updated_at: 2026-12-19

@@ -12,10 +12,12 @@ encryption: unknown
 open_source: none
 data_export: unknown
 self_hostable: false
-notes: "Clearent now operates as Xplor Pay (per Xplor Pay pages). Xplor's privacy notice says it acts as a processor for most customer data and does not cover data processed for customers. It names data centres in the EU, UK, US, CA, AU and NZ, but these apply to personal data Xplor collects, not to customer data it processes for merchants, so hosting is not recorded. No Clearent data-centre or sub-processor list is published, and no public source gives a hosting region."
+notes: "Clearent now operates as Xplor Pay (per Xplor Pay pages, which show Clearent, LLC as the legal name and say Xplor Pay was Clearent until July 2025). A 2021 release announced the merger of Clearent and TSG to form Xplor; a page naming Clearent, LLC as a subsidiary of Xplor Technologies, LLC is not among the cited sources. Xplor's privacy notice says it acts as a processor for most customer data and does not cover data processed for customers. It names data centres in the EU, UK, US, CA, AU and NZ, but these apply to personal data Xplor collects, not to customer data it processes for merchants, so hosting is not recorded. No Clearent data-centre or sub-processor list is published, and no public source gives a hosting region."
 sources:
-  - url: https://pitchbook.com/profiles/company/128396-17
-    updated_at: 2026-11-25
+  - url: https://xplorpay.com/
+    updated_at: 2026-12-19
+  - url: https://www.prnewswire.com/news-releases/tsg-and-clearent-merge-to-form-xplor-a-global-platform-integrating-software-payments-and-commerce-enabling-solutions-301235641.html
+    updated_at: 2026-12-19
   - url: https://xplorpay.com/?p=103
     updated_at: 2026-11-26
   - url: https://xplor.com/?p=470

@@ -6,7 +6,7 @@ kind: service
 operator: tilda-platform-cloud-services
 website: https://tilda.cc
 description: Hosted website builder for landing pages and small sites.
-hosting: [DE, US]
+hosting: [DE, FI, US]
 dependencies:
   - org: hetzner
     role: hosting
@@ -22,9 +22,11 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "EU storage is inferred from the Hetzner dependency (Germany), not stated exactly. Contracting party is a UAE entity (Dubai) under English law. Tilda Publishing JSC (Russian registration) appears in the same group's Tilda Education terms and RIPE records; the group's ownership is unresolved. Support processing also occurs in Kazakhstan."
+notes: "The security page says the main servers are located in Germany and Finland and names Hetzner and Amazon Web Services as data center providers. The privacy policy names Hetzner for storage of personal data on servers and the United States for storage and backup of users' projects. Contracting party is a UAE entity (Dubai) under English law. Tilda Publishing JSC (Russian registration) appears in the same group's Tilda Education terms and RIPE records; the group's ownership is unresolved. Support processing also occurs in Kazakhstan."
 sources:
   - url: https://tilda.cc/terms/
     updated_at: 2026-11-25
   - url: https://tilda.cc/privacy
     updated_at: 2026-11-25
+  - url: https://tilda.cc/lp/security/
+    updated_at: 2026-12-19

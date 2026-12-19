@@ -7,7 +7,7 @@ kind: service
 operator: seismic-software
 website: https://www.seismic.com
 description: Sales and marketing enablement platform; merged with Highspot in August 2026.
-hosting: [US, CA, NL, GB, AU]
+hosting: [US, CA, NL, GB, AU, DE, CH, JP]
 hosting_mode: customer-choice
 dependencies:
   - org: microsoft
@@ -18,10 +18,10 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Hosting regions and sub-processors are not documented in a privacy page. Highspot merged into Seismic on 2026-08-18; the Highspot product is listed under Seismic brands. Ownership by Permira-advised funds per GeekWire. Security whitepaper (2023): the service is hosted on Microsoft Azure regions in the US, Canada, Western Europe (Azure West Europe, Netherlands), the UK and Australia, and customers store data in their preferred region; a few IBM Cloud and Google Cloud regions are also listed."
+notes: "Hosting regions and sub-processors are not documented in a privacy page. Highspot merged into Seismic on 2026-08-18; the Highspot product is listed under Seismic brands. Ownership by Permira-advised funds per GeekWire. Security whitepaper (2023): the service is hosted on Microsoft Azure regions in the US, Canada, Western Europe (Azure West Europe, Netherlands), Germany West Central, Switzerland North, the UK and Australia, customers choose their tenant location at onboarding and can store data in their preferred region; IBM Cloud (US East, Tokyo) and Google Cloud (US West) regions are also listed."
 sources:
-  - url: "https://www.geekwire.com/2026/seismic-completes-highspot-merger-says-seattle-will-remain-an-rd-location/"
-    updated_at: 2026-11-25
+  - url: "https://web.archive.org/web/20261206211028/https://www.geekwire.com/2026/seismic-completes-highspot-merger-says-seattle-will-remain-an-rd-location/"
+    updated_at: 2026-12-06
   - url: "https://www.permira.com/news-and-insights/announcements/seismic-completes-merger-with-highspot-to-create-a-new-leader-in-go-to-market-performance"
     updated_at: 2026-11-25
   - url: "https://learn.seismic.com/rs/217-LXS-149/images/24_Seismic_Content-Whitepaper-Security-and-Compliance_FinServ-Feb-26-2023.pdf?version=0"

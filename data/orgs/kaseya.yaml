@@ -1,11 +1,16 @@
 id: kaseya
-name: Kaseya Limited
+name: Kaseya Inc.
+aliases: [Kaseya]
 country: US
 kind: company
 owners:
   - { org: insight-partners, share: "majority" }
 website: https://www.kaseya.com
-notes: "Headquarters Miami, Florida. Insight Partners majority owner since 2013 per Wikipedia; Datto acquired 2022. Legal jurisdiction of Kaseya Limited not confirmed."
+notes: "Headquarters Miami, Florida. Insight Partners majority owner since 2013 per Wikipedia; Datto acquired 2022. The Kaseya Master Agreement names Kaseya US, LLC as the contracting entity for customers with a US billing address and Kaseya Limited for customers in other countries not listed (separate entities for Australia, Canada, Germany, India, the Netherlands and the UK); the website terms are issued by Kaseya Inc. (recorded here) and governed by Delaware law with courts in Miami-Dade County, Florida; the notice address is 333 SE 2nd Avenue, 35th Floor, Miami, Florida. The country of incorporation of Kaseya Limited is not stated in the cited sources; US is recorded on the basis of the Kaseya Inc. website terms and the Miami headquarters."
 sources:
   - url: https://en.wikipedia.org/wiki/Kaseya
-    updated_at: 2026-11-25
+    updated_at: 2026-12-19
+  - url: https://www.kaseya.com/legal/kaseya-master-agreement/
+    updated_at: 2026-12-19
+  - url: https://www.kaseya.com/legal/website-terms-of-use/
+    updated_at: 2026-12-19

@@ -5,7 +5,7 @@ kind: service
 operator: pagerduty
 website: https://www.pagerduty.com
 description: Incident response and on-call alerting platform.
-hosting: [US, DE]
+hosting: [US, DE, IE]
 hosting_mode: customer-choice
 dependencies:
   - org: aws
@@ -20,7 +20,7 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Customers choose a US or EU service region. The EU primary hosting facility is in Frankfurt, Germany, on AWS per the 2021 press release. Sub-processor locations vary by service region."
+notes: "Customers choose a US or EU service region. The EU primary hosting facility is in Frankfurt, Germany, on AWS per the 2021 press release. The sub-processor list gives the AWS locations as the United States, Germany and Ireland, and says the sub-processor location depends on the service region chosen."
 sources:
   - url: https://www.pagerduty.com/subprocessors
     updated_at: 2026-11-25

@@ -4,13 +4,16 @@ country: FR
 kind: company
 owners:
   - org: wingify
-    share: "presumed majority (combination with Wingify announced Jan 2026, subject to closing; Everstone to keep majority control per TechCrunch; closing not confirmed)"
-    certainty: presumed
+    share: "majority (stake not stated; Wingify states that VWO and AB Tasty are now one company under the Wingify brand)"
     sources:
+      - url: https://wingify.com/news/vwo-and-ab-tasty-unite-as-wingify/
+        updated_at: 2026-12-19
+      - url: https://wingify.com/news/vwo-and-ab-tasty-combine/
+        updated_at: 2026-12-19
       - url: https://techcrunch.com/2026/01/20/everstone-combines-wingify-ab-tasty-for-100m-digital-experience-optimization-platform/
         updated_at: 2026-12-01
 website: https://www.abtasty.com
-notes: "French SAS; the legal notice on the AB Tasty site names AB Tasty SAS with head office at 3 impasse de la Planchette, 75003 Paris. Sources differ on whether AB Tasty was acquired by Wingify or combined under Everstone; the press reports are the only basis."
+notes: "French SAS; the legal notice on the AB Tasty site names AB Tasty SAS with head office at 3 impasse de la Planchette, 75003 Paris. Wingify announced the combination of VWO and AB Tasty in January 2026 (backed by Everstone Capital) and states that the merger has taken place; the stake held in AB Tasty SAS is not stated in the cited sources."
 sources:
   - url: https://techcrunch.com/2026/01/20/everstone-combines-wingify-ab-tasty-for-100m-digital-experience-optimization-platform/
     updated_at: 2026-12-01

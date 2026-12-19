@@ -1,9 +1,14 @@
 id: insight-partners
-name: Insight Partners
+name: "Insight Venture Management, LLC"
+aliases: [Insight Partners]
 country: US
 kind: company
 website: https://www.insightpartners.com
-notes: New York-based private equity and venture capital firm.
+notes: "New York-based private equity and venture capital firm. The website privacy policy and terms are issued by Insight Venture Management, LLC, 1114 Avenue of the Americas, 36th Floor, New York, NY 10036."
 sources:
   - url: https://en.wikipedia.org/wiki/Insight_Partners
     updated_at: 2026-11-25
+  - url: https://www.insightpartners.com/privacy-policy/
+    updated_at: 2026-12-19
+  - url: https://www.insightpartners.com/terms-of-use/
+    updated_at: 2026-12-19

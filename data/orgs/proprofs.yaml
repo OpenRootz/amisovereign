@@ -1,8 +1,14 @@
 id: proprofs
-name: "ProProfs"
+name: "Batia Infotech"
+aliases: ["ProProfs"]
+country: US
 kind: company
 website: https://www.picreel.com
-notes: "The sources name the company but not its country of incorporation."
+notes: "The ProProfs terms of service and privacy notice name Batia Infotech (3101 Ocean Park Blvd Ste 100 PMB 187, Santa Monica, California) as the company behind ProProfs and its listed sites, including Picreel.com. No legal form or owner is stated in the cited sources."
 sources:
   - url: https://www.picreel.com/
     updated_at: 2026-12-14
+  - url: https://www.proprofs.com/policies/terms/
+    updated_at: 2026-12-19
+  - url: https://www.proprofs.com/policies/privacy/
+    updated_at: 2026-12-19

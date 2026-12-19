@@ -3,7 +3,11 @@ name: InMobi Pte Ltd
 country: SG
 kind: company
 website: https://www.inmobi.com
-notes: Singapore incorporated (reg. 200811408G per a company profile, not an official registry record). Operational centre in Bengaluru, India. Acquired Quantcast Choice in August 2023. Parent not determined.
+notes: Singapore incorporated (reg. 200811408G per a company profile, not an official registry record). Operational centre in Bengaluru, India. Acquired Quantcast Choice in August 2023. Parent not determined. The privacy policy defines InMobi as InMobi Pte. Ltd. and its subsidiaries and names InMobi as controller; it gives no address for that entity. The consent-platform terms name a separate entity, InMobi Technology Services Pte. Ltd., with its registered office at 160 Robinson Road, #19-08, SBF Center, Singapore 068914.
 sources:
   - url: https://inmobi.com/company/press/inmobi-acquires-quantcast-choice-to-enhance-frictionless-consent-management-for-publishers
     updated_at: 2026-11-25
+  - url: https://www.inmobi.com/privacy-policy
+    updated_at: 2026-12-19
+  - url: https://www.inmobi.com/cmp-terms
+    updated_at: 2026-12-19

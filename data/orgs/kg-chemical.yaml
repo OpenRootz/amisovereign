@@ -1,8 +1,12 @@
 id: kg-chemical
 name: KG Chemical Corporation
+aliases: ["케이지케미칼 주식회사"]
 country: KR
 kind: company
-notes: "Largest shareholder of KG Inicis (about 41% per a secondary source; undated). Wikipedia calls it the KG Group core company and de facto parent. Not confirmed by a primary filing."
+website: https://www.kgchem.co.kr
+notes: "The company site gives the Korean name 케이지케미칼 주식회사 and the address 322 Dangwol-ro, Onsan-eup, Ulju-gun, Ulsan. Largest shareholder of KG Inicis (about 41% per a secondary source; undated). Wikipedia calls it the KG Group core company and de facto parent. Not confirmed by a primary filing."
 sources:
   - url: https://en.wikipedia.org/wiki/KG_Group
     updated_at: 2026-12-02
+  - url: https://www.kgchem.co.kr
+    updated_at: 2026-12-19

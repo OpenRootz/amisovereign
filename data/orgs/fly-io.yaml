@@ -3,8 +3,10 @@ name: Fly.io, Inc.
 country: US
 kind: company
 website: https://fly.io
-notes: "Entity name from the Data Privacy Framework notice. Country US inferred from stored-in-US privacy statement; HQ not confirmed."
+notes: "Entity name from the Data Privacy Framework notice. The terms of service name Fly.io, Inc. and give its DMCA agent address as 2261 Market Street #4990, San Francisco, CA 94114; state of incorporation is not stated in the cited sources."
 sources:
+  - url: https://fly.io/legal/terms-of-service/
+    updated_at: 2026-12-19
   - url: https://fly.io/legal/data-privacy-framework/
     updated_at: 2026-11-25
   - url: https://fly.io/legal/privacy-policy/

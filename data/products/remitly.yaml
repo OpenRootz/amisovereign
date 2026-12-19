@@ -10,7 +10,7 @@ dependencies:
   - org: aws
     role: hosting
     data: content
-    sources: [{ url: "https://ir.remitly.com/static-files/d82354f4-cfc3-453c-b3cd-a68f0e31a47c", updated_at: 2026-11-26 }]
+    sources: [{ url: "https://www.sec.gov/Archives/edgar/data/1782170/000178217023000010/rely-20221231.htm", updated_at: 2026-12-19 }]
 encryption: unknown
 open_source: none
 self_hostable: false
@@ -21,5 +21,5 @@ sources:
     updated_at: 2026-11-25
   - url: "https://en.wikipedia.org/wiki/Remitly"
     updated_at: 2026-11-25
-  - url: "https://ir.remitly.com/static-files/d82354f4-cfc3-453c-b3cd-a68f0e31a47c"
-    updated_at: 2026-11-26
+  - url: "https://www.sec.gov/Archives/edgar/data/1782170/000178217023000010/rely-20221231.htm"
+    updated_at: 2026-12-19

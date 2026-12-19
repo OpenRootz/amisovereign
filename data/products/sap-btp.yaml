@@ -14,5 +14,5 @@ data_export: unknown
 notes: "Hosting regions depend on the chosen hyperscaler and region. SAP's BTP sub-processor list is published behind an SAP support login, and no public source gives data-centre countries for BTP, so hosting is not recorded."
 dependencies: []
 sources:
-  - url: https://www.sap.com/about/trust-center/data-center.html
-    updated_at: 2026-12-01
+  - url: https://web.archive.org/web/20260930062942/https://www.sap.com/about/trust-center/data-center.html
+    updated_at: 2026-09-30

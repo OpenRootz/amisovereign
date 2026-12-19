@@ -22,10 +22,6 @@ self_hostable: true
 data_export: unknown
 notes: "Cloud-first positioning; on-premise and private-cloud deployments are offered per Sage's pages. Sage's UK customer due diligence page lists 'Sage X3 | Amazon Web Services, Inc | USA | Ireland | Data hosting and cloud infrastructure', and the US page gives USA as hosting location; the hosting region depends on the Sage country entity. Third-party hosts (e.g. Cloud at Work) also operate X3, outside Sage's own SaaS."
 sources:
-  - url: https://www.sage.com/en-gb/sage-business-cloud/sage-x3/industry/
-    updated_at: 2026-11-25
-  - url: https://www.sage.com/en-us/sage-business-cloud/x3/
-    updated_at: 2026-11-25
   - url: https://web.archive.org/web/20250915123940/https://www.sage.com/en-us/trust-security/privacy/customer-due-diligence/
     updated_at: 2025-09-15
   - url: https://web.archive.org/web/20251013100105/https://www.sage.com/en-gb/trust-security/privacy/customer-due-diligence/

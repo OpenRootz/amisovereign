@@ -7,15 +7,15 @@ kind: service
 operator: technologyone
 website: https://www.technologyone.com
 description: Enterprise ERP software delivered as a cloud service by TechnologyOne Limited of Brisbane.
-hosting: [AU]
+hosting: [AU, GB, DE]
 dependencies: []
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Sub-processor page reportedly lists processing in Australia and the UK, and a Computerworld NZ report says NZ customer data is stored in Australia. Hosting kept to AU; UK unconfirmed. Data centre names not published in the cited sources."
+notes: "The sub-processor list names the infrastructure providers with their processing locations: Amazon Web Services (Australia and United Kingdom), Microsoft Azure (Australia, United Kingdom and Germany) and ServiceNow (Australia and United Kingdom), so hosting is AU, GB and DE. Data centre names are not published in the cited sources."
 sources:
-  - url: https://www.technology1.com/privacy-policy/technologyone-sub-processors
-    updated_at: 2026-11-25
+  - url: https://web.archive.org/web/20260409104147/https://www.technology1.com/privacy-policy/technologyone-sub-processors
+    updated_at: 2026-04-09
   - url: https://en.wikipedia.org/wiki/TechnologyOne
     updated_at: 2026-11-25

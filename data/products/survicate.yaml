@@ -16,7 +16,7 @@ dependencies:
   - org: openai
     role: ai
     data: content
-    sources: [{ url: https://survicate.com/privacy-policy/, updated_at: 2026-11-25 }]
+    sources: [{ url: https://survicate.com/data-processing-agreement/, updated_at: 2026-12-19 }]
 encryption: unknown
 open_source: none
 self_hostable: false
@@ -27,3 +27,5 @@ sources:
     updated_at: 2026-11-25
   - url: "https://survicate.com/security/"
     updated_at: 2026-11-26
+  - url: https://survicate.com/data-processing-agreement/
+    updated_at: 2026-12-19

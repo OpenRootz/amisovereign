@@ -14,8 +14,8 @@ dependencies:
     role: hosting
     data: content
     sources:
-      - url: https://www.autodesk.com/blogs/construction/?p=20789
-        updated_at: 2026-11-25
+      - url: https://construction.autodesk.com/resources/guides/acc-security-whitepaper/
+        updated_at: 2026-12-19
 encryption: at-rest
 open_source: none
 self_hostable: false
@@ -23,8 +23,8 @@ data_export: unknown
 notes: "Regional storage options (US, EU, Australia, UK, Germany, Canada, India, Japan; some products fewer). Personal and identity data stay in the US. PlanGrid was acquired by Autodesk in 2018 and sold as Autodesk Build."
 sources:
   - url: https://help.autodesk.com/cloudhelp/ENG/Docs-About-ACC/files/Regional_Data_Storage.html
-    updated_at: 2026-11-25
-  - url: https://www.autodesk.com/blogs/construction/?p=20789
-    updated_at: 2026-11-25
+    updated_at: 2026-12-19
+  - url: https://construction.autodesk.com/resources/guides/acc-security-whitepaper/
+    updated_at: 2026-12-19
   - url: "https://en.wikipedia.org/wiki/Autodesk"
     updated_at: 2026-12-19

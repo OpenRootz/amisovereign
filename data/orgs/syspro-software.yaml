@@ -4,7 +4,8 @@ country: ZA
 kind: company
 owners:
   - org: advent-international
-    share: "majority"
+    share: "presumed majority (Advent announced a definitive agreement in August 2024 to acquire a majority ownership stake; no closing announcement cited)"
+    certainty: presumed
     sources:
       - url: https://www.adventinternational.com/news/advent-international-to-invest-in-syspro-a-global-provider-of-manufacturing-and-distribution-software-to-enhance-innovation-and-growth/
         updated_at: 2026-12-17

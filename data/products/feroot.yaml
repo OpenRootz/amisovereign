@@ -5,13 +5,13 @@ kind: service
 operator: feroot-security-inc
 website: https://www.feroot.com
 description: Client-side security platform that detects and blocks malicious or unauthorised third-party scripts on websites.
-hosting: [CA, US]
+hosting: []
 dependencies: []
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Privacy policy says personal information may be maintained and processed in the US and Canada by Feroot and its service providers. Sub-processors not named."
+notes: "Privacy policy says personal information may be maintained and processed in the US and Canada by Feroot and its service providers. Storage location is not stated in the cited sources. Sub-processors not named."
 sources:
   - url: https://feroot.com/privacy-policy/
     updated_at: 2026-12-01

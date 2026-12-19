@@ -12,6 +12,11 @@ dependencies:
     role: sync
     data: content
     notes: Gmail accounts and Gmailify-linked outside accounts sync through Google services.
+    sources:
+      - url: https://apps.apple.com/gb/app/gmail/id422689480
+        updated_at: 2026-12-19
+      - url: https://support.google.com/mail/answer/6304825
+        updated_at: 2026-12-19
 encryption: transport
 open_source: none
 self_hostable: false

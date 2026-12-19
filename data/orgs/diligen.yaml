@@ -1,9 +1,11 @@
 id: diligen
-name: Diligen
+name: Diligen Inc.
 country: CA
 kind: company
 website: https://www.diligen.com
-notes: "Toronto address on the website footer. Legal entity name and ownership not confirmed."
+notes: "The privacy policy names Diligen Inc. as the contracting company and gives 123 Edward Street, 2nd Floor, Toronto, ON as the contact address; the website footer shows the same Toronto address. Ownership not stated in the cited sources."
 sources:
+  - url: https://www.diligen.com/privacypolicy
+    updated_at: 2026-12-19
   - url: https://www.diligen.com/
     updated_at: 2026-11-25

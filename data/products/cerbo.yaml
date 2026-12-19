@@ -8,7 +8,7 @@ website: https://www.cerbo.com
 description: Cloud EHR and practice management software for functional medicine, direct primary care and cash-based practices.
 hosting: []
 dependencies: []
-notes: "Operator is MD HQ, LLC, owner of the CERBO trademark. Sources disagree on the HQ address (Portland, Oregon in both). Cerbo's support article says it moved clinics off an original hosting provider from January 2024, naming neither provider. Hosting locations are not documented in public sources."
+notes: "Operator is MD HQ, LLC, owner of the CERBO trademark. Sources disagree on the HQ address (Portland, Oregon in both). Cerbo's support article says it moved clinics off an original hosting provider from January 2024, naming neither provider. The Cerbo website's terms of use are an agreement with CerboOM, LLC (Delaware law), which offers Cerbo and OptiMantra, and its privacy policy names Cerbo, LLC with its parent CerboOM, LLC (Nashville, Tennessee address). Hosting locations are not documented in public sources."
 encryption: unknown
 open_source: none
 self_hostable: false
@@ -18,3 +18,7 @@ sources:
     updated_at: 2026-11-25
   - url: https://web.archive.org/web/20250910165744/https://mdhq.freshdesk.com/support/solutions/articles/8000119802-data-loss-q-a
     updated_at: 2025-09-10
+  - url: https://www.cer.bo/terms-of-use/
+    updated_at: "2026-12-19"
+  - url: https://www.cer.bo/privacy-policy/
+    updated_at: "2026-12-19"

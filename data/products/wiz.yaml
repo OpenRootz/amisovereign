@@ -22,8 +22,8 @@ self_hostable: false
 data_export: unknown
 notes: "Owned by Alphabet (Google) since March 2026 per Wikipedia. The trust portal names AWS as infrastructure and describes cross-regional disaster recovery without naming regions. The Wiz security addendum on legal.wiz.io (vendor's own contract addendum) says the platform is hosted on AWS, Wiz offers hosting in several locations including the US, the EU and the UK, and the customer may request the region before the tenant is created; the list says 'including', so it is not exhaustive. A third-party copy of Wiz's data-retention policy lists US, EU, UK, Canada, Australia, India, UAE and Israel, and a summary of the Wiz FAQ lists further countries (CA, AU, IN, AE, JP, IL); neither is confirmed by the vendor. Wiz's blog says it supports the AWS European Sovereign Cloud. The sub-processor list is available only on request. Hosting countries are not confirmed by the vendor."
 sources:
-  - url: https://legal.wiz.io/legal
-    updated_at: 2026-11-26
+  - url: https://web.archive.org/web/20261130172130/https://legal.wiz.io/legal
+    updated_at: 2026-11-30
   - url: https://en.wikipedia.org/wiki/Wiz_(company)
     updated_at: 2026-11-25
   - url: https://www.wiz.io/trust-center

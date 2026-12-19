@@ -12,7 +12,7 @@ dependencies:
   - org: aws
     role: hosting
     data: content
-    sources: [{ url: "https://docs.coveo.com/en/3141/", updated_at: 2026-11-26 }]
+    sources: [{ url: "https://docs.coveo.com/en/3141/", updated_at: 2026-11-26 }, { url: "https://docs.coveo.com/en/2976/", updated_at: 2026-12-19 }]
 encryption: unknown
 open_source: none
 self_hostable: false
@@ -24,6 +24,6 @@ sources:
   - url: "https://en.wikipedia.org/wiki/Coveo"
     updated_at: 2026-11-25
   - url: "https://docs.coveo.com/en/2976/"
-    updated_at: 2026-11-26
+    updated_at: 2026-12-19
   - url: "https://docs.coveo.com/en/3141/"
     updated_at: 2026-11-26

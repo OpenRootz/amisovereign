@@ -4,15 +4,16 @@ country: US
 kind: company
 owners:
   - org: celonis
-    share: "presumed parent (Make privacy notice is issued on behalf of Celonis Inc., the headquarters Celonis SE and all subsidiaries; stake not stated)"
-    certainty: presumed
+    share: "majority (stake not stated; the Celonis hiring privacy notice names Celonis Inc as a Celonis subsidiary)"
     sources:
-      - url: https://www.make.com/en/privacy-notice
-        updated_at: 2026-12-17
+      - url: https://careers.celonis.com/legal/privacy-notice
+        updated_at: 2026-12-19
 website: https://www.celonis.com
-notes: US company in New York, named as the entity behind Make in the Make privacy notice. The notice is issued on behalf of Celonis Inc., the headquarters Celonis SE and all subsidiaries; that Celonis SE holds Celonis Inc. directly is not stated, so the parent link is presumed.
+notes: "US company in New York, named as the entity behind Make in the Make privacy notice. The Celonis hiring privacy notice refers to Celonis SE and the Celonis subsidiary responsible for the processing (e.g. Celonis Inc); Celonis SE's stake in Celonis Inc. is not stated."
 sources:
   - url: https://www.make.com/en/privacy-notice
     updated_at: 2026-12-17
   - url: https://www.make.com/privacy-notice
     updated_at: 2026-12-18
+  - url: https://careers.celonis.com/legal/privacy-notice
+    updated_at: 2026-12-19

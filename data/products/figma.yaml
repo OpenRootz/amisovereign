@@ -7,7 +7,7 @@ kind: service
 operator: figma
 website: https://www.figma.com
 description: Browser-based collaborative interface design and whiteboarding tool (Figma and FigJam).
-hosting: [US, DE, IE]
+hosting: [US, DE, IE, AU, IN, BR, JP, CA]
 hosting_mode: customer-choice
 dependencies:
   - org: aws
@@ -20,7 +20,7 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: Default storage is the United States. EU hosting is limited to Enterprise plans and covers only part of file data (not comments, plugins, file names, fonts or thumbnails per current help article); the EU region runs on AWS eu-central-1 with eu-west-1 for data recovery. Sub-processor list also names Cloudflare, Snowflake, Datadog and others.
+notes: "Default storage is the United States. Localized file hosting is for Enterprise plans and covers only part of file data (not comments, plugins, file names, fonts or thumbnails per current help article). The help article lists AWS regions with primary and data-recovery regions: US (us-west-2, us-east-1), EU (eu-central-1, eu-west-1), Australia (ap-southeast-2, ap-southeast-4), India (ap-south-1, ap-south-2), Brazil (sa-east-1, us-east-1), Japan (ap-northeast-1, ap-northeast-3) and Canada (ca-central-1, ca-west-1). Sub-processor list also names Cloudflare, Snowflake, Datadog and others."
 sources:
   - url: https://www.figma.com/legal/privacy/
     updated_at: 2026-11-25

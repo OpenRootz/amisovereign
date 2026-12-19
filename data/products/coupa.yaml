@@ -12,12 +12,12 @@ dependencies:
   - org: aws
     role: hosting
     data: content
-    sources: [{ url: "https://get.coupa.com/rs/950-OLU-185/images/CoupaPlatformSecurityArchitectureWhitePaper-July2024.pdf?version=0", updated_at: 2026-11-26 }]
+    sources: [{ url: "https://get.coupa.com/rs/950-OLU-185/images/CoupaPlatformSecurityArchitectureWhitePaper-July2024.pdf?version=0", updated_at: 2026-11-26 }, { url: "https://web.archive.org/web/20250803060530/https://compass.coupa.com/en-us/trust/data-privacy/quick-guide-subprocessors", updated_at: 2025-08-03 }]
   - org: microsoft
     role: hosting
     data: content
     notes: "InvoiceSmash and OpenAI-based features run on Microsoft Azure in the same region (security whitepaper, July 2024)."
-    sources: [{ url: "https://get.coupa.com/rs/950-OLU-185/images/CoupaPlatformSecurityArchitectureWhitePaper-July2024.pdf?version=0", updated_at: 2026-12-17 }]
+    sources: [{ url: "https://get.coupa.com/rs/950-OLU-185/images/CoupaPlatformSecurityArchitectureWhitePaper-July2024.pdf?version=0", updated_at: 2026-12-17 }, { url: "https://web.archive.org/web/20250803060530/https://compass.coupa.com/en-us/trust/data-privacy/quick-guide-subprocessors", updated_at: 2025-08-03 }]
 encryption: unknown
 open_source: none
 self_hostable: false
@@ -28,7 +28,7 @@ sources:
     updated_at: 2026-11-25
   - url: "https://get.coupa.com/rs/950-OLU-185/images/CoupaPlatformSecurityArchitectureWhitePaper-July2024.pdf?version=0"
     updated_at: 2026-11-26
-  - url: "https://compass.coupa.com/en-us/trust/data-privacy/quick-guide-subprocessors"
-    updated_at: 2026-11-26
+  - url: "https://web.archive.org/web/20250803060530/https://compass.coupa.com/en-us/trust/data-privacy/quick-guide-subprocessors"
+    updated_at: 2025-08-03
   - url: https://en.wikipedia.org/wiki/Coupa
     updated_at: 2026-12-19

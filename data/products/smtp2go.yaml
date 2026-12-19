@@ -12,11 +12,11 @@ dependencies:
   - org: aws
     role: hosting
     data: content
-    sources: [{ url: https://support.smtp2go.com/hc/en-gb/articles/360018225773-Sub-Processor-List, updated_at: 2026-12-05 }]
+    sources: [{ url: https://web.archive.org/web/20251010065859/https://support.smtp2go.com/hc/en-gb/articles/360018225773-Sub-Processor-List, updated_at: 2025-10-10 }]
   - org: google
     role: hosting
     data: content
-    sources: [{ url: https://support.smtp2go.com/hc/en-gb/articles/360018225773-Sub-Processor-List, updated_at: 2026-12-05 }]
+    sources: [{ url: https://web.archive.org/web/20251010065859/https://support.smtp2go.com/hc/en-gb/articles/360018225773-Sub-Processor-List, updated_at: 2025-10-10 }]
 encryption: unknown
 open_source: none
 self_hostable: false
@@ -29,5 +29,5 @@ sources:
     updated_at: 2026-12-02
   - url: https://support.smtp2go.com/hc/en-gb/articles/227835308-Worldwide-Server-Locations-IP-Addresses-and-Email-Routing
     updated_at: 2026-12-05
-  - url: https://support.smtp2go.com/hc/en-gb/articles/360018225773-Sub-Processor-List
-    updated_at: 2026-12-05
+  - url: https://web.archive.org/web/20251010065859/https://support.smtp2go.com/hc/en-gb/articles/360018225773-Sub-Processor-List
+    updated_at: 2025-10-10
