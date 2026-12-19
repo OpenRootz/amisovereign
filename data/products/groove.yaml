@@ -17,9 +17,11 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Privacy policy says Groove is hosted on AWS in the United States. A full sub-processor list is linked from the policy."
+notes: 'The product is now presented as Helply ("Helply, formerly Groove") at helply.com, which serves the Groove terms and privacy policy naming Groove Networks Holding, Inc. as provider. Privacy policy says Groove is hosted on AWS in the United States. A full sub-processor list is linked from the policy.'
 sources:
   - url: https://www.groovehq.com/privacy
     updated_at: 2026-12-02
+  - url: https://helply.com/groove/privacy
+    updated_at: 2026-12-19
   - url: https://www.groovehq.com/shared-inbox
     updated_at: 2026-12-02

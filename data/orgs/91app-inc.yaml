@@ -3,9 +3,13 @@ name: 91APP Inc.
 country: "TW"
 kind: company
 website: https://www.91app.com
-notes: "Listed in Taiwan (ticker 6741). Largest holders by investing.com data: NineYi Capital about 17 percent, N-Team about 10 percent, Taiwan Mobile about 8 percent. No controlling holder identified, so no owners recorded. Legal name taken from the investor relations and market data pages."
+notes: "Listed in Taiwan (ticker 6741). Largest holders by investing.com data: NineYi Capital about 17 percent, N-Team about 10 percent, Taiwan Mobile about 8 percent. No controlling holder identified, so no owners recorded. Legal name taken from the investor relations and market data pages. The investor relations page lists the company address as 6F., No. 5, Ln. 768, Sec. 4, Bade Rd., Nangang Dist., Taipei City. The product privacy policy says 91APP is operated jointly by 91APP, Inc. and group subsidiaries including 英屬開曼群島商九一應用軟體股份有限公司台灣分公司 (a Taiwan branch of a company from the British Cayman Islands) and 九易宇軒股份有限公司; the place of incorporation of 91APP, Inc. itself is not stated in the cited sources."
 sources:
   - url: https://ir.91app.com/en
     updated_at: 2026-12-01
   - url: https://cn.investing.com/equities/91app-ownership
     updated_at: 2026-12-17
+  - url: https://91app.com/legal/privacy-policy/
+    updated_at: 2026-12-19
+  - url: https://ir.91app.com/en/company-profile.php
+    updated_at: 2026-12-19

@@ -12,7 +12,7 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Operator is named as ООО «Юни Платформа» with a Moscow address on the company's accounts page; the company says it is listed in the Russian domestic software registry. A third-party source names the privacy-policy issuer as LLC Unisender Smart, which differs from the operator recorded here. The Russian security page (unisender.com/ru/about/secured/) says data is stored in Russia, on servers of the company itself in a Tier III data centre in Moscow; no third-party hosting provider is named, so no dependency is recorded. That page names a different company from the recorded operator, so the operator is unconfirmed. A third-party profile claims Russia and Belarus, unconfirmed. Owners are not confirmed."
+notes: "The company's accounts page lists ООО «Юнисендер СМАРТ» among its partners in Russia with a Moscow address, and the terms name it as the rights holder of the Unisender software (OGRN 1227700213180). The Russian security page (unisender.com/ru/about/secured/) says all data is stored and processed in the Russian Federation, that the Unisender servers belong to ООО «Юнисендер СМАРТ» and are in a secured data centre in Moscow, and lists Tier III data centres in Russia; no third-party hosting provider is named, so no dependency is recorded. The accounts page lists ООО «Юни Платформа» as a further partner in Russia. Owners not stated in the cited sources."
 sources:
   - url: https://www.unisender.com/ru/accounts/
     updated_at: 2026-12-01

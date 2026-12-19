@@ -4,8 +4,10 @@ aliases: [LiveChat Software S.A.]
 country: PL
 kind: company
 website: https://www.text.com
-notes: Wroclaw-based, Warsaw Stock Exchange-listed (ticker TXT). Formerly LiveChat Software S.A., renamed in 2023. Per the company's investor site, an agreement of shareholders (Mariusz Ciepły, Maciej Jarzębowski and Jakub Sitarz) holds 39.3% of the votes and the free float is 43.13%; no single controlling shareholder, so no owners listed. Privacy policy names Text, Inc. (Boston, US) as controller entity.
+notes: Wroclaw-based, Warsaw Stock Exchange-listed (ticker TXT). Formerly LiveChat Software S.A., renamed in 2023. Per the company's investor site, an agreement of shareholders (Mariusz Ciepły, Maciej Jarzębowski and Jakub Sitarz) holds 39.3% of the votes and the free float is 43.13%; no single controlling shareholder, so no owners listed. Its US subsidiary Text, Inc. (Boston, US; operator of LiveChat) is listed on the company's about page and named as controller in the LiveChat privacy policy.
 sources:
+  - url: https://www.text.com/about/
+    updated_at: 2026-12-19
   - url: https://en.wikipedia.org/wiki/Text_(company)
     updated_at: 2026-11-25
   - url: https://investor.text.com/shares-issued

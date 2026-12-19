@@ -3,17 +3,13 @@ name: Minemax Pty Ltd
 country: AU
 kind: company
 owners:
-  - org: constellation-software
-    share: "presumed majority (Datamine states Minemax was acquired by Vela / Datamine in 2020; Constellation's operating-groups page lists Vela, but no page names Minemax or Datamine under Constellation)"
+  - org: datamine
+    share: "majority (stake not stated)"
     certainty: presumed
     sources:
       - url: https://docs.dataminesoftware.com/Minemax/MSM/Latest/B-Introduction-Topics/About-Minemax.htm
         updated_at: 2026-12-19
-      - url: https://en.wikipedia.org/wiki/Constellation_Software
-        updated_at: 2026-12-19
-      - url: https://www.csisoftware.com/operating-groups
-        updated_at: 2026-12-19
-notes: "Offices in Perth (Australia) and Denver (USA) per vendor and reseller pages. Registered in the Australian Business Register as an Australian private company (ABN 78 072 363 949), main business location Western Australia (postcode 6000)."
+notes: 'Datamine''s Minemax documentation says "Minemax Pty Ltd was acquired by Vela / Datamine in 2020" and carries the footer "© Copyright 2025 Datamine Corporate Ltd"; the acquiring entity is not named, so the Datamine link is presumed. Constellation Software is reached through the Datamine record. Offices in Perth (Australia) and Denver (USA) per vendor and reseller pages. Registered in the Australian Business Register as an Australian private company (ABN 78 072 363 949), main business location Western Australia (postcode 6000).'
 sources:
   - url: https://docs.dataminesoftware.com/Minemax/MSM/Latest/B-Introduction-Topics/About-Minemax.htm
     updated_at: 2026-12-19

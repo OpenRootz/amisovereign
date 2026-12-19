@@ -16,14 +16,20 @@ dependencies:
     role: hosting
     data: content
     sources: [{ url: https://conceptboard.com/cloud-hosting/, updated_at: 2026-11-30 }]
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://conceptboard.com/de/sicherheitsmassnahmen/", updated_at: 2026-12-19 }]
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Cloud hosting page says the cloud environment runs on IONOS Cloud or STACKIT at the customer's choice and is hosted in Germany. The privacy policy lists ALL-INKL for website hosting, which is not the product."
+notes: "Cloud hosting page says the cloud environment runs on IONOS Cloud or STACKIT at the customer's choice and is hosted in Germany. The security measures page names the data centres of IONOS and Amazon Web Services (AWS) in the Frankfurt, Germany region, unless otherwise agreed or documented. The privacy policy lists ALL-INKL for website hosting, which is not the product."
 sources:
   - url: https://conceptboard.com/cloud-hosting/
     updated_at: 2026-11-30
+  - url: https://conceptboard.com/de/sicherheitsmassnahmen/
+    updated_at: 2026-12-19
   - url: https://conceptboard.com/imprint/
     updated_at: 2026-11-30
   - url: https://conceptboard.com/privacy-policy/

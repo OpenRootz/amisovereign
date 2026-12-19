@@ -4,14 +4,31 @@ aliases:
   - МФ Технологии
 country: RU
 kind: company
-notes: "Holding company controlling VK. Sogaz Group bought USM's indirect stake in December 2021; Gazprombank agreed to buy Sberbank's 36 percent (Nov 2021, completion not confirmed in the source). Exact current split not sourced, so Sogaz is recorded as presumed owner."
+notes: "Holding company controlling VK (57.3% of the votes per Interfax, December 2021). Interfax reported in December 2021 that after the deals SOGAZ and Gazprom-Media Holding would each hold 45% and Rostec 10%; a later split is not stated in the cited sources, so all three links are presumed."
 owners:
   - org: sogaz
-    share: "presumed (Sogaz bought USM's indirect stake in Dec 2021; other sources report Gazprombank/Gazprom Media holdings; current split not confirmed)"
+    share: "presumed 45%, joint control with Gazprom-Media Holding (Interfax, December 2021)"
     certainty: presumed
     sources:
+      - url: https://www.interfax.ru/business/806406
+        updated_at: 2026-12-19
       - url: https://en.wikipedia.org/wiki/VK_(company)
         updated_at: 2026-12-02
+  - org: gazprom-media-holding
+    share: "presumed 45%, joint control with SOGAZ (Interfax, December 2021)"
+    certainty: presumed
+    sources:
+      - url: https://www.interfax.ru/business/806406
+        updated_at: 2026-12-19
+  - org: rostec
+    share: "presumed 10% (Interfax, December 2021)"
+    control: false
+    certainty: presumed
+    sources:
+      - url: https://www.interfax.ru/business/806406
+        updated_at: 2026-12-19
 sources:
   - url: https://en.wikipedia.org/wiki/VK_(company)
     updated_at: 2026-12-02
+  - url: https://www.interfax.ru/business/806406
+    updated_at: 2026-12-19

@@ -3,7 +3,7 @@ name: "Discuz!"
 categories: [cms]
 types: [forum]
 kind: software
-operator: tencent-technology-beijing
+operator: hefei-erdao-network-technology
 website: https://www.discuz.vip
 description: "Chinese self-hosted forum software."
 hosting: []
@@ -12,11 +12,13 @@ encryption: unknown
 open_source: none
 self_hostable: true
 data_export: unknown
-notes: "Originally developed by Comsenz, which Tencent acquired in 2010. The DiscuzX repository page states '版权所有 © 2001-2026，合肥贰道网络科技有限公司、腾讯科技（北京）有限公司' (copyright held by Hefei Erdao Network Technology Co., Ltd. and Tencent Technology (Beijing) Co., Ltd.); Tencent Technology (Beijing) is recorded as operator. Wikipedia lists the licence as proprietary, free for non-commercial use."
+notes: 'Originally developed by Comsenz, which Tencent acquired in 2010. The DiscuzX repository page states ''版权所有 © 2001-2026，合肥贰道网络科技有限公司、腾讯科技（北京）有限公司'' (copyright held by Hefei Erdao Network Technology Co., Ltd. and Tencent Technology (Beijing) Co., Ltd.). The discuz.vip company page says that in 2022 "贰道网络正式以Discuz！官方身份延续Discuz！应用中心、Discuz！产品迭代、技术支持、项目开发、运营、运维等工作" (Erdao Network continues Discuz! as the official party: application centre, product iteration, technical support, development, operation and maintenance), so Hefei Erdao is recorded as operator. Wikipedia lists the licence as proprietary, free for non-commercial use.'
 sources:
   - url: https://en.wikipedia.org/wiki/Discuz!
     updated_at: 2026-12-14
   - url: https://web.archive.org/web/20261217051340/https://www.discuz.vip/
     updated_at: 2026-12-17
+  - url: https://web.archive.org/web/20261212011752/https://www.discuz.vip/company
+    updated_at: 2026-12-12
   - url: https://gitee.com/Discuz/DiscuzX
     updated_at: 2026-12-18
