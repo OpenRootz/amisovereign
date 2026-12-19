@@ -5,8 +5,29 @@ aliases:
   - Gazprom-Media
 country: RU
 kind: company
+sanctions:
+  - regime: ua
+    since: 2024-06-24
+    program: "Ukraine NSDC decision under the Law of Ukraine On Sanctions; until 2034-06-24. INN 7728668727"
+    sources:
+      - url: https://www.opensanctions.org/entities/NK-fcLEbas3GFtMtET7gdAcF8/
+        updated_at: 2026-12-19
+restrictions:
+  - regime: us-ofac-cons
+    since: 2016-09-01
+    program: "Sectoral Sanctions Identifications List (EO 13662, Directive 1). Listed with INN 7728668727"
+    reference: "20296"
+    sources:
+      - url: https://ofac.treasury.gov/consolidated-sanctions-list-non-sdn-lists
+        updated_at: 2026-12-19
+      - url: https://ofac.treasury.gov/recent-actions/20160901
+        updated_at: 2026-12-19
 website: https://www.gazprom-media.com
-notes: "Russian media holding (NTV, Rutube and radio stations). Wikipedia lists Gazprombank as parent; the stake is not stated in the cited sources."
+notes: "Russian media holding (NTV, Rutube and radio stations). Wikipedia lists Gazprombank as parent; the stake is not stated in the cited sources. INN 7728668727 and OGRN 5087746018960 as given on the US OFAC and Ukraine NSDC lists. Canada's list under the Special Economic Measures (Russia) Regulations names Gazprom Media (ОАО Газпром-Медиа), listed on 2022-07-07, without a registration number; the cited sources do not confirm that it is this legal entity."
 sources:
   - url: https://en.wikipedia.org/wiki/Gazprom-Media
     updated_at: 2026-12-19
+  - url: https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=eng
+    updated_at: 2026-12-19
+screening_cleared:
+  - { regime: ca, reference: "NK-fcLEbas3GFtMtET7gdAcF8", note: "Gazprom Media (ОАО Газпром-Медиа), listed without a registration number; not confirmed as this legal entity (see notes)" }
