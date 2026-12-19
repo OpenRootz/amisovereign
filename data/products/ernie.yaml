@@ -14,7 +14,8 @@ self_hostable: true
 data_export: unknown
 open_source: full
 license: Apache-2.0
-notes: "ERNIE 4.5 family weights were open-sourced on 30 June 2025; ERNIE-5.5-Flash-Preview (280 billion parameters, 14 billion active, announced 24 November 2026) is stated to be released under the Apache License 2.0. Training data is not published in the cited sources. Baidu also offers ERNIE through its own hosted services, not recorded as separate entries. Baidu, Inc. is on the US DoD Section 1260H list."
+related: [ernie-bot, baidu-qianfan]
+notes: "ERNIE 4.5 family weights were open-sourced on 30 June 2025; ERNIE-5.5-Flash-Preview (280 billion parameters, 14 billion active, announced 24 November 2026) is stated to be released under the Apache License 2.0. Training data is not published in the cited sources. Baidu's hosted services are listed as ERNIE Bot and Baidu Qianfan. Baidu, Inc. is on the US DoD Section 1260H list."
 sources:
   - url: https://huggingface.co/baidu
     updated_at: 2026-12-17

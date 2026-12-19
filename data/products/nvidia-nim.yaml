@@ -1,0 +1,24 @@
+id: nvidia-nim
+name: NVIDIA NIM
+brands: [NVIDIA API Catalog, build.nvidia.com]
+categories: [ai]
+types: [ai-models]
+kind: service
+operator: nvidia
+website: https://build.nvidia.com
+description: Hosted trial API endpoints for AI models in the NVIDIA API Catalog at build.nvidia.com.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [nemotron]
+notes: "The NVIDIA API Trial Terms of Service (v. September 19, 2025) are a contract with NVIDIA Corporation. Section 2.3 says NVIDIA will not store or use User Content or Generated Content at the end of each API Service session, unless expressly disclosed for an API Service. Section 2.4 says that for certain services such as Fine Tuning, User Content is stored for 30 days and the Generated Content of the Fine Tuning Service for 90 days, and that content may be logged and stored to monitor for security, fraud or abuse. Section 3.3 says NVIDIA collects User Content and Generated Content, without identifying specific users, to improve NVIDIA products and services including AI models, and that use of the services is logged for security, fraud or abuse monitoring and shared with third party service providers. Section 2.2 grants NVIDIA, its affiliates and their service providers a licence to use, host and store content during the session. Production use needs a separate subscription from NVIDIA or a third-party service provider, whose terms then apply. The terms name no storage location, hosting provider or sub-processor list. NVIDIA's general privacy policy says that in most cases it transfers and stores information in the United States; it does not name this service. NVIDIA also offers NIM containers that customers can download and run on their own infrastructure."
+sources:
+  - url: https://assets.ngc.nvidia.com/products/api-catalog/legal/NVIDIA%20API%20Trial%20Terms%20of%20Service.pdf
+    updated_at: 2026-12-19
+  - url: https://www.nvidia.com/en-us/about-nvidia/privacy-policy/
+    updated_at: 2026-12-19
+  - url: https://build.nvidia.com/
+    updated_at: 2026-12-19

@@ -14,7 +14,8 @@ self_hostable: true
 data_export: unknown
 open_source: full
 license: MIT
-notes: "Current models are DeepSeek-V4-Pro (about 1.6 trillion parameters, 49 billion active) and DeepSeek-V4-Flash, with V4.1-Flash updates through December 2026. The V4-Pro model card states the repository and weights are under the MIT License. Training data and training code are not published in the cited sources. DeepSeek also runs a hosted chat and API service, not recorded as a separate entry."
+related: [deepseek-chat]
+notes: "Current models are DeepSeek-V4-Pro (about 1.6 trillion parameters, 49 billion active) and DeepSeek-V4-Flash, with V4.1-Flash updates through December 2026. The V4-Pro model card states the repository and weights are under the MIT License. Training data and training code are not published in the cited sources. The hosted chat and API are listed as DeepSeek Chat."
 sources:
   - url: https://huggingface.co/deepseek-ai
     updated_at: 2026-12-17

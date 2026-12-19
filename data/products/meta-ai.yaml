@@ -1,0 +1,23 @@
+id: meta-ai
+name: Meta AI
+categories: [ai]
+types: [ai-assistant]
+kind: service
+operator: meta-platforms
+website: https://www.meta.ai
+description: Meta's hosted AI assistant, available on meta.ai, in the Meta AI app and inside Meta products such as WhatsApp, Instagram and Facebook.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [llama, meta-model-api]
+notes: "The Meta AIs Terms of Service for users outside the United Kingdom, Brazil and the European Region are an agreement with Meta Platforms, Inc.; the EU version names Meta Platforms Ireland Limited, and separate versions exist for the United Kingdom and Brazil. The European version of the Meta Privacy Policy names Meta Platforms Ireland Limited as data controller. The terms say Meta may share certain information with select partners, like search engines, to provide relevant information, and that search terms based on a chat may be sent to these search partners without connection to the account; the partners are not named in the terms. The terms also say content may be reviewed automatically or manually, including through third-party vendors in some instances. No storage location is stated in the cited sources; the privacy policy says information is shared across Meta's offices and data centers globally."
+sources:
+  - url: https://www.facebook.com/legal/ai-terms
+    updated_at: 2026-12-19
+  - url: https://github.com/OpenTermsArchive/genai-eu-versions/blob/main/Meta%20AI/Terms%20of%20Service.md
+    updated_at: 2026-12-19
+  - url: https://www.facebook.com/privacy/policy/
+    updated_at: 2026-12-19

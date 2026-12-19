@@ -1,0 +1,28 @@
+id: doubao
+name: Doubao
+brands: [豆包]
+categories: [ai]
+types: [ai-assistant]
+kind: service
+operator: beijing-chuntian-zhiyun-technology
+website: https://www.doubao.com
+description: Hosted AI assistant app and website by ByteDance, with personal and enterprise editions.
+hosting: [CN]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [volcengine-ark]
+notes: "The user agreement defines Doubao as provided by Beijing Chuntian Zhiyun Technology Co., Ltd. and/or its affiliates. The privacy policy says personal information collected and generated in operations within China is stored within the People's Republic of China and is currently not transferred abroad (4.1). The privacy policy lists third-party SDKs (push services of phone makers, map, one-click login of the mobile carriers, WeChat, QQ, Alipay) and affiliate SDKs of Douyin and Feishu; none is stated to receive chat content. The international assistant app Dola (formerly Cici) is provided by SPRING (SG) PTE. LTD. under separate terms."
+sources:
+  - url: https://www.doubao.com/legal/terms
+    updated_at: 2026-12-19
+  - url: https://www.doubao.com/legal/privacy
+    updated_at: 2026-12-19
+  - url: https://www.doubao.com/
+    updated_at: 2026-12-19
+  - url: https://www.dola.com/legal/terms/en
+    updated_at: 2026-12-19
+  - url: https://www.doubao.com/legal/third_parties
+    updated_at: 2026-12-19

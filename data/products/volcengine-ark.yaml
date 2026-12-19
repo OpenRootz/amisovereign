@@ -1,0 +1,26 @@
+id: volcengine-ark
+name: Volcano Engine Ark
+brands: [火山方舟, Volcengine Ark]
+categories: [ai]
+types: [ai-models]
+kind: service
+operator: beijing-volcano-engine-technology
+website: https://www.volcengine.com/product/ark
+description: Hosted model API platform of Volcano Engine for Doubao and other models.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [doubao]
+notes: "The Volcano Engine terms of service and privacy policy name Beijing Volcano Engine Technology Co., Ltd. as the operator of the website and services. The privacy policy says that for mainland China services, personal information collected in operating the services is stored in mainland China; for services outside mainland China the customer selects the service region where customer data is stored, and account IDs, resource configuration and customer data may be transferred abroad on the customer's instruction. No region list for Ark itself is given in the cited sources. The international version, BytePlus ModelArk, is provided by BytePlus Pte. Ltd. (Singapore) under separate terms; its data processing page says deployment and processing use data centres in Malaysia, Indonesia and/or the EU/EEA."
+sources:
+  - url: https://www.volcengine.com/docs/6256/64903
+    updated_at: 2026-12-19
+  - url: https://www.volcengine.com/docs/6256/64902
+    updated_at: 2026-12-19
+  - url: https://www.volcengine.com/product/ark
+    updated_at: 2026-12-19
+  - url: https://docs.byteplus.com/en/docs/ModelArk/BytePlus_ModelArk_Data_Processing
+    updated_at: 2026-12-19

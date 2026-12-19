@@ -1,0 +1,26 @@
+id: ernie-bot
+name: ERNIE Bot
+brands: [Wenxin Assistant, 文心助手]
+categories: [ai]
+types: [ai-assistant]
+kind: service
+operator: beijing-baidu-netcom
+website: https://yiyan.baidu.com
+description: Baidu's hosted AI assistant app and website built on the ERNIE models.
+hosting: [CN]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [ernie]
+notes: "The Baidu Wenxin Assistant usage rules name Beijing Baidu Netcom Science & Technology Co., Ltd. (and its affiliates) as 'Baidu' and as developer and operator of the service, and say personal information collected and generated in mainland China is stored in mainland China and is not transmitted abroad; any later transfer would follow Chinese law or need the user's consent. The rules say the service may involve third-party cloud service providers with some data transmitted to them, without naming them, and that it provides DeepSeek open-source models. Baidu's 2025 annual report (Form 20-F) lists ERNIE Bot as one of its apps and says it became free for all users on 1 April 2025."
+sources:
+  - url: https://aisearch.cdn.bcebos.com/homepage/privacy/newest-term.html
+    updated_at: 2026-12-19
+  - url: https://yiyan.baidu.com
+    updated_at: 2026-12-19
+  - url: https://privacy.baidu.com/policy
+    updated_at: 2026-12-19
+  - url: https://www.sec.gov/Archives/edgar/data/1329099/000119312526109289/d38065d20f.htm
+    updated_at: 2026-12-19

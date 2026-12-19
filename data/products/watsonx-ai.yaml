@@ -1,0 +1,34 @@
+id: watsonx-ai
+name: IBM watsonx.ai
+brands: [watsonx.ai Studio, watsonx.ai Runtime]
+categories: [ai]
+types: [ai-models]
+kind: service
+operator: ibm
+website: https://www.ibm.com/products/watsonx-ai
+description: IBM's hosted AI studio and model API for building, tuning and running generative AI and machine learning models.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://dataplatform.cloud.ibm.com/docs/content/wsj/getting-started/regional-datactr.html?context=wx
+        updated_at: 2026-12-19
+encryption: at-rest
+open_source: none
+self_hostable: true
+data_export: unknown
+related: [granite]
+notes: "IBM's regional availability page lists watsonx on IBM Cloud in Dallas (US), Frankfurt (DE), London (GB), Tokyo (JP), Sydney (AU) and Toronto (CA), and watsonx.ai on AWS in Mumbai (IN) and Northern Virginia (US). The same page says Cloud Object Storage buckets for workspaces are regional buckets, but no page in the cited sources states that customer content is stored in the region chosen for the service, so storage locations are not recorded. By default data at rest is encrypted with keys managed by IBM, with customer-managed keys optional via IBM Key Protect. The sub-processor list and the service description with the operating legal entity are not covered by the cited sources. IBM also publishes watsonx.ai as installable software (IBM Software Hub, with an optional lightweight engine) that customers run on their own systems; this entry covers the hosted service. IBM's Granite models are among the foundation models offered."
+sources:
+  - url: https://www.ibm.com/products/watsonx-ai
+    updated_at: 2026-12-19
+  - url: https://dataplatform.cloud.ibm.com/docs/content/wsj/getting-started/regional-datactr.html?context=wx
+    updated_at: 2026-12-19
+  - url: https://dataplatform.cloud.ibm.com/docs/content/wsj/admin/storage-options.html
+    updated_at: 2026-12-19
+  - url: https://dataplatform.cloud.ibm.com/docs/content/wsj/getting-started/security-data.html
+    updated_at: 2026-12-19
+  - url: https://www.ibm.com/docs/en/software-hub/5.1.x?topic=services-watsonxai
+    updated_at: 2026-12-19

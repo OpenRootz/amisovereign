@@ -1,0 +1,22 @@
+id: nanonoble
+name: Nanonoble Pte. Ltd.
+country: SG
+kind: company
+owners:
+  - org: minimax-group
+    share: "100% (indirect)"
+    certainty: confirmed
+    sources:
+      - url: https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf
+        updated_at: 2026-12-19
+website: https://www.minimax.io
+notes: "The MiniMax API platform terms of service say the service is operated by Nanonoble Pte. Ltd., registered at 8 Kaki Bukit Road 2 #01-31 Ruby Warehouse Complex, Singapore 417841. The MiniMax Code app terms and privacy policy name the same company. The Hong Kong prospectus of MiniMax Group Inc. (31 December 2025) lists NanoNoble PTE. LTD., incorporated in Singapore on 19 March 2024, as a major operating subsidiary with 100% indirect equity attributable to the company (prospectus page 203 and accountant's report page I-17). The MiniMax website footer names MAX CIPHER PTE. LTD. as the legal entity of the site; that name does not appear in the prospectus."
+sources:
+  - url: https://platform.minimax.io/protocol/terms-of-service
+    updated_at: 2026-12-19
+  - url: https://platform.minimax.io/protocol/privacy-policy
+    updated_at: 2026-12-19
+  - url: https://code.minimax.io/doc/en/terms-of-service.html
+    updated_at: 2026-12-19
+  - url: https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf
+    updated_at: 2026-12-19

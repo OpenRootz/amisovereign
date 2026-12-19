@@ -1,0 +1,41 @@
+id: meta-model-api
+name: Meta Model API
+categories: [ai]
+types: [ai-models]
+kind: service
+operator: meta-platforms
+website: https://dev.meta.ai
+description: Hosted developer API for Meta's Muse models, with an AI coding harness and developer portal.
+hosting: []
+dependencies:
+  - org: oracle
+    role: hosting
+    data: content
+    sources:
+      - url: https://dev.meta.ai/legal/subprocessors
+        updated_at: 2026-12-19
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://dev.meta.ai/legal/subprocessors
+        updated_at: 2026-12-19
+  - org: aws
+    role: hosting
+    data: metadata
+    sources:
+      - url: https://dev.meta.ai/legal/subprocessors
+        updated_at: 2026-12-19
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [meta-ai]
+notes: "The Meta Model API Terms of Service (last updated 2 December 2026) are an agreement with Meta Platforms, Inc. or, for users in the European Region, Meta Platforms Ireland Limited. Content sent to Standard Services is not used to train Meta models; content sent to Contributor Services may be used for training. The sub-processor list (last updated 1 December 2026) names Oracle Cloud Infrastructure, Google Cloud Platform, Firmus Technologies, Nebius Group, CoreWeave and NScale for dedicated external GPU capacity used to serve the API, Amazon Web Services for hosting the developer portal, and Functional Software (Sentry) for web logging. Its location column gives processing locations, not storage. No storage location is stated in the cited sources."
+sources:
+  - url: https://dev.meta.ai/legal/terms-of-service
+    updated_at: 2026-12-19
+  - url: https://dev.meta.ai/legal/subprocessors
+    updated_at: 2026-12-19
+  - url: https://dev.meta.ai
+    updated_at: 2026-12-19

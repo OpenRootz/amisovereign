@@ -1,0 +1,28 @@
+id: baidu-qianfan
+name: Baidu Qianfan
+brands: [Qianfan, 百度千帆]
+categories: [ai]
+types: [ai-models]
+kind: service
+operator: baidu-holdings-limited
+website: https://intl.cloud.baidu.com
+description: Baidu AI Cloud platform for hosted model APIs, including ERNIE, and agent development.
+hosting: [CN, ID]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [ernie]
+notes: "The international user agreement for the Baidu Qianfan Large Model Service and Agent Development Platform names Baidu Holdings Limited and/or its affiliates as provider, is governed by Hong Kong law and applies the Baidu AI Cloud International privacy policy. That policy (updated 14 December 2026) also names Baidu Holdings Limited and says personal data is 'mainly stored on servers located in Indonesia and China', so other locations are possible. The terms of use say other information is stored and processed where the service facilities of Baidu, its affiliates or subcontractors are maintained, without naming a country. Affiliates' service providers may receive personal data; none is named. The version for mainland China has its own user agreement, which names Baidu Online Network Technology (Beijing) Co., Ltd. and/or its affiliates, and a privacy policy that names Beijing Baidu Netcom Science & Technology Co., Ltd. and says personal information collected in mainland China is in principle stored there."
+sources:
+  - url: https://intl.cloud.baidu.com/en/doc/qianfan/s/Cmn5zc5tn
+    updated_at: 2026-12-19
+  - url: https://intl.cloud.baidu.com/en/doc/Agreements/s/Plr0fi68q-intl-en
+    updated_at: 2026-12-19
+  - url: https://intl.cloud.baidu.com/en/doc/Agreements/s/ymesahnxx-intl-en
+    updated_at: 2026-12-19
+  - url: https://cloud.baidu.com/doc/qianfan/s/Cmh4stmpy
+    updated_at: 2026-12-19
+  - url: https://cloud.baidu.com/doc/Agreements/s/Plr0fi68q
+    updated_at: 2026-12-19

@@ -1,0 +1,38 @@
+id: kimi-chat
+name: Kimi Chat
+brands: [Kimi app, Kimi.ai, Kimi.com, Kimi Open Platform, Moonshot AI API]
+categories: [ai]
+types: [ai-assistant, ai-models]
+kind: service
+operator: novascent-private-limited
+website: https://www.kimi.ai
+description: Hosted AI assistant and developer API for the Kimi models.
+hosting: []
+dependencies:
+  - org: google
+    role: analytics
+    data: metadata
+    sources:
+      - url: https://www.kimi.ai/user/agreement/en/userPrivacy?version=v2
+        updated_at: 2026-12-19
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [kimi]
+notes: 'For users outside mainland China, the Terms of Service (effective 5 November 2026) are an agreement with NOVASCENT PRIVATE LIMITED, a company registered in Singapore, and the Privacy Policy (last updated 25 November 2026) names the same company as operator and GDPR controller. The policy also applies to the API (Kimi Open Platform) where the company acts as controller, but not where it processes data for enterprise customers. The API terms (last updated 30 July 2026) name Moonshot AI PTE. LTD.; a company register profile lists Moonshot AI as the former name of Novascent Private Limited. The privacy policy says information "may be transferred to and stored on servers located outside of your country of residence" and lists hosting and cloud providers by category only, so no storage location is recorded. It names Google Analytics, and Stripe, Apple Pay and Google Pay as payment processors. The services for mainland China (kimi.com and platform.kimi.com) have separate terms and privacy policies that name Beijing Moonshot Technology (北京月之暗面科技股份有限公司) and say personal information is stored within the People''s Republic of China.'
+sources:
+  - url: https://www.kimi.ai/user/agreement/en/modelUse?version=v2
+    updated_at: 2026-12-19
+  - url: https://www.kimi.ai/user/agreement/en/userPrivacy?version=v2
+    updated_at: 2026-12-19
+  - url: https://platform.kimi.ai/docs/agreement/modeluse
+    updated_at: 2026-12-19
+  - url: https://platform.kimi.ai/docs/agreement/userprivacy
+    updated_at: 2026-12-19
+  - url: https://recordowl.com/company/moonshot-ai-pte-ltd
+    updated_at: 2026-12-19
+  - url: https://www.kimi.com/user/agreement/en/userPrivacy?version=v2
+    updated_at: 2026-12-19
+  - url: https://platform.kimi.com/docs/agreement/userprivacy
+    updated_at: 2026-12-19

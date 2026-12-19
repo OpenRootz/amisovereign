@@ -13,7 +13,8 @@ encryption: unknown
 self_hostable: true
 data_export: unknown
 open_source: none
-notes: 'Kimi K3 (2.8 trillion parameters, about 104 billion active) is released under the Kimi K3 License: Copyright (c) 2026 Moonshot AI; products with more than 100 million monthly active users or US$20 million monthly revenue must display "Kimi K3" prominently. Training data is not published in the cited sources. Moonshot AI also runs the Kimi chat apps and API, not recorded as a separate entry.'
+related: [kimi-chat]
+notes: 'Kimi K3 (2.8 trillion parameters, about 104 billion active) is released under the Kimi K3 License: Copyright (c) 2026 Moonshot AI; products with more than 100 million monthly active users or US$20 million monthly revenue must display "Kimi K3" prominently. Training data is not published in the cited sources. The hosted chat apps and API are listed as Kimi Chat.'
 sources:
   - url: https://huggingface.co/moonshotai
     updated_at: 2026-12-17

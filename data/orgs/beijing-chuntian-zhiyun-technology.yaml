@@ -1,0 +1,19 @@
+id: beijing-chuntian-zhiyun-technology
+name: Beijing Chuntian Zhiyun Technology Co., Ltd.
+aliases: ["北京春田知韵科技有限公司"]
+country: CN
+kind: company
+owners:
+  - org: bytedance
+    share: "presumed majority (shareholding not stated)"
+    certainty: presumed
+    sources:
+      - url: https://www.doubao.com/
+        updated_at: 2026-12-19
+website: https://www.doubao.com
+notes: "The Doubao user agreement names this company, together with its affiliates, as the provider of the Doubao software and services. The Doubao website is titled as an AI assistant 'under ByteDance' (字节跳动旗下). The cited sources do not state the shareholding of the company."
+sources:
+  - url: https://www.doubao.com/legal/terms
+    updated_at: 2026-12-19
+  - url: https://www.doubao.com/legal/privacy
+    updated_at: 2026-12-19
