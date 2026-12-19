@@ -145,7 +145,7 @@ export function lawSummary(law: Law, tools: LawTool[], ds: Dataset): string {
   const n = lawCounts(tools);
   return (
     `${plural(n.confirmed, 'listed tool')} can be reached under ${law.short} (${jurisdictionName(law, ds)}), ` +
-    `${n.content} of them with user content. Each with the path: operator, owner, provider or data location.`
+    `${n.content} of them with user content. Each with the path that exposes it.`
   );
 }
 

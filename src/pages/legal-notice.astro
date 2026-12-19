@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import { PAGES } from '../lib/page-meta.ts';
 import { OPERATOR } from '../site.ts';
 const { address } = OPERATOR;
 const operator = {
@@ -10,7 +11,7 @@ const operator = {
 };
 ---
 
-<Base title="Legal notice">
+<Base title={PAGES.legalNotice.title} description={PAGES.legalNotice.description}>
   <article class="prose">
     <h1>Legal notice</h1>
     <h2>Information according to § 5 DDG</h2>

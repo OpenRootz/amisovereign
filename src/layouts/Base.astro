@@ -7,6 +7,7 @@ import MenuToggle from '../components/MenuToggle.astro';
 import ThemeToggle from '../components/ThemeToggle.astro';
 import { jsonLdScript } from '../lib/agents.ts';
 import { markdownPath } from '../lib/markdown.ts';
+import { ogTitle, pageTitle as fullTitle } from '../lib/page-meta.ts';
 import { SITE } from '../site.ts';
 
 interface Props {
@@ -27,8 +28,7 @@ const nav = [
   { href: '/about/', label: 'How it works' },
 ];
 const path = Astro.url.pathname;
-// The home page's title names the product, so searches for the name and the product find it.
-const pageTitle = title ? `${title} · ${SITE.name}` : `${SITE.name} — Digital sovereignty directory of your tools`;
+const pageTitle = fullTitle(title);
 // Without the query string: the perspective and filters in the address do not make it another page.
 const canonical = new URL(path, SITE.url).href;
 const socialImage = new URL('/social.png', SITE.url).href;
@@ -49,7 +49,7 @@ const current = (href: string) =>
     <meta name="is-agentic-site-type" content="content" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={SITE.name} />
-    <meta property="og:title" content={title ?? SITE.name} />
+    <meta property="og:title" content={ogTitle(title)} />
     <meta property="og:description" content={description} />
     {!noindex && <meta property="og:url" content={canonical} />}
     <meta property="og:image" content={socialImage} />

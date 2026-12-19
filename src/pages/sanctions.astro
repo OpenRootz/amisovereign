@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import { PAGES } from '../lib/page-meta.ts';
 import PerspectiveBar from '../components/PerspectiveBar.astro';
 import Cc from '../components/Cc.astro';
 import { loadDataset } from '../lib/load.ts';
@@ -118,10 +119,7 @@ const sections = [
 ];
 ---
 
-<Base
-  title="Sanctions"
-  description="Sanctions and restriction listings of tool operators, their owners and infrastructure providers."
->
+<Base title={PAGES.sanctions.title} description={PAGES.sanctions.description}>
   <h1>Sanctions &amp; restrictions</h1>
   <p class="lead">
     Which operators, owners and infrastructure providers are on a sanctions or restriction list, and which tools that

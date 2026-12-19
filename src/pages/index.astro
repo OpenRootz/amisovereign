@@ -8,6 +8,7 @@ import { cardData } from '../lib/directory-data.ts';
 import { cardHtml, type CardContext } from '../lib/card.ts';
 import { PAGE_SIZE } from '../lib/directory.ts';
 import { homeJsonLd } from '../lib/agents.ts';
+import { homeDescription } from '../lib/page-meta.ts';
 import { STALE_MONTHS } from '../lib/freshness.ts';
 import { providerOptions } from '../lib/provider-filter.ts';
 
@@ -58,6 +59,7 @@ const stats = [
 ---
 
 <Base
+  description={homeDescription(all.length)}
   jsonLd={homeJsonLd({
     products: all.length,
     orgs: Object.keys(ds.orgs).length,
