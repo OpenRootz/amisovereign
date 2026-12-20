@@ -3,11 +3,28 @@ import Base from '../layouts/Base.astro';
 import { CHANGES_NOTE, SITE_FEED } from '../lib/feeds.ts';
 import { PAGES } from '../lib/page-meta.ts';
 import { mailUrl, SITE } from '../site.ts';
-import { STALE_MONTHS } from '../lib/freshness.ts';
+import { formatDate, STALE_MONTHS } from '../lib/freshness.ts';
 import { loadDataset } from '../lib/load.ts';
 import { providerShares } from '../lib/provider-filter.ts';
 
-const shares = providerShares(loadDataset(), 'US', 'EU');
+const ds = loadDataset();
+const schemes = Object.values(ds.assuranceSchemes);
+const shares = providerShares(ds, 'US', 'EU');
+/** The objectives of the EU Cloud Sovereignty Framework and the verdicts that touch them. */
+const OBJECTIVES = [
+  ['Strategic', 'Ownership, Exit', 'Takeover risk, funding and investment in the EU'],
+  [
+    'Legal and jurisdictional',
+    'Legal reach, Operator, Sanctions',
+    'Contract law and how requests by authorities are handled',
+  ],
+  ['Data and AI', 'Data location', 'Where data is processed, access logs and the origin of AI models'],
+  ['Operational', 'Exit, Legal reach (through providers)', 'Where staff and support are based'],
+  ['Supply chain', 'Legal reach (through providers)', 'Hardware, firmware and how software is built'],
+  ['Technology', 'Exit', 'Open standards, interfaces and architecture'],
+  ['Security and compliance', 'None; see official registers', 'Security operations, incidents and audits'],
+  ['Environmental sustainability', 'None', 'All of it'],
+];
 const n = (x: number) => x.toLocaleString('en');
 const pct = (x: number, of = shares.documented) => `${Math.round((x / of) * 100)}%`;
 ---
@@ -97,6 +114,57 @@ const pct = (x: number, of = shares.documented) => `${Math.round((x / of) * 100)
       US. These answers sum up ownership, operator, data location and legal reach; they leave out sanctions and exit.
     </p>
 
+    <h2 id="registers">Official registers</h2>
+    <p>
+      Some authorities publish registers of cloud services they have assessed or certified. Where such a register names
+      a tool, its page shows the entry. Entries never change a verdict: most of these schemes check security, not who
+      controls a service. A tool without an entry may still be certified under another name or scheme. The number next
+      to a level, such as 2 of 4, counts the steps of that register only: levels of different registers cannot be
+      compared. One scheme has no register: for C5 from Germany, an entry rests on the provider's own report. The
+      directory can <a href="/?register=any">show only tools with an entry</a>.
+    </p>
+    <ul>
+      {schemes.map((s) => (
+        <li>
+          <a href={s.url}>{s.name}</a>: {s.covers}. Run by {s.issuer}.{s.no_register && ` ${s.no_register}`} Last
+          checked <time datetime={s.updated_at}>{formatDate(s.updated_at)}</time>.
+        </li>
+      ))}
+    </ul>
+
+    <h2 id="eu-framework">The EU Cloud Sovereignty Framework</h2>
+    <p>
+      The European Commission uses its{' '}
+      <a href="https://commission.europa.eu/document/download/09579818-64a6-4dd5-9577-446ab6219113_en">
+        Cloud Sovereignty Framework
+      </a>{' '}
+      to assess the offers in a tender against eight objectives, with levels from SEAL-0 to SEAL-4. Our verdicts are not
+      SEAL levels and cannot be converted into them: they rest on public sources instead of a vendor's answers, and they
+      work for any perspective, not only the EU's. They touch six of the eight objectives, each only in part.
+    </p>
+    <div class="sx-scroll">
+      <table class="sx-table objectives">
+        <thead>
+          <tr>
+            <th scope="col">Objective</th>
+            <th scope="col">Our verdicts</th>
+            <th scope="col">Examples of what we do not record</th>
+          </tr>
+        </thead>
+        <tbody>
+          {OBJECTIVES.map(([name, verdicts, missing], i) => (
+            <tr>
+              <th scope="row">
+                <span class="muted small">SOV-{i + 1}</span> {name}
+              </th>
+              <td>{verdicts}</td>
+              <td>{missing}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
     <h2 id="accuracy">Accuracy and sources</h2>
     <p>
       Everything here is compiled to the best of our knowledge from public sources: company websites, trust centres,
@@ -120,10 +188,10 @@ const pct = (x: number, of = shares.documented) => `${Math.round((x / of) * 100)
         Atom feed
       </a>{' '}
       lists the changes to the directory: tools added or removed, and new values for operators, owners, storage
-      locations, providers, encryption, licences, export and listings. New source dates, notes and descriptions are left
-      out, and the same kind of change to many entries on one day is summed up. Every tool page and every law page has a
-      feed of its own, and <a href="/check/">Check my tools</a> marks what changed in your saved list since your last
-      visit.
+      locations, providers, encryption, licences, export and listings. New source dates, notes, descriptions and entries
+      in official registers are left out, and the same kind of change to many entries on one day is summed up. Every
+      tool page and every law page has a feed of its own, and <a href="/check/">Check my tools</a> marks what changed in
+      your saved list since your last visit.
     </p>
     <p>{CHANGES_NOTE}</p>
 

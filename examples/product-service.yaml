@@ -29,6 +29,16 @@ open_source: none # full, open-core, clients (only the apps) or none
 self_hostable: false # true if customers can run it on their own infrastructure
 data_export: open-format # open-format, proprietary, none or unknown
 related: [example-notes] # optional: the self-hosted edition; link back from there
+# assurance: # only entries in an official register listed in data/assurance.yaml
+#   - scheme: secnumcloud
+#     service: Example Notes Cloud # exactly as in the register
+#     scope: product # product, edition (a separate edition) or part (some services or regions)
+#     since: 2026-12-14
+#     until: 2029-12-14
+#     reference: "1234"
+#     sources:
+#       - url: https://example.org/register
+#         updated_at: 2026-12-14
 notes: Short facts and caveats from the sources. Shown on the site. # optional
 sources: # at least one
   - url: https://example.org/privacy

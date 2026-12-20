@@ -18,6 +18,7 @@ import { toolFeedOf } from '../../lib/feeds.ts';
 import { faqContext, inShort } from '../../lib/faq.ts';
 import { formatDate, pageSources, STALE_MONTHS } from '../../lib/freshness.ts';
 import { alternativeHtml, rankGroups } from '../../lib/alternatives.ts';
+import { levelMeter, levelScale } from '../../lib/levels.ts';
 import { alternativesOf, cardData, slimView } from '../../lib/directory-data.ts';
 import { lights } from '../../lib/card.ts';
 import { productSummary, productTitle } from '../../lib/summary.ts';
@@ -83,6 +84,15 @@ const ENCRYPTION = {
   unknown: 'Unknown',
 };
 const EXPOSES = { content: 'content', metadata: 'metadata only', 'software-supply': 'software updates, not your data' };
+const SCOPE = {
+  product: undefined,
+  edition: 'Covers a separate edition, not the standard product.',
+  part: 'Covers only part of what is offered under this name.',
+};
+// Register entries by scheme, so that a provider with several listed services names the scheme once.
+const registers = Object.values(ds.assuranceSchemes)
+  .map((scheme) => ({ scheme, entries: (product.assurance ?? []).filter((a) => a.scheme === scheme.id) }))
+  .filter((g) => g.entries.length > 0);
 const related = (product.related ?? []).map((id) => ds.products[id]).filter((p) => p !== undefined);
 const groups = (product.types ?? [])
   .map((id) => ({ type: ds.toolTypes.find((t) => t.id === id)!, all: alternativesOf(id, allViews()) }))
@@ -322,6 +332,132 @@ const altContext = { countryName: (c: string) => ds.countries[c] ?? ds.blocs[c]?
           </section>
         )}
 
+        {registers.length > 0 && (
+          <section aria-labelledby="registers" class="block">
+            <h2 id="registers">Official registers</h2>
+            <p class="muted small">
+              Entries in public registers of assessed or certified services. They do not change the verdicts: most such
+              schemes check security, not who controls a service. Levels can be compared only within one register. A
+              scheme without a register says so in its entry.
+            </p>
+            <ul class="registers" id="register-list">
+              {registers.map(({ scheme, entries }) => (
+                <li data-jurisdiction={scheme.jurisdiction}>
+                  <details>
+                    <summary>
+                      <Cc code={scheme.jurisdiction} />
+                      <strong>{scheme.name}</strong>{' '}
+                      <span class="muted small">
+                        {entries.length} {entries.length === 1 ? 'entry' : 'entries'}
+                      </span>{' '}
+                      <Fragment
+                        set:html={levelMeter(
+                          entries.flatMap((a) => a.level ?? []),
+                          scheme,
+                        )}
+                      />
+                      {scheme.status && <span class="level-meter">· {scheme.status}</span>}
+                      {scheme.ranked === false && (
+                        <span class="level-meter">
+                          · {[...new Set(entries.flatMap((a) => a.level ?? []))].join(', ')}
+                        </span>
+                      )}
+                    </summary>
+                    <p>{scheme.means}</p>
+                    {scheme.no_register && <p class="small">{scheme.no_register}</p>}
+                    <p class="muted small">
+                      {scheme.issuer}
+                      {scheme.levels ? `. ${levelScale(scheme)}` : '. No levels: a service is listed or not.'}
+                    </p>
+                    <ul class="register-entries">
+                      {entries.map((a) => (
+                        <li>
+                          <p class="register-service">
+                            {a.service}
+                            {a.level && (
+                              <>
+                                {` · ${a.level} `}
+                                <Fragment set:html={levelMeter([a.level], scheme)} />
+                              </>
+                            )}
+                            {!a.level && scheme.levels && ' · type not stated'}
+                          </p>
+                          {SCOPE[a.scope] && <p class="small">{SCOPE[a.scope]}</p>}
+                          {a.audited && (
+                            <p class="small">
+                              {a.audited.from ? (
+                                <>
+                                  Audited period <time datetime={a.audited.from}>{formatDate(a.audited.from)}</time> to{' '}
+                                  <time datetime={a.audited.to}>{formatDate(a.audited.to)}</time>
+                                </>
+                              ) : (
+                                <>
+                                  Audited on <time datetime={a.audited.to}>{formatDate(a.audited.to)}</time>
+                                </>
+                              )}
+                              {a.audited.report && (
+                                <>
+                                  , report of <time datetime={a.audited.report}>{formatDate(a.audited.report)}</time>
+                                </>
+                              )}
+                              .
+                            </p>
+                          )}
+                          {!a.audited && scheme.no_register && <p class="small">Audited period not stated.</p>}
+                          <p class="muted small">
+                            {a.since && (
+                              <>
+                                From <time datetime={a.since}>{formatDate(a.since)}</time>{' '}
+                              </>
+                            )}
+                            {a.until && (
+                              <>
+                                {a.since ? 'to' : 'Until'} <time datetime={a.until}>{formatDate(a.until)}</time>
+                                {a.renewal_pending ? (
+                                  ', valid beyond that while a renewal is decided'
+                                ) : (
+                                  <strong class="register-ended" data-until={a.until} hidden>
+                                    {' '}
+                                    (this date has passed)
+                                  </strong>
+                                )}{' '}
+                              </>
+                            )}
+                            {(a.since || a.until) && '· '}
+                            {a.sources.map((src, i) => (
+                              <>
+                                {i > 0 && ' · '}
+                                <a href={src.url} rel="noopener">
+                                  Source
+                                </a>
+                                {a.reference && `, no. ${a.reference}`}
+                                {src.updated_at && (
+                                  <>
+                                    , checked <time datetime={src.updated_at}>{formatDate(src.updated_at)}</time>
+                                  </>
+                                )}
+                              </>
+                            ))}
+                          </p>
+                        </li>
+                      ))}
+                    </ul>
+                  </details>
+                </li>
+              ))}
+            </ul>
+            <p class="registers-other muted small" data-md="skip" hidden>
+              <span></span> <button type="button" aria-controls="register-list"></button>
+            </p>
+          </section>
+        )}
+
+        {registers.length === 0 && product.kind === 'service' && (
+          <p class="muted small">
+            No entry recorded in <a href="/about/#registers">official registers</a> of assessed or certified services.
+          </p>
+        )}
+
         <section aria-labelledby="ownership" class="block">
           <h2 id="ownership">Ownership</h2>
           {chain.length === 0 && <p class="muted">No source names a company or organisation behind this tool.</p>}
@@ -555,9 +691,42 @@ const altContext = { countryName: (c: string) => ds.countries[c] ?? ds.blocs[c]?
 </Base>
 
 <script>
+  import cfg from 'virtual:site-config';
   import { initAlternatives } from '../../lib/alternatives-client.ts';
+  import { expandTrust, isOwnAuthority } from '../../lib/evaluate.ts';
   import { isStale } from '../../lib/freshness.ts';
   initAlternatives();
   // Stale against today, not the build date: a page that is not rebuilt still ages.
   for (const el of document.querySelectorAll<HTMLElement>('.stale-note')) el.hidden = !isStale(el.dataset.checked);
+  const today = new Date().toISOString().slice(0, 10);
+  for (const el of document.querySelectorAll<HTMLElement>('.register-ended')) el.hidden = el.dataset.until! >= today;
+
+  // Only registers run by authorities within the visitor's trust, the others on request. All without a perspective.
+  const registers = [...document.querySelectorAll<HTMLElement>('.registers > li')];
+  const note = document.querySelector<HTMLElement>('.registers-other');
+  if (note) {
+    const text = note.querySelector('span')!;
+    const button = note.querySelector('button')!;
+    let showAll = false;
+    const filterRegisters = () => {
+      const { trust } = document.body.dataset;
+      const own = trust ? expandTrust(trust.split(' '), cfg.blocs) : null;
+      const other = registers.filter((li) => own && !isOwnAuthority(li.dataset.jurisdiction!, own));
+      for (const li of registers) li.hidden = !showAll && other.includes(li);
+      note.hidden = other.length === 0;
+      const count = `${other.length} ${other.length === 1 ? 'register' : 'registers'}`;
+      text.textContent =
+        other.length === registers.length
+          ? `No entry in a register from your chosen location. Listed in ${count} from elsewhere.`
+          : `Also listed in ${count} from outside your chosen location.`;
+      button.textContent = showAll ? 'Hide' : 'Show';
+      button.setAttribute('aria-expanded', String(showAll));
+    };
+    button.addEventListener('click', () => {
+      showAll = !showAll;
+      filterRegisters();
+    });
+    filterRegisters();
+    document.addEventListener('verdicts', filterRegisters);
+  }
 </script>

@@ -1793,6 +1793,87 @@ input[type='radio']:disabled {
 [data-trust='elsewhere']::before {
   background: var(--partial) !important;
 }
+/* Entries in official registers: neutral on purpose, since they never change a verdict */
+.registers {
+  list-style: none;
+  padding: 0;
+  margin: 0.7rem 0 0;
+  display: grid;
+  gap: 0.7rem;
+}
+.registers > li {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+}
+.registers summary {
+  padding: 0.75rem 1.05rem 0.75rem 2.1rem;
+  text-indent: -1.05rem;
+  cursor: pointer;
+}
+.registers summary:hover strong {
+  color: var(--accent);
+}
+.registers details > :not(summary) {
+  margin-inline: 1.05rem;
+}
+.registers details > :last-child {
+  margin-bottom: 0.9rem;
+}
+.level-meter {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  text-indent: 0;
+  color: var(--muted);
+  font-size: 0.86rem;
+  font-weight: 400;
+  white-space: nowrap;
+}
+.level-bars {
+  display: inline-flex;
+  gap: 2px;
+}
+.level-bars i {
+  width: 0.75rem;
+  height: 0.5rem;
+  border: 1px solid var(--muted);
+  border-radius: 2px;
+}
+.level-bars .on {
+  background: var(--muted);
+}
+.level-bars .some {
+  background: color-mix(in srgb, var(--muted) 40%, transparent);
+}
+.registers-other button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--accent);
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.registers p {
+  margin-block: 0.2rem 0;
+}
+.register-entries {
+  list-style: none;
+  padding: 0;
+  margin-block: 0;
+}
+.register-entries > li {
+  margin-top: 0.6rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--line);
+}
+.registers .register-service {
+  font-weight: 500;
+}
+.register-ended {
+  color: var(--partial);
+}
 .reach-head {
   display: flex;
   flex-wrap: wrap;
@@ -2497,7 +2578,7 @@ main > h1:first-child {
   text-transform: uppercase;
   letter-spacing: 0.04em;
 }
-.sx-table tbody tr:last-child td {
+.sx-table tbody tr:last-child :is(th, td) {
   border-bottom: 0;
 }
 .sx-details .sx-table th:first-child,
@@ -2556,6 +2637,16 @@ main > h1:first-child {
   }
   .sx-details .sx-table td:nth-child(n + 3) {
     grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 40rem) {
+  .objectives {
+    font-size: 0.82rem;
+    hyphens: auto;
+  }
+  .objectives :is(th, td) {
+    padding-inline: 0.4rem;
   }
 }
 

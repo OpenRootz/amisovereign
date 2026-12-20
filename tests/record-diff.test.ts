@@ -69,6 +69,11 @@ website: https://chat.example
     ['source dates', 'updated_at: 2026-11-01', 'updated_at: 2026-12-19'],
     ['sources', 'https://chat.example/privacy', 'https://chat.example/legal'],
     ['notes', 'A note.', 'Another note.'],
+    [
+      'entries in official registers',
+      'operator: acme',
+      'operator: acme\nassurance: [{ scheme: secnumcloud, service: Chat, scope: product, sources: [] }]',
+    ],
     ['categories', '[messaging]', '[email]'],
     ['the website', 'website: https://chat.example', 'website: https://www.chat.example'],
     ['another id for the same company', 'operator: acme', 'operator: acme-old'],

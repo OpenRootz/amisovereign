@@ -7,6 +7,8 @@ export interface Issue {
 }
 
 const STALE_DAYS = 365;
+/** C5 reports are usually repeated every year; warn when the audited period ended longer ago than this. */
+const AUDIT_MONTHS = 18;
 
 /** Referential and semantic checks that JSON Schema cannot express. */
 export function checkDataset(ds: Dataset, today = new Date()): Issue[] {
@@ -14,6 +16,11 @@ export function checkDataset(ds: Dataset, today = new Date()): Issue[] {
   const err = (where: string, message: string) => issues.push({ level: 'error', where, message });
   const warn = (where: string, message: string) => issues.push({ level: 'warning', where, message });
 
+  const monthsAgo = (months: number) => {
+    const d = new Date(today);
+    d.setUTCMonth(d.getUTCMonth() - months);
+    return d.toISOString().slice(0, 10);
+  };
   const isCountry = (c: string) => c in ds.countries;
   const isCode = (c: string) => isCountry(c) || c in ds.blocs;
   const categories = new Set(ds.categories.map((c) => c.id));
@@ -93,6 +100,13 @@ export function checkDataset(ds: Dataset, today = new Date()): Issue[] {
       err(`sanctions ${r.id}`, 'screening: opensanctions needs a dataset, and dataset needs screening: opensanctions');
   }
 
+  for (const s of Object.values(ds.assuranceSchemes)) {
+    if (!s.levels === !s.status) err(`assurance ${s.id}`, 'needs either levels or a status');
+    if (s.ranked === false && !s.levels) err(`assurance ${s.id}`, 'ranked: false needs levels');
+    if (!isCode(s.jurisdiction)) err(`assurance ${s.id}`, `unknown jurisdiction "${s.jurisdiction}"`);
+    checkSources(`assurance ${s.id}`, [s]);
+  }
+
   // Ownership cycles along controlling links.
   const state = new Map<string, 'visiting' | 'done'>();
   const visit = (id: string, stack: string[]) => {
@@ -141,6 +155,35 @@ export function checkDataset(ds: Dataset, today = new Date()): Issue[] {
     for (const d of p.dependencies) {
       if (!ds.orgs[d.org]) err(where, `dependency "${d.org}" does not exist`);
       checkSources(where, d.sources);
+    }
+    const entries = new Set<string>();
+    for (const a of p.assurance ?? []) {
+      const scheme = ds.assuranceSchemes[a.scheme];
+      if (!scheme) err(where, `unknown assurance scheme "${a.scheme}"`);
+      // A scheme without a register (C5) may leave the type out when the provider's page does not state it.
+      else if (scheme.levels && !a.level && !scheme.no_register)
+        err(where, `${a.scheme} entry "${a.service}" needs a level`);
+      else if (a.level && !scheme.levels?.includes(a.level))
+        err(where, `"${a.level}" is not a level of assurance scheme "${a.scheme}"`);
+      const key = [a.scheme, a.service, a.reference].join('|');
+      if (entries.has(key)) err(where, `${a.scheme} entry "${a.service}" is recorded twice`);
+      entries.add(key);
+      // Without a register (C5), the provider's own page must state at least the type or the audited period.
+      if (scheme?.no_register && !a.audited && !a.level)
+        err(where, `${a.scheme} entry "${a.service}" needs a type or the audited period: the scheme has no register`);
+      if (a.audited && !scheme?.no_register)
+        err(where, `${a.scheme} entry "${a.service}": audited is only for schemes without a register`);
+      if (a.audited?.from && a.audited.from > a.audited.to)
+        err(where, `${a.scheme} entry "${a.service}" has an audited period that ends before it starts`);
+      if (a.audited && a.audited.to < monthsAgo(AUDIT_MONTHS))
+        warn(
+          where,
+          `${a.scheme} entry "${a.service}" covers a period that ended on ${a.audited.to}: look for a newer report`,
+        );
+      if (a.since && a.until && a.until < a.since) err(where, `${a.scheme} entry "${a.service}" ends before it starts`);
+      if (a.until && a.until < today.toISOString().slice(0, 10) && !a.renewal_pending)
+        warn(where, `${a.scheme} entry "${a.service}" ended on ${a.until}: look it up again`);
+      checkSources(where, a.sources);
     }
     if (p.operator === undefined && !p.notes)
       err(where, 'a product without an operator needs notes saying what is documented');

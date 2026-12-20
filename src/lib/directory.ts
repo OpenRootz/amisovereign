@@ -1,5 +1,5 @@
 // Directory page: category tree (group, category, subcategory; see category-filter.ts), search, filters and sorting. State lives in the URL hash-free query
-// (cat, type, q, kind, f, country, in, provider, names, sort) next to the perspective params, so filtered views can be
+// (cat, type, q, kind, f, country, in, provider, names, register, sort) next to the perspective params, so filtered views can be
 // shared.
 // The HTML carries only the first page of cards. All filtering, sorting and verdicts run on /directory.json,
 // and cards beyond the first page are rendered on demand ("Show more").
@@ -88,8 +88,14 @@ interface State {
   /** Org id of a provider, and whether to show the tools that name only others instead of those that name it. */
   provider: string;
   others: boolean;
+  /** Scheme id of data/assurance.yaml, or "any": tools with an entry in that register (any register). */
+  register: string;
   sort: 'fit' | 'name';
 }
+
+/** Does the tool have an entry in the register (in any register for "any")? */
+const inRegister = ({ registers = [] }: Entry, register: string) =>
+  registers.some((r) => register === 'any' || r.scheme === register);
 
 export function initDirectory() {
   const root = document.querySelector<HTMLElement>('#directory');
@@ -138,6 +144,7 @@ export function initDirectory() {
   const resets = [...root.querySelectorAll<HTMLButtonElement>('.reset')];
   const countrySelect = root.querySelector<HTMLSelectElement>('#country')!;
   const providerSelect = root.querySelector<HTMLSelectElement>('#provider')!;
+  const registerSelect = root.querySelector<HTMLSelectElement>('#register')!;
 
   const p = new URLSearchParams(location.search);
   const state: State = {
@@ -152,12 +159,14 @@ export function initDirectory() {
     scope: ((SCOPES as readonly string[]).includes(p.get('in') ?? '') ? p.get('in') : '') as Scope,
     provider: p.get('provider') ?? '',
     others: p.get('names') === 'others',
+    register: p.get('register') ?? '',
     // A–Z unless asked: best fit reorders only on request, so nothing moves while the page loads.
     sort: p.get('sort') === 'fit' ? 'fit' : 'name',
   };
   // Ignore a country the list does not offer (e.g. an old link).
   if (state.country && ![...countrySelect.options].some((o) => o.value === state.country)) state.country = '';
   if (![...providerSelect.options].some((o) => o.value === state.provider)) state.provider = '';
+  if (![...registerSelect.options].some((o) => o.value === state.register)) state.register = '';
   normalise(state, tree);
 
   const sync = () => {
@@ -198,6 +207,7 @@ export function initDirectory() {
       r.disabled = !state.country;
     });
     providerSelect.value = state.provider;
+    registerSelect.value = state.register;
     filters.querySelectorAll<HTMLInputElement>('input[name="names"]').forEach((r) => {
       r.checked = (r.value === 'others') === state.others;
       r.disabled = !state.provider;
@@ -220,6 +230,7 @@ export function initDirectory() {
     set('in', state.country ? state.scope : '');
     set('provider', state.provider);
     set('names', state.provider && state.others ? 'others' : '');
+    set('register', state.register);
     set('sort', state.sort === 'fit' ? 'fit' : '');
     history.replaceState(null, '', url.toString().replace(/%2C/g, ','));
   };
@@ -265,7 +276,8 @@ export function initDirectory() {
       state.types.size +
       (state.kind ? 1 : 0) +
       (state.country ? 1 : 0) +
-      (state.provider ? 1 : 0);
+      (state.provider ? 1 : 0) +
+      (state.register ? 1 : 0);
     badge.hidden = active === 0;
     badge.textContent = String(active);
     resets.forEach((r) => (r.hidden = active === 0 && !state.q && r.closest('.filters') !== null));
@@ -280,6 +292,7 @@ export function initDirectory() {
         (!state.kind || e.card.kind === state.kind) &&
         (!state.country || inCountry(e, state.country, state.scope)) &&
         (!state.provider || matchesProvider(e.view, state.provider, state.others)) &&
+        (!state.register || inRegister(e, state.register)) &&
         words.every((w) => e.card.search.includes(w)) &&
         [...state.checks].every((k) => (NEEDS_PERSPECTIVE.includes(k) && !hasPerspective) || TESTS[k](e)),
     );
@@ -324,7 +337,9 @@ export function initDirectory() {
         ? ` documented without ${providerName}`
         : ` using ${providerName}`
       : '';
-    count.textContent = `${shown} ${shown === 1 ? 'tool' : 'tools'}${where}${using}`;
+    const registerName = registerSelect.selectedOptions[0]?.dataset.name;
+    const listed = state.register ? ` listed in ${registerName}` : '';
+    count.textContent = `${shown} ${shown === 1 ? 'tool' : 'tools'}${where}${using}${listed}`;
     done.textContent = `Show ${shown} ${shown === 1 ? 'tool' : 'tools'}`;
     empty.hidden = shown > 0;
   };
@@ -411,6 +426,7 @@ export function initDirectory() {
       state.provider = input.value;
       sync();
     } else if (input.name === 'names') state.others = input.value === 'others';
+    else if (input.name === 'register') state.register = input.value;
     else if ((CHECKS as readonly string[]).includes(input.name)) {
       if (input.checked) state.checks.add(input.name as Check);
       else state.checks.delete(input.name as Check);
@@ -429,6 +445,7 @@ export function initDirectory() {
         scope: '',
         provider: '',
         others: false,
+        register: '',
         sort: state.sort,
       });
       sync();

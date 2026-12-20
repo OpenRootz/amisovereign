@@ -34,6 +34,8 @@ This happens entirely in the browser: no cookies, no requests to third parties. 
 self-hosted Plausible, anonymously and without the perspective (`src/lib/analytics.ts`). A chosen perspective is
 kept in the URL (`?view=eu`, `?trust=DE,CH`), so shared links show the same view, and in the browser's local storage.
 
+Entries in official registers of assessed or certified services are shown as facts and never change a verdict.
+
 What no source documents (an operator, a country, a storage location) is shown as unknown, never as good. Owners that
 sources only point to are marked as presumed and never count as fact.
 
@@ -44,7 +46,7 @@ sources only point to are marked as presumed and never count as fact.
   answers to common questions, such as who owns it, whether it stores data in the EU and whether it is subject to the US
   CLOUD Act (`src/lib/faq.ts`). The category filter is a tree of groups,
   categories and subcategories (`src/lib/category-filter.ts`); other filters include the providers a tool uses, or is
-  documented without.
+  documented without, and entries in official registers.
 - **Categories**: every category at a glance with its subcategories, a page for each category (`/categories/<id>/`)
   and one for each subcategory (`/categories/<id>/<type>/`), with their tools, facts in short, and figures that are the
   same from every perspective (open source, self-hostable, reach of each law), and lists of those based in the EU and in
@@ -78,8 +80,8 @@ reach. The build derives them from the git history of `data/`:
 
 - **What counts** (`src/lib/record-diff.ts`): names, operators, owners with control and certainty, countries, storage
   locations, providers with role and access, encryption, open source status and licence, self-hosting, data export,
-  sanctions and restriction listings, and what a law covers. Sources and their dates, notes, descriptions, websites,
-  categories and types do not.
+  sanctions and restriction listings, and what a law covers. Entries in official registers, sources and their dates,
+  notes, descriptions, websites, categories and types do not.
 - **When** (`src/lib/changes.ts`): the commit date on `main`. All changes to a record on one day are one entry. They say
   when the record changed, not when something happened in the world.
 - **Large updates**: a part that changes in 25 or more records on one day is one entry in the feeds of the directory and
@@ -101,6 +103,7 @@ Everything lives in [`data/`](data/) as YAML, validated against [`schema/`](sche
 | `data/categories.yaml`    | Product categories                                                                                                                                                |
 | `data/types.yaml`         | Types within a category, shown as subcategories; tools of the same type are shown as alternatives to each other                                                   |
 | `data/sanctions.yaml`     | Sanctions regimes (UN, US, EU, UK, CH, UA, CA, AU, JP, NZ) and restriction lists (US Entity List, OFAC non-SDN, FCC Covered List, DoD 1260H, Japan End User List) |
+| `data/assurance.yaml`     | Schemes with official registers of assessed or certified services (SEAL, SecNumCloud, FedRAMP, ISMAP, ACN, ENS, C5, IT-Grundschutz, HCF, CSAP, HDS)               |
 
 To suggest an entry, open an issue; [CONTRIBUTING.md](CONTRIBUTING.md) describes how entries are written, and [`examples/`](examples/) holds the templates.
 

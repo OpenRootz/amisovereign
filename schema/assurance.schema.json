@@ -1,0 +1,75 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "assurance",
+  "title": "Assurance schemes",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemes"],
+  "properties": {
+    "schemes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "issuer", "jurisdiction", "covers", "means", "url", "updated_at"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "name": {
+            "type": "string"
+          },
+          "issuer": {
+            "type": "string",
+            "description": "Who runs the scheme and its register"
+          },
+          "jurisdiction": {
+            "type": "string",
+            "pattern": "^[A-Z][A-Z0-9_]{1,15}$",
+            "description": "Country or bloc whose authorities use the scheme"
+          },
+          "status": {
+            "type": "string",
+            "description": "One word shown instead of a level, for schemes without levels"
+          },
+          "levels": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string"
+            },
+            "description": "Levels as the register names them, lowest first. Omit if the scheme has only one"
+          },
+          "ranked": {
+            "const": false,
+            "description": "The levels are kinds that are not ranked (C5 Type 1 and Type 2): shown as words, without a step bar"
+          },
+          "no_register": {
+            "type": "string",
+            "description": "For a scheme without an official register: one sentence saying so and what its entries rest on instead"
+          },
+          "means": {
+            "type": "string",
+            "description": "One plain sentence for visitors: what an entry says about the listed services"
+          },
+          "covers": {
+            "type": "string",
+            "description": "What an entry says about a service, in a few words; shown on the site"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "description": "The official register, or the issuer's page on the scheme if there is no register"
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date",
+            "description": "Date the register was last looked up"
+          }
+        }
+      }
+    }
+  }
+}

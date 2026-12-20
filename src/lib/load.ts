@@ -3,6 +3,7 @@ import { join, basename } from 'node:path';
 import { load as parseYaml, CORE_SCHEMA } from 'js-yaml';
 import ct from 'countries-and-timezones';
 import type {
+  AssuranceScheme,
   Bloc,
   Category,
   CategoryGroup,
@@ -53,6 +54,7 @@ export function loadRaw() {
     categories: readYaml<{ groups: CategoryGroup[]; categories: Category[] }>(join(DATA_DIR, 'categories.yaml')),
     types: readYaml<{ types: ToolType[] }>(join(DATA_DIR, 'types.yaml')),
     sanctions: readYaml<{ regimes: SanctionRegime[] }>(join(DATA_DIR, 'sanctions.yaml')),
+    assurance: readYaml<{ schemes: AssuranceScheme[] }>(join(DATA_DIR, 'assurance.yaml')),
   };
 }
 
@@ -72,6 +74,7 @@ export function loadDataset(): Dataset {
     toolTypes: raw.types.types,
     countries: countryNames(),
     sanctionRegimes: Object.fromEntries(raw.sanctions.regimes.map((r) => [r.id, r])),
+    assuranceSchemes: Object.fromEntries(raw.assurance.schemes.map((s) => [s.id, s])),
   };
   return cache;
 }

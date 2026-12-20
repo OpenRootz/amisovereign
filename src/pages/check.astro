@@ -6,8 +6,16 @@ import { PAGES } from '../lib/page-meta.ts';
 import PerspectiveBar from '../components/PerspectiveBar.astro';
 import { inlineJson } from '../lib/json.ts';
 import { loadDataset } from '../lib/load.ts';
+import { EXPIRY_MONTHS } from '../lib/tools-report.ts';
 
-const lawIds = Object.fromEntries(Object.values(loadDataset().laws).map((l) => [l.short, l.id]));
+const ds = loadDataset();
+const lawIds = Object.fromEntries(Object.values(ds.laws).map((l) => [l.short, l.id]));
+const schemes = Object.fromEntries(
+  Object.values(ds.assuranceSchemes).map(({ id, name, jurisdiction, means, levels, status, ranked, no_register }) => [
+    id,
+    { name, jurisdiction, means, levels, status, ranked, no_register },
+  ]),
+);
 ---
 
 <Base title={PAGES.check.title} description={PAGES.check.description}>
@@ -115,6 +123,15 @@ const lawIds = Object.fromEntries(Object.values(loadDataset().laws).map((l) => [
           <div id="check-table"></div>
         </section>
       </div>
+
+      <section id="check-registers" aria-labelledby="registers" hidden>
+        <h2 id="registers">In official registers</h2>
+        <p class="small muted">
+          Entries in public registers of assessed or certified services. They change no verdict, and a tool that is not
+          shown is not a worse tool. <a href="#official-registers">Which registers count</a>
+        </p>
+        <div id="check-registers-list"></div>
+      </section>
     </div>
   </div>
 
@@ -159,6 +176,12 @@ const lawIds = Object.fromEntries(Object.values(loadDataset().laws).map((l) => [
       instead. Both match the Exit verdict on the tool's page. Prices, contract terms and the work of moving are not
       recorded, so they do not count.
     </p>
+    <h3 id="official-registers">Official registers</h3>
+    <p>
+      With a perspective chosen, only registers run by authorities within your trust are shown; without one, all of
+      them. Entries that end within {EXPIRY_MONTHS} months come first. <a href="/about/#registers">How it works</a>{' '}
+      lists the registers and what each covers.
+    </p>
     <h3 id="since">Changed since your last visit</h3>
     <p>
       When you open your saved list, the report marks the tools whose record, operator or owners changed in this
@@ -175,6 +198,7 @@ const lawIds = Object.fromEntries(Object.values(loadDataset().laws).map((l) => [
   </section>
 
   <script is:inline type="application/json" id="check-laws" set:html={inlineJson(lawIds)} slot="data" />
+  <script is:inline type="application/json" id="check-schemes" set:html={inlineJson(schemes)} slot="data" />
 </Base>
 
 <script>

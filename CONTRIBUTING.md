@@ -135,6 +135,41 @@ screening_cleared:
   - { regime: us-ofac, reference: "41976", note: "Russian JSC Proton; unrelated to the Swiss Proton AG" }
 ```
 
+### Official registers
+
+Schemes whose official registers list assessed or certified services are defined in `data/assurance.yaml`. An entry is
+recorded on the product it covers:
+
+```yaml
+assurance:
+  - scheme: secnumcloud
+    service: Scaleway Cloud # exactly as in the register
+    scope: part # product, edition or part
+    since: 2026-12-04
+    until: 2029-12-04 # only if the register states it
+    reference: "4358"
+    sources:
+      - url: https://…
+        updated_at: 2026-12-20
+```
+
+- The source is the official register, never a vendor's badge or press release.
+- One exception: C5 (Germany) has no register, because the BSI keeps no list of attestations. A C5 entry needs the
+  provider's own report or page, and only if it states the type (Type 1 or Type 2) or the audited period; record
+  whichever it states (the site then says "type not stated" or "audited period not stated"). Record the period
+  in `audited` (`from` and `to`, plus `report` for the date of the report; a Type 1 audit has only `to`), not in
+  `since` and `until`. Lists kept by third parties are not a source. `pnpm validate` warns 18 months after the period
+  ended.
+- `scope`: `product` if the entry covers this product, `edition` for a separate edition (for governments, for example),
+  `part` if it covers only some of its services or regions.
+- A tool that runs on a listed cloud gets no entry of its own.
+- If one entry covers a suite, record it on a tool of that suite only if the register names the tool.
+- If a register describes the scope in free text (ENS), `service` is the service as the certificate names it, kept short.
+- If a register lists more than five services of one provider with the same level and dates, one entry may cover them:
+  give the number and a few names, and leave out `reference`.
+- Remove an entry that the register no longer lists. `pnpm validate` warns when `until` has passed.
+- Entries never change a verdict, and a missing entry says nothing about a tool.
+
 ### Laws (`data/laws/`)
 
 Template: [`examples/law.yaml`](examples/law.yaml).
