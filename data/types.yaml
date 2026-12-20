@@ -40,6 +40,7 @@ types:
   - { id: email-security, category: email-security, name: "Email security" }
   - { id: dmarc, category: email-security, name: "DMARC & email authentication" }
   - { id: email-encryption, category: email-security, name: "Secure email & file exchange" }
+  - { id: email-blocklists, category: email-security, name: "Email blocklists & IP reputation" }
   # security
   - { id: captcha, category: security, name: "CAPTCHA & bot protection" }
   - { id: endpoint-security, category: security, name: "Endpoint protection" }
@@ -47,6 +48,8 @@ types:
   - { id: mesh-vpn, category: security, name: "Private mesh networks" }
   - { id: vulnerability-management, category: security, name: "Vulnerability management" }
   - { id: app-security, category: security, name: "Code & application security" }
+  - { id: leaked-credentials, category: security, name: "Leaked credential monitoring" }
+  - { id: client-side-security, category: security, name: "Website script security" }
   # privacy
   - { id: consent-management, category: privacy, name: "Cookie consent" }
   - { id: privacy-management, category: privacy, name: "Enterprise privacy management" }
@@ -208,6 +211,7 @@ types:
   # fonts-media
   - { id: web-fonts, category: fonts-media, name: "Web fonts" }
   - { id: stock-media, category: fonts-media, name: "Stock photos & media" }
+  - { id: image-hosting, category: fonts-media, name: "Image hosting & sharing" }
   - { id: wp-images, category: fonts-media, name: "WordPress image compression" }
   - { id: digital-assets, category: fonts-media, name: "Digital asset management" }
   - { id: media-asset-management, category: fonts-media, name: "Broadcast & newsroom media asset management" }
@@ -234,6 +238,7 @@ types:
   - { id: fraud-prevention, category: payments, name: "Fraud prevention" }
   - { id: business-fx, category: payments, name: "International business payments" }
   - { id: direct-debit, category: payments, name: "Direct debit" }
+  - { id: payment-orchestration, category: payments, name: "Payment orchestration" }
   # bnpl
   - { id: buy-now-pay-later, category: bnpl, name: "Buy now, pay later" }
   # billing
@@ -262,6 +267,7 @@ types:
   - { id: financial-planning, category: banking, name: "Financial planning for advisers" }
   - { id: business-banking, category: banking, name: "Business banking" }
   - { id: consumer-banking, category: banking, name: "Consumer banking & investing" }
+  - { id: crypto-trading, category: banking, name: "Crypto trading & exchanges" }
   - { id: core-banking, category: banking, name: "Core banking" }
   - { id: market-data, category: banking, name: "Financial market data" }
   - { id: business-funding, category: banking, name: "Business funding" }
@@ -309,6 +315,7 @@ types:
   # streaming
   - { id: video-hosting, category: streaming, name: "Business video hosting" }
   - { id: video-platform, category: streaming, name: "Public video platforms" }
+  - { id: video-player, category: streaming, name: "Video players for websites" }
   - { id: music-streaming, category: streaming, name: "Music streaming" }
   # social
   - { id: social-network, category: social, name: "Social networks" }
@@ -377,6 +384,7 @@ types:
   # hospitality
   - { id: restaurant-pos, category: hospitality, name: "Restaurant point of sale" }
   - { id: ticketing, category: hospitality, name: "Event ticketing" }
+  - { id: event-management, category: hospitality, name: "Event management & event apps" }
   - { id: hotel-management, category: hospitality, name: "Hotel management" }
   - { id: vacation-rental, category: hospitality, name: "Vacation rental management" }
   - { id: restaurant-reservations, category: hospitality, name: "Restaurant reservations" }

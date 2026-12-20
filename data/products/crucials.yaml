@@ -1,6 +1,7 @@
 id: crucials
 name: "Crucials"
 categories: [ecommerce]
+types: [shop-upsell]
 extends: [bigcommerce]
 kind: service
 website: https://crucials.io

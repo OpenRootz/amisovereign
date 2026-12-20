@@ -1,7 +1,7 @@
 id: imgur
 name: Imgur
-categories: [social]
-types: [social-network]
+categories: [social, fonts-media]
+types: [social-network, image-hosting]
 kind: service
 operator: medialab-ai-inc
 website: https://imgur.com

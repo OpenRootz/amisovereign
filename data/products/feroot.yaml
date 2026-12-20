@@ -1,6 +1,7 @@
 id: feroot
 name: Feroot
 categories: [security]
+types: [client-side-security]
 kind: service
 operator: feroot-security-inc
 website: https://www.feroot.com

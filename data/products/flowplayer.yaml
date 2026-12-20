@@ -1,7 +1,7 @@
 id: flowplayer
 name: Flowplayer
 categories: [streaming]
-types: [video-hosting]
+types: [video-hosting, video-player]
 kind: service
 operator: flowplayer-ab
 website: https://flowplayer.com

@@ -1,9 +1,7 @@
 id: rebilly
 name: Rebilly
-categories:
-  - billing
-types:
-  - subscription-billing
+categories: [billing, payments]
+types: [subscription-billing, payment-orchestration]
 kind: service
 operator: rebilly-inc
 website: https://www.rebilly.com

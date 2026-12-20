@@ -1,6 +1,7 @@
 id: videojs
 name: Video.js
-categories: [developer, streaming]
+categories: [streaming]
+types: [video-player]
 kind: software
 operator: mux-inc
 website: https://videojs.org

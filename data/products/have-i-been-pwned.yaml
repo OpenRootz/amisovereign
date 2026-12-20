@@ -1,6 +1,7 @@
 id: have-i-been-pwned
 name: "Have I Been Pwned"
-categories: [passwords]
+categories: [security]
+types: [leaked-credentials]
 kind: service
 operator: superlative-enterprises
 website: https://haveibeenpwned.com

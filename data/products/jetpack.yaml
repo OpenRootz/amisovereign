@@ -1,6 +1,7 @@
 id: jetpack
 name: Jetpack
-categories: [cms]
+categories: [cdn, analytics]
+types: [ddos-protection, wp-analytics]
 extends: [wordpress]
 kind: software
 operator: automattic
