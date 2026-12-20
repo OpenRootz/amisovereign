@@ -3,6 +3,9 @@ name: Spherz GmbH
 country: DE
 kind: company
 website: https://soundsuit.fm
+notes: "The company describes itself as profitable and independently owned."
 sources:
+  - url: https://soundsuit.fm/about
+    updated_at: 2026-12-20
   - url: https://soundsuit.fm/imprint/
     updated_at: 2026-12-20

@@ -1,0 +1,20 @@
+id: tipeee
+name: Tipeee
+categories: [billing]
+types: [creator-support]
+kind: service
+operator: tipeee-sas
+website: https://en.tipeee.com
+description: French platform on which fans support content creators with donations and subscriptions.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The legal notice names Typhon Claranet in Paris as web host; the privacy policy says data may be transferred outside the EU under standard contractual clauses."
+sources:
+  - url: https://en.tipeee.com/legal
+    updated_at: 2026-12-20
+  - url: https://en.tipeee.com/terms
+    updated_at: 2026-12-20

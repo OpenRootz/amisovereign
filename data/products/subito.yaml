@@ -1,0 +1,20 @@
+id: subito
+name: Subito
+categories:
+  - marketplaces
+types:
+  - marketplace
+kind: service
+operator: subito-it-srl
+website: https://www.subito.it/
+description: Italian classifieds marketplace.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: No storage location is stated in the cited sources.
+sources:
+  - url: https://info.subito.it
+    updated_at: "2026-12-20"

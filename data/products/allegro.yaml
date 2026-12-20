@@ -1,0 +1,22 @@
+id: allegro
+name: Allegro
+categories:
+  - marketplaces
+types:
+  - marketplace
+kind: service
+operator: allegro-sp-z-o-o
+website: https://allegro.pl/
+description: Polish online marketplace, also active in Czechia, Slovakia and Hungary.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: No storage location is stated in the cited sources.
+sources:
+  - url: https://about.allegro.eu/who-we-are
+    updated_at: "2026-12-20"
+  - url: https://wyszukiwarka-krs.ms.gov.pl
+    updated_at: "2026-12-20"

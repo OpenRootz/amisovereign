@@ -1,0 +1,14 @@
+id: russmedia-holding
+name: Russmedia Holding GmbH
+country: AT
+kind: company
+owners:
+  - org: ear-privatstiftung
+    share: "99%"
+    sources:
+      - url: https://www.evi.gv.at/f/195401f
+        updated_at: 2026-12-20
+notes: "Holding company seated in Schwarzach, Vorarlberg. The commercial register lists two shareholders: EAR Privatstiftung with EUR 35 000 of EUR 35 350 share capital and one natural person with EUR 350."
+sources:
+  - url: https://www.evi.gv.at/f/195401f
+    updated_at: 2026-12-20

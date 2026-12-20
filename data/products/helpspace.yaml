@@ -1,0 +1,34 @@
+id: helpspace
+name: HelpSpace
+categories: [support]
+types: [help-desk]
+kind: service
+operator: helpspace-gmbh
+website: https://helpspace.com/
+description: Help desk with shared inbox, self-service portal and live chat.
+hosting: [EU]
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    sources:
+      - url: https://legal.helpspace.com/en/dpa
+        updated_at: 2026-12-20
+  - org: aws
+    role: other
+    data: metadata
+    sources:
+      - url: https://legal.helpspace.com/en/dpa
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The security page says all data is hosted exclusively in data centres within the European Union. The data processing agreement lists Hetzner Online GmbH and Amazon Web Services EMEA SARL as sub-processors."
+sources:
+  - url: https://helpspace.com/security
+    updated_at: 2026-12-20
+  - url: https://legal.helpspace.com/en/legal-notice
+    updated_at: 2026-12-20
+  - url: https://legal.helpspace.com/en/dpa
+    updated_at: 2026-12-20

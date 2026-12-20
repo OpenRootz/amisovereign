@@ -7,13 +7,21 @@ kind: service
 operator: fjord-technologies
 website: https://www.commandersact.com/en/products/tagcommander/
 description: "Tag management platform for websites, sold under the Commanders Act name."
-hosting: []
-dependencies: []
+hosting: [FR]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.commandersact.com/wp-content/uploads/2024/04/TOM-Fiche-Contractuelle_Mesures-de-Protection-des-Donnees-20503-EN.pdf
+        updated_at: 2026-12-20
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The legal notice carries the label 'Data Centers in European Union' and names Fjord Technologies as the host of the website. It names no storage country for customer data and no hosting provider."
+notes: "The legal notice carries the label 'Data Centers in European Union' and names Fjord Technologies as the host of the website. The data protection measures sheet says the infrastructure is hosted by Amazon Web Services and all servers containing data are in the French region (eu-west-3), with optional hosting in Equinix data centres in France."
 sources:
   - url: https://www.commandersact.com/legal/
+    updated_at: 2026-12-20
+  - url: https://www.commandersact.com/wp-content/uploads/2024/04/TOM-Fiche-Contractuelle_Mesures-de-Protection-des-Donnees-20503-EN.pdf
     updated_at: 2026-12-20

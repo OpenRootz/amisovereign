@@ -7,12 +7,22 @@ operator: vend-marketplaces-oy
 website: https://www.tori.fi
 description: "Finnish online marketplace for buying and selling new and used items."
 hosting: []
-dependencies: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://vend.com/privacy/en-policy", updated_at: 2026-12-20 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://vend.com/privacy/en-policy", updated_at: 2026-12-20 }]
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The user terms name no country or region where personal data is stored, hosted or processed."
+notes: "The user terms name no country or region where personal data is stored, hosted or processed. The Vend privacy policy says the group uses Amazon Web Services and Google Cloud Platform to host its services and names no country."
 sources:
   - url: https://www.tori.fi/ehdot/kayttoehdot-yksityinen/torin-kayttoehdot
+    updated_at: 2026-12-20
+  - url: https://vend.com/privacy/en-policy
     updated_at: 2026-12-20

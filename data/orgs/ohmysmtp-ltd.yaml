@@ -3,7 +3,11 @@ name: OhMySMTP Ltd
 country: GB
 kind: company
 website: https://mailpace.com
-notes: "Terms name OhMySMTP Ltd, a company incorporated in England and Wales (company number 13200428), renamed MailPace in 2022."
+notes: "Terms name OhMySMTP Ltd, a company incorporated in England and Wales (company number 13200428), renamed MailPace in 2022. The MailPace site calls it an independent company, and the company register lists only a natural person as holding 75% or more of the shares."
 sources:
   - url: https://mailpace.com/terms
+    updated_at: 2026-12-20
+  - url: https://mailpace.com/
+    updated_at: 2026-12-20
+  - url: https://find-and-update.company-information.service.gov.uk/company/13200428/persons-with-significant-control
     updated_at: 2026-12-20

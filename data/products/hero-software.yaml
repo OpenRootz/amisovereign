@@ -7,17 +7,25 @@ kind: service
 operator: hero-software-gmbh
 website: https://hero-software.de
 description: "German software for trades businesses covering quotes, orders, scheduling, inventory and invoicing."
-hosting: []
-dependencies: []
+hosting: [DE]
+dependencies:
+  - org: t-systems
+    role: hosting
+    data: content
+    sources:
+      - url: https://hero-software.de/ueber-uns/auszeichnungen-mitgliedschaften
+        updated_at: 2026-12-20
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The list of subprocessors is available in the customer account."
+notes: "The list of subprocessors is available in the customer account. HERO says its software is hosted in the Open Telekom Cloud in German data centres."
 sources:
   - url: https://hero-software.de/rechtliches/datenschutz
     updated_at: 2026-12-20
   - url: https://hero-software.de/rechtliches/impressum
     updated_at: 2026-12-20
   - url: https://hero-software.de/
+    updated_at: 2026-12-20
+  - url: https://hero-software.de/ueber-uns/auszeichnungen-mitgliedschaften
     updated_at: 2026-12-20

@@ -3,7 +3,9 @@ name: "ADVIGATOR S.R.L."
 country: IT
 kind: company
 website: https://www.advigator.com
-notes: "Named as operator in the legal section, with a registered address in Milan."
+notes: "Named as operator in the legal section, with a registered address in Milan. The LEI register reports that its parent is natural persons, so no company controls it."
 sources:
+  - url: https://search.gleif.org/#/record/815600D06A53BC5CE528
+    updated_at: 2026-12-20
   - url: https://www.advigator.com/legal/
     updated_at: 2026-12-20

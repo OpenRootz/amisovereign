@@ -1,0 +1,20 @@
+id: 4fund
+name: 4fund.com
+categories: [nonprofit]
+types: [donations]
+kind: service
+operator: zrzutka-pl
+website: https://4fund.com
+description: Crowdfunding platform for fundraisers and donations, with payment services.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names no storage location."
+sources:
+  - url: https://web.archive.org/web/20260717142957/https://4fund.com/privacy
+    updated_at: 2026-07-17
+  - url: https://web.archive.org/web/20260503164715/https://4fund.com/terms
+    updated_at: 2026-05-03

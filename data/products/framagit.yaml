@@ -6,15 +6,23 @@ kind: service
 operator: framasoft
 website: https://framagit.org
 description: "GitLab instance run by Framasoft for code hosting and project collaboration."
-hosting: []
-dependencies: []
+hosting: [DE, FR]
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    sources:
+      - url: https://framasoft.org/fr/legals/
+        updated_at: 2026-12-20
 encryption: unknown
 open_source: open-core
 self_hostable: false
 data_export: unknown
-notes: "Framasoft says data on its services stays in Germany or France."
+notes: "Framasoft says the data of its services remains on European soil, in Germany or France, and its legal notice names Hetzner (Germany) as host."
 sources:
   - url: https://contact.framasoft.org/faq
     updated_at: 2026-12-20
   - url: https://framagit.org/
+    updated_at: 2026-12-20
+  - url: https://framasoft.org/fr/legals/
     updated_at: 2026-12-20

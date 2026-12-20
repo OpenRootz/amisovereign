@@ -1,0 +1,17 @@
+id: jawg
+name: Jawg SAS
+country: FR
+kind: company
+owners:
+  - org: takima
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://www.jawg.io/en/
+        updated_at: 2026-12-20
+website: https://www.jawg.io
+notes: "Registered at the RCS Nanterre under number 831 451 018, head office in Bagneux. Jawg describes itself as a subsidiary of Takima."
+sources:
+  - url: https://www.jawg.io/en/legals/
+    updated_at: 2026-12-20
+  - url: https://www.jawg.io/en/terms/
+    updated_at: 2026-12-20

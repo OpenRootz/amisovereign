@@ -2,8 +2,14 @@ id: easyvista-otrs-gmbh
 name: EasyVista-OTRS GmbH
 country: DE
 kind: company
+owners:
+  - org: easyvista
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://www.easyvista.com/press-release/easyvista-completes-acquisition-of-a-majority-shareholding-in-otrs-group/
+        updated_at: 2026-12-20
 website: https://otrs.com
-notes: "Address in Oberursel. Amtsgericht Frankfurt am Main, HRB 143059."
+notes: "Address in Oberursel. Amtsgericht Frankfurt am Main, HRB 143059. EasyVista completed the acquisition of over 90% of the shares in OTRS Group in December 2024."
 sources:
   - url: https://otrs.com/legal-notice/
     updated_at: 2026-12-20

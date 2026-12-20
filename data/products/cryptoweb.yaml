@@ -7,14 +7,22 @@ operator: osiris-cybersecurity
 website: https://www.cryptoweb.fr
 description: French managed web hosting and Odoo server management service run from dedicated containers and clusters.
 hosting: []
-dependencies: []
+dependencies:
+  - org: ovhcloud
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.cryptoweb.fr/notre-societe/
+        updated_at: 2026-12-20
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The homepage describes the hosting as French, without naming a data centre or location."
+notes: "The homepage presents the managed hosting as French hosting. The company page says the solutions run on OVH infrastructure. No data centre location is named."
 sources:
   - url: https://www.cryptoweb.fr/
     updated_at: 2026-12-20
   - url: https://www.cryptoweb.fr/mentions-legales/
+    updated_at: 2026-12-20
+  - url: https://www.cryptoweb.fr/notre-societe/
     updated_at: 2026-12-20

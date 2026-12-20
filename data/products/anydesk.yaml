@@ -1,0 +1,20 @@
+id: anydesk
+name: AnyDesk
+categories: [it-management]
+types: [remote-desktop]
+kind: service
+operator: anydesk-software-gmbh
+website: https://anydesk.com
+description: Remote desktop and remote support software.
+hosting: []
+dependencies: []
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The terms refer to a separate overview of the jurisdictions of the processing systems, which is not covered by the cited sources. Sessions are described as encrypted with TLS and AES-256 between clients."
+sources:
+  - url: https://anydesk.com/en/terms
+    updated_at: 2026-12-20
+  - url: https://en.wikipedia.org/wiki/AnyDesk
+    updated_at: 2026-12-20

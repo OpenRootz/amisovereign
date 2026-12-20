@@ -7,16 +7,18 @@ kind: service
 operator: passwork-europe-sl
 website: https://passwork.pro
 description: Cloud-hosted version of the Passwork team password manager.
-hosting: []
+hosting: [EU]
 dependencies: []
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
 related: [passwork-server]
-notes: "The transparency statement mentions dedicated infrastructure within the European Union, without saying what it holds."
+notes: "The transparency statement mentions dedicated infrastructure within the European Union. A course page on the company site says the cloud edition is hosted by Passwork in EU data centers and lists hosting in Germany (AWS EU) among its credentials; the country is not stated in the privacy policy or security page."
 sources:
   - url: https://passwork.pro/transparency-statement/
     updated_at: 2026-12-20
   - url: https://passwork.pro/
+    updated_at: 2026-12-20
+  - url: https://passwork.pro/security-champion-course/about-passwork/
     updated_at: 2026-12-20

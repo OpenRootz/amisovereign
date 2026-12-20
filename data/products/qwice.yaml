@@ -1,0 +1,23 @@
+id: qwice
+name: Qwice
+categories:
+  - social
+types:
+  - social-network
+kind: service
+operator: qwice-sas
+website: https://qwice.com
+description: French social network for discussion between differing opinions, with groups and a reputation score.
+hosting:
+  - FR
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The homepage says the network is hosted in France with European partners and suppliers.
+sources:
+  - url: https://qwice.com
+    updated_at: "2026-12-20"
+  - url: https://apps.apple.com/app/id1668986215
+    updated_at: "2026-12-20"

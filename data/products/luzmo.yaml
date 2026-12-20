@@ -4,7 +4,8 @@ brands: [Cumul.io]
 categories: [data]
 types: [business-intelligence]
 kind: service
-hosting: []
+hosting: [EU, US]
+hosting_mode: customer-choice
 dependencies: []
 operator: luzmo-nv
 website: https://www.luzmo.com
@@ -13,8 +14,11 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+notes: "The security page says production workloads can be aligned to EU or US regions depending on the contract."
 sources:
   - url: https://www.luzmo.com/information-pages/terms-and-conditions
     updated_at: 2026-12-20
   - url: https://www.luzmo.com/about
+    updated_at: 2026-12-20
+  - url: https://www.luzmo.com/security
     updated_at: 2026-12-20

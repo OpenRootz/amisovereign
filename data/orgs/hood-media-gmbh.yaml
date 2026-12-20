@@ -2,8 +2,16 @@ id: hood-media-gmbh
 name: "Hood Media GmbH"
 country: "DE"
 kind: company
+owners:
+  - org: the-platform-group
+    share: "100%"
+    sources:
+      - url: https://the-platform-group.com/en/?p=20681
+        updated_at: 2026-12-20
+      - url: https://the-platform-group.com/en/history/
+        updated_at: 2026-12-20
 website: https://www.hood.de
-notes: "Operator of Hood.de according to its imprint, seated in Wiesbaden and registered at Amtsgericht Köln under HRB 102839."
+notes: "Operator of Hood.de according to its imprint, seated in Wiesbaden and registered at Amtsgericht Köln under HRB 102839. The Platform Group announced its complete takeover in February 2024."
 sources:
   - url: https://www.hood.de/impressum.htm
     updated_at: 2026-12-20

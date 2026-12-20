@@ -1,0 +1,34 @@
+id: zeitkapsl
+name: zeitkapsl
+categories: [cloud-storage]
+types: [cloud-storage]
+kind: service
+operator: hardcode-gmbh
+website: https://zeitkapsl.eu/
+description: End-to-end encrypted photo and video storage with apps for mobile and desktop.
+hosting: [DE]
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    sources:
+      - url: https://zeitkapsl.eu/en/privacy
+        updated_at: 2026-12-20
+  - org: backblaze
+    role: hosting
+    data: content
+    sources:
+      - url: https://zeitkapsl.eu/en/privacy
+        updated_at: 2026-12-20
+encryption: e2e
+open_source: clients
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy lists Hetzner for server and cloud storage (Nürnberg, Falkenstein) and Backblaze for backup cloud storage (EU-Central). The site says photos are replicated across two data centres in the EU."
+sources:
+  - url: https://zeitkapsl.eu/
+    updated_at: 2026-12-20
+  - url: https://zeitkapsl.eu/en/privacy
+    updated_at: 2026-12-20
+  - url: https://zeitkapsl.eu/en/legal
+    updated_at: 2026-12-20

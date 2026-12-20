@@ -1,0 +1,11 @@
+id: visor-commerce-limited
+name: Visor Commerce Limited
+country: GB
+kind: company
+website: https://www.onbuy.com
+notes: Owns the OnBuy trademark per the OnBuy terms. The UK company register lists a single natural person as person with significant control holding more than 25% but not more than 50%.
+sources:
+  - url: https://cdn.onbuy.com/static/pdf/website-terms/Website%20TOU%20UK%20and%20EU%20v3.0.0.pdf
+    updated_at: "2026-12-20"
+  - url: https://find-and-update.company-information.service.gov.uk/company/09108414/persons-with-significant-control
+    updated_at: "2026-12-20"

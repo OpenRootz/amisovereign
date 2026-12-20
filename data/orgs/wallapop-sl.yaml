@@ -2,6 +2,14 @@ id: wallapop-sl
 name: "Wallapop, S.L.U."
 country: ES
 kind: company
+owners:
+  - org: naver-corp
+    share: "100%"
+    sources:
+      - url: https://www.navercorp.com/en/media/pressReleasesDetail?seq=33164
+        updated_at: 2026-12-20
+      - url: https://www.mobileworldlive.com/spanish/naver-formaliza-la-compra-de-wallapop-por-650-millones-tras-superar-el-rechazo-de-accionistas/
+        updated_at: 2026-12-20
 website: https://about.wallapop.com
 notes: "Legal notice gives Avenida Meridiana 89, Barcelona as the seat. The legal notice names no parent company or shareholders."
 sources:

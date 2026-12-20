@@ -1,0 +1,31 @@
+id: actito
+name: Actito
+categories:
+  - marketing
+types:
+  - marketing-automation
+kind: service
+operator: actito-sa
+website: https://actito.com
+description: Omnichannel marketing automation platform for email, SMS, WhatsApp and push campaigns.
+hosting:
+  - EU
+dependencies:
+  - org: ovhcloud
+    role: dns
+    data: metadata
+    sources:
+      - url: https://actito.com/en/legal-pages/privacy-policy
+        updated_at: "2026-12-20"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The security page says datacenters are located within the EU. Client data in the application is stored with AES-256 encryption at rest.
+sources:
+  - url: https://actito.com/en/platform/security-compliance
+    updated_at: "2026-12-20"
+  - url: https://actito.com/en/legal-pages/security
+    updated_at: "2026-12-20"
+  - url: https://actito.com/en/legal-pages/privacy-policy
+    updated_at: "2026-12-20"

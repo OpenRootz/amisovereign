@@ -1,0 +1,14 @@
+id: sdmp-beteiligungsverwaltungs-gmbh
+name: SDMP Beteiligungsverwaltungs GmbH
+country: AT
+kind: company
+owners:
+  - org: styria-media-group
+    share: 100%
+    sources:
+      - url: https://www.styria.com/de/offenlegung
+        updated_at: "2026-12-20"
+notes: Seated in Graz; asset-holding company.
+sources:
+  - url: https://www.styria.com/de/offenlegung
+    updated_at: "2026-12-20"

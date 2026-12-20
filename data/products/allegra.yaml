@@ -6,7 +6,7 @@ kind: service
 operator: alltena-gmbh
 website: https://alltena.com
 description: "Project and task management software that runs in Alltena's cloud or on the customer's own server."
-hosting: []
+hosting: [DE]
 dependencies:
   - org: ionos
     role: ai
@@ -18,8 +18,10 @@ encryption: unknown
 open_source: none
 self_hostable: true
 data_export: unknown
-notes: "Backups are kept in data centres in Germany. The AI model is provided by IONOS."
+notes: "The cloud offering runs on servers located in Germany. Backups are kept in data centres in Germany. The AI model is provided by IONOS."
 sources:
+  - url: https://alltena.com/en/prices/
+    updated_at: 2026-12-20
   - url: https://alltena.com/en/site/privacy/
     updated_at: 2026-12-20
   - url: https://alltena.com/en/site/imprint/

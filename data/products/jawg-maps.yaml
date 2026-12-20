@@ -1,0 +1,21 @@
+id: jawg-maps
+name: Jawg Maps
+brands: [Jawg]
+categories: [maps]
+types: [maps-api]
+kind: service
+operator: jawg
+website: https://www.jawg.io
+description: Map tiles, geocoding, routing and elevation APIs built on OpenStreetMap data.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The terms say the servers are installed in locations of the provider's choice; no country is named."
+sources:
+  - url: https://www.jawg.io/en/
+    updated_at: 2026-12-20
+  - url: https://www.jawg.io/en/terms/
+    updated_at: 2026-12-20

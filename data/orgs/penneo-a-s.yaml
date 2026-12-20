@@ -2,8 +2,15 @@ id: penneo-a-s
 name: Penneo A/S
 country: DK
 kind: company
+owners:
+  - org: visma
+    share: "91.45% (accepted in the 2025 takeover offer; compulsory acquisition of the rest announced)"
+    control: true
+    sources:
+      - url: https://www.inderes.dk/en/releases/penneo-visma-announces-the-final-result-of-the-all-cash-voluntary-recommended-public-takeover-offer
+        updated_at: 2026-12-20
 website: https://penneo.com
-notes: "Business registration number 35633766. Listed on Nasdaq First North Growth Market Denmark in 2020."
+notes: "Business registration number 35633766. Listed on Nasdaq First North Growth Market Denmark in 2020. Visma took over the company in a voluntary public takeover offer that closed in January 2025 and announced it would delist the shares."
 sources:
   - url: https://penneo.com/about/
     updated_at: 2026-12-20

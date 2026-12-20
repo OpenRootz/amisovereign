@@ -1,0 +1,27 @@
+id: pearltrees
+name: Pearltrees
+categories:
+  - knowledge
+kind: service
+operator: broceliand
+website: https://www.pearltrees.com/
+description: Visual bookmarking and content curation service, also offered to schools.
+hosting:
+  - EU
+dependencies:
+  - org: ovhcloud
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.pearltrees.com/info/terms
+        updated_at: "2026-12-20"
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy says personal data is hosted in the European Union and that providers outside Europe, in the United States, may be used where necessary. The terms name OVH as host of the platform.
+sources:
+  - url: https://www.pearltrees.com/info/terms
+    updated_at: "2026-12-20"
+  - url: https://www.pearltrees.com/info/privacy
+    updated_at: "2026-12-20"

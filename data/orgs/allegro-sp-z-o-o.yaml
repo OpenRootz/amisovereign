@@ -1,0 +1,15 @@
+id: allegro-sp-z-o-o
+name: Allegro sp. z o.o.
+country: PL
+kind: company
+owners:
+  - org: allegro-eu
+    share: 100%
+    sources:
+      - url: https://wyszukiwarka-krs.ms.gov.pl
+        updated_at: "2026-12-20"
+website: https://allegro.pl
+notes: Seated in Poznań (KRS 0000635012); the Polish court register lists Allegro.eu SA as holder of all shares.
+sources:
+  - url: https://wyszukiwarka-krs.ms.gov.pl
+    updated_at: "2026-12-20"

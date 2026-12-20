@@ -1,0 +1,22 @@
+id: ipbrick
+name: IPBRICK
+categories:
+  - telephony
+types:
+  - business-phone
+kind: service
+operator: expandindustria
+website: https://www.ipbrick.com
+description: Unified communications platform (voice, video conferencing, email and chat) for businesses, offered as a private cloud.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: No storage location is stated on the cited pages.
+sources:
+  - url: https://www.ipbrick.com/
+    updated_at: "2026-12-20"
+  - url: https://www.ipbrick.com/termos-condicoes
+    updated_at: "2026-12-20"

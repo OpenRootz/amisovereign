@@ -1,0 +1,11 @@
+id: nordvpn-sa
+name: nordvpn S.A.
+country: PA
+kind: company
+website: https://nordvpn.com
+notes: Registered in Panama City, Republic of Panama per its terms and privacy policy. The cited pages refer to "Nord" group companies without naming an owner.
+sources:
+  - url: https://my.nordaccount.com/legal/terms-of-service/
+    updated_at: "2026-12-20"
+  - url: https://my.nordaccount.com/legal/privacy-policy/
+    updated_at: "2026-12-20"

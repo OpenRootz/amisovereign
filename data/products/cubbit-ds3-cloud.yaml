@@ -6,15 +6,18 @@ kind: service
 operator: cubbit
 website: https://www.cubbit.io
 description: Italian object storage service that splits and distributes data across locations the customer chooses.
-hosting: []
+hosting: [EU, GB]
+hosting_mode: customer-choice
 dependencies: []
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Data is encrypted and spread over several sites. The homepage says customers choose where their data lives, but names no countries. The privacy policy, which covers the company's own processing, says data is stored mainly in Italy or otherwise within the EU and the EEA."
+notes: "Data is encrypted and spread over several sites. The homepage says customers choose where their data lives, but names no countries. The pricing page says data is stored in partners' certified data centres in the EU or the UK, in the region(s) the customer selects. The privacy policy, which covers the company's own processing, says data is stored mainly in Italy or otherwise within the EU and the EEA."
 sources:
   - url: https://www.cubbit.io/legal/privacy-policy
     updated_at: 2026-12-20
   - url: https://www.cubbit.io/
+    updated_at: 2026-12-20
+  - url: https://www.cubbit.io/pricing
     updated_at: 2026-12-20

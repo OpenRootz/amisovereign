@@ -1,0 +1,22 @@
+id: gitea
+name: Gitea
+categories: [developer]
+types: [code-hosting, ci-cd]
+kind: software
+operator: commitgo-inc
+website: https://about.gitea.com/products/gitea/
+description: Open-source Git service with code review, issues, package registry and CI/CD, run by the customer on their own infrastructure.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT
+self_hostable: true
+data_export: unknown
+related: [gitea-cloud]
+notes: "Started as a fork of Gogs. CommitGo, Inc. leads the project and sells commercial support."
+sources:
+  - url: https://github.com/go-gitea/gitea
+    updated_at: 2026-12-20
+  - url: https://docs.gitea.com/
+    updated_at: 2026-12-20

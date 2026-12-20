@@ -2,6 +2,12 @@ id: n26-bank-se
 name: N26 Bank SE
 country: DE
 kind: company
+owners:
+  - org: n26-se
+    share: "100%"
+    sources:
+      - url: https://www.lobbyregister.bundestag.de/media/a2/fe/811259/N26_Financial-Report_.pdf
+        updated_at: 2026-12-20
 website: https://n26.com
 notes: "Seat in Berlin, HRB 271697 B. Shares its address with N26 SE."
 sources:

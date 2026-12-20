@@ -1,0 +1,15 @@
+id: wetransfer-bv
+name: WeTransfer B.V.
+country: NL
+kind: company
+owners:
+  - org: bending-spoons
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://bendingspoons.com/
+        updated_at: 2026-12-20
+website: https://wetransfer.com
+notes: "The privacy policy names WeTransfer B.V., Nieuwezijds Voorburgwal 162, 1012 SJ Amsterdam, the Netherlands as data controller. Bending Spoons lists WeTransfer as acquired in July 2024."
+sources:
+  - url: https://wetransfer.com/legal/privacy
+    updated_at: 2026-12-20

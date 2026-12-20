@@ -3,9 +3,11 @@ name: ibericode BV
 country: NL
 kind: company
 website: https://www.ibericode.com
-notes: "Based in Nijmegen, Dutch chamber of commerce (KVK) number 65413741."
+notes: "Based in Nijmegen, Dutch chamber of commerce (KVK) number 65413741. The company describes itself as the umbrella company for projects undertaken by its founder and friends."
 sources:
   - url: https://www.kokoanalytics.com/privacy-policy/
     updated_at: 2026-12-20
   - url: https://ibericode.com/privacy-policy/
+    updated_at: 2026-12-20
+  - url: https://www.ibericode.com/
     updated_at: 2026-12-20

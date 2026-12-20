@@ -1,0 +1,19 @@
+id: screenmanager
+name: ScreenManager
+categories: [marketing]
+kind: service
+operator: screenmanager-sro
+website: https://screenmanager.tech
+description: Cloud digital signage software for managing content on displays.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The terms are governed by Czech law. The cited pages name no storage location."
+sources:
+  - url: https://screenmanager.tech/about-us
+    updated_at: 2026-12-20
+  - url: https://screenmanager.tech/documents/terms-and-conditions
+    updated_at: 2026-12-20

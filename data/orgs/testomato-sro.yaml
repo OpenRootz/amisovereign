@@ -1,0 +1,13 @@
+id: testomato-sro
+name: "Testomato s.r.o."
+country: CZ
+kind: company
+website: https://testomato.com
+notes: "Czech limited liability company in Prague. The Czech company register lists several natural persons and one UK company holding 10% as shareholders; no single owner controls it."
+sources:
+  - url: https://testomato.com/contact/
+    updated_at: 2026-12-20
+  - url: https://testomato.com/privacy-policy/
+    updated_at: 2026-12-20
+  - url: https://or.justice.cz/ias/ui/rejstrik-firma.vysledky?subjektId=636299&typ=PLATNY
+    updated_at: 2026-12-20

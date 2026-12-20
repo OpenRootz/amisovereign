@@ -1,0 +1,17 @@
+id: cdiscount
+name: Cdiscount
+country: FR
+kind: company
+owners:
+  - org: casino-guichard-perrachon
+    share: majority (stake not stated)
+    sources:
+      - url: https://www.plesio.fr/en/group/brands-and-activities/
+        updated_at: "2026-12-20"
+      - url: https://www.plesio.fr/en/investors/cnova-buy-out-minority-shareholders/
+        updated_at: "2026-12-20"
+website: https://www.cdiscount.com
+notes: Société anonyme seated in Bordeaux (RCS 424 059 822). The Casino Group lists Cdiscount among its brands and has bought out the minority shareholders of Cnova N.V.
+sources:
+  - url: https://www.cdiscount.com/resources/RWD/other/mentions_legales.pdf
+    updated_at: "2026-12-20"

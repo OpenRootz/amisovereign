@@ -1,0 +1,20 @@
+id: sapo-mail
+name: SAPO Mail
+categories: [mailbox]
+types: [email-provider]
+kind: service
+operator: meo-servicos-de-comunicacoes-e-multimedia
+website: https://mail.sapo.pt
+description: Free and premium webmail service of the Portuguese SAPO portal.
+hosting: [PT]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The SAPO Mail page says servers are in Portugal and data is kept in national territory.
+sources:
+  - url: https://mail.sapo.pt/
+    updated_at: 2026-12-20
+  - url: https://www.sapo.pt/ficha-tecnica
+    updated_at: 2026-12-20

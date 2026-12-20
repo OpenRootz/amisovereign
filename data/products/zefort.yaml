@@ -6,7 +6,7 @@ kind: service
 operator: zefort-oy
 website: https://zefort.com
 description: "Contract management software for storing and working with contracts."
-hosting: [FI, EU]
+hosting: [FI, DE]
 dependencies:
   - org: hetzner
     role: hosting
@@ -24,7 +24,7 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Hosted at Hetzner and AWS in Finland and other EU countries."
+notes: "The sub-processor list gives Hetzner in Helsinki, Finland, and Falkenstein, Germany, as cloud provider, and lists UpCloud, BunnyWay and Scaleway with EU/EEA as location."
 sources:
   - url: https://zefort.com/security/
     updated_at: 2026-12-20

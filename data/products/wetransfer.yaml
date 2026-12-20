@@ -1,0 +1,28 @@
+id: wetransfer
+name: WeTransfer
+categories: [cloud-storage]
+types: [file-transfer]
+kind: service
+operator: wetransfer-bv
+website: https://wetransfer.com
+description: Web service for sending large files by link or email.
+hosting: [EU, US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://wetransfer.com/help-center/security-privacy/how-do-we-protect-your-files
+        updated_at: 2026-12-20
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The help centre says files are stored in the EU when uploaded from the EU with a European IP address and no anonymous proxy, otherwise in the US. Files are encrypted in transit and at rest."
+sources:
+  - url: https://wetransfer.com/help-center/security-privacy/how-do-we-protect-your-files
+    updated_at: 2026-12-20
+  - url: https://wetransfer.com/legal/privacy
+    updated_at: 2026-12-20
+  - url: https://wetransfer.com/legal/terms
+    updated_at: 2026-12-20

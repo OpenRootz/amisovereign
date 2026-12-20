@@ -1,0 +1,17 @@
+id: onbuy-ltd
+name: OnBuy Ltd
+country: GB
+kind: company
+owners:
+  - org: visor-commerce-limited
+    share: 75% or more
+    sources:
+      - url: https://find-and-update.company-information.service.gov.uk/company/15611912/persons-with-significant-control
+        updated_at: "2026-12-20"
+website: https://www.onbuy.com
+notes: Operates the UK marketplace; OnBuy (EU) Ltd, Dublin, operates the EU marketplace, per the website terms.
+sources:
+  - url: https://cdn.onbuy.com/static/pdf/website-terms/Website%20TOU%20UK%20and%20EU%20v3.0.0.pdf
+    updated_at: "2026-12-20"
+  - url: https://find-and-update.company-information.service.gov.uk/company/15611912
+    updated_at: "2026-12-20"

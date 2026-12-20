@@ -1,0 +1,17 @@
+id: globalconnect
+name: GlobalConnect A/S
+country: DK
+kind: company
+owners:
+  - org: eqt
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://www.globalconnect.dk/om-os
+        updated_at: 2026-12-20
+      - url: https://eqtgroup.com/about/current-portfolio/globalconnect
+        updated_at: 2026-12-20
+website: https://www.globalconnect.dk
+notes: "Danish network and data-centre operator, Havneholmen 6, 2450 Copenhagen SV (CVR 26759722). Acquired by EQT Infrastructure in May 2018."
+sources:
+  - url: https://www.globalconnect.dk/om-os
+    updated_at: 2026-12-20

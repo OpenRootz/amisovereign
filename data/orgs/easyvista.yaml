@@ -1,0 +1,17 @@
+id: easyvista
+name: EasyVista
+country: FR
+kind: company
+owners:
+  - org: eurazeo
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://www.easyvista.com/press-release/easyvista-completes-acquisition-of-a-majority-shareholding-in-otrs-group/
+        updated_at: 2026-12-20
+website: https://www.easyvista.com
+notes: "Registered as a simplified joint-stock company (SAS) in Noisy-le-Grand. The company's press release calls it Eurazeo-backed and says Eurazeo became its majority shareholder. In December 2024 it acquired over 90% of the shares in OTRS."
+sources:
+  - url: https://annuaire-entreprises.data.gouv.fr/entreprise/347848947
+    updated_at: 2026-12-20
+  - url: https://www.easyvista.com/about-us/
+    updated_at: 2026-12-20

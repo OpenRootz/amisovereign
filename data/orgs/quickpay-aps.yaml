@@ -1,0 +1,15 @@
+id: quickpay-aps
+name: Quickpay ApS
+country: DK
+kind: company
+owners:
+  - org: unzer
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://quickpay.net/about-us/
+        updated_at: 2026-12-20
+website: https://quickpay.net
+notes: "Based in Aarhus, Denmark. The company site says that Quickpay became part of Unzer in 2021."
+sources:
+  - url: https://quickpay.net/about-us/
+    updated_at: 2026-12-20

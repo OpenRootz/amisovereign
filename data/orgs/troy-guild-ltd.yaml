@@ -3,9 +3,11 @@ name: Troy Guild Ltd
 country: GB
 kind: company
 website: https://godmodehq.com
-notes: "The privacy policy names Troy Guild Ltd as controller and gives an address in Bury St Edmunds, England."
+notes: "The privacy policy names Troy Guild Ltd as controller and gives an address in Bury St Edmunds, England. The company register lists only a natural person as holding 75% or more of the shares."
 sources:
   - url: https://godmodehq.com/privacy-policy
     updated_at: 2026-12-20
   - url: https://godmodehq.com/terms-of-service
+    updated_at: 2026-12-20
+  - url: https://find-and-update.company-information.service.gov.uk/company/13960237/persons-with-significant-control
     updated_at: 2026-12-20

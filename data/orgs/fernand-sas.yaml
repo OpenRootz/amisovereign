@@ -2,7 +2,10 @@ id: fernand-sas
 name: "Fernand SAS"
 country: FR
 kind: company
+notes: "The About page describes the company as run by two founders who operate bootstrapped SaaS businesses; no outside owner is named."
 website: https://getfernand.com
 sources:
   - url: https://getfernand.com/imprint
+    updated_at: 2026-12-20
+  - url: https://getfernand.com/about-us/
     updated_at: 2026-12-20

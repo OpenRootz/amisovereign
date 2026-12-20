@@ -6,7 +6,7 @@ kind: service
 operator: fleep-technologies
 website: https://fleep.io
 description: Team chat service operated by Fleep Technologies OÜ.
-hosting: []
+hosting: [EU]
 encryption: unknown
 open_source: none
 self_hostable: false
@@ -16,11 +16,15 @@ dependencies:
     role: hosting
     data: content
     sources:
+      - url: https://fleep.io/privacy
+        updated_at: 2026-12-20
       - url: https://fleep.io/terms
         updated_at: 2026-12-20
-notes: "The terms name Amazon Web Services as an example of the providers used. They do not state where data is stored."
+notes: "The privacy policy says data is stored in servers hosted by Amazon Web Services, located in the territory of the European Union; no country is named."
 sources:
   - url: https://fleep.io/terms
     updated_at: 2026-12-20
   - url: https://fleep.io/home
+    updated_at: 2026-12-20
+  - url: https://fleep.io/privacy
     updated_at: 2026-12-20

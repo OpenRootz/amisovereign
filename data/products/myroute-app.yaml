@@ -7,12 +7,15 @@ kind: service
 operator: myrouteapp-bv
 website: https://www.myrouteapp.com
 description: Route planning and navigation tool sold as a web service and mobile apps.
-hosting: []
+hosting: [EEA]
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
 dependencies: []
+notes: "The privacy statement says personal data is stored in a database in the European Economic Area, without naming a country."
 sources:
   - url: https://www.myrouteapp.com/legal
+    updated_at: 2026-12-20
+  - url: https://s3-eu-west-1.amazonaws.com/storage.myrouteapp.com/legal/privacyapp/20220420-en.pdf
     updated_at: 2026-12-20

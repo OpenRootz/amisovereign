@@ -2,7 +2,16 @@ id: turkcell
 name: Turkcell İletişim Hizmetleri A.Ş.
 country: TR
 kind: company
+owners:
+  - org: turkey-wealth-fund
+    share: "26.2% (controlling shareholder)"
+    sources:
+      - url: https://www.tvf.com.tr/en/contact/disclosures/2020/turkcell-joins-twfs-portfolio
+        updated_at: 2026-12-20
+      - url: https://www.turkcell.com.tr/en/aboutus/investor-relations/corporate-governance/shareholder-structure
+        updated_at: 2026-12-20
 website: https://turkcell.com.tr
+notes: "Listed company. The Türkiye Wealth Fund holds 26.2 per cent through TVF Bilgi Teknolojileri İletişim Hizmetleri Yat. San. ve Tic. A.Ş., 15 per cent of the capital being privileged shares. IMTIS Holdings S.A.R.L. holds 19.8 per cent and 54.0 per cent is publicly traded."
 sources:
   - url: https://bip.com/en/about-us/
     updated_at: 2026-12-20

@@ -1,0 +1,24 @@
+id: odown
+name: "Odown"
+categories: [monitoring]
+types: [uptime-monitoring]
+kind: service
+operator: moore-ventures-oy
+website: https://odown.com
+description: "Uptime monitoring for websites, APIs and scheduled jobs with status pages."
+hosting: [EU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The about page says account data is hosted in the European Union. The privacy policy says personal data may be stored or processed in the EU, the UK or other countries where providers operate."
+sources:
+  - url: https://odown.com/
+    updated_at: 2026-12-20
+  - url: https://odown.com/about/
+    updated_at: 2026-12-20
+  - url: https://odown.com/privacy/
+    updated_at: 2026-12-20
+  - url: https://odown.com/terms/
+    updated_at: 2026-12-20

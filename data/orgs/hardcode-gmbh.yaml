@@ -1,0 +1,11 @@
+id: hardcode-gmbh
+name: hardcode GmbH
+country: AT
+kind: company
+website: https://hardcode.at
+notes: "Vienna company (FN 605103h, Handelsgericht Wien) that operates zeitkapsl. zeitkapsl describes itself as a company registered in Vienna, owned by the people who work on it, with no parent company in another country."
+sources:
+  - url: https://zeitkapsl.eu/en/legal
+    updated_at: 2026-12-20
+  - url: https://zeitkapsl.eu/en/about
+    updated_at: 2026-12-20

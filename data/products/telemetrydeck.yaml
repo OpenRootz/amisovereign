@@ -6,13 +6,21 @@ kind: service
 operator: telemetrydeck-gmbh
 website: https://telemetrydeck.com
 description: "Privacy-focused analytics for apps, offered as a hosted service."
-hosting: []
-dependencies: []
+hosting: [DE, FI]
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    sources:
+      - url: https://telemetrydeck.com/faq/compliance/
+        updated_at: 2026-12-20
 encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The privacy policy names Microsoft, Amazon Web Services and Hetzner as hosters in its section on website hosting, without regions. It does not say where the analytics data of customers is stored."
+notes: "The compliance FAQ says that since April 2026 TelemetryDeck's code and data run fully on Hetzner cloud infrastructure in Falkenstein, Germany, and Helsinki, Finland. The privacy policy still names Microsoft, Amazon Web Services and Hetzner as hosters in its section on website hosting, without regions."
 sources:
+  - url: https://telemetrydeck.com/faq/compliance/
+    updated_at: 2026-12-20
   - url: https://telemetrydeck.com/privacy
     updated_at: 2026-12-20

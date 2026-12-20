@@ -2,8 +2,18 @@ id: tehtris
 name: "TEHTRIS SAS"
 country: "FR"
 kind: company
+owners:
+  - org: jolt-capital
+    share: "majority (stake not stated; taken over by a fund managed by Jolt Capital in June 2026)"
+    sources:
+      - url: https://www.lemondeinformatique.fr/actualites/lire-telex-tehtris-repris-par-jolt-capital-elastic-s-empare-de-deductive-ai-nvidia-avance-dans-la-robotique-dopee-a-l-ia-100523.html
+        updated_at: 2026-12-20
+      - url: https://www.lejournaldesentreprises.com/breve/tehtris-repris-par-jolt-capital-lun-de-ses-actionnaires-2145420
+        updated_at: 2026-12-20
+      - url: https://tehtris.com/mentions-legales
+        updated_at: 2026-12-20
 website: https://tehtris.com
-notes: "Single-shareholder company (SAS); the shareholder is not named in the legal notice."
+notes: "The legal notice describes a single-shareholder SAS without naming the shareholder. Press reports in June 2026 say the company, in receivership since May, was taken over by a fund managed by Jolt Capital, which already held 22% of the capital."
 sources:
   - url: https://tehtris.com/mentions-legales
     updated_at: 2026-12-20

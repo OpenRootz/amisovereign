@@ -2,8 +2,18 @@ id: gumtree-com-limited
 name: "Gumtree.com Limited"
 country: "GB"
 kind: company
+owners:
+  - org: 58-com
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://careers.gumtree.com/posts/from-humble-beginnings-to-bold-new-horizons
+        updated_at: 2026-12-20
+      - url: https://www.onlinemarketplaces.com/articles/gumtree-uk-quietly-sold-to-chinese-owners-of-58-com/
+        updated_at: 2026-12-20
 website: https://www.gumtree.com
-notes: "Registered in England and Wales, number 3934849, address in London."
+notes: "Registered in England and Wales, number 3934849, address in London. Gumtree says it was acquired in late 2024 by the private equity group Ocean Link and its portfolio company 58.com. The company register lists no person with significant control since September 2024."
 sources:
   - url: https://www.gumtree.com/termsofuse
+    updated_at: 2026-12-20
+  - url: https://find-and-update.company-information.service.gov.uk/company/03934849/persons-with-significant-control
     updated_at: 2026-12-20

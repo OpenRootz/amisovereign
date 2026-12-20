@@ -12,6 +12,7 @@ open_source: none
 self_hostable: false
 data_export: unknown
 dependencies: []
+notes: "The product page says the library is synchronised peer-to-peer between the user's devices without cloud storage."
 sources:
   - url: https://aspect.bildhuus.com/
     updated_at: 2026-12-20

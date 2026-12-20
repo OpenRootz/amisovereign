@@ -1,0 +1,17 @@
+id: nebius-bv
+name: Nebius B.V.
+country: NL
+kind: company
+website: https://nebius.com
+owners:
+  - org: nebius-group-nv
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://docs.nebius.com/legal/privacy
+        updated_at: 2026-12-20
+notes: "The terms of use name Nebius B.V. as provider of the Nebius platform; address Burgerweeshuispad 101, Amsterdam. The privacy policy lists it among the Nebius subsidiaries."
+sources:
+  - url: https://docs.nebius.com/legal/terms-of-use
+    updated_at: 2026-12-20
+  - url: https://docs.nebius.com/legal/sub-processors
+    updated_at: 2026-12-20

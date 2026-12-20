@@ -3,9 +3,11 @@ name: Donably UK Ltd
 country: GB
 kind: company
 website: https://www.donably.com
-notes: "Company number 12875465."
+notes: "Company number 12875465. The company register lists only a natural person as holding 75% or more of the shares."
 sources:
   - url: https://www.donably.com/en/terms-conditions
     updated_at: 2026-12-20
   - url: https://www.donably.com/en/
+    updated_at: 2026-12-20
+  - url: https://find-and-update.company-information.service.gov.uk/company/12875465/persons-with-significant-control
     updated_at: 2026-12-20

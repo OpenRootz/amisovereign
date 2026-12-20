@@ -6,7 +6,7 @@ kind: service
 operator: framasoft
 website: https://framaforms.org
 description: Free online form builder and survey tool run by the Framasoft association, built on free software.
-hosting: []
+hosting: [DE, FR]
 encryption: unknown
 open_source: full
 self_hostable: false
@@ -18,9 +18,11 @@ dependencies:
     sources:
       - url: https://framasoft.org/fr/legals/
         updated_at: 2026-12-20
-notes: "The Framasoft legal notice names Hetzner as host, without a location."
+notes: "The Framasoft legal notice names Hetzner as host. Framasoft says the data of its services remains on European soil, in Germany or France."
 sources:
   - url: https://framaforms.org/abc/
     updated_at: 2026-12-20
   - url: https://framasoft.org/fr/legals/
+    updated_at: 2026-12-20
+  - url: https://contact.framasoft.org/faq
     updated_at: 2026-12-20

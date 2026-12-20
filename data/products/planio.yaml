@@ -6,14 +6,22 @@ kind: service
 operator: planio-gmbh
 website: https://plan.io
 description: "Hosted Redmine service for project management and issue tracking."
-hosting: []
-dependencies: []
+hosting: [DE]
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    sources:
+      - url: https://plan.io/data-center-security/
+        updated_at: 2026-12-20
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Based on the open-source software Redmine."
+notes: "Based on the open-source software Redmine. Customer data is stored at Hetzner in the German Vogtland region, with encrypted backups in a second data centre in Frankfurt."
 sources:
+  - url: https://plan.io/data-center-security/
+    updated_at: 2026-12-20
   - url: https://plan.io/privacy-policy
     updated_at: 2026-12-20
   - url: https://plan.io/company

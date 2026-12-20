@@ -1,0 +1,25 @@
+id: activation-king
+name: Activation King
+categories: [marketing]
+kind: service
+operator: activation-king-llc
+website: https://activationking.com
+description: Photo booth and event activation software sold by subscription together with hardware.
+hosting: []
+dependencies:
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    sources:
+      - url: https://activationking.com/privacy-policy
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names Cloudflare for content delivery and security and states no storage location."
+sources:
+  - url: https://activationking.com/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://activationking.com/about-activation-king
+    updated_at: 2026-12-20

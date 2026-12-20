@@ -1,0 +1,17 @@
+id: revolut-ltd
+name: Revolut Ltd
+country: GB
+kind: company
+owners:
+  - org: revolut-group-holdings
+    share: "75% or more"
+    sources:
+      - url: https://find-and-update.company-information.service.gov.uk/company/08804411/persons-with-significant-control
+        updated_at: 2026-12-20
+website: https://www.revolut.com
+notes: "Seller of the Revolut app in the UK App Store; registered in England (08804411). Revolut also operates through other licensed entities in other regions."
+sources:
+  - url: https://apps.apple.com/gb/app/revolut-spend-save-invest/id932493382
+    updated_at: 2026-12-20
+  - url: https://find-and-update.company-information.service.gov.uk/company/08804411
+    updated_at: 2026-12-20

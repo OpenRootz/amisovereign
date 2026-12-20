@@ -1,0 +1,29 @@
+id: craft
+name: Craft
+brands: [Craft Docs]
+categories: [knowledge]
+types: [notes]
+kind: service
+operator: craft-docs-limited
+website: https://www.craft.do/
+description: Note-taking and document app with collaboration and sharing, for Apple devices and the web.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://support.craft.do/en/account-and-subscription/data-and-security/data-storage
+        updated_at: 2026-12-20
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The help centre says all Craft documents are stored on cloud servers hosted on Amazon Web Services, with AWS RDS default encryption; no region is named. The privacy policy says information may be stored anywhere in the world."
+sources:
+  - url: https://www.craft.do/terms
+    updated_at: 2026-12-20
+  - url: https://www.craft.do/privacy
+    updated_at: 2026-12-20
+  - url: https://support.craft.do/en/account-and-subscription/data-and-security/data-storage
+    updated_at: 2026-12-20

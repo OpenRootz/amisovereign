@@ -6,15 +6,21 @@ kind: service
 operator: intric-ab
 website: https://www.intric.ai
 description: Swedish sovereign AI platform for building and governing AI assistants in organisations.
-hosting: []
-dependencies: []
+hosting: [SE]
+dependencies:
+  - org: glesys-ab
+    role: hosting
+    data: content
+    sources: [{ url: https://help.intric.ai/en/docs/security-compliance/data-processing-agreement/, updated_at: 2026-12-20 }]
 encryption: unknown
 open_source: none
 self_hostable: true
 data_export: unknown
-notes: "The terms say Intric hosts the service in its own production environment, without a country."
+notes: "The data processing agreement template lists GleSys AB as sub-processor for operating the platform and storing its data in a cloud instance in Sweden."
 sources:
   - url: https://www.intric.ai/en/terms-and-conditions
     updated_at: 2026-12-20
   - url: https://www.intric.ai/en/about
+    updated_at: 2026-12-20
+  - url: https://help.intric.ai/en/docs/security-compliance/data-processing-agreement/
     updated_at: 2026-12-20

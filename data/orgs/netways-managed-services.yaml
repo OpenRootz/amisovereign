@@ -2,8 +2,14 @@ id: netways-managed-services
 name: NETWAYS Managed Services GmbH
 country: DE
 kind: company
+owners:
+  - org: netways-gmbh
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://netways.de/en/company/
+        updated_at: 2026-12-20
 website: https://nws.netways.de
-notes: "The imprint gives the commercial register entry Nürnberg HRB25207. The footer lists a NETWAYS group without naming a parent company."
+notes: "The imprint gives the commercial register entry Nürnberg HRB25207. The NETWAYS company page names NETWAYS GmbH as the parent company of the NETWAYS Group and lists this company as a subsidiary."
 sources:
   - url: https://nws.netways.de/impressum/
     updated_at: 2026-12-20

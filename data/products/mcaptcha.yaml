@@ -1,0 +1,20 @@
+id: mcaptcha
+name: "mCaptcha"
+categories: [security]
+types: [captcha]
+kind: software
+website: https://mcaptcha.org
+description: "Proof-of-work CAPTCHA system that can be self-hosted."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: AGPL-3.0
+self_hostable: true
+data_export: unknown
+notes: "No legal entity is named as operator in the cited sources. The core is licensed AGPL-3.0; client libraries use permissive licences."
+sources:
+  - url: https://mcaptcha.org/
+    updated_at: 2026-12-20
+  - url: https://github.com/mCaptcha/mCaptcha
+    updated_at: 2026-12-20

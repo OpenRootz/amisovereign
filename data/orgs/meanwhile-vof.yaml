@@ -3,9 +3,11 @@ name: "Meanwhile VOF"
 country: NL
 kind: company
 website: https://www.offline.ltd
-notes: "Dutch general partnership trading as Offline.Ltd; Chamber of Commerce Amsterdam number 42043334."
+notes: "Dutch general partnership trading as Offline.Ltd; Chamber of Commerce Amsterdam number 42043334. The Offline.Ltd press page describes Meanwhile as the parent company of Offline.Ltd and says both were founded by two individuals."
 sources:
   - url: https://www.offline.ltd/privacy
     updated_at: 2026-12-20
   - url: https://www.offline.ltd/contact
+    updated_at: 2026-12-20
+  - url: https://offline.ltd/press
     updated_at: 2026-12-20

@@ -3,6 +3,11 @@ name: "Calamari sp. z o.o. sp.k."
 country: PL
 kind: company
 website: https://www.calamari.io
+notes: "Limited partnership seated in Warsaw, KRS 0000720781. The National Court Register lists as partners a limited liability company, a second partnership and natural persons; the shareholders of the first and the partners of the second are natural persons only, so no company controls it."
 sources:
   - url: https://www.calamari.io/terms-of-use
+    updated_at: 2026-12-20
+  - url: https://www.calamari.io/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://wyszukiwarka-krs.ms.gov.pl
     updated_at: 2026-12-20

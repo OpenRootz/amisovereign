@@ -1,0 +1,17 @@
+id: free-sas
+name: Free SAS
+country: FR
+kind: company
+owners:
+  - org: iliad
+    share: majority (stake not stated)
+    sources:
+      - url: https://www.iliad.fr/groupe
+        updated_at: "2026-12-20"
+website: https://www.free.fr
+notes: Seated at 8 rue de la Ville l'Evêque, Paris, per the Free Transfert terms. The iliad group site lists Free among its subsidiaries.
+sources:
+  - url: https://transfert.free.fr/data/CGU_FREE_TRANSFERT_080223.pdf
+    updated_at: "2026-12-20"
+  - url: https://www.iliad.fr/groupe
+    updated_at: "2026-12-20"

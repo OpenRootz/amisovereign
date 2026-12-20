@@ -1,0 +1,11 @@
+id: menoz-sas
+name: Menoz SAS
+country: FR
+kind: company
+website: https://cartes.app
+notes: Registered in Brest, France (SIRET 83436429100023). The company register lists officers, not shareholders.
+sources:
+  - url: https://cartes.app/a-propos
+    updated_at: "2026-12-20"
+  - url: https://annuaire-entreprises.data.gouv.fr/entreprise/834364291
+    updated_at: "2026-12-20"

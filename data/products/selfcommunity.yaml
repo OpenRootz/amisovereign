@@ -6,13 +6,16 @@ kind: service
 operator: quentral-srl
 website: https://selfcommunity.com/
 description: "Community platform for building online communities and forums."
-hosting: []
+hosting: [EU]
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
 dependencies: []
+notes: "The FAQ says data is stored on European cloud infrastructure, without naming a country or provider."
 sources:
+  - url: https://selfcommunity.com/faq
+    updated_at: 2026-12-20
   - url: https://selfcommunity.com/legal-documentation/terms-and-conditions
     updated_at: 2026-12-20
   - url: https://selfcommunity.com/

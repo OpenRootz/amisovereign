@@ -3,9 +3,11 @@ name: Cloud68.co OÜ
 country: EE
 kind: company
 website: https://cloud68.co
-notes: "The legal notice gives the company seat in Tallinn, Estonia. The about page says the company is Estonian-based."
+notes: "The legal notice gives the company seat in Tallinn, Estonia. The about page says the company is Estonian-based. The Estonian company register lists only natural persons as shareholders."
 sources:
   - url: https://cloud68.co/legal/impressum
     updated_at: 2026-12-20
   - url: https://cloud68.co/about
+    updated_at: 2026-12-20
+  - url: https://ariregister.rik.ee/eng/company/16059053
     updated_at: 2026-12-20

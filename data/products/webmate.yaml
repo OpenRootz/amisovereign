@@ -6,14 +6,16 @@ kind: service
 operator: testfabrik-consulting-solutions-ag
 website: https://webmate.io
 description: "Test automation and manual testing platform for enterprise web and mobile apps."
-hosting: []
+hosting: [EU]
 dependencies: []
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The site says the platform is hosted in the EU, without a country."
+notes: "The site says test artifacts are stored in certified data centres inside the EU, without naming a country."
 sources:
+  - url: https://webmate.io/
+    updated_at: 2026-12-20
   - url: https://webmate.io/legal/privacy
     updated_at: 2026-12-20
   - url: https://webmate.io/legal/imprint

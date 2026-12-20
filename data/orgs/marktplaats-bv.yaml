@@ -1,0 +1,15 @@
+id: marktplaats-bv
+name: Marktplaats B.V.
+country: NL
+kind: company
+owners:
+  - org: adevinta
+    share: majority (stake not stated)
+    sources:
+      - url: https://help.marktplaats.nl/s/article/privacyverklaring
+        updated_at: "2026-12-20"
+website: https://www.marktplaats.nl
+notes: Seated in Amsterdam (KvK 28058712). Its privacy statement says it is part of the Adevinta group.
+sources:
+  - url: https://help.marktplaats.nl/s/article/privacyverklaring
+    updated_at: "2026-12-20"

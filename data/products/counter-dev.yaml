@@ -1,0 +1,28 @@
+id: counter-dev
+name: Counter
+categories: [analytics]
+types: [web-analytics]
+kind: service
+website: https://counter.dev
+description: Open-source web analytics server written in Go, also offered as a free hosted service at counter.dev.
+hosting: [DE]
+dependencies:
+  - org: linode
+    role: hosting
+    data: content
+    sources:
+      - url: https://counter.dev/pages/privacy.html
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: full
+license: AGPL-3.0
+self_hostable: true
+data_export: unknown
+notes: "No legal entity is named on the website or in the repository. The source code is published under the AGPL-3.0 license. The privacy policy says data is stored with Linode in Frankfurt, Germany."
+sources:
+  - url: https://counter.dev/
+    updated_at: 2026-12-20
+  - url: https://github.com/ihucos/counter.dev
+    updated_at: 2026-12-20
+  - url: https://counter.dev/pages/privacy.html
+    updated_at: 2026-12-20

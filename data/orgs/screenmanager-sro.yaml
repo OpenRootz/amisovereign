@@ -1,0 +1,11 @@
+id: screenmanager-sro
+name: screenmanager s.r.o.
+country: CZ
+kind: company
+website: https://screenmanager.tech
+notes: "The Czech commercial register lists only natural persons as partners. The site footer gives VAT number CZ08543682, which matches the register's company number 08543682."
+sources:
+  - url: https://or.justice.cz/ias/ui/rejstrik-firma.vysledky?subjektId=1063358&typ=PLATNY
+    updated_at: 2026-12-20
+  - url: https://screenmanager.tech/about-us
+    updated_at: 2026-12-20

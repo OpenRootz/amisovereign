@@ -1,0 +1,22 @@
+id: plusclouds
+name: PlusClouds
+categories: [servers]
+types: [servers]
+kind: service
+operator: neonix-networks
+website: https://plusclouds.com
+description: Cloud infrastructure provider offering virtual servers, virtual private data centres and backups.
+hosting: [EU]
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The infrastructure page says data stays in the provider's own EU data centres; the backup page also lists Istanbul, Amsterdam, Izmir and New York as restore zones, and no country list is given for storage."
+sources:
+  - url: https://plusclouds.com/cloud/infrastructure
+    updated_at: 2026-12-20
+  - url: https://plusclouds.com/cloud/infrastructure-features/remote-restore
+    updated_at: 2026-12-20
+  - url: https://plusclouds.com/privacy-policy
+    updated_at: 2026-12-20

@@ -2,7 +2,10 @@ id: whaller-sas
 name: "WHALLER SAS"
 country: FR
 kind: company
+notes: "The company's history page says it was a subsidiary of the Bolloré group from 2013 to 2018, then became independent, and raised funding rounds totalling one million euros in 2019. It describes its model as independent."
 website: https://whaller.com
 sources:
   - url: https://my.whaller.com/legal
+    updated_at: 2026-12-20
+  - url: https://whaller.com/en/about
     updated_at: 2026-12-20

@@ -1,0 +1,19 @@
+id: instorier
+name: Instorier
+categories: [site-builders]
+kind: service
+operator: instorier-as
+website: https://instorier.com/
+description: Tool for building interactive scroll-based stories that are embedded into websites.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The terms name Instorier AS (organisation number 929 624 645), Norway. Payments are processed by Stripe. The cited pages name no storage location."
+sources:
+  - url: https://instorier.com/terms-and-conditions
+    updated_at: 2026-12-20
+  - url: https://instorier.com/privacy-policy
+    updated_at: 2026-12-20

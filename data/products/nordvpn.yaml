@@ -1,0 +1,24 @@
+id: nordvpn
+name: NordVPN
+categories:
+  - vpn
+types:
+  - consumer-vpn
+kind: service
+operator: nordvpn-sa
+website: https://nordvpn.com
+description: Consumer VPN service with apps for desktop and mobile.
+hosting: []
+dependencies: []
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy names nordvpn S.A. as data controller and states a no-logs policy for VPN activity; the terms are governed by Panamanian law. VPN server locations are not storage locations.
+sources:
+  - url: https://my.nordaccount.com/legal/terms-of-service/
+    updated_at: "2026-12-20"
+  - url: https://my.nordaccount.com/legal/privacy-policy/
+    updated_at: "2026-12-20"
+  - url: https://apps.apple.com/us/app/nordvpn-vpn-fast-secure/id905953485
+    updated_at: "2026-12-20"

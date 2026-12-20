@@ -1,0 +1,22 @@
+id: willhaben
+name: willhaben
+categories:
+  - marketplaces
+types:
+  - marketplace
+kind: service
+operator: willhaben-internet-service-gmbh
+website: https://www.willhaben.at
+description: Austrian classifieds marketplace for goods, jobs, real estate and vehicles.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy names no storage location.
+sources:
+  - url: https://www.willhaben.at/iad/impressum
+    updated_at: "2026-12-20"
+  - url: https://www.willhaben.at/iad/datenschutzerklaerung
+    updated_at: "2026-12-20"

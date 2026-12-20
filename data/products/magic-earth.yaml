@@ -1,0 +1,22 @@
+id: magic-earth
+name: Magic Earth
+categories: [maps]
+types: [navigation]
+kind: software
+operator: magic-lane-international-bv
+website: https://www.magicearth.com
+description: Offline navigation app for phones, cars and trucks.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The terms and privacy page state that the collected information is kept for a limited period and is not sold or rented."
+sources:
+  - url: https://www.magicearth.com/contact
+    updated_at: 2026-12-20
+  - url: https://www.magicearth.com/terms-and-conditions
+    updated_at: 2026-12-20
+  - url: "https://play.google.com/store/apps/details?id=com.generalmagic.magicearth"
+    updated_at: 2026-12-20

@@ -1,0 +1,22 @@
+id: marktplaats
+name: Marktplaats
+categories:
+  - marketplaces
+types:
+  - marketplace
+kind: service
+operator: marktplaats-bv
+website: https://www.marktplaats.nl/
+description: Dutch classifieds marketplace.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy statement names no storage location.
+sources:
+  - url: https://help.marktplaats.nl/s/article/privacyverklaring
+    updated_at: "2026-12-20"
+  - url: https://www.marktplaats.nl/
+    updated_at: "2026-12-20"

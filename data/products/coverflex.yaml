@@ -5,12 +5,21 @@ kind: service
 operator: universal-cover-sa
 website: https://www.coverflex.com
 description: Employee benefits platform for meal vouchers, insurance, childcare vouchers and flexible pay.
-hosting: []
-dependencies: []
+hosting: [FR, DE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.coverflex.com/en-pt/terms/privacy, updated_at: 2026-12-20 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://www.coverflex.com/en-pt/terms/privacy, updated_at: 2026-12-20 }]
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+notes: "The privacy policy lists Amazon Web Services EMEA SARL for cloud hosting with data centres in Paris and Google Cloud EMEA Limited for cloud hosting with data centres in Frankfurt."
 sources:
   - url: https://www.coverflex.com/en-pt/terms/termsconditions
     updated_at: 2026-12-20

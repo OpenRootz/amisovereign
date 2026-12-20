@@ -1,0 +1,20 @@
+id: profitbyte-molnlagring
+name: Profitbyte Molnlagring
+categories: [cloud-storage]
+types: [cloud-storage]
+kind: service
+operator: profitbyte
+website: https://www.profitbyte.se/molnlagring/
+description: Swedish cloud storage service for sharing, editing and backing up files and documents online.
+hosting: [SE]
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The service page says all uploaded files are stored in Sweden, and the company says all its operations and storage take place in Sweden on its own infrastructure."
+sources:
+  - url: https://www.profitbyte.se/molnlagring/
+    updated_at: 2026-12-20
+  - url: https://www.profitbyte.se/about/
+    updated_at: 2026-12-20

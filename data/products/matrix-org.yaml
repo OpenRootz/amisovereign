@@ -12,12 +12,20 @@ dependencies:
     role: hosting
     data: content
     sources: [{ url: "https://matrix.org/legal/privacy-notice/", updated_at: 2026-12-20 }]
+  - org: mythic-beasts-ltd
+    role: hosting
+    data: content
+    sources: [{ url: "https://matrix.org/legal/privacy-notice/", updated_at: 2026-12-20 }]
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://matrix.org/legal/privacy-notice/", updated_at: 2026-12-20 }]
 encryption: e2e
 open_source: full
 self_hostable: true
 data_export: unknown
 related: [synapse]
-notes: "Element runs the homeserver for the Foundation, mostly in data centres of Mythic Beasts and partly at UpCloud; no countries are stated. Messages in shared rooms are copied to the other homeservers taking part, anywhere in the world."
+notes: "Element runs the homeserver for the Foundation, mostly in data centres of Mythic Beasts and partly at UpCloud, with some services including shared files on AWS; no countries are stated. Messages in shared rooms are copied to the other homeservers taking part, anywhere in the world."
 sources:
   - url: https://matrix.org/legal/privacy-notice/
     updated_at: 2026-12-20

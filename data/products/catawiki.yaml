@@ -1,0 +1,20 @@
+id: catawiki
+name: Catawiki
+categories: [marketplaces]
+types: [marketplace]
+kind: service
+operator: catawiki-bv
+website: https://www.catawiki.com
+description: Online auction marketplace for art, collectibles and special objects.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The cited sources name no storage location.
+sources:
+  - url: "https://search.gleif.org/#/record/7245004S7FHR7YXKEK85"
+    updated_at: 2026-12-20
+  - url: https://en.wikipedia.org/wiki/Catawiki
+    updated_at: 2026-12-20

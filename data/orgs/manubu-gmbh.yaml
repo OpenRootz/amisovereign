@@ -2,8 +2,10 @@ id: manubu-gmbh
 name: manubu gmbh
 country: AT
 kind: company
+owners:
+  - { org: rise-engineering, share: "20%", control: false, sources: [{ url: https://www.evi.gv.at/f/340511b, updated_at: 2026-12-20 }] }
 website: https://www.freefinance.at
-notes: "Seat in Schwechat, company register number FN 340511 b. The imprint calls it a company of the RISE group."
+notes: "Seat in Schwechat, company register number FN 340511 b. The imprint calls it a company of the RISE group. The commercial register lists five shareholders with EUR 7 000 each of EUR 35 000 share capital: RISE and four natural persons; no company holds a majority."
 sources:
   - url: https://www.freefinance.at/impressum.html
     updated_at: 2026-12-20

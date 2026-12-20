@@ -1,0 +1,22 @@
+id: teambeam
+name: TeamBeam
+categories: [cloud-storage]
+types: [file-transfer]
+kind: service
+operator: skalio
+website: https://www.teambeam.de
+description: Web service and apps for sending large files by link with optional encryption.
+hosting: [DE]
+dependencies: []
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The About page says all servers are located in TÜV-certified data centres in Germany."
+sources:
+  - url: https://www.teambeam.de
+    updated_at: 2026-12-20
+  - url: https://www.teambeam.de/about
+    updated_at: 2026-12-20
+  - url: https://www.teambeam.de/imprint-privacy
+    updated_at: 2026-12-20

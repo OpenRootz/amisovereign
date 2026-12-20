@@ -3,7 +3,9 @@ name: "Rawly OÜ"
 country: EE
 kind: company
 website: https://rawly.app
-notes: "Registry code 17484887; registered address Narva mnt 5, 10117 Tallinn, Estonia."
+notes: "Registry code 17484887; registered address Narva mnt 5, 10117 Tallinn, Estonia. The Estonian company register lists a single natural person as shareholder."
 sources:
   - url: https://rawly.app/privacy
+    updated_at: 2026-12-20
+  - url: https://ariregister.rik.ee/eng/company/17484887
     updated_at: 2026-12-20

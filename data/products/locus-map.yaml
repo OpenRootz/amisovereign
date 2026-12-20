@@ -1,0 +1,22 @@
+id: locus-map
+name: Locus Map
+categories:
+  - maps
+types:
+  - navigation
+kind: software
+operator: asamm-software-sro
+website: https://www.locusmap.app
+description: Offline map and navigation app for hiking, cycling and outdoor use, with optional user accounts.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy names third-party services such as Host Europe GmbH, DigitalOcean Inc. and Google but gives no storage location for account data.
+sources:
+  - url: https://www.locusmap.app/privacy/
+    updated_at: "2026-12-20"
+  - url: https://www.locusmap.app/impressum/
+    updated_at: "2026-12-20"

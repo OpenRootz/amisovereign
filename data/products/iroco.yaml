@@ -1,0 +1,26 @@
+id: iroco
+name: Iroco
+categories: [mailbox]
+types: [email-provider]
+kind: service
+operator: iroco-sas
+website: https://iroco.co
+description: Paid open-source email service developed and hosted in France.
+hosting: [FR]
+dependencies:
+  - org: ovhcloud
+    role: hosting
+    data: content
+    sources:
+      - url: https://iroco.co/faq
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: full
+self_hostable: false
+data_export: unknown
+notes: "The FAQ says the services are hosted in a data centre in Roubaix operated by OVH and that the company publishes the source code it develops."
+sources:
+  - url: https://iroco.co/faq
+    updated_at: 2026-12-20
+  - url: https://iroco.co/legal
+    updated_at: 2026-12-20

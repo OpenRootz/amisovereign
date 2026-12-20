@@ -1,0 +1,23 @@
+id: automatio-ai
+name: Automatio AI
+brands: [Automatio]
+categories: [automation]
+types: [workflow-automation]
+kind: service
+operator: automatio-ou
+website: https://automatio.ai
+description: No-code web scraping and browser automation service with AI agents and a Chrome extension.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names Automatio OÜ, registered in Estonia, as controller. The cited pages name no storage location."
+sources:
+  - url: https://automatio.ai/
+    updated_at: 2026-12-20
+  - url: https://automatio.ai/privacy
+    updated_at: 2026-12-20
+  - url: https://ariregister.rik.ee/eng/company/16189761
+    updated_at: 2026-12-20

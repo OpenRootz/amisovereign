@@ -6,15 +6,17 @@ kind: service
 operator: cloud68-co-ou
 website: https://cloud68.co
 description: "Managed hosting of open-source applications such as Nextcloud and Mattermost."
-hosting: []
+hosting: [EU]
 dependencies: []
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The website and privacy policy name no storage location for the managed hosting."
+notes: "The hosting plans for Nextcloud, Mattermost, Ghost, Zammad, Mautic and Matrix list EU-based data centers; no country is named."
 sources:
   - url: https://cloud68.co/
     updated_at: 2026-12-20
   - url: https://cloud68.co/legal/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://cloud68.co/managed-hosting/nextcloud
     updated_at: 2026-12-20

@@ -2,6 +2,12 @@ id: red-gate-software-ltd
 name: "Red Gate Software Ltd"
 country: GB
 kind: company
+owners:
+  - org: red-gate-software-group-limited
+    share: "75% or more"
+    sources:
+      - url: https://find-and-update.company-information.service.gov.uk/company/03857576/persons-with-significant-control
+        updated_at: 2026-12-20
 website: https://www.red-gate.com
 sources:
   - url: https://www.red-gate.com/trust/privacy-notice/

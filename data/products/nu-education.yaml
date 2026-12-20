@@ -1,0 +1,45 @@
+id: nu-education
+name: nu.
+brands: [nu. vetOS, vetOS]
+categories: [education]
+types: [learning-management]
+kind: service
+operator: nu-technology-ag
+website: https://nu.education
+description: AI-based learning and qualification platform for vocational education in Switzerland and Germany.
+hosting: [FR, CH]
+dependencies:
+  - org: scaleway
+    role: hosting
+    data: content
+    sources:
+      - url: https://nu.education/security
+        updated_at: 2026-12-20
+  - org: hosttech-gmbh
+    role: hosting
+    data: content
+    sources:
+      - url: https://nu.education/security
+        updated_at: 2026-12-20
+  - org: anthropic
+    role: ai
+    data: content
+    sources:
+      - url: https://nu.education/security
+        updated_at: 2026-12-20
+  - org: openai
+    role: ai
+    data: content
+    sources:
+      - url: https://nu.education/security
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The security page says learner data is held at Scaleway (France) and Hosttech (Switzerland) and that AI processing runs through Anthropic, OpenAI and its own GPU infrastructure in Switzerland."
+sources:
+  - url: https://nu.education/security
+    updated_at: 2026-12-20
+  - url: https://nu.education/legal/imprint
+    updated_at: 2026-12-20

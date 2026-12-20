@@ -3,9 +3,11 @@ name: Veed Limited
 country: GB
 kind: company
 website: https://www.veed.io
-notes: "The about page says VEED is backed by Sequoia."
+notes: "The about page says Sequoia backed the company with a $35 million investment in 2022; it does not state control. The company register lists only two natural persons, each with more than 25% but not more than 50% of the shares."
 sources:
   - url: https://www.veed.io/privacy
     updated_at: 2026-12-20
   - url: https://www.veed.io/about
+    updated_at: 2026-12-20
+  - url: https://find-and-update.company-information.service.gov.uk/company/11264311/persons-with-significant-control
     updated_at: 2026-12-20

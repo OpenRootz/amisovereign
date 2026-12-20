@@ -2,6 +2,13 @@ id: facelift-bbt-gmbh
 name: "Facelift brand building technologies GmbH"
 country: DE
 kind: company
+owners:
+  - org: m-dumont-schauberg
+    share: "presumed majority (DuMont says its MarTech companies, including Facelift, are bundled in Entirely AG)"
+    certainty: presumed
+    sources:
+      - url: https://www.elaine.io/en/entirely-ag-founded/
+        updated_at: 2026-12-20
 website: https://facelift-bbt.com
 notes: "Registered at Amtsgericht Hamburg, HRB 117436. The company page calls it a founding partner of the Entirely Group."
 sources:

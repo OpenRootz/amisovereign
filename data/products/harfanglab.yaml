@@ -1,0 +1,22 @@
+id: harfanglab
+name: HarfangLab
+categories:
+  - security
+types:
+  - endpoint-security
+kind: service
+operator: harfanglab-sas
+website: https://harfanglab.io
+description: Endpoint detection and response platform.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The cited pages state no storage location.
+sources:
+  - url: https://annuaire-entreprises.data.gouv.fr/entreprise/839045697
+    updated_at: "2026-12-20"
+  - url: https://trust.harfanglab.io/
+    updated_at: "2026-12-20"

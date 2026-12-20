@@ -1,0 +1,19 @@
+id: alphavps
+name: AlphaVPS
+categories: [servers]
+types: [servers, dedicated-servers]
+kind: service
+operator: da-international-group
+website: https://alphavps.com
+description: Virtual and dedicated server hosting on its own network.
+hosting: [BG, DE, GB, US]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The company page lists seven datacenter facilities in Sofia, Nuremberg, London, New York, Dallas, Los Angeles and Seattle, with virtual servers sold per location."
+sources:
+  - url: https://web.archive.org/web/20261029172154/https://alphavps.com/about
+    updated_at: 2026-10-29

@@ -1,0 +1,11 @@
+id: commitgo-inc
+name: CommitGo, Inc.
+country: US
+kind: company
+website: https://about.gitea.com
+notes: "Company behind Gitea, named in the privacy policy. Country based on the legal form and the terms, which choose California law and the courts of San Francisco; no registered address is stated. Owner not stated in the cited sources."
+sources:
+  - url: https://about.gitea.com/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://about.gitea.com/terms-of-service
+    updated_at: 2026-12-20

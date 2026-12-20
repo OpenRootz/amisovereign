@@ -6,12 +6,13 @@ kind: service
 operator: contraman-aps
 website: https://govote.net
 description: Online voting platform for assemblies, elections and meetings, provided by Contraman ApS.
-hosting: []
+hosting: [EU]
 dependencies: []
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+notes: "The terms say all data managed directly by the provider is stored and processed within the European Union, and that external service providers handle storage and processing."
 sources:
   - url: https://govote.net/terms
     updated_at: 2026-12-20

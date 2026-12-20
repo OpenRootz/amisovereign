@@ -6,14 +6,23 @@ kind: service
 operator: intruder-systems-ltd
 website: https://www.intruder.io
 description: "Cloud security platform with vulnerability scanning and pentesting."
-hosting: []
-dependencies: []
+hosting: [GB]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://trust.intruder.io/faq
+        updated_at: 2026-12-20
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+notes: "The trust centre says all customer data is stored in the UK, in Google Cloud's London region. Some operational sub-processors are in the US."
 sources:
   - url: https://www.intruder.io/about-us
     updated_at: 2026-12-20
   - url: https://www.intruder.io/legal/terms
+    updated_at: 2026-12-20
+  - url: https://trust.intruder.io/faq
     updated_at: 2026-12-20

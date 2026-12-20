@@ -1,0 +1,15 @@
+id: oebag
+name: Österreichische Beteiligungs AG (ÖBAG)
+country: AT
+kind: company
+owners:
+  - org: government-of-austria
+    share: "100%"
+    sources:
+      - url: https://www.evi.gv.at/f/80286v
+        updated_at: 2026-12-20
+website: https://oebag.gv.at
+notes: "Manages the Republic of Austria's holdings in state-owned enterprises."
+sources:
+  - url: https://oebag.gv.at/en/about-us/
+    updated_at: 2026-12-20

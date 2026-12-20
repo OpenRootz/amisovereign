@@ -1,0 +1,14 @@
+id: styria-digital-marketplaces-gmbh
+name: Styria Digital Marketplaces GmbH
+country: AT
+kind: company
+owners:
+  - org: sdmp-beteiligungsverwaltungs-gmbh
+    share: 100%
+    sources:
+      - url: https://www.willhaben.at/iad/impressum
+        updated_at: "2026-12-20"
+notes: Seated in Graz; operates online platforms.
+sources:
+  - url: https://www.styria.com/de/offenlegung
+    updated_at: "2026-12-20"

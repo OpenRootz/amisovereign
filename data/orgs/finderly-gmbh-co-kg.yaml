@@ -2,8 +2,16 @@ id: finderly-gmbh-co-kg
 name: "finderly GmbH & Co. KG"
 country: "AT"
 kind: company
+owners:
+  - org: russmedia-holding
+    share: "majority (sole limited partner in the commercial register; stake not stated)"
+    sources:
+      - url: https://www.evi.gv.at/f/571824v
+        updated_at: 2026-12-20
+      - url: https://prnewswire.co.uk/news-releases/russmedia-equity-partners-acquires-online-marketplace-shpock-893041513.html
+        updated_at: 2026-12-20
 website: https://www.shpock.com
-notes: "Operator of Shpock, seated in Vienna according to its terms and contact page."
+notes: "Operator of Shpock, seated in Vienna according to its terms and contact page (FN 571824 v). The commercial register lists Russmedia Holding GmbH as the only limited partner and finderly management GmbH as general partner. Shpock was acquired from Adevinta in June 2021 by Russmedia Equity Partners, described in the press release as the investment subsidiary of Russmedia."
 sources:
   - url: https://www.shpock.com/de-de/terms-conditions
     updated_at: 2026-12-20

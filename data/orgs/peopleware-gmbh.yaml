@@ -2,6 +2,15 @@ id: peopleware-gmbh
 name: Peopleware GmbH
 country: DE
 kind: company
+owners:
+  - org: acme-42-gmbh
+    share: "presumed majority (held 95.71% of InVision AG in April 2025; Peopleware GmbH is the renamed InVision AG per a company-data page)"
+    certainty: presumed
+    sources:
+      - url: https://www.eqs-news.com/news/corporate/invision-ag-acme-42-gmbh-ubermittelt-squeeze-out-verlangen/38e2323f-9cfb-42d7-9c49-78efe7111f02_de
+        updated_at: 2026-12-20
+      - url: https://www.zawya.com/company/4295870080/invision
+        updated_at: 2026-12-20
 website: https://www.peopleware.com
 notes: "Seat in Düsseldorf, HRB 110924. Continues the business of InVision."
 sources:

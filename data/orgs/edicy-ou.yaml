@@ -2,7 +2,16 @@ id: edicy-ou
 name: Edicy OÜ
 country: EE
 kind: company
+owners:
+  - org: erply-inc
+    share: "100%"
+    sources:
+      - url: https://ariregister.rik.ee/eng/company/12176224
+        updated_at: 2026-12-20
+      - url: https://www.sorainen.com/?p=116442
+        updated_at: 2026-12-20
 website: https://www.voog.com
+notes: "The Estonian company register lists Erply Inc. as sole owner since September 2025. A law firm announcement says Erply acquired Edicy from TextMagic."
 sources:
   - url: https://www.voog.com/privacy
     updated_at: 2026-12-20

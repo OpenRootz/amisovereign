@@ -7,14 +7,17 @@ kind: service
 operator: 123map-gmbh-co-kg
 website: https://123map.net
 description: "Online maps, geocoding and reverse geocoding services, plus print and accessible map products from a German geodata company."
-hosting: []
+hosting: [DE]
 dependencies: []
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+notes: "The site says the servers for its standard services are exclusively in a German data centre in Hanover and are run by the company itself."
 sources:
   - url: https://123map.net/en/products.html
     updated_at: 2026-12-20
   - url: https://123map.net/en/privacy_policy.html
+    updated_at: 2026-12-20
+  - url: https://123map.net/de/Produkte_Serverstandort.html
     updated_at: 2026-12-20

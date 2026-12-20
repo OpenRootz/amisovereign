@@ -1,0 +1,22 @@
+id: markt-de
+name: markt.de
+categories:
+  - marketplaces
+types:
+  - marketplace
+kind: service
+operator: markt-de-gmbh-co-kg
+website: https://www.markt.de/
+description: German classified ads portal.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy names no storage location for its own servers.
+sources:
+  - url: https://www.markt.de/impressum.htm
+    updated_at: "2026-12-20"
+  - url: https://www.markt.de/datenschutzerklaerung.htm
+    updated_at: "2026-12-20"

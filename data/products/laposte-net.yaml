@@ -1,0 +1,18 @@
+id: laposte-net
+name: Laposte.net
+categories: [mailbox]
+types: [email-provider]
+kind: service
+operator: la-poste
+website: https://laposte.net
+description: Free webmail service of the French postal group La Poste.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The legal notice names La Poste as publisher and does not state where mailboxes are stored.
+sources:
+  - url: https://www.laposte.net/mentions-legales
+    updated_at: 2026-12-20

@@ -1,0 +1,30 @@
+id: cartes-app
+name: Cartes.app
+categories:
+  - maps
+types:
+  - navigation
+kind: service
+operator: menoz-sas
+website: https://cartes.app
+description: Open-source web map and route planner based on OpenStreetMap data.
+hosting:
+  - FR
+dependencies:
+  - org: scaleway
+    role: hosting
+    data: content
+    sources:
+      - url: https://cartes.app/a-propos
+        updated_at: "2026-12-20"
+encryption: unknown
+open_source: full
+license: AGPL-3.0
+self_hostable: false
+data_export: unknown
+notes: The about page says the website and server (tiles, public transport, cycling) are hosted by Scaleway in France.
+sources:
+  - url: https://cartes.app/a-propos
+    updated_at: "2026-12-20"
+  - url: https://codeberg.org/cartes/cartes
+    updated_at: "2026-12-20"

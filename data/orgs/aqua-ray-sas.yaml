@@ -3,7 +3,11 @@ name: Aqua Ray SAS
 country: FR
 kind: company
 website: https://www.aquaray.com
-notes: "Registration number (SIREN) 447 997 099, Créteil register. Address in Ivry-sur-Seine."
+notes: "Registration number (SIREN) 447 997 099, Créteil register. Address in Ivry-sur-Seine. The company calls itself an independent French infrastructure operator. A January 2024 blog post says it brought in Faveod, a French software publisher, as an industrial partner and investor and that Aqua Ray remains independent; no controlling company is named."
 sources:
   - url: https://www.aquaray.com/en/pages/legal-policy
+    updated_at: 2026-12-20
+  - url: https://www.aquaray.com/en/about/
+    updated_at: 2026-12-20
+  - url: https://www.aquaray.com/en/blog/posts/Faveod-Aqua-Ray-partnership
     updated_at: 2026-12-20

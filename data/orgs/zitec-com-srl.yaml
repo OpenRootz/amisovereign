@@ -3,9 +3,11 @@ name: "ZITEC COM S.R.L."
 country: RO
 kind: company
 website: https://www.zitec.com
-notes: "Describes itself as the company behind Mirro."
+notes: "Describes itself as the company behind Mirro. Describes itself as privately owned; eMAG and SAMEDAY are named as shareholders, stakes not stated."
 sources:
   - url: https://mirro.io/about-us/
     updated_at: 2026-12-20
   - url: https://mirro.io/contact/terms-conditions/
+    updated_at: 2026-12-20
+  - url: https://zitec.com/about/
     updated_at: 2026-12-20

@@ -1,0 +1,26 @@
+id: stancer
+name: Stancer
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: iliad
+website: https://www.stancer.com/en/
+description: Online payment, payment link and phone-based card acceptance service from a French payment institution.
+hosting: [FR]
+dependencies:
+  - org: scaleway
+    role: hosting
+    data: content
+    sources:
+      - url: https://docs.stancer.com/en/Security.html
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Stancer is a trademark operated by Iliad 78, a payment institution authorised by the ACPR and a subsidiary of the Iliad group. The security documentation says all data is hosted in France with Scaleway and OP CORE."
+sources:
+  - url: https://www.stancer.com/fra/en/legal-notices
+    updated_at: 2026-12-20
+  - url: https://docs.stancer.com/en/Security.html
+    updated_at: 2026-12-20

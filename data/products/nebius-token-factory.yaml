@@ -1,0 +1,20 @@
+id: nebius-token-factory
+name: Nebius Token Factory
+categories: [ai]
+types: [ai-model-api]
+kind: service
+operator: nebius-bv
+website: https://nebius.com/services/token-factory/inference-service
+description: Managed inference API and dedicated endpoints for open and fine-tuned AI models.
+hosting: [FI, FR, US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The service page says the data centres are in Finland, France and the US, with a zero-retention mode and optional regional deployment in the EU or the US. The terms of use name Nebius B.V. as provider of the platform."
+sources:
+  - url: https://nebius.com/services/token-factory/inference-service
+    updated_at: 2026-12-20
+  - url: https://docs.nebius.com/legal/terms-of-use
+    updated_at: 2026-12-20

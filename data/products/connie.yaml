@@ -6,15 +6,17 @@ kind: service
 operator: connie-aps
 website: https://getconnie.com
 description: "Contract and e-signature platform for film, TV and media productions."
-hosting: []
+hosting: [DK]
 dependencies: []
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The homepage says all data is in the EU, without a country or provider."
+notes: "The homepage says all data is in the EU. The trust centre says all customer data is hosted in Danish data centres provided by Scannet A/S; Mistral AI is an opt-in sub-processor for AI document import."
 sources:
   - url: https://getconnie.com/docs/dpa
     updated_at: 2026-12-20
   - url: https://getconnie.com/docs/terms-conditions
+    updated_at: 2026-12-20
+  - url: https://trust.getconnie.com/subprocessors
     updated_at: 2026-12-20

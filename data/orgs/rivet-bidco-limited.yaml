@@ -1,0 +1,14 @@
+id: rivet-bidco-limited
+name: Rivet Bidco Limited
+country: GB
+kind: company
+owners:
+  - org: rivet-holdco-limited
+    share: "75% or more"
+    sources:
+      - url: https://find-and-update.company-information.service.gov.uk/company/16929543/persons-with-significant-control
+        updated_at: 2026-12-20
+notes: "Registered in England and Wales, number 16929543."
+sources:
+  - url: https://find-and-update.company-information.service.gov.uk/company/16929543
+    updated_at: 2026-12-20

@@ -1,0 +1,15 @@
+id: hostnet-bv
+name: Hostnet B.V.
+country: NL
+kind: company
+owners:
+  - org: group-one
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://www.group.one/en/brands
+        updated_at: 2026-12-20
+website: https://www.hostnet.nl
+notes: "The data processing agreement names Hostnet BV, Amsterdam, Netherlands as the processor. Hostnet is listed as a brand on the group.one brands page."
+sources:
+  - url: https://www.hostnet.nl/verwerkersovereenkomst
+    updated_at: 2026-12-20

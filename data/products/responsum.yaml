@@ -7,13 +7,20 @@ operator: responsum-bv
 website: https://responsum.eu
 description: "Privacy compliance platform."
 hosting: []
-dependencies: []
+dependencies:
+  - org: upcloud
+    role: hosting
+    data: content
+    sources: [{ url: https://responsum.eu/privacy-statement/, updated_at: 2026-12-20 }]
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+notes: "The sub-processor list names UpCloud for application hosting and backups without a data-centre location."
 sources:
   - url: https://responsum.eu/
     updated_at: 2026-12-20
   - url: https://responsum.eu/legal-disclaimer/
+    updated_at: 2026-12-20
+  - url: https://responsum.eu/privacy-statement/
     updated_at: 2026-12-20

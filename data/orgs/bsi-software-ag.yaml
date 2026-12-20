@@ -2,8 +2,18 @@ id: bsi-software-ag
 name: BSI Software AG
 country: CH
 kind: company
+owners:
+  - org: bregal-unternehmerkapital
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://www.bsi-software.com/en/newsroom/bsi-wins-bregal
+        updated_at: 2026-12-20
+      - url: https://www.bu-partners.com/investments/bsi/
+        updated_at: 2026-12-20
 website: https://www.bsi-software.com
-notes: "The imprint places the company in Dättwil, Switzerland, with registration CHE-241.907.163."
+notes: "The imprint places the company in Dättwil, Switzerland, with registration CHE-241.907.163. Funds advised by Bregal Unternehmerkapital acquired a majority stake in July 2024; the founders, management and employees keep a significant stake."
 sources:
+  - url: https://www.bsi-software.com/en/newsroom/bsi-wins-bregal
+    updated_at: 2026-12-20
   - url: https://www.bsi-software.com/en/imprint
     updated_at: 2026-12-20

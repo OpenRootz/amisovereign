@@ -6,15 +6,17 @@ kind: service
 operator: murena-retail-sas
 website: https://murena.com
 description: Hosted cloud storage, email and office suite from Murena.
-hosting: [EU]
+hosting: [FI]
 dependencies: []
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The site says the Workspace is 'Hosted in Europe' without naming a data centre or provider. The legal notice names Hetzner Online GmbH as host of the website."
+notes: "The Workspace page says all Murena servers are hosted in the European Union and that the email and cloud servers are located in Finland. No hosting provider is named for them. The legal notice names Hetzner Online GmbH as host of the website."
 sources:
   - url: https://murena.com
     updated_at: 2026-12-20
   - url: https://murena.com/legal-notice/
+    updated_at: 2026-12-20
+  - url: https://murena.com/workspace/
     updated_at: 2026-12-20

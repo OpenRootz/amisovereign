@@ -6,14 +6,23 @@ kind: service
 operator: tehtris
 website: https://tehtris.com
 description: "TEHTRIS XDR AI platform for automated cyberattack detection and response."
-hosting: []
-dependencies: []
+hosting: [EU]
+dependencies:
+  - org: ovhcloud
+    role: hosting
+    data: content
+    sources:
+      - url: https://tehtris.com/en/faq
+        updated_at: 2026-12-20
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+notes: "The FAQ says data is hosted in Europe on OVHcloud infrastructure and stays stored within that environment, with a SecNumCloud option available."
 sources:
   - url: https://tehtris.com/
     updated_at: 2026-12-20
   - url: https://tehtris.com/mentions-legales
+    updated_at: 2026-12-20
+  - url: https://tehtris.com/en/faq
     updated_at: 2026-12-20

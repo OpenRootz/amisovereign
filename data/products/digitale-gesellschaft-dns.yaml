@@ -1,0 +1,18 @@
+id: digitale-gesellschaft-dns
+name: "Digitale Gesellschaft DNS"
+categories: [dns]
+types: [public-dns]
+kind: service
+operator: digitale-gesellschaft
+website: https://www.digitale-gesellschaft.ch/dns/
+description: "Free public encrypted DNS resolvers operated by a Swiss non-profit association."
+hosting: [CH]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The DNS page says the servers run on own hardware in a Swiss data centre."
+sources:
+  - url: https://www.digitale-gesellschaft.ch/dns/
+    updated_at: 2026-12-20

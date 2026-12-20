@@ -2,8 +2,16 @@ id: woosmap
 name: "Woosmap SAS"
 country: FR
 kind: company
+owners:
+  - org: datasharp
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://www.datasharp.com
+        updated_at: 2026-12-20
+      - url: https://manda.be/articles/datasharp-acquires-french-geolocation-specialist-woosmap/
+        updated_at: 2026-12-20
 website: https://www.woosmap.com
-notes: "Registered in Montpellier, SIREN 983 770 405."
+notes: "Registered in Montpellier, SIREN 983 770 405. Acquired by the Belgian group Datasharp, announced in November 2025."
 sources:
   - url: https://www.woosmap.com/en-gb/policies/legal
     updated_at: 2026-12-20

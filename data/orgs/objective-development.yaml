@@ -3,9 +3,11 @@ name: "Objective Development Software GmbH"
 country: "AT"
 kind: company
 website: https://obdev.at
-notes: "Registered at the Commercial Court Vienna under FN 244130."
+notes: "Registered at the Commercial Court Vienna under FN 244130. The commercial register lists four natural persons as the only shareholders."
 sources:
   - url: https://obdev.at/about.html
     updated_at: 2026-12-20
   - url: https://obdev.at/terms-and-conditions.html
+    updated_at: 2026-12-20
+  - url: https://www.evi.gv.at/f/244130s
     updated_at: 2026-12-20

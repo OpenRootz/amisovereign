@@ -3,6 +3,9 @@ name: Consularia GmbH
 country: DE
 kind: company
 website: https://office.consularia.de
+notes: "The company site calls Consularia GmbH a subsidiary of the MAPP group in Magdeburg; the group's legal entity and the share are not stated."
 sources:
   - url: https://office.consularia.de/impressum/
+    updated_at: 2026-12-20
+  - url: https://consularia.de/
     updated_at: 2026-12-20

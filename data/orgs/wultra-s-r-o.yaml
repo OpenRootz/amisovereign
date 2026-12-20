@@ -3,8 +3,10 @@ name: Wultra s.r.o.
 country: CZ
 kind: company
 website: https://www.wultra.com
-notes: "Registered at the Municipal Court in Prague, company ID 03643174."
+notes: "Registered at the Municipal Court in Prague, company ID 03643174. The register lists a natural person as the largest shareholder (1,000,000 of 1,802,696 shares); the other shareholders are investment funds and companies with smaller shares."
 sources:
+  - url: "https://or.justice.cz/ias/ui/rejstrik-firma.vysledky?subjektId=883583&typ=PLATNY"
+    updated_at: 2026-12-20
   - url: https://www.wultra.com/about-us
     updated_at: 2026-12-20
   - url: https://www.wultra.com/privacy-policy

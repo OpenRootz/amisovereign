@@ -1,0 +1,20 @@
+id: revolut
+name: Revolut
+categories: [banking]
+types: [consumer-banking]
+kind: service
+operator: revolut-ltd
+website: https://www.revolut.com/
+description: Mobile banking, payments and investing app.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The UK App Store lists Revolut Ltd as seller and says Revolut operates globally through various licensed entities, so the contracting entity differs by region."
+sources:
+  - url: https://apps.apple.com/gb/app/revolut-spend-save-invest/id932493382
+    updated_at: 2026-12-20
+  - url: https://find-and-update.company-information.service.gov.uk/company/08804411/persons-with-significant-control
+    updated_at: 2026-12-20

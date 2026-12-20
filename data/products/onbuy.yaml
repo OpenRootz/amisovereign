@@ -1,0 +1,20 @@
+id: onbuy
+name: OnBuy
+categories:
+  - marketplaces
+types:
+  - marketplace
+kind: service
+operator: onbuy-ltd
+website: https://www.onbuy.com/
+description: Online marketplace for sellers and buyers in the UK and Europe.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy and terms cited name no storage location.
+sources:
+  - url: https://cdn.onbuy.com/static/pdf/website-terms/Website%20TOU%20UK%20and%20EU%20v3.0.0.pdf
+    updated_at: "2026-12-20"

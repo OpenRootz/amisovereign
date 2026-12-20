@@ -2,6 +2,12 @@ id: vectera-bv
 name: Vectera BV
 country: BE
 kind: company
+owners:
+  - org: teamleader
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://www.teamleader.eu/blog/teamleader-acquisition-vectera
+        updated_at: 2026-12-20
 website: https://www.vectera.com
 sources:
   - url: https://www.vectera.com/policies/terms-of-service/
