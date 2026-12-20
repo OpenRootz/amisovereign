@@ -1,9 +1,7 @@
 id: powerreviews
 name: PowerReviews
-categories:
-  - marketing
-types:
-  - customer-reviews
+categories: [reviews]
+types: [product-reviews]
 kind: service
 operator: powerreviews-inc
 website: https://www.powerreviews.com

@@ -1,7 +1,7 @@
 id: braze
 name: Braze
-categories: [marketing, email-sending]
-types: [customer-engagement, newsletter]
+categories: [marketing]
+types: [customer-engagement]
 kind: service
 operator: braze
 website: https://www.braze.com

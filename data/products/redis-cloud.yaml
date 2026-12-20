@@ -1,7 +1,7 @@
 id: redis-cloud
 name: Redis Cloud
 brands: [Redis, Redis Enterprise Cloud]
-categories: [hosting]
+categories: [cloud]
 types: [app-database]
 kind: service
 operator: redis-ltd

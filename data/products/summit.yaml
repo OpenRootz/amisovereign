@@ -1,7 +1,7 @@
 id: summit
 name: "Summit"
 brands: ["Deft", "ServerCentral"]
-categories: [hosting]
+categories: [cloud]
 types: [managed-cloud]
 kind: service
 operator: summit-hosting

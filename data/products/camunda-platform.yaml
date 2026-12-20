@@ -1,0 +1,21 @@
+id: camunda-platform
+name: Camunda Platform
+categories: [automation]
+types: [workflow-automation]
+kind: software
+operator: camunda-services-gmbh
+website: https://camunda.com/
+description: "Self-managed process orchestration software for running BPMN workflows on your own infrastructure."
+hosting: []
+encryption: unknown
+open_source: open-core
+self_hostable: true
+data_export: unknown
+dependencies: []
+related: [camunda-cloud]
+notes: "Zeebe, Operate and Tasklist are under the Camunda License 1.0, other parts under the Apache License 2.0."
+sources:
+  - url: https://github.com/camunda/camunda
+    updated_at: 2026-12-20
+  - url: https://camunda.com/legal/imprint/
+    updated_at: 2026-12-20

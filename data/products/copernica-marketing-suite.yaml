@@ -1,0 +1,21 @@
+id: copernica-marketing-suite
+name: "Copernica Marketing Suite"
+brands: [Copernica]
+categories: [marketing, newsletters]
+types: [marketing-automation, newsletter]
+kind: service
+operator: copernica-bv
+website: https://www.copernica.com
+description: "Marketing automation and email marketing platform for building customer databases, newsletters and automated campaigns."
+hosting: [EU]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "The GDPR page says data is processed and stored only within the EU."
+sources:
+  - url: https://www.copernica.com/en/solutions/gdpr-copernica
+    updated_at: 2026-12-20
+  - url: https://www.copernica.com/en/terms-of-service
+    updated_at: 2026-12-20

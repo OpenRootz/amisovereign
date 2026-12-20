@@ -1,0 +1,29 @@
+id: bereal
+name: BeReal
+categories: [social]
+types: [social-network]
+kind: service
+operator: bereal-sas
+website: https://bereal.com
+description: Photo-sharing social network run by BeReal SAS from Paris, France.
+hosting: []
+dependencies:
+  - org: aws
+    role: other
+    data: content
+    notes: Amazon Rekognition is used for facial verification during account recovery, per the privacy policy.
+    sources: [{ url: "https://bereal.com/en/privacy/", updated_at: 2026-12-20 }]
+  - org: amplitude
+    role: analytics
+    data: metadata
+    sources: [{ url: "https://bereal.com/en/privacy/", updated_at: 2026-12-20 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names no hosting provider or storage country and says only that some partners and service providers are located outside the EU. Amazon Web Services and Amplitude are named as providers, without locations."
+sources:
+  - url: https://bereal.com/en/privacy/
+    updated_at: 2026-12-20
+  - url: https://bereal.com/en/terms/
+    updated_at: 2026-12-20

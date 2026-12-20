@@ -2,7 +2,7 @@ id: wuunder
 name: "Wuunder"
 brands: ["Paazl"]
 categories: [shipping]
-types: [shipping-platform, delivery-checkout, parcel-tracking, returns]
+types: [shipping-platform, delivery-checkout, returns]
 kind: service
 operator: wuunder-nederland
 website: https://wuunder.com/en

@@ -1,7 +1,7 @@
 id: cnservers
 name: "CNSERVERS"
-categories: [hosting]
-types: [servers]
+categories: [servers]
+types: [dedicated-servers]
 kind: service
 operator: cnservers-llc
 website: https://www.cnservers.com

@@ -1,0 +1,18 @@
+id: 1tool
+name: 1Tool
+categories: [crm]
+types: [crm]
+kind: service
+operator: korbler-gmbh
+website: https://www.1tool.com
+description: "Austrian business platform combining CRM, orders, projects, time tracking and invoicing."
+hosting: [AT]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy places the servers in the eww ITandTel data centre in Austria."
+sources:
+  - url: https://www.1tool.com/kontakt/datenschutzerklaerung/
+    updated_at: 2026-12-20

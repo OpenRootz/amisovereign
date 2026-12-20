@@ -1,6 +1,6 @@
 id: abx-express
 name: ABX Express
-categories: [shipping]
+categories: [parcel-delivery, fulfilment]
 types: [parcel-carrier, fulfilment]
 kind: service
 operator: abx-express

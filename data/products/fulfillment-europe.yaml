@@ -1,0 +1,18 @@
+id: fulfillment-europe
+name: Fulfillment Europe
+brands: [Fulfillment by FHB Group]
+categories: [fulfilment]
+types: [fulfilment]
+kind: service
+operator: fhb-group-sro
+website: https://www.fulfillmenteurope.com
+description: "E-commerce fulfilment service with warehousing, pick and pack, shipping and returns."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://www.fulfillmenteurope.com/contact
+    updated_at: 2026-12-20

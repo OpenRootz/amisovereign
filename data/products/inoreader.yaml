@@ -1,0 +1,26 @@
+id: inoreader
+name: Inoreader
+categories: [knowledge]
+types: [read-later]
+kind: service
+operator: innologica-ltd
+website: https://www.inoreader.com
+description: "Web-based RSS reader and news aggregator."
+hosting: ["BG"]
+dependencies:
+  - org: aws
+    role: email-delivery
+    data: content
+    sources:
+      - url: https://www.inoreader.com/privacy_policy
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Runs on the company's own servers in the Equinix SO1 data centre in Sofia, Bulgaria."
+sources:
+  - url: https://www.inoreader.com/privacy_policy
+    updated_at: 2026-12-20
+  - url: https://www.inoreader.com/tos
+    updated_at: 2026-12-20

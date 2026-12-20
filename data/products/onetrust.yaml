@@ -1,7 +1,7 @@
 id: onetrust
 name: OneTrust
-categories: [consent]
-types: [consent-management]
+categories: [privacy]
+types: [privacy-management, consent-management]
 kind: service
 operator: onetrust
 website: https://www.onetrust.com

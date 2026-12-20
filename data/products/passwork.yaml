@@ -1,0 +1,22 @@
+id: passwork
+name: Passwork Cloud
+brands: [Passwork]
+categories: [passwords]
+types: [password-manager]
+kind: service
+operator: passwork-europe-sl
+website: https://passwork.pro
+description: Cloud-hosted version of the Passwork team password manager.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [passwork-server]
+notes: "The transparency statement mentions dedicated infrastructure within the European Union, without saying what it holds."
+sources:
+  - url: https://passwork.pro/transparency-statement/
+    updated_at: 2026-12-20
+  - url: https://passwork.pro/
+    updated_at: 2026-12-20

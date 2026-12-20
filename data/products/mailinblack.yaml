@@ -1,7 +1,7 @@
 id: mailinblack
 name: Mailinblack
-categories: [security]
-types: [email-security]
+categories: [email-security, privacy]
+types: [email-security, security-awareness]
 kind: service
 operator: mailinblack
 website: https://www.mailinblack.com

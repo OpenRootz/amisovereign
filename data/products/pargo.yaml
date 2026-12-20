@@ -1,7 +1,7 @@
 id: pargo
 name: Pargo
-categories: [shipping]
-types: [parcel-carrier]
+categories: [parcel-delivery]
+types: [parcel-pickup]
 kind: service
 operator: pargopoints-pty-ltd
 website: https://www.pargo.co.za

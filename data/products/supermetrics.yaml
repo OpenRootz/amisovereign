@@ -1,0 +1,28 @@
+id: supermetrics
+name: Supermetrics
+categories: [data]
+types: [data-integration]
+kind: service
+hosting: []
+operator: supermetrics-oy
+website: https://supermetrics.com
+description: Supermetrics is a data integration service that moves marketing and analytics data into spreadsheets and reporting tools.
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://supermetrics.com/subprocessors", updated_at: 2026-12-20 }]
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://supermetrics.com/subprocessors", updated_at: 2026-12-20 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The subprocessor list gives processing locations in the United States, the EU and Asia. Regional processing is available for selected products."
+sources:
+  - url: https://supermetrics.com/subprocessors
+    updated_at: 2026-12-20
+  - url: https://supermetrics.com/about
+    updated_at: 2026-12-20

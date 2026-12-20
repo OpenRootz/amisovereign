@@ -1,7 +1,7 @@
 id: zitadel-cloud
 name: "ZITADEL Cloud"
 categories: [identity]
-types: [login-sso]
+types: [login-sso, workforce-sso]
 kind: service
 operator: caos
 website: https://zitadel.com

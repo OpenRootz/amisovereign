@@ -2,7 +2,7 @@ id: rapid7
 name: Rapid7 InsightVM
 brands: [Rapid7 Insight Platform, InsightVM, InsightIDR]
 categories: [security]
-types: [vulnerability-management]
+types: [vulnerability-management, siem]
 kind: service
 operator: rapid7
 website: https://www.rapid7.com

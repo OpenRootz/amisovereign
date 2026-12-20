@@ -1,0 +1,14 @@
+id: tophost-srl
+name: Tophost S.r.l.
+country: IT
+kind: company
+website: https://www.tophost.it
+notes: "Single-member company subject to direction and coordination by DHH S.p.A."
+owners:
+  - org: dominion-hosting-holding
+    share: "majority (stake not stated)"
+sources:
+  - url: https://www.tophost.it/chi-siamo/
+    updated_at: 2026-12-20
+  - url: https://www.tophost.it/
+    updated_at: 2026-12-20

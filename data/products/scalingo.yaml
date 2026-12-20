@@ -1,0 +1,26 @@
+id: scalingo
+name: Scalingo
+categories: [cloud]
+types: [app-platform]
+kind: service
+operator: scalingo
+website: https://scalingo.com
+description: French platform-as-a-service for deploying and running web applications and managed databases.
+hosting: [FR]
+dependencies:
+  - org: outscale
+    role: hosting
+    data: content
+    sources:
+      - url: https://scalingo.com/datacenters
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The datacenters page states: 'data centers located exclusively in France', and names two Paris-area regions run on 3DS Outscale infrastructure ('Our solution is based on the infrastructure proposed by 3DS Outscale'). The homepage says 'All datacenters in Europe'."
+sources:
+  - url: https://scalingo.com/datacenters
+    updated_at: 2026-12-20
+  - url: https://scalingo.com/
+    updated_at: 2026-12-20

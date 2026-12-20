@@ -1,0 +1,21 @@
+id: bizum
+name: Bizum
+categories: [payments]
+types: [payment-method, pay-by-bank]
+kind: service
+operator: bizum-sl
+website: https://bizum.com
+description: "Instant payment and transfer service between bank customers in Spain, promoted by Spanish banks."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://bizum.com/es/en/
+    updated_at: 2026-12-20
+  - url: https://bizum.com/es/en/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://bizum.com/es/en/legal-notice/
+    updated_at: 2026-12-20

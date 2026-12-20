@@ -1,0 +1,20 @@
+id: padloc
+name: Padloc
+categories: [passwords]
+types: [password-manager]
+kind: service
+operator: maklesoft-ug
+website: https://padloc.app
+description: Open-source password manager with a cloud service.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says hosting providers hold the data, without names or locations."
+sources:
+  - url: https://padloc.app/privacy
+    updated_at: 2026-12-20
+  - url: https://padloc.app/
+    updated_at: 2026-12-20

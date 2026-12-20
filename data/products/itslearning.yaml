@@ -1,0 +1,32 @@
+id: itslearning
+name: itslearning
+categories: [education]
+types: [learning-management]
+kind: service
+operator: itslearning-as
+website: https://www.itslearning.com
+description: Learning management system for schools, vocational education and higher education.
+hosting: [DE, IE, SE]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://itslearning.com/privacy-commitment/gdpr/sub-processors
+        updated_at: 2026-12-20
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    sources:
+      - url: https://itslearning.com/privacy-commitment/gdpr/sub-processors
+        updated_at: 2026-12-20
+notes: "The sub-processor list names AWS in Germany, Ireland and Sweden as hosting for all customers."
+sources:
+  - url: https://itslearning.com/privacy-commitment/gdpr/sub-processors
+    updated_at: 2026-12-20
+  - url: https://itslearning.com/impressum
+    updated_at: 2026-12-20

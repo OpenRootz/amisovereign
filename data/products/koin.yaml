@@ -1,6 +1,6 @@
 id: koin
 name: Koin
-categories: [payments]
+categories: [bnpl, payments]
 types: [buy-now-pay-later, fraud-prevention]
 kind: service
 operator: koin-adm-cartoes

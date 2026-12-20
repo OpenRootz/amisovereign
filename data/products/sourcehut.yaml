@@ -1,0 +1,22 @@
+id: sourcehut
+name: SourceHut
+categories: [developer]
+types: [code-hosting]
+kind: service
+operator: sourcehut
+website: https://sourcehut.org
+description: "Software development platform with git and mercurial hosting, ticket tracking, builds and mailing lists."
+hosting: [NL]
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: false
+data_export: unknown
+notes: "Runs on SourceHut's own servers in the Netherlands. Encrypted backups are stored in the United States."
+sources:
+  - url: https://man.sr.ht/privacy.md
+    updated_at: 2026-12-20
+  - url: https://man.sr.ht/terms.md
+    updated_at: 2026-12-20
+  - url: https://sourcehut.org/
+    updated_at: 2026-12-20

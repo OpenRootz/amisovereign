@@ -1,0 +1,20 @@
+id: zeeg
+name: Zeeg
+categories: [scheduling]
+types: [appointment-booking]
+kind: service
+operator: zeeg-gmbh
+website: https://zeeg.me/en/
+description: "Appointment booking and contact management service with an AI phone agent."
+hosting: [DE]
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The product page says appointments, contacts and form answers are stored with Telekom in data centers in Germany. It also says the AI phone agent's calls are stored in the EU."
+sources:
+  - url: https://zeeg.me/en/
+    updated_at: 2026-12-20
+  - url: https://zeeg.me/en/imprint
+    updated_at: 2026-12-20

@@ -1,0 +1,19 @@
+id: pluxbox
+name: Pluxbox
+categories: [automation]
+kind: service
+operator: pluxbox-bv
+website: https://pluxbox.com
+description: "Operational control platform for media facilities."
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "The terms say data is stored in data centres at an undisclosed location."
+sources:
+  - url: https://pluxbox.com/terms
+    updated_at: 2026-12-20
+  - url: https://pluxbox.com/
+    updated_at: 2026-12-20

@@ -1,0 +1,38 @@
+id: osmand
+name: OsmAnd
+brands: [OsmAnd Cloud]
+categories: [maps]
+types: [navigation]
+kind: software
+operator: osmand-bv
+website: https://osmand.net
+description: Offline-capable OpenStreetMap navigation app, with an optional cloud service that syncs favourites, tracks and settings.
+hosting: []
+encryption: unknown
+open_source: full
+license: GPL-3.0
+self_hostable: true
+data_export: unknown
+dependencies:
+  - org: scaleway
+    role: hosting
+    data: content
+    notes: Named as a cloud server provider for OsmAnd Cloud synchronisation data.
+    sources:
+      - url: https://osmand.net/docs/legal/privacy-policy
+        updated_at: 2026-12-20
+  - org: aws
+    role: hosting
+    data: content
+    notes: Named as a cloud server provider for OsmAnd Cloud synchronisation data.
+    sources:
+      - url: https://osmand.net/docs/legal/privacy-policy
+        updated_at: 2026-12-20
+notes: "The privacy policy says 'On the cloud servers Scaleway and Amazon, we store the data necessary' for synchronisation and that 'your email and identification token are stored on the physical OsmAnd server'. It does not state where those servers are. Payment reseller FastSpring 'may transfer data to servers outside the EU (e.g., in the United States)'."
+sources:
+  - url: https://osmand.net/docs/legal/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://osmand.net/
+    updated_at: 2026-12-20
+  - url: https://github.com/osmandapp/OsmAnd
+    updated_at: 2026-12-20

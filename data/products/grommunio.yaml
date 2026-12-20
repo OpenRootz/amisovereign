@@ -1,0 +1,18 @@
+id: grommunio
+name: grommunio
+categories: [mailbox]
+types: [business-email]
+kind: software
+operator: grommunio-gmbh
+website: https://grommunio.com
+description: "Open-source groupware and mail server software that organisations run themselves or through a partner."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+notes: "The site says data is stored where the organisation operates its infrastructure and that grommunio itself does not store customer data. Partners can host the software for customers."
+sources:
+  - url: https://grommunio.com/
+    updated_at: 2026-12-20

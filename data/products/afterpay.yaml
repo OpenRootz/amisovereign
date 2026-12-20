@@ -1,6 +1,6 @@
 id: afterpay
 name: Afterpay
-categories: [payments]
+categories: [bnpl]
 types: [buy-now-pay-later]
 kind: service
 operator: afterpay

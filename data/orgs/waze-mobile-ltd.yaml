@@ -1,0 +1,13 @@
+id: waze-mobile-ltd
+name: Waze Mobile Ltd.
+country: IL
+kind: company
+owners:
+  - { org: google, share: "majority (stake not stated)" }
+website: https://www.waze.com
+notes: "Registered seat in Tel Aviv per the privacy policy. Wikipedia describes Waze as a subsidiary of Google, which acquired it in June 2013."
+sources:
+  - url: https://support.google.com/waze/answer/12075406
+    updated_at: 2026-12-20
+  - url: https://en.wikipedia.org/wiki/Waze
+    updated_at: 2026-12-20

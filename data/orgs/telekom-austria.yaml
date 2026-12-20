@@ -1,0 +1,17 @@
+id: telekom-austria
+name: Telekom Austria AG
+country: AT
+kind: company
+owners:
+  - org: america-movil
+    share: "58%"
+    sources:
+      - url: https://en.wikipedia.org/wiki/A1_Telekom_Austria_Group
+        updated_at: 2026-12-20
+website: https://a1.group
+notes: "Trades as A1 Group. The Austrian state holding ÖBAG owns about 28%."
+sources:
+  - url: https://en.wikipedia.org/wiki/A1_Telekom_Austria_Group
+    updated_at: 2026-12-20
+  - url: https://a1.group/investor-relations/share/
+    updated_at: 2026-12-20

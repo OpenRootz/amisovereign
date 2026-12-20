@@ -1,8 +1,8 @@
 id: inpost
 name: InPost
 brands: [InPost Locker, InPost Paczkomat]
-categories: [shipping]
-types: [parcel-carrier]
+categories: [parcel-delivery]
+types: [parcel-pickup, parcel-carrier]
 kind: service
 operator: inpost
 website: https://inpost.eu

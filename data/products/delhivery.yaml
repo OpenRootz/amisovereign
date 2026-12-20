@@ -1,6 +1,6 @@
 id: delhivery
 name: "Delhivery"
-categories: [shipping]
+categories: [parcel-delivery, fulfilment]
 types: [parcel-carrier, fulfilment]
 kind: service
 operator: delhivery

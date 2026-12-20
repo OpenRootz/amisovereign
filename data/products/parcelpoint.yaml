@@ -1,7 +1,7 @@
 id: parcelpoint
 name: PARCELPOINT
-categories: [shipping]
-types: [parcel-carrier]
+categories: [parcel-delivery]
+types: [parcel-pickup]
 kind: service
 operator: hubbed
 website: https://parcelpoint.com.au

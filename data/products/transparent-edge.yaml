@@ -1,0 +1,20 @@
+id: transparent-edge
+name: Transparent Edge
+categories: [cdn]
+types: [cdn, ddos-protection]
+kind: service
+operator: transparent-edge-services-sl
+website: https://www.transparentedge.eu
+description: European CDN with web application firewall, anti-DDoS protection and bot management.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The homepage states the technology is born, operated and hosted in Europe, and that more than 70 PoPs are spread across forty countries. It does not name a storage country."
+sources:
+  - url: https://www.transparentedge.eu
+    updated_at: 2026-12-20
+  - url: https://www.transparentedge.eu/aviso-legal/
+    updated_at: 2026-12-20

@@ -1,0 +1,41 @@
+id: private-captcha
+name: Private Captcha
+categories: [security]
+types: [captcha]
+kind: service
+operator: intmaker-ou
+website: https://privatecaptcha.com
+description: "CAPTCHA service that verifies users without tracking them, for websites and forms."
+hosting: [EU]
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    sources:
+      - url: https://privatecaptcha.com/legal/dpa/
+        updated_at: 2026-12-20
+  - org: scaleway
+    role: hosting
+    data: content
+    sources:
+      - url: https://privatecaptcha.com/legal/dpa/
+        updated_at: 2026-12-20
+  - org: bunnyway
+    role: cdn
+    data: metadata
+    sources:
+      - url: https://privatecaptcha.com/legal/dpa/
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+license: PolyForm-Noncommercial-1.0.0
+self_hostable: true
+data_export: unknown
+notes: "The end-user privacy policy says all usage data is always stored within the EU. The DPA names BunnyWay, Hetzner, Scaleway and Lettermint as sub-processors; Lettermint handles email for the customer portal only. The DPA names no data centre or country for storage."
+sources:
+  - url: https://privatecaptcha.com/legal/privacy-end-user
+    updated_at: 2026-12-20
+  - url: https://privatecaptcha.com/legal/dpa/
+    updated_at: 2026-12-20
+  - url: https://github.com/PrivateCaptcha/PrivateCaptcha
+    updated_at: 2026-12-20

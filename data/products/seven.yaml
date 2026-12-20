@@ -1,0 +1,29 @@
+id: seven
+name: seven
+brands: [sms77.io]
+categories: [developer-apis]
+types: [communication-api]
+kind: service
+operator: seven-communications
+website: https://www.seven.io/en
+description: SMS, voice and messaging API platform for businesses, operated from Kiel, Germany.
+hosting: []
+dependencies:
+  - org: hubspot
+    role: support
+    data: content
+    sources: [{ url: "https://www.seven.io/en/company/privacy/", updated_at: 2026-12-20 }]
+  - org: intercom
+    role: support
+    data: content
+    sources: [{ url: "https://www.seven.io/en/company/privacy/", updated_at: 2026-12-20 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names no storage location for customer or message data. Its only stated server location is for web analytics (Umami), which runs on the company's own servers in Germany. Listed sub-processors include HubSpot and Intercom (support and live chat, both Dublin) and payment and marketing providers."
+sources:
+  - url: https://www.seven.io/en/company/privacy/
+    updated_at: 2026-12-20
+  - url: https://www.seven.io/en/company/imprint/
+    updated_at: 2026-12-20

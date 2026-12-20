@@ -1,0 +1,19 @@
+id: budibase-self-hosted
+name: "Budibase (self-hosted)"
+categories: [developer]
+types: [low-code]
+kind: software
+operator: budibase-limited
+website: https://budibase.com
+description: "Self-hosted version of the Budibase low-code platform, installed on the customer's own infrastructure."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+self_hostable: true
+data_export: unknown
+related: [budibase]
+notes: "The free edition is open source. Premium features are under source-available terms."
+sources:
+  - url: https://budibase.com/terms-self-host/
+    updated_at: 2026-12-20

@@ -1,7 +1,7 @@
 id: stripe
 name: Stripe
-categories: [payments]
-types: [payment-gateway, subscription-billing]
+categories: [payments, billing, pos]
+types: [payment-gateway, subscription-billing, card-terminals]
 kind: service
 operator: stripe
 website: https://stripe.com

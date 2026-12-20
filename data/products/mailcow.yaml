@@ -1,0 +1,21 @@
+id: mailcow
+name: Mailcow
+categories: [mailbox]
+types: [business-email]
+kind: software
+operator: the-infrastructure-company-gmbh
+website: https://mailcow.email
+description: "Open-source mail server suite (mailcow: dockerized) bundling Postfix, Dovecot, Rspamd and SOGo."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: GPL-3.0
+self_hostable: true
+data_export: unknown
+notes: "The site says the managed mailcow service is run by the mailcow team and links to Servercow, which the same company operates."
+sources:
+  - url: https://mailcow.email/
+    updated_at: 2026-12-20
+  - url: https://mailcow.email/imprint
+    updated_at: 2026-12-20

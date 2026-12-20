@@ -1,0 +1,20 @@
+id: seznam
+name: Seznam
+brands: [Seznam.cz]
+categories: [search]
+types: [web-search]
+kind: service
+operator: seznam-cz-as
+website: https://www.seznam.cz
+description: Czech web portal with search, email and other online services.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://o.seznam.cz/ochrana-udaju/
+    updated_at: 2026-12-20
+  - url: https://www.seznam.cz/
+    updated_at: 2026-12-20

@@ -1,7 +1,7 @@
 id: histats
 name: Histats
 categories: [analytics]
-types: [web-analytics]
+types: [web-analytics, visitor-counters]
 kind: service
 operator: wisecode
 website: https://www.histats.com

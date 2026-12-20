@@ -1,6 +1,6 @@
 id: mailcoach
 name: Mailcoach
-categories: [email-sending]
+categories: [developer-apis, newsletters]
 types: [transactional-email, newsletter]
 kind: service
 operator: spatie-bv

@@ -1,0 +1,17 @@
+id: friendica
+name: "Friendica"
+categories: [social]
+types: [social-network]
+kind: software
+website: https://friendi.ca/
+description: "Free software decentralized social network that connects to other networks over ActivityPub, OStatus and diaspora protocols."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+notes: "The project names no legal entity."
+sources:
+  - url: https://friendi.ca/
+    updated_at: 2026-12-20

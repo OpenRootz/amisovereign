@@ -1,0 +1,22 @@
+id: ropay
+name: RoPay
+categories: [payments]
+types: [pay-by-bank]
+kind: service
+operator: stfd-transfond-sa
+website: https://www.ropay.ro
+description: "Online payment method offered through Romanian commercial banks, run by STFD TRANSFOND S.A."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says personal data is processed only in Romania."
+sources:
+  - url: https://www.ropay.ro/
+    updated_at: 2026-12-20
+  - url: https://www.ropay.ro/politica-de-confidentialitate/
+    updated_at: 2026-12-20
+  - url: https://www.ropay.ro/termeni-si-conditii/
+    updated_at: 2026-12-20

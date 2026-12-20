@@ -1,7 +1,7 @@
 id: forpsi
 name: Forpsi
-categories: [hosting, dns]
-types: [web-hosting, servers, domain-registrar]
+categories: [hosting, servers, dns]
+types: [web-hosting, servers, dedicated-servers, domain-registrar]
 kind: service
 operator: internet-cz-as
 website: https://www.forpsi.com

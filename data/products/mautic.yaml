@@ -1,7 +1,7 @@
 id: mautic
 name: Mautic
-categories: [marketing, email-sending]
-types: [marketing-automation, newsletter]
+categories: [marketing, newsletters]
+types: [b2b-marketing-automation, newsletter]
 kind: software
 operator: open-source-collective
 website: https://www.mautic.org

@@ -1,0 +1,20 @@
+id: tekst
+name: Tekst
+categories: [automation]
+types: [workflow-automation]
+kind: service
+operator: tekst-ai-bv
+website: https://www.tekst.com
+description: "Process intelligence and automation platform that reads incoming emails, chats and documents and routes or executes the related business processes."
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "The data processing agreement restricts transfers outside the European Economic Area."
+sources:
+  - url: https://www.tekst.com/legal/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://www.tekst.com/legal/terms-conditions
+    updated_at: 2026-12-20

@@ -1,0 +1,22 @@
+id: sweego
+name: Sweego
+categories: [developer-apis]
+types: [transactional-email]
+kind: service
+operator: mindbaz
+website: https://www.sweego.io/
+description: Transactional and marketing email and SMS sending service, run from France.
+hosting: [FR]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site says the platform is based in France, data centres included. The privacy policy names no hosting provider; the legal notice names OVH as host of the website."
+sources:
+  - url: https://www.sweego.io/
+    updated_at: 2026-12-20
+  - url: https://www.sweego.io/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://www.sweego.io/legal-notice
+    updated_at: 2026-12-20

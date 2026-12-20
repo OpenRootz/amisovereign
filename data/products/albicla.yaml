@@ -1,0 +1,24 @@
+id: albicla
+name: "ALBICLA"
+categories: [social]
+types: [social-network]
+kind: service
+operator: slowo-niezalezne-sp-z-o-o
+website: https://albicla.com
+description: "Polish social networking site with posts, groups, events, polls and private messages."
+dependencies:
+  - org: ovhcloud
+    role: hosting
+    data: content
+    sources: [{ url: https://albicla.com/strona/polityka-prywatnosci, updated_at: 2026-12-20 }]
+hosting: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names OVH sp. z o.o. (Wrocław) as a processor for storing personal data on a server, without stating the storage country."
+sources:
+  - url: https://albicla.com/strona/kontakt
+    updated_at: 2026-12-20
+  - url: https://albicla.com/strona/polityka-prywatnosci
+    updated_at: 2026-12-20

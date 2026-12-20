@@ -1,0 +1,20 @@
+id: inwx
+name: INWX
+categories: [dns]
+types: [domain-registrar]
+kind: service
+operator: inwx-gmbh
+website: https://www.inwx.de
+description: German domain registrar and DNS provider.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "The data protection notice states that INWX processes personal data 'in our data centers in Germany', in a general notice covering all its services. It says data is transferred to registries outside the EU where domain operations require it."
+sources:
+  - url: https://www.inwx.de/en/aboutus/dataprotection
+    updated_at: 2026-12-20
+  - url: https://www.inwx.de/en/aboutus/imprint
+    updated_at: 2026-12-20

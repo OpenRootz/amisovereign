@@ -1,7 +1,7 @@
 id: clover
 name: Clover
-categories: [payments]
-types: [point-of-sale]
+categories: [pos]
+types: [point-of-sale, card-terminals]
 kind: service
 operator: fiserv
 website: https://www.clover.com

@@ -1,7 +1,7 @@
 id: sap-successfactors
 name: SAP SuccessFactors
 categories: [hr, recruiting]
-types: [hr-suite, applicant-tracking]
+types: [enterprise-hcm, applicant-tracking]
 kind: service
 operator: sap
 website: https://www.successfactors.com

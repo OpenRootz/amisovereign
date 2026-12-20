@@ -1,0 +1,20 @@
+id: capacities
+name: Capacities
+categories: [knowledge]
+types: [notes]
+kind: service
+operator: capacities-labs
+website: https://capacities.io
+description: Knowledge and note-taking app operated by Capacities Labs GmbH.
+hosting: [EU]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "The homepage says data is hosted in certified EU data centers. The privacy policy names no hosting provider and says AI providers, not named there, supply the language models and may transfer data outside the EU/EEA. A current list of AI providers is said to be available in the app settings."
+sources:
+  - url: https://capacities.io/
+    updated_at: 2026-12-20
+  - url: https://capacities.io/privacy-policy
+    updated_at: 2026-12-20

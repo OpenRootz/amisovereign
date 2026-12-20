@@ -1,7 +1,7 @@
 id: bread-pay
 name: Bread Pay
 brands: [Bread]
-categories: [payments]
+categories: [bnpl]
 types: [buy-now-pay-later]
 kind: service
 operator: comenity-capital-bank

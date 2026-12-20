@@ -2,10 +2,8 @@ id: spotler-activate-search
 name: Spotler Activate Search
 brands:
   - Sooqr
-categories:
-  - ecommerce
-types:
-  - site-search
+categories: [site-search]
+types: [website-search]
 kind: service
 operator: spotler-group
 website: https://spotler.com/activate-search

@@ -1,0 +1,18 @@
+id: mojeek
+name: Mojeek
+categories: [search]
+types: [web-search]
+kind: service
+operator: mojeek-limited
+website: https://www.mojeek.com/
+description: Independent web search engine based in the United Kingdom.
+hosting: [GB]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The About page says the service is hosted at the UK's greenest data centre. It does not name the data centre operator or say where the search index is stored."
+sources:
+  - url: https://www.mojeek.com/about/
+    updated_at: 2026-12-20

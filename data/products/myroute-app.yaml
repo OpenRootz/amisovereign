@@ -1,0 +1,18 @@
+id: myroute-app
+name: MyRoute-app
+brands: [My Route App, MRA]
+categories: [maps]
+types: [navigation]
+kind: service
+operator: myrouteapp-bv
+website: https://www.myrouteapp.com
+description: Route planning and navigation tool sold as a web service and mobile apps.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+sources:
+  - url: https://www.myrouteapp.com/legal
+    updated_at: 2026-12-20

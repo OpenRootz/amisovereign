@@ -1,8 +1,8 @@
 id: square
 name: Square
 brands: [Square Point of Sale]
-categories: [payments]
-types: [point-of-sale, payment-gateway]
+categories: [pos, payments]
+types: [point-of-sale, payment-gateway, card-terminals]
 kind: service
 operator: block
 website: https://squareup.com

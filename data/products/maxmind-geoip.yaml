@@ -2,6 +2,7 @@ id: maxmind-geoip
 name: MaxMind GeoIP
 brands: [GeoIP2, minFraud]
 categories: [maps]
+types: [ip-geolocation]
 kind: service
 operator: maxmind-inc
 website: https://www.maxmind.com

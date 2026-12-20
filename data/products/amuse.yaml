@@ -1,0 +1,21 @@
+id: amuse
+name: Amuse
+categories: [streaming]
+kind: service
+operator: amuseio-ab
+website: https://amuse.io
+description: Digital music distribution platform that lets artists and labels release and manage their music in 120+ stores.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says data may be stored outside the European Economic Area."
+sources:
+  - url: https://amuse.io/
+    updated_at: 2026-12-20
+  - url: https://amuse.io/en/legal/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://amuse.io/en/legal/terms-of-use
+    updated_at: 2026-12-20

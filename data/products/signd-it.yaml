@@ -1,0 +1,25 @@
+id: signd-it
+name: "signd.it"
+brands: [sign]
+categories: [e-signature]
+types: [e-signature]
+kind: service
+operator: noventis-gmbh
+website: https://signd.it
+description: "Digital signature service for documents, operated from Germany."
+hosting: [DE]
+dependencies:
+  - org: ionos
+    role: hosting
+    data: content
+    sources:
+      - url: https://signd.it/
+        updated_at: 2026-12-20
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Runs in IONOS data centres in Germany. Documents are deleted after signing is complete."
+sources:
+  - url: https://signd.it/
+    updated_at: 2026-12-20

@@ -1,0 +1,18 @@
+id: identeco
+name: "Identeco"
+categories: [identity]
+kind: service
+operator: identeco-gmbh-co-kg
+website: https://identeco.de
+description: "Detects compromised credentials and helps businesses protect customer and employee accounts."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://identeco.de/
+    updated_at: 2026-12-20
+  - url: https://identeco.de/impressum
+    updated_at: 2026-12-20

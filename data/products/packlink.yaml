@@ -1,7 +1,7 @@
 id: packlink
 name: "Packlink"
 categories: [shipping]
-types: [shipping-platform]
+types: [parcel-booking]
 kind: service
 operator: auctane-slu
 website: https://www.packlink.com

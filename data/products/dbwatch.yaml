@@ -1,0 +1,19 @@
+id: dbwatch
+name: "dbWatch"
+categories: [monitoring]
+types: [observability]
+kind: software
+operator: dbwatch-as
+website: https://www.dbwatch.com
+description: "Database monitoring software that runs on premise, with a Cloud Router component for connecting to databases in cloud and hybrid setups."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+sources:
+  - url: https://www.dbwatch.com/about-us/
+    updated_at: 2026-12-20
+  - url: https://www.dbwatch.com/features/cloud-router/
+    updated_at: 2026-12-20

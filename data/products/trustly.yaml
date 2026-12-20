@@ -1,7 +1,7 @@
 id: trustly
 name: Trustly
 categories: [payments]
-types: [payment-method]
+types: [pay-by-bank]
 kind: service
 operator: trustly-group-ab
 website: https://www.trustly.com

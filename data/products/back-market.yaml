@@ -1,0 +1,22 @@
+id: back-market
+name: Back Market
+categories: [marketplaces]
+types: [marketplace]
+kind: service
+operator: jung-sas
+website: https://www.backmarket.com
+description: "Online marketplace for refurbished phones, laptops, tablets and other tech devices."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Jung SAS is the contracting party in France, Back Market, Inc. in the United States. The data protection policy names no country or region where personal data is stored. It names Onfido, Oneytrust and advertising partners without locations."
+sources:
+  - url: https://www.backmarket.fr/fr-fr/legal/terms-of-use
+    updated_at: 2026-12-20
+  - url: https://www.backmarket.com/en-us/legal/data-protection
+    updated_at: 2026-12-20
+  - url: https://www.backmarket.com/en-us/about-us
+    updated_at: 2026-12-20

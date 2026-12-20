@@ -1,8 +1,8 @@
 id: liferay
 name: Liferay DXP
 brands: [Liferay Portal]
-categories: [cms]
-types: [enterprise-cms]
+categories: [cms, knowledge]
+types: [enterprise-cms, employee-app]
 kind: software
 operator: liferay
 website: https://www.liferay.com

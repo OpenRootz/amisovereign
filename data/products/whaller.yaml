@@ -1,0 +1,26 @@
+id: whaller
+name: Whaller
+categories: [knowledge, social]
+types: [employee-app, social-network]
+kind: service
+operator: whaller-sas
+website: https://whaller.com
+description: French private social network and collaboration platform for teams and organisations.
+hosting: [FR]
+dependencies:
+  - org: ovhcloud
+    role: hosting
+    data: content
+    sources:
+      - url: https://whaller.com/en/cybersecurity
+        updated_at: 2026-12-20
+encryption: transport
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Hosted at OVHcloud in France by default. Customers can also keep data on their own servers."
+sources:
+  - url: https://whaller.com/en/cybersecurity
+    updated_at: 2026-12-20
+  - url: https://my.whaller.com/legal
+    updated_at: 2026-12-20

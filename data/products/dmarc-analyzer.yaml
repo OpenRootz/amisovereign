@@ -1,6 +1,6 @@
 id: dmarc-analyzer
 name: "DMARC Analyzer"
-categories: [security]
+categories: [email-security]
 types: [dmarc]
 kind: service
 operator: mimecast

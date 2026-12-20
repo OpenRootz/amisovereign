@@ -1,0 +1,29 @@
+id: metager
+name: MetaGer
+categories: [search]
+types: [web-search]
+kind: service
+operator: suma-ev
+website: https://metager.org/
+description: Metasearch engine run by a German non-profit association that combines results from several search engines.
+hosting: []
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    sources:
+      - url: https://metager.org/datenschutz
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: full
+license: MIT
+self_hostable: false
+data_export: unknown
+notes: "The privacy page says the services are operated on hardware rented from Hetzner Online GmbH, without naming data centre locations. Search partners are not named; the page says queries are transmitted to partners to obtain results."
+sources:
+  - url: https://metager.org/
+    updated_at: 2026-12-20
+  - url: https://metager.org/datenschutz
+    updated_at: 2026-12-20
+  - url: https://gitlab.metager.de/open-source/MetaGer
+    updated_at: 2026-12-20

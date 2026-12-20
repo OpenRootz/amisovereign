@@ -1,0 +1,20 @@
+id: notefox
+name: Notefox
+categories: [knowledge]
+types: [notes]
+kind: software
+website: https://www.notefox.eu
+description: Open source browser extension for notes attached to websites.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MPL-2.0
+self_hostable: true
+data_export: unknown
+notes: "Runs as a browser extension. Synchronisation is optional and can use the user's own sync server."
+sources:
+  - url: https://notefox.eu/
+    updated_at: 2026-12-20
+  - url: https://github.com/Sav22999/websites-notes
+    updated_at: 2026-12-20

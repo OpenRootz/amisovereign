@@ -1,0 +1,20 @@
+id: dns-sb
+name: "DNS.SB"
+categories: [dns]
+types: [public-dns]
+kind: service
+operator: xtom
+website: https://dns.sb/
+description: "Public DNS resolver built on xTom's anycast network."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The service page says DNS.SB runs on xTom's anycast network at 30 locations across six continents and names no countries. The footer names xTom, and the imprint is for xTom GmbH in Düsseldorf."
+sources:
+  - url: https://dns.sb/
+    updated_at: 2026-12-20
+  - url: https://xtom.com/impressum/
+    updated_at: 2026-12-20

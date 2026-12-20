@@ -1,0 +1,26 @@
+id: donably
+name: Donably
+categories: [billing]
+types: [creator-support]
+kind: service
+operator: donably-uk-ltd
+website: https://www.donably.com
+description: "Donation and invoicing service for donors and recipients; the site says payments are handled by Barion Payment Zrt."
+hosting: []
+dependencies:
+  - org: barion-payment-zrt
+    role: payments
+    data: metadata
+    sources: [{ url: "https://www.donably.com/en/privacy-policy", updated_at: 2026-12-20 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Payments are handled by Barion Payment Zrt. in Hungary. A Hungarian provider stores the data, without a stated location."
+sources:
+  - url: https://www.donably.com/en/
+    updated_at: 2026-12-20
+  - url: https://www.donably.com/en/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://www.donably.com/en/terms-conditions
+    updated_at: 2026-12-20

@@ -1,0 +1,18 @@
+id: jentis
+name: JENTIS
+categories: [analytics]
+types: [tag-management]
+kind: service
+operator: jentis-gmbh
+website: https://www.jentis.com
+description: "Server-side data capture and tag management platform for websites."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy covers website visitors, business contacts and applicants. It does not state where data from the company's SaaS customers is stored. The website's server is said to be in the EU or EEA."
+sources:
+  - url: https://www.jentis.com/privacy-policy
+    updated_at: 2026-12-20

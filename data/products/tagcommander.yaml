@@ -1,0 +1,19 @@
+id: tagcommander
+name: TagCommander
+brands: [Commanders Act]
+categories: [analytics]
+types: [tag-management]
+kind: service
+operator: fjord-technologies
+website: https://www.commandersact.com/en/products/tagcommander/
+description: "Tag management platform for websites, sold under the Commanders Act name."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The legal notice carries the label 'Data Centers in European Union' and names Fjord Technologies as the host of the website. It names no storage country for customer data and no hosting provider."
+sources:
+  - url: https://www.commandersact.com/legal/
+    updated_at: 2026-12-20

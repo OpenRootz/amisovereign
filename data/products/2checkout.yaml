@@ -1,7 +1,7 @@
 id: 2checkout
 name: 2Checkout
 brands: [Verifone Payments]
-categories: [payments]
+categories: [billing, payments]
 types: [merchant-of-record, payment-gateway]
 kind: service
 operator: verifone

@@ -1,0 +1,20 @@
+id: sygic
+name: Sygic GPS Navigation
+categories: [maps]
+types: [navigation]
+kind: software
+operator: sygic-a-s
+website: https://www.sygic.com/gps-navigation
+description: Offline-capable navigation app for phones and car systems, with map data licensed from third parties.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+dependencies: []
+notes: "The privacy policy says 'We seek to keep personal data within the EU/EEA whenever possible' and that some providers 'may be located in, or process data from, countries outside the EU/EEA'. It names no hosting provider or storage location."
+sources:
+  - url: https://www.sygic.com/company/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://www.sygic.com/gps-navigation
+    updated_at: 2026-12-20

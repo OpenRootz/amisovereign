@@ -1,0 +1,20 @@
+id: rue-du-commerce
+name: Rue du Commerce
+categories: [marketplaces]
+types: [marketplace]
+kind: service
+operator: groupe-ldlc
+website: https://www.rueducommerce.fr
+description: "French online retailer for electronics and appliances that also lets third-party sellers offer products on its marketplace."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The legal notice and marketplace pages name no country or region where personal data is stored."
+sources:
+  - url: https://www.rueducommerce.fr/aide/1037-informations-legales/
+    updated_at: 2026-12-20
+  - url: https://marketplace.rueducommerce.com/
+    updated_at: 2026-12-20

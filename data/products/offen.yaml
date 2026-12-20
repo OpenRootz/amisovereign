@@ -1,0 +1,18 @@
+id: offen
+name: Offen Fair Web Analytics
+brands: ["Offen"]
+categories: [analytics]
+types: [web-analytics]
+kind: software
+website: https://www.offen.dev
+description: "Open-source web analytics that can be self-hosted."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+notes: "No legal entity is named as operator in the cited sources. The project publishes its code on GitHub and offers self-hosting. The homepage says 'Our code is open source.'"
+sources:
+  - url: https://www.offen.dev/
+    updated_at: 2026-12-20

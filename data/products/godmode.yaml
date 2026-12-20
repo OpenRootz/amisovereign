@@ -1,0 +1,38 @@
+id: godmode
+name: Godmode
+categories: [crm]
+types: [sales-intelligence]
+kind: service
+operator: troy-guild-ltd
+website: https://godmodehq.com
+description: "AI sales and marketing software from GodmodeHQ."
+hosting: []
+dependencies:
+  - org: openai
+    role: ai
+    data: content
+    sources:
+      - url: https://godmodehq.com/privacy-policy
+        updated_at: 2026-12-20
+  - org: anthropic
+    role: ai
+    data: content
+    sources:
+      - url: https://godmodehq.com/privacy-policy
+        updated_at: 2026-12-20
+  - org: aws
+    role: ai
+    data: content
+    sources:
+      - url: https://godmodehq.com/privacy-policy
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "AI features use models from OpenAI, Anthropic and AWS."
+sources:
+  - url: https://godmodehq.com/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://godmodehq.com/terms-of-service
+    updated_at: 2026-12-20

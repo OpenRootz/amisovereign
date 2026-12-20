@@ -1,0 +1,17 @@
+id: atomic-crm
+name: Atomic CRM
+categories: [crm]
+types: [crm]
+kind: software
+operator: marmelab
+website: https://marmelab.com/atomic-crm/
+description: "Open-source CRM toolkit from Marmelab that users install and host themselves."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+sources:
+  - url: https://marmelab.com/atomic-crm/
+    updated_at: 2026-12-20

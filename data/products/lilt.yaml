@@ -1,9 +1,7 @@
 id: lilt
 name: LILT
-categories:
-  - translation
-types:
-  - translation-management
+categories: [translation]
+types: [cat-tools]
 kind: service
 operator: lilt-inc
 website: https://lilt.com

@@ -1,0 +1,23 @@
+id: suse-linux-enterprise-desktop
+name: SUSE Linux Enterprise Desktop
+categories: [devices]
+types: [desktop-os]
+kind: software
+operator: suse
+website: https://www.suse.com/products/desktop/
+description: Commercial desktop Linux distribution from SUSE.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: GPL and others
+self_hostable: true
+data_export: unknown
+notes: "Linux distribution from open source components, under the GPL and other licences. Updates and support are sold as a subscription."
+sources:
+  - url: https://www.suse.com/products/desktop/
+    updated_at: 2026-12-20
+  - url: https://www.suse.com/company/legal/
+    updated_at: 2026-12-20
+  - url: https://en.wikipedia.org/wiki/SUSE_Linux_Enterprise
+    updated_at: 2026-12-20

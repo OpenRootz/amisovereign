@@ -1,0 +1,20 @@
+id: timmehosting
+name: Timme Hosting
+categories: [hosting]
+types: [managed-wordpress]
+kind: service
+operator: timme-hosting
+website: https://timmehosting.de
+description: German managed WordPress and web hosting provider.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Timme Hosting homepage says customer data is located in its redundant data centre in Germany, powered by green electricity. It names no city and no data-centre operator. The order page names no sub-processors."
+sources:
+  - url: https://timmehosting.de/
+    updated_at: 2026-12-20
+  - url: https://timmehosting.de/impressum
+    updated_at: 2026-12-20

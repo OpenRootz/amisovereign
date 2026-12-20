@@ -1,0 +1,30 @@
+id: whispertranscribe
+name: WhisperTranscribe
+categories: [ai]
+types: [ai-notetaker]
+kind: service
+operator: whispertranscribe-bv
+website: https://www.whispertranscribe.com
+description: Desktop app and service for transcribing audio and video files, with AI features for transcripts.
+hosting: [DE]
+dependencies:
+  - org: ovhcloud
+    role: hosting
+    data: content
+    notes: Server infrastructure in Frankfurt.
+    sources: [{ url: https://www.whispertranscribe.com/privacy-policy, updated_at: 2026-12-20 }]
+  - org: google
+    role: ai
+    data: content
+    notes: Primary provider for AI features (Vertex AI); the global endpoint may process in the United States.
+    sources: [{ url: https://www.whispertranscribe.com/privacy-policy, updated_at: 2026-12-20 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The servers are in Frankfurt. Uploaded audio is deleted within 3 to 10 minutes and transcripts stay on the user's device. AssemblyAI, Soniox and Mistral AI process audio and text in the EU."
+sources:
+  - url: https://www.whispertranscribe.com/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://www.whispertranscribe.com/terms-of-services
+    updated_at: 2026-12-20

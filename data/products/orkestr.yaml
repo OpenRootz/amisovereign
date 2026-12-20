@@ -1,0 +1,28 @@
+id: orkestr
+name: Orkestr
+categories: [cloud]
+types: [app-platform]
+kind: service
+operator: whitecloud-project-srl
+website: https://orkestr.eu
+description: "Hosting platform for applications, sandboxes and workers, labelled beta."
+hosting: [DE, FI, FR]
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    sources: [{ url: https://orkestr.eu/subprocessors, updated_at: 2026-12-20 }]
+  - org: ovhcloud
+    role: hosting
+    data: content
+    sources: [{ url: https://orkestr.eu/subprocessors, updated_at: 2026-12-20 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The terms say application data and containers are hosted in EU data centres: Hetzner in Germany and Finland and OVHcloud in France. The sub-processor page lists the same providers and also names an OVH site in Frankfurt, Germany."
+sources:
+  - url: https://orkestr.eu/terms
+    updated_at: 2026-12-20
+  - url: https://orkestr.eu/subprocessors
+    updated_at: 2026-12-20

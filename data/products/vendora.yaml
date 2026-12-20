@@ -1,0 +1,18 @@
+id: vendora
+name: Vendora
+categories: [marketplaces]
+types: [marketplace]
+kind: service
+operator: vendora-bv
+website: https://vendora.bg
+description: "Free classified-ads marketplace for buying and selling second-hand goods."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy notice says its databases may be located outside Greece but always within the European Union."
+sources:
+  - url: https://support.vendora.bg/knowledge-base/privacy-notice/
+    updated_at: 2026-12-20

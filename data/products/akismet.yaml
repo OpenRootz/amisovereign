@@ -1,6 +1,7 @@
 id: akismet
 name: Akismet
 categories: [security]
+types: [captcha]
 kind: service
 operator: automattic
 website: https://akismet.com

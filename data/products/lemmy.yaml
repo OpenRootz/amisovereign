@@ -1,0 +1,17 @@
+id: lemmy
+name: "Lemmy"
+categories: [social]
+types: [social-network]
+kind: software
+website: https://join-lemmy.org/
+description: "Decentralized, self-hostable discussion platform where posts can be upvoted and downvoted."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+notes: "The project states that Lemmy is entirely open source. The project names no legal entity."
+sources:
+  - url: https://join-lemmy.org/
+    updated_at: 2026-12-20

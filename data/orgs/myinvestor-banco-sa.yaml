@@ -1,0 +1,11 @@
+id: myinvestor-banco-sa
+name: MyInvestor Banco, S.A.
+country: ES
+kind: company
+website: https://myinvestor.es
+notes: "Bank supervised by the Banco de España. Backed by Grupo Andbank, El Corte Inglés Seguros, AXA España and several family offices."
+sources:
+  - url: https://myinvestor.es/
+    updated_at: 2026-12-20
+  - url: https://myinvestor.es/legal/informacion-legal
+    updated_at: 2026-12-20

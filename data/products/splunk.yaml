@@ -1,8 +1,8 @@
 id: splunk
 name: Splunk
 brands: [Splunk Cloud Platform, Splunk Observability Cloud]
-categories: [monitoring]
-types: [observability]
+categories: [monitoring, security]
+types: [observability, siem]
 kind: service
 operator: splunk
 website: https://www.splunk.com

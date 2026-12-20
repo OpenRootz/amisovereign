@@ -1,0 +1,18 @@
+id: smartmaps
+name: SmartMaps
+categories: [maps]
+types: [maps-api]
+kind: service
+operator: yellowmap-ag
+website: https://www.smartmaps.net/en
+description: Hosted map solution for websites and apps, offered by YellowMap AG.
+hosting: [DE]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "The site says 'GDPR-compliant Hosting in Germany' and describes the mapping solution as 'developed and hosted in Germany'. No sub-processors are named on the cited page."
+sources:
+  - url: https://www.smartmaps.net/en
+    updated_at: 2026-12-20

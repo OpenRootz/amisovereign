@@ -1,0 +1,18 @@
+id: mailfence
+name: Mailfence
+categories: [mailbox]
+types: [email-provider, business-email]
+kind: service
+operator: contactoffice-group-sa
+website: https://mailfence.com
+description: Encrypted email and collaboration service run from Belgium.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Provided by ContactOffice Group SA under Belgian law. The privacy page names no data centre, storage country or hosting provider."
+sources:
+  - url: https://mailfence.com/en/privacy.jsp
+    updated_at: 2026-12-20

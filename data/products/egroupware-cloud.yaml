@@ -1,0 +1,27 @@
+id: egroupware-cloud
+name: "EGroupware Cloud"
+categories: [project-management, crm]
+types: [project-management, crm]
+kind: service
+operator: egroupware-gmbh
+website: https://www.egroupware.org
+description: "Hosted version of the EGroupware groupware suite, run by its developer."
+hosting: [DE]
+dependencies:
+  - org: ionos
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.egroupware.org/en/security-and-data-privacy
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: open-core
+self_hostable: false
+data_export: unknown
+related: [egroupware]
+notes: "Runs in two IONOS data centres in Frankfurt am Main."
+sources:
+  - url: https://www.egroupware.org/en/security-and-data-privacy
+    updated_at: 2026-12-20
+  - url: https://www.egroupware.org/en/terms
+    updated_at: 2026-12-20

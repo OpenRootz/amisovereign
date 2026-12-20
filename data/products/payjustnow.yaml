@@ -1,6 +1,6 @@
 id: payjustnow
 name: PayJustNow
-categories: [payments]
+categories: [bnpl]
 types: [buy-now-pay-later]
 kind: service
 operator: payjustnow-proprietary-limited

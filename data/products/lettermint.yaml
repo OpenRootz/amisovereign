@@ -1,0 +1,29 @@
+id: lettermint
+name: Lettermint
+categories: [developer-apis]
+types: [transactional-email]
+kind: service
+operator: lettermint-bv
+website: https://lettermint.co
+description: Transactional email sending service for developers and businesses, operated from the Netherlands.
+hosting: [NL, DE]
+dependencies:
+  - org: upcloud
+    role: hosting
+    data: content
+    sources: [{ url: "https://lettermint.co/subprocessors", updated_at: 2026-12-20 }]
+  - org: ovhcloud
+    role: hosting
+    data: content
+    notes: Listed for encrypted backup storage.
+    sources: [{ url: "https://lettermint.co/subprocessors", updated_at: 2026-12-20 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The sub-processor list names UpCloud (Netherlands) for the private cloud and OVH Cloud (Germany) for encrypted backups. Postmastery (Netherlands) monitors deliverability."
+sources:
+  - url: https://lettermint.co/subprocessors
+    updated_at: 2026-12-20
+  - url: https://lettermint.co/
+    updated_at: 2026-12-20

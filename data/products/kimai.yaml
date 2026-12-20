@@ -1,0 +1,19 @@
+id: kimai
+name: Kimai
+categories: [scheduling]
+types: [time-tracking]
+kind: software
+website: https://www.kimai.org/
+description: "Open-source time-tracking software that can be installed on your own server."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+notes: "No legal entity is named as operator in the cited sources. The site notice names an individual as responsible for the content and says Kimai GmbH will take over from 1 January 2027, without further details on that company."
+sources:
+  - url: https://www.kimai.org/en/
+    updated_at: 2026-12-20
+  - url: https://www.kimai.org/en/site-notice.html
+    updated_at: 2026-12-20

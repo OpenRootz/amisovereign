@@ -1,6 +1,6 @@
 id: hawk-host
 name: "Hawk Host"
-categories: [hosting]
+categories: [hosting, servers]
 types: [web-hosting, servers]
 kind: service
 operator: hawk-host

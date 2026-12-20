@@ -1,0 +1,18 @@
+id: nunav
+name: NUNAV
+categories: [maps]
+types: [navigation]
+kind: service
+operator: graphmasters-gmbh
+website: https://www.graphmasters.net/nunav
+description: "Navigation product published by Graphmasters."
+hosting: ["EU"]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The product page says data is stored on servers in EU data centres."
+sources:
+  - url: https://www.graphmasters.net/nunav
+    updated_at: 2026-12-20

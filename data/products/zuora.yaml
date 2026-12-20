@@ -1,6 +1,6 @@
 id: zuora
 name: "Zuora"
-categories: [payments]
+categories: [billing]
 types: [subscription-billing]
 kind: service
 operator: zuora-inc

@@ -2,7 +2,7 @@ id: bancontact
 name: Bancontact
 brands: [Payconiq]
 categories: [payments]
-types: [payment-method]
+types: [pay-by-bank]
 kind: service
 operator: bancontact-payconiq-company
 website: https://www.bancontact.com

@@ -1,0 +1,18 @@
+id: kde-plasma
+name: KDE Plasma
+categories: [devices]
+kind: software
+operator: kde-ev
+website: https://kde.org/plasma-desktop/
+description: "Free desktop environment developed by the KDE community."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+sources:
+  - url: https://kde.org/plasma-desktop/
+    updated_at: 2026-12-20
+  - url: https://kde.org/community/whatiskde/
+    updated_at: 2026-12-20

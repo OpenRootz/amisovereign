@@ -1,0 +1,20 @@
+id: oneflow
+name: Oneflow
+categories: [e-signature]
+types: [contract-management, e-signature]
+kind: service
+operator: oneflow-ab
+website: https://oneflow.com
+description: "Contract management and e-signature platform."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The homepage says the service is hosted in the EU, without a country or provider."
+sources:
+  - url: https://oneflow.com/
+    updated_at: 2026-12-20
+  - url: https://oneflow.com/legal/privacy-notice/
+    updated_at: 2026-12-20

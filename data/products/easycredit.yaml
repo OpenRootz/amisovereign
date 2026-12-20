@@ -1,7 +1,7 @@
 id: easycredit
 name: "easyCredit"
 brands: ["easyCredit-Ratenkredit"]
-categories: [payments]
+categories: [bnpl]
 types: [buy-now-pay-later]
 kind: service
 operator: teambank-ag

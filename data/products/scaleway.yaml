@@ -1,8 +1,8 @@
 id: scaleway
 name: Scaleway
 brands: [Online.net]
-categories: [hosting]
-types: [cloud-platform]
+categories: [cloud]
+types: [cloud-platform, object-storage]
 kind: service
 operator: scaleway
 website: https://www.scaleway.com

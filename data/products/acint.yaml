@@ -1,7 +1,7 @@
 id: acint
 name: "Acint"
 categories: [analytics]
-types: [web-analytics]
+types: [web-analytics, visitor-counters]
 kind: service
 website: https://www.acint.net
 description: "Visitor counter and traffic analysis for websites."

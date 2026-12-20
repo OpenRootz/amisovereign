@@ -1,7 +1,7 @@
 id: augure-ai
 name: Augure
 categories: [ai]
-types: [ai-assistant, ai-models]
+types: [ai-assistant, ai-model-api]
 kind: service
 operator: altercation-company
 website: https://augureai.ca

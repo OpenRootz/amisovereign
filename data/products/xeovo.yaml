@@ -1,0 +1,20 @@
+id: xeovo
+name: Xeovo
+categories: [vpn]
+types: [consumer-vpn]
+kind: service
+operator: xeovo-oy
+website: https://xeovo.com
+description: Consumer VPN service operated by Xeovo Oy in Finland.
+hosting: []
+dependencies: []
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says Xeovo will not transfer stored personal data outside the EEA but does not state where the data is stored. No hosting provider is named."
+sources:
+  - url: https://xeovo.com/privacy
+    updated_at: 2026-12-20
+  - url: https://xeovo.com/
+    updated_at: 2026-12-20

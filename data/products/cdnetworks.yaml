@@ -1,6 +1,6 @@
 id: cdnetworks
 name: CDNetworks
-categories: [hosting, security]
+categories: [cdn]
 types: [cdn, ddos-protection]
 kind: service
 operator: cdnetworks

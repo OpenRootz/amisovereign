@@ -1,6 +1,6 @@
 id: mailgun
 name: Mailgun
-categories: [email-sending]
+categories: [developer-apis]
 types: [transactional-email]
 kind: service
 operator: sinch

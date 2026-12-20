@@ -1,6 +1,6 @@
 id: firebase
 name: Firebase
-categories: [hosting]
+categories: [cloud]
 types: [app-database, app-platform]
 kind: service
 operator: google

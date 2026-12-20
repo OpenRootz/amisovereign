@@ -1,0 +1,21 @@
+id: stackit
+name: STACKIT
+categories: [cloud]
+types: [cloud-platform]
+kind: service
+operator: stackit
+website: https://stackit.com/en/
+description: German cloud platform offered by STACKIT, part of the Schwarz Group.
+hosting: [DE, AT]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The documentation says all regions are hosted exclusively in Germany (eu01) and Austria (eu02). The cited pages name no sub-processors."
+sources:
+  - url: https://stackit.com/en/
+    updated_at: 2026-12-20
+  - url: https://docs.stackit.cloud/platform/regions/
+    updated_at: 2026-12-20

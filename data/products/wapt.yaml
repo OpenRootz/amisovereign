@@ -1,0 +1,20 @@
+id: wapt
+name: WAPT
+categories: [it-management]
+types: [device-management]
+kind: software
+operator: tranquil-it-systems
+website: https://www.wapt.fr
+description: Device management and software deployment tool developed by Tranquil IT.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "WAPT Enterprise is certified by the French cybersecurity agency ANSSI."
+sources:
+  - url: https://www.wapt.fr/
+    updated_at: 2026-12-20
+  - url: https://www.tranquil.it/mentions-legales/
+    updated_at: 2026-12-20

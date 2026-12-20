@@ -1,6 +1,6 @@
 id: jottacloud
 name: Jottacloud
-categories: [cloud-storage, security]
+categories: [cloud-storage]
 types: [cloud-storage, backup]
 kind: service
 operator: jotta

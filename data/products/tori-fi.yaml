@@ -1,0 +1,18 @@
+id: tori-fi
+name: Tori.fi
+categories: [marketplaces]
+types: [marketplace]
+kind: service
+operator: vend-marketplaces-oy
+website: https://www.tori.fi
+description: "Finnish online marketplace for buying and selling new and used items."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The user terms name no country or region where personal data is stored, hosted or processed."
+sources:
+  - url: https://www.tori.fi/ehdot/kayttoehdot-yksityinen/torin-kayttoehdot
+    updated_at: 2026-12-20

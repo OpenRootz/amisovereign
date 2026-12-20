@@ -1,7 +1,7 @@
 id: sana-commerce
 name: Sana Commerce
 categories: [ecommerce]
-types: [enterprise-shop]
+types: [enterprise-shop, b2b-commerce]
 kind: service
 operator: sana-commerce-emea
 website: https://www.sana-commerce.com

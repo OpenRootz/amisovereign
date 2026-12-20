@@ -2,7 +2,7 @@ id: salesforce-b2b-commerce
 name: Salesforce B2B Commerce
 brands: [B2B Commerce Cloud, CloudCraze]
 categories: [ecommerce]
-types: [enterprise-shop]
+types: [enterprise-shop, b2b-commerce]
 kind: service
 operator: salesforce
 website: https://www.salesforce.com/commerce/b2b-ecommerce/

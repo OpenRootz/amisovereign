@@ -1,9 +1,7 @@
 id: hawksearch
 name: HawkSearch
-categories:
-  - ecommerce
-types:
-  - site-search
+categories: [site-search]
+types: [site-search, website-search]
 kind: service
 operator: bridgeline-digital-inc
 website: https://www.hawksearch.com

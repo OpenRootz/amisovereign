@@ -1,0 +1,20 @@
+id: ffmuc-dns
+name: "FFMUC DNS"
+categories: [dns]
+types: [public-dns]
+kind: service
+operator: freie-netze-muenchen
+website: https://dns-setup.ffmuc.net/
+description: "Public DNS resolver run by Freie Netze München e.V."
+hosting: ["DE", "AT"]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: 'The setup page says: "Our servers are hosted exclusively in the EU (Munich & Vienna)". The page names no hosting provider.'
+sources:
+  - url: https://dns-setup.ffmuc.net/
+    updated_at: 2026-12-20
+  - url: https://ffmuc.net/impressum/
+    updated_at: 2026-12-20

@@ -1,0 +1,27 @@
+id: uptimia
+name: Uptimia
+categories: [monitoring]
+types: [uptime-monitoring]
+kind: service
+operator: jj-online-gmbh
+website: https://www.uptimia.com
+description: Uptime monitoring service with status pages.
+hosting: [FR, DE]
+dependencies:
+  - org: ovhcloud
+    role: hosting
+    data: content
+    sources: [{ url: https://www.uptimia.com/legal/dpa, updated_at: 2026-12-20 }]
+  - org: aws
+    role: hosting
+    data: content
+    notes: Stores transaction-monitoring screenshots and exported PDFs.
+    sources: [{ url: https://www.uptimia.com/legal/dpa, updated_at: 2026-12-20 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The DPA says the main application is hosted on OVH SAS infrastructure in France and that screenshots are stored on AWS S3 in the Frankfurt region. It states that no customer personal data is persisted at rest on the probe layer."
+sources:
+  - url: https://www.uptimia.com/legal/dpa
+    updated_at: 2026-12-20

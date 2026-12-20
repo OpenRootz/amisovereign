@@ -1,7 +1,7 @@
 id: amazon-ses
 name: Amazon SES
 brands: [Amazon Simple Email Service]
-categories: [email-sending]
+categories: [developer-apis]
 types: [transactional-email]
 kind: service
 operator: aws

@@ -1,0 +1,19 @@
+id: nurtzo
+name: Nurtzo
+categories: [crm, marketing]
+types: [sales-intelligence, marketing-automation]
+kind: service
+operator: contacts-link-ltd
+website: https://nurtzo.com
+description: "Sales and email-marketing tool for finding prospects and sending AI-driven campaigns."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://nurtzo.com/terms
+    updated_at: 2026-12-20
+  - url: https://nurtzo.com/privacy-policy
+    updated_at: 2026-12-20

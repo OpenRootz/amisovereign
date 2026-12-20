@@ -1,0 +1,30 @@
+id: zefort
+name: Zefort
+categories: [e-signature]
+types: [contract-management]
+kind: service
+operator: zefort-oy
+website: https://zefort.com
+description: "Contract management software for storing and working with contracts."
+hosting: [FI, EU]
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    sources:
+      - url: https://zefort.com/security/
+        updated_at: 2026-12-20
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://zefort.com/security/
+        updated_at: 2026-12-20
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosted at Hetzner and AWS in Finland and other EU countries."
+sources:
+  - url: https://zefort.com/security/
+    updated_at: 2026-12-20

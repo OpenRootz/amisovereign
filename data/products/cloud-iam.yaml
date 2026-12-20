@@ -1,7 +1,7 @@
 id: cloud-iam
 name: Cloud IAM
 categories: [identity]
-types: [login-sso]
+types: [login-sso, workforce-sso]
 kind: service
 operator: cloud-iam-sas
 website: https://www.cloud-iam.com

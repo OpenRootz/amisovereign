@@ -1,7 +1,7 @@
 id: usps
 name: USPS
 brands: [United States Postal Service, Priority Mail]
-categories: [shipping]
+categories: [parcel-delivery]
 types: [parcel-carrier]
 kind: service
 operator: united-states-postal-service

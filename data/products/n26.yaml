@@ -1,0 +1,20 @@
+id: n26
+name: N26
+categories: [banking]
+types: [consumer-banking]
+kind: service
+operator: n26-bank-se
+website: https://n26.com/en-eu
+description: "Mobile bank app for spending, saving and investing."
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "The website is provided jointly by N26 SE and N26 Bank SE."
+sources:
+  - url: https://n26.com/en-eu/imprint
+    updated_at: 2026-12-20
+  - url: https://n26.com/en-eu/legal/privacy-policy
+    updated_at: 2026-12-20

@@ -1,0 +1,20 @@
+id: ubuntu-desktop
+name: Ubuntu Desktop
+categories: [devices]
+types: [desktop-os]
+kind: software
+operator: canonical
+website: https://ubuntu.com/desktop
+description: Desktop edition of the Ubuntu Linux distribution from Canonical.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+notes: "The product page describes Ubuntu as fully open source and free to download, use and share. Optional Ubuntu Pro subscriptions are described as free for up to 5 machines and for personal use."
+sources:
+  - url: https://ubuntu.com/desktop
+    updated_at: 2026-12-20
+  - url: https://canonical.com/legal
+    updated_at: 2026-12-20

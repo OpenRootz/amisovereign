@@ -1,7 +1,8 @@
 id: naver
 name: NAVER
 brands: [Naver Blog, Naver Cafe, Naver Portal]
-categories: [social]
+categories: [search, social]
+types: [web-search, social-network]
 kind: service
 operator: naver-corp
 website: https://www.naver.com

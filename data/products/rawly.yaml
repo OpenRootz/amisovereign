@@ -1,0 +1,26 @@
+id: rawly
+name: "Rawly"
+categories: [social]
+types: [social-network]
+kind: service
+operator: rawly-ou
+website: https://rawly.app
+description: "Photo and video challenge app where friends post live photos, vote on entries and join clubs."
+hosting: [DE]
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    sources: [{ url: https://rawly.app/privacy, updated_at: 2026-12-20 }]
+  - org: bunnyway
+    role: cdn
+    data: metadata
+    sources: [{ url: https://rawly.app/privacy, updated_at: 2026-12-20 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy states: 'our servers, database and media storage are in Germany.' Direct messages and group chats are end-to-end encrypted, according to the same policy."
+sources:
+  - url: https://rawly.app/privacy
+    updated_at: 2026-12-20

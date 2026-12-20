@@ -1,7 +1,7 @@
 id: kinsta
 name: Kinsta
 brands: [MyKinsta, Sevalla]
-categories: [hosting]
+categories: [hosting, cloud]
 types: [managed-wordpress, app-platform]
 kind: service
 operator: kinsta

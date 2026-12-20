@@ -1,0 +1,19 @@
+id: mocaccino-os
+name: MocaccinoOS
+categories: [devices]
+types: [desktop-os]
+kind: software
+website: https://mocaccino.org
+description: Minimal Linux meta-distribution with desktop and micro variants, using the Luet package manager.
+hosting: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+dependencies: []
+notes: "The project names no legal entity."
+sources:
+  - url: https://mocaccino.org
+    updated_at: 2026-12-20
+  - url: https://en.wikipedia.org/wiki/MocaccinoOS
+    updated_at: 2026-12-20

@@ -2,7 +2,7 @@ id: sentry-cloud
 name: Sentry
 brands: [Sentry SaaS]
 categories: [monitoring]
-types: [error-tracking]
+types: [error-tracking, observability]
 kind: service
 operator: functional-software
 website: https://sentry.io

@@ -1,7 +1,7 @@
 id: poste-italiane
 name: Poste Italiane parcels
 brands: [Poste Italiane, Poste Delivery]
-categories: [shipping]
+categories: [parcel-delivery]
 types: [parcel-carrier]
 kind: service
 operator: poste-italiane

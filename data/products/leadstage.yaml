@@ -1,0 +1,19 @@
+id: leadstage
+name: LeadStage
+categories: [crm]
+types: [crm, sales-intelligence]
+kind: service
+operator: gluescreen-gmbh
+website: https://leadstage.de
+description: "German-language CRM and company-address sales-intelligence tool."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://leadstage.de/impressum/
+    updated_at: 2026-12-20
+  - url: https://leadstage.de/datenschutzerklaerung/
+    updated_at: 2026-12-20

@@ -1,0 +1,17 @@
+id: fineco
+name: FinecoBank
+categories: [banking]
+types: [consumer-banking]
+kind: service
+operator: finecobank-spa
+website: https://www.finecobank.com/
+description: "Italian online bank offering current accounts and cards, loans, trading and investing."
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+sources:
+  - url: https://www.finecobank.com/
+    updated_at: 2026-12-20

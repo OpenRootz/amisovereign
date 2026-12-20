@@ -1,7 +1,7 @@
 id: spryker
 name: Spryker
 categories: [ecommerce]
-types: [enterprise-shop]
+types: [enterprise-shop, b2b-commerce]
 kind: service
 operator: spryker-systems-gmbh
 website: https://spryker.com

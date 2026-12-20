@@ -1,7 +1,7 @@
 id: zip-co
 name: "Zip"
 brands: ["Zip Pay", "Zip Money", "QuadPay"]
-categories: [payments]
+categories: [bnpl]
 types: [buy-now-pay-later]
 kind: service
 operator: zip-co

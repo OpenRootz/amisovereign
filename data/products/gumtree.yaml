@@ -1,0 +1,20 @@
+id: gumtree
+name: Gumtree
+categories: [marketplaces]
+types: [marketplace]
+kind: service
+operator: gumtree-com-limited
+website: https://www.gumtree.com
+description: "UK classifieds marketplace for local buying and selling of goods, services and cars."
+hosting: [NL, US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The terms of use say personal information is stored on servers located in the Netherlands and the United States. The privacy notice mentions cloud hosting providers without naming them or their locations."
+sources:
+  - url: https://www.gumtree.com/termsofuse
+    updated_at: 2026-12-20
+  - url: https://www.gumtree.com/privacy_policy
+    updated_at: 2026-12-20

@@ -1,0 +1,24 @@
+id: expressvpn
+name: ExpressVPN
+categories: [vpn]
+types: [consumer-vpn]
+kind: service
+operator: express-technologies-ltd
+website: https://www.expressvpn.com
+description: Consumer VPN service operated by Express Technologies Ltd., part of Kape Technologies.
+hosting: []
+dependencies:
+  - org: zendesk
+    role: support
+    data: content
+    sources:
+      - url: https://expressvpn.com/privacy-policy
+        updated_at: 2026-12-20
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says personal data is stored on 'systems, servers, and services owned or leased by ExpressVPN and its subsidiaries' and names no country or region. Support email and tickets are handled by Zendesk per the policy."
+sources:
+  - url: https://expressvpn.com/privacy-policy
+    updated_at: 2026-12-20

@@ -1,7 +1,7 @@
 id: sylius
 name: Sylius
 categories: [ecommerce]
-types: [online-shop, enterprise-shop]
+types: [headless-commerce, online-shop]
 kind: software
 operator: sylius
 website: https://sylius.com

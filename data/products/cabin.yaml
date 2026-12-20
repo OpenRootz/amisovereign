@@ -1,0 +1,30 @@
+id: cabin
+name: Cabin
+brands: [Cabin Analytics]
+categories: [analytics]
+types: [web-analytics]
+kind: service
+operator: nic-mulvaney-ltd
+website: https://withcabin.com
+description: Cookieless web analytics service sold as a hosted SaaS, with a free plan for one site.
+hosting: [IE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "The privacy policy and security page name AWS for hosting, processing and storage."
+    sources:
+      - url: https://withcabin.com/security
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Account and analytics data is stored in the AWS region in Ireland. Collection endpoints in Stockholm, Montreal and Seoul pass requests on to Ireland. The help desk is in the United States."
+sources:
+  - url: https://withcabin.com/privacy
+    updated_at: 2026-12-20
+  - url: https://withcabin.com/security
+    updated_at: 2026-12-20
+  - url: https://withcabin.com/press
+    updated_at: 2026-12-20

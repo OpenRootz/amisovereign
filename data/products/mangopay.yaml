@@ -1,0 +1,20 @@
+id: mangopay
+name: Mangopay
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: mangopay
+website: https://www.mangopay.com
+description: Payment platform for marketplaces and platforms, covering pay-ins, wallets and payouts.
+hosting: [IE, DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy statement says the servers used to store personal data are located in Ireland (Dublin) and Germany (Frankfurt). It names no sub-processors; it refers to unnamed service providers, affiliates and the banks and acquirers it works with."
+sources:
+  - url: https://mangopay.com/en-gb/privacy-statement
+    updated_at: 2026-12-20
+  - url: https://blog.mangopay.com/news/advent-mangopay-acquisition
+    updated_at: 2026-12-20

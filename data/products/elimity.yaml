@@ -1,0 +1,19 @@
+id: elimity
+name: Elimity
+categories: [identity]
+kind: service
+operator: elimity-nv
+website: https://elimity.com
+description: Access governance platform that shows who has access to which systems and data.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The website calls the service EU-hosted, without a country or provider."
+sources:
+  - url: https://elimity.com/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://elimity.com/
+    updated_at: 2026-12-20

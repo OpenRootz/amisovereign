@@ -1,0 +1,11 @@
+id: em-client-sro
+name: eM Client s.r.o.
+country: CZ
+kind: company
+website: https://www.emclient.com
+notes: "Privacy policy names eM Client s.r.o. as controller, registered in Prague 8. No parent company is stated."
+sources:
+  - url: https://www.emclient.com/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://de.emclient.com/
+    updated_at: 2026-12-20

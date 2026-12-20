@@ -3,10 +3,8 @@ name: NIQ Brandbank
 brands:
   - Brandbank
   - NielsenIQ Brandbank
-categories:
-  - ecommerce
-types:
-  - product-information
+categories: [product-data]
+types: [content-syndication]
 kind: service
 operator: nielsen-consumer-llc
 website: https://nielseniq.com/brandbank

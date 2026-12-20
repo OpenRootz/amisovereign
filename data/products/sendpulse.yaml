@@ -1,6 +1,6 @@
 id: sendpulse
 name: SendPulse
-categories: [email-sending]
+categories: [newsletters]
 types: [newsletter]
 kind: service
 operator: sendpulse-inc

@@ -1,7 +1,7 @@
 id: dpd
 name: DPD
 brands: [DPDgroup, Chronopost, Seur, BRT]
-categories: [shipping]
+categories: [parcel-delivery]
 types: [parcel-carrier]
 kind: service
 operator: geopost

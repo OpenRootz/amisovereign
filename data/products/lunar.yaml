@@ -1,9 +1,7 @@
 id: lunar
 name: Lunar
-categories:
-  - ecommerce
-types:
-  - online-shop
+categories: [ecommerce]
+types: [headless-commerce]
 kind: software
 operator: lunarphp-ltd
 website: https://lunarphp.io

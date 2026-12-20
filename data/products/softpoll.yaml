@@ -1,0 +1,27 @@
+id: softpoll
+name: SoftPoll
+categories: [forms]
+types: [online-voting]
+kind: service
+operator: softpoll-ug
+website: https://www.softpoll.de
+description: Online and hybrid voting and election software for party conventions, member assemblies and delegate meetings.
+hosting: [DE]
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    sources:
+      - { url: "https://www.softpoll.de/datenschutz", updated_at: 2026-12-20 }
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The application runs on Hetzner servers in Falkenstein, Germany."
+sources:
+  - url: https://www.softpoll.de/datenschutz
+    updated_at: 2026-12-20
+  - url: https://www.softpoll.de/
+    updated_at: 2026-12-20
+  - url: https://www.softpoll.de/impressum
+    updated_at: 2026-12-20

@@ -1,6 +1,6 @@
 id: lastpass
 name: LastPass
-categories: [identity]
+categories: [passwords]
 types: [password-manager]
 kind: service
 operator: lastpass

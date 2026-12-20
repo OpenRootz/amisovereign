@@ -1,7 +1,7 @@
 id: zitadel
 name: "ZITADEL"
 categories: [identity]
-types: [login-sso]
+types: [login-sso, workforce-sso]
 kind: software
 operator: caos
 website: https://zitadel.com

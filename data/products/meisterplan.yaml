@@ -1,0 +1,27 @@
+id: meisterplan
+name: Meisterplan
+categories: [project-management]
+types: [project-management]
+kind: service
+operator: itdesign-gmbh
+website: https://meisterplan.com
+description: "Software for project portfolio management and resource planning."
+hosting: [DE, US]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://meisterplan.com/trust-center/subprocessors/
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Customer data is kept in Germany or the United States, depending on the region of the customer's account. Mailgun delivers e-mails."
+sources:
+  - url: https://meisterplan.com/trust-center/subprocessors/
+    updated_at: 2026-12-20
+  - url: https://meisterplan.com/
+    updated_at: 2026-12-20

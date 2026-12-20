@@ -1,0 +1,18 @@
+id: sharekey
+name: Sharekey
+categories: [cloud-storage, messaging]
+types: [cloud-storage, messenger]
+kind: service
+operator: sharekey-swiss-ag
+website: https://sharekey.com/
+description: Swiss cloud storage and messaging service for sharing encrypted files.
+hosting: [CH]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The homepage says the company stores users' encrypted data in a Swiss data location and describes its storage as entirely Swiss and European. No hosting provider is named."
+sources:
+  - url: https://sharekey.com/
+    updated_at: 2026-12-20

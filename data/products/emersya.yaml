@@ -1,9 +1,7 @@
 id: emersya
 name: Emersya
-categories:
-  - crm
-types:
-  - cpq
+categories: [crm]
+types: [product-configurator]
 kind: service
 operator: emersya-sas
 website: https://emersya.com

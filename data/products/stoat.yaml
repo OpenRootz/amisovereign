@@ -1,0 +1,42 @@
+id: stoat
+name: Stoat
+brands: [Revolt]
+categories: [messaging]
+types: [team-chat]
+kind: service
+operator: revolt-platforms-ltd
+website: https://stoat.chat
+description: Open source chat app with servers, channels, voice and video, formerly known as Revolt.
+hosting: [EU]
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    notes: "Named in the Stoat service supplement as a cloud services provider to run Stoat."
+    sources:
+      - url: https://stoat.chat/legal/privacy-stoat-supplement
+        updated_at: 2026-12-20
+  - org: ionos
+    role: hosting
+    data: content
+    notes: "Named in the Stoat service supplement as a cloud services provider to run Stoat."
+    sources:
+      - url: https://stoat.chat/legal/privacy-stoat-supplement
+        updated_at: 2026-12-20
+  - org: scaleway
+    role: email-delivery
+    data: metadata
+    notes: "Named in the Stoat service supplement for transactional email delivery."
+    sources:
+      - url: https://stoat.chat/legal/privacy-stoat-supplement
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+notes: "The privacy policy says information is primarily stored on servers of cloud providers within the European Union, and may also be stored in the United Kingdom, for example as encrypted backups. Some real-time voice and video processing may take place on servers in other countries."
+sources:
+  - url: https://stoat.chat/privacy
+    updated_at: 2026-12-20
+  - url: https://stoat.chat/legal/privacy-stoat-supplement
+    updated_at: 2026-12-20

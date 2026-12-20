@@ -1,7 +1,7 @@
 id: paubox
 name: Paubox
 brands: [Paubox Email Suite]
-categories: [security]
+categories: [email-security]
 types: [email-encryption]
 kind: service
 operator: paubox-inc

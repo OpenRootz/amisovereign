@@ -1,7 +1,7 @@
 id: coveo
 name: Coveo
-categories: [ecommerce]
-types: [site-search]
+categories: [site-search]
+types: [site-search, website-search]
 kind: service
 operator: coveo
 website: https://www.coveo.com

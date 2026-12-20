@@ -1,0 +1,21 @@
+id: glitchtip-cloud
+name: GlitchTip Hosted
+categories: [monitoring]
+types: [error-tracking]
+dependencies: []
+kind: service
+operator: burke-software-and-consulting-llc
+website: https://glitchtip.com
+description: Hosted GlitchTip error tracking, run by the GlitchTip operator.
+hosting: [DE, US]
+hosting_mode: customer-choice
+open_source: full
+license: MIT
+encryption: unknown
+data_export: unknown
+self_hostable: true
+related: [glitchtip]
+notes: "The privacy policy says accounts on eu.glitchtip.com are hosted in Frankfurt, Germany, and accounts on app.glitchtip.com are hosted in New York, USA. It says EU-hosted data may still be accessed from or transferred to the US, for example for support."
+sources:
+  - url: https://glitchtip.com/legal/privacy
+    updated_at: 2026-12-20

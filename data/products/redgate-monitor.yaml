@@ -1,0 +1,28 @@
+id: redgate-monitor
+name: "Redgate Monitor"
+brands: [Redgate]
+categories: [monitoring]
+types: [observability]
+kind: service
+operator: red-gate-software-ltd
+website: https://www.red-gate.com/
+description: "Database monitoring and performance analysis from Redgate, offered as a hosted SaaS edition and as customer-hosted editions."
+hosting: [IE, US]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.red-gate.com/trust/saas-subprocessors/
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "The hosted edition runs on AWS in Ireland or the United States. Other editions are hosted by the customer."
+sources:
+  - url: https://www.red-gate.com/trust/saas-subprocessors/
+    updated_at: 2026-12-20
+  - url: https://www.red-gate.com/trust/privacy-notice/
+    updated_at: 2026-12-20

@@ -1,0 +1,26 @@
+id: enclave
+name: Enclave
+categories: [security]
+types: [mesh-vpn]
+kind: service
+operator: enclave-networks-limited
+website: https://enclave.io
+description: Private network and secure access service from Enclave Networks Limited.
+hosting: []
+dependencies:
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    sources:
+      - url: https://enclave.io/policy/privacy/
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names no storage country or region and says third parties 'may process and store your personal data in geographically distributed data centres'. It lists Cloudflare for performance, with analytics and marketing vendors that are not hosting."
+sources:
+  - url: https://enclave.io/policy/privacy/
+    updated_at: 2026-12-20
+  - url: https://find-and-update.company-information.service.gov.uk/company/08181759
+    updated_at: 2026-12-20

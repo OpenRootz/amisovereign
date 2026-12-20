@@ -1,8 +1,8 @@
 id: barclaycard-payments
 name: Barclaycard Payments
 brands: [Barclaycard]
-categories: [payments]
-types: [payment-gateway]
+categories: [payments, pos]
+types: [payment-gateway, card-terminals]
 kind: service
 operator: barclays-bank-plc
 website: https://www.barclaycard.co.uk/business/accepting-payments

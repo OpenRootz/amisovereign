@@ -1,0 +1,18 @@
+id: macos
+name: macOS
+categories: [devices]
+types: [desktop-os]
+kind: software
+operator: apple
+website: https://www.apple.com/macos/
+description: Desktop operating system from Apple for Mac computers.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Proprietary operating system; only available on Apple computers."
+sources:
+  - url: https://www.apple.com/macos/
+    updated_at: 2026-12-20

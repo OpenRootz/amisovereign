@@ -1,0 +1,22 @@
+id: google-public-dns
+name: "Google Public DNS"
+categories: [dns]
+types: [public-dns]
+kind: service
+operator: google
+website: https://developers.google.com/speed/public-dns
+description: "Free public DNS resolver run by Google."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The terms name Google Ireland Limited as the provider for users in Europe and Google LLC for all other users. The privacy page names no storage location. The FAQ says client IP addresses are logged temporarily and erased within a day or two."
+sources:
+  - url: https://developers.google.com/speed/public-dns/terms
+    updated_at: 2026-12-20
+  - url: https://developers.google.com/speed/public-dns/faq
+    updated_at: 2026-12-20
+  - url: https://developers.google.com/speed/public-dns/privacy
+    updated_at: 2026-12-20

@@ -1,7 +1,8 @@
 id: tailscale
 name: Tailscale
 brands: [Tailscale PAM]
-categories: [identity]
+categories: [security]
+types: [mesh-vpn]
 kind: service
 operator: tailscale
 website: https://tailscale.com

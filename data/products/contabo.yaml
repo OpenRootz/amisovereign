@@ -1,7 +1,7 @@
 id: contabo
 name: Contabo
-categories: [hosting]
-types: [servers, web-hosting]
+categories: [servers, hosting]
+types: [servers, web-hosting, dedicated-servers]
 kind: service
 operator: contabo
 website: https://contabo.com

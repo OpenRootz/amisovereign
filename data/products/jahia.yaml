@@ -1,9 +1,7 @@
 id: jahia
 name: Jahia
-categories:
-  - cms
-types:
-  - cms
+categories: [cms]
+types: [enterprise-cms, cms]
 kind: software
 operator: jahia-solutions-group-sa
 website: https://www.jahia.com

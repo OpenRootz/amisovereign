@@ -1,0 +1,18 @@
+id: mindwendel
+name: mindwendel
+categories: [design]
+types: [whiteboard]
+kind: software
+dependencies: []
+encryption: unknown
+website: https://github.com/mindwendel/mindwendel-docker
+description: mindwendel is a brainstorming tool for teams that lets people add ideas and upvote them, published as an open-source application with a Docker image.
+hosting: []
+open_source: full
+license: AGPL-3.0
+self_hostable: true
+data_export: unknown
+notes: "The project names no legal entity."
+sources:
+  - url: https://github.com/mindwendel/mindwendel-docker
+    updated_at: 2026-12-20

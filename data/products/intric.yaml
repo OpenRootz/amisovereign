@@ -1,0 +1,20 @@
+id: intric
+name: Intric
+categories: [ai]
+types: [ai-assistant]
+kind: service
+operator: intric-ab
+website: https://www.intric.ai
+description: Swedish sovereign AI platform for building and governing AI assistants in organisations.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "The terms say Intric hosts the service in its own production environment, without a country."
+sources:
+  - url: https://www.intric.ai/en/terms-and-conditions
+    updated_at: 2026-12-20
+  - url: https://www.intric.ai/en/about
+    updated_at: 2026-12-20

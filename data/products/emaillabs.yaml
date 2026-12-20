@@ -1,6 +1,6 @@
 id: emaillabs
 name: EmailLabs
-categories: [email-sending]
+categories: [developer-apis, newsletters]
 types: [transactional-email, newsletter]
 kind: service
 operator: vercom-sa

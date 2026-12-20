@@ -1,7 +1,7 @@
 id: rtcomm
 name: RTComm
-categories: [hosting]
-types: [colocation]
+categories: [servers]
+types: [ip-transit, colocation]
 kind: service
 operator: rtcomm-jsc
 website: https://www.rtcomm.ru

@@ -1,0 +1,21 @@
+id: excalidraw
+name: Excalidraw
+categories: [design]
+types: [whiteboard]
+kind: software
+dependencies: []
+encryption: unknown
+operator: excalidraw-s-r-o
+website: https://github.com/excalidraw/excalidraw
+description: Excalidraw is an open-source virtual whiteboard for sketching diagrams in a hand-drawn style.
+hosting: []
+open_source: full
+license: MIT
+self_hostable: true
+data_export: open-format
+related: [excalidraw-plus]
+sources:
+  - url: https://github.com/excalidraw/excalidraw
+    updated_at: 2026-12-20
+  - url: https://plus.excalidraw.com/terms-of-service
+    updated_at: 2026-12-20

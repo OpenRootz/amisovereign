@@ -1,0 +1,18 @@
+id: bulwark-webmail
+name: Bulwark Webmail
+categories: [email-client]
+types: [email-client]
+kind: software
+website: https://bulwarkmail.org
+description: "Open-source browser webmail client for the Stalwart mail server, using JMAP."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: AGPL-3.0
+self_hostable: true
+data_export: unknown
+notes: "The site describes Bulwark as an independent project written and maintained in the EU and says Stalwart stores the mail while Bulwark keeps no copy. No legal entity is named on the site."
+sources:
+  - url: https://bulwarkmail.org/
+    updated_at: 2026-12-20

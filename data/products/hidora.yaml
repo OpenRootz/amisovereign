@@ -1,0 +1,20 @@
+id: hidora
+name: Hidora
+categories: [cloud]
+types: [app-platform]
+kind: service
+operator: hidora-sa
+website: https://hidora.io
+description: Swiss cloud provider offering application hosting on its own Hikube infrastructure.
+hosting: [CH]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "The homepage says 'Infrastructure hosted exclusively in Switzerland' and the FAQ says 'Exclusively in Switzerland, on infrastructure replicated across 3 Swiss datacenters'. The legal page describes 'own cloud infrastructure in Switzerland' with datacenters in French-speaking Switzerland. The legal page also names Cloudflare, Inc. (USA) for DDoS protection and DNS of the website."
+sources:
+  - url: https://hidora.io/en/
+    updated_at: 2026-12-20
+  - url: https://hidora.io/en/legal
+    updated_at: 2026-12-20

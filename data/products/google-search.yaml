@@ -1,0 +1,18 @@
+id: google-search
+name: Google Search
+categories: [search]
+types: [web-search]
+kind: service
+operator: google
+website: https://www.google.com
+description: Web search engine run by Google.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Google privacy policy says Google maintains servers around the world and that information may be processed on servers outside the user's country. It names no country-level storage location for Search."
+sources:
+  - url: https://policies.google.com/privacy
+    updated_at: 2026-12-20

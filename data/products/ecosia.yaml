@@ -1,0 +1,36 @@
+id: ecosia
+name: Ecosia
+categories: [search]
+types: [web-search]
+kind: service
+operator: ecosia-gmbh
+website: https://www.ecosia.org
+description: Web search engine operated from Berlin.
+hosting: []
+dependencies:
+  - org: google
+    role: other
+    data: content
+    sources:
+      - url: https://en.wikipedia.org/wiki/Ecosia
+        updated_at: 2026-12-20
+  - org: microsoft
+    role: other
+    data: metadata
+    sources:
+      - url: https://en.wikipedia.org/wiki/Ecosia
+        updated_at: 2026-12-20
+  - org: yahoo-inc
+    role: other
+    data: metadata
+    sources:
+      - url: https://en.wikipedia.org/wiki/Ecosia
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Wikipedia says results came mainly from Google as of 2023, that a European index has partly answered queries since August 2025, and that ads are delivered by Yahoo and Microsoft Advertising. The cited sources name no hosting location."
+sources:
+  - url: https://en.wikipedia.org/wiki/Ecosia
+    updated_at: 2026-12-20

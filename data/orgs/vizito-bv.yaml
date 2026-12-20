@@ -1,0 +1,11 @@
+id: vizito-bv
+name: Vizito BV
+country: BE
+kind: company
+website: https://vizito.eu
+notes: "Hasseltweg 408, 3600 Genk, Belgium, VAT BE0810891789, per the Vizito contact and legal pages."
+sources:
+  - url: https://vizito.eu/legal
+    updated_at: 2026-12-20
+  - url: https://vizito.eu/contact
+    updated_at: 2026-12-20

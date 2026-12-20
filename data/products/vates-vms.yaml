@@ -1,0 +1,21 @@
+id: vates-vms
+name: Vates VMS
+brands: [XCP-ng, Xen Orchestra]
+categories: [servers]
+types: [virtualization]
+kind: software
+operator: vates
+website: https://vates.tech/en/
+description: Virtualisation platform from Vates built on XCP-ng and managed through Xen Orchestra.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+self_hostable: true
+data_export: unknown
+notes: "Virtualization stack made of XCP-ng and Xen Orchestra, which Vates maintains as open source projects. Support is sold as a subscription."
+sources:
+  - url: https://vates.tech/en/
+    updated_at: 2026-12-20
+  - url: https://vates.tech/en/legal/legal-notice/
+    updated_at: 2026-12-20

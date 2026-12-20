@@ -1,0 +1,26 @@
+id: fusedeck
+name: fusedeck
+categories: [analytics]
+types: [web-analytics, tag-management]
+kind: service
+operator: cptr-ag
+website: https://fusedeck.com
+description: "Web analytics and tag management offered as a hosted service, with an optional private cloud."
+hosting: [EU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://fusedeck.com/en/privacy-policy/, updated_at: 2026-12-20 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says the infrastructure is located in the European Union and names AWS EMEA as a provider, without a region."
+sources:
+  - url: https://fusedeck.com/en/privacy-policy/
+    updated_at: 2026-12-20
+  - url: https://fusedeck.com/en/
+    updated_at: 2026-12-20
+  - url: https://fusedeck.com/en/gtc/
+    updated_at: 2026-12-20

@@ -1,0 +1,11 @@
+id: airbus
+name: Airbus SE
+country: NL
+kind: company
+website: https://www.airbus.com
+notes: "European public limited-liability company with its registered office in Leiden."
+sources:
+  - url: https://www.airbus.com/en/terms-of-use
+    updated_at: 2026-12-20
+  - url: https://www.stormshield.com/about-us/
+    updated_at: 2026-12-20

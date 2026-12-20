@@ -1,0 +1,30 @@
+id: formbricks
+name: Formbricks
+categories: [forms]
+types: [survey]
+kind: service
+operator: formbricks-gmbh
+website: https://formbricks.com
+description: Survey and experience management platform, offered as a managed cloud service hosted in Germany.
+hosting: [DE]
+encryption: at-rest
+open_source: open-core
+license: AGPL-3.0
+self_hostable: false
+data_export: unknown
+related: [formbricks-self-hosted]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://formbricks.com/privacy-policy
+        updated_at: 2026-12-20
+notes: "All form and user data is stored in Germany. Enterprise features need a separate licence."
+sources:
+  - url: https://formbricks.com/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://formbricks.com/security
+    updated_at: 2026-12-20
+  - url: https://formbricks.com/license-agreement
+    updated_at: 2026-12-20

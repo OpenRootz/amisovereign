@@ -1,0 +1,22 @@
+id: meetzi
+name: meetzi
+categories: [video]
+types: [video-meetings]
+kind: service
+operator: limtec
+website: https://meetzi.de/
+description: "Online meeting rooms for businesses and schools, based on the Jitsi software."
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The servers are in an ISO 27001 certified data centre in Germany."
+sources:
+  - url: https://meetzi.de/privacy
+    updated_at: 2026-12-20
+  - url: https://meetzi.de/dsgvo
+    updated_at: 2026-12-20
+  - url: https://meetzi.de/imprint
+    updated_at: 2026-12-20

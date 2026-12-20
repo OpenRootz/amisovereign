@@ -1,0 +1,20 @@
+id: deezer
+name: Deezer
+categories: [streaming]
+types: [music-streaming]
+kind: service
+operator: deezer-sa
+website: https://www.deezer.com
+description: Music streaming service run by DEEZER S.A. from Paris, France.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The business privacy policy names no hosting provider or storage country. It refers to unnamed technical subcontractors and to transfers outside the EEA under protective measures."
+sources:
+  - url: https://www.deezer.com/legal/cgu
+    updated_at: 2026-12-20
+  - url: https://business.deezer.com/deezer-for-professionals/privacy-policy/
+    updated_at: 2026-12-20

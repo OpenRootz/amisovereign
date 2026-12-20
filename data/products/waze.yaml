@@ -1,0 +1,20 @@
+id: waze
+name: Waze
+categories: [maps]
+types: [navigation]
+kind: service
+operator: waze-mobile-ltd
+website: https://www.waze.com
+description: Community-based navigation app that uses live traffic and user reports.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "The privacy policy says data is stored on servers located around the world and that cloud or hosting services may hold data in the European Union and the USA. It names no hosting provider."
+sources:
+  - url: https://support.google.com/waze/answer/12075406
+    updated_at: 2026-12-20
+  - url: https://en.wikipedia.org/wiki/Waze
+    updated_at: 2026-12-20

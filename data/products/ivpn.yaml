@@ -1,0 +1,23 @@
+id: ivpn
+name: IVPN
+categories: [vpn]
+types: [consumer-vpn]
+kind: service
+operator: ivpn-limited
+website: https://www.ivpn.net
+description: Consumer VPN service operated by IVPN Limited in Gibraltar.
+hosting: []
+dependencies: []
+encryption: transport
+open_source: clients
+license: GPL-3.0
+self_hostable: false
+data_export: unknown
+notes: "The trust page says servers are hosted in data centres that IVPN vets, and names no country or provider. The privacy page names Braintree as card payment processor without a country. Client apps are open source under GPL-3.0."
+sources:
+  - url: https://www.ivpn.net/trust
+    updated_at: 2026-12-20
+  - url: https://www.ivpn.net/en/privacy/
+    updated_at: 2026-12-20
+  - url: https://github.com/ivpn
+    updated_at: 2026-12-20

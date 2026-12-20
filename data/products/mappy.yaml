@@ -1,0 +1,19 @@
+id: mappy
+name: Mappy
+categories: [maps]
+types: [navigation]
+kind: service
+operator: mappy-sa
+website: https://www.mappy.com
+description: French route planner and map service for car, public transport and walking trips.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+sources:
+  - url: https://blog.mappy.com/entreprise/conditions-dutilisations/vie-privee/
+    updated_at: 2026-12-20
+  - url: https://blog.mappy.com/entreprise/conditions-dutilisations/mentions-legales-mappy/
+    updated_at: 2026-12-20

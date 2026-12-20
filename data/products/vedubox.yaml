@@ -1,0 +1,28 @@
+id: vedubox
+name: Vedubox
+categories: [education]
+types: [corporate-training]
+kind: service
+operator: etgi-grup-bilisim
+website: https://www.vedubox.com
+description: Learning management platform for corporate training, with courses, exams, certificates and online events.
+hosting: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.vedubox.co.uk/privacy-and-security
+        updated_at: 2026-12-20
+notes: "Vedubox (UK) Ltd. is the contracting party on the British site. Hosted on Microsoft Azure, without a stated country."
+sources:
+  - url: https://www.vedubox.com/iletisim/
+    updated_at: 2026-12-20
+  - url: https://www.vedubox.co.uk/privacy-and-security
+    updated_at: 2026-12-20
+  - url: https://www.vedubox.co.uk/terms-of-service
+    updated_at: 2026-12-20

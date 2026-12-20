@@ -1,6 +1,7 @@
 id: snyk
 name: Snyk
-categories: [security, developer]
+categories: [security]
+types: [app-security]
 kind: service
 operator: snyk
 website: https://snyk.io

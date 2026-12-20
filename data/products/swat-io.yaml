@@ -1,0 +1,19 @@
+id: swat-io
+name: "Swat.io"
+categories: [social-media]
+types: [social-media-management]
+kind: service
+operator: swat-io-gmbh
+website: https://swat.io
+description: "Social media management software for publishing, engagement and reporting across social networks."
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+sources:
+  - url: https://swat.io/de/legal/
+    updated_at: 2026-12-20
+  - url: https://swat.io/de/impressum/
+    updated_at: 2026-12-20

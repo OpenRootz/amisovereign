@@ -124,14 +124,14 @@
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
   gap: 0.7rem;
 }
-.cat-index li {
+.cat-index > li {
   position: relative;
   padding: 0.8rem 1rem;
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: var(--radius-sm);
 }
-.cat-index li:hover {
+.cat-index > li:hover {
   border-color: var(--muted);
 }
 .cat-index-head {
@@ -153,4 +153,21 @@
 }
 .cat-index p {
   margin: 0.2rem 0 0;
+}
+/* Subcategory links sit above the link that makes the whole card clickable. */
+.cat-index-subs {
+  position: relative;
+  z-index: 1;
+  list-style: none;
+  margin: 0.55rem 0 0;
+  padding: 0.5rem 0 0;
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15rem 0.9rem;
+  font-size: 0.84rem;
+}
+.cat-index-subs .muted {
+  font-size: 0.76rem;
+  font-variant-numeric: tabular-nums;
 }

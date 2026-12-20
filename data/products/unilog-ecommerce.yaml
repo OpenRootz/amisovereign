@@ -1,9 +1,7 @@
 id: unilog-ecommerce
 name: Unilog
-categories:
-  - ecommerce
-types:
-  - enterprise-shop
+categories: [ecommerce]
+types: [enterprise-shop, b2b-commerce]
 kind: service
 operator: unilog
 website: https://www.unilogcorp.com

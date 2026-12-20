@@ -1,9 +1,7 @@
 id: textmaster
 name: TextMaster
-categories:
-  - translation
-types:
-  - translation
+categories: [translation]
+types: [translation-services]
 kind: service
 operator: acolad-group
 website: https://www.textmaster.com

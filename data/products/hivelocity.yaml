@@ -1,7 +1,7 @@
 id: hivelocity
 name: Hivelocity
-categories: [hosting]
-types: [servers]
+categories: [servers]
+types: [servers, dedicated-servers]
 kind: service
 operator: hivelocity
 website: https://www.hivelocity.net

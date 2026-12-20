@@ -1,0 +1,21 @@
+id: ubuntu-touch
+name: Ubuntu Touch
+categories: [devices]
+types: [mobile-os]
+kind: software
+operator: ubports-foundation
+website: https://ubuntu-touch.io
+description: Open-source mobile operating system based on Ubuntu, developed by the UBports community.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://ubports.com/
+    updated_at: 2026-12-20
+  - url: https://ubports.com/privacy
+    updated_at: 2026-12-20
+  - url: https://ubuntu-touch.io/
+    updated_at: 2026-12-20

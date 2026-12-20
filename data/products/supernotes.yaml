@@ -1,0 +1,20 @@
+id: supernotes
+name: Supernotes
+categories: [knowledge]
+types: [notes]
+kind: service
+operator: supernotes-education
+website: https://supernotes.app
+description: Note-taking app and website operated by Supernotes Education Ltd.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "The privacy policy says the websites are hosted in the UK and that outsourced services outside the EU may be used. It does not say where notes are stored and names no hosting provider."
+sources:
+  - url: https://supernotes.app/privacy/
+    updated_at: 2026-12-20
+  - url: https://supernotes.app/
+    updated_at: 2026-12-20

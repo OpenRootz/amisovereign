@@ -1,7 +1,7 @@
 id: grab-paylater
 name: GrabPay PayLater
 brands: [Grab PayLater]
-categories: [payments]
+categories: [bnpl]
 types: [buy-now-pay-later]
 kind: service
 operator: gfin-services-singapore

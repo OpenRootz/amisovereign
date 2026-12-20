@@ -1,0 +1,21 @@
+id: facelift
+name: "Facelift"
+brands: [Facelift bbt]
+categories: [social-media]
+types: [social-media-management]
+kind: service
+operator: facelift-bbt-gmbh
+website: https://facelift-bbt.com
+description: "Social media management platform for planning, publishing and reporting on company social accounts."
+hosting: [DE]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: 'The security page says: "Our software is hosted on servers in Germany, Europe".'
+sources:
+  - url: https://facelift-bbt.com/en/security
+    updated_at: 2026-12-20
+  - url: https://facelift-bbt.com/en/imprint
+    updated_at: 2026-12-20

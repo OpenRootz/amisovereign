@@ -1,6 +1,6 @@
 id: apc-postal-logistics
 name: "APC Postal Logistics"
-categories: [shipping]
+categories: [parcel-delivery]
 types: [parcel-carrier]
 kind: service
 operator: apc-postal-logistics-llc

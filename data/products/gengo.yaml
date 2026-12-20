@@ -1,9 +1,7 @@
 id: gengo
 name: Gengo
-categories:
-  - translation
-types:
-  - translation
+categories: [translation]
+types: [translation-services]
 kind: service
 operator: lionbridge-technologies
 website: https://gengo.com

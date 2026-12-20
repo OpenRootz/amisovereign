@@ -1,0 +1,18 @@
+id: next-layer-managed-kubernetes
+name: Managed Kubernetes Cluster by next layer
+categories: [cloud]
+types: [cloud-platform]
+kind: service
+operator: next-layer
+website: https://www.nextlayer.at/en/products/cloud/managed-kubernetes-cluster
+description: Managed Kubernetes cluster offered by next layer, an Austrian provider.
+hosting: [AT]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The product page says the service is 'distributed redundantly across multiple data centers located exclusively in Austria'. It names no cities or data-centre operators."
+sources:
+  - url: https://www.nextlayer.at/en/products/cloud/managed-kubernetes-cluster
+    updated_at: 2026-12-20

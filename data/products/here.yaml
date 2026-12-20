@@ -2,7 +2,7 @@ id: here
 name: HERE
 brands: [HERE Platform, HERE WeGo]
 categories: [maps]
-types: [maps-api]
+types: [maps-api, navigation]
 kind: service
 operator: here-global-bv
 website: https://www.here.com

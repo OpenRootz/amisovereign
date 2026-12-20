@@ -1,0 +1,20 @@
+id: projektron-bcs
+name: Projektron BCS
+categories: [project-management]
+types: [project-management]
+kind: service
+operator: projektron
+website: https://www.projektron.de/en/
+description: Project management software from Projektron GmbH, offered for on-premise installation and for hosting.
+hosting: [DE]
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+dependencies: []
+notes: "The product page says 'Whether on-premise or flexible hosting in Germany: maximum security included.' It names no hosting provider and no sub-processor list."
+sources:
+  - url: https://www.projektron.de/en/
+    updated_at: 2026-12-20
+  - url: https://www.projektron.de/en/legal-notice/
+    updated_at: 2026-12-20

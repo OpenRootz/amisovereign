@@ -1,0 +1,27 @@
+id: openrouter
+name: OpenRouter
+categories: [ai]
+types: [ai-gateway]
+kind: service
+operator: openrouter-inc
+website: https://openrouter.ai
+description: AI gateway API that routes requests to many third-party model providers.
+hosting: []
+dependencies:
+  - org: posthog-inc
+    role: analytics
+    data: metadata
+    sources:
+      - { url: https://openrouter.ai/privacy, updated_at: 2026-12-20 }
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy states that account data is stored on the company's secure servers and that personal data may be transferred to its servers in the US. Inputs go to the model provider the user selects, and those providers are linked from the privacy policy rather than listed. EU in-region routing is offered on the Business plan."
+sources:
+  - url: https://openrouter.ai/privacy
+    updated_at: 2026-12-20
+  - url: https://openrouter.ai/terms
+    updated_at: 2026-12-20
+  - url: https://trust.openrouter.ai/
+    updated_at: 2026-12-20

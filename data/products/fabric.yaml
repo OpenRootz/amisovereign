@@ -1,7 +1,7 @@
 id: fabric
 name: Fabric
 categories: [ecommerce]
-types: [enterprise-shop]
+types: [headless-commerce, enterprise-shop]
 kind: service
 operator: commerce-fabric-inc
 website: https://fabric.inc

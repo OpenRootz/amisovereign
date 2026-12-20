@@ -1,0 +1,20 @@
+id: on1call
+name: On1Call
+categories: [cloud, servers]
+types: [managed-cloud, servers, dedicated-servers, colocation]
+kind: service
+operator: on1call-support-ab
+website: https://www.on1call.se
+description: Swedish IT infrastructure provider offering cloud services and data centre hosting.
+hosting: [SE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy states that On1Call's environments are located exclusively in data centers within Sweden."
+sources:
+  - url: https://www.on1call.se/personuppgiftspolicy
+    updated_at: 2026-12-20
+  - url: https://www.on1call.se/
+    updated_at: 2026-12-20

@@ -1,0 +1,26 @@
+id: portfoliobox
+name: Portfoliobox
+categories: [site-builders]
+types: [site-builder]
+kind: service
+operator: portfoliobox-stockholm-ab
+website: https://www.portfoliobox.com/
+description: "Website builder for portfolio websites."
+hosting: [IE]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.portfoliobox.com/gdprfull
+        updated_at: 2026-12-20
+notes: "Text is stored in a database in Ireland, as are files of customers in the EU. Files of customers elsewhere are stored in the nearest location, for example in the United States."
+sources:
+  - url: https://www.portfoliobox.com/gdprfull
+    updated_at: 2026-12-20
+  - url: https://www.portfoliobox.net/dpa
+    updated_at: 2026-12-20

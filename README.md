@@ -41,11 +41,14 @@ sources only point to are marked as presumed and never count as fact.
 
 - **Directory** (home page): every tool, A–Z, with its verdicts from your perspective; one page per tool with the
   full ownership chain, hosting, dependencies and the legal paths that reach it, and answers to common questions, such
-  as whether it is sovereign for the EU or the US (`src/lib/faq.ts`). Filters include the providers a tool uses, or is
+  as whether it is sovereign for the EU or the US (`src/lib/faq.ts`). The category filter is a tree of groups,
+  categories and subcategories (`src/lib/category-filter.ts`); other filters include the providers a tool uses, or is
   documented without.
-- **Categories**: every category at a glance, and a page for each (`/categories/<id>/`) with its tools by narrower
-  type, their facts in short, and figures that are the same from every perspective (open source, self-hostable, reach
-  of each law). The introductions are in `src/lib/category-intros.ts`.
+- **Categories**: every category at a glance with its subcategories, a page for each category (`/categories/<id>/`)
+  and one for each subcategory (`/categories/<id>/<type>/`), with their tools, facts in short, and figures that are the
+  same from every perspective (open source, self-hostable, reach of each law). A subcategory is a type from
+  `data/types.yaml`; a category has subcategories only if two or more of its types have tools. The introductions are
+  in `src/lib/category-intros.ts`.
 - **Laws**: the laws that let a government compel access to data, whom they reach (`control` or `location`
   triggers) and whether they count as foreign from your perspective; one page per law with the tools it can reach,
   the path that leads to each and whether content or only metadata is exposed.
@@ -73,7 +76,7 @@ Everything lives in [`data/`](data/) as YAML, validated against [`schema/`](sche
 | `data/jurisdictions.yaml` | Blocs such as EU, EEA, Five Eyes                                                                                                                                  |
 | `data/perspectives.yaml`  | Perspective presets offered in the picker                                                                                                                         |
 | `data/categories.yaml`    | Product categories                                                                                                                                                |
-| `data/types.yaml`         | Types within a category; tools of the same type are shown as alternatives to each other                                                                           |
+| `data/types.yaml`         | Types within a category, shown as subcategories; tools of the same type are shown as alternatives to each other                                                   |
 | `data/sanctions.yaml`     | Sanctions regimes (UN, US, EU, UK, CH, UA, CA, AU, JP, NZ) and restriction lists (US Entity List, OFAC non-SDN, FCC Covered List, DoD 1260H, Japan End User List) |
 
 To suggest an entry, open an issue; [CONTRIBUTING.md](CONTRIBUTING.md) describes how entries are written, and [`examples/`](examples/) holds the templates.

@@ -1,0 +1,20 @@
+id: applied-privacy-dns
+name: "Applied Privacy DNS"
+categories: [dns]
+types: [public-dns]
+kind: service
+operator: foundation-for-applied-privacy
+website: https://applied-privacy.net/services/dns/
+description: "Public DNS resolver run by the Foundation for Applied Privacy."
+hosting: ["AT"]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: 'The service page says: "Our servers are located in Vienna, Austria." The page names no hosting provider.'
+sources:
+  - url: https://applied-privacy.net/services/dns/
+    updated_at: 2026-12-20
+  - url: https://applied-privacy.net/imprint/
+    updated_at: 2026-12-20

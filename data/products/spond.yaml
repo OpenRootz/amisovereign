@@ -1,0 +1,26 @@
+id: spond
+name: "Spond"
+categories: [nonprofit]
+types: [membership-management]
+kind: service
+operator: spond-as
+website: https://www.spond.com
+description: "App and web service for organising clubs, teams and other groups: events, messages, polls and payments."
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.spond.com/subprocessors/
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The sub-processor list names AWS, with entities in Ireland and Germany, for storage of user content."
+sources:
+  - url: https://www.spond.com/subprocessors/
+    updated_at: 2026-12-20
+  - url: https://www.spond.com/privacy/
+    updated_at: 2026-12-20

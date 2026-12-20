@@ -1,0 +1,11 @@
+id: it-is-ag
+name: IT IS AG
+country: DE
+kind: company
+website: https://www.itis.de
+notes: "Registered at Amtsgericht Landshut, HRB 5072."
+sources:
+  - url: https://itis.us/impressum
+    updated_at: 2026-12-20
+  - url: https://itis.us/aboutus
+    updated_at: 2026-12-20

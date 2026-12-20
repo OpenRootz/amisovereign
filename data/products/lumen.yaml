@@ -1,8 +1,8 @@
 id: lumen
 name: Lumen
 brands: [CenturyLink, Level 3]
-categories: [hosting]
-types: [colocation]
+categories: [servers]
+types: [ip-transit]
 kind: service
 operator: lumen-technologies
 website: https://www.lumen.com

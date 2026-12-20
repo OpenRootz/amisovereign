@@ -1,7 +1,7 @@
 id: alma-pay
 name: Alma
 brands: [Alma Pay]
-categories: [payments]
+categories: [bnpl]
 types: [buy-now-pay-later]
 kind: service
 operator: alma-sas

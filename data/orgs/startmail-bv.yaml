@@ -1,0 +1,11 @@
+id: startmail-bv
+name: StartMail B.V.
+country: NL
+kind: company
+website: https://startmail.com
+notes: "The privacy policy says StartMail.com is owned and operated by StartMail BV in Zeist, the Netherlands. The policy names no shareholder or parent company; founders are named on the site."
+sources:
+  - url: https://startmail.com/privacy
+    updated_at: 2026-12-20
+  - url: https://startmail.com
+    updated_at: 2026-12-20

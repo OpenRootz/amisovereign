@@ -1,8 +1,8 @@
 id: nexi
 name: Nexi
 brands: [Nets]
-categories: [payments]
-types: [payment-gateway]
+categories: [payments, pos]
+types: [payment-gateway, card-terminals]
 kind: service
 operator: nexi
 website: https://www.nexi.it

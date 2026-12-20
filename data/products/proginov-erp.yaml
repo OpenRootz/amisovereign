@@ -1,0 +1,21 @@
+id: proginov-erp
+name: Proginov ERP
+brands: [Proginov]
+categories: [erp]
+types: [erp]
+kind: service
+operator: proginov-sas
+website: https://www.proginov.com
+description: ERP suite for commerce, industry and services in France, offered as a hosted SaaS in Proginov's own data centres. It is also sold as software.
+hosting: [FR]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "Hosted in Proginov's own data centres in France."
+sources:
+  - url: https://www.proginov.com/en/cloud/private-cloud.php
+    updated_at: 2026-12-20
+  - url: https://www.proginov.com/en/cloud/saas.php
+    updated_at: 2026-12-20

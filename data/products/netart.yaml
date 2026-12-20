@@ -1,0 +1,20 @@
+id: netart
+name: netart.com
+categories: [hosting, dns]
+types: [web-hosting, domain-registrar]
+kind: service
+operator: netart-sp-z-o-o
+website: https://netart.com
+description: Cloud hosting, domain registration and email service of NetArt Group, operated by netart.com sp. z o.o.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The data centre page names data centres in Europe, the Americas and Asia, without countries."
+sources:
+  - url: https://netart.com/us/data-center/
+    updated_at: 2026-12-20
+  - url: https://netart.com/us/privacy-policy/
+    updated_at: 2026-12-20

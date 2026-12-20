@@ -1,6 +1,7 @@
 id: arctic-wolf
 name: Arctic Wolf
 categories: [security]
+types: [siem]
 kind: service
 operator: arctic-wolf
 website: https://arcticwolf.com

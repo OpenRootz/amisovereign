@@ -1,0 +1,20 @@
+id: itiseasy-business
+name: ITISeasy.business
+categories: [erp]
+types: [erp]
+kind: service
+operator: it-is-ag
+website: https://itis.us/itis-easy-business
+description: Business management ERP for German companies, offered as a private cloud operated in German data centres.
+hosting: [DE]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "Runs in several data centres in Germany. Based on an open-source ERP system."
+sources:
+  - url: https://itis.us/itis-easy-business
+    updated_at: 2026-12-20
+  - url: https://itis.us/impressum
+    updated_at: 2026-12-20

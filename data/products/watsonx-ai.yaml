@@ -2,7 +2,7 @@ id: watsonx-ai
 name: IBM watsonx.ai
 brands: [watsonx.ai Studio, watsonx.ai Runtime]
 categories: [ai]
-types: [ai-models]
+types: [ai-model-api]
 kind: service
 operator: ibm
 website: https://www.ibm.com/products/watsonx-ai

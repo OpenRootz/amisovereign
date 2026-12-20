@@ -1,0 +1,19 @@
+id: intruder
+name: "Intruder"
+categories: [security]
+types: [vulnerability-management]
+kind: service
+operator: intruder-systems-ltd
+website: https://www.intruder.io
+description: "Cloud security platform with vulnerability scanning and pentesting."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://www.intruder.io/about-us
+    updated_at: 2026-12-20
+  - url: https://www.intruder.io/legal/terms
+    updated_at: 2026-12-20

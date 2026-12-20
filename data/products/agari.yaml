@@ -1,7 +1,7 @@
 id: agari
 name: Agari
 brands: [Fortra Email Security, Agari Email Security]
-categories: [security]
+categories: [email-security]
 types: [email-security, dmarc]
 kind: service
 operator: fortra

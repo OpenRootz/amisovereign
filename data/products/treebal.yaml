@@ -1,0 +1,20 @@
+id: treebal
+name: Treebal
+categories: [messaging]
+types: [messenger, team-chat]
+kind: service
+operator: treebal
+website: https://www.treebal.green
+description: French messaging app for companies, public bodies and associations, with a Pro dashboard for organisations.
+hosting: []
+dependencies: []
+encryption: e2e
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Messages are end-to-end encrypted and wait on Treebal's servers until delivered, without a stated location."
+sources:
+  - url: https://www.treebal.green/politique-de-confidentialite.html
+    updated_at: 2026-12-20
+  - url: https://www.treebal.green/mentions-legales.html
+    updated_at: 2026-12-20

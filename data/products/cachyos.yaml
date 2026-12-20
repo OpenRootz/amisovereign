@@ -1,0 +1,19 @@
+id: cachyos
+name: CachyOS
+categories: [devices]
+types: [desktop-os]
+kind: software
+website: https://cachyos.org
+description: Performance-focused Arch Linux distribution with rebuilt packages and a custom kernel.
+hosting: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+dependencies: []
+notes: "The project names no legal entity."
+sources:
+  - url: https://cachyos.org/about
+    updated_at: 2026-12-20
+  - url: https://en.wikipedia.org/wiki/CachyOS
+    updated_at: 2026-12-20

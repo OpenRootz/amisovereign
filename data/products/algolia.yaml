@@ -1,7 +1,7 @@
 id: algolia
 name: Algolia
-categories: [ecommerce]
-types: [site-search]
+categories: [cloud, site-search]
+types: [search-engine, site-search]
 kind: service
 operator: algolia-sas
 website: https://www.algolia.com

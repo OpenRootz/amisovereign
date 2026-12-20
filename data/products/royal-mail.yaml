@@ -1,7 +1,7 @@
 id: royal-mail
 name: Royal Mail
 brands: [Royal Mail Group, Parcelforce Worldwide]
-categories: [shipping]
+categories: [parcel-delivery]
 types: [parcel-carrier]
 kind: service
 operator: royal-mail-group

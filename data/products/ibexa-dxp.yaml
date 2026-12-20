@@ -3,10 +3,8 @@ name: Ibexa DXP
 brands:
   - eZ Platform
   - Ibexa Commerce
-categories:
-  - cms
-types:
-  - cms
+categories: [cms]
+types: [enterprise-cms, cms]
 kind: software
 operator: ibexa-as
 website: https://www.ibexa.co

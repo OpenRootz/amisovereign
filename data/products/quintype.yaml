@@ -1,9 +1,7 @@
 id: quintype
 name: Quintype
-categories:
-  - cms
-types:
-  - enterprise-cms
+categories: [cms]
+types: [enterprise-cms, news-publishing-cms]
 kind: service
 operator: quintype-technologies
 website: https://www.quintype.com

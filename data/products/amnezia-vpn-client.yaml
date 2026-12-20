@@ -1,0 +1,21 @@
+id: amnezia-vpn-client
+name: AmneziaVPN
+categories: [vpn]
+types: [consumer-vpn]
+kind: software
+website: https://amnezia.org
+description: "Open-source VPN client that sets up a VPN on a user's own server."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: GPL-3.0
+self_hostable: true
+data_export: unknown
+related: [amnezia]
+notes: "Published by the amnezia-vpn project on GitHub, which names no legal entity."
+sources:
+  - url: https://github.com/amnezia-vpn/amnezia-client
+    updated_at: 2026-12-20
+  - url: https://amnezia.org/
+    updated_at: 2026-12-20

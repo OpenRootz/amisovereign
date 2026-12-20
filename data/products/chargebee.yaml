@@ -1,6 +1,6 @@
 id: chargebee
 name: Chargebee
-categories: [payments]
+categories: [billing]
 types: [subscription-billing]
 kind: service
 operator: chargebee-inc

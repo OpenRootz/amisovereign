@@ -1,0 +1,19 @@
+id: adguard
+name: "AdGuard"
+categories: [vpn]
+kind: software
+operator: adguard-software
+website: https://adguard.com
+description: "Ad blocking and DNS filtering software from AdGuard Software Ltd."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says personal data is stored in an operator-owned data centre in Frankfurt, Germany."
+sources:
+  - url: https://adguard.com/en/privacy.html
+    updated_at: 2026-12-20
+  - url: https://adguard.com/en/about-us.html
+    updated_at: 2026-12-20

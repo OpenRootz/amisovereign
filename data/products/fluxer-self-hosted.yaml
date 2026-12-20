@@ -1,0 +1,21 @@
+id: fluxer-self-hosted
+name: Fluxer (self-hosted)
+categories: [messaging]
+types: [team-chat]
+kind: software
+operator: fluxer-platform-ab
+website: https://fluxer.com
+description: Self-hosted version of the Fluxer chat app, run by an organisation on its own servers.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: AGPL-3.0
+self_hostable: true
+data_export: unknown
+related: [fluxer]
+sources:
+  - url: https://fluxer.com/
+    updated_at: 2026-12-20
+  - url: https://fluxer.com/privacy
+    updated_at: 2026-12-20

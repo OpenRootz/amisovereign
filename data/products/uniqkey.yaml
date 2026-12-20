@@ -1,6 +1,6 @@
 id: uniqkey
 name: Uniqkey
-categories: [identity]
+categories: [passwords]
 types: [password-manager]
 kind: service
 operator: uniqkey-as

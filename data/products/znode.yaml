@@ -1,9 +1,7 @@
 id: znode
 name: Znode
-categories:
-  - ecommerce
-types:
-  - enterprise-shop
+categories: [ecommerce]
+types: [enterprise-shop, b2b-commerce]
 kind: service
 operator: amla-commerce
 website: https://www.znode.com

@@ -1,9 +1,7 @@
 id: threekit
 name: Threekit
-categories:
-  - crm
-types:
-  - cpq
+categories: [crm]
+types: [product-configurator, cpq]
 kind: service
 operator: threekit
 website: https://www.threekit.com

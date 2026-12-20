@@ -1,0 +1,26 @@
+id: kapptivate
+name: "kapptivate"
+categories: [monitoring]
+types: [observability]
+kind: service
+operator: kapptivate-sas
+website: https://www.kapptivate.com
+description: "Cloud platform for automated test scenarios, including synthetic and production monitoring, for mainly telecom operators."
+hosting: [FR]
+dependencies:
+  - org: scaleway
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.kapptivate.com/legal/privacy-policy
+        updated_at: 2026-12-20
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy lists Scaleway in France as host of the platform and its data."
+sources:
+  - url: https://www.kapptivate.com/legal/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://www.kapptivate.com/legal/legal-mentions
+    updated_at: 2026-12-20

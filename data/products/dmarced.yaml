@@ -1,0 +1,32 @@
+id: dmarced
+name: dmarced
+categories: [email-security]
+types: [dmarc]
+kind: service
+operator: wierk-sarl
+website: https://dmarced.eu
+description: "DMARC reporting service for email senders, built and operated from Luxembourg."
+hosting: [EU]
+dependencies:
+  - org: scaleway
+    role: hosting
+    data: content
+    sources:
+      - url: https://dmarced.eu/en/legal/subprocessor-list
+        updated_at: 2026-12-20
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://dmarced.eu/en/legal/subprocessor-list
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The homepage says reports are processed and stored in an ISO 27001 certified data centre in Europe. The sub-processor list names Scaleway SAS (France) and Amazon Web Services EMEA (Germany, Frankfurt region) for infrastructure hosting and data storage."
+sources:
+  - url: https://dmarced.eu/
+    updated_at: 2026-12-20
+  - url: https://dmarced.eu/en/legal/subprocessor-list
+    updated_at: 2026-12-20

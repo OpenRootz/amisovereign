@@ -1,0 +1,18 @@
+id: norton
+name: Norton
+categories: [vpn]
+types: [consumer-antivirus]
+kind: software
+operator: gen-digital
+website: https://norton.com
+description: Consumer security software brand of Gen Digital.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Gen Digital's sub-processor list names Google Cloud Platform with EEA storage and Amazon Web Services and Microsoft Azure with a global location. The list says not all brands and services use all partners, so it is not a Norton-specific storage statement."
+sources:
+  - url: https://privacy.gendigital.com/en/gen-digital-subprocessors/
+    updated_at: 2026-12-20

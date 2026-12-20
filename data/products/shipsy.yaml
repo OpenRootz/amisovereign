@@ -1,6 +1,6 @@
 id: shipsy
 name: "Shipsy"
-categories: [shipping]
+categories: [shipping, parcel-delivery]
 types: [freight-software, last-mile]
 kind: service
 operator: llama-logisol

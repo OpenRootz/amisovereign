@@ -1,0 +1,19 @@
+id: aspect
+name: "Aspect"
+brands: [Aspect Pro, Bildhuus Aspect]
+categories: [cloud-storage]
+kind: service
+operator: bildhuus-gmbh
+website: https://aspect.bildhuus.com
+description: "Photo management app that syncs a photo stream between the user's own devices."
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+sources:
+  - url: https://aspect.bildhuus.com/
+    updated_at: 2026-12-20
+  - url: https://aspect.bildhuus.com/impressum
+    updated_at: 2026-12-20

@@ -1,0 +1,23 @@
+id: pass-securium
+name: PassSecurium
+brands: [PassSecurium]
+categories: [passwords]
+types: [password-manager]
+kind: service
+operator: alpein-software-swiss-ag
+website: https://www.pass-securium.ch
+description: Team password manager from Switzerland, sold to business customers.
+hosting: [CH]
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The product page says the service is hosted only in Swiss data centres. The company privacy policy says customer data is stored in the EU or in Switzerland."
+sources:
+  - url: https://www.pass-securium.ch/en/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://www.pass-securium.ch/en/dpa
+    updated_at: 2026-12-20
+  - url: https://www.pass-securium.ch/en/legal-notes
+    updated_at: 2026-12-20

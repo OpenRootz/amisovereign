@@ -1,7 +1,7 @@
 id: gravity-forms
 name: Gravity Forms
 categories: [forms]
-types: [wp-forms]
+types: [form-builder]
 extends: [wordpress]
 kind: software
 operator: rocketgenius

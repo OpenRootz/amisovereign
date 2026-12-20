@@ -1,0 +1,18 @@
+id: avg
+name: AVG
+brands: [AVG AntiVirus, AVG Internet Security]
+categories: [vpn]
+types: [consumer-antivirus]
+kind: software
+operator: avast-software-sro
+website: https://www.avg.com
+description: Antivirus and security software for consumers sold under the AVG brand, published by Avast Software s.r.o.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://www.avg.com/de-de/impressum
+    updated_at: 2026-12-20

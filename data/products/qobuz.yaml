@@ -1,0 +1,18 @@
+id: qobuz
+name: Qobuz
+categories: [streaming]
+types: [music-streaming]
+kind: service
+operator: xandrie-sa
+website: https://www.qobuz.com
+description: Music streaming and download service focused on high-resolution audio, run from France.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The legal notice names no hosting provider or storage country for user data or streams."
+sources:
+  - url: https://www.qobuz.com/legal
+    updated_at: 2026-12-20

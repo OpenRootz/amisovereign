@@ -1,7 +1,7 @@
 id: audioeye
 name: AudioEye
 categories: [accessibility]
-types: [accessibility-tools]
+types: [accessibility-tools, accessibility-overlays]
 kind: service
 operator: audioeye
 website: https://www.audioeye.com

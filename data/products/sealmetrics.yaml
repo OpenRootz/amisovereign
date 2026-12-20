@@ -1,0 +1,22 @@
+id: sealmetrics
+name: Sealmetrics
+categories: [analytics]
+types: [web-analytics]
+kind: service
+operator: sealmetrics-sl
+website: https://sealmetrics.com
+description: "Cookieless web analytics offered as a hosted service."
+hosting: [FR, IE, NL]
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The DPA lists Noraina Limited (Ireland) for hosting, databases, replication and backups, with production in Paris, a replica in Dublin and backups in Amsterdam. Connections that a customer chooses may involve processing outside the EEA."
+sources:
+  - url: https://sealmetrics.com/dpa/
+    updated_at: 2026-12-20
+  - url: https://sealmetrics.com/privacy/
+    updated_at: 2026-12-20
+  - url: https://sealmetrics.com/
+    updated_at: 2026-12-20

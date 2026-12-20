@@ -1,0 +1,18 @@
+id: monnett
+name: "Monnett"
+categories: [social]
+types: [social-network]
+kind: service
+operator: monnet-social-sa
+website: https://monnett.social
+description: "Social network app and website where the home feed shows only people you follow; free to join, with paid memberships."
+hosting: [LU]
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy states that posts and profiles are hosted in Luxembourg by a hosting provider it does not name, and that messages are end-to-end encrypted."
+sources:
+  - url: https://monnett.social/privacy-policy
+    updated_at: 2026-12-20

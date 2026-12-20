@@ -1,0 +1,11 @@
+id: dashlane-sas
+name: Dashlane SAS
+country: FR
+kind: company
+website: https://www.dashlane.com
+notes: "Registered office at 21 Rue Pierre Picard, 75018 Paris. The terms name it as contracting party for users in the European Union; Dashlane USA, Inc. (Delaware) applies elsewhere."
+sources:
+  - url: https://www.dashlane.com/terms
+    updated_at: 2026-12-20
+  - url: https://www.dashlane.com/privacy
+    updated_at: 2026-12-20

@@ -1,7 +1,7 @@
 id: osano
 name: Osano
-categories: [consent]
-types: [consent-management]
+categories: [privacy]
+types: [privacy-management, consent-management]
 kind: service
 operator: osano
 website: https://www.osano.com

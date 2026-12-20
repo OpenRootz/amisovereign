@@ -1,7 +1,7 @@
 id: neon
 name: Neon
 brands: [Neon Serverless Postgres]
-categories: [hosting]
+categories: [cloud]
 types: [app-database]
 kind: service
 operator: databricks

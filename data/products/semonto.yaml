@@ -1,0 +1,25 @@
+id: semonto
+name: Semonto
+categories: [monitoring]
+types: [uptime-monitoring]
+kind: service
+operator: coding-mammoth-bv
+website: https://semonto.com
+description: Website and server monitoring service that alerts when checks fail.
+hosting: [US, EU]
+dependencies:
+  - org: digitalocean
+    role: hosting
+    data: metadata
+    notes: Listed for cloud hosting and infrastructure; the data type listed is IP addresses.
+    sources: [{ url: https://semonto.com/subprocessors, updated_at: 2026-12-20 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The sub-processor list gives DigitalOcean's data location as USA and EU, Linode's as USA, and Sentry's as USA. The page has no prose sentence on where customer data is stored."
+sources:
+  - url: https://semonto.com/subprocessors
+    updated_at: 2026-12-20
+  - url: https://semonto.com/legal
+    updated_at: 2026-12-20

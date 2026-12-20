@@ -1,0 +1,21 @@
+id: group-office-community
+name: Group-Office Community Edition
+brands: [Group-Office]
+categories: [crm, project-management]
+types: [crm, project-management]
+kind: software
+operator: intermesh-bv
+website: https://www.group-office.com
+description: "Self-hosted groupware and CRM from Intermesh."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: AGPL-3.0
+self_hostable: true
+data_export: unknown
+related: [group-office]
+notes: "The Community edition is open source under AGPL v3. Professional adds business modules that are sold for a one-time fee."
+sources:
+  - url: https://www.group-office.com/
+    updated_at: 2026-12-20

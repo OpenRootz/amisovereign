@@ -1,0 +1,20 @@
+id: fairmeeting
+name: fairmeeting
+categories: [video]
+types: [video-meetings]
+kind: service
+operator: fairkom
+website: https://fairmeeting.net/
+description: "Video conferencing service operated by fairkom."
+hosting: [EU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Runs on the operator's own infrastructure in the EU, including the relay servers."
+sources:
+  - url: https://fairmeeting.net/
+    updated_at: 2026-12-20
+  - url: https://www.fairkom.eu/en/privacy-policy
+    updated_at: 2026-12-20

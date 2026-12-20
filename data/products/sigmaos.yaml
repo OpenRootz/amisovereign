@@ -1,0 +1,25 @@
+id: sigmaos
+name: SigmaOS
+categories: [devices]
+types: [web-browser]
+kind: software
+operator: sigmaos-inc
+website: https://sigmaos.com
+description: Web browser with workspaces, published by SigmaOS Inc.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - { url: "https://docs.sigmaos.com/privacy-policy", updated_at: 2026-12-20 }
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Cloud sync is off by default. When enabled, browsing data is stored encrypted on AWS servers, without a stated region."
+sources:
+  - url: https://docs.sigmaos.com/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://sigmaos.com/
+    updated_at: 2026-12-20

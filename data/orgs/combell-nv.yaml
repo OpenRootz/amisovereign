@@ -1,0 +1,17 @@
+id: combell-nv
+name: Combell NV
+country: BE
+kind: company
+owners:
+  - org: team-blue
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://team.blue/brands/
+        updated_at: 2026-12-20
+website: https://www.combell.com
+notes: "Registered office Skaldenstraat 121, 9042 Ghent, Belgium (CBE 0541.977.701). team.blue lists Combell among its brands."
+sources:
+  - url: https://www.combell.com/en/about-combell/general-conditions
+    updated_at: 2026-12-20
+  - url: https://www.combell.com/en/about-combell/privacy-policy
+    updated_at: 2026-12-20

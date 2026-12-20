@@ -1,0 +1,23 @@
+id: session
+name: Session
+brands: [GetSession]
+categories: [messaging]
+types: [messenger]
+kind: service
+operator: session-technology-foundation
+website: https://getsession.org
+description: End-to-end encrypted private messenger that runs on a decentralized network of nodes run by a community.
+hosting: []
+dependencies: []
+encryption: e2e
+open_source: full
+self_hostable: false
+data_export: unknown
+notes: "Messages pass through a network of nodes run by a global community."
+sources:
+  - url: https://getsession.org/
+    updated_at: 2026-12-20
+  - url: https://getsession.org/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://getsession.org/terms-of-service
+    updated_at: 2026-12-20

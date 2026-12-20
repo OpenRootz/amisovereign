@@ -1,0 +1,20 @@
+id: kleinanzeigen
+name: Kleinanzeigen
+categories: [marketplaces]
+types: [marketplace]
+kind: service
+operator: kleinanzeigen-de-gmbh
+website: https://www.kleinanzeigen.de
+description: "German classifieds marketplace for buying, selling and giving away items and services."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says that, as a rule, personal data is processed only within the European Economic Area. It names no storage location for its own servers."
+sources:
+  - url: https://themen.kleinanzeigen.de/datenschutzerklaerung/
+    updated_at: 2026-12-20
+  - url: https://www.kleinanzeigen.de/impressum.html
+    updated_at: 2026-12-20

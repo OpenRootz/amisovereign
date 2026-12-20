@@ -1,7 +1,7 @@
 id: correos
 name: Correos
 brands: [Correos Express]
-categories: [shipping]
+categories: [parcel-delivery]
 types: [parcel-carrier]
 kind: service
 operator: correos

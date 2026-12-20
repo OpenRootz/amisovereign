@@ -1,0 +1,24 @@
+id: servercow
+name: Servercow
+categories: [hosting, mailbox]
+types: [web-hosting, business-email]
+kind: service
+operator: the-infrastructure-company-gmbh
+website: https://www.servercow.de
+description: German web hosting, domain and email provider that runs its own data centre in Germany and offers mailcow hosting.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The web hosting page says the servers are in Germany, and the about page names Frankfurt am Main. Email data is stored on servers in Germany."
+sources:
+  - url: https://servercow.de/webhosting/
+    updated_at: 2026-12-20
+  - url: https://servercow.de/ueber-uns/
+    updated_at: 2026-12-20
+  - url: https://servercow.de/mailcow/
+    updated_at: 2026-12-20
+  - url: https://servercow.de/datenschutzhinweise/
+    updated_at: 2026-12-20

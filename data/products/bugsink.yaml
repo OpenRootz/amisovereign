@@ -1,0 +1,30 @@
+id: bugsink
+name: Bugsink
+categories: [monitoring]
+types: [error-tracking]
+kind: service
+operator: bugsink-bv
+website: https://www.bugsink.com
+description: Error tracking service, offered as managed hosting or for self-hosting.
+hosting: [EU]
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    notes: Infrastructure hosting for storing and processing event data.
+    sources: [{ url: https://www.bugsink.com/dpa/, updated_at: 2026-12-20 }]
+  - org: scaleway
+    role: email-delivery
+    data: metadata
+    notes: Transactional email delivery.
+    sources: [{ url: https://www.bugsink.com/dpa/, updated_at: 2026-12-20 }]
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "The DPA says all hosted personal data is stored and processed within the European Union. The homepage offers the same product for self-hosting; the cited pages do not state its licence."
+sources:
+  - url: https://www.bugsink.com/dpa/
+    updated_at: 2026-12-20
+  - url: https://www.bugsink.com/
+    updated_at: 2026-12-20

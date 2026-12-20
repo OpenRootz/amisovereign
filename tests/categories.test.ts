@@ -5,11 +5,14 @@ import {
   categoryJsonLd,
   categoryPage,
   figuresNote,
+  subcategoriesOf,
+  subcategoryPage,
+  subcategoryPaths,
   toolSections,
   toolsIn,
 } from '../src/lib/categories.ts';
 import { CATEGORY_INTROS } from '../src/lib/category-intros.ts';
-import { categoryMarkdown } from '../src/lib/directory-markdown.ts';
+import { categoryMarkdown, subcategoryMarkdown } from '../src/lib/directory-markdown.ts';
 import { loadDataset } from '../src/lib/load.ts';
 import type { Law, ProductView, Reach, ToolType } from '../src/lib/types.ts';
 import { SITE } from '../src/site.ts';
@@ -139,6 +142,68 @@ describe('category page', () => {
       expect(md, c.id).toContain(CATEGORY_INTROS[c.id]);
       expect(md).toContain(`- Self-hostable: ${figures.selfHostable} of ${figures.total}\n`);
       expect(md).toContain(`${SITE.url}/categories/${c.id}/`);
+    }
+  });
+});
+
+describe('subcategories', () => {
+  it('are the types of a category with tools, only where there are two or more', () => {
+    for (const c of categories) {
+      const subs = subcategoriesOf(c.id);
+      expect(subs.length === 0 || subs.length >= 2, c.id).toBe(true);
+      for (const { type, count } of subs) {
+        expect(type.category).toBe(c.id);
+        expect(count).toBe(toolsIn(c.id).filter((v) => v.product.types?.includes(type.id)).length);
+        expect(count).toBeGreaterThan(0);
+      }
+    }
+  });
+
+  it('get a page each, listing exactly the tools of that type, and a markdown version', () => {
+    const paths = subcategoryPaths();
+    expect(paths.length).toBeGreaterThan(100);
+    expect(new Set(paths.map((p) => p.type.id)).size).toBe(paths.length);
+    for (const { category, type } of paths) {
+      const page = subcategoryPage(category, type);
+      const ids = page.sections.flatMap((s) => s.tools.map((v) => v.product.id));
+      expect(ids.length).toBe(page.figures.total);
+      for (const id of ids) expect(ds.products[id]!.types, id).toContain(type.id);
+      expect(page.siblings.map((s) => s.type.id)).not.toContain(type.id);
+    }
+    const { category, type } = paths[0]!;
+    const md = subcategoryMarkdown(category, type);
+    expect(md).toContain(`# ${type.name.replace(/([\\`*_[\]<>|])/g, '\\$1')}`);
+    expect(md).toContain(`${SITE.url}/?type=${type.id}`);
+    expect(md).toContain(`${SITE.url}/categories/${category.id}/${type.id}/`);
+  });
+
+  it('are linked from the category page and its markdown, and carry a four-step breadcrumb', () => {
+    const servers = categories.find((c) => c.id === 'servers')!;
+    const page = categoryPage(servers);
+    expect(page.subcategories.map((s) => s.type.id)).toContain('dedicated-servers');
+    expect(categoryMarkdown(servers)).toContain(`${SITE.url}/categories/servers/dedicated-servers.md`);
+    const type = ds.toolTypes.find((t) => t.id === 'dedicated-servers')!;
+    const sub = subcategoryPage(servers, type);
+    const ld = categoryJsonLd(servers, sub, { type, parent: sub.parent }) as {
+      '@graph': Array<{ itemListElement?: Array<{ name: string; item: string }> }>;
+    };
+    const crumbs = ld['@graph'][1]!.itemListElement!;
+    expect(crumbs.map((c) => c.name)).toEqual(['Directory', 'Categories', sub.parent, type.name]);
+    expect(crumbs[3]!.item).toBe(`${SITE.url}/categories/servers/dedicated-servers/`);
+  });
+});
+
+describe('order', () => {
+  const sorted = (counts: number[]) => counts.every((n, i) => i === 0 || counts[i - 1]! >= n);
+
+  it('sorts groups, categories and subcategories by their number of tools, most first', () => {
+    const groups = categoryGroups();
+    expect(sorted(groups.map((g) => g.count))).toBe(true);
+    for (const g of groups) {
+      expect(sorted(g.categories.map((c) => c.count)), g.group.id).toBe(true);
+      expect(g.count).toBe(new Set(g.categories.flatMap((c) => toolsIn(c.category.id))).size);
+      for (const c of g.categories)
+        expect(sorted(subcategoriesOf(c.category.id).map((s) => s.count)), c.category.id).toBe(true);
     }
   });
 });

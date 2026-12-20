@@ -1,0 +1,21 @@
+id: suse-virtualization
+name: SUSE Virtualization
+categories: [servers]
+types: [virtualization]
+kind: software
+operator: suse
+website: https://www.suse.com/products/rancher/virtualization/
+description: Open-source hyperconverged infrastructure product from SUSE for running virtual machines and containers.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: Apache-2.0
+self_hostable: true
+data_export: unknown
+notes: "Commercial edition of the open source project Harvester. The product page describes it as 100% open source with no per-CPU or per-VM fees; support is sold as a subscription."
+sources:
+  - url: https://www.suse.com/products/rancher/virtualization/
+    updated_at: 2026-12-20
+  - url: https://github.com/harvester/harvester
+    updated_at: 2026-12-20

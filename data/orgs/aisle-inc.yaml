@@ -1,0 +1,16 @@
+id: aisle-inc
+name: "Aisle, Inc."
+country: US
+kind: company
+owners:
+  - org: cohere
+    share: "100% (acquired in November 2026)"
+website: https://aisle.com
+notes: "Delaware corporation. Aisle s.r.o. in Prague belongs to the group."
+sources:
+  - url: https://aisle.com/blog/goodbye-aisle-hello-cohere-cyber
+    updated_at: 2026-12-20
+  - url: https://aisle.com/limited-use-terms
+    updated_at: 2026-12-20
+  - url: https://aisle.com/privacy-policy
+    updated_at: 2026-12-20

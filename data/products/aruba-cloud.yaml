@@ -1,0 +1,18 @@
+id: aruba-cloud
+name: Aruba Cloud
+categories: [cloud]
+types: [cloud-platform]
+kind: service
+operator: aruba
+website: https://www.arubacloud.com
+description: Italian cloud platform run from the operator's own data centres.
+hosting: [IT]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The data-protection page describes proprietary data centres in Italy and Europe and names no country beyond Italy. It names Bitdefender as a partner for cybersecurity services without a location."
+sources:
+  - url: https://www.arubacloud.com/data-protection-in-our-services.aspx
+    updated_at: 2026-12-20

@@ -1,0 +1,26 @@
+id: duckduckgo
+name: DuckDuckGo
+categories: [search]
+types: [web-search]
+kind: service
+operator: duckduckgo-inc
+website: https://duckduckgo.com
+description: Privacy-focused web search engine that draws results from several sources.
+hosting: []
+dependencies:
+  - org: microsoft
+    role: other
+    data: content
+    sources:
+      - url: https://en.wikipedia.org/wiki/DuckDuckGo
+        updated_at: 2026-12-20
+      - url: https://duckduckgo.com/privacy
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy page says ad clicks are managed by Microsoft's ad network and that the company has servers across the world, with European servers in Europe and U.S. servers in the U.S. as examples. Wikipedia says results come from over 400 sources including Bing and Yahoo, and that Bing supplied a substantial portion of results."
+sources:
+  - url: https://duckduckgo.com/privacy
+    updated_at: 2026-12-20

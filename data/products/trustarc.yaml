@@ -1,8 +1,8 @@
 id: trustarc
 name: TrustArc Cookie Consent Manager
 brands: [TrustArc]
-categories: [consent]
-types: [consent-management]
+categories: [privacy]
+types: [privacy-management, consent-management]
 kind: service
 operator: trustarc
 website: https://www.trustarc.com

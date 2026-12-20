@@ -1,6 +1,7 @@
 id: capterra
 name: Capterra
-categories: [marketing]
+categories: [reviews]
+types: [review-portals]
 kind: service
 operator: capterra-inc
 website: https://www.capterra.com

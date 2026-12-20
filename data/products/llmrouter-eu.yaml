@@ -1,0 +1,20 @@
+id: llmrouter-eu
+name: LLMrouter.eu
+categories: [ai]
+types: [ai-gateway]
+kind: service
+operator: makonis-gmbh
+website: https://llmrouter.eu/en
+description: AI gateway that routes requests to LLM providers and states that data is processed in Europe.
+hosting: [EU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "The site states that data processing happens in Europe and that data stays within the EU. Self-hosting in the customer's own Kubernetes cluster is offered. The cited pages name no hosting provider or sub-processor."
+sources:
+  - url: https://llmrouter.eu/en
+    updated_at: 2026-12-20
+  - url: https://llmrouter.eu/en/impressum
+    updated_at: 2026-12-20

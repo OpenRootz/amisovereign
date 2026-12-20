@@ -1,7 +1,7 @@
 id: nb-shop
 name: NB SHOP
-categories: [ecommerce]
-types: [online-shop, order-management]
+categories: [ecommerce, product-data]
+types: [online-shop, order-management, b2b-commerce]
 kind: service
 operator: nb-soft
 website: https://nbshop.rs

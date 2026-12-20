@@ -1,0 +1,19 @@
+id: aikido
+name: Aikido Security
+categories: [security]
+types: [app-security]
+kind: service
+operator: aikido-security-bv
+website: https://www.aikido.dev
+description: "Application security platform covering code, cloud and runtime vulnerabilities."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://www.aikido.dev/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://www.aikido.dev/
+    updated_at: 2026-12-20

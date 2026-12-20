@@ -1,8 +1,8 @@
 id: jino
 name: Jino
 brands: [Gino]
-categories: [hosting, dns, mailbox]
-types: [web-hosting, domain-registrar, servers, email-provider]
+categories: [hosting, servers, dns, mailbox]
+types: [web-hosting, servers, domain-registrar, business-email]
 kind: service
 operator: avguro-technologies
 website: https://www.jino.ru

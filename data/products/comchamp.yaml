@@ -1,0 +1,26 @@
+id: comchamp
+name: ComChamp
+categories: [crm, marketing]
+types: [crm, marketing-automation]
+kind: service
+operator: saleschamp-bv
+website: https://www.comchamp.com
+description: "Dutch cloud CRM and customer-journey platform for organisations."
+hosting: [EU]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.comchamp.com/privacy
+        updated_at: 2026-12-20
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The agreement says all data is stored on Google Cloud servers within the European Union."
+sources:
+  - url: https://www.comchamp.com/terms
+    updated_at: 2026-12-20
+  - url: https://www.comchamp.com/privacy
+    updated_at: 2026-12-20

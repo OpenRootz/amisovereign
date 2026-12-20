@@ -1,0 +1,22 @@
+id: tilaa
+name: Tilaa
+categories: [servers]
+types: [servers]
+kind: service
+operator: tilaa-bv
+website: https://www.tilaa.com
+description: Dutch virtual server and cloud hosting provider.
+hosting: [NL]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The data processing agreement permits processing in any EU country and does not permit transfers outside the EU. It names no sub-processors. Its privacy policy names several payment, support and marketing providers without locations."
+sources:
+  - url: https://www.tilaa.com/en/
+    updated_at: 2026-12-20
+  - url: https://www.tilaa.com/en/data-processing-agreement
+    updated_at: 2026-12-20
+  - url: https://www.tilaa.com/privacy-policy
+    updated_at: 2026-12-20

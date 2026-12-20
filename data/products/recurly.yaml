@@ -1,6 +1,6 @@
 id: recurly
 name: "Recurly"
-categories: [payments]
+categories: [billing]
 types: [subscription-billing]
 kind: service
 operator: recurly-inc

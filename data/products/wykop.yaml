@@ -1,0 +1,20 @@
+id: wykop
+name: "Wykop"
+categories: [social]
+types: [social-network]
+kind: service
+operator: wykop-sp-z-o-o
+website: https://wykop.pl
+description: "Polish social network where users share and vote on links, posts and comments."
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy refers to server providers without naming them or stating a storage location."
+sources:
+  - url: https://wykop.pl/kontakt
+    updated_at: 2026-12-20
+  - url: https://wykop.pl/polityka-prywatnosci-i-cookies
+    updated_at: 2026-12-20

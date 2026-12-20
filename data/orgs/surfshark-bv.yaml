@@ -1,0 +1,11 @@
+id: surfshark-bv
+name: Surfshark B.V.
+country: NL
+kind: company
+website: https://surfshark.com
+notes: "Merged with Nord Security under one holding company in 2022; the about page does not name it."
+sources:
+  - url: https://surfshark.com/terms-of-service
+    updated_at: 2026-12-20
+  - url: https://surfshark.com/about-us
+    updated_at: 2026-12-20

@@ -1,0 +1,39 @@
+id: ohdear
+name: Oh Dear
+categories: [monitoring]
+types: [uptime-monitoring]
+kind: service
+operator: immutable-vof
+website: https://ohdear.app
+description: Uptime and website monitoring service with status pages.
+hosting: [BE]
+dependencies:
+  - org: combell-nv
+    role: hosting
+    data: content
+    sources:
+      - url: https://ohdear.app/subprocessors
+        updated_at: 2026-12-20
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://ohdear.app/subprocessors, updated_at: 2026-12-20 }]
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources: [{ url: https://ohdear.app/subprocessors, updated_at: 2026-12-20 }]
+  - org: digitalocean
+    role: other
+    data: metadata
+    notes: Runs uptime checks from multiple regions.
+    sources: [{ url: https://ohdear.app/subprocessors, updated_at: 2026-12-20 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The sub-processor list says Combell hosts the primary server, described as 'Hosting our main server where your data is stored', located in Belgium."
+sources:
+  - url: https://ohdear.app/subprocessors
+    updated_at: 2026-12-20
+  - url: https://ohdear.app/terms
+    updated_at: 2026-12-20

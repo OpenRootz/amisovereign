@@ -1,0 +1,20 @@
+id: startmail
+name: StartMail
+categories: [mailbox]
+types: [email-provider, business-email]
+kind: service
+operator: startmail-bv
+website: https://startmail.com
+description: "Privacy-focused email service from the Netherlands."
+hosting: [NL]
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site says its servers are located in the Netherlands."
+sources:
+  - url: https://startmail.com
+    updated_at: 2026-12-20
+  - url: https://startmail.com/privacy
+    updated_at: 2026-12-20

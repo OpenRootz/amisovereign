@@ -1,0 +1,29 @@
+id: yuzu-chat
+name: yuzu.chat
+categories: [ai]
+types: [ai-assistant]
+kind: service
+operator: yuzuhub-ug
+website: https://yuzu.chat
+description: Chat and template platform that gives teams access to AI models.
+hosting: [DE]
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    sources: [{ url: https://yuzu.chat/privacy, updated_at: 2026-12-20 }]
+  - org: openai
+    role: ai
+    data: content
+    notes: Used for AI-powered features.
+    sources: [{ url: https://yuzu.chat/privacy, updated_at: 2026-12-20 }]
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says data is stored on Hetzner servers in Germany."
+sources:
+  - url: https://yuzu.chat/privacy
+    updated_at: 2026-12-20
+  - url: https://yuzu.chat/impressum
+    updated_at: 2026-12-20

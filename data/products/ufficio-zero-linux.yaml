@@ -1,0 +1,20 @@
+id: ufficio-zero-linux
+name: Ufficio Zero Linux
+categories: [devices]
+types: [desktop-os]
+kind: software
+operator: siite-srls
+website: https://ufficiozero.org
+description: Open source desktop operating system developed by the Ufficio Zero Linux project in Italy.
+hosting: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+dependencies: []
+notes: "The project says it is promoted by Boost Media APS."
+sources:
+  - url: https://ufficiozero.org
+    updated_at: 2026-12-20
+  - url: https://www.ufficiozero.org/index.php?alias=chi-siamo
+    updated_at: 2026-12-20

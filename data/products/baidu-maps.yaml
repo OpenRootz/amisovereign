@@ -2,7 +2,7 @@ id: baidu-maps
 name: Baidu Maps
 brands: [百度地图]
 categories: [maps]
-types: [maps-api]
+types: [navigation]
 kind: service
 operator: beijing-baidu-netcom
 website: https://map.baidu.com

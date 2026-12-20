@@ -1,0 +1,20 @@
+id: digistats
+name: digistats
+categories: [analytics]
+types: [web-analytics]
+kind: service
+operator: digistats-analytics-ltd
+website: https://digistats.de
+description: "Web analytics offered as a hosted service."
+hosting: [CH]
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says all customer data is processed and stored exclusively in Switzerland. It names no hosting provider or sub-processor."
+sources:
+  - url: https://digistats.de/pages/datenschutz
+    updated_at: 2026-12-20
+  - url: https://digistats.de/pages/impressum
+    updated_at: 2026-12-20

@@ -1,0 +1,22 @@
+id: tricount
+name: Tricount
+categories: [accounting]
+types: [expense-splitting]
+kind: service
+operator: bunq
+website: https://tricount.com/en-us
+description: App for splitting shared expenses within a group.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "bunq acquired Tricount in May 2022. The privacy policy says data may be transferred and processed in countries other than the user's country; it names no storage location and no processors."
+sources:
+  - url: https://www.tricount.com/en-us/documents/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://www.tricount.com/en-us/imprint
+    updated_at: 2026-12-20
+  - url: https://en.wikipedia.org/wiki/Bunq
+    updated_at: 2026-12-20

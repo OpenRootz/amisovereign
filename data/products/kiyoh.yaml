@@ -1,9 +1,7 @@
 id: kiyoh
 name: Kiyoh
-categories:
-  - marketing
-types:
-  - customer-reviews
+categories: [reviews]
+types: [customer-reviews, review-portals]
 kind: service
 operator: klantenvertellen-bv
 website: https://www.kiyoh.com

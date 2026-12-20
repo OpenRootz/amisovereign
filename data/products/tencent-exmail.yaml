@@ -1,7 +1,7 @@
 id: tencent-exmail
 name: Tencent Exmail
 categories: [mailbox]
-types: [email-provider]
+types: [business-email]
 kind: service
 operator: shenzhen-tencent-computer-systems
 website: https://exmail.qq.com

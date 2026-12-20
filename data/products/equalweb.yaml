@@ -1,9 +1,7 @@
 id: equalweb
 name: EqualWeb
-categories:
-  - accessibility
-types:
-  - accessibility-tools
+categories: [accessibility]
+types: [accessibility-overlays]
 kind: service
 operator: equalweb
 website: https://equalweb.com

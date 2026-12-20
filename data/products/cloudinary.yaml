@@ -1,8 +1,6 @@
 id: cloudinary
 name: Cloudinary
-categories:
-  - fonts-media
-  - marketing
+categories: [cdn, fonts-media]
 types:
   - image-cdn
   - digital-assets

@@ -1,7 +1,7 @@
 id: hurricane-electric
 name: Hurricane Electric
-categories: [hosting]
-types: [colocation]
+categories: [servers]
+types: [colocation, ip-transit]
 kind: service
 operator: hurricane-electric-llc
 website: https://he.net

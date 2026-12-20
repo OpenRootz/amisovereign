@@ -1,0 +1,18 @@
+id: bing
+name: Bing
+categories: [search]
+types: [web-search]
+kind: service
+operator: microsoft
+website: https://www.bing.com
+description: Web search engine run by Microsoft.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Microsoft privacy statement says personal data is typically stored in the user's region or in the United States. This is a company-wide statement."
+sources:
+  - url: https://www.microsoft.com/en-us/privacy/privacystatement
+    updated_at: 2026-12-20

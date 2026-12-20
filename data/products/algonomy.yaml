@@ -6,10 +6,8 @@ brands:
   - Recommend
   - Find
   - Discover
-categories:
-  - ecommerce
-types:
-  - site-search
+categories: [site-search, ecommerce]
+types: [site-search, shop-upsell]
 kind: service
 operator: ada-data-ai-solutions
 website: https://adaglobal.com/digital-experience-personalization/

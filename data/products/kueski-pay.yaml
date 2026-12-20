@@ -1,7 +1,7 @@
 id: kueski-pay
 name: Kueski Pay
 brands: [Kueski]
-categories: [payments]
+categories: [bnpl]
 types: [buy-now-pay-later]
 kind: service
 operator: kueski-sapi-de-cv

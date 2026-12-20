@@ -1,24 +1,30 @@
 // The directory as markdown, for AI agents and other tools that read text. Split so that every page fits an agent's
 // context window (MARKDOWN_LIMIT in markdown.ts): /index.md is the overview with every category,
-// /categories/<id>.md lists a category's tools with their facts in short, /products.md names every tool with its id.
+// /categories/<id>.md lists a category's tools with their facts in short (/categories/<id>/<type>.md those of one
+// subcategory), /products.md names every tool with its id.
 import {
   categoryGroups,
   categoryPage,
   categoryUrl,
   figuresNote,
   sortedViews,
+  subcategoryPage,
+  subcategoryUrl,
   toolCount,
   toolSummary,
+  type CategoryFigures,
+  type ToolSection,
 } from './categories.ts';
 import { lawPath } from './laws.ts';
 import { loadDataset } from './load.ts';
 import { markdownFooter, markdownPath } from './markdown.ts';
-import type { Category } from './types.ts';
+import type { Category, ToolType } from './types.ts';
 import { SITE } from '../site.ts';
 
 const md = (s: string) => s.replace(/([\\`*_[\]<>|])/g, '\\$1');
 const page = (path: string) => new URL(path, SITE.url).href;
 export const categoryPath = (id: string) => `/categories/${id}.md`;
+export const subcategoryPath = (category: string, type: string) => `/categories/${category}/${type}.md`;
 
 /** /index.md: what the directory is, and every category with its number of tools. */
 export function indexMarkdown(): string {
@@ -58,16 +64,58 @@ export function indexMarkdown(): string {
   return lines.join('\n');
 }
 
-/** /categories/<id>.md: the tools of one category with their documented facts in short. */
+/** /categories/<id>.md: the tools of one category with their documented facts in short, and its subcategories. */
 export function categoryMarkdown(category: Category): string {
-  const { heading, intro, figures, group, sections } = categoryPage(category);
-  const lines = [
-    `# ${md(heading)}`,
-    '',
-    md(intro),
-    '',
-    `${toolCount(figures.total)} in ${md(group.name)}. All categories: [the directory](${page('/index.md')}). ` +
+  const { heading, intro, figures, group, sections, subcategories } = categoryPage(category);
+  return listingMarkdown({
+    heading,
+    intro,
+    context:
+      `${toolCount(figures.total)} in ${md(group.name)}. All categories: [the directory](${page('/index.md')}). ` +
       `To see verdicts for your perspective: ${SITE.url}/?cat=${category.id}`,
+    figures,
+    sections,
+    subcategories: subcategories.map(({ type, count }) => ({
+      name: type.name,
+      path: subcategoryPath(category.id, type.id),
+      count,
+    })),
+    url: categoryUrl(category.id),
+  });
+}
+
+/** /categories/<id>/<type>.md: the tools of one subcategory, which can replace each other. */
+export function subcategoryMarkdown(category: Category, type: ToolType): string {
+  const { heading, parent, intro, figures, sections } = subcategoryPage(category, type);
+  return listingMarkdown({
+    heading,
+    intro,
+    context:
+      `${toolCount(figures.total)} in [${md(parent)}](${page(categoryPath(category.id))}). ` +
+      `To see verdicts for your perspective: ${SITE.url}/?type=${type.id}`,
+    figures,
+    sections,
+    subcategories: [],
+    url: subcategoryUrl(category.id, type.id),
+  });
+}
+
+function listingMarkdown(p: {
+  heading: string;
+  intro: string;
+  context: string;
+  figures: CategoryFigures;
+  sections: ToolSection[];
+  subcategories: Array<{ name: string; path: string; count: number }>;
+  url: string;
+}): string {
+  const { figures, sections } = p;
+  const lines = [`# ${md(p.heading)}`, '', md(p.intro), '', p.context];
+  if (p.subcategories.length > 0) {
+    lines.push('', '## Subcategories', '', 'Tools in one subcategory can replace each other.', '');
+    for (const s of p.subcategories) lines.push(`- [${md(s.name)}](${page(s.path)}) (${toolCount(s.count)})`);
+  }
+  lines.push(
     '',
     '## In figures',
     '',
@@ -79,7 +127,7 @@ export function categoryMarkdown(category: Category): string {
     ),
     '',
     figuresNote(figures),
-  ];
+  );
   for (const { type, tools } of sections) {
     const name = sections.length > 1 ? (type?.name ?? 'Other tools') : 'All tools';
     lines.push('', `## ${md(name)}`, '');
@@ -89,7 +137,7 @@ export function categoryMarkdown(category: Category): string {
       lines.push(`- [${md(v.product.name)}](${link}) (${kind}): ${md(toolSummary(v))}`);
     }
   }
-  lines.push('', markdownFooter(page(categoryUrl(category.id))));
+  lines.push('', markdownFooter(page(p.url)));
   return lines.join('\n');
 }
 

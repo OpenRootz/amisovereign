@@ -2,7 +2,7 @@ id: minimax-api-platform
 name: MiniMax API Platform
 brands: [MiniMax Open Platform, MiniMax API]
 categories: [ai]
-types: [ai-models]
+types: [ai-model-api]
 kind: service
 operator: nanonoble
 website: https://platform.minimax.io

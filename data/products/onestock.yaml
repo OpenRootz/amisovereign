@@ -1,9 +1,7 @@
 id: onestock
 name: OneStock
-categories:
-  - ecommerce
-types:
-  - order-management
+categories: [product-data]
+types: [enterprise-order-management]
 kind: service
 operator: onestock-sas
 website: https://www.onestock-retail.com

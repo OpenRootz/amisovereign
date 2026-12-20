@@ -1,0 +1,25 @@
+id: matrix-org
+name: Matrix.org
+categories: [messaging]
+types: [messenger]
+kind: service
+operator: matrix-org-foundation
+website: https://matrix.org
+description: Public homeserver of the Matrix network for encrypted chat and calls.
+hosting: []
+dependencies:
+  - org: upcloud
+    role: hosting
+    data: content
+    sources: [{ url: "https://matrix.org/legal/privacy-notice/", updated_at: 2026-12-20 }]
+encryption: e2e
+open_source: full
+self_hostable: true
+data_export: unknown
+related: [synapse]
+notes: "Element runs the homeserver for the Foundation, mostly in data centres of Mythic Beasts and partly at UpCloud; no countries are stated. Messages in shared rooms are copied to the other homeservers taking part, anywhere in the world."
+sources:
+  - url: https://matrix.org/legal/privacy-notice/
+    updated_at: 2026-12-20
+  - url: https://matrix.org/legal/terms-and-conditions/
+    updated_at: 2026-12-20

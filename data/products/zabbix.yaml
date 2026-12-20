@@ -1,0 +1,21 @@
+id: zabbix
+name: "Zabbix"
+categories: [monitoring]
+types: [observability]
+kind: software
+operator: zabbix-sia
+website: https://www.zabbix.com/
+description: "Open-source monitoring software for networks, servers, cloud services and applications."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: AGPL-3.0
+self_hostable: true
+data_export: unknown
+related: [zabbix-cloud]
+sources:
+  - url: https://www.zabbix.com/license
+    updated_at: 2026-12-20
+  - url: https://www.zabbix.com/about
+    updated_at: 2026-12-20

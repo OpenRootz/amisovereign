@@ -1,0 +1,18 @@
+id: nordname
+name: NordName
+categories: [dns]
+types: [domain-registrar]
+kind: service
+operator: c-soft-oy
+website: https://nordname.com
+description: Finnish ICANN-accredited domain registrar with Anycast DNS and web hosting.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "The site names C-Soft Oy as the legal name, with a Finnish address. It names no data storage location and no sub-processors."
+sources:
+  - url: https://nordname.com/
+    updated_at: 2026-12-20

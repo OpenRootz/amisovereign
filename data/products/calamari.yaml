@@ -1,0 +1,26 @@
+id: calamari
+name: Calamari
+categories: [hr, scheduling]
+types: [hr-suite, time-tracking]
+kind: service
+operator: calamari-sp-z-o-o-sp-k
+website: https://www.calamari.io
+description: HR and time-tracking platform for time off, attendance, scheduling and performance reviews.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.calamari.io/security
+        updated_at: 2026-12-20
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The security page says the apps are hosted on Amazon Web Services without naming a region."
+sources:
+  - url: https://www.calamari.io/security
+    updated_at: 2026-12-20
+  - url: https://www.calamari.io/terms-of-use
+    updated_at: 2026-12-20

@@ -2,7 +2,7 @@ id: websale
 name: WEBSALE
 brands: [WEBSALE Shopsystem, WEBSALE B2B Commerce]
 categories: [ecommerce]
-types: [enterprise-shop]
+types: [enterprise-shop, b2b-commerce]
 kind: service
 operator: websale-ag
 website: https://www.websale.de

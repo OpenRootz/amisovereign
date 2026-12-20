@@ -1,0 +1,21 @@
+id: vimesoft
+name: Vimesoft
+brands: [VimeSpace, VimeLXP]
+categories: [video, education]
+types: [video-meetings, learning-management]
+kind: service
+operator: vimesoft-as
+website: https://www.vimesoft.com/en
+description: "Secure messaging, video conferencing and learning platforms for organisations, with private cloud, hybrid or on-premise options."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Offered as private cloud, hybrid or on-premise installation."
+sources:
+  - url: https://www.vimesoft.com/en/about-us
+    updated_at: 2026-12-20
+  - url: https://www.vimesoft.com/en/terms-of-use
+    updated_at: 2026-12-20

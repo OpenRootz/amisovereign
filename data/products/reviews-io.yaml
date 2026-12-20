@@ -1,9 +1,7 @@
 id: reviews-io
 name: REVIEWS.io
-categories:
-  - marketing
-types:
-  - customer-reviews
+categories: [reviews]
+types: [customer-reviews, product-reviews]
 kind: service
 operator: reviews-io-2020-gmbh
 website: https://www.reviews.io

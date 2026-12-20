@@ -1,0 +1,26 @@
+id: dmarctrust
+name: DMARCTrust
+categories: [email-security]
+types: [dmarc]
+kind: service
+operator: flgxpl
+website: https://www.dmarctrust.com
+description: "DMARC monitoring and reporting service for email senders."
+hosting: []
+dependencies:
+  - org: ovhcloud
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.dmarctrust.com/tos
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The terms name OVH as the hosting provider and say data may be processed in various jurisdictions where service providers operate. The cited sources state no storage country. The terms also name Google Analytics, Google Ads, Sentry, Cloudflare and Stripe as service providers, but the list is introduced as not limited to those."
+sources:
+  - url: https://www.dmarctrust.com/tos
+    updated_at: 2026-12-20
+  - url: https://www.dmarctrust.com/
+    updated_at: 2026-12-20

@@ -1,9 +1,7 @@
 id: subbly
 name: Subbly
-categories:
-  - payments
-types:
-  - subscription-billing
+categories: [billing, ecommerce]
+types: [subscription-billing, shop-subscriptions]
 kind: service
 operator: subbly-limited
 website: https://subbly.co

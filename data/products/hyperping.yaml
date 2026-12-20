@@ -1,0 +1,35 @@
+id: hyperping
+name: Hyperping
+categories: [monitoring]
+types: [uptime-monitoring]
+kind: service
+operator: hyperping-sas
+website: https://hyperping.com
+description: Uptime monitoring and status page service.
+hosting: [DE]
+dependencies:
+  - org: digitalocean
+    role: hosting
+    data: content
+    sources: [{ url: https://hyperping.com/subprocessors, updated_at: 2026-12-20 }]
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://hyperping.com/subprocessors, updated_at: 2026-12-20 }]
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources: [{ url: https://hyperping.com/subprocessors, updated_at: 2026-12-20 }]
+  - org: twilio
+    role: other
+    data: content
+    notes: SMS and phone call alerts.
+    sources: [{ url: https://hyperping.com/subprocessors, updated_at: 2026-12-20 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The sub-processor list gives DigitalOcean's location as EU (Frankfurt, Germany) for main cloud hosting, managed databases and object storage. AWS is listed as global, with primary EU and US regions."
+sources:
+  - url: https://hyperping.com/subprocessors
+    updated_at: 2026-12-20

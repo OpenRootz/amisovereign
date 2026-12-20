@@ -1,0 +1,27 @@
+id: wooclap
+name: Wooclap
+categories: [education, design]
+types: [classroom-tools, presentations]
+kind: service
+operator: wooclap-sa
+website: https://www.wooclap.com
+description: Interactive presentation and polling platform for classrooms, training sessions and events, with quizzes, word clouds and surveys.
+hosting: [FR, US]
+hosting_mode: customer-choice
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.wooclap.com/en/gdpr/
+        updated_at: 2026-12-20
+notes: "Customers choose between Paris and Oregon."
+sources:
+  - url: https://www.wooclap.com/en/trust-center/
+    updated_at: 2026-12-20
+  - url: https://www.wooclap.com/en/gdpr/
+    updated_at: 2026-12-20

@@ -1,0 +1,34 @@
+id: uptimerobot
+name: UptimeRobot
+categories: [monitoring]
+types: [uptime-monitoring]
+kind: service
+operator: uptimerobot-s-r-o
+website: https://uptimerobot.com
+description: Uptime monitoring service with alerts and status pages.
+hosting: [EU, US]
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    sources: [{ url: https://uptimerobot.com/dpa/, updated_at: 2026-12-20 }]
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://uptimerobot.com/dpa/, updated_at: 2026-12-20 }]
+  - org: digitalocean
+    role: hosting
+    data: content
+    sources: [{ url: https://uptimerobot.com/dpa/, updated_at: 2026-12-20 }]
+  - org: limestone-networks-inc
+    role: hosting
+    data: content
+    sources: [{ url: https://uptimerobot.com/dpa/, updated_at: 2026-12-20 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The DPA gives the primary location as the European Union and the secondary location as the United States, with data centres operated by the sub-processors AWS, Digital Ocean, Hetzner and Limestone Networks."
+sources:
+  - url: https://uptimerobot.com/dpa/
+    updated_at: 2026-12-20

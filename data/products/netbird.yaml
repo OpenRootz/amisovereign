@@ -1,0 +1,39 @@
+id: netbird
+name: NetBird
+categories: [security]
+types: [mesh-vpn]
+kind: service
+operator: netbird-gmbh
+website: https://netbird.io
+description: Private mesh network service and open-source WireGuard-based network software from NetBird GmbH.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://netbird.io/privacy
+        updated_at: 2026-12-20
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    sources:
+      - url: https://netbird.io/privacy
+        updated_at: 2026-12-20
+  - org: okta
+    role: other
+    data: metadata
+    sources:
+      - url: https://netbird.io/privacy
+        updated_at: 2026-12-20
+encryption: transport
+open_source: full
+license: BSD-3-Clause
+self_hostable: true
+data_export: unknown
+notes: "The privacy policy says 'We process your personal data in the EU/EEA' and that AWS data 'are only processed on servers in the EU/EEA'. It also lists Auth0 (owned by Okta), Cloudflare, HubSpot, Reddit and OpenAI with US locations and names no single storage region for the managed service. Repository licences are BSD-3-Clause, with the management, signal and relay directories under AGPL-3.0."
+sources:
+  - url: https://netbird.io/privacy
+    updated_at: 2026-12-20
+  - url: https://github.com/netbirdio/netbird
+    updated_at: 2026-12-20

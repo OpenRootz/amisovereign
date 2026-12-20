@@ -1,0 +1,20 @@
+id: klaxoon
+name: Klaxoon
+categories: [design]
+types: [whiteboard]
+kind: service
+hosting: []
+dependencies: []
+operator: wrike
+website: https://klaxoon.com
+description: Klaxoon is a hosted collaboration and whiteboard platform for meetings, workshops and classrooms.
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Eligible customers can have their workspaces stored in a data centre in the European Union."
+sources:
+  - url: https://klaxoon.com/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://klaxoon.com/
+    updated_at: 2026-12-20

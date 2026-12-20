@@ -1,0 +1,21 @@
+id: xelos
+name: XELOS
+categories: [knowledge]
+types: [employee-app, wiki]
+kind: service
+operator: blueend-ag
+website: https://xelos.net
+description: German intranet and employee platform that can run in the cloud or on the customer's own infrastructure.
+hosting: [DE]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "The cloud option is run by the XELOS team in German data centres. Customers can also run XELOS on their own infrastructure."
+sources:
+  - url: https://xelos.net/de/warum-xelos/flex-hosting/
+    updated_at: 2026-12-20
+  - url: https://xelos.net/de/impressum/
+    updated_at: 2026-12-20

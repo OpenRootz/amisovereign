@@ -1,0 +1,26 @@
+id: fleep
+name: Fleep
+categories: [messaging]
+types: [team-chat]
+kind: service
+operator: fleep-technologies
+website: https://fleep.io
+description: Team chat service operated by Fleep Technologies OÜ.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://fleep.io/terms
+        updated_at: 2026-12-20
+notes: "The terms name Amazon Web Services as an example of the providers used. They do not state where data is stored."
+sources:
+  - url: https://fleep.io/terms
+    updated_at: 2026-12-20
+  - url: https://fleep.io/home
+    updated_at: 2026-12-20

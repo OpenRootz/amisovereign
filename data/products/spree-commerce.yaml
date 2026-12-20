@@ -1,7 +1,7 @@
 id: spree-commerce
 name: Spree Commerce
 categories: [ecommerce]
-types: [online-shop, enterprise-shop]
+types: [headless-commerce, online-shop]
 kind: software
 operator: vendo-connect
 website: https://spreecommerce.org

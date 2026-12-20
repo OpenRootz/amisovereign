@@ -1,0 +1,20 @@
+id: spotify
+name: Spotify
+categories: [streaming]
+types: [music-streaming]
+kind: service
+operator: spotify-ab
+website: https://www.spotify.com
+description: Music and podcast streaming service run by Spotify AB, a Swedish subsidiary of a Luxembourg-incorporated group.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names no cloud provider, data centre or storage country. It says data may be processed in countries whose data protection laws may be less strict than EU/EEA law, and that transfers outside the EU/EEA use standard contractual clauses or adequacy decisions. Spotify AB is named as the controller."
+sources:
+  - url: https://www.spotify.com/legal/privacy-policy/
+    updated_at: 2026-12-20
+  - url: https://www.spotify.com/legal/end-user-agreement/
+    updated_at: 2026-12-20

@@ -1,6 +1,7 @@
 id: qgenda
 name: QGenda
-categories: [healthcare, hr]
+categories: [hr]
+types: [shift-planning]
 kind: service
 operator: qgenda
 website: https://www.qgenda.com

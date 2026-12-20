@@ -1,0 +1,17 @@
+id: mbin
+name: "Mbin"
+categories: [social]
+types: [social-network]
+kind: software
+website: https://joinmbin.org/
+description: "Federated content aggregator, voting, discussion and microblogging platform."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+notes: "Developed as a community project; the project names no legal entity."
+sources:
+  - url: https://joinmbin.org/
+    updated_at: 2026-12-20

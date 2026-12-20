@@ -1,8 +1,8 @@
 id: west-cn
 name: West.cn (西部数码)
 brands: [West263, 西部数码]
-categories: [hosting, dns]
-types: [web-hosting, domain-registrar, servers]
+categories: [hosting, servers, dns]
+types: [web-hosting, servers, domain-registrar]
 kind: service
 operator: chengdu-xiwei-digital-technology
 website: https://www.west.cn

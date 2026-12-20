@@ -1,8 +1,8 @@
 id: oracle-eloqua
 name: Oracle Eloqua
 brands: [Eloqua, Oracle Marketing Cloud Eloqua]
-categories: [marketing, email-sending]
-types: [marketing-automation, newsletter]
+categories: [marketing]
+types: [b2b-marketing-automation]
 kind: service
 operator: oracle
 website: https://www.oracle.com/marketingcloud/

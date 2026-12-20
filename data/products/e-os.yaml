@@ -1,0 +1,20 @@
+id: e-os
+name: /e/OS
+categories: [devices]
+types: [mobile-os]
+kind: software
+operator: e-foundation
+website: https://e.foundation/e-os/
+description: De-Googled Android-based mobile operating system developed by the e Foundation.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+notes: "Open source Android system without Google services. A free Murena Workspace account is optional."
+sources:
+  - url: https://e.foundation/e-os/
+    updated_at: 2026-12-20
+  - url: https://e.foundation/legal-notice/
+    updated_at: 2026-12-20

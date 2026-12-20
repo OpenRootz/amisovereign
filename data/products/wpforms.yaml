@@ -2,7 +2,7 @@ id: wpforms
 name: WPForms
 brands: [WPForms Lite]
 categories: [forms]
-types: [wp-forms]
+types: [form-builder]
 extends: [wordpress]
 kind: software
 operator: awesome-motive

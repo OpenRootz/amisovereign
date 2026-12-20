@@ -1,0 +1,28 @@
+id: vectera
+name: Vectera
+categories: [video]
+types: [video-meetings]
+kind: service
+operator: vectera-bv
+website: https://go.vectera.com/
+description: "Scheduling and branded video meeting platform for customer-facing teams."
+hosting: [BE]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://go.vectera.com/security
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Application and database run on Google Cloud in St. Ghislain, Belgium."
+sources:
+  - url: https://go.vectera.com/
+    updated_at: 2026-12-20
+  - url: https://go.vectera.com/security
+    updated_at: 2026-12-20
+  - url: https://www.vectera.com/policies/terms-of-service/
+    updated_at: 2026-12-20

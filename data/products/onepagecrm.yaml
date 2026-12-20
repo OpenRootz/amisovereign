@@ -1,0 +1,26 @@
+id: onepagecrm
+name: OnePageCRM
+categories: [crm]
+types: [crm]
+kind: service
+operator: novus-via-limited
+website: https://www.onepagecrm.com
+description: "Action-focused CRM for small businesses."
+hosting: [US, IE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.onepagecrm.com/security-2/
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The security page says the service uses AWS servers in North Virginia, U.S., and Dublin, Ireland. Customers can choose the AWS region for attachments."
+sources:
+  - url: https://www.onepagecrm.com/security-2/
+    updated_at: 2026-12-20
+  - url: https://www.onepagecrm.com/privacy/
+    updated_at: 2026-12-20

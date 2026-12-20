@@ -1,0 +1,18 @@
+id: ciphernotes
+name: CipherNotes
+categories: [knowledge]
+types: [notes]
+kind: software
+website: https://cipherapps.github.io/
+description: Offline Android notes and checklists app with per-note AES-256-GCM encryption.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT
+self_hostable: false
+data_export: unknown
+notes: "The project names no legal entity. Notes stay on the device; the app has no internet permission."
+sources:
+  - url: https://cipherapps.github.io/
+    updated_at: 2026-12-20

@@ -1,8 +1,8 @@
 id: advanced-hosting
 name: Advanced Hosting
 brands: [Advanced Hosters]
-categories: [hosting]
-types: [servers, colocation, cdn]
+categories: [servers, cdn]
+types: [dedicated-servers, colocation, cdn]
 kind: service
 operator: advanced-hosters-bv
 website: https://advancedhosting.com

@@ -2,10 +2,8 @@ id: xtm-cloud
 name: XTM Cloud
 brands:
   - XTM
-categories:
-  - translation
-types:
-  - translation-management
+categories: [translation]
+types: [cat-tools]
 kind: service
 operator: xtm-international-ltd
 website: https://xtm.ai

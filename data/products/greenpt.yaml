@@ -1,0 +1,30 @@
+id: greenpt
+name: GreenPT
+categories: [ai]
+types: [ai-assistant, ai-model-api]
+kind: service
+operator: greenpt-bv
+website: https://www.greenpt.com
+description: AI chat and model API that states it hosts personal data in EU data centres.
+hosting: [FR, FI, DE]
+dependencies:
+  - org: scaleway
+    role: hosting
+    data: content
+    sources:
+      - { url: https://www.greenpt.com/privacy-policy, updated_at: 2026-12-20 }
+  - org: melious-ai-gmbh
+    role: ai
+    data: content
+    sources:
+      - { url: https://www.greenpt.com/privacy-policy, updated_at: 2026-12-20 }
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy states that GreenPT hosts all personal data exclusively in EU data centres in France, Finland and Germany. It names Verda, Geometric, Melious, TensorX and Inceptron as model hosting partners, and Neuralwatt for requests sent to the optional US endpoint only, which is outside the EU."
+sources:
+  - url: https://www.greenpt.com/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://www.greenpt.com/
+    updated_at: 2026-12-20

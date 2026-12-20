@@ -1,0 +1,20 @@
+id: pixelfed
+name: Pixelfed
+categories: [social]
+types: [social-network]
+kind: software
+website: https://pixelfed.org/
+description: Open-source, self-hostable photo-sharing social network server.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: AGPL-3.0
+self_hostable: true
+data_export: unknown
+notes: "Open source photo sharing software for the Fediverse. Individual servers are run by separate operators."
+sources:
+  - url: https://github.com/pixelfed/pixelfed
+    updated_at: 2026-12-20
+  - url: https://pixelfed.org/
+    updated_at: 2026-12-20

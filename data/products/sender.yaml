@@ -1,6 +1,6 @@
 id: sender
 name: Sender
-categories: [email-sending]
+categories: [newsletters, developer-apis]
 types: [newsletter, transactional-email]
 kind: service
 operator: uab-sender

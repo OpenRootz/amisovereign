@@ -1,6 +1,6 @@
 id: proton-pass
 name: "Proton Pass"
-categories: [identity]
+categories: [passwords]
 types: [password-manager]
 kind: service
 operator: proton-ag

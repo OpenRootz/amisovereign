@@ -1,0 +1,17 @@
+id: myinvestor
+name: MyInvestor
+categories: [banking]
+types: [consumer-banking]
+kind: service
+operator: myinvestor-banco-sa
+website: https://myinvestor.es
+description: "Spanish bank (entidad de credito) offering accounts and investment services."
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+sources:
+  - url: https://myinvestor.es/legal/informacion-legal
+    updated_at: 2026-12-20

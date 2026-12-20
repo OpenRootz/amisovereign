@@ -1,9 +1,7 @@
 id: matecat
 name: Matecat
-categories:
-  - translation
-types:
-  - translation-management
+categories: [translation]
+types: [cat-tools]
 kind: software
 operator: translated
 website: https://www.matecat.com

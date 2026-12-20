@@ -1,7 +1,7 @@
 id: turbosmtp
 name: turboSMTP
 brands: [serversmtp]
-categories: [email-sending]
+categories: [developer-apis]
 types: [transactional-email]
 kind: service
 operator: edisplay-srl

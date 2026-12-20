@@ -1,7 +1,7 @@
 id: dtdc
 name: "DTDC"
 brands: [DTDC Express, My DTDC]
-categories: [shipping]
+categories: [parcel-delivery]
 types: [parcel-carrier]
 kind: service
 operator: dtdc-express

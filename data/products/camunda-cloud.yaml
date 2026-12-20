@@ -1,0 +1,32 @@
+id: camunda-cloud
+name: Camunda Cloud
+categories: [automation]
+types: [workflow-automation]
+kind: service
+operator: camunda-services-gmbh
+website: https://camunda.com/
+description: "Hosted process orchestration platform for BPMN workflows and agentic orchestration."
+hosting: [BE, DE, IE, FR, GB, US, CA, SG, AU]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://docs.camunda.io/docs/reference/regions/", updated_at: 2026-12-20 }]
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://docs.camunda.io/docs/reference/regions/", updated_at: 2026-12-20 }]
+related: [camunda-platform]
+notes: "Customers choose a Google Cloud or AWS region when they create a cluster. Secondary backups can go to a neighbouring region, among them Taiwan and Indonesia."
+hosting_mode: customer-choice
+sources:
+  - url: https://docs.camunda.io/docs/reference/regions/
+    updated_at: 2026-12-20
+  - url: https://legal.camunda.com/privacy-and-data-protection
+    updated_at: 2026-12-20
+  - url: https://camunda.com/legal/imprint/
+    updated_at: 2026-12-20

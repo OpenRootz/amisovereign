@@ -1,11 +1,7 @@
 id: zilliz-cloud
 name: Zilliz Cloud
-categories:
-  - hosting
-  - ecommerce
-types:
-  - app-database
-  - site-search
+categories: [cloud]
+types: [vector-database]
 kind: service
 operator: zilliz-inc
 website: https://zilliz.com

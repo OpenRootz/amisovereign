@@ -1,0 +1,39 @@
+id: ipregistry
+name: Ipregistry
+categories: [maps]
+types: [ip-geolocation]
+kind: service
+operator: elaunira-sarl
+website: https://ipregistry.co
+description: IP address geolocation and threat-data API.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    sources:
+      - url: https://ipregistry.co/service-providers
+        updated_at: 2026-12-20
+  - org: oracle
+    role: hosting
+    data: content
+    notes: Listed as a cloud provider for API regions outside the European Union.
+    sources:
+      - url: https://ipregistry.co/service-providers
+        updated_at: 2026-12-20
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources:
+      - url: https://ipregistry.co/service-providers
+        updated_at: 2026-12-20
+notes: "The service-providers page lists Hetzner for 'API regions in the European Union and the United States' and Oracle Cloud Infrastructure and HostHatch for 'API regions outside the European Union'. It says requests to the EU base URL 'are answered by servers located in the European Union'."
+sources:
+  - url: https://ipregistry.co/service-providers
+    updated_at: 2026-12-20
+  - url: https://ipregistry.co/terms
+    updated_at: 2026-12-20

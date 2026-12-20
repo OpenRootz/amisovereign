@@ -1,0 +1,50 @@
+id: crolabs
+name: CROLabs
+categories: [analytics]
+types: [ab-testing]
+kind: service
+operator: void-one-technologies-gmbh
+website: https://crolabs.com
+description: A/B testing and experimentation platform with visual editor, personalization and analytics, sold as SaaS.
+hosting: [DE]
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    notes: "Listed as hosting and cloud infrastructure provider in the DPA sub-processor appendix, location Germany."
+    sources:
+      - url: https://crolabs.com/dpa/
+        updated_at: 2026-12-20
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Listed as hosting and cloud infrastructure provider in the DPA sub-processor appendix, location EU (e.g. Germany, Ireland)."
+    sources:
+      - url: https://crolabs.com/dpa/
+        updated_at: 2026-12-20
+  - org: digitalocean
+    role: hosting
+    data: content
+    notes: "Listed as hosting and cloud infrastructure provider in the DPA sub-processor appendix, location EU (e.g. Germany)."
+    sources:
+      - url: https://crolabs.com/dpa/
+        updated_at: 2026-12-20
+  - org: cloudflare
+    role: cdn
+    data: content
+    notes: "Listed as CDN and security (WAF) provider in the DPA sub-processor appendix."
+    sources:
+      - url: https://crolabs.com/dpa/
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The DPA lists Hetzner in Germany, and AWS and DigitalOcean in the EU with Germany as an example."
+sources:
+  - url: https://crolabs.com/dpa/
+    updated_at: 2026-12-20
+  - url: https://crolabs.com/privacy/
+    updated_at: 2026-12-20
+  - url: https://crolabs.com/imprint/
+    updated_at: 2026-12-20

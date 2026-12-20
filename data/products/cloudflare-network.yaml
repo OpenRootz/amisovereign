@@ -1,7 +1,7 @@
 id: cloudflare-network
 name: Cloudflare CDN and Workers
 brands: [Cloudflare CDN, Cloudflare Workers]
-categories: [hosting, security]
+categories: [cdn, cloud]
 types: [cdn, ddos-protection, app-platform]
 kind: service
 operator: cloudflare

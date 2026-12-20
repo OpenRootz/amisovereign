@@ -1,0 +1,20 @@
+id: alugha
+name: alugha
+categories: [streaming]
+types: [video-hosting, video-platform]
+kind: service
+operator: alugha-gmbh
+website: https://alugha.com/
+description: Business video hosting and multilingual video distribution platform run from Mannheim, Germany.
+hosting: [EU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site says the platform is hosted in the EU, without naming a country, data centre or hosting provider. The privacy policy names no video or storage hosting provider; it names Google and Apple only as sign-in services."
+sources:
+  - url: https://alugha.com/
+    updated_at: 2026-12-20
+  - url: https://alugha.com/privacy
+    updated_at: 2026-12-20

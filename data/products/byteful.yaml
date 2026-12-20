@@ -1,0 +1,20 @@
+id: byteful
+name: Byteful
+brands: [Ping Proxies]
+categories: [servers]
+kind: service
+operator: ping-technology-labs-ltd
+website: https://byteful.com
+description: Proxy service for web scraping and AI agents, with residential, ISP, datacentre and mobile proxies. Not a VPN.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site states that Ping was rebranded as Byteful in 2026. The privacy policy says information may be transferred to and processed in other countries and does not name a storage location."
+sources:
+  - url: https://byteful.com/
+    updated_at: 2026-12-20
+  - url: https://byteful.com/privacy-policy
+    updated_at: 2026-12-20

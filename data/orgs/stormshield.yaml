@@ -1,0 +1,14 @@
+id: stormshield
+name: "Stormshield"
+country: "FR"
+kind: company
+owners:
+  - org: airbus
+    share: "100% (through Airbus Defence and Space Cyber Programmes)"
+website: https://www.stormshield.com
+notes: "Formed from Arkoon and Netasq, which Airbus Defence and Space acquired in 2012."
+sources:
+  - url: https://www.stormshield.com/legal/
+    updated_at: 2026-12-20
+  - url: https://www.stormshield.com/enterprise/about-us/
+    updated_at: 2026-12-20

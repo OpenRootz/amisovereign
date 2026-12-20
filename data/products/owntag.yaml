@@ -1,0 +1,27 @@
+id: owntag
+name: owntag
+categories: [analytics]
+types: [tag-management]
+kind: service
+operator: owntag-gmbh
+website: https://www.owntag.eu
+description: Hosted server-side Google Tag Manager containers with a command-line tool and templates.
+hosting: [EU]
+dependencies:
+  - org: scaleway
+    role: hosting
+    data: content
+    notes: "The privacy policy says owntag uses Scaleway to host the server-side GTM containers."
+    sources:
+      - url: https://www.owntag.eu/privacy
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Server-side Google Tag Manager containers run at Scaleway on European infrastructure."
+sources:
+  - url: https://www.owntag.eu/privacy
+    updated_at: 2026-12-20
+  - url: https://www.owntag.eu/impressum
+    updated_at: 2026-12-20

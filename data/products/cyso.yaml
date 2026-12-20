@@ -1,0 +1,18 @@
+id: cyso
+name: Cyso Cloud
+categories: [cloud]
+types: [cloud-platform, object-storage]
+kind: service
+operator: cyso
+website: https://cyso.com
+description: Dutch managed and self-service public cloud with Kubernetes and object storage.
+hosting: [NL, DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site says 'We own and operate our own networks and Cyso Cloud platform from datacenters in Amsterdam and Frankfurt'. The cited pages name no sub-processors."
+sources:
+  - url: https://cyso.com/
+    updated_at: 2026-12-20

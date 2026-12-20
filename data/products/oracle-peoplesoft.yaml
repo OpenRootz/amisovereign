@@ -1,7 +1,7 @@
 id: oracle-peoplesoft
 name: Oracle PeopleSoft
 categories: [erp, hr]
-types: [erp, hr-suite]
+types: [erp-enterprise, enterprise-hcm]
 kind: software
 operator: oracle
 website: https://www.oracle.com/applications/peoplesoft/

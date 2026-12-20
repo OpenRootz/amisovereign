@@ -1,0 +1,28 @@
+id: ovpn
+name: OVPN
+categories: [vpn]
+types: [consumer-vpn]
+kind: service
+operator: ovpn-inc
+website: https://www.ovpn.com
+description: "Consumer VPN service run on company-owned bare-metal servers."
+hosting: []
+dependencies:
+  - org: zendesk
+    role: support
+    data: content
+    sources:
+      - url: https://www.ovpn.com/en/privacy-notice
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy notice says the account and VPN services run in the EU and the United States, and that account data may be moved to servers elsewhere."
+sources:
+  - url: https://www.ovpn.com/en/privacy-notice
+    updated_at: 2026-12-20
+  - url: https://www.ovpn.com/en/tos
+    updated_at: 2026-12-20
+  - url: https://www.ovpn.com/
+    updated_at: 2026-12-20

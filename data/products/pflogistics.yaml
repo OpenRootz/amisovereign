@@ -1,6 +1,6 @@
 id: pflogistics
 name: "PFLogistics"
-categories: [shipping]
+categories: [parcel-delivery]
 types: [parcel-carrier]
 kind: service
 operator: parcel-freight-logistics

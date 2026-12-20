@@ -2,10 +2,8 @@ id: tacton-cpq
 name: Tacton CPQ
 brands:
   - Tacton
-categories:
-  - crm
-types:
-  - cpq
+categories: [crm]
+types: [cpq, product-configurator]
 kind: service
 operator: tacton-systems-ab
 website: https://www.tacton.com

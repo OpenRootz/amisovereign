@@ -1,9 +1,7 @@
 id: sitevision
 name: Sitevision
-categories:
-  - cms
-types:
-  - cms
+categories: [cms]
+types: [enterprise-cms, cms]
 kind: software
 operator: sitevision-ab
 website: https://sitevision.net/sv/

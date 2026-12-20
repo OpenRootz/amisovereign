@@ -1,7 +1,7 @@
 id: paysafe
 name: Paysafe
 categories: [payments]
-types: [payment-gateway]
+types: [payment-gateway, payment-method]
 kind: service
 operator: paysafe
 website: https://www.paysafe.com

@@ -1,9 +1,7 @@
 id: fastspring
 name: FastSpring
-categories:
-  - payments
-types:
-  - subscription-billing
+categories: [billing]
+types: [merchant-of-record, subscription-billing]
 kind: service
 operator: bright-market-llc
 website: https://fastspring.com

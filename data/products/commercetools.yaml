@@ -1,7 +1,7 @@
 id: commercetools
 name: commercetools
 categories: [ecommerce]
-types: [enterprise-shop]
+types: [headless-commerce]
 kind: service
 operator: commercetools-gmbh
 website: https://commercetools.com

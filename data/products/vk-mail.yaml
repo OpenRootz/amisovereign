@@ -1,7 +1,7 @@
 id: vk-mail
 name: VK Mail
 categories: [mailbox]
-types: [email-provider]
+types: [email-provider, business-email]
 kind: service
 operator: vk-company
 website: https://mail.ru

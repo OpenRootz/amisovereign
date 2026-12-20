@@ -1,0 +1,26 @@
+id: ninox
+name: Ninox
+categories: [project-management]
+types: [nocode-database]
+kind: service
+operator: ninox-software-gmbh
+website: https://ninox.com
+description: "No-code database and app platform for building business software."
+hosting: [DE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://ninox.com/en/legal-notices/privacy
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Ninox 4 is hosted at the AWS data centre in Frankfurt."
+sources:
+  - url: https://ninox.com/en/legal-notices/privacy
+    updated_at: 2026-12-20
+  - url: https://ninox.com
+    updated_at: 2026-12-20

@@ -1,0 +1,23 @@
+id: eset-home-security-premium
+name: ESET HOME Security Premium
+brands: [ESET Smart Security Premium]
+categories: [vpn]
+types: [consumer-antivirus]
+kind: software
+operator: eset-spol-s-r-o
+website: https://www.eset.com/int/home/smart-security-premium/
+description: Consumer antivirus suite from ESET, activated through an ESET HOME account.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy for the home products names ESET, spol. s r.o. in Bratislava as controller. It names no data centre or storage country. Activation requires an ESET HOME account."
+sources:
+  - url: https://www.eset.com/int/home/smart-security-premium/
+    updated_at: 2026-12-20
+  - url: https://www.eset.com/us/policy-hub/privacy/
+    updated_at: 2026-12-20
+  - url: https://help.eset.com/home_eset/en-US/privacy_policy.html
+    updated_at: 2026-12-20

@@ -1,0 +1,21 @@
+id: tryton
+name: Tryton
+categories: [erp]
+types: [erp]
+kind: software
+operator: tryton-foundation
+website: https://www.tryton.org
+description: Open-source ERP and business application platform with a three-tier architecture on PostgreSQL, run on your own servers.
+hosting: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+dependencies: []
+sources:
+  - url: https://www.tryton.org/
+    updated_at: 2026-12-20
+  - url: https://www.tryton.org/foundation
+    updated_at: 2026-12-20
+  - url: https://www.tryton.org/download
+    updated_at: 2026-12-20

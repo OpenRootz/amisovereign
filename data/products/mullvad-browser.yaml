@@ -1,0 +1,20 @@
+id: mullvad-browser
+name: Mullvad Browser
+categories: [devices]
+types: [web-browser]
+kind: software
+operator: tor-project
+website: https://mullvad.net/en/browser
+description: Privacy-focused web browser developed by the Tor Project in collaboration with Mullvad VPN.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+notes: "Mullvad's browser page says the browser is open-source and free of charge and that telemetry was removed. Wikipedia says the Tor Project and Mullvad agreed in April 2023 that Tor Browser developers would create the Mullvad Browser."
+sources:
+  - url: https://mullvad.net/en/browser
+    updated_at: 2026-12-20
+  - url: https://en.wikipedia.org/wiki/The_Tor_Project
+    updated_at: 2026-12-20

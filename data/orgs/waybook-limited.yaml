@@ -1,0 +1,11 @@
+id: waybook-limited
+name: Waybook Limited
+country: GB
+kind: company
+website: https://www.waybook.com
+notes: "Company registered in England and Wales under number 12185759, named in the terms of service and privacy policy as the provider of Waybook."
+sources:
+  - url: https://www.waybook.com/terms
+    updated_at: 2026-12-20
+  - url: https://www.waybook.com/privacy
+    updated_at: 2026-12-20

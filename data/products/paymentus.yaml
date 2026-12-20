@@ -1,6 +1,6 @@
 id: paymentus
 name: Paymentus
-categories: [payments]
+categories: [billing]
 types: [bill-presentment]
 kind: service
 operator: paymentus-holdings

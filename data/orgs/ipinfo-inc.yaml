@@ -1,0 +1,9 @@
+id: ipinfo-inc
+name: IPinfo Inc.
+country: US
+kind: company
+website: https://ipinfo.io
+notes: "Named in the data processing agreement with a Seattle address. No owner is stated in the cited sources."
+sources:
+  - url: https://ipinfo.io/legal/data-processing-agreement
+    updated_at: 2026-12-20

@@ -1,7 +1,7 @@
 id: imperva
 name: Imperva
 brands: [Incapsula]
-categories: [security]
+categories: [cdn, security]
 types: [ddos-protection, captcha]
 kind: service
 operator: imperva

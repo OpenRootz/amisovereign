@@ -1,0 +1,24 @@
+id: proxmox-ve
+name: Proxmox VE
+brands: [Proxmox Virtual Environment]
+categories: [servers]
+types: [virtualization]
+kind: software
+operator: proxmox-server-solutions
+website: https://www.proxmox.com/en/products/proxmox-virtual-environment/overview
+description: Open-source server virtualisation and management platform from Proxmox Server Solutions.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: AGPL-3.0
+self_hostable: true
+data_export: unknown
+notes: "Licensed under the GNU Affero General Public License, version 3. Enterprise support is sold as a subscription."
+sources:
+  - url: https://www.proxmox.com/en/products/proxmox-virtual-environment/overview
+    updated_at: 2026-12-20
+  - url: https://www.proxmox.com/en/legal
+    updated_at: 2026-12-20
+  - url: https://pve.proxmox.com/wiki/Main_Page
+    updated_at: 2026-12-20

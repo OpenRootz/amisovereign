@@ -2,10 +2,8 @@ id: trados-enterprise
 name: Trados Enterprise
 brands:
   - RWS Language Cloud
-categories:
-  - translation
-types:
-  - translation-management
+categories: [translation]
+types: [cat-tools]
 kind: service
 operator: rws-holdings
 website: https://www.rws.com/language-weaver/trados-enterprise/

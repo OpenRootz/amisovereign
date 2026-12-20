@@ -1,0 +1,20 @@
+id: webmate
+name: webmate
+brands: [Testfabrik]
+categories: [developer]
+kind: service
+operator: testfabrik-consulting-solutions-ag
+website: https://webmate.io
+description: "Test automation and manual testing platform for enterprise web and mobile apps."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site says the platform is hosted in the EU, without a country."
+sources:
+  - url: https://webmate.io/legal/privacy
+    updated_at: 2026-12-20
+  - url: https://webmate.io/legal/imprint
+    updated_at: 2026-12-20

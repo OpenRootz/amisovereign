@@ -1,0 +1,21 @@
+id: eurovps
+name: EuroVPS
+categories: [servers, cloud]
+types: [servers, dedicated-servers, managed-cloud]
+kind: service
+operator: euclid-services-ltd
+website: https://www.eurovps.com
+description: Managed VPS, dedicated server and private cloud hosting on company-owned hardware.
+hosting: [GR, NL, CA]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The homepage says customers can choose Athens or Amsterdam and that the data then stays inside the European Union. The privacy policy names company hardware in Athens, Amsterdam and Toronto."
+sources:
+  - url: https://www.eurovps.com/
+    updated_at: 2026-12-20
+  - url: https://www.eurovps.com/privacy-policy/
+    updated_at: 2026-12-20

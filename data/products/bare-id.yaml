@@ -1,7 +1,7 @@
 id: bare-id
 name: Bare.ID
 categories: [identity]
-types: [login-sso]
+types: [workforce-sso]
 kind: service
 operator: bare-id
 website: https://www.bare.id

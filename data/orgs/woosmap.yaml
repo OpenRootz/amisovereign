@@ -1,0 +1,11 @@
+id: woosmap
+name: "Woosmap SAS"
+country: FR
+kind: company
+website: https://www.woosmap.com
+notes: "Registered in Montpellier, SIREN 983 770 405."
+sources:
+  - url: https://www.woosmap.com/en-gb/policies/legal
+    updated_at: 2026-12-20
+  - url: https://www.woosmap.com/en-gb/policies/terms-online
+    updated_at: 2026-12-20

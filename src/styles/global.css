@@ -1112,6 +1112,18 @@ input[type='radio']:disabled {
 .cat-items .opt {
   font-size: 0.86rem;
 }
+/* Categories without subcategories keep their checkbox in line with those that have a chevron. */
+.cat-expand-space {
+  flex: none;
+  width: 1.5rem;
+  margin-left: -0.35rem;
+}
+.cat-subs {
+  margin-left: 1.15rem !important;
+}
+.cat-subs .opt {
+  font-size: 0.83rem;
+}
 
 .active-cats {
   display: flex;

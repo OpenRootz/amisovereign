@@ -1,0 +1,17 @@
+id: vinted-go
+name: Vinted Go
+categories: [parcel-delivery]
+types: [parcel-pickup]
+kind: service
+operator: vinted-go-uab
+website: https://vintedgo.com
+description: "Parcel shipping service with drop-off points for senders."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://vintedgo.com/privacy-policy
+    updated_at: 2026-12-20

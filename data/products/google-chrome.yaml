@@ -1,0 +1,20 @@
+id: google-chrome
+name: Google Chrome
+categories: [devices]
+types: [web-browser]
+kind: software
+operator: google
+website: https://www.google.com/chrome/
+description: Web browser by Google for desktop and mobile, based on Chromium.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+self_hostable: true
+data_export: unknown
+notes: "The terms say most of the source code is available under open source licences (Chromium project); the executable code is under the Google terms."
+sources:
+  - url: https://www.google.com/intl/en/chrome/terms/
+    updated_at: 2026-12-20
+  - url: https://www.chromium.org/chromium-projects/
+    updated_at: 2026-12-20

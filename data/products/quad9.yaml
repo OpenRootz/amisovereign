@@ -1,0 +1,18 @@
+id: quad9
+name: "Quad9"
+categories: [dns]
+types: [public-dns]
+kind: service
+operator: quad9-foundation
+website: https://www.quad9.net
+description: "Public DNS resolver run by the Swiss Quad9 Foundation."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy (version 1.1, published June 24, 2026) states no country where query data is stored or processed and names no subprocessors. The footer lists Global Cyber Alliance, IBM and PCH as founding organisations without describing a processing role."
+sources:
+  - url: https://www.quad9.net/privacy/policy
+    updated_at: 2026-12-20

@@ -1,7 +1,7 @@
 id: postnl
 name: PostNL
 brands: [TNT (former brand)]
-categories: [shipping]
+categories: [parcel-delivery]
 types: [parcel-carrier]
 kind: service
 operator: postnl

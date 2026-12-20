@@ -2,6 +2,7 @@ id: pingdom
 name: Pingdom
 brands: [SolarWinds Pingdom]
 categories: [monitoring]
+types: [uptime-monitoring]
 kind: service
 operator: solarwinds
 website: https://www.pingdom.com

@@ -2,7 +2,7 @@ id: mistral-le-chat
 name: Mistral AI (Le Chat and API)
 brands: [Le Chat, Mistral AI Studio, Vibe]
 categories: [ai]
-types: [ai-assistant, ai-models]
+types: [ai-assistant, ai-model-api]
 kind: service
 operator: mistral-ai
 website: https://mistral.ai

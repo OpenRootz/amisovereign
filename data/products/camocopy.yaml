@@ -1,0 +1,30 @@
+id: camocopy
+name: CamoCopy
+categories: [ai]
+types: [ai-assistant]
+kind: service
+operator: restoflix-sarl
+website: https://www.camocopy.com
+description: AI chat and writing assistant with chats and uploads stored on EU servers.
+hosting: [EU]
+dependencies:
+  - org: openai
+    role: ai
+    data: content
+    sources:
+      - { url: https://www.camocopy.com/, updated_at: 2026-12-20 }
+  - org: anthropic
+    role: ai
+    data: content
+    sources:
+      - { url: https://www.camocopy.com/, updated_at: 2026-12-20 }
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site states that chats, files and images uploaded by users are encrypted and stored on servers located in the European Union. Optional Claude Sonnet and OpenAI models are processed by those providers when a user selects them. The site names no infrastructure provider for its own open-source models."
+sources:
+  - url: https://www.camocopy.com/
+    updated_at: 2026-12-20
+  - url: https://www.camocopy.com/policy/imprint
+    updated_at: 2026-12-20

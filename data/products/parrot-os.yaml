@@ -1,0 +1,19 @@
+id: parrot-os
+name: Parrot OS
+categories: [devices]
+types: [desktop-os]
+kind: software
+website: https://parrotsec.org
+description: Debian-based Linux distribution for security testing, development and privacy.
+hosting: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+dependencies: []
+notes: "The project names no legal entity. The privacy policy says the system contains no trackers or telemetry."
+sources:
+  - url: https://parrotsec.org/privacy/
+    updated_at: 2026-12-20
+  - url: https://en.wikipedia.org/wiki/Parrot_OS
+    updated_at: 2026-12-20

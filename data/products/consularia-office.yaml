@@ -1,0 +1,22 @@
+id: consularia-office
+name: Consularia Office
+categories: [video]
+types: [video-meetings]
+kind: service
+operator: consularia-gmbh
+website: https://office.consularia.de/
+description: "Web-based video conferencing for German-speaking professional groups, without software installation."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "No video or audio content is stored, according to the privacy policy."
+sources:
+  - url: https://office.consularia.de/
+    updated_at: 2026-12-20
+  - url: https://office.consularia.de/datenschutzerklaerung/
+    updated_at: 2026-12-20
+  - url: https://office.consularia.de/impressum/
+    updated_at: 2026-12-20

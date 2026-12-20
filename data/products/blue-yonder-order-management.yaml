@@ -1,9 +1,7 @@
 id: blue-yonder-order-management
 name: Blue Yonder Order Management
-categories:
-  - ecommerce
-types:
-  - order-management
+categories: [product-data]
+types: [enterprise-order-management]
 kind: service
 operator: blue-yonder-group-inc
 website: https://blueyonder.com

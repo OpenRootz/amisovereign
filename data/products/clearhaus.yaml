@@ -1,0 +1,20 @@
+id: clearhaus
+name: Clearhaus
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: clearhaus
+website: https://www.clearhaus.com
+description: Danish card acquirer and payment gateway for merchants.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says all processing systems are outsourced to certified vendors, without naming them or a storage location."
+sources:
+  - url: https://www.clearhaus.com/privacy/
+    updated_at: 2026-12-20
+  - url: https://unzer.com/en/press/articles/clearhaus-closing
+    updated_at: 2026-12-20

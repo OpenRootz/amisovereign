@@ -1,0 +1,26 @@
+id: tophost
+name: Tophost
+categories: [hosting, dns]
+types: [web-hosting, domain-registrar]
+kind: service
+operator: tophost-srl
+website: https://www.tophost.it
+description: Italian web hosting and domain registration provider, part of the DHH group.
+hosting: [IT]
+dependencies:
+  - org: seeweb-srl
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.tophost.it/chi-siamo/
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The about page places the servers in Frosinone, Italy, in the data centre of Seeweb."
+sources:
+  - url: https://www.tophost.it/chi-siamo/
+    updated_at: 2026-12-20
+  - url: https://www.tophost.it/norme/
+    updated_at: 2026-12-20

@@ -1,0 +1,19 @@
+id: offline-ltd
+name: "Offline.Ltd"
+categories: [office]
+kind: software
+operator: meanwhile-vof
+website: https://www.offline.ltd
+description: "Paid offline tools sold as one HTML file that runs in the browser without an account."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Runs entirely in the browser without network calls. Sold through Paddle."
+sources:
+  - url: https://www.offline.ltd/privacy
+    updated_at: 2026-12-20
+  - url: https://www.offline.ltd/terms
+    updated_at: 2026-12-20

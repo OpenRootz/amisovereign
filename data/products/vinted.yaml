@@ -1,0 +1,22 @@
+id: vinted
+name: Vinted
+categories: [marketplaces]
+types: [marketplace]
+kind: service
+operator: vinted-uab
+website: https://www.vinted.com
+description: "Second-hand marketplace where users buy and sell clothes, shoes and accessories."
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Vinted, UAB is the contracting party in Europe, Vinted, Inc. in the United States. The privacy policy names no country where personal data is stored and no hosting provider. It names cloud storage only as a category of service provider."
+sources:
+  - url: https://www.vinted.lt/terms-and-conditions
+    updated_at: 2026-12-20
+  - url: https://www.vinted.com/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://www.vinted.com/terms_and_conditions
+    updated_at: 2026-12-20

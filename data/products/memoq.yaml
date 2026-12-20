@@ -2,10 +2,8 @@ id: memoq
 name: memoQ
 brands:
   - Kilgray memoQ
-categories:
-  - translation
-types:
-  - translation-management
+categories: [translation]
+types: [cat-tools]
 kind: software
 operator: memoq-zrt
 website: https://www.memoq.com

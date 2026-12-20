@@ -1,0 +1,20 @@
+id: domaintechnik
+name: Domaintechnik
+categories: [dns, hosting]
+types: [domain-registrar, web-hosting]
+kind: service
+operator: ledl-net
+website: https://www.domaintechnik.at
+description: Austrian ICANN-accredited domain registrar that also offers web hosting, SSL certificates and email hosting.
+hosting: [AT]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The homepage states Ihre Daten bleiben in Österreich (your data stays in Austria) and that the servers are in a data centre in Vienna."
+sources:
+  - url: https://www.domaintechnik.at/
+    updated_at: 2026-12-20
+  - url: https://www.domaintechnik.at/impressum/
+    updated_at: 2026-12-20

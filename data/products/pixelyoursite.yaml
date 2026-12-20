@@ -1,6 +1,7 @@
 id: pixelyoursite
 name: PixelYourSite
-categories: [marketing, analytics]
+categories: [analytics]
+types: [shop-tracking]
 extends: [wordpress]
 kind: software
 operator: minimal-work-srl

@@ -1,9 +1,7 @@
 id: solidus
 name: Solidus
-categories:
-  - ecommerce
-types:
-  - online-shop
+categories: [ecommerce]
+types: [headless-commerce, online-shop]
 kind: software
 operator: nebulab-srl
 website: https://solidus.io

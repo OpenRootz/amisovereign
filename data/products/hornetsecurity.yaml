@@ -1,6 +1,6 @@
 id: hornetsecurity
 name: Hornetsecurity
-categories: [security]
+categories: [email-security, cloud-storage]
 types: [email-security, backup]
 kind: service
 operator: hornetsecurity

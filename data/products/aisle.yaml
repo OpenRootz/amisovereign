@@ -1,0 +1,24 @@
+id: aisle
+name: AISLE
+categories: [security]
+types: [app-security]
+kind: service
+operator: aisle-inc
+website: https://aisle.com
+description: "AI-native vulnerability management platform that finds and helps fix vulnerabilities in source code."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Cohere announced the acquisition in November 2026 and continues the service as Cohere Cyber. Customers of the managed service choose the region. Private cloud and on-premise deployments are also offered."
+sources:
+  - url: https://aisle.com/blog/goodbye-aisle-hello-cohere-cyber
+    updated_at: 2026-12-20
+  - url: https://aisle.com/
+    updated_at: 2026-12-20
+  - url: https://aisle.com/limited-use-terms
+    updated_at: 2026-12-20
+  - url: https://aisle.com/privacy-policy
+    updated_at: 2026-12-20

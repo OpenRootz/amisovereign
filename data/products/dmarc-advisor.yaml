@@ -1,0 +1,20 @@
+id: dmarc-advisor
+name: DMARC Advisor
+categories: [email-security]
+types: [dmarc]
+kind: service
+operator: dmarc-advisor-bv
+website: https://dmarcadvisor.com
+description: "DMARC reporting and monitoring platform for email senders."
+hosting: [EU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The homepage states that all data is stored and hosted within Europe and that the team works from Europe. The privacy statement says services are limited to Europe and Africa and names no sub-processors or storage country."
+sources:
+  - url: https://dmarcadvisor.com/
+    updated_at: 2026-12-20
+  - url: https://dmarcadvisor.com/privacy-statement/
+    updated_at: 2026-12-20

@@ -1,0 +1,18 @@
+id: g-data-total-security
+name: G DATA Total Security
+categories: [vpn]
+types: [consumer-antivirus]
+kind: software
+operator: g-data-cyberdefense
+website: https://www.gdata.de/en/consumer/total-security
+description: Consumer security suite from G DATA with antivirus, firewall and backup features.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The consumer privacy policy states that data transfers to third countries are not intended in the context of the antivirus software. It names no data centre or storage country and no third-party service provider; files sent for security checks go to G DATA servers."
+sources:
+  - url: https://www.gdata.de/en/privacy/windows
+    updated_at: 2026-12-20

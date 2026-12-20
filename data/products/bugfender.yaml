@@ -1,0 +1,20 @@
+id: bugfender
+name: Bugfender
+categories: [monitoring]
+types: [error-tracking]
+dependencies: []
+kind: service
+operator: beenario-gmbh
+website: https://bugfender.com
+description: Hosted logging and error tracking service for app developers.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited pages do not state where data is stored or hosted."
+sources:
+  - url: https://bugfender.com/
+    updated_at: 2026-12-20
+  - url: https://bugfender.com/legal-notice/
+    updated_at: 2026-12-20

@@ -1,0 +1,21 @@
+id: f-secure-vpn
+name: F-Secure VPN
+brands: [F-Secure FREEDOME VPN, FREEDOME VPN]
+categories: [vpn]
+types: [consumer-vpn]
+kind: service
+operator: f-secure-corporation
+website: https://www.f-secure.com/en/legal/terms/vpn
+description: Consumer VPN and online privacy service from F-Secure Corporation.
+hosting: []
+dependencies: []
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The company privacy statement says some sensitive customer data is stored within Finland or the EEA and that personal data may be stored in or accessed from multiple countries. The VPN terms name no server location, storage location or hosting provider. Payments are handled by Stripe Payments Ltd (Ireland) per the company privacy statement."
+sources:
+  - url: https://www.f-secure.com/en/legal/terms/vpn
+    updated_at: 2026-12-20
+  - url: https://www.f-secure.com/en/legal/privacy/statement
+    updated_at: 2026-12-20

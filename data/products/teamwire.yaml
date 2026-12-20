@@ -1,0 +1,20 @@
+id: teamwire
+name: Teamwire
+categories: [messaging]
+types: [team-chat]
+kind: service
+operator: teamwire-gmbh
+website: https://teamwire.eu
+description: Business messenger for companies and public authorities, offered as public cloud, private cloud or on-premise.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "The company uses only servers in Germany. Private cloud and on-premise installations are also offered."
+sources:
+  - url: https://teamwire.eu/datenschutz
+    updated_at: 2026-12-20
+  - url: https://teamwire.eu/produkt/uebersicht/hosting/
+    updated_at: 2026-12-20

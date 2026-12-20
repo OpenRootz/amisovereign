@@ -1,9 +1,7 @@
 id: expivi
 name: Expivi
-categories:
-  - crm
-types:
-  - cpq
+categories: [crm]
+types: [product-configurator, cpq]
 kind: service
 operator: expivi-bv
 website: https://www.expivi.com

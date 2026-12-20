@@ -1,0 +1,20 @@
+id: taskcards
+name: TaskCards
+categories: [design, education]
+types: [whiteboard, classroom-tools]
+kind: service
+dependencies: []
+operator: dsign-systems-gmbh
+website: https://www.taskcards.eu
+description: TaskCards is an online whiteboard and card-based collaboration tool that is also used in classrooms.
+hosting: [DE, FR, PL]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The homepage guarantees server locations in Germany, France and Poland."
+sources:
+  - url: https://www.taskcards.eu/
+    updated_at: 2026-12-20
+  - url: https://www.taskcards.eu/impressum/
+    updated_at: 2026-12-20

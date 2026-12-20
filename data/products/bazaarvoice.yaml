@@ -1,7 +1,7 @@
 id: bazaarvoice
 name: "Bazaarvoice"
-categories: [marketing]
-types: [customer-reviews]
+categories: [reviews]
+types: [product-reviews, ugc-galleries]
 kind: service
 operator: bazaarvoice
 website: https://www.bazaarvoice.com

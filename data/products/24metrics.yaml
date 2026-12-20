@@ -1,0 +1,40 @@
+id: 24metrics
+name: "24metrics"
+categories: [advertising]
+types: [ad-security]
+kind: service
+operator: 24metrics-gmbh
+website: https://www.24metrics.com
+description: "Fraud detection software as a service for online advertising, including click and affiliate fraud."
+hosting: []
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    sources:
+      - { url: "https://www.24metrics.com/?p=13485", updated_at: 2026-12-20 }
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - { url: "https://www.24metrics.com/?p=13485", updated_at: 2026-12-20 }
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - { url: "https://www.24metrics.com/?p=13485", updated_at: 2026-12-20 }
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    sources:
+      - { url: "https://www.24metrics.com/?p=13485", updated_at: 2026-12-20 }
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The sub-processor list gives Germany for Hetzner, and data centres in the EU, the United States and Asia for Google Cloud, both for all customer data."
+sources:
+  - url: "https://www.24metrics.com/?p=13485"
+    updated_at: 2026-12-20
+  - url: https://www.24metrics.com/privacy-policy/
+    updated_at: 2026-12-20

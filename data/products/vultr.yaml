@@ -1,8 +1,8 @@
 id: vultr
 name: Vultr
 brands: [Constant Hosting]
-categories: [hosting]
-types: [cloud-platform, servers]
+categories: [cloud, servers]
+types: [cloud-platform, servers, dedicated-servers, object-storage]
 kind: service
 operator: constant-company
 website: https://www.vultr.com

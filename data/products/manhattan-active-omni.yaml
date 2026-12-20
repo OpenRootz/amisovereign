@@ -4,10 +4,8 @@ brands:
   - Manhattan Active Omni
   - ActiveStore
   - ActiveOrder
-categories:
-  - ecommerce
-types:
-  - order-management
+categories: [product-data]
+types: [enterprise-order-management]
 kind: service
 operator: manhattan-associates
 website: https://www.manh.com

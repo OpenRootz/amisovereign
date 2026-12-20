@@ -1,0 +1,25 @@
+id: freefinance
+name: FreeFinance
+brands: [Das Finanzbuch]
+categories: [accounting]
+types: [bookkeeping]
+kind: service
+operator: manubu-gmbh
+website: https://www.freefinance.at
+description: "Online bookkeeping software for small businesses, freelancers and tax offices in Germany and Austria."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "manubu gmbh is the contracting party in Austria, Das Finanzbuch Software GmbH in Vienna for the international site. manubu also processes the data for the latter."
+sources:
+  - url: https://www.freefinance.com/de-de/agb.html
+    updated_at: 2026-12-20
+  - url: https://www.freefinance.com/imprint.html
+    updated_at: 2026-12-20
+  - url: https://www.freefinance.com/de-de/datenschutz.html
+    updated_at: 2026-12-20
+  - url: https://www.freefinance.at/impressum.html
+    updated_at: 2026-12-20

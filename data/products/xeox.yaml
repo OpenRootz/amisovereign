@@ -1,0 +1,18 @@
+id: xeox
+name: XEOX
+categories: [it-management]
+types: [remote-monitoring]
+kind: service
+operator: hs2n-informationstechnologie-gmbh
+website: https://xeox.com
+description: Remote monitoring service developed in Austria by hs2n Informationstechnologie GmbH.
+hosting: [EU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The product site says XEOX 'runs exclusively in ISO/IEC 27001-certified data centers within the EU' and 'Hosted exclusively in the EU'. The data centre provider is not named."
+sources:
+  - url: https://xeox.com/
+    updated_at: 2026-12-20

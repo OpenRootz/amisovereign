@@ -1,0 +1,18 @@
+id: icedrive
+name: Icedrive
+categories: [cloud-storage]
+types: [cloud-storage]
+kind: service
+operator: ice-privacy-ltd
+website: https://icedrive.net/
+description: Encrypted cloud storage service.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site names no data storage location and no hosting provider."
+sources:
+  - url: https://icedrive.net/
+    updated_at: 2026-12-20

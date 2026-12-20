@@ -1,8 +1,8 @@
 id: windcave
 name: Windcave
 brands: [Windcave Payment Gateway]
-categories: [payments]
-types: [payment-gateway]
+categories: [payments, pos]
+types: [payment-gateway, card-terminals]
 kind: service
 operator: windcave-limited
 website: https://www.windcave.com

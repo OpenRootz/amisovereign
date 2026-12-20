@@ -1,0 +1,20 @@
+id: the-good-cloud
+name: The Good Cloud
+categories: [cloud-storage]
+types: [cloud-storage]
+kind: service
+operator: good-cloud-bv
+website: https://thegood.cloud
+description: Dutch Nextcloud-based cloud storage service.
+hosting: [NL]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site says 'Your data is hosted in Dutch data centres'. The sub-processor list names DC1 Amsterdam for data centre and network hosting."
+sources:
+  - url: https://thegood.cloud
+    updated_at: 2026-12-20
+  - url: https://thegood.cloud/sub-processors/
+    updated_at: 2026-12-20

@@ -1,0 +1,26 @@
+id: shadow-drive
+name: Shadow Drive
+categories: [cloud-storage]
+types: [cloud-storage]
+kind: service
+operator: shadow-sas
+website: https://shadow.tech/eu/drive
+description: Cloud storage offered by the Shadow cloud PC provider.
+hosting: [EU]
+dependencies:
+  - org: ovhcloud
+    role: hosting
+    data: content
+    sources:
+      - url: https://shadow.tech/eu/drive
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The product page says data is hosted on the company's OVH/Nextcloud infrastructure and 'all hosted in Europe'."
+sources:
+  - url: https://shadow.tech/eu/drive
+    updated_at: 2026-12-20
+  - url: https://shadow.tech/eu/legal-notice/
+    updated_at: 2026-12-20

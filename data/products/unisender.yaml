@@ -1,6 +1,6 @@
 id: unisender
 name: Unisender
-categories: [email-sending]
+categories: [developer-apis, newsletters]
 types: [transactional-email, newsletter]
 kind: service
 operator: unisender-smart-llc

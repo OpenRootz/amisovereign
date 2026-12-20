@@ -1,0 +1,21 @@
+id: linux-mint
+name: Linux Mint
+categories: [devices]
+types: [desktop-os]
+kind: software
+website: https://linuxmint.com
+description: Desktop Linux distribution based on Ubuntu and Debian, with Cinnamon, MATE and Xfce editions.
+hosting: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+dependencies: []
+notes: "Community project without a named company. The homepage says almost all components are open source."
+sources:
+  - url: https://linuxmint.com
+    updated_at: 2026-12-20
+  - url: https://linuxmint.com/about.php
+    updated_at: 2026-12-20
+  - url: https://en.wikipedia.org/wiki/Linux_Mint
+    updated_at: 2026-12-20

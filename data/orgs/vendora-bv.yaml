@@ -1,0 +1,11 @@
+id: vendora-bv
+name: Vendora B.V.
+country: NL
+kind: company
+website: https://vendora.bg
+notes: "The terms describe it as a limited company under Dutch law with its seat in Almere, trade register number 69478260. The privacy notice gives an address in Athens."
+sources:
+  - url: https://www.vendora.bg/terms
+    updated_at: 2026-12-20
+  - url: https://support.vendora.bg/knowledge-base/privacy-notice/
+    updated_at: 2026-12-20

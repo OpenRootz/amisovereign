@@ -1,8 +1,8 @@
 id: telus-cloud
 name: TELUS Cloud
 brands: [TELUS Sovereign AI Factory]
-categories: [hosting]
-types: [cloud-platform]
+categories: [cloud]
+types: [managed-cloud]
 kind: service
 operator: telus
 website: https://www.telus.com

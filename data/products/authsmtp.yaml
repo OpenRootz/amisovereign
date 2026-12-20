@@ -1,6 +1,6 @@
 id: authsmtp
 name: AuthSMTP
-categories: [email-sending]
+categories: [developer-apis]
 types: [transactional-email]
 kind: service
 operator: getonline-ltd

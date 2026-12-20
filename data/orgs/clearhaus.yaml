@@ -1,0 +1,15 @@
+id: clearhaus
+name: "Clearhaus A/S"
+country: DK
+kind: company
+owners:
+  - { org: unzer, share: "majority (acquired 2021; stake not stated)" }
+website: https://www.clearhaus.com
+notes: "CVR 33749996, Aarhus. Part of the Unzer Group since 2021."
+sources:
+  - url: https://unzer.com/en/press/articles/clearhaus-closing
+    updated_at: 2026-12-20
+  - url: https://www.clearhaus.com/privacy/
+    updated_at: 2026-12-20
+  - url: https://www.clearhaus.com/about/
+    updated_at: 2026-12-20

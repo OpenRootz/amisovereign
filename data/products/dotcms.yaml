@@ -1,9 +1,7 @@
 id: dotcms
 name: dotCMS
-categories:
-  - cms
-types:
-  - cms
+categories: [cms]
+types: [headless-cms, enterprise-cms]
 kind: software
 operator: dotcms-llc
 website: https://www.dotcms.com

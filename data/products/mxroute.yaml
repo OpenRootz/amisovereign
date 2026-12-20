@@ -1,7 +1,7 @@
 id: mxroute
 name: MXroute
 categories: [mailbox]
-types: [email-provider]
+types: [business-email]
 kind: service
 operator: mxroute-llc
 website: https://mxroute.com

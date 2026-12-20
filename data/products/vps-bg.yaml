@@ -1,0 +1,21 @@
+id: vps-bg
+name: VPS.BG
+brands: [VPSBG]
+categories: [servers]
+types: [servers]
+kind: service
+operator: vps-bg
+website: https://www.vpsbg.eu
+description: Bulgarian virtual private server hosting provider.
+hosting: [BG]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The data processing agreement says VPS.BG stores and processes personal data in a data centre located in Bulgaria and does not transfer data outside the EU. Its Annex A lists no sub-processors."
+sources:
+  - url: https://www.vpsbg.eu/dpa
+    updated_at: 2026-12-20
+  - url: https://www.vpsbg.eu/terms
+    updated_at: 2026-12-20

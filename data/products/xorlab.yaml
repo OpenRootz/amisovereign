@@ -1,0 +1,30 @@
+id: xorlab
+name: "xorlab"
+categories: [email-security]
+types: [email-security]
+kind: service
+operator: xorlab-ag
+website: https://www.xorlab.com
+description: "Email security platform, offered as SaaS or on-premises."
+hosting: [CH, DE]
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    sources:
+      - { url: https://docs.xorlab.com/latest/data-third-party-subprocessors, updated_at: 2026-12-20 }
+  - org: microsoft
+    role: hosting
+    data: content
+    sources:
+      - { url: https://docs.xorlab.com/latest/data-third-party-subprocessors, updated_at: 2026-12-20 }
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "The sub-processor list gives Green Datacenter in Switzerland for Swiss customers and Hetzner in Germany for others. Language models run on Azure in Switzerland and West Europe."
+sources:
+  - url: https://docs.xorlab.com/latest/data-third-party-subprocessors
+    updated_at: 2026-12-20
+  - url: https://www.xorlab.com/en/about
+    updated_at: 2026-12-20

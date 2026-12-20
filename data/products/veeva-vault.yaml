@@ -1,6 +1,7 @@
 id: veeva-vault
 name: Veeva Vault
-categories: [healthcare]
+categories: [cloud-storage]
+types: [document-management]
 kind: service
 operator: veeva
 website: https://www.veeva.com

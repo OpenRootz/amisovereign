@@ -1,7 +1,7 @@
 id: adyen
 name: Adyen
-categories: [payments]
-types: [payment-gateway]
+categories: [payments, pos]
+types: [payment-gateway, card-terminals]
 kind: service
 operator: adyen
 website: https://www.adyen.com

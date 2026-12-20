@@ -1,0 +1,22 @@
+id: backblaze-b2
+name: Backblaze B2
+brands: [Backblaze B2 Cloud Storage]
+categories: [cloud]
+types: [object-storage]
+kind: service
+operator: backblaze
+website: https://www.backblaze.com
+description: Object storage service from Backblaze with regions in the US, Canada and the Netherlands.
+hosting: [US, CA, NL]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The sub-processor page lists the data centres that store Customer Files: California and Virginia (US-East and US-West), Toronto (CA-East) and Amsterdam (EU-Central). It also names the colocation operators of these sites. Amazon Web Services and Snowflake are listed for account data rather than customer files."
+sources:
+  - url: https://www.backblaze.com/company/policy/subprocessors
+    updated_at: 2026-12-20
+  - url: https://www.backblaze.com/company/terms.html
+    updated_at: 2026-12-20

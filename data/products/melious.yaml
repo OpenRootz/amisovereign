@@ -1,0 +1,40 @@
+id: melious
+name: Melious
+categories: [ai]
+types: [ai-gateway]
+kind: service
+operator: melious-ai-gmbh
+website: https://melious.ai
+description: AI model API that runs requests on European infrastructure providers.
+hosting: []
+dependencies:
+  - org: scaleway
+    role: ai
+    data: content
+    sources:
+      - { url: https://melious.ai/legal/dpa, updated_at: 2026-12-20 }
+  - org: ionos
+    role: hosting
+    data: content
+    sources:
+      - { url: https://melious.ai/legal/dpa, updated_at: 2026-12-20 }
+  - org: ovhcloud
+    role: hosting
+    data: content
+    sources:
+      - { url: https://melious.ai/legal/dpa, updated_at: 2026-12-20 }
+  - org: leaseweb
+    role: hosting
+    data: content
+    sources:
+      - { url: https://melious.ai/legal/dpa, updated_at: 2026-12-20 }
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The DPA states that processing takes place in principle within the territory of Germany. Its sub-processor annex lists inference and hosting locations in Sweden, Luxembourg, Italy, Ireland, France, Finland and Germany, and says the systems are operated exclusively in data centres of the listed sub-processors. No single storage country is stated."
+sources:
+  - url: https://melious.ai/legal/dpa
+    updated_at: 2026-12-20
+  - url: https://melious.ai/
+    updated_at: 2026-12-20

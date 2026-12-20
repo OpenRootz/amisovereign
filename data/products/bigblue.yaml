@@ -1,6 +1,6 @@
 id: bigblue
 name: Bigblue
-categories: [shipping]
+categories: [shipping, fulfilment]
 types: [shipping-platform, fulfilment]
 kind: service
 operator: bigblue-sas

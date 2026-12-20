@@ -1,7 +1,7 @@
 id: salsify
 name: Salsify
-categories: [ecommerce]
-types: [product-information]
+categories: [product-data]
+types: [product-information, content-syndication]
 kind: service
 operator: salsify
 website: https://www.salsify.com

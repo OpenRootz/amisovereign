@@ -1,0 +1,20 @@
+id: wallapop
+name: Wallapop
+categories: [marketplaces]
+types: [marketplace]
+kind: service
+operator: wallapop-sl
+website: https://es.wallapop.com
+description: "Second-hand marketplace where users buy and sell goods."
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names no country where personal data is stored. It says that some providers are located outside the EEA, giving the United States as an example. Payment services are provided by Mangopay, S.A. The policy names no cloud hosting provider."
+sources:
+  - url: https://about.wallapop.com/politica-privacidad/
+    updated_at: 2026-12-20
+  - url: https://about.wallapop.com/aviso-legal/
+    updated_at: 2026-12-20

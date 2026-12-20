@@ -1,7 +1,7 @@
 id: smsa-express
 name: "SMSA Express"
 brands: [SMSA Express Transportation]
-categories: [shipping]
+categories: [parcel-delivery]
 types: [parcel-carrier]
 kind: service
 operator: smsa-express-transportation

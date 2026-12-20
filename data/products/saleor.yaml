@@ -1,10 +1,7 @@
 id: saleor
 name: Saleor
-categories:
-  - ecommerce
-types:
-  - enterprise-shop
-  - online-shop
+categories: [ecommerce]
+types: [headless-commerce]
 kind: software
 operator: saleor-commerce
 website: https://saleor.io

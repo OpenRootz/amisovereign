@@ -1,6 +1,6 @@
 id: ondmarc
 name: OnDMARC
-categories: [security]
+categories: [email-security]
 types: [dmarc]
 kind: service
 operator: redsift-limited

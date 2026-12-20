@@ -1,7 +1,7 @@
 id: fedex
 name: FedEx
 brands: [Federal Express, TNT Express, P2P Mailing]
-categories: [shipping]
+categories: [parcel-delivery]
 types: [parcel-carrier]
 kind: service
 operator: fedex

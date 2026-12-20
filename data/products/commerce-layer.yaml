@@ -1,9 +1,7 @@
 id: commerce-layer
 name: Commerce Layer
-categories:
-  - ecommerce
-types:
-  - enterprise-shop
+categories: [ecommerce]
+types: [headless-commerce]
 kind: service
 operator: commerce-layer-inc
 website: https://commercelayer.io

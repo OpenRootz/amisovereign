@@ -1,7 +1,7 @@
 id: dinahosting
 name: Dinahosting
-categories: [hosting, dns]
-types: [web-hosting, domain-registrar, servers]
+categories: [hosting, servers, dns]
+types: [web-hosting, servers, dedicated-servers, domain-registrar]
 kind: service
 operator: dinahosting-sl
 website: https://en.dinahosting.com

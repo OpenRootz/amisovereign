@@ -1,0 +1,28 @@
+id: rows
+name: Rows
+categories: [data, project-management]
+types: [business-intelligence, nocode-database]
+kind: service
+hosting: []
+operator: rows-gmbh
+website: https://rows.com
+description: Rows is a spreadsheet-style tool that combines spreadsheets with databases and data connections, offered as a hosted service.
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://rows.com/privacy", updated_at: 2026-12-20 }]
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://rows.com/privacy", updated_at: 2026-12-20 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Google Cloud hosts the platform and AWS the comments on spreadsheets, without stated regions. Rows has joined Superhuman (Grammarly)."
+sources:
+  - url: https://rows.com/privacy
+    updated_at: 2026-12-20
+  - url: https://rows.com/terms
+    updated_at: 2026-12-20

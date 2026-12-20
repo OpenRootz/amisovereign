@@ -1,0 +1,19 @@
+id: wultra
+name: Wultra
+categories: [identity]
+types: [identity-verification]
+kind: service
+operator: wultra-s-r-o
+website: https://www.wultra.com
+description: Mobile identity verification and authentication platform for digital channels.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://www.wultra.com/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://www.wultra.com/about-us
+    updated_at: 2026-12-20

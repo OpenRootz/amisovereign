@@ -1,9 +1,7 @@
 id: qwilr
 name: Qwilr
-categories:
-  - crm
-types:
-  - cpq
+categories: [crm]
+types: [sales-proposals]
 kind: service
 operator: qwilr-pty-ltd
 website: https://qwilr.com

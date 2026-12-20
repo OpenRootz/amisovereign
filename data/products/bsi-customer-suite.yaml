@@ -1,0 +1,20 @@
+id: bsi-customer-suite
+name: BSI Customer Suite
+categories: [crm]
+types: [crm]
+kind: service
+operator: bsi-software-ag
+website: https://www.bsi-software.com
+description: "CRM and customer-experience platform from BSI, a Swiss software company."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says personal data is generally processed in Switzerland and the European Union."
+sources:
+  - url: https://www.bsi-software.com/en/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://www.bsi-software.com/en/imprint
+    updated_at: 2026-12-20

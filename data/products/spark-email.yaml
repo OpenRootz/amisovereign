@@ -1,0 +1,23 @@
+id: spark-email
+name: Spark Email
+brands: [Spark]
+categories: [email-client]
+types: [email-client]
+kind: service
+operator: spark-mail-limited
+website: https://sparkmailapp.com
+description: "Email app for Apple and Android devices, with account sync and cloud features."
+hosting: [US, EEA]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://sparkmailapp.com/privacy", updated_at: 2026-12-20 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says the personal data collected is stored on US servers and on European Economic Area servers, and names Google Cloud SQL for backups without a region."
+sources:
+  - url: https://sparkmailapp.com/privacy
+    updated_at: 2026-12-20

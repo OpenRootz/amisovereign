@@ -1,7 +1,7 @@
 id: websupport
 name: Websupport
-categories: [hosting, dns]
-types: [web-hosting, domain-registrar, servers]
+categories: [hosting, servers, dns]
+types: [web-hosting, servers, dedicated-servers, domain-registrar]
 kind: service
 operator: websupport-sro
 website: https://www.websupport.sk

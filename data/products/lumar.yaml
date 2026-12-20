@@ -2,10 +2,8 @@ id: lumar
 name: Lumar
 brands:
   - Deepcrawl
-categories:
-  - accessibility
-types:
-  - accessibility-tools
+categories: [accessibility, social-media]
+types: [accessibility-tools, seo-tools]
 kind: service
 operator: written-byte-ltd
 website: https://www.lumar.io

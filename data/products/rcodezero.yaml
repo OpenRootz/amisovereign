@@ -1,0 +1,20 @@
+id: rcodezero
+name: "RcodeZero"
+categories: [dns]
+types: [dns-hosting]
+kind: service
+operator: ipcom
+website: https://www.rcodezero.at/en
+description: "DNS hosting service with anycast networks, run by ipcom GmbH in Vienna."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site describes three worldwide anycast networks with more than 120 nodes and names no countries for customer data. The privacy policy page names no hosting provider and links no subprocessor list."
+sources:
+  - url: https://www.rcodezero.at/en
+    updated_at: 2026-12-20
+  - url: https://www.rcodezero.at/privacy-policy
+    updated_at: 2026-12-20

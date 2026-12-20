@@ -1,7 +1,7 @@
 id: passbolt-cloud
 name: Passbolt Cloud
 brands: [Passbolt Cloud Site]
-categories: [identity]
+categories: [passwords]
 types: [password-manager]
 kind: service
 operator: passbolt-sa

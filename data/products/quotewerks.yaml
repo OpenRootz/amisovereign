@@ -1,9 +1,7 @@
 id: quotewerks
 name: QuoteWerks
-categories:
-  - crm
-types:
-  - cpq
+categories: [crm]
+types: [sales-proposals]
 kind: service
 operator: aspire-technologies
 website: https://www.quotewerks.com

@@ -1,7 +1,7 @@
 id: whos-amung-us
 name: "whos.amung.us"
 categories: [analytics]
-types: [web-analytics]
+types: [visitor-counters]
 kind: service
 operator: whos-amung-us
 website: https://whos.amung.us

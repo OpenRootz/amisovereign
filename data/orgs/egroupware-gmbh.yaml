@@ -1,0 +1,10 @@
+id: egroupware-gmbh
+name: "EGroupware GmbH"
+country: DE
+kind: company
+website: https://www.egroupware.org
+sources:
+  - url: https://www.egroupware.org/impressum
+    updated_at: 2026-12-20
+  - url: https://www.egroupware.org/en/terms
+    updated_at: 2026-12-20

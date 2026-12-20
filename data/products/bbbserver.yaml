@@ -1,0 +1,20 @@
+id: bbbserver
+name: bbbserver
+categories: [video]
+types: [video-meetings]
+kind: service
+operator: invokable
+website: https://bbbserver.com/
+description: "Hosted BigBlueButton video conferencing for schools, universities and businesses."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The homepage advertises EU-only hosting, without a country or provider."
+sources:
+  - url: https://bbbserver.com/
+    updated_at: 2026-12-20
+  - url: https://bbbserver.com/imprint
+    updated_at: 2026-12-20

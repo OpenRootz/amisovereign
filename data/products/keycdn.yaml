@@ -1,0 +1,20 @@
+id: keycdn
+name: KeyCDN
+categories: [cdn]
+types: [cdn]
+kind: service
+operator: proinity-llc
+website: https://www.keycdn.com
+description: Content delivery network and storage service for websites and applications.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "The privacy policy names proinity LLC, doing business as KeyCDN, at Reichenauweg 1, 8272 Ermatingen, Switzerland. The privacy policy and terms state no data storage location and name no sub-processors. The terms are governed by Swiss law."
+sources:
+  - url: https://www.keycdn.com/privacy
+    updated_at: 2026-12-20
+  - url: https://www.keycdn.com/legal
+    updated_at: 2026-12-20

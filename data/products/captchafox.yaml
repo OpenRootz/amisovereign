@@ -1,0 +1,32 @@
+id: captchafox
+name: CaptchaFox
+categories: [security]
+types: [captcha]
+kind: service
+operator: scoria-labs-gmbh
+website: https://captchafox.com
+description: "Bot-protection and CAPTCHA service for websites and forms."
+hosting: [EU]
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    sources:
+      - url: https://captchafox.com/legal/privacy-policy-end-user
+        updated_at: 2026-12-20
+  - org: bunnyway
+    role: cdn
+    data: metadata
+    sources:
+      - url: https://captchafox.com/legal/privacy-policy-end-user
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says the company is based in Germany and hosts exclusively in Europe, and the homepage says it is built and hosted in the EU. The privacy policy names Hetzner Online GmbH for infrastructure hosting and BunnyWay d.o.o. as CDN. The operator of a website that embeds the widget is not named in the policy."
+sources:
+  - url: https://captchafox.com/legal/privacy-policy-end-user
+    updated_at: 2026-12-20
+  - url: https://captchafox.com/
+    updated_at: 2026-12-20

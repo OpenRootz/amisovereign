@@ -1,0 +1,20 @@
+id: cloud68
+name: Cloud68
+categories: [cloud, cloud-storage]
+types: [app-platform, cloud-storage]
+kind: service
+operator: cloud68-co-ou
+website: https://cloud68.co
+description: "Managed hosting of open-source applications such as Nextcloud and Mattermost."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The website and privacy policy name no storage location for the managed hosting."
+sources:
+  - url: https://cloud68.co/
+    updated_at: 2026-12-20
+  - url: https://cloud68.co/legal/privacy-policy
+    updated_at: 2026-12-20

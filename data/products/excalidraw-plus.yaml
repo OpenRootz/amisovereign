@@ -1,0 +1,26 @@
+id: excalidraw-plus
+name: Excalidraw+
+brands: [Excalidraw Plus]
+categories: [design]
+types: [whiteboard]
+kind: service
+operator: excalidraw-s-r-o
+website: https://plus.excalidraw.com
+description: Excalidraw+ is the hosted, paid version of the Excalidraw whiteboard with team workspaces.
+hosting: []
+dependencies:
+  - org: digitalocean
+    role: hosting
+    data: content
+    sources: [{ url: "https://trust.excalidraw.com/subprocessors", updated_at: 2026-12-20 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [excalidraw]
+notes: "The terms say the site is hosted in the United States. The subprocessor list names DigitalOcean as cloud provider without a region."
+sources:
+  - url: https://plus.excalidraw.com/terms-of-service
+    updated_at: 2026-12-20
+  - url: https://trust.excalidraw.com/subprocessors
+    updated_at: 2026-12-20

@@ -1,0 +1,19 @@
+id: nixos
+name: NixOS
+categories: [devices]
+types: [desktop-os]
+kind: software
+operator: stichting-nixos-foundation
+website: https://nixos.org
+description: Linux distribution built on the Nix package manager, with declarative configuration.
+hosting: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+dependencies: []
+sources:
+  - url: https://nixos.org/imprint
+    updated_at: 2026-12-20
+  - url: https://en.wikipedia.org/wiki/NixOS
+    updated_at: 2026-12-20

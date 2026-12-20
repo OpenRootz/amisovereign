@@ -1,6 +1,6 @@
 id: fastly
 name: Fastly
-categories: [hosting]
+categories: [cdn]
 types: [cdn]
 kind: service
 operator: fastly-inc

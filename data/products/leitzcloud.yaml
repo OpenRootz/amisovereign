@@ -1,0 +1,18 @@
+id: leitzcloud
+name: leitzcloud
+categories: [cloud-storage]
+types: [cloud-storage]
+kind: service
+operator: vboxx
+website: https://leitzcloud.eu
+description: German cloud storage service run on the operator's own infrastructure.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The product page says 'Serverstandorte in Deutschland, DSGVO-konform und ohne Dritte' (server locations in Germany, GDPR-compliant and without third parties). Another passage says data is held in geo-redundant data centres in Europe. No external hosting provider is named."
+sources:
+  - url: https://leitzcloud.eu
+    updated_at: 2026-12-20

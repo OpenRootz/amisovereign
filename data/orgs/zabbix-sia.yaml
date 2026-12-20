@@ -1,0 +1,11 @@
+id: zabbix-sia
+name: "Zabbix SIA"
+country: LV
+kind: company
+website: https://www.zabbix.com
+notes: "Registration number LV40003738045, registered office in Riga."
+sources:
+  - url: https://www.zabbix.com/contact
+    updated_at: 2026-12-20
+  - url: https://www.zabbix.com/privacy_policy
+    updated_at: 2026-12-20

@@ -1,0 +1,22 @@
+id: zabbix-cloud
+name: "Zabbix Cloud"
+brands: [Zabbix Cloud]
+categories: [monitoring]
+types: [observability]
+kind: service
+operator: zabbix-sia
+website: https://www.zabbix.com/zabbix_cloud
+description: "Hosted Zabbix monitoring environment offered by Zabbix."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Customers choose between ten data centre regions."
+related: [zabbix]
+sources:
+  - url: https://www.zabbix.com/zabbix_cloud
+    updated_at: 2026-12-20
+  - url: https://www.zabbix.com/cloud
+    updated_at: 2026-12-20

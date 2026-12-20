@@ -1,6 +1,6 @@
 id: vidyard
 name: Vidyard
-categories: [video]
+categories: [streaming, video]
 types: [video-hosting, async-video]
 kind: service
 operator: buildscale

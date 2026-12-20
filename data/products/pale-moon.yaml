@@ -1,0 +1,20 @@
+id: pale-moon
+name: Pale Moon
+categories: [devices]
+types: [web-browser]
+kind: software
+website: https://www.palemoon.org
+description: Open-source web browser developed by the Pale Moon project.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MPL-2.0
+self_hostable: false
+data_export: unknown
+notes: "Released by Moonchild Productions, without a company registration. The source is mostly under MPL 2.0."
+sources:
+  - url: https://www.palemoon.org/legal.shtml
+    updated_at: 2026-12-20
+  - url: https://www.palemoon.org/policies/privacy.shtml
+    updated_at: 2026-12-20
