@@ -1,6 +1,7 @@
 id: identeco
 name: "Identeco"
-categories: [identity]
+categories: [security]
+types: [leaked-credentials]
 kind: service
 operator: identeco-gmbh-co-kg
 website: https://identeco.de

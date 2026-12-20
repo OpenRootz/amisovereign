@@ -1,7 +1,8 @@
 id: uniswap
 name: Uniswap Interface
 brands: [Uniswap, Uniswap Wallet, app.uniswap.org]
-categories: [payments]
+categories: [banking]
+types: [crypto-trading]
 kind: service
 operator: universal-navigation
 website: https://app.uniswap.org

@@ -1,7 +1,8 @@
 id: transact-cashnet
 name: Transact CASHNet
 brands: [Transact Payments, Cashnet]
-categories: [payments]
+categories: [billing]
+types: [bill-presentment]
 kind: service
 operator: transact-campus
 website: https://www.transact.com

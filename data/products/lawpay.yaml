@@ -1,6 +1,7 @@
 id: lawpay
 name: LawPay
-categories: [payments]
+categories: [payments, legal]
+types: [payment-gateway, law-practice]
 kind: service
 operator: affinipay
 website: https://www.lawpay.com

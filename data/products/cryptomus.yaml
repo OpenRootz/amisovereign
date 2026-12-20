@@ -1,7 +1,7 @@
 id: cryptomus
 name: Cryptomus
-categories: [payments]
-types: [crypto-payments]
+categories: [payments, banking]
+types: [crypto-payments, crypto-trading]
 kind: service
 operator: xeltox-enterprises
 website: https://cryptomus.com

@@ -1,7 +1,7 @@
 id: wealthsimple
 name: "Wealthsimple"
 categories: [banking]
-types: [consumer-banking]
+types: [consumer-banking, crypto-trading]
 kind: service
 operator: wealthsimple
 website: https://www.wealthsimple.com

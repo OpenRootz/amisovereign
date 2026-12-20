@@ -2,6 +2,7 @@ id: flare
 name: Flare
 brands: [Flare Threat Exposure Management]
 categories: [security]
+types: [leaked-credentials]
 kind: service
 operator: flare-systems
 website: https://flare.io

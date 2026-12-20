@@ -1,6 +1,7 @@
 id: onecommerce
 name: "OneCommerce"
-categories: [ecommerce]
+categories: [ecommerce, reviews, product-data]
+types: [shop-upsell, product-reviews, product-feeds]
 kind: service
 operator: onecommerce-ltd
 website: https://onecommerce.io

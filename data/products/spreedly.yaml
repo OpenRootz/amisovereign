@@ -1,6 +1,7 @@
 id: spreedly
 name: Spreedly
 categories: [payments]
+types: [payment-orchestration]
 kind: service
 operator: spreedly-inc
 website: https://www.spreedly.com

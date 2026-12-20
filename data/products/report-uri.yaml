@@ -1,6 +1,7 @@
 id: report-uri
 name: Report URI
 categories: [security]
+types: [client-side-security]
 kind: service
 operator: report-uri-ltd
 website: https://report-uri.com

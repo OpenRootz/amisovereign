@@ -2,7 +2,7 @@ id: jw-player
 name: JW Player
 brands: [JWP Connatix, JW Player video player]
 categories: [streaming]
-types: [video-hosting]
+types: [video-hosting, video-player]
 kind: service
 operator: jwp-connatix
 website: https://www.jwplayer.com

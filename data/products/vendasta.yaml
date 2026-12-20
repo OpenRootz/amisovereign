@@ -1,6 +1,7 @@
 id: vendasta
 name: Vendasta
-categories: [marketing]
+categories: [marketing, crm, reviews]
+types: [marketing-automation, crm, local-reputation]
 kind: service
 operator: vendasta-technologies
 website: https://www.vendasta.com

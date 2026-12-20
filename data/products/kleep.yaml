@@ -1,6 +1,7 @@
 id: kleep
 name: "Kleep"
-categories: [ecommerce]
+categories: [ecommerce, site-search]
+types: [shop-upsell, site-search]
 kind: service
 operator: kleep
 website: https://www.kleep.ai
