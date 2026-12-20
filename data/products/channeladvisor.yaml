@@ -1,13 +1,8 @@
 id: channeladvisor
 name: ChannelAdvisor
-brands:
-  - Rithum
-  - CommerceHub
-categories:
-  - product-data
-types:
-  - order-management
-  - product-feeds
+brands: [Rithum, CommerceHub]
+categories: [product-data]
+types: [order-management, product-feeds]
 kind: service
 operator: rithum-holdings-inc
 website: https://www.rithum.com

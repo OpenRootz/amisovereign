@@ -1,9 +1,7 @@
 id: zoovu
 name: Zoovu
-categories:
-  - site-search
-types:
-  - site-search
+categories: [site-search]
+types: [site-search]
 kind: service
 operator: zoovu-limited
 website: https://zoovu.com

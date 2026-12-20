@@ -1,9 +1,7 @@
 id: konakart
 name: KonaKart
-categories:
-  - ecommerce
-types:
-  - online-shop
+categories: [ecommerce]
+types: [online-shop]
 kind: software
 operator: ds-data-systems-uk
 website: https://www.konakart.com

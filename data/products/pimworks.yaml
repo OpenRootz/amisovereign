@@ -1,9 +1,7 @@
 id: pimworks
 name: PIMworks
-categories:
-  - product-data
-types:
-  - product-information
+categories: [product-data]
+types: [product-information]
 kind: service
 operator: mobius-knowledge-services
 website: https://pimworks.io

@@ -1,9 +1,7 @@
 id: viamedici-epim
 name: Viamedici EPIM
-categories:
-  - product-data
-types:
-  - product-information
+categories: [product-data]
+types: [product-information]
 kind: service
 operator: viamedici-software-gmbh
 website: https://www.viamedici.com

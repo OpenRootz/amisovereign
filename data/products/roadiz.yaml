@@ -1,9 +1,7 @@
 id: roadiz
 name: Roadiz
-categories:
-  - cms
-types:
-  - cms
+categories: [cms]
+types: [cms]
 kind: software
 operator: rezo-zero
 website: https://www.roadiz.io

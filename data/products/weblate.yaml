@@ -1,9 +1,7 @@
 id: weblate
 name: Weblate
-categories:
-  - translation
-types:
-  - translation-management
+categories: [translation]
+types: [translation-management]
 kind: software
 operator: weblate-sro
 website: https://weblate.org
@@ -15,8 +13,7 @@ open_source: full
 license: GPL-3.0
 self_hostable: true
 data_export: open-format
-related:
-  - weblate-cloud
+related: [weblate-cloud]
 sources:
   - url: https://github.com/WeblateOrg/weblate
     updated_at: 2026-12-18

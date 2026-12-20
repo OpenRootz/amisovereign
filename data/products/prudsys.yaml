@@ -1,12 +1,8 @@
 id: prudsys
 name: GK AIR
-brands:
-  - prudsys
-  - prudsys RDE
-categories:
-  - ecommerce
-types:
-  - shop-upsell
+brands: [prudsys, prudsys RDE]
+categories: [ecommerce]
+types: [shop-upsell]
 kind: service
 operator: prudsys-ag
 website: https://www.gk-software.com/us/solutions/gk-air

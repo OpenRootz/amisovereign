@@ -1,9 +1,7 @@
 id: uploadcare
 name: Uploadcare
-categories:
-  - cdn
-types:
-  - image-cdn
+categories: [cdn]
+types: [image-cdn]
 kind: service
 operator: uploadcare-inc
 website: https://uploadcare.com

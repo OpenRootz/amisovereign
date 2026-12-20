@@ -1,7 +1,6 @@
 id: memoq
 name: memoQ
-brands:
-  - Kilgray memoQ
+brands: [Kilgray memoQ]
 categories: [translation]
 types: [cat-tools]
 kind: software

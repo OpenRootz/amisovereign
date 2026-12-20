@@ -1,9 +1,7 @@
 id: modx
 name: MODX
-categories:
-  - cms
-types:
-  - cms
+categories: [cms]
+types: [cms]
 kind: software
 operator: modx-llc
 website: https://modx.com

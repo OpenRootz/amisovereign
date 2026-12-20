@@ -1,20 +1,13 @@
 id: monsido
 name: Monsido
-brands:
-  - Acquia Optimize
-  - Acquia Web Governance
-categories:
-  - accessibility
-types:
-  - accessibility-tools
+brands: [Acquia Optimize, Acquia Web Governance]
+categories: [accessibility]
+types: [accessibility-tools]
 kind: service
 operator: acquia
 website: https://www.acquia.com
 description: Website governance suite for accessibility, SEO, quality and content scanning, now sold by Acquia as Web Governance / Acquia Optimize.
-hosting:
-  - US
-  - AU
-  - EU
+hosting: [US, AU, EU]
 dependencies:
   - org: google
     role: hosting

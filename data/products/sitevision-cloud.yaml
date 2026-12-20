@@ -6,15 +6,13 @@ kind: service
 operator: sitevision-ab
 website: https://sitevision.net/sv/plattform/cloud
 description: Managed Sitevision hosting run by the vendor.
-hosting:
-  - SE
+hosting: [SE]
 dependencies: []
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-related:
-  - sitevision
+related: [sitevision]
 notes: The vendor says all servers, staff and operations are in Sweden, without third-party providers.
 sources:
   - url: https://sitevision.net/sv/plattform/cloud

@@ -1,15 +1,12 @@
 id: actito
 name: Actito
-categories:
-  - marketing
-types:
-  - marketing-automation
+categories: [marketing]
+types: [marketing-automation]
 kind: service
 operator: actito-sa
 website: https://actito.com
 description: Omnichannel marketing automation platform for email, SMS, WhatsApp and push campaigns.
-hosting:
-  - EU
+hosting: [EU]
 dependencies:
   - org: ovhcloud
     role: dns

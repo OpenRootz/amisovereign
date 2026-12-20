@@ -1,9 +1,7 @@
 id: phi
 name: Phi
-categories:
-  - ai
-types:
-  - ai-models
+categories: [ai]
+types: [ai-models]
 kind: software
 operator: microsoft
 website: https://azure.microsoft.com/en-us/products/phi

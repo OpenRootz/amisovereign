@@ -1,9 +1,7 @@
 id: marktplaats
 name: Marktplaats
-categories:
-  - marketplaces
-types:
-  - marketplace
+categories: [marketplaces]
+types: [marketplace]
 kind: service
 operator: marktplaats-bv
 website: https://www.marktplaats.nl/

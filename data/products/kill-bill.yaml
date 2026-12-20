@@ -1,9 +1,7 @@
 id: kill-bill
 name: Kill Bill
-categories:
-  - billing
-types:
-  - subscription-billing
+categories: [billing]
+types: [subscription-billing]
 kind: software
 operator: the-billing-project-llc
 website: https://killbill.io

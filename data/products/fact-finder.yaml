@@ -1,11 +1,8 @@
 id: fact-finder
 name: FACT-Finder
-brands:
-  - FactFinder
-categories:
-  - site-search
-types:
-  - site-search
+brands: [FactFinder]
+categories: [site-search]
+types: [site-search]
 kind: service
 operator: omikron-data-quality-gmbh
 website: https://www.fact-finder.com

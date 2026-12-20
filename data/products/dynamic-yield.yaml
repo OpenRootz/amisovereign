@@ -1,11 +1,8 @@
 id: dynamic-yield
 name: Dynamic Yield
-brands:
-  - Mastercard Dynamic Yield
-categories:
-  - ecommerce
-types:
-  - shop-upsell
+brands: [Mastercard Dynamic Yield]
+categories: [ecommerce]
+types: [shop-upsell]
 kind: service
 operator: dynamic-yield-ltd
 website: https://www.dynamicyield.com

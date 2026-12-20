@@ -1,9 +1,7 @@
 id: shoppingfeeder
 name: ShoppingFeeder
-categories:
-  - product-data
-types:
-  - product-feeds
+categories: [product-data]
+types: [product-feeds]
 kind: service
 operator: shoppingfeeder-pty-ltd
 website: https://www.shoppingfeeder.com

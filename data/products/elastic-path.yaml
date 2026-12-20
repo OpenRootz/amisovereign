@@ -6,9 +6,7 @@ kind: service
 operator: elastic-path-software
 website: https://www.elasticpath.com
 description: Headless composable commerce platform.
-hosting:
-  - IE
-  - US
+hosting: [IE, US]
 hosting_mode: customer-choice
 dependencies:
   - org: aws

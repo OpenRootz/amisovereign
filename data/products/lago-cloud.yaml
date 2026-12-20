@@ -1,16 +1,12 @@
 id: lago-cloud
 name: Lago Cloud
-categories:
-  - billing
-types:
-  - subscription-billing
+categories: [billing]
+types: [subscription-billing]
 kind: service
 operator: get-lago-corp
 website: https://www.getlago.com
 description: Hosted edition of the Lago billing platform.
-hosting:
-  - US
-  - EU
+hosting: [US, EU]
 dependencies:
   - org: aws
     role: other
@@ -25,8 +21,7 @@ open_source: full
 license: AGPL-3.0
 self_hostable: false
 data_export: unknown
-related:
-  - lago
+related: [lago]
 sources:
   - url: https://getlago.com/security
     updated_at: "2026-12-17"

@@ -1,9 +1,7 @@
 id: nue
 name: Nue
-categories:
-  - crm
-types:
-  - cpq
+categories: [crm]
+types: [cpq]
 kind: service
 operator: nue-io-inc
 website: https://nue.io

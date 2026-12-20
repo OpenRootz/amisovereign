@@ -1,9 +1,7 @@
 id: shopcada
 name: Shopcada
-categories:
-  - ecommerce
-types:
-  - online-shop
+categories: [ecommerce]
+types: [online-shop]
 kind: service
 operator: webcada-pte-ltd
 website: https://www.shopcada.com

@@ -1,12 +1,8 @@
 id: elytra-pim
 name: Elytra PIM
-brands:
-  - Lobster PIM
-  - Lobster_pim
-categories:
-  - product-data
-types:
-  - product-information
+brands: [Lobster PIM, Lobster_pim]
+categories: [product-data]
+types: [product-information]
 kind: service
 operator: w4-marketing-ag
 website: https://www.w-4.ch/en/products/elytra

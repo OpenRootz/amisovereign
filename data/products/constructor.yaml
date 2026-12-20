@@ -1,11 +1,8 @@
 id: constructor
 name: Constructor
-brands:
-  - Constructor.io
-categories:
-  - site-search
-types:
-  - site-search
+brands: [Constructor.io]
+categories: [site-search]
+types: [site-search]
 kind: service
 operator: constructor-io-corporation
 website: https://constructor.com

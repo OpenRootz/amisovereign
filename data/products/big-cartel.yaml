@@ -1,9 +1,7 @@
 id: big-cartel
 name: Big Cartel
-categories:
-  - ecommerce
-types:
-  - online-shop
+categories: [ecommerce]
+types: [online-shop]
 kind: service
 operator: big-cartel-llc
 website: https://www.bigcartel.com

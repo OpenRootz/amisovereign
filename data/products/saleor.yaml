@@ -13,8 +13,7 @@ open_source: full
 license: BSD-3-Clause
 self_hostable: true
 data_export: unknown
-related:
-  - saleor-cloud
+related: [saleor-cloud]
 sources:
   - url: https://github.com/saleor/saleor
     updated_at: "2026-12-17"

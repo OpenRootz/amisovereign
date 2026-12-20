@@ -1,15 +1,12 @@
 id: level-access
 name: Level Access
-categories:
-  - accessibility
-types:
-  - accessibility-tools
+categories: [accessibility]
+types: [accessibility-tools]
 kind: service
 operator: level-access
 website: https://www.levelaccess.com
 description: Digital accessibility platform and services.
-hosting:
-  - US
+hosting: [US]
 dependencies:
   - org: aws
     role: hosting

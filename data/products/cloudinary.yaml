@@ -1,15 +1,12 @@
 id: cloudinary
 name: Cloudinary
 categories: [cdn, fonts-media]
-types:
-  - image-cdn
-  - digital-assets
+types: [image-cdn, digital-assets]
 kind: service
 operator: cloudinary-ltd
 website: https://cloudinary.com
 description: Media management and image/video delivery platform.
-hosting:
-  - US
+hosting: [US]
 dependencies:
   - org: aws
     role: hosting

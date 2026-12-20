@@ -1,15 +1,12 @@
 id: chargeover
 name: ChargeOver
-categories:
-  - billing
-types:
-  - subscription-billing
+categories: [billing]
+types: [subscription-billing]
 kind: service
 operator: rykelabs-llc
 website: https://chargeover.com
 description: Recurring billing and subscription invoicing software.
-hosting:
-  - US
+hosting: [US]
 dependencies: []
 encryption: at-rest
 open_source: none

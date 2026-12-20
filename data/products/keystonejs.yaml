@@ -1,9 +1,7 @@
 id: keystonejs
 name: Keystone
-categories:
-  - cms
-types:
-  - headless-cms
+categories: [cms]
+types: [headless-cms]
 kind: software
 operator: thinkmill-labs
 website: https://keystonejs.com

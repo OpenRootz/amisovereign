@@ -1,9 +1,7 @@
 id: zeta-producer
 name: Zeta Producer
-categories:
-  - site-builders
-types:
-  - site-builder
+categories: [site-builders]
+types: [site-builder]
 kind: software
 operator: zeta-software-gmbh
 website: https://www.zeta-producer.com

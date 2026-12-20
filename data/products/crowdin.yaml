@@ -1,16 +1,12 @@
 id: crowdin
 name: Crowdin
-categories:
-  - translation
-types:
-  - translation-management
+categories: [translation]
+types: [translation-management]
 kind: service
 operator: crowdin-ou
 website: https://crowdin.com
 description: Cloud localization management platform for software and content teams.
-hosting:
-  - US
-  - IE
+hosting: [US, IE]
 dependencies:
   - org: aws
     role: hosting

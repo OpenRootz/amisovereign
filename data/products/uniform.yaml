@@ -1,9 +1,7 @@
 id: uniform
 name: Uniform
-categories:
-  - cms
-types:
-  - headless-cms
+categories: [cms]
+types: [headless-cms]
 kind: service
 operator: uniform-systems
 website: https://www.uniform.dev

@@ -1,9 +1,7 @@
 id: lingvanex
 name: Lingvanex
-categories:
-  - translation
-types:
-  - translation
+categories: [translation]
+types: [translation]
 kind: service
 operator: nordicwise-limited
 website: https://lingvanex.com

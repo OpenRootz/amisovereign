@@ -1,9 +1,7 @@
 id: bablic
 name: Bablic
-categories:
-  - cms
-types:
-  - site-translation
+categories: [cms]
+types: [site-translation]
 kind: service
 operator: transperfect
 website: https://www.bablic.com

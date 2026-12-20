@@ -1,7 +1,6 @@
 id: icecat
 name: Icecat
-brands:
-  - Open Icecat
+brands: [Open Icecat]
 categories: [product-data]
 types: [product-information, content-syndication]
 kind: service

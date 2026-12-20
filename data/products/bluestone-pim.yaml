@@ -1,17 +1,12 @@
 id: bluestone-pim
 name: Bluestone PIM
-categories:
-  - product-data
-types:
-  - product-information
+categories: [product-data]
+types: [product-information]
 kind: service
 operator: bluestone-pim
 website: https://www.bluestonepim.com
 description: Cloud product information management platform.
-hosting:
-  - EEA
-  - US
-  - SG
+hosting: [EEA, US, SG]
 hosting_mode: customer-choice
 dependencies:
   - org: aws

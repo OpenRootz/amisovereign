@@ -1,9 +1,7 @@
 id: quoka
 name: Quoka
-categories:
-  - marketplaces
-types:
-  - marketplace
+categories: [marketplaces]
+types: [marketplace]
 kind: service
 operator: quoka-srl
 website: https://www.quoka.de/

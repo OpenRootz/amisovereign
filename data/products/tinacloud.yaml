@@ -6,8 +6,7 @@ kind: service
 operator: ssw-usa
 website: https://tina.io
 description: Hosted backend for TinaCMS (editorial workflow, authentication and content API).
-hosting:
-  - US
+hosting: [US]
 dependencies:
   - org: aws
     role: hosting
@@ -19,8 +18,7 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-related:
-  - tinacms
+related: [tinacms]
 notes: The security page says all services are hosted with Amazon Web Services and that the databases are located in the United States.
 sources:
   - url: https://tina.io/security

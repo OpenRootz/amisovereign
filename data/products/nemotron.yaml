@@ -1,9 +1,7 @@
 id: nemotron
 name: Nemotron
-categories:
-  - ai
-types:
-  - ai-models
+categories: [ai]
+types: [ai-models]
 kind: software
 operator: nvidia
 website: https://developer.nvidia.com/nemotron

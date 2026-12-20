@@ -1,9 +1,7 @@
 id: mistral-open-models
 name: Mistral open-weight models
-categories:
-  - ai
-types:
-  - ai-models
+categories: [ai]
+types: [ai-models]
 kind: software
 operator: mistral-ai
 website: https://mistral.ai/models

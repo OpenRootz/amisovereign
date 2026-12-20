@@ -1,9 +1,7 @@
 id: ergonode
 name: Ergonode
-categories:
-  - product-data
-types:
-  - product-information
+categories: [product-data]
+types: [product-information]
 kind: software
 operator: ergonode-sp-z-o-o
 website: https://www.ergonode.com

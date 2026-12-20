@@ -6,9 +6,7 @@ kind: service
 operator: clerk-io-aps
 website: https://www.clerk.io
 description: Hosted search, recommendations and email marketing for online shops.
-hosting:
-  - DE
-  - IE
+hosting: [DE, IE]
 dependencies:
   - org: aws
     role: hosting

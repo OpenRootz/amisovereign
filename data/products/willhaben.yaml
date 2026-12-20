@@ -1,9 +1,7 @@
 id: willhaben
 name: willhaben
-categories:
-  - marketplaces
-types:
-  - marketplace
+categories: [marketplaces]
+types: [marketplace]
 kind: service
 operator: willhaben-internet-service-gmbh
 website: https://www.willhaben.at

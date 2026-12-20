@@ -1,11 +1,8 @@
 id: truecommerce-pim
 name: TrueCommerce PIM
-brands:
-  - TrueCommerce Product Manager
-categories:
-  - product-data
-types:
-  - product-information
+brands: [TrueCommerce Product Manager]
+categories: [product-data]
+types: [product-information]
 kind: service
 operator: true-commerce-inc
 website: https://www.nexternal.com/product-information-management-system/pim.asp

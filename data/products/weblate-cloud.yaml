@@ -1,22 +1,18 @@
 id: weblate-cloud
 name: Hosted Weblate
-categories:
-  - translation
-types:
-  - translation-management
+categories: [translation]
+types: [translation-management]
 kind: service
 operator: weblate-sro
 website: https://weblate.org/en/hosting/
 description: Cloud edition of Weblate run by the vendor.
-hosting:
-  - EU
+hosting: [EU]
 dependencies: []
 encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: open-format
-related:
-  - weblate
+related: [weblate]
 notes: Hosted Weblate stores customer data and backups in the EU, per the hosting page.
 sources:
   - url: https://weblate.org/en/hosting/

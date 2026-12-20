@@ -1,15 +1,12 @@
 id: epoq
 name: epoq
-categories:
-  - ecommerce
-types:
-  - shop-upsell
+categories: [ecommerce]
+types: [shop-upsell]
 kind: service
 operator: epoq-internet-services-gmbh
 website: https://www.epoq.de
 description: Hosted recommendation engine, search and personalization for online shops.
-hosting:
-  - DE
+hosting: [DE]
 dependencies: []
 encryption: unknown
 open_source: none

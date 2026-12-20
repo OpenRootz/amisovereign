@@ -6,8 +6,7 @@ kind: service
 operator: proposify
 website: https://www.proposify.com
 description: Proposal software for sales teams.
-hosting:
-  - US
+hosting: [US]
 dependencies:
   - org: aws
     role: hosting

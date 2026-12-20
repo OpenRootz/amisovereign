@@ -1,9 +1,7 @@
 id: squiz-matrix
 name: Squiz Matrix
-categories:
-  - cms
-types:
-  - enterprise-cms
+categories: [cms]
+types: [enterprise-cms]
 kind: software
 operator: squiz-pty
 website: https://www.squiz.net

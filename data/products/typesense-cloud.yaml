@@ -6,35 +6,14 @@ kind: service
 operator: typesense-inc
 website: https://cloud.typesense.org
 description: Hosted Typesense clusters in 26 regions.
-hosting:
-  - US
-  - CA
-  - BR
-  - IE
-  - GB
-  - FR
-  - CH
-  - DE
-  - SE
-  - IT
-  - ES
-  - ZA
-  - BH
-  - AE
-  - IN
-  - SG
-  - ID
-  - KR
-  - JP
-  - AU
+hosting: [US, CA, BR, IE, GB, FR, CH, DE, SE, IT, ES, ZA, BH, AE, IN, SG, ID, KR, JP, AU]
 hosting_mode: customer-choice
 dependencies: []
 encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
-related:
-  - typesense
+related: [typesense]
 notes: The cloud page lists regions from North California, Oregon, N Virginia and Ohio to Sao Paulo, Ireland, London, Paris, Zurich, Frankfurt, Stockholm, Milan, Spain, Cape Town, Bahrain, UAE, Mumbai, Hyderabad, Singapore, Jakarta, Seoul, Osaka, Tokyo, Melbourne and Sydney. It names no infrastructure provider.
 sources:
   - url: https://cloud.typesense.org/

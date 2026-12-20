@@ -1,8 +1,6 @@
 id: connectwise-cpq
 name: ConnectWise CPQ
-brands:
-  - Quosal
-  - ConnectWise Sell
+brands: [Quosal, ConnectWise Sell]
 categories: [crm]
 types: [sales-proposals]
 kind: service

@@ -1,8 +1,6 @@
 id: ibexa-dxp
 name: Ibexa DXP
-brands:
-  - eZ Platform
-  - Ibexa Commerce
+brands: [eZ Platform, Ibexa Commerce]
 categories: [cms]
 types: [enterprise-cms, cms]
 kind: software

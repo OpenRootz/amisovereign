@@ -6,10 +6,7 @@ kind: service
 operator: smartcat-platform-inc
 website: https://www.smartcat.com
 description: Translation management platform with AI translation and a linguist marketplace.
-hosting:
-  - EU
-  - US
-  - CN
+hosting: [EU, US, CN]
 dependencies:
   - org: aws
     role: hosting

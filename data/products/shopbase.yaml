@@ -1,9 +1,7 @@
 id: shopbase
 name: ShopBase
-categories:
-  - ecommerce
-types:
-  - online-shop
+categories: [ecommerce]
+types: [online-shop]
 kind: service
 operator: opencommerce-group-inc
 website: https://shopbase.com

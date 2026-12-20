@@ -1,9 +1,7 @@
 id: locus-map
 name: Locus Map
-categories:
-  - maps
-types:
-  - navigation
+categories: [maps]
+types: [navigation]
 kind: software
 operator: asamm-software-sro
 website: https://www.locusmap.app

@@ -1,16 +1,12 @@
 id: hashnode
 name: Hashnode
-categories:
-  - cms
-types:
-  - publishing
-  - headless-cms
+categories: [cms]
+types: [publishing, headless-cms]
 kind: service
 operator: linearbytes
 website: https://hashnode.com
 description: Blogging platform for developers with custom domains, newsletters and a headless CMS API.
-hosting:
-  - US
+hosting: [US]
 dependencies: []
 encryption: unknown
 open_source: none

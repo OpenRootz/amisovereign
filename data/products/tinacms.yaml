@@ -13,8 +13,7 @@ open_source: full
 license: Apache-2.0
 self_hostable: true
 data_export: unknown
-related:
-  - tinacloud
+related: [tinacloud]
 sources:
   - url: https://github.com/tinacms/tinacms
     updated_at: "2026-12-17"

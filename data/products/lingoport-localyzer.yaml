@@ -1,12 +1,8 @@
 id: lingoport-localyzer
 name: Lingoport Localyzer
-brands:
-  - Localyzer
-  - Globalyzer
-categories:
-  - translation
-types:
-  - translation-management
+brands: [Localyzer, Globalyzer]
+categories: [translation]
+types: [translation-management]
 kind: service
 operator: lingoport
 website: https://lingoport.com

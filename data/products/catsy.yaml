@@ -1,9 +1,7 @@
 id: catsy
 name: Catsy
-categories:
-  - product-data
-types:
-  - product-information
+categories: [product-data]
+types: [product-information]
 kind: service
 operator: catsy
 website: https://catsy.com

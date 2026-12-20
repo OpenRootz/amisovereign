@@ -1,7 +1,6 @@
 id: sitejabber
 name: Sitejabber
-brands:
-  - SmartCustomer
+brands: [SmartCustomer]
 categories: [reviews]
 types: [customer-reviews, review-portals]
 kind: service

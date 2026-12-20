@@ -1,11 +1,8 @@
 id: sparque
 name: SPARQUE.AI
-brands:
-  - Sparque
-categories:
-  - site-search
-types:
-  - site-search
+brands: [Sparque]
+categories: [site-search]
+types: [site-search]
 kind: service
 operator: sparque-bv
 website: https://sparque.ai

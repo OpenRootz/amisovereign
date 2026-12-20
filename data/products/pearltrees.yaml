@@ -1,13 +1,12 @@
 id: pearltrees
 name: Pearltrees
-categories:
-  - knowledge
+categories: [knowledge]
+types: [read-later]
 kind: service
 operator: broceliand
 website: https://www.pearltrees.com/
 description: Visual bookmarking and content curation service, also offered to schools.
-hosting:
-  - EU
+hosting: [EU]
 dependencies:
   - org: ovhcloud
     role: hosting

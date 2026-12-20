@@ -1,11 +1,8 @@
 id: cincom-cpq
 name: Cincom CPQ
-brands:
-  - Cincom
-categories:
-  - crm
-types:
-  - cpq
+brands: [Cincom]
+categories: [crm]
+types: [cpq]
 kind: service
 operator: cincom-systems
 website: https://www.cincom.com

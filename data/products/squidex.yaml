@@ -1,9 +1,7 @@
 id: squidex
 name: Squidex
-categories:
-  - cms
-types:
-  - headless-cms
+categories: [cms]
+types: [headless-cms]
 kind: software
 operator: squidex-ug
 website: https://squidex.io
@@ -15,8 +13,7 @@ open_source: full
 license: MIT
 self_hostable: true
 data_export: unknown
-related:
-  - squidex-cloud
+related: [squidex-cloud]
 sources:
   - url: https://squidex.io/
     updated_at: "2026-12-17"

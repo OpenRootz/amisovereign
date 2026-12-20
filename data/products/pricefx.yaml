@@ -1,9 +1,7 @@
 id: pricefx
 name: Pricefx
-categories:
-  - crm
-types:
-  - cpq
+categories: [crm]
+types: [cpq]
 kind: service
 operator: price-f-x-ag
 website: https://www.pricefx.com

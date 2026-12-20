@@ -1,16 +1,12 @@
 id: sharetribe
 name: Sharetribe
-categories:
-  - marketplaces
-types:
-  - marketplace-software
+categories: [marketplaces]
+types: [marketplace-software]
 kind: service
 operator: sharetribe-oy
 website: https://www.sharetribe.com
 description: Marketplace software for building and running online marketplaces, with a no-code product and a developer platform.
-hosting:
-  - US
-  - EU
+hosting: [US, EU]
 dependencies:
   - org: aws
     role: hosting

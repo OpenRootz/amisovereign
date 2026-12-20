@@ -6,11 +6,7 @@ kind: service
 operator: mediavalet-inc
 website: https://www.mediavalet.com
 description: Enterprise digital asset management platform with cloud-hosted portals.
-hosting:
-  - US
-  - CA
-  - NL
-  - AU
+hosting: [US, CA, NL, AU]
 hosting_mode: customer-choice
 dependencies:
   - org: microsoft

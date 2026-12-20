@@ -1,9 +1,7 @@
 id: syncforce
 name: SyncForce
-categories:
-  - product-data
-types:
-  - product-information
+categories: [product-data]
+types: [product-information]
 kind: service
 operator: syncforce-bv
 website: https://www.syncforce.com

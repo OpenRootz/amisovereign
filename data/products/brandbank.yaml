@@ -1,8 +1,6 @@
 id: brandbank
 name: NIQ Brandbank
-brands:
-  - Brandbank
-  - NielsenIQ Brandbank
+brands: [Brandbank, NielsenIQ Brandbank]
 categories: [product-data]
 types: [content-syndication]
 kind: service

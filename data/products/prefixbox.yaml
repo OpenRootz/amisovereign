@@ -1,9 +1,7 @@
 id: prefixbox
 name: Prefixbox
-categories:
-  - site-search
-types:
-  - site-search
+categories: [site-search]
+types: [site-search]
 kind: service
 operator: prefixbox-zrt
 website: https://prefixbox.com

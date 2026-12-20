@@ -1,9 +1,7 @@
 id: veeqo
 name: Veeqo
-categories:
-  - product-data
-types:
-  - order-management
+categories: [product-data]
+types: [order-management]
 kind: service
 operator: veeqo-limited
 website: https://www.veeqo.com

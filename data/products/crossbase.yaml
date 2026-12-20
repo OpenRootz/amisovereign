@@ -1,9 +1,7 @@
 id: crossbase
 name: crossbase
-categories:
-  - product-data
-types:
-  - product-information
+categories: [product-data]
+types: [product-information]
 kind: service
 operator: crossbase-mediasolution-gmbh
 website: https://www.crossbase.de

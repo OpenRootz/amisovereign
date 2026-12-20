@@ -1,9 +1,7 @@
 id: contember
 name: Contember
-categories:
-  - cms
-types:
-  - headless-cms
+categories: [cms]
+types: [headless-cms]
 kind: software
 operator: contember-limited
 website: https://www.contember.com

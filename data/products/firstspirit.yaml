@@ -1,11 +1,8 @@
 id: firstspirit
 name: FirstSpirit
-brands:
-  - e-Spirit
-categories:
-  - cms
-types:
-  - enterprise-cms
+brands: [e-Spirit]
+categories: [cms]
+types: [enterprise-cms]
 kind: software
 operator: crownpeak-technology-inc
 website: https://www.firstspirit.com

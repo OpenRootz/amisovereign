@@ -6,8 +6,7 @@ kind: service
 operator: podia-labs-inc
 website: https://www.podia.com
 description: Platform for selling online courses, digital downloads, memberships and coaching.
-hosting:
-  - US
+hosting: [US]
 dependencies: []
 encryption: at-rest
 open_source: none

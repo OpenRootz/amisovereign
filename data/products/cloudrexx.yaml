@@ -6,8 +6,7 @@ kind: service
 operator: cloudrexx-ag
 website: https://www.cloudrexx.com
 description: "Hosted content management system for web agencies and their clients."
-hosting:
-  - CH
+hosting: [CH]
 dependencies: []
 encryption: unknown
 open_source: none

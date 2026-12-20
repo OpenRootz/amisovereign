@@ -1,9 +1,7 @@
 id: ekomi
 name: eKomi
-categories:
-  - reviews
-types:
-  - customer-reviews
+categories: [reviews]
+types: [customer-reviews]
 kind: service
 operator: ekomi-inc
 website: https://www.ekomi.com

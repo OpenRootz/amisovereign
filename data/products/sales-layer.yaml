@@ -1,9 +1,7 @@
 id: sales-layer
 name: Sales Layer
-categories:
-  - product-data
-types:
-  - product-information
+categories: [product-data]
+types: [product-information]
 kind: service
 operator: sales-layer-tech-sl
 website: https://www.saleslayer.com

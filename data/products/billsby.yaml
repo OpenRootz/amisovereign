@@ -1,9 +1,7 @@
 id: billsby
 name: Billsby
-categories:
-  - billing
-types:
-  - subscription-billing
+categories: [billing]
+types: [subscription-billing]
 kind: service
 operator: billsby-limited
 website: https://www.billsby.com

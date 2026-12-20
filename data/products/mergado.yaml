@@ -1,9 +1,7 @@
 id: mergado
 name: Mergado
-categories:
-  - product-data
-types:
-  - product-feeds
+categories: [product-data]
+types: [product-feeds]
 kind: service
 operator: mergado-technologies
 website: https://www.mergado.com

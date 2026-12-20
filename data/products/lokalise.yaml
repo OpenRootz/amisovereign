@@ -1,15 +1,12 @@
 id: lokalise
 name: Lokalise
-categories:
-  - translation
-types:
-  - translation-management
+categories: [translation]
+types: [translation-management]
 kind: service
 operator: lokalise-inc
 website: https://lokalise.com
 description: Cloud translation management platform for software localization.
-hosting:
-  - EU
+hosting: [EU]
 dependencies:
   - org: aws
     role: hosting

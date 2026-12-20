@@ -1,15 +1,12 @@
 id: squidex-cloud
 name: Squidex Cloud
-categories:
-  - cms
-types:
-  - headless-cms
+categories: [cms]
+types: [headless-cms]
 kind: service
 operator: squidex-ug
 website: https://squidex.io
 description: Hosted version of the Squidex headless CMS.
-hosting:
-  - EU
+hosting: [EU]
 dependencies:
   - org: google
     role: hosting
@@ -21,8 +18,7 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-related:
-  - squidex
+related: [squidex]
 notes: The privacy policy and the documentation name no storage location for hosted data. On the Squidex support forum (September 2023) the Squidex developer states that Squidex Cloud runs on Google Cloud with the Kubernetes cluster in Belgium (europe-west1) and storage in a multi-regional EU location, so hosting is EU. An older 2019 forum answer named Frankfurt, Germany.
 sources:
   - url: https://squidex.io/privacy

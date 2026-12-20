@@ -1,11 +1,8 @@
 id: rws-tridion-cloud
 name: RWS Tridion Cloud
-brands:
-  - Tridion Sites SaaS
-categories:
-  - cms
-types:
-  - enterprise-cms
+brands: [Tridion Sites SaaS]
+categories: [cms]
+types: [enterprise-cms]
 kind: service
 operator: rws-holdings
 website: https://www.rws.com/content-management/tridion/sites/

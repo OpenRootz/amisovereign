@@ -1,15 +1,12 @@
 id: feedoptimise
 name: Feedoptimise
-categories:
-  - product-data
-types:
-  - product-feeds
+categories: [product-data]
+types: [product-feeds]
 kind: service
 operator: 33concept-ltd
 website: https://www.feedoptimise.com
 description: Product feed optimisation and management platform for shopping channels.
-hosting:
-  - US
+hosting: [US]
 dependencies:
   - org: google
     role: hosting

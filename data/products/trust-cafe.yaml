@@ -1,9 +1,7 @@
 id: trust-cafe
 name: Trust Café
-categories:
-  - social
-types:
-  - social-network
+categories: [social]
+types: [social-network]
 kind: service
 operator: wikitribune-ltd
 website: https://trustcafe.io

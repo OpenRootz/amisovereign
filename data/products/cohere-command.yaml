@@ -1,9 +1,7 @@
 id: cohere-command
 name: Command
-categories:
-  - ai
-types:
-  - ai-models
+categories: [ai]
+types: [ai-models]
 kind: software
 operator: cohere
 website: https://cohere.com/command

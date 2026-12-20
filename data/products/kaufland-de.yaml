@@ -1,9 +1,7 @@
 id: kaufland-de
 name: Kaufland.de
-categories:
-  - marketplaces
-types:
-  - marketplace
+categories: [marketplaces]
+types: [marketplace]
 kind: service
 operator: kaufland-marketplace-gmbh
 website: https://www.kaufland.de/

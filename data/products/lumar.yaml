@@ -1,7 +1,6 @@
 id: lumar
 name: Lumar
-brands:
-  - Deepcrawl
+brands: [Deepcrawl]
 categories: [accessibility, social-media]
 types: [accessibility-tools, seo-tools]
 kind: service

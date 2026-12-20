@@ -1,9 +1,7 @@
 id: tengr-ai
 name: Tengr.AI
-categories:
-  - ai
-types:
-  - ai-media
+categories: [ai]
+types: [ai-media]
 kind: service
 operator: tengrai-artificial-intelligence-kft
 website: https://tengr.ai/en

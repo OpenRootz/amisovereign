@@ -1,9 +1,7 @@
 id: dealhub
 name: DealHub
-categories:
-  - crm
-types:
-  - cpq
+categories: [crm]
+types: [cpq]
 kind: service
 operator: dealhub-inc
 website: https://dealhub.io

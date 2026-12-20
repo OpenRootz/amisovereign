@@ -13,8 +13,7 @@ open_source: open-core
 license: Apache-2.0 OR JSEL
 self_hostable: true
 data_export: unknown
-related:
-  - jahia-cloud
+related: [jahia-cloud]
 notes: "The core repository has a license folder with the files apache2.txt and jsel.txt, taken as a dual licence: Apache 2.0, or the Jahia JSEL licence for supported Enterprise Distributions. The vendor says most of what it codes is available in public repositories."
 sources:
   - url: https://www.jahia.com/why-jahia/open-source

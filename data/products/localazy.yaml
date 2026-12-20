@@ -1,9 +1,7 @@
 id: localazy
 name: Localazy
-categories:
-  - translation
-types:
-  - translation-management
+categories: [translation]
+types: [translation-management]
 kind: service
 operator: localazy-sro
 website: https://localazy.com

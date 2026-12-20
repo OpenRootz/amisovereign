@@ -1,11 +1,8 @@
 id: epicor-cpq
 name: Epicor CPQ
-brands:
-  - KBMax
-categories:
-  - crm
-types:
-  - cpq
+brands: [KBMax]
+categories: [crm]
+types: [cpq]
 kind: service
 operator: epicor-software
 website: https://www.epicor.com/en-us/products/digital-commerce/cpq/

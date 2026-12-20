@@ -1,9 +1,7 @@
 id: markt-de
 name: markt.de
-categories:
-  - marketplaces
-types:
-  - marketplace
+categories: [marketplaces]
+types: [marketplace]
 kind: service
 operator: markt-de-gmbh-co-kg
 website: https://www.markt.de/

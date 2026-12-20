@@ -1,22 +1,13 @@
 id: crownpeak-product-discovery
 name: Crownpeak Product Discovery
-brands:
-  - Attraqt
-  - Fredhopper
-categories:
-  - site-search
-types:
-  - site-search
+brands: [Attraqt, Fredhopper]
+categories: [site-search]
+types: [site-search]
 kind: service
 operator: crownpeak-technology-inc
 website: https://www.crownpeak.com
 description: Product search, merchandising and recommendations for retailers, built on the Attraqt and Fredhopper technology.
-hosting:
-  - US
-  - SG
-  - AU
-  - IE
-  - BE
+hosting: [US, SG, AU, IE, BE]
 hosting_mode: customer-choice
 dependencies:
   - org: aws

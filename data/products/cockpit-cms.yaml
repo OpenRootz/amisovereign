@@ -1,9 +1,7 @@
 id: cockpit-cms
 name: Cockpit
-categories:
-  - cms
-types:
-  - headless-cms
+categories: [cms]
+types: [headless-cms]
 kind: software
 operator: agentejo
 website: https://getcockpit.com

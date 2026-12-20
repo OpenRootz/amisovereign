@@ -1,9 +1,7 @@
 id: klevu
 name: Klevu
-categories:
-  - site-search
-types:
-  - site-search
+categories: [site-search]
+types: [site-search]
 kind: service
 operator: b7-interactive-llc
 website: https://www.klevu.com

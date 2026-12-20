@@ -13,8 +13,7 @@ open_source: full
 license: GPL-3.0
 self_hostable: true
 data_export: open-format
-related:
-  - typesense-cloud
+related: [typesense-cloud]
 sources:
   - url: https://typesense.org/about
     updated_at: "2026-12-17"

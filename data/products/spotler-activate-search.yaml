@@ -1,7 +1,6 @@
 id: spotler-activate-search
 name: Spotler Activate Search
-brands:
-  - Sooqr
+brands: [Sooqr]
 categories: [site-search]
 types: [website-search]
 kind: service

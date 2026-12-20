@@ -1,9 +1,7 @@
 id: boost-commerce
 name: Boost Commerce
-categories:
-  - site-search
-types:
-  - site-search
+categories: [site-search]
+types: [site-search]
 kind: service
 operator: apphub-llc
 website: https://boostcommerce.net

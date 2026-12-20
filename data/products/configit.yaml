@@ -1,7 +1,6 @@
 id: configit
 name: Configit
-brands:
-  - Configit Ace
+brands: [Configit Ace]
 categories: [crm]
 types: [product-configurator]
 kind: service

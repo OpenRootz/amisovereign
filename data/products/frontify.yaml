@@ -1,15 +1,12 @@
 id: frontify
 name: Frontify
 categories: [fonts-media]
-types:
-  - digital-assets
+types: [digital-assets]
 kind: service
 operator: frontify-ag
 website: https://www.frontify.com
 description: Brand management and digital asset management platform.
-hosting:
-  - US
-  - DE
+hosting: [US, DE]
 hosting_mode: customer-choice
 dependencies:
   - org: aws

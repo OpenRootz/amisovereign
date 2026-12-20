@@ -6,8 +6,7 @@ kind: service
 operator: aspire-technologies
 website: https://www.quotewerks.com
 description: Quoting and proposal software with desktop and web editions.
-hosting:
-  - US
+hosting: [US]
 dependencies:
   - org: microsoft
     role: hosting

@@ -1,9 +1,7 @@
 id: searchanise
 name: Searchanise
-categories:
-  - site-search
-types:
-  - site-search
+categories: [site-search]
+types: [site-search]
 kind: service
 operator: bolide-network-llc
 website: https://www.searchanise.com

@@ -1,9 +1,7 @@
 id: sirv
 name: Sirv
-categories:
-  - cdn
-types:
-  - image-cdn
+categories: [cdn]
+types: [image-cdn]
 kind: service
 operator: sirv-limited
 website: https://sirv.com

@@ -1,9 +1,7 @@
 id: lago
 name: Lago
-categories:
-  - billing
-types:
-  - subscription-billing
+categories: [billing]
+types: [subscription-billing]
 kind: software
 operator: get-lago-corp
 website: https://www.getlago.com
@@ -15,8 +13,7 @@ open_source: full
 license: AGPL-3.0
 self_hostable: true
 data_export: unknown
-related:
-  - lago-cloud
+related: [lago-cloud]
 notes: Self-hosted instances collect basic product analytics by default; the repository says users can opt out.
 sources:
   - url: https://github.com/getlago/lago

@@ -1,9 +1,7 @@
 id: apertus
 name: Apertus
-categories:
-  - ai
-types:
-  - ai-models
+categories: [ai]
+types: [ai-models]
 kind: software
 operator: eth-zurich
 website: https://www.swiss-ai.org/apertus

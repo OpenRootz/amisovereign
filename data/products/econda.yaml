@@ -1,11 +1,8 @@
 id: econda
 name: econda
-brands:
-  - DYMATRIX
-categories:
-  - ecommerce
-types:
-  - shop-upsell
+brands: [DYMATRIX]
+categories: [ecommerce]
+types: [shop-upsell]
 kind: service
 operator: dymatrix-gmbh
 website: https://www.econda.de
