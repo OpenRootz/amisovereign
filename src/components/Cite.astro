@@ -1,0 +1,14 @@
+---
+// "Cite this page" (src/lib/cite.ts), the last line of tool, category, law and company pages.
+import { citation } from '../lib/cite.ts';
+
+interface Props {
+  title: string;
+  checked?: string;
+}
+const { title, checked } = Astro.props;
+---
+
+<p class="cite">
+  <strong>Cite this page:</strong> {citation(title, Astro.url.pathname, checked)}
+</p>

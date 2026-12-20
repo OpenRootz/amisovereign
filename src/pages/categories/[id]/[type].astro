@@ -11,6 +11,7 @@ import {
   subcategoryPaths,
   subcategoryUrl,
 } from '../../../lib/categories.ts';
+import { subcategoryPreview } from '../../../lib/preview.ts';
 import type { Category, ToolType } from '../../../lib/types.ts';
 
 export function getStaticPaths() {
@@ -22,19 +23,27 @@ export function getStaticPaths() {
 
 const { category, type } = Astro.props as { category: Category; type: ToolType };
 const page = subcategoryPage(category, type);
-const { heading, parent, title, description, intro, figures, sections, siblings } = page;
+const { heading, parent, title, checked, description, intro, figures, based, sections, siblings } = page;
 ---
 
-<Base title={title} description={description} jsonLd={categoryJsonLd(category, page, { type, parent })}>
+<Base
+  title={title}
+  description={description}
+  jsonLd={categoryJsonLd(category, page, { type, parent })}
+  preview={subcategoryPreview(category, type)}
+>
   <CategoryBody
     crumbs={[
       { name: 'Categories', href: '/categories/' },
       { name: parent, href: categoryUrl(category.id) },
     ]}
     heading={heading}
+    title={title}
+    checked={checked}
     intro={intro}
     filter={`/?type=${type.id}`}
     figures={figures}
+    based={based}
     category={category.id}
     sections={sections}
     siblings={{

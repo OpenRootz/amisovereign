@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { alternativesOf } from '../src/lib/directory-data.ts';
-import { answerText, faqJsonLd, toolFaq, type FaqContext } from '../src/lib/faq.ts';
+import { answerText, faqJsonLd, inShort, toolFaq, type FaqContext } from '../src/lib/faq.ts';
 import { buildView } from '../src/lib/graph.ts';
 import { loadDataset } from '../src/lib/load.ts';
 import type { Dataset, Dependency, Org, Product, ProductView } from '../src/lib/types.ts';
@@ -116,7 +116,7 @@ describe('sovereign for the EU / the US', () => {
 
   it('says that an add-on is judged without its platform', () => {
     const view: ProductView = { ...buildView(product({}), ds), hosts: [{ id: 'shop', name: 'Shop' }] };
-    expect(answerText(toolFaq(view, context())[0]!)).toContain('it runs inside Shop');
+    expect(answerText(toolFaq(view, context()).find((i) => i.id === 'sovereign-eu')!)).toContain('it runs inside Shop');
   });
 });
 
@@ -154,7 +154,9 @@ describe('authorities', () => {
         maybe: org('maybe', 'Evtl AG', 'CH', [{ org: 'us', certainty: 'presumed', sources: src }]),
       },
     };
-    const [eu, , ask] = toolFaq(buildView(product(over), data), context());
+    const items = toolFaq(buildView(product(over), data), context());
+    const eu = items.find((i) => i.id === 'sovereign-eu');
+    const ask = items.find((i) => i.id === 'authorities');
     expect(ask!.lead).toBe('Metadata, and possibly content.');
     expect(answerText(ask!)).toContain('For content: US CLOUD Act and US FISA 702 would apply to Big Inc. (US), owner');
     expect(answerText(eu!)).toContain(
@@ -166,7 +168,11 @@ describe('authorities', () => {
     const kr = org('kr', 'Seoul Corp.', 'KR');
     const maybe = org('ch-maybe-kr', 'Evtl AG', 'CH', [{ org: 'kr', certainty: 'presumed', sources: src }]);
     const data = { ...ds, orgs: { ...ds.orgs, kr, [maybe.id]: maybe } };
-    const text = answerText(toolFaq(buildView(product({ ...swiss, operator: maybe.id }), data), context())[2]!);
+    const text = answerText(
+      toolFaq(buildView(product({ ...swiss, operator: maybe.id }), data), context()).find(
+        (i) => i.id === 'authorities',
+      )!,
+    );
     expect(text).toContain('authorities in Switzerland, where');
     expect(text).toContain('Sources point to Seoul Corp. (South Korea) as owner but do not confirm it.');
   });
@@ -188,6 +194,53 @@ describe('authorities', () => {
 
   it('keeps the developer of software you host apart from your data', () => {
     expect(ask({ ...software, operator: 'us' }).lead).toMatch(/^No path to your data is documented, but laws/);
+  });
+});
+
+describe('owner', () => {
+  const ask = (over: Partial<Product>) => faq(over)['owner']!;
+
+  it('names the confirmed owner, else the operator, and never an unconfirmed owner as fact', () => {
+    expect(ask({ operator: 'de-of-us' }).lead).toBe('Big Inc.');
+    expect(ask({}).lead).toBe('Acme GmbH, as far as documented.');
+    expect(ask({ operator: undefined }).lead).toBe('Not documented.');
+    const maybe = ask({ operator: 'de-maybe-us' });
+    expect(maybe.lead).toBe('Not confirmed.');
+    expect(maybe.text).toContain('do not confirm it');
+  });
+});
+
+describe('storage in the EU', () => {
+  const ask = (over: Partial<Product>) => faq(over)['eu-storage']!.lead;
+
+  it('tells inside, partly, outside, a choice and a gap apart', () => {
+    expect(ask({})).toBe('Yes, as far as documented.');
+    expect(ask({ hosting: ['DE', 'US'] })).toBe('Only in part.');
+    expect(ask({ hosting: ['CH'] })).toBe('No.');
+    expect(ask({ hosting: ['EEA'] })).toBe('Not clear from the documented facts.');
+    expect(ask({ hosting: ['DE', 'US'], hosting_mode: 'customer-choice' })).toBe('Yes, if you choose a region there.');
+    expect(ask({ hosting: ['US'], hosting_mode: 'customer-choice' })).toBe('No region in the EU is documented.');
+    expect(ask({ hosting: [] })).toBe('Not documented.');
+    expect(ask(software)).toBe('You host it, so you decide.');
+  });
+});
+
+describe('US CLOUD Act', () => {
+  const ask = (over: Partial<Product>) => faq(over)['cloud-act']!;
+
+  it('names the party it applies to', () => {
+    expect(ask({ operator: 'us' }).lead).toBe('Yes, through its operator.');
+    expect(ask({ operator: 'de-of-us' }).lead).toBe('Yes, through its owner.');
+    const provider = ask({ dependencies: [host('us')] });
+    expect(provider.lead).toBe('Not itself as far as documented, but a provider behind it is.');
+    expect(provider.text).toContain('its provider Big Inc. (US)');
+    expect(ask({ ...software, operator: 'us' }).lead).toBe('Its developer is, but no path to your data is documented.');
+  });
+
+  it('says what is missing instead of no', () => {
+    expect(ask({ operator: 'de-maybe-us' }).lead).toBe('Possibly, but not confirmed.');
+    expect(ask({ dependencies: [] }).lead).toBe('Not clear from the documented facts.');
+    expect(ask({}).lead).toBe('No path is documented.');
   });
 });
 
@@ -262,11 +315,14 @@ describe('every tool in the directory', () => {
     }),
   }));
 
-  it('gets the same seven questions with clean text', () => {
+  it('gets the same ten questions with clean text', () => {
     for (const { view, items } of all) {
       expect(items.map((i) => i.id)).toEqual([
+        'owner',
         'sovereign-eu',
         'sovereign-us',
+        'eu-storage',
+        'cloud-act',
         'authorities',
         'storage-country',
         'self-host',
@@ -286,13 +342,51 @@ describe('every tool in the directory', () => {
         view.chain.length === 0 ||
         view.chain.some((o) => !o.country) ||
         (!own && (p.hosting.length === 0 || !p.dependencies.some((d) => d.role === 'hosting')));
-      if (gap) for (const i of items.slice(0, 2)) expect(i.lead, p.id).not.toMatch(/^Yes/);
+      if (gap)
+        for (const i of items.filter((x) => x.id.startsWith('sovereign-'))) expect(i.lead, p.id).not.toMatch(/^Yes/);
     }
   });
 
-  it('never answers no to authorities or self-hosting', () => {
+  it('says that it stores data in the EU only where every documented country is inside', () => {
+    const eu = new Set(real.blocs.EU!.members);
+    for (const { view, items } of all) {
+      const { lead } = items.find((i) => i.id === 'eu-storage')!;
+      const { hosting, hosting_mode } = view.product;
+      if (lead === 'Yes, as far as documented.')
+        expect(
+          hosting.every((c) => c === 'EU' || eu.has(c)),
+          view.product.id,
+        ).toBe(true);
+      if (lead === 'No.')
+        expect(
+          hosting.some((c) => c === 'EU' || eu.has(c)),
+          view.product.id,
+        ).toBe(false);
+      if (hosting.length === 0) expect(lead).toMatch(/^(Not documented|You host it)/);
+      if (hosting_mode === 'customer-choice') expect(lead).not.toBe('Yes, as far as documented.');
+    }
+  });
+
+  it('agrees with the law pages on the CLOUD Act', () => {
+    for (const { view, items } of all) {
+      const { lead } = items.find((i) => i.id === 'cloud-act')!;
+      const reached = view.reaches.some((r) => r.law === 'us-cloud-act');
+      expect(/^(Not clear|No path)/.test(lead), view.product.id).toBe(!reached);
+    }
+  });
+
+  it('gets a summary that reads on its own, with name and date', () => {
+    for (const { view } of all) {
+      const text = inShort(view, context());
+      expect(text, view.product.id).not.toMatch(/undefined|\.\.(?: |$)| {2}| [.,](?: |$)/);
+      expect(text).toContain(view.product.name.replace(/\.$/, ''));
+      if (view.checked) expect(text).toMatch(/Last checked on \d{1,2} \w+ \d{4}\.$/);
+    }
+  });
+
+  it('never answers no to the CLOUD Act, authorities or self-hosting', () => {
     for (const { view, items } of all)
-      for (const i of items.slice(2, 5))
+      for (const i of items.filter((x) => ['cloud-act', 'authorities', 'storage-country', 'self-host'].includes(x.id)))
         expect(i.lead, view.product.id).not.toMatch(/^No\b(?! path| choice| self-hosted)/);
   });
 });

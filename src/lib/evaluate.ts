@@ -278,6 +278,24 @@ export function evaluate(view: ProductView, trust: Trust): Evaluation {
 /** No foreign law is known to reach content. An undocumented operator or a presumed owner leaves that open. */
 export const contentOutOfReach = (e: Evaluation) => e.legal.light === 'good' || e.legal.light === 'partial';
 
+/**
+ * Is the tool based in the trusted jurisdictions as far as documented? Owner and operator there, storage there or with
+ * you, no binding listing and no documented access to content under laws from outside. `basedInsideRule` says it in words.
+ */
+export function basedInside(view: ProductView, trust: Trust): boolean {
+  const e = evaluate(view, trust);
+  return (
+    e.ownership.light === 'good' &&
+    e.operations.light === 'good' &&
+    (e.data.light === 'good' || (e.data.light === 'self' && view.product.self_hostable)) &&
+    e.sanctions.light === 'good' &&
+    contentOutOfReach(e)
+  );
+}
+
+export const basedInsideRule = (code: Code) =>
+  `owner and operator in the ${code}, storage there or with you, no documented access to content under laws from outside the ${code}, and no recorded sanctions or restriction listing`;
+
 const RANK: Record<Light, number> = { good: 3, self: 3, partial: 2, unknown: 1, bad: 0 };
 
 /** Sort key for listing products within a category for a given perspective (higher = better). */

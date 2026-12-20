@@ -32,12 +32,19 @@ export function pageSources(view: ProductView, orgs: Record<string, Org>): Sourc
 
 /**
  * When a record was last checked: the newest `updated_at` among the sources its page lists. It changes only when a
- * source on the page is added or looked up again, so it also serves as the page's `<lastmod>` in the sitemap.
+ * source on the page is added or looked up again, so it also serves as the page's `<lastmod>` in the sitemap (page-dates.ts).
  */
 export const checkedDate = (sources: Source[]) =>
   sources
     .map((s) => s.updated_at)
     .filter((d): d is string => !!d)
+    .sort()
+    .at(-1);
+
+/** The newest check among several tools, for the pages that list them. */
+export const newestCheck = (views: Array<Pick<ProductView, 'checked'>>) =>
+  views
+    .flatMap((v) => v.checked ?? [])
     .sort()
     .at(-1);
 

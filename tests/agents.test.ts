@@ -45,6 +45,8 @@ describe('home page JSON-LD', () => {
   it('describes the website and the dataset with links to the data', () => {
     const { WebSite: site, Dataset: data, Organization: org } = graph();
     expect(site).toMatchObject({ name: SITE.name, url: `${SITE.url}/`, publisher: { '@id': org['@id'] } });
+    expect(site.alternateName).toContain(SITE.domain);
+    expect(org.logo).toMatch(/^https:\/\//);
     expect(data.description).toContain('123 digital tools');
     expect(data.license).toBe('https://creativecommons.org/licenses/by-sa/4.0/');
     expect(JSON.stringify(data.distribution)).toContain(`${SITE.url}/directory.json`);

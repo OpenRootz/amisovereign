@@ -1,5 +1,6 @@
 // What the site tells AI agents and other programs about itself: /llms.txt, the markdown 404 page, security.txt and
 // the JSON-LD (schema.org) of the home page and the tool pages.
+import { DATA_LICENSE as LICENSE } from './cite.ts';
 import { OPERATOR, SITE } from '../site.ts';
 
 export interface SiteCounts {
@@ -13,7 +14,7 @@ const page = (path: string) => new URL(path, SITE.url).href;
 /** Product terms of the home page, for search engines and agents. Each one must appear in the home page text. */
 export const KEYWORDS = ['digital sovereignty directory', 'digital sovereignty'];
 
-const DATA_LICENSE = 'https://creativecommons.org/licenses/by-sa/4.0/';
+const DATA_LICENSE = LICENSE.url;
 
 /** JSON-LD of the home page: the operator, the website and the dataset behind it. */
 export function homeJsonLd(counts: SiteCounts) {
@@ -29,6 +30,7 @@ export function homeJsonLd(counts: SiteCounts) {
         '@id': org,
         name: OPERATOR.name,
         url: OPERATOR.url,
+        logo: OPERATOR.logo,
         email: OPERATOR.email,
         description: OPERATOR.description,
         sameAs: OPERATOR.sameAs,
@@ -50,6 +52,8 @@ export function homeJsonLd(counts: SiteCounts) {
         '@type': 'WebSite',
         '@id': `${SITE.url}/#website`,
         name: SITE.name,
+        // Other names search engines may show for the site, in order of preference.
+        alternateName: ['Am I sovereign', SITE.domain],
         url: `${SITE.url}/`,
         description: SITE.tagline,
         inLanguage: 'en',
@@ -77,6 +81,50 @@ export function homeJsonLd(counts: SiteCounts) {
   };
 }
 
+/**
+ * JSON-LD of a page that lists tools: the page with the date its facts were last checked, and its breadcrumb below the
+ * directory.
+ */
+export function pageGraph(p: {
+  type?: 'WebPage' | 'CollectionPage';
+  path: string;
+  title: string;
+  description: string;
+  checked?: string | undefined;
+  crumbs: Array<{ name: string; path: string }>;
+  about?: Record<string, unknown>;
+}) {
+  const url = page(p.path);
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': p.type ?? 'WebPage',
+        '@id': url,
+        url,
+        name: p.title,
+        description: p.description,
+        inLanguage: 'en',
+        isPartOf: { '@id': `${SITE.url}/#website` },
+        ...(p.about && { about: p.about }),
+        breadcrumb: { '@id': `${url}#breadcrumb` },
+        license: DATA_LICENSE,
+        ...(p.checked && { dateModified: p.checked }),
+      },
+      {
+        '@type': 'BreadcrumbList',
+        '@id': `${url}#breadcrumb`,
+        itemListElement: [{ name: 'Directory', path: '/' }, ...p.crumbs].map((c, i) => ({
+          '@type': 'ListItem',
+          position: i + 1,
+          name: c.name,
+          item: page(c.path),
+        })),
+      },
+    ],
+  };
+}
+
 export interface ProductPage {
   id: string;
   name: string;
@@ -88,6 +136,8 @@ export interface ProductPage {
   description?: string;
   /** The first category, as the visible breadcrumb shows it. */
   category?: { id: string; name: string };
+  /** Its subcategory within that category, if that has a page. */
+  subcategory?: { id: string; name: string };
   operator?: { name: string; country?: string; website?: string };
   /** Latest `updated_at` of the page's sources. */
   updated?: string;
@@ -109,6 +159,9 @@ export function productJsonLd(p: ProductPage) {
   const crumbs = [
     { name: 'Directory', item: page('/') },
     ...(p.category ? [{ name: p.category.name, item: page(`/categories/${p.category.id}/`) }] : []),
+    ...(p.category && p.subcategory
+      ? [{ name: p.subcategory.name, item: page(`/categories/${p.category.id}/${p.subcategory.id}/`) }]
+      : []),
     { name: p.name, item: url },
   ];
   return {
@@ -217,6 +270,8 @@ location and legal reach in short
 
 - [How it works](${page('/about.md')}): facts, perspectives, the six verdicts, accuracy and limits
 - [Check my tools](${page('/check.md')}): how the report on all the tools a visitor uses works; it runs in the browser
+- [Companies](${page('/companies.md')}): organisations behind several tools, with what they run and own and the tools \
+that use them
 - [Laws](${page('/laws.md')}): ${counts.laws} laws that let governments compel access, what triggers them, and the tools each one can reach
 - [Sanctions](${page('/sanctions.md')}): sanctions and restriction listings of operators, owners and providers
 

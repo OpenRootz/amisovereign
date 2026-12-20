@@ -6,15 +6,18 @@ import {
   categoryGroups,
   categoryPage,
   categoryUrl,
+  basedNote,
   figuresNote,
   sortedViews,
   subcategoryPage,
   subcategoryUrl,
   toolCount,
   toolSummary,
+  type BasedIn,
   type CategoryFigures,
   type ToolSection,
 } from './categories.ts';
+import { citation } from './cite.ts';
 import { lawPath } from './laws.ts';
 import { loadDataset } from './load.ts';
 import { markdownFooter, markdownPath } from './markdown.ts';
@@ -44,6 +47,7 @@ export function indexMarkdown(): string {
     `- [All tools A–Z](${page('/products.md')}): every tool's name and id; its page is at ` +
       `${SITE.url}/products/<id>.md`,
     `- [How it works](${page('/about.md')}): facts, perspectives, the six verdicts, accuracy and limits`,
+    `- [Companies](${page('/companies.md')}): organisations behind several tools, with what they run, own and provide`,
     `- [Laws](${page('/laws.md')}): laws that let governments compel access, what triggers them, and the tools each one can reach`,
     `- [Sanctions](${page('/sanctions.md')}): sanctions and restriction listings of operators, owners and providers`,
     `- [All data as JSON](${page('/directory.json')}), source and data: ${SITE.repo}`,
@@ -66,14 +70,17 @@ export function indexMarkdown(): string {
 
 /** /categories/<id>.md: the tools of one category with their documented facts in short, and its subcategories. */
 export function categoryMarkdown(category: Category): string {
-  const { heading, intro, figures, group, sections, subcategories } = categoryPage(category);
+  const { heading, title, intro, figures, based, checked, group, sections, subcategories } = categoryPage(category);
   return listingMarkdown({
     heading,
     intro,
     context:
       `${toolCount(figures.total)} in ${md(group.name)}. All categories: [the directory](${page('/index.md')}). ` +
       `To see verdicts for your perspective: ${SITE.url}/?cat=${category.id}`,
+    title,
     figures,
+    based,
+    checked,
     sections,
     subcategories: subcategories.map(({ type, count }) => ({
       name: type.name,
@@ -86,14 +93,17 @@ export function categoryMarkdown(category: Category): string {
 
 /** /categories/<id>/<type>.md: the tools of one subcategory, which can replace each other. */
 export function subcategoryMarkdown(category: Category, type: ToolType): string {
-  const { heading, parent, intro, figures, sections } = subcategoryPage(category, type);
+  const { heading, title, parent, intro, figures, based, checked, sections } = subcategoryPage(category, type);
   return listingMarkdown({
     heading,
     intro,
     context:
       `${toolCount(figures.total)} in [${md(parent)}](${page(categoryPath(category.id))}). ` +
       `To see verdicts for your perspective: ${SITE.url}/?type=${type.id}`,
+    title,
     figures,
+    based,
+    checked,
     sections,
     subcategories: [],
     url: subcategoryUrl(category.id, type.id),
@@ -104,7 +114,10 @@ function listingMarkdown(p: {
   heading: string;
   intro: string;
   context: string;
+  title: string;
   figures: CategoryFigures;
+  based: BasedIn[];
+  checked: string | undefined;
   sections: ToolSection[];
   subcategories: Array<{ name: string; path: string; count: number }>;
   url: string;
@@ -128,6 +141,11 @@ function listingMarkdown(p: {
     '',
     figuresNote(figures),
   );
+  for (const b of p.based) {
+    lines.push('', `## Based in the ${b.code}`, '', basedNote(b, figures.total));
+    if (b.tools.length > 0)
+      lines.push('', ...b.tools.map((v) => `- [${md(v.product.name)}](${page(`/products/${v.product.id}.md`)})`));
+  }
   for (const { type, tools } of sections) {
     const name = sections.length > 1 ? (type?.name ?? 'Other tools') : 'All tools';
     lines.push('', `## ${md(name)}`, '');
@@ -137,6 +155,7 @@ function listingMarkdown(p: {
       lines.push(`- [${md(v.product.name)}](${link}) (${kind}): ${md(toolSummary(v))}`);
     }
   }
+  lines.push('', `**Cite this page:** ${md(citation(p.title, p.url, p.checked))}`);
   lines.push('', markdownFooter(page(p.url)));
   return lines.join('\n');
 }

@@ -4,6 +4,7 @@ import {
   categoryGroups,
   categoryJsonLd,
   categoryPage,
+  basedNote,
   figuresNote,
   subcategoriesOf,
   subcategoryPage,
@@ -191,6 +192,55 @@ describe('subcategories', () => {
     expect(crumbs.map((c) => c.name)).toEqual(['Directory', 'Categories', sub.parent, type.name]);
     expect(crumbs[3]!.item).toBe(`${SITE.url}/categories/servers/dedicated-servers/`);
   });
+});
+
+describe('tools based in the EU and in the US', () => {
+  it('follow the rule of the tool pages, on the page and in its markdown', () => {
+    const c = categories.find((x) => x.id === 'servers')!;
+    const { based, figures } = categoryPage(c);
+    expect(based.map((b) => b.code)).toEqual(['EU', 'US']);
+    const inside = { EU: new Set(ds.blocs.EU!.members), US: new Set(['US']) };
+    for (const b of based) {
+      expect(b.tools.length).toBeGreaterThan(0);
+      for (const v of b.tools) {
+        expect(inside[b.code].has(v.chain[0]!.country!), v.product.id).toBe(true);
+        const foreign = v.reaches.filter((r) => !r.presumed && r.exposes === 'content' && r.jurisdiction !== b.code);
+        expect(foreign, v.product.id).toEqual([]);
+      }
+      const text = basedNote(b, figures.total);
+      expect(text).toContain(`${b.tools.length} of ${figures.total} tools`);
+      expect(categoryMarkdown(c)).toContain(`## Based in the ${b.code}\n\n${text}`);
+    }
+  });
+
+  it('say for how many of them no hosting provider is documented', () => {
+    let open = 0;
+    for (const c of categories) {
+      const { based, figures } = categoryPage(c);
+      for (const b of based) {
+        const n = b.tools.filter(
+          (v) => v.product.kind === 'service' && !v.product.dependencies.some((d) => d.role === 'hosting'),
+        ).length;
+        open += n;
+        const said = basedNote(b, figures.total).match(/For (\d+) of those listed, no hosting provider/)?.[1];
+        expect(Number(said ?? 0), `${c.id} ${b.code}`).toBe(n);
+      }
+    }
+    expect(open).toBeGreaterThan(0);
+  });
+
+  it('are never said not to exist', () => {
+    expect(basedNote({ code: 'US', tools: [] }, 4)).toMatch(
+      /^None of the 4 tools here is documented .* so there may be some\.$/,
+    );
+  });
+});
+
+it('names the newest check in the structured data and the citation', () => {
+  const c = categories[0]!;
+  const page = categoryPage(c);
+  expect(categoryJsonLd(c, page)['@graph'][0]).toMatchObject({ dateModified: page.checked });
+  expect(categoryMarkdown(c)).toContain('**Cite this page:** openrootz, “');
 });
 
 describe('order', () => {

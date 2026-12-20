@@ -1,0 +1,218 @@
+---
+// One organisation behind several tools: its owner, the laws that apply to it and every tool it runs, owns or provides
+// for. Facts only, the same for every visitor; its markdown version is written in src/lib/companies.ts.
+import '../../styles/company.css';
+import Base from '../../layouts/Base.astro';
+import Cc from '../../components/Cc.astro';
+import Cite from '../../components/Cite.astro';
+import {
+  ACCESS_TEXT,
+  companies,
+  COMPANY_LIMITS,
+  companyJsonLd,
+  companyPath,
+  companySources,
+  companySummary,
+  companyTitle,
+  controlledBy,
+  lawsFor,
+  listingsOf,
+  rolesText,
+  type Company,
+} from '../../lib/companies.ts';
+import { formatDate } from '../../lib/freshness.ts';
+import { jurisdictionName, lawPath } from '../../lib/laws.ts';
+import { loadDataset } from '../../lib/load.ts';
+import { PROVIDER_MIN_TOOLS } from '../../lib/provider-filter.ts';
+import { companyPreview } from '../../lib/preview.ts';
+
+export const getStaticPaths = () =>
+  companies().map((company) => ({ params: { id: company.org.id }, props: { company } }));
+
+const { company } = Astro.props as { company: Company };
+const { org, runs, owns, usedBy, checked } = company;
+const ds = loadDataset();
+const title = companyTitle(company);
+const summary = companySummary(company, ds);
+const owners = (org.owners ?? []).filter((l) => ds.orgs[l.org]);
+const controls = controlledBy(org.id, ds);
+const laws = lawsFor(org, ds);
+const listings = listingsOf(org, ds);
+const sources = companySources(org);
+const own = [
+  { id: 'runs', heading: 'Tools it runs or develops', views: runs },
+  { id: 'owns', heading: 'Tools of companies it controls', views: owns },
+].filter((s) => s.views.length > 0);
+---
+
+<Base title={title} description={summary} jsonLd={companyJsonLd(company, ds)} preview={companyPreview(company, ds)}>
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="/">Directory</a>
+    <span aria-hidden="true">/</span>
+    <a href="/companies/">Companies</a>
+    <span aria-hidden="true">/</span>
+    <span aria-current="page">{org.name}</span>
+  </nav>
+  <h1 class="company-title">{org.name}</h1>
+  <p class="lead">{summary}</p>
+  <p class="provenance">
+    <a href="#sources">
+      {sources.length} {sources.length === 1 ? 'source' : 'sources'}
+    </a>{' '}
+    on the organisation, more on the page of each tool
+    {checked && (
+      <>
+        {' '}
+        · facts checked up to <time datetime={checked}>{formatDate(checked)}</time>
+      </>
+    )}{' '}
+    · compiled to the best of our knowledge, not legal advice
+  </p>
+
+  <section class="block" aria-labelledby="owner">
+    <h2 id="owner">Owner</h2>
+    {owners.length === 0 && <p class="muted">No controlling owner is documented.</p>}
+    <ul class="company-facts">
+      {owners.map((l) => {
+        const o = ds.orgs[l.org]!;
+        const path = companyPath(o.id);
+        return (
+          <li>
+            <span class="muted">
+              {l.control === false
+                ? 'Minority stake:'
+                : l.certainty === 'presumed'
+                  ? 'Presumably controlled by (not confirmed):'
+                  : 'Controlled by'}
+            </span>{' '}
+            <Cc code={o.country} /> {path ? <a href={path}>{o.name}</a> : o.name}
+            {l.share && <span class="muted"> · {l.share}</span>}
+          </li>
+        );
+      })}
+    </ul>
+    {org.notes && <p class="muted small company-note">{org.notes}</p>}
+    {org.website && (
+      <p>
+        <a href={org.website} rel="noopener">
+          Website of {org.name} ↗
+        </a>
+      </p>
+    )}
+  </section>
+
+  {controls.length > 0 && (
+    <section class="block" aria-labelledby="controls">
+      <h2 id="controls">Companies it controls</h2>
+      <ul class="company-facts company-columns">
+        {controls.map((o) => (
+          <li>
+            <Cc code={o.country} /> {companyPath(o.id) ? <a href={companyPath(o.id)}>{o.name}</a> : o.name}
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+
+  {laws.length > 0 && (
+    <section class="block" aria-labelledby="laws">
+      <h2 id="laws">Laws that apply to it</h2>
+      <ul class="company-facts">
+        {laws.map(({ law, through }) => (
+          <li>
+            <a href={lawPath(law.id)}>{law.short}</a>{' '}
+            <span class="muted">
+              ({jurisdictionName(law, ds)}), through{' '}
+              {through.id === org.id ? 'its own seat' : `its owner ${through.name}`}
+            </span>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+
+  {listings.length > 0 && (
+    <section class="block" aria-labelledby="listings">
+      <h2 id="listings">Sanctions and restriction lists</h2>
+      <ul class="company-facts">
+        {listings.map((l) => (
+          <li>
+            <a href={`/sanctions/#${l.regime}`}>{l.name}</a>
+            {l.since && <span class="muted"> · since {l.since}</span>}
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+
+  {own.map((s) => (
+    <section class="block" aria-labelledby={s.id}>
+      <h2 id={s.id}>
+        {s.heading} <span class="muted small">{s.views.length}</span>
+      </h2>
+      <ul class="company-facts company-columns">
+        {s.views.map((v) => (
+          <li>
+            <a href={`/products/${v.product.id}/`}>{v.product.name}</a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+
+  {usedBy.length > 0 && (
+    <section class="block" aria-labelledby="used-by">
+      <div class="block-head">
+        <h2 id="used-by">
+          Tools that use it <span class="muted small">{usedBy.length}</span>
+        </h2>
+        {usedBy.length >= PROVIDER_MIN_TOOLS && (
+          <p class="muted">
+            <a href={`/?provider=${org.id}`}>See them with verdicts for your perspective</a>
+          </p>
+        )}
+      </div>
+      <p class="muted small company-note">{COMPANY_LIMITS}</p>
+      <table class="companies used-by">
+        <thead>
+          <tr>
+            <th scope="col">Tool</th>
+            <th scope="col">Uses it for</th>
+            <th scope="col">Access to data</th>
+          </tr>
+        </thead>
+        <tbody>
+          {usedBy.map(({ view, roles, data }) => (
+            <tr>
+              <th scope="row">
+                <a href={`/products/${view.product.id}/`}>{view.product.name}</a>
+              </th>
+              <td>{rolesText(roles)}</td>
+              <td>{ACCESS_TEXT[data]}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </section>
+  )}
+
+  <section class="block" aria-labelledby="sources">
+    <h2 id="sources">Sources</h2>
+    <ul class="company-facts">
+      {sources.map((s) => (
+        <li>
+          <a href={s.url} rel="noopener">
+            {s.url.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')}
+          </a>
+          {s.updated_at && (
+            <span class="muted small">
+              {' '}
+              · Checked <time datetime={s.updated_at}>{formatDate(s.updated_at)}</time>
+            </span>
+          )}
+        </li>
+      ))}
+    </ul>
+  </section>
+  <Cite title={title} checked={checked} />
+</Base>

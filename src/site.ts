@@ -24,6 +24,7 @@ export const OPERATOR = {
     'companies and organisations that own them. It runs Am I sovereign?, an open directory of who owns, hosts and ' +
     'can reach digital tools.',
   url: 'https://openrootz.de',
+  logo: 'https://openrootz.de/apple-touch-icon.png',
   sameAs: ['https://github.com/openrootz'],
   email: SITE.email,
   address: {

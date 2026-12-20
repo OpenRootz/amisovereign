@@ -121,7 +121,8 @@ const pct = (x: number, of = shares.documented) => `${Math.round((x / of) * 100)
     </p>
     {shares.top && (
       <p>
-        The directory can be filtered by provider, for example for the{' '}
+        <a href="/companies/">Companies</a> lists the organisations behind several tools. The directory can also be
+        filtered by provider, for example for the{' '}
         <a href={`/?provider=${shares.top.org.id}`}>tools that use {shares.top.org.name}</a> or those{' '}
         <a href={`/?provider=${shares.top.org.id}&names=others`}>documented without it</a>.
       </p>

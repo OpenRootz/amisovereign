@@ -1,0 +1,56 @@
+/* Company pages (/companies/). Everything else they use is in global.css. */
+.company-title {
+  margin-top: 0.4rem;
+  overflow-wrap: anywhere;
+}
+.company-note {
+  max-width: 46rem;
+}
+.company-facts {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.company-facts li {
+  padding: 0.25rem 0;
+  overflow-wrap: anywhere;
+}
+.company-facts .muted + .flag {
+  margin-left: 0.3rem;
+}
+.company-columns {
+  columns: 16rem;
+  column-gap: 2rem;
+}
+.company-columns li {
+  break-inside: avoid;
+}
+.companies {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1.2rem;
+  font-size: 0.93rem;
+}
+.companies th,
+.companies td {
+  padding: 0.5rem 0.8rem 0.5rem 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: baseline;
+}
+.companies thead th {
+  color: var(--muted);
+  font-weight: 500;
+  font-size: 0.85rem;
+}
+.companies tbody th {
+  font-weight: 550;
+  overflow-wrap: anywhere;
+}
+.companies td {
+  color: var(--text-2);
+  font-variant-numeric: tabular-nums;
+}
+.used-by th {
+  width: 45%;
+}

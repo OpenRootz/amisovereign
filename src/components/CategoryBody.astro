@@ -3,13 +3,16 @@
 // introduction, figures and the tools. Facts only, the same for every visitor; `filter` opens the same tools in the
 // directory, with verdicts for the visitor's perspective.
 import {
+  basedNote,
   figuresNote,
   subcategoryUrl,
   toolCount,
   toolSummary,
+  type BasedIn,
   type CategoryFigures,
   type ToolSection,
 } from '../lib/categories.ts';
+import Cite from './Cite.astro';
 import { lawPath } from '../lib/laws.ts';
 
 interface Link {
@@ -21,10 +24,15 @@ interface Link {
 interface Props {
   crumbs: Link[];
   heading: string;
+  /** Page title and newest check of the tools, for the citation line. */
+  title: string;
+  checked: string | undefined;
   intro: string;
   /** Directory address of the same tools, e.g. /?cat=hosting or /?type=servers. */
   filter: string;
   figures: CategoryFigures;
+  /** The tools based in the EU and in the US. */
+  based: BasedIn[];
   /** Law pages filter by category; on a subcategory page they open unfiltered. */
   lawCategory?: string;
   /** The category the sections belong to, for links to their subcategory pages. */
@@ -37,9 +45,12 @@ interface Props {
 const {
   crumbs,
   heading,
+  title,
+  checked,
   intro,
   filter,
   figures,
+  based,
   lawCategory,
   category,
   sections,
@@ -118,6 +129,22 @@ const join = (extra: string) => `${filter}${filter.includes('?') ? '&' : '?'}${e
   <p class="muted small cat-note">{figuresNote(figures)}</p>
 </section>
 
+{based.map((b) => (
+  <section class="block" aria-labelledby={`based-${b.code.toLowerCase()}`}>
+    <h2 id={`based-${b.code.toLowerCase()}`}>Based in the {b.code}</h2>
+    <p class="cat-note">{basedNote(b, figures.total)}</p>
+    {b.tools.length > 0 && (
+      <ul class="cat-links">
+        {b.tools.map((v) => (
+          <li>
+            <a href={`/products/${v.product.id}/`}>{v.product.name}</a>
+          </li>
+        ))}
+      </ul>
+    )}
+  </section>
+))}
+
 {sections.map(({ type, tools }) => (
   <section class="block" aria-labelledby={anchor(type?.id)}>
     <div class="block-head">
@@ -175,3 +202,5 @@ const join = (extra: string) => `${filter}${filter.includes('?') ? '&' : '?'}${e
     </ul>
   </nav>
 )}
+
+<Cite title={title} checked={checked} />
