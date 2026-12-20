@@ -1,0 +1,22 @@
+id: surfshark
+name: Surfshark
+categories: [security]
+types: [consumer-vpn]
+kind: service
+operator: surfshark-bv
+website: https://surfshark.com
+description: "Consumer VPN service with servers in about 100 countries."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy lists Google BigQuery in the United States for storage, and says data may be stored in any country where the company has facilities. Surfshark and Nord Security merged under one holding company in 2022."
+sources:
+  - url: https://surfshark.com/privacy
+    updated_at: 2026-12-20
+  - url: https://surfshark.com/terms-of-service
+    updated_at: 2026-12-20
+  - url: https://surfshark.com/about-us
+    updated_at: 2026-12-20

@@ -1,0 +1,15 @@
+id: actalis
+name: ACTALIS S.p.A.
+country: IT
+kind: company
+owners:
+  - org: aruba
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://www.actalis.com/company
+        updated_at: 2026-12-20
+website: https://www.actalis.com
+notes: "Seat in Bergamo. Certificate authority, part of the Aruba Group since 2009."
+sources:
+  - url: https://www.actalis.com/
+    updated_at: 2026-12-20

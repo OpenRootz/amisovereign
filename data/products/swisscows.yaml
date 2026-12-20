@@ -1,0 +1,32 @@
+id: swisscows
+name: Swisscows
+categories: [search]
+types: [web-search]
+kind: service
+operator: swisscows-ag
+website: https://swisscows.com/
+description: Search engine operated from Switzerland.
+hosting: [CH]
+dependencies:
+  - org: microsoft
+    role: other
+    data: metadata
+    sources:
+      - url: https://swisscows.com/en/privacy
+        updated_at: 2026-12-20
+  - org: google
+    role: other
+    data: metadata
+    sources:
+      - url: https://swisscows.com/en/privacy
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy page says headquarters and servers are located in Switzerland and that data is stored on servers in Switzerland. Advertising from Microsoft Bing and Google is embedded via iFrames. The homepage describes an in-house search index and cooperation with Brave; no hosting provider is named."
+sources:
+  - url: https://swisscows.com/en/privacy
+    updated_at: 2026-12-20
+  - url: https://swisscows.com/
+    updated_at: 2026-12-20

@@ -1,0 +1,24 @@
+id: enreach-for-service-providers
+name: Enreach for Service Providers
+categories: [telephony]
+types: [business-phone]
+kind: service
+operator: enreach-holding-bv
+website: https://www.enreach.com/sp
+description: B2B business telephony offering of the Enreach group for service providers, including the Enreach UP platform.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Enreach UP platform can be run by Enreach itself or by the service provider."
+sources:
+  - url: https://www.enreach.com/sp
+    updated_at: 2026-12-20
+  - url: https://www.enreach.com/en-en/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://www.enreach.com/en-en/disclaimer
+    updated_at: 2026-12-20
+  - url: https://enreach.com/en/our-labels/enreach-campaigns/sub-data-processors
+    updated_at: 2026-12-20

@@ -1,0 +1,20 @@
+id: murena-workspace
+name: Murena Workspace
+categories: [cloud-storage, mailbox, office]
+types: [cloud-storage, email-provider, office-suite]
+kind: service
+operator: murena-retail-sas
+website: https://murena.com
+description: Hosted cloud storage, email and office suite from Murena.
+hosting: [EU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site says the Workspace is 'Hosted in Europe' without naming a data centre or provider. The legal notice names Hetzner Online GmbH as host of the website."
+sources:
+  - url: https://murena.com
+    updated_at: 2026-12-20
+  - url: https://murena.com/legal-notice/
+    updated_at: 2026-12-20

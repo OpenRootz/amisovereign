@@ -1,0 +1,30 @@
+id: mave
+name: Mave
+categories: [video]
+types: [video-hosting]
+kind: service
+operator: mave-io-bv
+website: https://mave.io/
+description: Business video hosting and distribution platform run from the Netherlands.
+hosting: [FR, DE]
+dependencies:
+  - org: scaleway
+    role: hosting
+    data: content
+    notes: Application, metrics and transactional email hosting in the FR-PAR region, per the sub-processor list.
+    sources: [{ url: "https://mave.io/docs/subprocessors", updated_at: 2026-12-20 }]
+  - org: hetzner
+    role: hosting
+    data: content
+    notes: Backup storage of video content in Germany, per the sub-processor list.
+    sources: [{ url: "https://mave.io/docs/subprocessors", updated_at: 2026-12-20 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The sub-processor list says Mave uses Scaleway's FR-PAR region and Hetzner infrastructure in Germany for video backup. The privacy page says the company configured data hosting locations to European (EU/EER) servers where reasonably possible. Default video delivery is from EU/EER regions; with the Test plan or worldwide distribution, video may be distributed outside the EU."
+sources:
+  - url: https://mave.io/docs/subprocessors
+    updated_at: 2026-12-20
+  - url: https://mave.io/privacy
+    updated_at: 2026-12-20

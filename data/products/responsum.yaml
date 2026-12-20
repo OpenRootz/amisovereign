@@ -1,0 +1,19 @@
+id: responsum
+name: "Responsum"
+categories: [consent, security]
+types: [privacy-management, governance-risk]
+kind: service
+operator: responsum-bv
+website: https://responsum.eu
+description: "Privacy compliance platform."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://responsum.eu/
+    updated_at: 2026-12-20
+  - url: https://responsum.eu/legal-disclaimer/
+    updated_at: 2026-12-20

@@ -1,0 +1,20 @@
+id: emag
+name: eMAG
+categories: [ecommerce]
+types: [marketplace]
+kind: service
+operator: dante-international
+website: https://www.emag.ro
+description: "Romanian online shop and marketplace where third-party sellers offer products through eMAG Marketplace."
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy notice says personal data is stored and processed by eMAG in the European Union and the European Economic Area, and that it is kept on secure servers. It names no data centre or cloud provider. Payments are processed by PayU. Transfers outside the EEA are possible, mainly for orders from sellers based outside the EEA."
+sources:
+  - url: https://www.emag.ro/help/prelucrarea-datelor-cu-caracter-personal
+    updated_at: 2026-12-20
+  - url: https://www.emag.ro/help/termeni-si-conditii/
+    updated_at: 2026-12-20

@@ -1,0 +1,20 @@
+id: clever-elements
+name: Clever Elements
+categories: [email-sending]
+types: [newsletter]
+kind: service
+operator: clever-elements-gmbh
+website: https://www.cleverelements.com/
+description: Newsletter and email marketing software with a drag-and-drop editor and sign-up forms, run from Berlin.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site footer states server location Germany. The privacy page says the company website is hosted externally by NETWAYS GmbH in Nuremberg, and it names no hosting provider for the newsletter service itself. Google Maps and YouTube embeds transfer visitor data to the US per the privacy page, not as service hosting."
+sources:
+  - url: https://www.cleverelements.com/
+    updated_at: 2026-12-20
+  - url: https://www.cleverelements.com/datenschutz/
+    updated_at: 2026-12-20

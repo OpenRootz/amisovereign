@@ -1,0 +1,20 @@
+id: powermail
+name: PowerMail
+categories: [mailbox]
+types: [business-email, email-provider]
+kind: service
+operator: helix-multimedia
+website: https://www.powermail.fr
+description: "French email hosting service."
+hosting: [FR]
+dependencies: []
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site says: Vos emails sur des serveurs situés en France (your emails are on servers located in France)."
+sources:
+  - url: https://www.powermail.fr/
+    updated_at: 2026-12-20
+  - url: https://www.powermail.fr/mentions-legales
+    updated_at: 2026-12-20

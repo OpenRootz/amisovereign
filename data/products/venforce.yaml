@@ -1,0 +1,20 @@
+id: venforce
+name: Venforce
+brands: [One Venforce]
+categories: [accounting]
+types: [procurement]
+kind: service
+operator: venforce-gmbh
+website: https://www.venforce.io
+description: "eProcurement platform connecting business buyers and suppliers."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://www.venforce.io/policies/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://www.venforce.io/pages/impressum
+    updated_at: 2026-12-20

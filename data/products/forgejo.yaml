@@ -1,0 +1,18 @@
+id: forgejo
+name: Forgejo
+categories: [developer]
+types: [code-hosting]
+kind: software
+operator: codeberg-e-v
+website: https://forgejo.org
+description: Self-hostable software forge for Git repositories, issues and pull requests.
+hosting: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+dependencies: []
+notes: "The homepage names Codeberg e.V., a democratic non-profit organization, in connection with the project and says Forgejo is and will remain Free and Open Source Software."
+sources:
+  - url: https://forgejo.org/
+    updated_at: 2026-12-20

@@ -1,0 +1,20 @@
+id: actalis-ssl
+name: Actalis SSL
+categories: [certificates]
+types: [tls-certificates]
+kind: service
+operator: actalis
+website: https://www.actalis.com
+description: Italian certification authority selling TLS server certificates, part of the Aruba Group.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Actalis describes itself as part of the Aruba Group and says its infrastructure uses Aruba data centres, without naming cities or countries. No storage location for customer data is stated in the cited pages."
+sources:
+  - url: https://www.actalis.com/
+    updated_at: 2026-12-20
+  - url: https://www.actalis.com/en-privacy-policy
+    updated_at: 2026-12-20

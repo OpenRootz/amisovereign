@@ -1,0 +1,18 @@
+id: mindyourpass
+name: MindYourPass
+categories: [identity]
+types: [password-manager]
+kind: service
+operator: mindyourpass
+website: https://www.mindyourpass.io
+description: "Password manager that does not keep a central password vault."
+hosting: [NL]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site states that its servers are located exclusively in the Netherlands and that it ensures customers comply with EU data standards. The site names no sub-processors."
+sources:
+  - url: https://site.mindyourpass.io/en
+    updated_at: 2026-12-20

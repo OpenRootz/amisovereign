@@ -1,0 +1,23 @@
+id: cloudferro-cloud
+name: CloudFerro Cloud
+categories: [hosting]
+types: [cloud-platform]
+kind: service
+operator: cloudferro-sa
+website: https://www.cloudferro.com
+description: "European cloud platform offering public cloud, managed databases and private cloud."
+hosting: [PL, DE]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: 'The homepage says "EU data residency, no US CLOUD Act exposure". The public cloud page lists regions in Warsaw and Frankfurt.'
+sources:
+  - url: https://www.cloudferro.com/public-cloud-locations/
+    updated_at: 2026-12-20
+  - url: https://www.cloudferro.com/
+    updated_at: 2026-12-20
+  - url: https://www.cloudferro.com/privacy-policy/
+    updated_at: 2026-12-20

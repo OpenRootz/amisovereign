@@ -1,0 +1,20 @@
+id: hostpress
+name: HostPress
+categories: [hosting]
+types: [managed-wordpress]
+kind: service
+operator: hostpress-gmbh
+website: https://www.hostpress.de
+description: German managed WordPress hosting provider.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The data-centre page says the company operates its hardware at several locations in Germany: Losheim am See (KÜS DATA), Saarwellingen (VSE NET) and Frankfurt am Main (NTT)."
+sources:
+  - url: https://www.hostpress.de/rechenzentren/
+    updated_at: 2026-12-20
+  - url: https://www.hostpress.de/
+    updated_at: 2026-12-20

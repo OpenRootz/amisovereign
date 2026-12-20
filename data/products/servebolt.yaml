@@ -1,0 +1,26 @@
+id: servebolt
+name: Servebolt
+categories: [hosting]
+types: [managed-wordpress]
+kind: service
+operator: servebolt-as
+website: https://servebolt.com
+description: Managed WordPress hosting with cloud regions in several countries.
+hosting: []
+dependencies:
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources:
+      - url: https://servebolt.com/legal/privacy/
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Servebolt cloud-regions page lists Oslo, New York, Dallas, London, Amsterdam and Singapore and says customers select the region closest to their users. The privacy policy says information collected during hosting is stored on Servebolt's own servers and infrastructure, and that the CDN provider decrypts and re-encrypts content on its CDN nodes. The privacy policy is dated version 2.4, 1 August 2021."
+sources:
+  - url: https://servebolt.com/servebolt-cloud-regions/
+    updated_at: 2026-12-20
+  - url: https://servebolt.com/legal/privacy/
+    updated_at: 2026-12-20

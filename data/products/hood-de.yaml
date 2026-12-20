@@ -1,0 +1,20 @@
+id: hood-de
+name: Hood.de
+categories: [ecommerce]
+types: [marketplace]
+kind: service
+operator: hood-media-gmbh
+website: https://www.hood.de
+description: "German online marketplace where sellers offer new and used products."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says the company stores data on particularly protected servers but names no storage location. It names processors and advertising partners with their own locations, which are not hosting."
+sources:
+  - url: https://www.hood.de/datenschutz.htm
+    updated_at: 2026-12-20
+  - url: https://www.hood.de/impressum.htm
+    updated_at: 2026-12-20

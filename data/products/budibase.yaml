@@ -1,0 +1,21 @@
+id: budibase
+name: Budibase
+categories: [developer]
+types: [low-code]
+kind: service
+operator: budibase-limited
+website: https://budibase.com
+description: "Low-code platform for building internal business apps, automations and data tables."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+self_hostable: false
+data_export: unknown
+related: [budibase-self-hosted]
+notes: "Hosted by an unnamed sub-contractor, according to the cloud terms."
+sources:
+  - url: https://budibase.com/terms/
+    updated_at: 2026-12-20
+  - url: https://budibase.com/privacy/
+    updated_at: 2026-12-20

@@ -1,0 +1,23 @@
+id: teamviewer-remote
+name: TeamViewer Remote
+brands: [TeamViewer]
+categories: [it-management]
+types: [remote-desktop]
+kind: service
+operator: teamviewer-germany
+website: https://www.teamviewer.com
+description: Remote access and remote support product from TeamViewer.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The trust centre names no hosting country or provider."
+sources:
+  - url: https://www.teamviewer.com/impressum
+    updated_at: 2026-12-20
+  - url: https://www.teamviewer.com/en/trust-center/
+    updated_at: 2026-12-20
+  - url: https://media.teamviewer.com/is/content/teamviewergmbh/teamviewer/central-image-hub/pdf/en/teamviewer-dpa-annex-3-subprocessor-list-en.pdf
+    updated_at: 2026-12-20

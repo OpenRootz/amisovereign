@@ -1,0 +1,16 @@
+id: bereal-sas
+name: BeReal SAS
+country: FR
+kind: company
+owners:
+  - org: voodoo-sas
+    share: "majority (stake not stated)"
+website: https://bereal.com
+notes: "Operator of BeReal, registered in Paris under 881 079 685. Voodoo announced it acquired BeReal in June 2024 for EUR 500m; the announcement does not state the stake."
+sources:
+  - url: https://bereal.com/en/terms/
+    updated_at: 2026-12-20
+  - url: https://bereal.com/news/voodoo-acquires-bereal
+    updated_at: 2026-12-20
+  - url: https://voodoo.io/news/voodoo-acquires-bereal
+    updated_at: 2026-12-20

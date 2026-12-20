@@ -1,0 +1,28 @@
+id: phare
+name: Phare
+categories: [monitoring]
+types: [uptime-monitoring]
+kind: service
+operator: lightkeeper-ou
+website: https://phare.io
+description: Uptime monitoring and status page service.
+hosting: [DE]
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    sources: [{ url: https://phare.io/, updated_at: 2026-12-20 }]
+  - org: scaleway
+    role: email-delivery
+    data: metadata
+    sources: [{ url: https://phare.io/, updated_at: 2026-12-20 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site says Phare is made, hosted, and incorporated in the European Union, and that servers are provided by Hetzner in Germany. Emails go through Scaleway in France."
+sources:
+  - url: https://phare.io/
+    updated_at: 2026-12-20
+  - url: https://phare.io/legal/privacy-policy
+    updated_at: 2026-12-20

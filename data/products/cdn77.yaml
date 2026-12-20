@@ -1,0 +1,20 @@
+id: cdn77
+name: CDN77
+categories: [hosting]
+types: [cdn]
+kind: service
+operator: datacamp-limited
+website: https://www.cdn77.com
+description: Content delivery network and cloud storage service.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "The terms of service name DataCamp Limited as the 'Supplier', registered in England and Wales with number 07489096 at 9 Coldbath Square, London. The cited privacy policy and terms state no data storage location and name no sub-processors."
+sources:
+  - url: https://www.cdn77.com/terms-and-conditions
+    updated_at: 2026-12-20
+  - url: https://www.cdn77.com/privacy-policy
+    updated_at: 2026-12-20

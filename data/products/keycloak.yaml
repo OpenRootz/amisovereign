@@ -1,0 +1,20 @@
+id: keycloak
+name: Keycloak
+categories: [identity]
+types: [login-sso, workforce-sso]
+kind: software
+website: https://www.keycloak.org
+description: Open source identity and access management server for single sign-on and login.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: Apache-2.0
+self_hostable: true
+data_export: unknown
+notes: "The project describes itself as a Cloud Native Computing Foundation incubation project, and participation is governed by the CNCF Code of Conduct."
+sources:
+  - url: https://www.keycloak.org/
+    updated_at: 2026-12-20
+  - url: https://github.com/keycloak/keycloak
+    updated_at: 2026-12-20

@@ -1,0 +1,28 @@
+id: fibery
+name: Fibery
+categories: [project-management, knowledge]
+types: [project-management, wiki, nocode-database]
+kind: service
+operator: fibery-limited
+website: https://fibery.com
+description: "Work management platform that combines projects, a wiki and no-code databases."
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://fibery.com/security
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosted on Amazon Web Services, without a stated region."
+sources:
+  - url: https://fibery.com/security
+    updated_at: 2026-12-20
+  - url: https://fibery.com/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://fibery.com/terms-of-service
+    updated_at: 2026-12-20

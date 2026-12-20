@@ -1,0 +1,20 @@
+id: bleemeo
+name: "Bleemeo"
+categories: [monitoring]
+types: [observability]
+kind: service
+operator: bleemeo-sas
+website: https://bleemeo.com
+description: "Hosted monitoring platform for servers, applications and logs."
+hosting: [FR]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Metrics and logs are stored in the Paris region."
+sources:
+  - url: https://bleemeo.com/about/
+    updated_at: 2026-12-20
+  - url: https://bleemeo.com/terms-of-service/
+    updated_at: 2026-12-20

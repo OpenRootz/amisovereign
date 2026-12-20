@@ -1,0 +1,19 @@
+id: picmim
+name: "Picmim"
+categories: [marketing]
+types: [social-media-management]
+kind: service
+operator: zavod-labgcore
+website: https://picmim.com
+description: "Social media management tool for scheduling and publishing posts to connected social accounts, with analytics."
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+sources:
+  - url: https://picmim.com/security
+    updated_at: 2026-12-20
+  - url: https://picmim.com/contact
+    updated_at: 2026-12-20

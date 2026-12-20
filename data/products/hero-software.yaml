@@ -1,0 +1,23 @@
+id: hero-software
+name: HERO
+brands: [HERO Software]
+categories: [project-management]
+types: [field-service]
+kind: service
+operator: hero-software-gmbh
+website: https://hero-software.de
+description: "German software for trades businesses covering quotes, orders, scheduling, inventory and invoicing."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The list of subprocessors is available in the customer account."
+sources:
+  - url: https://hero-software.de/rechtliches/datenschutz
+    updated_at: 2026-12-20
+  - url: https://hero-software.de/rechtliches/impressum
+    updated_at: 2026-12-20
+  - url: https://hero-software.de/
+    updated_at: 2026-12-20

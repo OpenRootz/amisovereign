@@ -1,0 +1,21 @@
+id: hosttech
+name: hosttech
+categories: [hosting, dns]
+types: [web-hosting, domain-registrar]
+kind: service
+operator: hosttech-gmbh
+website: https://www.hosttech.ch
+description: Swiss web hosting, domain and server provider running its own data centres in Switzerland, Germany and Austria.
+hosting: [CH, DE, AT]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Customers choose the site, subject to availability: Nottwil, Wädenswil and Appenzell in Switzerland, Berlin in Germany or Vienna in Austria."
+sources:
+  - url: https://www.hosttech.ch/unternehmen/infrastruktur/
+    updated_at: 2026-12-20
+  - url: https://www.hosttech.ch/datenschutz/
+    updated_at: 2026-12-20

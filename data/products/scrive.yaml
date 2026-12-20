@@ -1,0 +1,26 @@
+id: scrive
+name: Scrive
+categories: [e-signature]
+types: [e-signature]
+kind: service
+operator: scrive-ab
+website: https://www.scrive.com
+description: Electronic signature and document-workflow platform for contracts, with qualified trust services.
+hosting: [EEA]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.scrive.com/privacy-notice
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy notice says 'all geolocations for our data hosting are within the EU/EEA' and that the standard platform is hosted on AWS infrastructure, with no region named. It says some global cloud providers may allow access from outside the EU/EEA in exceptional circumstances, for example for support. The EU provider hosting Scrive EC is not named."
+sources:
+  - url: https://www.scrive.com/privacy-notice
+    updated_at: 2026-12-20
+  - url: https://www.scrive.com/about
+    updated_at: 2026-12-20

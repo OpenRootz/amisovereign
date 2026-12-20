@@ -1,0 +1,24 @@
+id: splitwise
+name: Splitwise
+categories: [accounting]
+types: [expense-splitting]
+kind: service
+operator: splitwise-inc
+website: https://www.splitwise.com
+description: App and website for tracking and settling shared expenses among friends, groups and trips.
+hosting: []
+dependencies:
+  - org: plaid
+    role: other
+    data: content
+    sources:
+      - url: https://www.splitwise.com/privacy
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy statement says Splitwise 'maintain[s] operations in the United States and other countries' and may process personal information outside the user's country. It names Plaid Technologies, Inc. for gathering financial-institution data, and otherwise refers to unnamed cloud hosting, analytics and payment vendors. No storage location is stated."
+sources:
+  - url: https://www.splitwise.com/privacy
+    updated_at: 2026-12-20

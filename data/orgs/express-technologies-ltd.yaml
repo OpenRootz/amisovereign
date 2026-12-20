@@ -1,0 +1,11 @@
+id: express-technologies-ltd
+name: Express Technologies Ltd.
+country: VG
+kind: company
+owners:
+  - { org: kape-technologies, share: "majority (stake not stated)" }
+website: https://www.expressvpn.com
+notes: "The ExpressVPN privacy policy says the company operates under British Virgin Islands law and that its headquarters and registered place of business are in the British Virgin Islands. It names Kape Technologies PLC as ultimate holding company."
+sources:
+  - url: https://expressvpn.com/privacy-policy
+    updated_at: 2026-12-20

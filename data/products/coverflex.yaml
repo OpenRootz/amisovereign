@@ -1,0 +1,18 @@
+id: coverflex
+name: Coverflex
+categories: [hr]
+kind: service
+operator: universal-cover-sa
+website: https://www.coverflex.com
+description: Employee benefits platform for meal vouchers, insurance, childcare vouchers and flexible pay.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://www.coverflex.com/en-pt/terms/termsconditions
+    updated_at: 2026-12-20
+  - url: https://www.coverflex.com/en-pt/terms/privacy
+    updated_at: 2026-12-20

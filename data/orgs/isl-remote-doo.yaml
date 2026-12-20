@@ -1,0 +1,14 @@
+id: isl-remote-doo
+name: ISL Remote d.o.o.
+country: SI
+kind: company
+owners:
+  - org: pdq-com-corporation
+    share: "majority (named as parent company; stake not stated)"
+website: https://www.islonline.com
+notes: "Registration number 7300514, Ljubljana."
+sources:
+  - url: https://www.islonline.com/legal/terms-of-service
+    updated_at: 2026-12-20
+  - url: https://www.islonline.com/legal/privacy-policy
+    updated_at: 2026-12-20

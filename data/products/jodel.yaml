@@ -1,0 +1,24 @@
+id: jodel
+name: "Jodel"
+categories: [social]
+types: [social-network]
+kind: service
+operator: jodel-venture-gmbh
+website: https://jodel.com/en/
+description: "Hyperlocal social network app and website."
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://jodel.com/en/privacy-policy-en_aktuell/, updated_at: 2026-12-20 }]
+hosting: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names Amazon Web Services as a hosting and database service provider without stating a storage region."
+sources:
+  - url: https://jodel.com/en/imprint/
+    updated_at: 2026-12-20
+  - url: https://jodel.com/en/privacy-policy-en_aktuell/
+    updated_at: 2026-12-20

@@ -1,0 +1,30 @@
+id: tilde
+name: Tilde
+brands: [Tilde Machine Translation, Tilde Website Translator]
+categories: [translation]
+types: [translation]
+kind: service
+operator: sia-tilde
+website: https://tilde.ai
+description: Machine translation and AI language technology platform, including Tilde Machine Translation and Tilde Website Translator.
+hosting: [EU]
+dependencies:
+  - org: verda-cloud-oy
+    role: hosting
+    data: content
+    sources: [{ url: "https://tilde.ai/en/privacy", updated_at: 2026-12-20 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: Microsoft Azure web services, primarily the Azure EU regions.
+    sources: [{ url: https://tilde.ai/en/privacy, updated_at: 2026-12-20 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "All data is stored in the European Union, mainly in Azure regions. The privacy policy also names Verda cloud services."
+sources:
+  - url: https://tilde.ai/en/privacy
+    updated_at: 2026-12-20
+  - url: https://tilde.ai/lv/
+    updated_at: 2026-12-20

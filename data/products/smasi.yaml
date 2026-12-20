@@ -1,0 +1,18 @@
+id: smasi
+name: smasi
+categories: [knowledge]
+types: [notes]
+kind: software
+operator: 2s-software
+website: https://www.smasi.software/en
+description: Knowledge-base app installed on Android, iPhone, iPad, Linux, Mac and Windows devices.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+dependencies: []
+notes: "The site says the knowledge base is stored on the user's device. Collections can optionally be transferred between devices via iCloud or a local NAS server."
+sources:
+  - url: https://www.smasi.software/en
+    updated_at: 2026-12-20

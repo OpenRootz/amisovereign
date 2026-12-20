@@ -1,0 +1,22 @@
+id: passwork-server
+name: Passwork (self-hosted)
+brands: [Passwork]
+categories: [identity]
+types: [password-manager]
+kind: software
+operator: passwork-europe-sl
+website: https://passwork.pro
+description: Passwork password manager installed on the customer's own infrastructure.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+related: [passwork]
+notes: "Installed by the customer on their own servers."
+sources:
+  - url: https://passwork.pro/
+    updated_at: 2026-12-20
+  - url: https://passwork.pro/transparency-statement/
+    updated_at: 2026-12-20

@@ -1,0 +1,21 @@
+id: apura
+name: Apura
+brands: [Apura Cloud]
+categories: [hosting]
+types: [managed-cloud]
+kind: service
+operator: ewdit-bv
+website: https://apura.cloud
+description: Managed, sovereign cloud infrastructure from a Dutch provider, with consulting and security services.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site describes managed infrastructure in European data centres. The privacy statement covers the website only and places its server in the European Union, so no storage country for customer data is recorded."
+sources:
+  - url: https://apura.cloud/privacy
+    updated_at: 2026-12-20
+  - url: https://apura.cloud/
+    updated_at: 2026-12-20

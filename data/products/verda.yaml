@@ -1,0 +1,26 @@
+id: verda
+name: Verda
+brands: [DataCrunch]
+categories: [hosting]
+types: [cloud-platform]
+kind: service
+operator: verda-cloud-oy
+website: https://verda.com
+description: "Cloud platform for AI workloads, operated from Europe."
+hosting: [FI, DE]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The documentation lists data centres in Helsinki, Finland and Hamburg, Germany. The sub-processor list also names affiliates that deliver services from data centres in the United Kingdom and the United States. Formerly DataCrunch."
+sources:
+  - url: https://docs.verda.com/start-here/locations-and-sustainability/
+    updated_at: 2026-12-20
+  - url: https://trust.verda.com/subprocessors
+    updated_at: 2026-12-20
+  - url: https://verda.com/
+    updated_at: 2026-12-20
+  - url: https://verda.com/terms-and-conditions
+    updated_at: 2026-12-20

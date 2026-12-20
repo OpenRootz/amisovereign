@@ -1,0 +1,15 @@
+id: strato-gmbh
+name: STRATO GmbH
+country: DE
+kind: company
+owners:
+  - org: ionos
+    share: "majority (held by IONOS Holding SE of the IONOS Group; stake not stated)"
+    sources:
+      - url: https://www.ionos-group.com/fileadmin/Publications/Berichte/FY_2025/IONOS_Group_SE_Financial_Statements_2025.pdf
+        updated_at: 2026-12-20
+website: https://www.strato.de
+notes: "Seat in Berlin (HRB 270570 B). With IONOS SE, one of the two operating companies of the IONOS Group."
+sources:
+  - url: https://www.strato.de/impressum/
+    updated_at: 2026-12-20

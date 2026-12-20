@@ -1,0 +1,22 @@
+id: docs-numerique
+name: Docs
+categories: [knowledge, office]
+types: [wiki, office-suite]
+kind: service
+operator: government-of-france
+website: https://docs.numerique.gouv.fr
+description: Collaborative text editor and knowledge base provided by the French state.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT
+self_hostable: true
+data_export: unknown
+notes: "Led by the French digital directorate DINUM. The source code is available for self-hosting."
+related: [docs-numerique-self-hosted]
+sources:
+  - url: https://docs.numerique.gouv.fr/
+    updated_at: 2026-12-20
+  - url: https://github.com/suitenumerique/docs
+    updated_at: 2026-12-20

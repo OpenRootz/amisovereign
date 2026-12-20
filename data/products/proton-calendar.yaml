@@ -1,0 +1,20 @@
+id: proton-calendar
+name: Proton Calendar
+categories: [scheduling]
+types: [calendar]
+kind: service
+operator: proton-ag
+website: https://proton.me/calendar
+description: "Encrypted calendar service from Proton."
+hosting: [CH, DE, "NO"]
+dependencies: []
+encryption: e2e
+open_source: clients
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says data is stored encrypted on servers located exclusively in Switzerland, Germany or Norway, all owned and operated by Proton or its subsidiaries. Event titles, descriptions, locations and attendees are end-to-end encrypted. The web app is open source."
+sources:
+  - url: https://proton.me/calendar/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://proton.me/calendar/security
+    updated_at: 2026-12-20

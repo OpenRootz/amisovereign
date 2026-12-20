@@ -1,0 +1,18 @@
+id: logmein
+name: LogMeIn
+categories: [it-management]
+types: [remote-desktop]
+kind: service
+operator: goto-group
+website: https://www.logmein.com
+description: Remote access and support product from LogMeIn, now part of GoTo Group.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Remote access product of GoTo, the company formerly named LogMeIn. The cited sources name no storage location or hosting provider for it."
+sources:
+  - url: https://www.goto.com/company/legal/privacy
+    updated_at: 2026-12-20

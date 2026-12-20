@@ -1,0 +1,14 @@
+id: printify-inc
+name: "Printify, Inc."
+country: US
+kind: company
+owners:
+  - org: fyul-inc
+    share: "majority (stake not stated)"
+website: https://printify.com
+notes: "Terms of service give 1000 N. West Street, Suite 1200, Wilmington, Delaware as the address of the contracting party. The terms name Printify Development SIA as a subsidiary."
+sources:
+  - url: https://www.fyul.com
+    updated_at: 2026-12-20
+  - url: https://printify.com/terms-of-service/
+    updated_at: 2026-12-20

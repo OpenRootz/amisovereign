@@ -1,0 +1,13 @@
+id: qwant
+name: Qwant
+country: FR
+kind: company
+website: https://www.qwant.com
+owners:
+  - { org: synfonium, share: "100%", sources: [{ url: https://en.wikipedia.org/wiki/Qwant, updated_at: 2026-12-20 }] }
+notes: "Headquartered in Paris."
+sources:
+  - url: https://en.wikipedia.org/wiki/Qwant
+    updated_at: 2026-12-20
+  - url: https://www.qwant.com/
+    updated_at: 2026-12-20

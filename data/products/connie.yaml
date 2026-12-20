@@ -1,0 +1,20 @@
+id: connie
+name: Connie
+categories: [e-signature]
+types: [contract-management, e-signature]
+kind: service
+operator: connie-aps
+website: https://getconnie.com
+description: "Contract and e-signature platform for film, TV and media productions."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The homepage says all data is in the EU, without a country or provider."
+sources:
+  - url: https://getconnie.com/docs/dpa
+    updated_at: 2026-12-20
+  - url: https://getconnie.com/docs/terms-conditions
+    updated_at: 2026-12-20

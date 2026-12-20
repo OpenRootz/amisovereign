@@ -1,0 +1,11 @@
+id: bleemeo-sas
+name: "Bleemeo SAS"
+country: FR
+kind: company
+website: https://bleemeo.com
+notes: "Registered at the Toulouse trade register, RCS Toulouse 811 540 632."
+sources:
+  - url: https://bleemeo.com/terms-of-service/
+    updated_at: 2026-12-20
+  - url: https://bleemeo.com/about/
+    updated_at: 2026-12-20

@@ -1,0 +1,19 @@
+id: sypher
+name: "Sypher"
+categories: [security]
+types: [governance-risk]
+kind: service
+operator: sypher-solutions
+website: https://www.sypher.eu
+description: "Platform that connects processes, assets and vendors with regulatory and contractual obligations to find control gaps."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://www.sypher.eu/
+    updated_at: 2026-12-20
+  - url: https://www.sypher.eu/page/terms
+    updated_at: 2026-12-20

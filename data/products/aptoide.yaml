@@ -1,0 +1,31 @@
+id: aptoide
+name: Aptoide
+categories: [it-management]
+kind: service
+operator: aptoide-sa
+website: https://en.aptoide.com
+description: Independent Android app store and app distribution platform.
+hosting: []
+dependencies:
+  - org: amazon
+    role: hosting
+    data: content
+    sources:
+      - url: "https://en.aptoide.com/company/legal?section=privacy"
+        updated_at: 2026-12-20
+  - org: leaseweb
+    role: hosting
+    data: content
+    sources:
+      - url: "https://en.aptoide.com/company/legal?section=privacy"
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names Leaseweb and Amazon as hosting providers, without regions."
+sources:
+  - url: "https://en.aptoide.com/company/legal?section=privacy"
+    updated_at: 2026-12-20
+  - url: https://en.aptoide.com/company/about-us
+    updated_at: 2026-12-20

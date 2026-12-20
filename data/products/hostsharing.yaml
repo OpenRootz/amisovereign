@@ -1,0 +1,20 @@
+id: hostsharing
+name: Hostsharing
+categories: [hosting]
+types: [web-hosting]
+kind: service
+operator: hostsharing-eg
+website: https://www.hostsharing.net
+description: "Cooperative web hosting and cloud infrastructure provider."
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The homepage says Hostsharing operates its own cooperative infrastructure in a German data centre, in the description of its cloud (IaaS) offer."
+sources:
+  - url: https://www.hostsharing.net/
+    updated_at: 2026-12-20
+  - url: https://www.hostsharing.net/impressum/
+    updated_at: 2026-12-20

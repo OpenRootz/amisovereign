@@ -1,0 +1,26 @@
+id: securecloud
+name: SecureCloud
+categories: [cloud-storage, e-signature]
+types: [cloud-storage, e-signature]
+kind: service
+operator: securecloud-gmbh
+website: https://www.securecloud.de
+description: German cloud storage and e-signature service.
+hosting: [DE]
+dependencies:
+  - org: noris-network
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.securecloud.de
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site says 'Deutsche Rechenzentren' (German data centres) and that the main data centre is operated by noris network AG in Nuremberg. The FAQ says the service processes only in the EU and EEA by contract."
+sources:
+  - url: https://www.securecloud.de
+    updated_at: 2026-12-20
+  - url: https://www.securecloud.de/impressum
+    updated_at: 2026-12-20

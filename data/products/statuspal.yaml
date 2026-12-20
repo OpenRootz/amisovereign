@@ -1,0 +1,21 @@
+id: statuspal
+name: StatusPal
+categories: [monitoring]
+types: [uptime-monitoring]
+dependencies: []
+kind: service
+operator: statuspal-ug
+website: https://statuspal.io
+description: Monitoring, incident management and status page service.
+hosting: [EU, US]
+hosting_mode: customer-choice
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The DPA says company personal data is processed on the chosen server located in the EU or in the U.S. It does not name its sub-processors or their locations."
+sources:
+  - url: https://statuspal.io/dpa
+    updated_at: 2026-12-20
+  - url: https://statuspal.io/
+    updated_at: 2026-12-20

@@ -1,0 +1,23 @@
+id: domainnameshop
+name: Domainnameshop
+brands: [Domeneshop]
+categories: [dns]
+types: [domain-registrar]
+kind: service
+operator: domeneshop-as
+website: https://domainname.shop
+description: Norwegian domain registrar and web hosting provider.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "The sub-processor list (dated 8 June 2026) gives each sub-processor's country as its own location, with no data-centre locations. It names Monarx, Inc. (USA) for scanning files and Atarim Ltd. (Israel / Great Britain) for website development content. The suppliers page names Intercom (Ireland) for customer support."
+sources:
+  - url: https://new.domene.shop/en/subprocessors
+    updated_at: 2026-12-20
+  - url: https://new.domene.shop/en/suppliers
+    updated_at: 2026-12-20
+  - url: https://new.domene.shop/en/terms
+    updated_at: 2026-12-20

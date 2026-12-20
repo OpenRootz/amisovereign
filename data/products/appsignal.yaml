@@ -1,0 +1,20 @@
+id: appsignal
+name: AppSignal
+categories: [monitoring]
+types: [error-tracking, observability]
+dependencies: []
+kind: service
+operator: appsignal-bv
+website: https://www.appsignal.com
+description: Application performance monitoring and error tracking service.
+hosting: [NL]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says application data is stored in certified facilities in the Netherlands. The homepage says all customer data is stored in the European Union and refers to a US hosting page whose terms the cited sources do not state."
+sources:
+  - url: https://www.appsignal.com/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://www.appsignal.com/
+    updated_at: 2026-12-20

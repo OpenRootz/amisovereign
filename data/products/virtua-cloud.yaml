@@ -1,0 +1,20 @@
+id: virtua-cloud
+name: Virtua.Cloud
+categories: [hosting]
+types: [servers]
+kind: service
+operator: virtua-systems
+website: https://www.virtua.cloud
+description: European virtual server and cloud infrastructure brand of Virtua Systems.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Virtua.Cloud site lists its infrastructure as Paris, Lille, Frankfurt, Amsterdam and Fremont (California, US) and says its servers are hosted in Europe. It does not say which of these sites store customer data. The terms name no sub-processors."
+sources:
+  - url: https://www.virtua.cloud/
+    updated_at: 2026-12-20
+  - url: https://www.virtua.cloud/legal/terms-of-service
+    updated_at: 2026-12-20

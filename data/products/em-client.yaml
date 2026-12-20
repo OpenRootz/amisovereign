@@ -1,0 +1,24 @@
+id: em-client
+name: eM Client
+categories: [email-client]
+types: [email-client]
+kind: service
+operator: em-client-sro
+website: https://www.emclient.com
+description: "Desktop and mobile email client with the eM Sync cloud service."
+hosting: []
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.emclient.com/privacy-policy", updated_at: 2026-12-20 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says eM Sync data is stored on servers hosted by Microsoft Azure without naming a country or region. Its AI and translation features run on Azure and AWS servers in the United States, and push servers in Germany hold data only in memory."
+sources:
+  - url: https://www.emclient.com/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://de.emclient.com/
+    updated_at: 2026-12-20

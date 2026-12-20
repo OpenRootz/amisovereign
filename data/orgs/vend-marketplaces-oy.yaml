@@ -1,0 +1,11 @@
+id: vend-marketplaces-oy
+name: "Vend Marketplaces Oy"
+country: "FI"
+kind: company
+owners:
+  - { org: vend-marketplaces-as, share: "majority (stake not stated)" }
+website: https://www.tori.fi
+notes: "Operates Tori.fi from Helsinki, business ID 2275579-7, according to its user terms."
+sources:
+  - url: https://www.tori.fi/ehdot/kayttoehdot-yksityinen/torin-kayttoehdot
+    updated_at: 2026-12-20

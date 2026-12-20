@@ -1,0 +1,20 @@
+id: delta-chat
+name: Delta Chat
+categories: [messaging]
+types: [messenger]
+kind: software
+operator: merlinux-gmbh
+website: https://delta.chat
+description: Decentralized end-to-end encrypted messenger that uses email-style relays, which can be run by anyone.
+hosting: []
+dependencies: []
+encryption: e2e
+open_source: full
+self_hostable: true
+data_export: unknown
+notes: "The default relays are run by different people in the community, and users can run their own."
+sources:
+  - url: https://delta.chat/en/privacy
+    updated_at: 2026-12-20
+  - url: https://delta.chat/en/imprint
+    updated_at: 2026-12-20

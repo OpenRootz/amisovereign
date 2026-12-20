@@ -1,0 +1,18 @@
+id: ios
+name: iOS
+categories: [devices]
+types: [mobile-os]
+kind: software
+operator: apple
+website: https://www.apple.com/ios/
+description: Mobile operating system from Apple for iPhone and iPad.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Proprietary operating system of the iPhone; only available on Apple devices."
+sources:
+  - url: https://www.apple.com/ios/
+    updated_at: 2026-12-20

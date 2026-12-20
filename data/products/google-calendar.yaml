@@ -1,0 +1,18 @@
+id: google-calendar
+name: Google Calendar
+categories: [scheduling]
+types: [calendar]
+kind: service
+operator: google
+website: https://calendar.google.com
+description: "Calendar service from Google."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Part of Google Workspace. The Workspace sub-processor page does not state where calendar data is stored."
+sources:
+  - url: https://workspace.google.com/terms/subprocessors
+    updated_at: 2026-12-20

@@ -1,0 +1,24 @@
+id: mullvad
+name: Mullvad VPN
+brands: [Mullvad]
+categories: [security]
+types: [consumer-vpn]
+kind: service
+operator: mullvad-vpn-ab
+website: https://mullvad.net
+description: Consumer VPN service operated by Mullvad VPN AB in Sweden.
+hosting: [EEA]
+dependencies: []
+encryption: transport
+open_source: clients
+license: GPL-3.0
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says: 'No. We only store and process your personal data within the EU/EEA.' The policy names payment providers (PayPal, Stripe, Swish) without countries and does not name a hosting provider. Client apps are on GitHub under GPL-3.0."
+sources:
+  - url: https://mullvad.net/en/help/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://mullvad.net/en/about
+    updated_at: 2026-12-20
+  - url: https://github.com/mullvad/mullvadvpn-app
+    updated_at: 2026-12-20

@@ -1,0 +1,20 @@
+id: digitalcourage-dns
+name: "Digitalcourage DNS"
+categories: [dns]
+types: [public-dns]
+kind: service
+operator: digitalcourage
+website: https://digitalcourage.de/support/zensurfreier-dns-server
+description: "Public DNS resolver operated by Digitalcourage e.V."
+hosting: ["DE"]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: 'The support page gives the server location as "externes, deutsches Rechenzentrum" (external German data centre). It names neither the city nor a hosting provider.'
+sources:
+  - url: https://digitalcourage.de/support/zensurfreier-dns-server
+    updated_at: 2026-12-20
+  - url: https://digitalcourage.de/impressum
+    updated_at: 2026-12-20

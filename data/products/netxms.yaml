@@ -1,0 +1,20 @@
+id: netxms
+name: "NetXMS"
+categories: [monitoring]
+types: [observability]
+kind: software
+operator: raden-solutions-sia
+website: https://netxms.com/
+description: "Open-source network and infrastructure monitoring software."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+notes: "Free to use, with paid support. The Windows server binaries are limited to 250 nodes without a licence."
+sources:
+  - url: https://netxms.com/
+    updated_at: 2026-12-20
+  - url: https://netxms.com/downloads/
+    updated_at: 2026-12-20

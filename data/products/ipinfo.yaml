@@ -1,0 +1,31 @@
+id: ipinfo
+name: IPinfo
+categories: [maps]
+types: [ip-geolocation]
+kind: service
+operator: ipinfo-inc
+website: https://ipinfo.io
+description: IP address data API for geolocation, company, privacy and network information.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    notes: Services are hosted in Google Cloud data centres; no region is named.
+    sources:
+      - url: https://ipinfo.io/legal/data-processing-agreement
+        updated_at: 2026-12-20
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    sources:
+      - url: https://ipinfo.io/legal/data-processing-agreement
+        updated_at: 2026-12-20
+notes: "The data processing agreement says services are 'hosted in Google Cloud data centers' without naming a region, and that personal data 'may be transferred to and Processed by IPinfo in the United States'. It lists Google, Stripe, Salesforce, Cloudflare and other sub-processors, all in the US."
+sources:
+  - url: https://ipinfo.io/legal/data-processing-agreement
+    updated_at: 2026-12-20

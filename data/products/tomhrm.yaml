@@ -1,0 +1,32 @@
+id: tomhrm
+name: tomHRM
+categories: [hr, recruiting]
+types: [hr-suite, applicant-tracking]
+kind: service
+operator: ennova-spolka-jawna
+website: https://tomhrm.com
+description: Cloud HR system aimed at Polish companies.
+hosting: [PL, NL]
+dependencies:
+  - org: ovhcloud
+    role: hosting
+    data: content
+    sources:
+      - url: https://tomhrm.com/polityka-prywatnosci/
+        updated_at: 2026-12-20
+  - org: railway-corporation
+    role: hosting
+    data: content
+    sources:
+      - url: https://tomhrm.com/polityka-prywatnosci/
+        updated_at: 2026-12-20
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy lists OVH servers in Poland and cloud hosting by Railway in the Netherlands."
+sources:
+  - url: https://tomhrm.com/polityka-prywatnosci/
+    updated_at: 2026-12-20
+  - url: https://tomhrm.com/regulamin/
+    updated_at: 2026-12-20

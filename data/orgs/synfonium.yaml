@@ -1,0 +1,10 @@
+id: synfonium
+name: Synfonium
+country: FR
+kind: company
+owners:
+  - { org: caisse-des-depots, share: "25%", sources: [{ url: https://en.wikipedia.org/wiki/Qwant, updated_at: 2026-12-20 }] }
+notes: "French holding company that acquired Qwant in July 2023. Wikipedia lists the founders Octave and Miroslaw Klaba with 75% and Caisse des Dépôts with 25%."
+sources:
+  - url: https://en.wikipedia.org/wiki/Qwant
+    updated_at: 2026-12-20

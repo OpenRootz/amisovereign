@@ -1,0 +1,54 @@
+id: sayr
+name: Sayr
+categories: [project-management]
+types: [project-management]
+kind: service
+operator: doras-media
+website: https://sayr.io
+description: Project and work management service operated by Doras Media Limited.
+hosting: [CZ, DE, FI]
+encryption: unknown
+open_source: open-core
+self_hostable: true
+data_export: unknown
+dependencies:
+  - org: zerops
+    role: hosting
+    data: content
+    sources:
+      - url: https://sayr.io/legal/subprocessors
+        updated_at: 2026-12-20
+  - org: hetzner
+    role: hosting
+    data: content
+    sources:
+      - url: https://sayr.io/legal/subprocessors
+        updated_at: 2026-12-20
+  - org: bunnyway
+    role: cdn
+    data: content
+    sources:
+      - url: https://sayr.io/legal/subprocessors
+        updated_at: 2026-12-20
+  - org: mistral-ai
+    role: ai
+    data: content
+    sources:
+      - url: https://sayr.io/legal/subprocessors
+        updated_at: 2026-12-20
+  - org: posthog-inc
+    role: analytics
+    data: metadata
+    sources:
+      - url: https://sayr.io/legal/subprocessors
+        updated_at: 2026-12-20
+notes: "The privacy policy says the primary infrastructure is hosted in the EU (Czechia) via Zerops and that object storage and internal tooling are hosted in the EU (Germany, Finland) via Hetzner. The subprocessor page lists Cloudflare, GitHub, Slack, UseSend and Axiom as United States based. The software is source-available, with a free self-hosted community edition. AI features, when used, run through Mistral in France."
+sources:
+  - url: https://sayr.io/
+    updated_at: 2026-12-20
+  - url: https://sayr.io/legal/privacy
+    updated_at: 2026-12-20
+  - url: https://sayr.io/legal/subprocessors
+    updated_at: 2026-12-20
+  - url: https://github.com/dorasto/sayr
+    updated_at: 2026-12-20

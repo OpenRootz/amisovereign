@@ -1,0 +1,26 @@
+id: neoscript
+name: neoscript
+categories: [healthcare]
+types: [medical-scribe]
+kind: service
+operator: neoscript-ug
+website: https://neoscript.ai
+description: AI documentation software for psychotherapists, doctors and clinics, which transcribes sessions and drafts notes and reports.
+hosting: [DE]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies:
+  - org: artfiles
+    role: hosting
+    data: content
+    sources:
+      - url: https://neoscript.ai/unterauftragsverarbeiter.html
+        updated_at: 2026-12-20
+notes: "The server-based version, neoscript Pro, runs in a data centre in Hamburg. neoscript Lokal processes data on the user's device."
+sources:
+  - url: https://neoscript.ai/unterauftragsverarbeiter.html
+    updated_at: 2026-12-20
+  - url: https://neoscript.ai/datenschutz-app.html
+    updated_at: 2026-12-20

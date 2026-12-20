@@ -1,0 +1,20 @@
+id: outscale
+name: OUTSCALE SASU
+country: FR
+kind: company
+owners:
+  - org: dassault-systemes
+    share: "presumed 100% (an SASU has a single shareholder; the legal notice calls Outscale 'a Dassault Systèmes brand' but does not name the shareholder)"
+    certainty: presumed
+    sources:
+      - url: https://www.outscale.com/legal-notice/
+        updated_at: 2026-12-20
+      - url: https://fr.outscale.com/mentions-legales/
+        updated_at: 2026-12-20
+website: https://www.outscale.com
+notes: "Registered at RCS Nanterre under B 527 594 493 (French legal notice). The company describes itself as a Dassault Systèmes brand; the shareholder of the SASU is not named in the cited sources."
+sources:
+  - url: https://www.outscale.com/legal-notice/
+    updated_at: 2026-12-20
+  - url: https://fr.outscale.com/mentions-legales/
+    updated_at: 2026-12-20

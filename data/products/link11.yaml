@@ -1,0 +1,20 @@
+id: link11
+name: Link11 DDoS protection
+categories: [security]
+types: [ddos-protection]
+kind: service
+operator: link11-gmbh
+website: https://www.link11.com
+description: "DDoS protection and web application firewall service for websites and infrastructure."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The DPA lists Google Ireland Ltd. (Ireland/EU) as a sub-processor for cloud and monitoring services. The cited sources state no storage location for customer data. The company page names its founders; no shareholding or parent company is stated."
+sources:
+  - url: https://www.link11.com/en/dpa/
+    updated_at: 2026-12-20
+  - url: https://www.link11.com/en/company
+    updated_at: 2026-12-20

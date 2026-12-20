@@ -1,0 +1,34 @@
+id: varnish-cdn
+name: Varnish CDN
+categories: [hosting]
+types: [cdn]
+kind: service
+operator: varnish-software-ab
+website: https://www.varnish-cdn.com
+description: Managed European content delivery network from Varnish Software, with a free tier.
+hosting: [EU]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies:
+  - org: datacamp-limited
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.varnish-cdn.com/legal/privacy-policy
+        updated_at: 2026-12-20
+  - org: scaleway
+    role: hosting
+    data: metadata
+    sources:
+      - url: https://www.varnish-cdn.com/legal/privacy-policy
+        updated_at: 2026-12-20
+notes: "The product page says: 'Traffic and logs are stored and processed within European jurisdiction.' The privacy policy says traffic data is processed and retained in Europe 'where feasible'. Its sub-processor table names DataPacket for traffic data (EU-based data centres; DataPacket is run by DataCamp Limited) and Scaleway (France) for the control plane, API and dashboard. Administrative data goes to providers in the USA, including HubSpot, Slack, Zendesk and Google Workspace."
+sources:
+  - url: https://www.varnish-cdn.com/
+    updated_at: 2026-12-20
+  - url: https://www.varnish-cdn.com/legal/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://www.varnish-cdn.com/legal
+    updated_at: 2026-12-20

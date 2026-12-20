@@ -1,0 +1,21 @@
+id: endeavouros
+name: EndeavourOS
+categories: [devices]
+types: [desktop-os]
+kind: software
+website: https://endeavouros.com
+description: Arch-based Linux distribution built by its community.
+hosting: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+dependencies: []
+notes: "Built by its community; the project names no legal entity."
+sources:
+  - url: https://endeavouros.com
+    updated_at: 2026-12-20
+  - url: https://endeavouros.com/privacy-policy/
+    updated_at: 2026-12-20
+  - url: https://en.wikipedia.org/wiki/EndeavourOS
+    updated_at: 2026-12-20

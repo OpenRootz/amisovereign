@@ -1,0 +1,16 @@
+id: aegis-authenticator
+name: Aegis Authenticator
+categories: [identity]
+kind: software
+website: https://getaegis.app
+description: Open-source two-factor authenticator app for Android.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: false
+data_export: unknown
+notes: "Developed under the name Beem Development; the project names no legal entity."
+sources:
+  - url: https://getaegis.app/
+    updated_at: 2026-12-20

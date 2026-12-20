@@ -1,0 +1,21 @@
+id: stormshield
+name: "Stormshield"
+categories: [security]
+kind: software
+operator: stormshield
+website: https://www.stormshield.com
+description: "French cybersecurity company selling network, data-centric and threat-protection products."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Sale of the endpoint protection product Stormshield Endpoint Security is ending."
+sources:
+  - url: https://www.stormshield.com/ses-product/
+    updated_at: 2026-12-20
+  - url: https://www.stormshield.com/
+    updated_at: 2026-12-20
+  - url: https://www.stormshield.com/legal/
+    updated_at: 2026-12-20

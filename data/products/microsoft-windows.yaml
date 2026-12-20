@@ -1,0 +1,18 @@
+id: microsoft-windows
+name: Windows
+categories: [devices]
+types: [desktop-os]
+kind: software
+operator: microsoft
+website: https://www.microsoft.com/windows
+description: Desktop operating system from Microsoft.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Proprietary operating system. The product page does not say whether a Microsoft account is required for setup."
+sources:
+  - url: https://www.microsoft.com/en-us/windows
+    updated_at: 2026-12-20

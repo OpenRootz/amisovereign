@@ -1,0 +1,19 @@
+id: cool-captcha
+name: "Cool Captcha"
+categories: [security]
+types: [captcha]
+kind: service
+operator: polaris-media-gmbh
+website: https://cool-captcha.de
+description: "CAPTCHA product for websites."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://cool-captcha.de/impressum/
+    updated_at: 2026-12-20
+  - url: https://cool-captcha.de/datenschutz/
+    updated_at: 2026-12-20

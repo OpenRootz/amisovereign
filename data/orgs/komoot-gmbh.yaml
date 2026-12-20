@@ -1,0 +1,11 @@
+id: komoot-gmbh
+name: komoot GmbH
+country: DE
+kind: company
+owners:
+  - { org: bending-spoons, share: "majority (acquired March 2025; stake not stated)", sources: [{ url: https://bendingspoons.com/, updated_at: 2026-12-20 }] }
+website: https://www.komoot.com
+notes: "Registered seat in Schönefeld, Germany (Cottbus HRB 19363 CB). Bending Spoons lists komoot as acquired in March 2025."
+sources:
+  - url: https://www.komoot.com/imprint
+    updated_at: 2026-12-20

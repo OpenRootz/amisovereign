@@ -1,0 +1,23 @@
+id: one-communications
+name: One Communications
+brands: [Dream Broker]
+categories: [video]
+types: [video-meetings, video-hosting]
+kind: service
+operator: one-communications
+website: https://onecommunications.io
+description: "Secure video communication software for meetings, webinars and business video."
+hosting: [EU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The security page says the software is hosted within the European Union."
+sources:
+  - url: https://onecommunications.io/about-us/security-and-compliance/
+    updated_at: 2026-12-20
+  - url: https://onecommunications.io/privacy-policy/
+    updated_at: 2026-12-20
+  - url: https://onecommunications.io/about-us/company/
+    updated_at: 2026-12-20

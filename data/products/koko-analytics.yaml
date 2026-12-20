@@ -1,0 +1,23 @@
+id: koko-analytics
+name: Koko Analytics
+categories: [analytics]
+types: [wp-analytics]
+extends: [wordpress]
+kind: software
+operator: ibericode-bv
+website: https://www.kokoanalytics.com
+description: Privacy-friendly analytics plugin for WordPress, that runs on the site itself.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: GPL-3.0-or-later
+self_hostable: true
+data_export: unknown
+sources:
+  - url: https://www.kokoanalytics.com/terms-of-service/
+    updated_at: 2026-12-20
+  - url: https://www.kokoanalytics.com/privacy-policy/
+    updated_at: 2026-12-20
+  - url: https://www.kokoanalytics.com/
+    updated_at: 2026-12-20

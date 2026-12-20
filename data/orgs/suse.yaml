@@ -1,0 +1,11 @@
+id: suse
+name: SUSE S.A.
+country: LU
+kind: company
+website: https://www.suse.com
+owners:
+  - { org: eqt, share: "presumed majority (EQT acquired SUSE in 2018-2019; Wikipedia lists EQT AB as parent)", certainty: presumed, sources: [{ url: https://en.wikipedia.org/wiki/SUSE_S.A., updated_at: 2026-12-20 }, { url: https://www.suse.com/news/suse-partners-with-growth-investor-eqt-to-continue-momentum-strategy-execution-and-product-expansion, updated_at: 2026-12-20 }] }
+notes: "Corporate seat in Luxembourg, operational headquarters in Nuremberg. EQT acquired SUSE in 2018-2019, listed it in 2021 and took it private again in 2023."
+sources:
+  - url: https://en.wikipedia.org/wiki/SUSE_S.A.
+    updated_at: 2026-12-20

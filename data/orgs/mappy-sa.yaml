@@ -1,0 +1,12 @@
+id: mappy-sa
+name: Mappy SA
+country: FR
+kind: company
+owners:
+  - { org: ratp-group, share: "majority (stake not stated)" }
+website: https://www.mappy.com
+sources:
+  - url: https://blog.mappy.com/entreprise/conditions-dutilisations/mentions-legales-mappy/
+    updated_at: 2026-12-20
+  - url: https://blog.mappy.com/entreprise/notre-historique/
+    updated_at: 2026-12-20

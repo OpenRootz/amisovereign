@@ -1,0 +1,19 @@
+id: avast
+name: Avast
+brands: [Avast Free Antivirus, Avast One]
+categories: [security]
+types: [consumer-antivirus]
+kind: software
+operator: avast-software-sro
+website: https://www.avast.com
+description: Antivirus and security software for consumers, published by Avast Software s.r.o.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Avast Software s.r.o. is the controller for the European Economic Area. Avast is part of Gen Digital."
+sources:
+  - url: https://www.avast.com/privacy-policy
+    updated_at: 2026-12-20

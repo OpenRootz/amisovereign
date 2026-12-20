@@ -1,0 +1,20 @@
+id: disroot
+name: Disroot
+categories: [mailbox, cloud-storage]
+types: [email-provider, cloud-storage]
+kind: service
+operator: stichting-disroot
+website: https://disroot.org
+description: "Non-profit platform offering email, cloud storage and other online services."
+hosting: [NL]
+dependencies: []
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The terms of service say Disroot.org is hosted in the Netherlands. They name no hosting provider."
+sources:
+  - url: https://disroot.org/en/tos
+    updated_at: 2026-12-20
+  - url: https://disroot.org/en
+    updated_at: 2026-12-20

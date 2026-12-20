@@ -1,0 +1,20 @@
+id: wallabag
+name: wallabag
+categories: [knowledge]
+types: [read-later]
+kind: software
+website: https://wallabag.org
+description: "Open-source read-it-later app that saves article content for reading later."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT
+self_hostable: true
+data_export: unknown
+notes: "The project names no legal entity. The hosted service at wallabag.it is a separate offering."
+sources:
+  - url: https://wallabag.org/
+    updated_at: 2026-12-20
+  - url: https://github.com/wallabag/wallabag
+    updated_at: 2026-12-20

@@ -1,0 +1,26 @@
+id: strato
+name: STRATO
+categories: [hosting, dns]
+types: [web-hosting, domain-registrar, managed-wordpress]
+kind: service
+operator: strato-gmbh
+website: https://www.strato.de
+description: German web hosting, domain and WordPress hosting provider, part of the United Internet group.
+hosting: [DE]
+dependencies:
+  - org: ionos
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.strato.de/agb/auftragsverarbeiter/
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The STRATO privacy page says 'Sicheres Hosting mit Serverstandort Deutschland' (secure hosting with a server location in Germany) and carries the seal 'Hosted in Germany'. The sub-processor list, dated 18 July 2023, names IONOS SE for operating the platform for dedicated and virtual servers, and lists processors in Germany, Switzerland, Singapore and the USA."
+sources:
+  - url: https://www.strato.de/datenschutz/
+    updated_at: 2026-12-20
+  - url: https://www.strato.de/agb/auftragsverarbeiter/
+    updated_at: 2026-12-20

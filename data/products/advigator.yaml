@@ -1,0 +1,31 @@
+id: advigator
+name: "Advigator"
+categories: [marketing]
+kind: service
+operator: advigator-srl
+website: https://www.advigator.com
+description: "Software that automates and optimises Amazon Ads (sponsored product) campaigns for Amazon sellers."
+hosting: [US]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies:
+  - org: digitalocean
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.advigator.com/legal/subprocessors/", updated_at: 2026-12-20 }]
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.advigator.com/legal/subprocessors/", updated_at: 2026-12-20 }]
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    sources: [{ url: "https://www.advigator.com/legal/subprocessors/", updated_at: 2026-12-20 }]
+notes: "The sub-processor annex lists DigitalOcean for production hosting with location United States, and AWS for backups with location United States and European Union."
+sources:
+  - url: https://www.advigator.com/legal/subprocessors/
+    updated_at: 2026-12-20
+  - url: https://www.advigator.com/legal/
+    updated_at: 2026-12-20

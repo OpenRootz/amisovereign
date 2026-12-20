@@ -1,0 +1,18 @@
+id: ecosia-browser
+name: Ecosia Browser
+categories: [devices]
+types: [web-browser]
+kind: software
+operator: ecosia-gmbh
+website: https://www.ecosia.org/browser/
+description: Web browser with Ecosia as built-in search, for desktop and mobile.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+self_hostable: true
+data_export: unknown
+notes: "The source code of the iOS and Android browsers is public on GitHub; the iOS version is a fork of Firefox for iOS (MPL-2.0) and the Android version a fork of Chromium."
+sources:
+  - url: https://github.com/Ecosia
+    updated_at: 2026-12-20

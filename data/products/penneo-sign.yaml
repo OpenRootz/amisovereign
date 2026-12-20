@@ -1,0 +1,32 @@
+id: penneo-sign
+name: Penneo Sign
+categories: [e-signature]
+types: [e-signature]
+kind: service
+operator: penneo-a-s
+website: https://penneo.com
+description: "Electronic signature service for documents, with qualified trust services."
+hosting: [DE, IE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://penneo.com/subprocessors/
+        updated_at: 2026-12-20
+  - org: amplitude
+    role: analytics
+    data: metadata
+    sources:
+      - url: https://penneo.com/subprocessors/
+        updated_at: 2026-12-20
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Customer data is stored only in AWS data centres in Frankfurt and Dublin."
+sources:
+  - url: https://penneo.com/subprocessors/
+    updated_at: 2026-12-20
+  - url: https://penneo.com/trust-center/
+    updated_at: 2026-12-20

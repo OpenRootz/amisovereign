@@ -1,0 +1,20 @@
+id: planio
+name: Planio
+categories: [project-management]
+types: [project-management, issue-tracking]
+kind: service
+operator: planio-gmbh
+website: https://plan.io
+description: "Hosted Redmine service for project management and issue tracking."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Based on the open-source software Redmine."
+sources:
+  - url: https://plan.io/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://plan.io/company
+    updated_at: 2026-12-20

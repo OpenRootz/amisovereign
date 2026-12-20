@@ -1,0 +1,35 @@
+id: frag-das-pdf
+name: Frag Das PDF
+brands: [FragDasPDF]
+categories: [ai]
+types: [ai-writing]
+kind: service
+operator: heyqq-gmbh
+website: https://www.fragdaspdf.de
+description: Austrian AI tool for summarising, chatting with and writing based on PDF documents.
+hosting: [DE]
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    sources: [{ url: https://www.fragdaspdf.de/datenschutz, updated_at: 2026-12-20 }]
+  - org: google
+    role: hosting
+    data: content
+    notes: Google Cloud Storage and Firebase, listed with EU Frankfurt storage.
+    sources: [{ url: https://www.fragdaspdf.de/datenschutz, updated_at: 2026-12-20 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: Azure cloud infrastructure and AI processing in EU regions.
+    sources: [{ url: https://www.fragdaspdf.de/datenschutz, updated_at: 2026-12-20 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Files and account data are stored in Frankfurt and at Hetzner in Germany. AI processing uses Azure regions in the EU, among them Sweden Central."
+sources:
+  - url: https://www.fragdaspdf.de/datenschutz
+    updated_at: 2026-12-20
+  - url: https://www.fragdaspdf.de/impressum
+    updated_at: 2026-12-20

@@ -1,0 +1,29 @@
+id: dashlane
+name: Dashlane
+brands: [Dashlane Password Manager]
+categories: [identity]
+types: [password-manager]
+kind: service
+operator: dashlane-sas
+website: https://www.dashlane.com
+description: Password manager sold to individuals and businesses.
+hosting: [IE, DE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.dashlane.com/privacy/subprocessors
+        updated_at: 2026-12-20
+encryption: e2e
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The subprocessor list places encrypted vault data at AWS in Ireland and Germany. Dashlane USA, Inc. is the contracting party outside the EU."
+sources:
+  - url: https://www.dashlane.com/privacy/subprocessors
+    updated_at: 2026-12-20
+  - url: https://www.dashlane.com/terms
+    updated_at: 2026-12-20
+  - url: https://www.dashlane.com/privacy
+    updated_at: 2026-12-20

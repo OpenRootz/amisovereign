@@ -1,0 +1,16 @@
+id: spotify-ab
+name: Spotify AB
+country: SE
+kind: company
+owners:
+  - org: spotify-technology-sa
+    share: "majority (stake not stated)"
+website: https://www.spotify.com
+notes: "Contracting entity for Spotify users under the end-user agreement, registered at Regeringsgatan 19, Stockholm (ID SE556703748501). Listed as a subsidiary in the parent's annual report."
+sources:
+  - url: https://www.spotify.com/legal/end-user-agreement/
+    updated_at: 2026-12-20
+  - url: https://www.spotify.com/legal/privacy-policy/
+    updated_at: 2026-12-20
+  - url: https://www.sec.gov/Archives/edgar/data/1639920/000163992025000003/spot-20241231xexx81.htm
+    updated_at: 2026-12-20

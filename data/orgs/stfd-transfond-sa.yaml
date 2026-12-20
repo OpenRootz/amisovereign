@@ -1,0 +1,13 @@
+id: stfd-transfond-sa
+name: "STFD TRANSFOND S.A."
+country: RO
+kind: company
+website: https://www.ropay.ro
+notes: "Registered office in Bucharest, RO 13215516. Shareholders are the National Bank of Romania and Romanian commercial banks."
+sources:
+  - url: https://www.transfond.ro/despre-noi/actionariat
+    updated_at: 2026-12-20
+  - url: https://www.ropay.ro/termeni-si-conditii/
+    updated_at: 2026-12-20
+  - url: https://www.ropay.ro/politica-de-confidentialitate/
+    updated_at: 2026-12-20

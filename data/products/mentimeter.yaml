@@ -1,0 +1,28 @@
+id: mentimeter
+name: Mentimeter
+categories: [design, education]
+types: [presentations, classroom-tools]
+kind: service
+operator: mentimeter-ab
+website: https://www.mentimeter.com
+description: Mentimeter is an interactive presentation and audience engagement tool with polls, quizzes and word clouds.
+hosting: [EU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.mentimeter.com/trust/legal/subprocessors", updated_at: 2026-12-20 }]
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    sources: [{ url: "https://www.mentimeter.com/trust/legal/subprocessors", updated_at: 2026-12-20 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Customer data at rest is hosted in the EU by default; multi-regional hosting is offered."
+sources:
+  - url: https://www.mentimeter.com/privacy
+    updated_at: 2026-12-20
+  - url: https://www.mentimeter.com/trust/legal/subprocessors
+    updated_at: 2026-12-20

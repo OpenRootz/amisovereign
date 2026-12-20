@@ -1,0 +1,18 @@
+id: f-secure-total
+name: F-Secure Total
+categories: [security]
+types: [consumer-antivirus]
+kind: software
+operator: f-secure-corporation
+website: https://www.f-secure.com/en/total
+description: Consumer security suite from F-Secure combining antivirus, VPN and identity protection.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy notice says more sensitive customer data is stored within Finland or the European Economic Area and that personal data is stored on servers operated by F-Secure or its service partners. It names no hosting provider or data centre, and says personal information may be stored in or accessed from multiple countries."
+sources:
+  - url: https://www.f-secure.com/en/legal/privacy/total
+    updated_at: 2026-12-20

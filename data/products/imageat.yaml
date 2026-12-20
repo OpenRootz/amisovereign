@@ -1,0 +1,20 @@
+id: imageat
+name: Imageat AI
+categories: [ai]
+types: [ai-media]
+kind: service
+operator: infinite-phase-llc
+website: https://imageat.com
+description: AI image and video generation service for photos, product shots and social media content.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The company privacy policy says data is processed and stored in the United States and other countries."
+sources:
+  - url: https://imageat.com/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://imageat.com/terms-of-service
+    updated_at: 2026-12-20

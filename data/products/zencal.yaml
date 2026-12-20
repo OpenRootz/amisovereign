@@ -1,0 +1,38 @@
+id: zencal
+name: Zencal
+categories: [scheduling]
+types: [appointment-booking]
+kind: service
+operator: zencal-sp-z-o-o
+website: https://zencal.io
+description: "Online appointment scheduling service with calendar sync."
+hosting: [DE, US]
+dependencies:
+  - org: digitalocean
+    role: hosting
+    data: content
+    sources:
+      - url: https://zencal.io/dpa/
+        updated_at: 2026-12-20
+  - org: twilio
+    role: email-delivery
+    data: content
+    sources:
+      - url: https://zencal.io/dpa/
+        updated_at: 2026-12-20
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    sources:
+      - url: https://zencal.io/dpa/
+        updated_at: 2026-12-20
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The company's FAQ says customer data is stored in Frankfurt am Main with DigitalOcean. The DPA lists DigitalOcean for cloud infrastructure and hosting, including data replicas, in Frankfurt and the USA."
+sources:
+  - url: https://zencal.io/
+    updated_at: 2026-12-20
+  - url: https://zencal.io/dpa/
+    updated_at: 2026-12-20

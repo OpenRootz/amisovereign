@@ -1,0 +1,25 @@
+id: formbricks-self-hosted
+name: Formbricks (self-hosted)
+brands: [Formbricks]
+categories: [forms]
+types: [survey]
+kind: software
+operator: formbricks-gmbh
+website: https://formbricks.com
+description: Open-source survey and experience management software that organisations install and run on their own servers.
+hosting: []
+encryption: unknown
+open_source: open-core
+license: AGPL-3.0
+self_hostable: true
+data_export: unknown
+related: [formbricks]
+dependencies: []
+notes: "Enterprise features need a separate licence."
+sources:
+  - url: https://formbricks.com/license-agreement
+    updated_at: 2026-12-20
+  - url: https://formbricks.com/about
+    updated_at: 2026-12-20
+  - url: https://formbricks.com/privacy-policy
+    updated_at: 2026-12-20

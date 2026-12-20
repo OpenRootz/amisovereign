@@ -1,0 +1,13 @@
+id: scrive-ab
+name: "Scrive AB"
+country: SE
+kind: company
+owners:
+  - { org: vitruvian-partners, share: "majority (stake not stated)" }
+website: https://www.scrive.com
+notes: "Organisation no. 556816-6804, Stockholm. Majority-owned by Vitruvian Partners since June 2020."
+sources:
+  - url: https://www.scrive.com/about
+    updated_at: 2026-12-20
+  - url: https://www.scrive.com/privacy-notice
+    updated_at: 2026-12-20

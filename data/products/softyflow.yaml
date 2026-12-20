@@ -1,0 +1,20 @@
+id: softyflow
+name: Softyflow
+categories: [developer, automation]
+types: [low-code, workflow-automation]
+kind: service
+operator: softyflow
+website: https://www.softyflow.io
+description: "Low-code platform for business applications and workflow automation, offered as cloud or on-premise deployment."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The storage location depends on the plan and contract. On-premise installation is also offered."
+sources:
+  - url: https://www.softyflow.io/confidentialite/
+    updated_at: 2026-12-20
+  - url: https://www.softyflow.io/
+    updated_at: 2026-12-20

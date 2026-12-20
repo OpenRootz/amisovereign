@@ -1,0 +1,23 @@
+id: pirsch
+name: Pirsch
+categories: [analytics]
+types: [web-analytics]
+kind: service
+operator: emvi-software
+website: https://pirsch.io
+description: "Privacy-friendly website analytics without cookies, offered as a hosted service."
+hosting: [DE]
+dependencies: []
+encryption: at-rest
+open_source: open-core
+license: AGPL-3.0 (core)
+self_hostable: false
+data_export: unknown
+notes: "The site says all data is hosted on a secure server cluster in Germany. The tracking core is open source; the hosted dashboard is not. The privacy policy names Hetzner for hosting the website, without saying that it hosts analytics data."
+sources:
+  - url: https://pirsch.io/privacy
+    updated_at: 2026-12-20
+  - url: https://pirsch.io/
+    updated_at: 2026-12-20
+  - url: https://github.com/pirsch-analytics/pirsch
+    updated_at: 2026-12-20

@@ -1,0 +1,22 @@
+id: shellit
+name: Shellit.org
+categories: [hosting, dns]
+types: [web-hosting, domain-registrar, servers]
+kind: service
+operator: multim-oy
+website: https://www.shellit.org
+description: Finnish web hosting, domain names and virtual private server provider marketed as Shellit.org.
+hosting: [FI]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The web hosting page says hosting is from Finland. The company page says the servers moved to a data centre in Ulvila in 2013."
+sources:
+  - url: https://www.shellit.org/en/webhosting/
+    updated_at: 2026-12-20
+  - url: https://www.shellit.org/en/company/
+    updated_at: 2026-12-20
+  - url: https://www.shellit.org/en/data-protection-policy/
+    updated_at: 2026-12-20

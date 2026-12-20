@@ -1,0 +1,19 @@
+id: govote
+name: GoVote
+categories: [forms]
+types: [online-voting]
+kind: service
+operator: contraman-aps
+website: https://govote.net
+description: Online voting platform for assemblies, elections and meetings, provided by Contraman ApS.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://govote.net/terms
+    updated_at: 2026-12-20
+  - url: https://govote.net/contact
+    updated_at: 2026-12-20

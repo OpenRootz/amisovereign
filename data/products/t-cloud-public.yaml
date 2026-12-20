@@ -1,0 +1,20 @@
+id: t-cloud-public
+name: T Cloud Public
+brands: [Open Telekom Cloud]
+categories: [hosting]
+types: [cloud-platform]
+kind: service
+operator: t-systems
+website: https://www.t-cloud-public.com/en
+description: Public cloud of T-Systems, known until January 2026 as Open Telekom Cloud.
+hosting: [DE, NL]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site says the regions are operated exclusively within Europe: a twin-core region in Germany (Biere and Magdeburg) and further regions in the Netherlands. It also mentions complementary offerings in Switzerland, which are not listed as a region."
+sources:
+  - url: https://www.t-cloud-public.com/en
+    updated_at: 2026-12-20

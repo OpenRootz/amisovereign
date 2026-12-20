@@ -1,0 +1,21 @@
+id: ray-browser
+name: Ray
+brands: [Ray Browser]
+categories: [devices]
+types: [web-browser]
+kind: software
+operator: ray-browser-ltd
+website: https://raybrowser.com
+description: Web browser published by Ray Browser Ltd.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says service providers may be located outside the European Economic Area."
+sources:
+  - url: https://www.raybrowser.com/privacy
+    updated_at: 2026-12-20
+  - url: https://raybrowser.com/
+    updated_at: 2026-12-20

@@ -1,0 +1,18 @@
+id: easy-appointments
+name: Easy!Appointments
+categories: [scheduling]
+types: [appointment-booking]
+kind: software
+website: https://easyappointments.org/
+description: "Open-source appointment scheduling software that runs on your own server."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: GPL-3.0
+self_hostable: true
+data_export: unknown
+notes: "No legal entity is named as operator in the cited sources. The site credits AT Software Agency as the company behind the site. The software keeps booking data in your own MySQL database."
+sources:
+  - url: https://easyappointments.org/
+    updated_at: 2026-12-20

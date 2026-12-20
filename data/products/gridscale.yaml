@@ -1,0 +1,21 @@
+id: gridscale
+name: gridscale
+categories: [hosting]
+types: [cloud-platform]
+kind: service
+operator: gridscale
+website: https://gridscale.io/en/
+description: German cloud infrastructure provider with data centres in Germany, the Netherlands, Switzerland and Austria.
+hosting: [DE, NL, CH, AT]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The data-centre page says 'Your data always stays in the region you choose' and lists locations in Frankfurt, Eichenzell, Paderborn and Hannover (Germany), Amsterdam (Netherlands), Gais and Lucerne (Switzerland) and Vienna (Austria)."
+sources:
+  - url: https://gridscale.io/en/about-us/data-centers/
+    updated_at: 2026-12-20
+  - url: https://gridscale.io/en/imprint-contact/
+    updated_at: 2026-12-20

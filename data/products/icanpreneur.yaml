@@ -1,0 +1,23 @@
+id: icanpreneur
+name: Icanpreneur
+categories: [ai]
+kind: service
+operator: icanpreneur-ood
+website: https://www.icanpreneur.com
+description: AI research and go-to-market assistant for founders, with customer research and buyer persona tools.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: metadata
+    sources: [{ url: https://www.icanpreneur.com/legal/privacy-policy, updated_at: 2026-12-20 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names Amazon Web Services in Frankfurt as a recipient of personal data."
+sources:
+  - url: https://www.icanpreneur.com/legal/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://www.icanpreneur.com/legal/terms-of-use
+    updated_at: 2026-12-20

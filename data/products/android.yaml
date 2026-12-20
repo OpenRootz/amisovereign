@@ -1,0 +1,23 @@
+id: android
+name: Android
+categories: [devices]
+types: [mobile-os]
+kind: software
+operator: google
+website: https://www.android.com
+description: Mobile operating system developed by Google and used on most non-Apple phones.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: Apache-2.0 (AOSP)
+self_hostable: true
+data_export: unknown
+notes: "The Android Open Source Project is licensed mostly under Apache 2.0. Google apps and services on most devices are proprietary."
+sources:
+  - url: https://www.android.com/
+    updated_at: 2026-12-20
+  - url: https://source.android.com/
+    updated_at: 2026-12-20
+  - url: https://source.android.com/docs/setup/about/licenses
+    updated_at: 2026-12-20

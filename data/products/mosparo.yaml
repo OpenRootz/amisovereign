@@ -1,0 +1,21 @@
+id: mosparo
+name: mosparo
+categories: [security]
+types: [captcha]
+kind: software
+operator: mosparo-association
+website: https://mosparo.io
+description: "Self-hosted CAPTCHA alternative that checks forms without sending data to a third-party provider."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT
+self_hostable: true
+data_export: unknown
+notes: "Licensed under the MIT License per the project repository. The project site describes it as software installable on regular web hosting and says stored form data is deleted after 14 days."
+sources:
+  - url: https://mosparo.io/
+    updated_at: 2026-12-20
+  - url: https://github.com/mosparo/mosparo
+    updated_at: 2026-12-20

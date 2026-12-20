@@ -1,0 +1,45 @@
+id: cortecs
+name: Cortecs
+categories: [ai]
+types: [ai-gateway]
+kind: service
+operator: cortecs-gmbh
+website: https://cortecs.ai
+description: EU-based AI gateway that routes API requests to upstream model inference providers.
+hosting: []
+dependencies:
+  - org: ovhcloud
+    role: hosting
+    data: content
+    sources:
+      - { url: https://cortecs.ai/dpa, updated_at: 2026-12-20 }
+  - org: scaleway
+    role: ai
+    data: content
+    sources:
+      - { url: https://cortecs.ai/dpa, updated_at: 2026-12-20 }
+  - org: mistral-ai
+    role: ai
+    data: content
+    sources:
+      - { url: https://cortecs.ai/dpa, updated_at: 2026-12-20 }
+  - org: aws
+    role: ai
+    data: content
+    sources:
+      - { url: https://cortecs.ai/dpa, updated_at: 2026-12-20 }
+  - org: microsoft
+    role: ai
+    data: content
+    sources:
+      - { url: https://cortecs.ai/dpa, updated_at: 2026-12-20 }
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The DPA states that content data (prompts and completions) is processed in volatile memory and is not written to persistent storage during routing. The DPA lists upstream inference providers with processing locations in Germany, France, Ireland, Sweden and other EEA countries, and names OVH GmbH as the service sub-processor for hosting the services. No single storage country is stated."
+sources:
+  - url: https://cortecs.ai/dpa
+    updated_at: 2026-12-20
+  - url: https://cortecs.ai/
+    updated_at: 2026-12-20

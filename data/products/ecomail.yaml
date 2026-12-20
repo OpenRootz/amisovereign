@@ -1,0 +1,24 @@
+id: ecomail
+name: Ecomail
+categories: [mailbox]
+types: [email-provider, business-email]
+kind: service
+operator: vie-eco
+website: https://www.ecomail.fr
+description: "French email service with webmail, storage, calendar and notes."
+hosting: [FR]
+dependencies:
+  - org: scaleway
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.ecomail.fr", updated_at: 2026-12-20 }]
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site says the mail service is hosted in France in Paris and its FAQ names Scaleway as the provider. This product is the French Ecomail mail service, not the Czech newsletter tool of the same name."
+sources:
+  - url: https://www.ecomail.fr
+    updated_at: 2026-12-20
+  - url: https://www.ecomail.fr/mentions-legales
+    updated_at: 2026-12-20

@@ -1,0 +1,33 @@
+id: komoot
+name: komoot
+categories: [maps]
+types: [navigation]
+kind: service
+operator: komoot-gmbh
+website: https://www.komoot.com
+description: Route planning and navigation app and web service for hiking, cycling and outdoor routes.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.komoot.com/privacy
+        updated_at: 2026-12-20
+  - org: zendesk
+    role: support
+    data: content
+    notes: Support requests are processed in the USA according to the privacy policy.
+    sources:
+      - url: https://www.komoot.com/privacy
+        updated_at: 2026-12-20
+notes: "The privacy policy says all location data is processed exclusively on servers located in the EU. Amazon Web Services EMEA is named for the website; Zendesk handles support requests in the USA. Google reCAPTCHA and Vimeo also process data in the USA."
+sources:
+  - url: https://www.komoot.com/privacy
+    updated_at: 2026-12-20
+  - url: https://www.komoot.com/terms-of-service
+    updated_at: 2026-12-20

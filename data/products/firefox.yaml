@@ -1,0 +1,23 @@
+id: firefox
+name: Firefox
+categories: [devices]
+types: [web-browser]
+kind: software
+operator: mozilla-corporation
+website: https://www.firefox.com
+description: Web browser with its own engine (Gecko) for desktop and mobile.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MPL-2.0
+self_hostable: true
+data_export: unknown
+notes: "The terms of use say the source code is available under open source licences including the Mozilla Public License. Browsing data stays on the device unless a feature says otherwise."
+sources:
+  - url: https://www.mozilla.org/en-US/about/legal/terms/firefox/
+    updated_at: 2026-12-20
+  - url: https://www.mozilla.org/en-US/privacy/firefox/
+    updated_at: 2026-12-20
+  - url: https://www.mozilla.org/en-US/foundation/licensing/
+    updated_at: 2026-12-20

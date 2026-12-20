@@ -1,0 +1,11 @@
+id: siite-srls
+name: SIITE srls
+country: IT
+kind: company
+website: https://www.siite.it
+notes: "Runs the Ufficio Zero Linux project and its data centres in Italy."
+sources:
+  - url: https://www.siite.it
+    updated_at: 2026-12-20
+  - url: https://www.ufficiozero.org/index.php?alias=chi-siamo
+    updated_at: 2026-12-20

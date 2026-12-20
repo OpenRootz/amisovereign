@@ -1,0 +1,18 @@
+id: telemetrydeck
+name: TelemetryDeck
+categories: [analytics]
+types: [product-analytics]
+kind: service
+operator: telemetrydeck-gmbh
+website: https://telemetrydeck.com
+description: "Privacy-focused analytics for apps, offered as a hosted service."
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names Microsoft, Amazon Web Services and Hetzner as hosters in its section on website hosting, without regions. It does not say where the analytics data of customers is stored."
+sources:
+  - url: https://telemetrydeck.com/privacy
+    updated_at: 2026-12-20

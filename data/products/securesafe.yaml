@@ -1,0 +1,21 @@
+id: securesafe
+name: SecureSafe
+brands: [SecureSafe Next, SecureSafe Classic]
+categories: [identity, cloud-storage]
+types: [password-manager, cloud-storage]
+kind: service
+operator: dswiss-ag
+website: https://securesafe.com
+description: Swiss password manager and secure file storage for businesses and individuals.
+hosting: [CH]
+dependencies: []
+encryption: e2e
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The security page says the data centres and backups are all in Switzerland."
+sources:
+  - url: https://securesafe.com/security
+    updated_at: 2026-12-20
+  - url: https://securesafe.com/privacy-policy
+    updated_at: 2026-12-20

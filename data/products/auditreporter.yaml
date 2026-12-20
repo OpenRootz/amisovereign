@@ -1,0 +1,21 @@
+id: auditreporter
+name: "auditreporter.io"
+brands: ["auditreporter.io"]
+categories: [security]
+types: [governance-risk]
+kind: service
+operator: soluwise-bv
+website: https://auditreporter.io
+description: "Audit reporting software-as-a-service."
+hosting: [EU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says all personal data is stored in the European Union."
+sources:
+  - url: https://auditreporter.io/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://auditreporter.io/terms-of-service
+    updated_at: 2026-12-20

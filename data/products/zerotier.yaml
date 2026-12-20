@@ -1,0 +1,41 @@
+id: zerotier
+name: ZeroTier
+categories: [security]
+types: [mesh-vpn]
+kind: service
+operator: zerotier-inc
+website: https://www.zerotier.com
+description: Software-defined network service from ZeroTier, Inc. for connecting devices in private virtual networks.
+hosting: []
+dependencies:
+  - org: google
+    role: hosting
+    data: metadata
+    sources:
+      - url: https://trust.zerotier.com/
+        updated_at: 2026-12-20
+  - org: aws
+    role: hosting
+    data: metadata
+    sources:
+      - url: https://trust.zerotier.com/
+        updated_at: 2026-12-20
+  - org: hubspot
+    role: support
+    data: metadata
+    sources:
+      - url: https://trust.zerotier.com/
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: open-core
+license: MPL-2.0
+self_hostable: true
+data_export: unknown
+notes: "The trust centre lists Google Cloud Platform for backend hosting with 'United States, European Union, Asia' as its countries and AWS in the United States. These are regions of the providers, not a storage location for customers. The core node code is MPL-2.0; the network controller code is source-available under separate terms."
+sources:
+  - url: https://trust.zerotier.com/
+    updated_at: 2026-12-20
+  - url: https://www.zerotier.com/dpa/
+    updated_at: 2026-12-20
+  - url: https://github.com/zerotier/ZeroTierOne
+    updated_at: 2026-12-20

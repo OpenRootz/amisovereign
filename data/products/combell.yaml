@@ -1,0 +1,22 @@
+id: combell
+name: Combell
+categories: [hosting, dns, mailbox]
+types: [web-hosting, domain-registrar, managed-wordpress, servers, dedicated-servers, business-email]
+kind: service
+operator: combell-nv
+website: https://www.combell.com
+description: Belgian web hosting, domain registration and email service provider.
+hosting: [BE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site describes its data centres in Belgium, including one in Brussels. The privacy policy names team.blue NV and its sub-processors for identity verification."
+sources:
+  - url: https://www.combell.com/en/hosting
+    updated_at: 2026-12-20
+  - url: https://www.combell.com/en/datacenters
+    updated_at: 2026-12-20
+  - url: https://www.combell.com/en/about-combell/privacy-policy
+    updated_at: 2026-12-20

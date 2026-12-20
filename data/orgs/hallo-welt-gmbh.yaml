@@ -1,0 +1,11 @@
+id: hallo-welt-gmbh
+name: "Hallo Welt! GmbH"
+country: DE
+kind: company
+website: https://bluespice.com
+notes: "Company behind the BlueSpice wiki software, based in Regensburg."
+sources:
+  - url: https://bluespice.com/imprint/
+    updated_at: 2026-12-20
+  - url: https://bluespice.com/about-us/
+    updated_at: 2026-12-20

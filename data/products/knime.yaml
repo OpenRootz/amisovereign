@@ -1,0 +1,22 @@
+id: knime
+name: KNIME Analytics Platform
+brands: [KNIME]
+categories: [data]
+types: [business-intelligence, data-integration]
+kind: software
+operator: knime-ag
+website: https://www.knime.com
+description: Desktop software for visual data analysis workflows.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: GPL-3.0
+self_hostable: true
+data_export: unknown
+notes: "Licensed under the GNU General Public License version 3 with additional permissions."
+sources:
+  - url: https://www.knime.com/downloads/full-license
+    updated_at: 2026-12-20
+  - url: https://www.knime.com/imprint
+    updated_at: 2026-12-20

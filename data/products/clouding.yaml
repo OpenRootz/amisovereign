@@ -1,0 +1,18 @@
+id: clouding
+name: Clouding.io
+categories: [hosting]
+types: [servers]
+kind: service
+operator: cloudi-nextgen
+website: https://clouding.io
+description: Spanish cloud server provider with virtual machines on its own platform.
+hosting: [ES]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The website says the platform is hosted in the industrial zone of Barcelona and that all IP addresses geolocate to Spain. It names no data-centre operator."
+sources:
+  - url: https://clouding.io/en/
+    updated_at: 2026-12-20

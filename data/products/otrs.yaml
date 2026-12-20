@@ -1,0 +1,21 @@
+id: otrs
+name: OTRS
+categories: [support, it-management]
+types: [help-desk, it-service-management]
+kind: service
+operator: easyvista-otrs-gmbh
+website: https://otrs.com
+description: "Ticket system for customer service and IT service management, offered as a managed service or for installation on the customer's own servers."
+hosting: [DE, US, CA]
+hosting_mode: customer-choice
+notes: "The managed version stores data in Germany by default, and in the United States or Canada on request."
+sources:
+  - url: https://otrs.com/legal-notice/
+    updated_at: 2026-12-20
+  - url: https://otrs.com/otrs-software-solutions/otrs/otrs-on-premise-managed/
+    updated_at: 2026-12-20
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown

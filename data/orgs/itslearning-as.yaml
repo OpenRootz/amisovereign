@@ -1,0 +1,13 @@
+id: itslearning-as
+name: itslearning AS
+country: NO
+kind: company
+owners:
+  - { org: sanoma, share: "majority (stake not stated)" }
+website: https://itslearning.com
+notes: "Seat in Bergen. Part of the Sanoma Group."
+sources:
+  - url: https://itslearning.com/impressum
+    updated_at: 2026-12-20
+  - url: https://itslearning.com/privacy-commitment/gdpr/sub-processors
+    updated_at: 2026-12-20

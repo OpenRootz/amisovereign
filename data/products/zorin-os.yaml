@@ -1,0 +1,20 @@
+id: zorin-os
+name: Zorin OS
+categories: [devices]
+types: [desktop-os]
+kind: software
+operator: zorin-os-technologies
+website: https://zorin.com/os/
+description: Linux desktop operating system based on Ubuntu, published by Zorin Group.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+notes: "The product page describes Zorin OS as open source and says it can be audited. The operator's contracting entity is Zorin OS Technologies Ltd, registered in Ireland."
+sources:
+  - url: https://zorin.com/os/
+    updated_at: 2026-12-20
+  - url: https://zorin.com/legal/terms/
+    updated_at: 2026-12-20

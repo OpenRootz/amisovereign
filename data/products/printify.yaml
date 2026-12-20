@@ -1,0 +1,20 @@
+id: printify
+name: Printify
+categories: [ecommerce]
+types: [merch]
+kind: service
+operator: printify-inc
+website: https://printify.com
+description: "Print-on-demand platform where merchants design products that partner suppliers print and ship."
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The data processing terms say the list of sub-processors, with their locations, is provided on request, and they name no storage country. The terms refer to cloud hosting providers without naming them. The terms of service name Printify Development SIA as a subsidiary."
+sources:
+  - url: https://printify.com/data-processing-terms/
+    updated_at: 2026-12-20
+  - url: https://printify.com/terms-of-service/
+    updated_at: 2026-12-20

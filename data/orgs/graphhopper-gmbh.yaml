@@ -1,0 +1,10 @@
+id: graphhopper-gmbh
+name: "GraphHopper GmbH"
+country: DE
+kind: company
+website: https://www.graphhopper.com
+sources:
+  - url: https://www.graphhopper.com/imprint/
+    updated_at: 2026-12-20
+  - url: https://www.graphhopper.com/about-us/
+    updated_at: 2026-12-20

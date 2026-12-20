@@ -1,0 +1,28 @@
+id: factureaza
+name: factureaza.ro
+categories: [accounting]
+types: [bookkeeping]
+kind: service
+operator: cubus-arts
+website: https://factureaza.ro
+description: "Online invoicing and inventory management with e-Factura integration."
+hosting: [EU]
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    sources:
+      - url: https://factureaza.ro/politica-de-confidentialitate
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says the data is stored in Hetzner data centres in the European Union."
+sources:
+  - url: https://factureaza.ro/politica-de-confidentialitate
+    updated_at: 2026-12-20
+  - url: https://factureaza.ro/termeni-si-conditii
+    updated_at: 2026-12-20
+  - url: https://factureaza.ro/contact
+    updated_at: 2026-12-20

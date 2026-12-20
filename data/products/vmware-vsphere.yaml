@@ -1,0 +1,23 @@
+id: vmware-vsphere
+name: VMware vSphere
+brands: [VMware ESXi]
+categories: [hosting]
+types: [virtualization]
+kind: software
+operator: broadcom
+website: https://www.vmware.com/products/cloud-infrastructure/vsphere
+description: Server virtualisation platform sold under the VMware brand, now part of Broadcom.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Sold by Broadcom, which acquired VMware in November 2023."
+sources:
+  - url: https://www.vmware.com/products/cloud-infrastructure/vsphere
+    updated_at: 2026-12-20
+  - url: https://www.broadcom.com/company/legal/terms-of-use
+    updated_at: 2026-12-20
+  - url: https://en.wikipedia.org/wiki/VMware
+    updated_at: 2026-12-20

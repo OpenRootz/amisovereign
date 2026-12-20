@@ -1,0 +1,22 @@
+id: pllum
+name: PLLuM
+brands: [Polish Large Language Model]
+categories: [ai]
+types: [ai-models]
+kind: software
+operator: nask-pib
+website: https://pllum.org.pl
+description: Polish open-weight large language model family for public administration and business.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: Apache-2.0
+self_hostable: true
+data_export: unknown
+notes: "The site says the models are open and downloadable from Hugging Face. Some variants use the Llama 3.1 licence or CC-BY-NC-4.0 for non-commercial use only. The project is funded by the Polish Ministry of Digital Affairs."
+sources:
+  - url: https://pllum.org.pl/
+    updated_at: 2026-12-20
+  - url: https://www.nask.pl/
+    updated_at: 2026-12-20

@@ -1,0 +1,32 @@
+id: waybook
+name: Waybook
+categories: [education, knowledge]
+types: [corporate-training, wiki]
+kind: service
+operator: waybook-limited
+website: https://www.waybook.com
+description: Software for documenting standard operating procedures, policies and training material, with quizzes and progress tracking for employees.
+hosting: [GB, DE]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies:
+  - org: digitalocean
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.waybook.com/subprocessors
+        updated_at: 2026-12-20
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    sources:
+      - url: https://www.waybook.com/subprocessors
+        updated_at: 2026-12-20
+notes: "Application and database run in the United Kingdom, files are stored in the United Kingdom and Germany. Encrypted backups may be held in other regions."
+sources:
+  - url: https://www.waybook.com/subprocessors
+    updated_at: 2026-12-20
+  - url: https://www.waybook.com/terms
+    updated_at: 2026-12-20

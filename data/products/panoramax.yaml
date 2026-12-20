@@ -1,0 +1,19 @@
+id: panoramax
+name: "Panoramax"
+categories: [maps]
+types: [gis]
+kind: software
+website: https://panoramax.fr
+description: "Free and open-source platform for hosting and sharing street-level photo sequences on a map, federated across public servers."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+notes: "Joint project of local authorities, OpenStreetMap contributors and the French mapping agency IGN, without a legal entity of its own."
+sources:
+  - url: https://panoramax.fr/
+    updated_at: 2026-12-20
+  - url: https://docs.panoramax.fr/
+    updated_at: 2026-12-20

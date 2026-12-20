@@ -1,0 +1,20 @@
+id: netways-web-services
+name: NETWAYS Web Services
+categories: [hosting]
+types: [cloud-platform, managed-cloud]
+kind: service
+operator: netways-managed-services
+website: https://nws.netways.de
+description: "German cloud and managed services provider."
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The data centre page lists two data centres, both in Nuremberg, Germany."
+sources:
+  - url: https://nws.netways.de/rechenzentren/
+    updated_at: 2026-12-20
+  - url: https://nws.netways.de/impressum/
+    updated_at: 2026-12-20

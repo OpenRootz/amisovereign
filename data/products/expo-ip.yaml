@@ -1,0 +1,20 @@
+id: expo-ip
+name: Expo-IP
+categories: [video]
+types: [webinars]
+kind: service
+operator: expo-ip
+website: https://expo-ip.com/
+description: "Platform for virtual trade fairs, virtual showrooms and digital conferences."
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy page says the company's servers are in Germany."
+sources:
+  - url: https://expo-ip.com/service/datenschutz/
+    updated_at: 2026-12-20
+  - url: https://expo-ip.com/service/impressum/
+    updated_at: 2026-12-20

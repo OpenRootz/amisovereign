@@ -1,0 +1,22 @@
+id: dreamdata
+name: "Dreamdata"
+categories: [marketing]
+types: [account-based-marketing]
+kind: service
+operator: dreamdata-io-aps
+website: https://www.dreamdata.io
+description: "B2B revenue attribution platform that connects marketing and sales touchpoints to revenue."
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://dreamdata.io/security", updated_at: 2026-12-20 }]
+notes: "The security page names Google Cloud Platform as the cloud provider, without a region."
+sources:
+  - url: https://www.dreamdata.io/legal
+    updated_at: 2026-12-20

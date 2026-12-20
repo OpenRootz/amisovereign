@@ -1,0 +1,20 @@
+id: friendly-captcha
+name: Friendly Captcha
+categories: [security]
+types: [captcha]
+kind: service
+operator: friendly-captcha-gmbh
+website: https://friendlycaptcha.com
+description: "Privacy-focused CAPTCHA and bot-protection service that does not use cookies."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The company says it does not store personal data of end users and runs data centres in the EU, US and Asia. Its Advanced plan offers dedicated EU-only data centres and an Enterprise plan offers a self-hosted endpoint. The cited pages name no default storage location and no sub-processors."
+sources:
+  - url: https://friendlycaptcha.com/
+    updated_at: 2026-12-20
+  - url: https://friendlycaptcha.com/privacy/
+    updated_at: 2026-12-20

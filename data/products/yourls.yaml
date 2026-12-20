@@ -1,0 +1,18 @@
+id: yourls
+name: YOURLS
+categories: [marketing]
+types: [link-shortener]
+kind: software
+website: https://yourls.org
+description: Self-hosted URL shortener with a developer API, click statistics and a plugin architecture.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT
+self_hostable: true
+data_export: unknown
+notes: "Open source project maintained by its contributors. Installed on the user's own server and domain."
+sources:
+  - url: https://yourls.org/
+    updated_at: 2026-12-20

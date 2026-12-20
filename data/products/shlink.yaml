@@ -1,0 +1,18 @@
+id: shlink
+name: Shlink
+categories: [marketing]
+types: [link-shortener]
+kind: software
+website: https://getshlink.org
+description: Self-hosted URL shortener that you run on your own infrastructure.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT
+self_hostable: true
+data_export: unknown
+notes: "Open source project created by Alejandro Celaya. Installed on the user's own server, for example as a Docker image."
+sources:
+  - url: https://getshlink.org/
+    updated_at: 2026-12-20

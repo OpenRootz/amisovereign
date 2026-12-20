@@ -1,0 +1,18 @@
+id: vizito
+name: Vizito
+categories: [it-management]
+types: [visitor-management]
+kind: service
+operator: vizito-bv
+website: https://vizito.eu
+description: Visitor management and digital reception system with a sign-in app and visitor log.
+hosting: [EU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: "The legal page says all visitor data is stored in the European Union."
+sources:
+  - url: https://vizito.eu/legal
+    updated_at: 2026-12-20

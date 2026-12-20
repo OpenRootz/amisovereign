@@ -1,0 +1,20 @@
+id: mira-crm
+name: Mira CRM
+categories: [crm]
+types: [crm]
+kind: service
+operator: mira-network-ab
+website: https://www.mira.se
+description: "Nordic cloud CRM for universities and membership organisations."
+hosting: [EEA]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The trust centre says the service is hosted in the EU or EEA, without a country."
+sources:
+  - url: https://www.mira.se/trust-center/
+    updated_at: 2026-12-20
+  - url: https://www.mira.se/privacy-policy/
+    updated_at: 2026-12-20

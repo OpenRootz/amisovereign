@@ -1,0 +1,39 @@
+id: un-static-forms
+name: Un-static Forms
+brands: [Un-static, Briskforms]
+categories: [forms]
+types: [form-builder]
+kind: service
+operator: newmatter-bv
+website: https://un-static.com
+description: Hosted form endpoints for static websites, which receive submissions and forward them by e-mail.
+hosting: [DE]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    sources:
+      - url: https://un-static.com/sub-processors/
+        updated_at: 2026-12-20
+  - org: cloudflare
+    role: other
+    data: content
+    sources:
+      - url: https://un-static.com/sub-processors/
+        updated_at: 2026-12-20
+  - org: activecampaign
+    role: email-delivery
+    data: content
+    sources:
+      - url: https://un-static.com/sub-processors/
+        updated_at: 2026-12-20
+notes: "Runs on Hetzner servers in Falkenstein, Germany. Encrypted backups are kept in Germany and the Netherlands, uploaded files at Cloudflare in the EU."
+sources:
+  - url: https://un-static.com/data-location/
+    updated_at: 2026-12-20
+  - url: https://un-static.com/sub-processors/
+    updated_at: 2026-12-20

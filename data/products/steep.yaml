@@ -1,0 +1,29 @@
+id: steep
+name: Steep
+brands: [Steep Analytics]
+categories: [data]
+types: [business-intelligence]
+kind: service
+operator: steep-analytics-ab
+website: https://steep.app
+description: Steep is a business intelligence and analytics tool offered as a hosted service.
+hosting: [EU]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://steep.app/subprocessors", updated_at: 2026-12-20 }]
+  - org: cloudflare
+    role: dns
+    data: metadata
+    sources: [{ url: "https://steep.app/subprocessors", updated_at: 2026-12-20 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The subprocessor list gives the EU as location for Google Cloud."
+sources:
+  - url: https://steep.app/subprocessors
+    updated_at: 2026-12-20
+  - url: https://steep.app/terms
+    updated_at: 2026-12-20

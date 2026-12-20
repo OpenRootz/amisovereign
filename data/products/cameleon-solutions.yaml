@@ -1,0 +1,20 @@
+id: cameleon-solutions
+name: Cameleon
+brands: [Cameleon Solutions]
+categories: [automation, it-management]
+types: [workflow-automation, it-service-management]
+kind: service
+operator: cameleon-solutions-gmbh
+website: https://www.cameleon-solutions.de
+description: "Universal digital process platform for IT and enterprise service management, covering request, change and incident handling."
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+sources:
+  - url: https://cameleon-solutions.de/
+    updated_at: 2026-12-20
+  - url: https://cameleon-solutions.de/impressum/
+    updated_at: 2026-12-20

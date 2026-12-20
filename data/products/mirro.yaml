@@ -1,0 +1,20 @@
+id: mirro
+name: Mirro
+categories: [hr]
+types: [performance-management, hr-suite]
+kind: service
+operator: zitec-com-srl
+website: https://mirro.io
+description: Performance management and employee engagement platform for continuous feedback, OKRs and surveys.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says personal data is stored with cloud providers, one of them in the United States."
+sources:
+  - url: https://mirro.io/contact/privacy-policy/
+    updated_at: 2026-12-20
+  - url: https://mirro.io/about-us/
+    updated_at: 2026-12-20

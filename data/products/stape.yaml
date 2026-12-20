@@ -1,0 +1,24 @@
+id: stape
+name: Stape
+categories: [analytics]
+types: [tag-management]
+kind: service
+operator: stape-inc
+website: https://stape.io
+description: "Server-side tag management and tracking service for Google Tag Manager."
+hosting: []
+dependencies:
+  - org: cloudflare
+    role: other
+    data: metadata
+    sources:
+      - url: https://stape.io/privacy-policy
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names no server location or cloud region. It says the company uses third-party software providers across several countries outside the European Union and that personal data may be transferred to those countries."
+sources:
+  - url: https://stape.io/privacy-policy
+    updated_at: 2026-12-20

@@ -1,0 +1,20 @@
+id: jet-stream
+name: Jet-Stream
+categories: [video]
+types: [video-hosting]
+kind: service
+operator: jet-stream-services-bv
+website: https://jet-stream.com/
+description: Video hosting service for businesses, operated from Groningen, Netherlands.
+hosting: [EU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site says the company is 100% EU owned and hosted and runs its own European cloud. The privacy page says data is not stored or processed outside its cloud and names no hosting provider or country."
+sources:
+  - url: https://jet-stream.com/
+    updated_at: 2026-12-20
+  - url: http://jet-stream.com/privacy/
+    updated_at: 2026-12-20

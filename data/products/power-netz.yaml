@@ -1,0 +1,22 @@
+id: power-netz
+name: Power-Netz
+categories: [hosting]
+types: [web-hosting]
+kind: service
+operator: symgenius-gmbh-co-kg
+website: https://power-netz.de
+description: German web hosting and managed server provider, marketed as Power-Netz and run by Symgenius.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The infrastructure page places the servers in a data centre in Düsseldorf, Germany."
+sources:
+  - url: https://power-netz.de/infrastruktur
+    updated_at: 2026-12-20
+  - url: https://power-netz.de/
+    updated_at: 2026-12-20
+  - url: https://power-netz.de/datenschutz/
+    updated_at: 2026-12-20

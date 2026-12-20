@@ -1,0 +1,32 @@
+id: urlr
+name: URLR
+categories: [marketing]
+types: [link-shortener]
+kind: service
+operator: urlr-sas
+website: https://urlr.me/en
+description: French link shortener for branded and tracked short links.
+hosting: [FR]
+dependencies:
+  - org: clever-cloud
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.urlr.me/en/legal-notices/
+        updated_at: 2026-12-20
+  - org: ovhcloud
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.urlr.me/en/legal-notices/
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The homepage says 'We develop and host our solution in France' and 'data is hosted 100% in France'. The legal notice names OVHcloud (Roubaix) as host of the website and Clever Cloud (Nantes) as host of the app."
+sources:
+  - url: https://urlr.me/en
+    updated_at: 2026-12-20
+  - url: https://www.urlr.me/en/legal-notices/
+    updated_at: 2026-12-20

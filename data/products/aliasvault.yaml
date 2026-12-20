@@ -1,0 +1,19 @@
+id: aliasvault
+name: AliasVault
+categories: [identity]
+types: [password-manager]
+kind: software
+website: https://www.aliasvault.com
+description: Free and open-source password and email alias manager that can be self-hosted.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+notes: "The software can be self-hosted. The project names no company; the hosted service is run as a sole proprietorship."
+sources:
+  - url: https://www.aliasvault.com/
+    updated_at: 2026-12-20
+  - url: https://www.aliasvault.com/legal-notice
+    updated_at: 2026-12-20

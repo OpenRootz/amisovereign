@@ -1,0 +1,20 @@
+id: syseleven
+name: SysEleven
+categories: [hosting]
+types: [cloud-platform]
+kind: service
+operator: syseleven
+website: https://www.secunet.cloud/en/
+description: German cloud and Kubernetes provider for OpenStack, S3 storage and GPU workloads.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Sold as secunet cloud since SysEleven became part of secunet; MetaKube is its managed Kubernetes service. The site states 'Six data centers in four German cities, georedundant, no third-country transfer' and names no cities."
+sources:
+  - url: https://www.secunet.cloud/en/
+    updated_at: 2026-12-20
+  - url: https://www.secunet.cloud/impressum
+    updated_at: 2026-12-20

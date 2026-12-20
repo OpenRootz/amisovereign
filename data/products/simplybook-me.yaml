@@ -1,0 +1,33 @@
+id: simplybook-me
+name: SimplyBook.me
+categories: [scheduling]
+types: [appointment-booking]
+kind: service
+operator: simplybook-me-ltd
+website: https://simplybook.me
+description: "Online booking and appointment scheduling service for businesses."
+hosting: [CA, FR, SG]
+hosting_mode: customer-choice
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://simplybook.me/en/legal/dpa
+        updated_at: 2026-12-20
+  - org: ovhcloud
+    role: hosting
+    data: content
+    sources:
+      - url: https://simplybook.me/en/legal/dpa
+        updated_at: 2026-12-20
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The policy says personal data is stored on servers in three data centres, in Canada, France and Singapore, and that data of EU-based businesses, including backups, is stored in the EU. The DPA lists Google and OVH for servers, with locations that depend on the customer's choice."
+sources:
+  - url: https://simplybook.me/en/policy
+    updated_at: 2026-12-20
+  - url: https://simplybook.me/en/legal/dpa
+    updated_at: 2026-12-20

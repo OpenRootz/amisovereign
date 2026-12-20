@@ -1,0 +1,21 @@
+id: blik
+name: BLIK
+categories: [payments]
+types: [pay-by-bank, payment-method]
+kind: service
+operator: polski-standard-platnosci
+website: https://www.blik.com
+description: "Polish mobile payment method operated by Polski Standard Płatności S.A."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://www.blik.com/
+    updated_at: 2026-12-20
+  - url: https://www.blik.com/rodo
+    updated_at: 2026-12-20
+  - url: https://www.blik.com/media/POLITYKA_PRYWATNOSCI_I_POLITYKA_COOKIES_PSP.pdf
+    updated_at: 2026-12-20

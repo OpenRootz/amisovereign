@@ -1,0 +1,25 @@
+id: pikapods
+name: PikaPods
+categories: [hosting]
+types: [app-platform]
+kind: service
+operator: peakford-ltd
+website: https://www.pikapods.com
+description: "Managed hosting of open-source applications, with pods in EU or US regions."
+hosting: [EU, US]
+hosting_mode: customer-choice
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    sources: [{ url: https://www.pikapods.com/gdpr, updated_at: 2026-12-20 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The GDPR page says the customer chooses the region when creating a pod, and EU or US pods stay in that region. It lists Hetzner Online GmbH for EU pod data and two providers for US pods, EndOffice, LLC and GLOBALTELEHOST Corp."
+sources:
+  - url: https://www.pikapods.com/gdpr
+    updated_at: 2026-12-20
+  - url: https://www.pikapods.com/
+    updated_at: 2026-12-20

@@ -1,0 +1,11 @@
+id: spond-as
+name: "Spond AS"
+country: "NO"
+kind: company
+website: https://www.spond.com
+notes: "Registered in Oslo, registration number 998 209 218."
+sources:
+  - url: https://www.spond.com/de/impressum/
+    updated_at: 2026-12-20
+  - url: https://www.spond.com/privacy/
+    updated_at: 2026-12-20

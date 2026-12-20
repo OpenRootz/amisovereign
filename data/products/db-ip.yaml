@@ -1,0 +1,25 @@
+id: db-ip
+name: DB-IP
+categories: [maps]
+types: [ip-geolocation]
+kind: service
+operator: eris-networks
+website: https://db-ip.com
+description: IP geolocation database and API.
+hosting: [EEA]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies:
+  - org: ovhcloud
+    role: hosting
+    data: content
+    notes: Named as backup storage located in France.
+    sources:
+      - url: https://db-ip.com/dpa.php
+        updated_at: 2026-12-20
+notes: "The data processing agreement refers to 'Personal Data stored by DB-IP in data centers in the EEA' and says 'OVH France backup storage services are provided to DB-IP and located in France'. It does not name the provider of DB-IP's primary server infrastructure, and it does not say which data sits in the EEA data centres."
+sources:
+  - url: https://db-ip.com/dpa.php
+    updated_at: 2026-12-20

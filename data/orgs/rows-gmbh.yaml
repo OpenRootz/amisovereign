@@ -1,0 +1,15 @@
+id: rows-gmbh
+name: Rows GmbH
+country: DE
+kind: company
+owners:
+  - { org: grammarly, share: "majority (stake not stated)" }
+website: https://rows.com
+notes: "The Rows homepage states that Rows joined Superhuman. Rows GmbH is registered in the commercial register of Berlin-Charlottenburg (HRB 180844 B)."
+sources:
+  - url: https://rows.com/imprint
+    updated_at: 2026-12-20
+  - url: https://rows.com/terms
+    updated_at: 2026-12-20
+  - url: https://rows.com/
+    updated_at: 2026-12-20

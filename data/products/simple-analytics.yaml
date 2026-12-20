@@ -1,0 +1,32 @@
+id: simple-analytics
+name: Simple Analytics
+categories: [analytics]
+types: [web-analytics]
+kind: service
+operator: simple-analytics-bv
+website: https://www.simpleanalytics.com
+description: "Privacy-focused website analytics without cookies, offered as a hosted service."
+hosting: [NL, DE]
+dependencies:
+  - org: worldstream-bv
+    role: hosting
+    data: content
+    sources: [{ url: https://www.simpleanalytics.com/subprocessors, updated_at: 2026-12-20 }]
+  - org: hetzner
+    role: hosting
+    data: content
+    sources: [{ url: https://www.simpleanalytics.com/subprocessors, updated_at: 2026-12-20 }]
+  - org: bunnyway
+    role: cdn
+    data: metadata
+    sources: [{ url: https://www.simpleanalytics.com/subprocessors, updated_at: 2026-12-20 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The sub-processor page says the primary infrastructure is in the Netherlands. It lists Worldstream (Netherlands) and Hetzner (Germany) for infrastructure hosting and Bunny as CDN and DNS provider. Encrypted backups are kept on external servers without a stated location."
+sources:
+  - url: https://www.simpleanalytics.com/privacy
+    updated_at: 2026-12-20
+  - url: https://www.simpleanalytics.com/subprocessors
+    updated_at: 2026-12-20

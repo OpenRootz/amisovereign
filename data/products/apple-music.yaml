@@ -1,0 +1,20 @@
+id: apple-music
+name: Apple Music
+categories: [social]
+types: [music-streaming]
+kind: service
+operator: apple
+website: https://music.apple.com
+description: Music streaming service run by Apple Inc.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Apple's privacy policy says personal data is generally stored by Apple Inc. in the United States. Apple Distribution International Limited in Ireland controls data from the EEA, UK and Switzerland."
+sources:
+  - url: https://www.apple.com/legal/privacy/en-ww/
+    updated_at: 2026-12-20
+  - url: https://www.apple.com/legal/internet-services/itunes/us/terms.html
+    updated_at: 2026-12-20

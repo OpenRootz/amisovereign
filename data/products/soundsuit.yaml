@@ -1,0 +1,22 @@
+id: soundsuit
+name: Soundsuit
+categories: [social]
+types: [music-streaming]
+kind: service
+operator: spherz-gmbh
+website: https://soundsuit.fm
+description: Music streaming service for businesses, with curated stations and custom playlists, licensed for commercial use in 50+ countries.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The company describes itself as independently owned and self-funded."
+sources:
+  - url: https://soundsuit.fm/
+    updated_at: 2026-12-20
+  - url: https://soundsuit.fm/imprint/
+    updated_at: 2026-12-20
+  - url: https://soundsuit.fm/privacy/
+    updated_at: 2026-12-20

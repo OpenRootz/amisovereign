@@ -1,0 +1,24 @@
+id: fluxer
+name: Fluxer
+categories: [messaging]
+types: [team-chat]
+kind: service
+operator: fluxer-platform-ab
+website: https://fluxer.com
+description: Free and open source chat app for friends and communities, with voice, video and screen sharing, run as a hosted service at fluxer.com.
+hosting: [EU]
+dependencies: []
+encryption: unknown
+open_source: full
+license: AGPL-3.0
+self_hostable: true
+data_export: unknown
+related: [fluxer-self-hosted]
+notes: "Hosting providers store the data in the EU. Instances hosted by others run under their own terms."
+sources:
+  - url: https://fluxer.com/privacy
+    updated_at: 2026-12-20
+  - url: https://fluxer.com/terms
+    updated_at: 2026-12-20
+  - url: https://fluxer.com/
+    updated_at: 2026-12-20

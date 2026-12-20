@@ -1,0 +1,16 @@
+id: dante-international
+name: "DANTE INTERNATIONAL S.A."
+country: RO
+kind: company
+owners:
+  - org: prosus
+    share: "portfolio company (stake not stated)"
+    certainty: presumed
+    sources:
+      - url: https://www.prosus.com/portfolio
+        updated_at: 2026-12-20
+website: https://www.emag.ro
+notes: "Registered office in Bucharest, Soseaua Virtutii nr. 148."
+sources:
+  - url: https://www.emag.ro/help/termeni-si-conditii/
+    updated_at: 2026-12-20

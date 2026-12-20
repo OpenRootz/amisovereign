@@ -1,0 +1,26 @@
+id: soon
+name: Soon
+categories: [hr]
+types: [shift-planning]
+kind: service
+operator: soon-technologies-bv
+website: https://www.soon.works
+description: Shift scheduling and staff planning platform for teams that work in shifts.
+hosting: [IE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.soon.works/trust
+        updated_at: 2026-12-20
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The database is in the AWS region in Ireland, with backup copies in Frankfurt."
+sources:
+  - url: https://www.soon.works/trust
+    updated_at: 2026-12-20
+  - url: https://www.soon.works/legal/terms
+    updated_at: 2026-12-20

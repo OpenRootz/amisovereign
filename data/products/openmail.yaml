@@ -1,0 +1,36 @@
+id: openmail
+name: OpenMail
+categories: [email-sending]
+types: [transactional-email]
+kind: service
+operator: uab-all-systems-operational
+website: https://openmail.sh
+description: "Email infrastructure that gives AI agents their own email address, with an API and CLI."
+hosting: [EU]
+dependencies:
+  - org: railway-corporation
+    role: hosting
+    data: content
+    sources: [{ url: "https://openmail.sh/privacy", updated_at: 2026-12-20 }]
+  - org: cloudflare
+    role: hosting
+    data: content
+    sources: [{ url: "https://openmail.sh/privacy", updated_at: 2026-12-20 }]
+  - org: aws
+    role: email-delivery
+    data: content
+    sources: [{ url: "https://openmail.sh/privacy", updated_at: 2026-12-20 }]
+  - org: anthropic
+    role: ai
+    data: content
+    sources: [{ url: "https://openmail.sh/privacy", updated_at: 2026-12-20 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says data is transferred to the European Union and processed there, and its sub-processor table lists Railway for API hosting and database in the EU, Cloudflare R2 for attachments in the EU, and AWS SES for delivery in the EU. It lists Vercel and Mintlify in the EU and the United States, and Anthropic for abuse screening in the United States."
+sources:
+  - url: https://openmail.sh/privacy
+    updated_at: 2026-12-20
+  - url: https://openmail.sh
+    updated_at: 2026-12-20

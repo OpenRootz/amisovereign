@@ -1,0 +1,22 @@
+id: sailfish-os
+name: Sailfish OS
+categories: [devices]
+types: [mobile-os]
+kind: software
+operator: jolla
+website: https://sailfishos.org/
+description: Linux-based mobile operating system developed by Jolla, licensed for local device implementations.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Linux-based system with open source components and a proprietary user interface layer licensed to device makers. No account is required."
+sources:
+  - url: https://sailfishos.org/
+    updated_at: 2026-12-20
+  - url: https://www.jolla.com/legal
+    updated_at: 2026-12-20
+  - url: https://en.wikipedia.org/wiki/Sailfish_OS
+    updated_at: 2026-12-20

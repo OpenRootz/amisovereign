@@ -1,0 +1,20 @@
+id: smstools
+name: SMStools
+categories: [telephony]
+types: [communication-api]
+kind: service
+operator: xtreme-internet-solutions-bv
+website: https://www.smsgatewayapi.eu/en/
+description: Bulk SMS and messaging platform with an API, operated by a Belgian company.
+hosting: [EU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The FAQ says data is securely stored within the EU, without naming countries or data centres. The privacy policy says personal data is not transferred outside the EEA, names no hosting provider, and allows disclosure in any country where the operator has entities or affiliates; those are not named."
+sources:
+  - url: https://www.smsgatewayapi.eu/en/
+    updated_at: 2026-12-20
+  - url: https://www.smsgatewayapi.eu/en/privacy-policy/
+    updated_at: 2026-12-20

@@ -1,0 +1,20 @@
+id: aqtos
+name: Aqtos
+categories: [project-management, knowledge]
+types: [project-management, wiki]
+kind: service
+operator: ctrlaltdel-media-inc
+website: https://aqtos.com
+description: Business operating system for teams that keeps work, clients, people and money in one shared context layer.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names MailerLite for launch emails."
+sources:
+  - url: https://aqtos.com/privacy/
+    updated_at: 2026-12-20
+  - url: https://aqtos.com/terms/
+    updated_at: 2026-12-20

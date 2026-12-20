@@ -1,0 +1,24 @@
+id: amnezia
+name: Amnezia
+brands: [Amnezia Premium, Amnezia Free, Amnezia Business]
+categories: [security]
+types: [consumer-vpn]
+kind: service
+operator: euphoriatech-limited
+website: https://amnezia.org
+description: "Hosted VPN plans from Amnezia, alongside the free client that runs a VPN on a user's own server."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [amnezia-vpn-client]
+notes: "EUPHORIATECH LIMITED (Cyprus) is the contracting party in the payment terms. The privacy policy names ANARCHY LAB S.R.L. (Romania) as data controller."
+sources:
+  - url: https://amnezia.org/policy
+    updated_at: 2026-12-20
+  - url: https://pay.amnezia.org/payment-and-terms-of-use
+    updated_at: 2026-12-20
+  - url: https://amnezia.org/
+    updated_at: 2026-12-20

@@ -1,0 +1,38 @@
+id: cookiefirst
+name: CookieFirst
+categories: [consent]
+types: [consent-management]
+kind: service
+operator: digital-data-solutions-bv
+website: https://cookiefirst.com
+description: "Cookie consent management platform for websites."
+hosting: [DE, FR]
+dependencies:
+  - org: ovhcloud
+    role: hosting
+    data: content
+    sources:
+      - url: https://cookiefirst.com/privacy-policy/
+        updated_at: 2026-12-20
+  - org: bunnyway
+    role: cdn
+    data: metadata
+    sources:
+      - url: https://cookiefirst.com/privacy-policy/
+        updated_at: 2026-12-20
+  - org: zendesk
+    role: support
+    data: content
+    sources:
+      - url: https://cookiefirst.com/privacy-policy/
+        updated_at: 2026-12-20
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says all personal data is stored in databases in the European Economic Area and lists OVH in Germany and France for storing consent data. The company's 2022 announcement says data storage and processing takes place in France and Germany."
+sources:
+  - url: https://cookiefirst.com/privacy-policy/
+    updated_at: 2026-12-20
+  - url: https://cookiefirst.com/cookiefirst-cmp-has-migrated-to-eu-sub-processors/
+    updated_at: 2026-12-20

@@ -1,0 +1,25 @@
+id: group-office
+name: Group-Office
+categories: [crm, project-management]
+types: [crm, project-management]
+kind: service
+operator: intermesh-bv
+website: https://www.group-office.com
+description: "Hosted groupware with email, calendar, files, projects and CRM."
+hosting: [NL]
+dependencies:
+  - org: hetzner
+    role: other
+    data: none
+    sources:
+      - url: https://www.group-office.com/privacy-policy
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [group-office-community]
+notes: "The service runs in Amsterdam and Delft. Encrypted backups are stored at Hetzner in Germany."
+sources:
+  - url: https://www.group-office.com/privacy-policy
+    updated_at: 2026-12-20

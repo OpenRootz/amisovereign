@@ -1,0 +1,11 @@
+id: saleschamp-bv
+name: SalesChamp B.V.
+country: NL
+kind: company
+website: https://www.comchamp.com
+notes: "Trades as ComChamp. The privacy statement gives Chamber of Commerce number 61706108 and a seat in Heemstede."
+sources:
+  - url: https://www.comchamp.com/privacy
+    updated_at: 2026-12-20
+  - url: https://www.comchamp.com/terms
+    updated_at: 2026-12-20

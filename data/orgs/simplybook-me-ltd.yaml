@@ -1,0 +1,16 @@
+id: simplybook-me-ltd
+name: SIMPLYBOOK.ME LTD
+country: CY
+kind: company
+owners:
+  - org: team-blue
+    share: "presumed majority (team.blue announced that SimplyBook.me has joined the group; stake not stated)"
+    certainty: presumed
+    sources:
+      - url: https://press.team.blue/229879-simplybook-me-becomes-part-of-team-blue
+        updated_at: 2026-12-20
+website: https://simplybook.me
+notes: "The team.blue announcement is dated 15 September 2023 and gives no stake. A trade news listing dates the deal to 11 November 2025; the sources differ on the date. The product's own policy states the company is based in Cyprus."
+sources:
+  - url: https://simplybook.me/en/policy
+    updated_at: 2026-12-20

@@ -1,0 +1,13 @@
+id: mangopay
+name: "Mangopay S.A."
+country: LU
+kind: company
+owners:
+  - { org: advent-international, share: "majority (stake not stated)" }
+website: https://www.mangopay.com
+notes: "Registered in Luxembourg (RCS B173459). Advent International took over as majority shareholder."
+sources:
+  - url: https://blog.mangopay.com/news/advent-mangopay-acquisition
+    updated_at: 2026-12-20
+  - url: https://mangopay.com/en-gb/privacy-statement
+    updated_at: 2026-12-20

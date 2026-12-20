@@ -1,0 +1,31 @@
+id: vantevo
+name: Vantevo
+brands: ["Vantevo Analytics"]
+categories: [analytics]
+types: [web-analytics]
+kind: service
+operator: netforce-srl
+website: https://vantevo.io
+description: "Website analytics offered as a hosted service."
+hosting: [FR]
+dependencies:
+  - org: ovhcloud
+    role: hosting
+    data: content
+    sources: [{ url: https://vantevo.io/dpa, updated_at: 2026-12-20 }]
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://vantevo.io/dpa, updated_at: 2026-12-20 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The data processing agreement says personal data 'will be stored on behalf of the data controller at the OVH Datacenter Roubaix datacenter' and names an 'AWS datacenter' without a region. It also says data 'will be stored and processed by the Data Processor within the European territory'. The privacy policy says the data is processed at offices within the European Union. Google Search Console and Analytics data is stated not to be stored on Vantevo systems."
+sources:
+  - url: https://vantevo.io/dpa
+    updated_at: 2026-12-20
+  - url: https://vantevo.io/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://vantevo.io/
+    updated_at: 2026-12-20

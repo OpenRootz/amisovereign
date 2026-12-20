@@ -1,0 +1,13 @@
+id: avast-software-sro
+name: Avast Software s.r.o.
+country: CZ
+kind: company
+owners:
+  - { org: gen-digital, share: "majority (stake not stated)" }
+website: https://www.avast.com
+notes: "Registered office Pikrtova 1737/1A, Prague 4, registration number 2176475, per the AVG legal notice. The Avast privacy centre names it as controller for the EEA and describes Avast as part of Gen."
+sources:
+  - url: https://www.avast.com/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://www.avg.com/de-de/impressum
+    updated_at: 2026-12-20

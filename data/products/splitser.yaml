@@ -1,0 +1,31 @@
+id: splitser
+name: Splitser
+brands: [WieBetaaltWat]
+categories: [accounting]
+types: [expense-splitting]
+kind: service
+operator: splitser-bv
+website: https://splitser.com
+description: App for splitting shared expenses and bills within a group.
+hosting: [DE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://splitser.com/privacy-statement/
+        updated_at: 2026-12-20
+  - org: google
+    role: analytics
+    data: metadata
+    sources:
+      - url: https://splitser.com/privacy-statement/
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy statement lists its third-party services with a location each: Amazon Web Services (Germany), Google Analytics (United States), Firebase (United States) for crash logging, and Rollbar (United States) for bug tracking. It says the company prefers EU establishment and an EU-based data centre."
+sources:
+  - url: https://splitser.com/privacy-statement/
+    updated_at: 2026-12-20

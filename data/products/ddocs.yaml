@@ -1,0 +1,22 @@
+id: ddocs
+name: "dDocs"
+brands: [ddocs.new]
+categories: [office]
+types: [office-suite]
+kind: service
+operator: fileverse-pte-ltd
+website: https://ddocs.new
+description: "End-to-end encrypted collaborative document editor, part of the Fileverse suite."
+hosting: []
+dependencies: []
+encryption: e2e
+open_source: full
+license: AGPL-3.0
+self_hostable: false
+data_export: unknown
+notes: "Documents stay in the browser. Saving to decentralised IPFS servers for sharing and sync is optional."
+sources:
+  - url: https://fileverse.io/
+    updated_at: 2026-12-20
+  - url: https://fileverse.io/privacy
+    updated_at: 2026-12-20

@@ -1,0 +1,27 @@
+id: graphhopper-maps
+name: "GraphHopper Maps"
+brands: [GraphHopper]
+categories: [maps]
+types: [navigation, maps-api]
+kind: service
+operator: graphhopper-gmbh
+website: https://graphhopper.com/maps/
+description: "Web route planner built on the GraphHopper routing service."
+hosting: [DE]
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.graphhopper.com/privacy/
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "API requests are handled on Hetzner servers in Germany and stored for up to five weeks. Map tiles come from Omniscale."
+sources:
+  - url: https://www.graphhopper.com/privacy/
+    updated_at: 2026-12-20
+  - url: https://graphhopper.com/maps/
+    updated_at: 2026-12-20

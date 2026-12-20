@@ -1,0 +1,20 @@
+id: calligra-suite
+name: Calligra Suite
+categories: [office]
+types: [office-suite]
+kind: software
+website: https://calligra.org/
+description: Office and graphic art suite developed by the KDE community.
+hosting: []
+encryption: unknown
+open_source: full
+license: LGPL-2.0-or-later and GPL (mixed)
+self_hostable: true
+data_export: unknown
+dependencies: []
+notes: "Part of the KDE community; KDE e.V. owns the KDE trademarks. The repository is mostly LGPL 2+ and partly GPL."
+sources:
+  - url: https://calligra.org/
+    updated_at: 2026-12-20
+  - url: https://github.com/KDE/calligra
+    updated_at: 2026-12-20

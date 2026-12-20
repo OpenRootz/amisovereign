@@ -1,0 +1,30 @@
+id: nanelo
+name: "Nanelo"
+categories: [dns]
+types: [dns-hosting]
+kind: service
+operator: tibush
+website: https://nanelo.com
+description: "DNS hosting service operated by tibush GmbH."
+hosting: ["DE", "AT", "FI"]
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    sources:
+      - url: https://nanelo.com/privacy
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy page lists the server providers with their locations: Hetzner (Germany, Finland), IP-Projects (Germany) and Alwyzon (Austria). The four nameservers are in Frankfurt, Nürnberg, Vienna and Helsinki. Encrypted backups are stored with a provider in the EU that is not named."
+sources:
+  - url: https://nanelo.com
+    updated_at: 2026-12-20
+  - url: https://tibush.com/imprint
+    updated_at: 2026-12-20
+  - url: https://nanelo.com/compliance
+    updated_at: 2026-12-20
+  - url: https://nanelo.com/privacy
+    updated_at: 2026-12-20

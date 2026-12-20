@@ -1,0 +1,15 @@
+id: vinted-go-uab
+name: "Vinted Go, UAB"
+country: LT
+kind: company
+owners:
+  - org: vinted-uab
+    certainty: presumed
+    sources:
+      - url: https://vintedgo.com/privacy-policy
+        updated_at: 2026-12-20
+website: https://vintedgo.com
+notes: "Address in Vilnius. Belongs to the same group as Vinted, UAB."
+sources:
+  - url: https://vintedgo.com/privacy-policy
+    updated_at: 2026-12-20

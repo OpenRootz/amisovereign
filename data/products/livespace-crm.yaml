@@ -1,0 +1,20 @@
+id: livespace-crm
+name: Livespace CRM
+categories: [crm]
+types: [crm]
+kind: service
+operator: livespace-sa
+website: https://livespace.io
+description: "Polish cloud CRM for B2B sales teams."
+hosting: [EEA]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The terms place the server infrastructure in the European Economic Area."
+sources:
+  - url: https://livespace.io/files/pl/Livespace_regulamin.pdf
+    updated_at: 2026-12-20
+  - url: https://livespace.io/pl/polityka-prywatnosci/
+    updated_at: 2026-12-20

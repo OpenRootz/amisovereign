@@ -1,0 +1,21 @@
+id: vivaldi-browser
+name: Vivaldi
+categories: [devices]
+types: [web-browser]
+kind: software
+operator: vivaldi-technologies
+website: https://vivaldi.com
+description: Customisable web browser based on Chromium for desktop and mobile.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: BSD (Chromium changes)
+self_hostable: true
+data_export: unknown
+notes: "Changes to the Chromium source are published under a BSD licence; there is no single open source licence for the whole browser. The browser sends a usage message with a device ID to servers in Iceland every 24 hours."
+sources:
+  - url: https://vivaldi.com/privacy/browser/
+    updated_at: 2026-12-20
+  - url: https://help.vivaldi.com/desktop/privacy/is-vivaldi-open-source/
+    updated_at: 2026-12-20

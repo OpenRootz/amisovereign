@@ -1,0 +1,20 @@
+id: dns4eu
+name: "DNS4EU"
+categories: [dns]
+types: [public-dns]
+kind: service
+operator: whalebone
+website: https://www.joindns4.eu/
+description: "EU-branded public DNS resolver operated by Whalebone, s.r.o."
+hosting: ["EU"]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: 'The About page says the service is "Hosted and operated entirely within the European Union" and that DNS data "never leaves EU jurisdiction". It names no data centres or cities. The privacy policy states no storage location and names no service providers.'
+sources:
+  - url: https://joindns4.eu/about
+    updated_at: 2026-12-20
+  - url: https://joindns4.eu/privacy-policy
+    updated_at: 2026-12-20

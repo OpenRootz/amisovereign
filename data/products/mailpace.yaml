@@ -1,0 +1,21 @@
+id: mailpace
+name: MailPace
+brands: [OhMySMTP]
+categories: [email-sending]
+types: [transactional-email]
+kind: service
+operator: ohmysmtp-ltd
+website: https://mailpace.com
+description: "Transactional email sending service with an SMTP API."
+hosting: [FR]
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The data processing agreement says transactional email data is kept encrypted and hosted in France and never leaves the EU. The homepage says all data is hosted in the EU. Emails are relayed by SMTP servers in the UK and then to recipient servers in various global locations, and the agreement names no sub-processors."
+sources:
+  - url: https://mailpace.com/dpa
+    updated_at: 2026-12-20
+  - url: https://mailpace.com
+    updated_at: 2026-12-20

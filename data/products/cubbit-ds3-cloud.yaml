@@ -1,0 +1,20 @@
+id: cubbit-ds3-cloud
+name: Cubbit DS3 Cloud
+categories: [hosting]
+types: [object-storage]
+kind: service
+operator: cubbit
+website: https://www.cubbit.io
+description: Italian object storage service that splits and distributes data across locations the customer chooses.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Data is encrypted and spread over several sites. The homepage says customers choose where their data lives, but names no countries. The privacy policy, which covers the company's own processing, says data is stored mainly in Italy or otherwise within the EU and the EEA."
+sources:
+  - url: https://www.cubbit.io/legal/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://www.cubbit.io/
+    updated_at: 2026-12-20

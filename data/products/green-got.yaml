@@ -1,0 +1,18 @@
+id: green-got
+name: Green-Got
+categories: [banking]
+types: [consumer-banking]
+kind: service
+operator: green-got-sas
+website: https://green-got.com/
+description: "Current account service run by a regulated French payment institution."
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "The legal notice describes Green-Got SAS as a regulated payment institution approved and supervised by the French prudential authority (ACPR)."
+sources:
+  - url: https://green-got.com/mentions-legales
+    updated_at: 2026-12-20

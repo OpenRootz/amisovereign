@@ -1,0 +1,20 @@
+id: organic-maps
+name: Organic Maps
+categories: [maps]
+types: [navigation]
+kind: software
+operator: organic-maps-ou
+website: https://organicmaps.app/
+description: Offline map and navigation app built on OpenStreetMap data, with no account or tracking.
+hosting: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+dependencies: []
+notes: "The project page describes Organic Maps as an open-source project and names Mythic Beasts as the provider of two virtual servers that host and serve map downloads and updates. The privacy page states no collection of location or personal data from the device, and names no storage location."
+sources:
+  - url: https://organicmaps.app/
+    updated_at: 2026-12-20
+  - url: https://organicmaps.app/privacy/
+    updated_at: 2026-12-20

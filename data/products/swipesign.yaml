@@ -1,0 +1,32 @@
+id: swipesign
+name: swipesign
+categories: [e-signature]
+types: [e-signature]
+kind: service
+operator: swipesign-gmbh
+website: https://swipesign.io
+description: "Electronic signature platform for documents, with identity checks through qualified trust service providers."
+hosting: [DE, FR]
+dependencies:
+  - org: ovhcloud
+    role: hosting
+    data: content
+    sources:
+      - url: https://swipesign.io/dpa
+        updated_at: 2026-12-20
+  - org: brevo
+    role: email-delivery
+    data: content
+    sources:
+      - url: https://swipesign.io/dpa
+        updated_at: 2026-12-20
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Documents and account data are stored at OVH in Germany and France. AI features run in France."
+sources:
+  - url: https://swipesign.io/dpa
+    updated_at: 2026-12-20
+  - url: https://swipesign.io/security
+    updated_at: 2026-12-20

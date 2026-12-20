@@ -1,0 +1,22 @@
+id: vikunja
+name: Vikunja
+categories: [project-management]
+types: [project-management]
+kind: software
+website: https://vikunja.io
+description: Open-source to-do and project management app that can be self-hosted.
+hosting: []
+encryption: unknown
+open_source: full
+license: AGPL-3.0-or-later
+self_hostable: true
+data_export: unknown
+dependencies: []
+notes: "Open source task manager for the user's own server. A hosted version is offered by its developers."
+sources:
+  - url: https://vikunja.io/
+    updated_at: 2026-12-20
+  - url: https://vikunja.io/imprint
+    updated_at: 2026-12-20
+  - url: https://github.com/go-vikunja/vikunja
+    updated_at: 2026-12-20

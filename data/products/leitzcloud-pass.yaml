@@ -1,0 +1,19 @@
+id: leitzcloud-pass
+name: LC-Pass
+brands: [LC-Pass, Pass - LeitzCloud]
+categories: [identity]
+types: [password-manager]
+kind: service
+operator: vboxx
+website: https://leitzcloud.eu/lc-pass/
+description: Team password manager from leitzcloud by vBoxx, run on the operator's own servers.
+hosting: [DE, NL]
+dependencies: []
+encryption: e2e
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The product page says data is stored on the company's own servers in Germany and the Netherlands."
+sources:
+  - url: https://leitzcloud.eu/lc-pass/
+    updated_at: 2026-12-20

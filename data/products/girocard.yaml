@@ -1,0 +1,19 @@
+id: girocard
+name: girocard
+categories: [payments]
+types: [card-network]
+kind: service
+operator: euro-kartensysteme-gmbh
+website: https://www.girocard.eu
+description: "German debit card payment system operated by EURO Kartensysteme GmbH."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://www.girocard.eu/
+    updated_at: 2026-12-20
+  - url: https://www.girocard.eu/impressum/
+    updated_at: 2026-12-20

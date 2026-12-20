@@ -1,0 +1,19 @@
+id: bluespice
+name: BlueSpice
+categories: [knowledge]
+types: [wiki]
+kind: software
+operator: hallo-welt-gmbh
+website: https://bluespice.com
+description: Open-source enterprise wiki software based on MediaWiki.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+notes: "Also sold as a hosted version, BlueSpice Cloud."
+related: [bluespice-cloud]
+sources:
+  - url: https://bluespice.com/about-us/
+    updated_at: 2026-12-20

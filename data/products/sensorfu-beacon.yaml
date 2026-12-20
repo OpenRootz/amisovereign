@@ -1,0 +1,19 @@
+id: sensorfu-beacon
+name: "SensorFu Beacon"
+brands: ["Beacon"]
+categories: [security]
+kind: service
+operator: sensorfu-oy
+website: https://sensorfu.com
+description: "Service that checks around the clock that network segmentation is in place and stays effective."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://sensorfu.com/
+    updated_at: 2026-12-20
+  - url: https://sensorfu.com/privacy-policy.html
+    updated_at: 2026-12-20

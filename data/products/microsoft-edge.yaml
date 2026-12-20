@@ -1,0 +1,18 @@
+id: microsoft-edge
+name: Microsoft Edge
+categories: [devices]
+types: [web-browser]
+kind: software
+operator: microsoft
+website: https://www.microsoft.com/edge
+description: Web browser by Microsoft, preinstalled on Windows.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "The privacy white paper says synced data such as autofill entries is stored on Microsoft servers and typed history is stored locally on the device. It names no storage country."
+sources:
+  - url: https://learn.microsoft.com/en-us/microsoft-edge/privacy-whitepaper/
+    updated_at: 2026-12-20

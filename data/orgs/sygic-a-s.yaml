@@ -1,0 +1,11 @@
+id: sygic-a-s
+name: Sygic a. s.
+country: SK
+kind: company
+website: https://www.sygic.com
+owners:
+  - { org: eurowag, share: "majority (70% stake reported)", sources: [{ url: https://en.wikipedia.org/wiki/Eurowag, updated_at: 2026-12-20 }] }
+notes: "Registered seat in Bratislava, Slovakia (company ID 35 892 030). The privacy policy describes Sygic as a member of the Eurowag Group."
+sources:
+  - url: https://www.sygic.com/company/privacy-policy
+    updated_at: 2026-12-20

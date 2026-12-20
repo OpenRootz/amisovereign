@@ -1,0 +1,19 @@
+id: wult
+name: "Wult"
+categories: [advertising]
+types: [ad-tech]
+kind: service
+operator: wult-aps
+website: https://wult.io
+description: "Ad-tech data intelligence platform that collects and extracts advertising data for customers."
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+sources:
+  - url: https://wult.io/
+    updated_at: 2026-12-20
+  - url: https://wult.io/legal/terms
+    updated_at: 2026-12-20

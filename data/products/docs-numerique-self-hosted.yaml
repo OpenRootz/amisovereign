@@ -1,0 +1,19 @@
+id: docs-numerique-self-hosted
+name: Docs (self-hosted)
+categories: [knowledge, office]
+types: [wiki, office-suite]
+kind: software
+operator: government-of-france
+website: https://github.com/suitenumerique/docs
+description: Open-source collaborative text editor and knowledge base that organisations can run on their own servers.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT
+self_hostable: true
+data_export: unknown
+related: [docs-numerique]
+sources:
+  - url: https://github.com/suitenumerique/docs
+    updated_at: 2026-12-20

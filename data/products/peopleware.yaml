@@ -1,0 +1,26 @@
+id: peopleware
+name: Peopleware
+categories: [hr]
+types: [shift-planning]
+kind: service
+operator: peopleware-gmbh
+website: https://www.peopleware.com
+description: Workforce management service for contact centres and outsourcers, covering forecasting, scheduling and time-off management.
+hosting: [IE, DE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.peopleware.com/subprocessors
+        updated_at: 2026-12-20
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "InVision Software, Inc. in Chicago is the contracting party in the United States. Data centres are AWS in Dublin and Frankfurt am Main."
+sources:
+  - url: https://www.peopleware.com/subprocessors
+    updated_at: 2026-12-20
+  - url: https://www.peopleware.com/terms-and-conditions
+    updated_at: 2026-12-20

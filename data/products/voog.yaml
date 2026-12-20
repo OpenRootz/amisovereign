@@ -1,0 +1,19 @@
+id: voog
+name: Voog
+brands: [Voog Website Builder]
+categories: [cms]
+types: [site-builder]
+kind: service
+operator: edicy-ou
+website: https://www.voog.com/
+description: "Website builder for creating and running websites."
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "The privacy policy says personal data is processed in databases in Estonia or elsewhere in the EU or EEA."
+sources:
+  - url: https://www.voog.com/privacy
+    updated_at: 2026-12-20

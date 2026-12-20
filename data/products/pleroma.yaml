@@ -1,0 +1,20 @@
+id: pleroma
+name: Pleroma
+categories: [social]
+types: [social-network]
+kind: software
+website: https://pleroma.social/
+description: Free, self-hostable microblogging server that federates with other Fediverse software.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: AGPL-3.0
+self_hostable: true
+data_export: unknown
+notes: "Open source microblogging server for the Fediverse. Individual servers are run by separate operators."
+sources:
+  - url: https://pleroma.social/
+    updated_at: 2026-12-20
+  - url: https://git.pleroma.social/pleroma/pleroma
+    updated_at: 2026-12-20

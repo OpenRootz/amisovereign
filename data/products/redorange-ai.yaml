@@ -1,0 +1,20 @@
+id: redorange-ai
+name: "RedOrange AI"
+categories: [security]
+types: [governance-risk]
+kind: service
+operator: redorange-ai-limited
+website: https://redorange.ai
+description: "Compliance automation platform that gathers evidence automatically and generates audit reports."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Its about page calls Caretcloud the parent company of RedOrange.ai."
+sources:
+  - url: https://redorange.ai/about-us/
+    updated_at: 2026-12-20
+  - url: https://redorange.ai/privacy-policy/
+    updated_at: 2026-12-20

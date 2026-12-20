@@ -1,0 +1,19 @@
+id: selfcommunity
+name: SelfCommunity
+categories: [cms]
+types: [forum]
+kind: service
+operator: quentral-srl
+website: https://selfcommunity.com/
+description: "Community platform for building online communities and forums."
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+sources:
+  - url: https://selfcommunity.com/legal-documentation/terms-and-conditions
+    updated_at: 2026-12-20
+  - url: https://selfcommunity.com/
+    updated_at: 2026-12-20

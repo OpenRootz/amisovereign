@@ -1,0 +1,40 @@
+id: hadrian
+name: "Hadrian"
+categories: [security]
+types: [vulnerability-management]
+kind: service
+operator: hadrian-security-bv
+website: https://hadrian.io
+description: "Platform that continuously assesses an organisation external attack surface and runs pentests."
+hosting: [EU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - { url: https://hadrian.io/sub-processors, updated_at: 2026-12-20 }
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - { url: https://hadrian.io/sub-processors, updated_at: 2026-12-20 }
+  - org: scaleway
+    role: hosting
+    data: content
+    sources:
+      - { url: https://hadrian.io/sub-processors, updated_at: 2026-12-20 }
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    sources:
+      - { url: https://hadrian.io/sub-processors, updated_at: 2026-12-20 }
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The sub-processor list says product and telemetry data is stored within the EU. Scanning can run in other AWS regions if a customer opts in."
+sources:
+  - url: https://hadrian.io/sub-processors
+    updated_at: 2026-12-20
+  - url: https://hadrian.io/company
+    updated_at: 2026-12-20

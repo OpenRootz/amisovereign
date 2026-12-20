@@ -1,0 +1,20 @@
+id: bitdefender-total-security
+name: Bitdefender Total Security
+categories: [security]
+types: [consumer-antivirus]
+kind: software
+operator: bitdefender
+website: https://www.bitdefender.com/en-us/consumer/total-security
+description: Consumer security suite with antivirus, firewall and privacy tools for PCs, Macs, phones and tablets.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The home-user privacy policy says Bitdefender may host or transfer personal data in the EU or any other jurisdiction and uses hosting services in the EU and USA, without naming the providers or a storage country for this product. The sub-processor list cited covers business solutions only."
+sources:
+  - url: https://www.bitdefender.com/site/view/legal-privacy-policy-for-home-users-solutions.html
+    updated_at: 2026-12-20
+  - url: https://www.bitdefender.com/site/view/bitdefender-sub-processors.html
+    updated_at: 2026-12-20

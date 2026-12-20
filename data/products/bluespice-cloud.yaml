@@ -1,0 +1,25 @@
+id: bluespice-cloud
+name: BlueSpice Cloud
+categories: [knowledge]
+types: [wiki]
+kind: service
+operator: hallo-welt-gmbh
+website: https://bluespice.com/cloud/
+description: Hosted BlueSpice wiki service run by Hallo Welt! GmbH.
+hosting: [DE]
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    sources:
+      - url: https://bluespice.com/cloud/
+        updated_at: 2026-12-20
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Hosted by Hetzner in Frankfurt am Main. Another location can be arranged."
+related: [bluespice]
+sources:
+  - url: https://bluespice.com/cloud/
+    updated_at: 2026-12-20

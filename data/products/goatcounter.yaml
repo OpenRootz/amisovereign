@@ -1,0 +1,20 @@
+id: goatcounter
+name: GoatCounter
+categories: [analytics]
+types: [web-analytics]
+kind: software
+license: EUPL-1.2
+website: https://www.goatcounter.com
+description: Web analytics without tracking of personal data, as a self-hosted app.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+notes: "The project names no legal entity."
+sources:
+  - url: https://www.goatcounter.com
+    updated_at: 2026-12-20
+  - url: https://github.com/arp242/goatcounter
+    updated_at: 2026-12-20

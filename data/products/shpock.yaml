@@ -1,0 +1,20 @@
+id: shpock
+name: Shpock
+categories: [ecommerce]
+types: [marketplace]
+kind: service
+operator: finderly-gmbh-co-kg
+website: https://www.shpock.com
+description: "Online marketplace where private users buy and sell used and new items."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names no hosting provider or server location. It names processors only in general terms under Article 28 GDPR agreements."
+sources:
+  - url: https://www.shpock.com/de-de/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://www.shpock.com/de-de/terms-conditions
+    updated_at: 2026-12-20

@@ -1,0 +1,9 @@
+id: goose-bv
+name: GOOSE B.V.
+country: NL
+kind: company
+website: https://goosevpn.com
+notes: "Chamber of Commerce number 34278975. The footer gives a Rijswijk address and the privacy policy names Rotterdam as the place the server network is administered from. No owner is stated."
+sources:
+  - url: https://goosevpn.com/privacy-policy
+    updated_at: 2026-12-20

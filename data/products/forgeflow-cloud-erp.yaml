@@ -1,0 +1,21 @@
+id: forgeflow-cloud-erp
+name: ForgeFlow Cloud ERP
+brands: [ForgeFlow]
+categories: [erp]
+types: [erp, erp-manufacturing]
+kind: service
+operator: forgeflow-sl
+website: https://www.forgeflow.com
+description: Hosted ERP for manufacturers and distributors, built on Odoo and run as a managed cloud service.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "Based on open-source software; ForgeFlow hosts and manages the platform."
+sources:
+  - url: https://www.forgeflow.com/pricing
+    updated_at: 2026-12-20
+  - url: https://www.forgeflow.com/legal/privacy-policy
+    updated_at: 2026-12-20

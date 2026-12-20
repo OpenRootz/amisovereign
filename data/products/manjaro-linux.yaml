@@ -1,0 +1,22 @@
+id: manjaro-linux
+name: Manjaro Linux
+brands: [Manjaro]
+categories: [devices]
+types: [desktop-os]
+kind: software
+operator: manjaro-gmbh-co-kg
+website: https://manjaro.org
+description: Linux distribution based on Arch Linux, with a rolling release and a graphical installer.
+hosting: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+dependencies: []
+sources:
+  - url: https://manjaro.org/imprint
+    updated_at: 2026-12-20
+  - url: https://manjaro.org
+    updated_at: 2026-12-20
+  - url: https://en.wikipedia.org/wiki/Manjaro
+    updated_at: 2026-12-20

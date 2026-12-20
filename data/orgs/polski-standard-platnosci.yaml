@@ -1,0 +1,11 @@
+id: polski-standard-platnosci
+name: "Polski Standard Płatności S.A."
+country: PL
+kind: company
+website: https://www.blik.com
+notes: "Registered office in Warsaw, KRS 0001141221."
+sources:
+  - url: https://www.blik.com/rodo
+    updated_at: 2026-12-20
+  - url: https://www.blik.com/media/POLITYKA_PRYWATNOSCI_I_POLITYKA_COOKIES_PSP.pdf
+    updated_at: 2026-12-20

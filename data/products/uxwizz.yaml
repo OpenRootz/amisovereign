@@ -1,0 +1,22 @@
+id: uxwizz
+name: UXWizz
+categories: [analytics]
+types: [web-analytics, behaviour-analytics]
+kind: software
+operator: tips4design-srl
+website: https://uxwizz.com
+description: Self-hosted web analytics software with heatmaps and session replay, sold with licences.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Source-available commercial software, not open source according to the vendor."
+sources:
+  - url: https://uxwizz.com/open-source
+    updated_at: 2026-12-20
+  - url: https://uxwizz.com/
+    updated_at: 2026-12-20
+  - url: https://uxwizz.com/legal-entity
+    updated_at: 2026-12-20

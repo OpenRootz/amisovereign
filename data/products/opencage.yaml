@@ -1,0 +1,31 @@
+id: opencage
+name: OpenCage
+categories: [maps]
+types: [maps-api]
+kind: service
+operator: opencage-gmbh
+website: https://opencagedata.com
+description: Geocoding and reverse geocoding API built on open data.
+hosting: [DE, FI]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    sources:
+      - url: https://opencagedata.com/gdpr
+        updated_at: 2026-12-20
+  - org: salesforce
+    role: hosting
+    data: content
+    notes: Heroku, a division of Salesforce, hosts the website in Europe.
+    sources:
+      - url: https://opencagedata.com/gdpr
+        updated_at: 2026-12-20
+notes: "The GDPR page says 'Our geocoding and geosearch servers are leased from Hetzner, and are physically located at multiple sites in the EU (Germany and Finland).' Heroku, a division of Salesforce, hosts the website in Europe. The page lists Fathom, hCaptcha, Postmark/ActiveCampaign, Stripe and Baremetrics as further providers with their locations."
+sources:
+  - url: https://opencagedata.com/gdpr
+    updated_at: 2026-12-20

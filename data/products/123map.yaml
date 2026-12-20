@@ -1,0 +1,20 @@
+id: 123map
+name: "123map"
+brands: [123map]
+categories: [maps]
+types: [gis, maps-api]
+kind: service
+operator: 123map-gmbh-co-kg
+website: https://123map.net
+description: "Online maps, geocoding and reverse geocoding services, plus print and accessible map products from a German geodata company."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://123map.net/en/products.html
+    updated_at: 2026-12-20
+  - url: https://123map.net/en/privacy_policy.html
+    updated_at: 2026-12-20

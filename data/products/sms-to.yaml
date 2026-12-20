@@ -1,0 +1,20 @@
+id: sms-to
+name: SMS.to
+categories: [telephony]
+types: [communication-api]
+kind: service
+operator: intergo-telecom
+website: https://sms.to
+description: SMS messaging platform and API for businesses, operated by a Cyprus company.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says personal data is processed within the European Economic Area and/or an adequacy decision area. It names no storage location, hosting provider or sub-processor; recipients are described only by category."
+sources:
+  - url: https://sms.to/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://sms.to/
+    updated_at: 2026-12-20

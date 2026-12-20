@@ -1,0 +1,22 @@
+id: fernand
+name: Fernand
+categories: [support]
+types: [help-desk, live-chat]
+kind: service
+operator: fernand-sas
+website: https://getfernand.com
+description: "Customer support platform that responds across channels and maintains a knowledge base."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The terms say user information may be transferred to the United States and other countries outside the European Union."
+sources:
+  - url: https://getfernand.com/terms
+    updated_at: 2026-12-20
+  - url: https://getfernand.com/privacy
+    updated_at: 2026-12-20
+  - url: https://getfernand.com/
+    updated_at: 2026-12-20

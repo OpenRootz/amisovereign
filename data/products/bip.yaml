@@ -1,0 +1,20 @@
+id: bip
+name: BiP
+categories: [messaging]
+types: [messenger]
+kind: service
+operator: turkcell
+website: https://bip.com
+description: Messaging, voice and video app from Turkcell that can be used by customers of any mobile operator.
+hosting: [TR]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says usage-related data is stored within Türkiye. For collaborations with operators abroad, data of users in those countries may be stored on the foreign operator's servers."
+sources:
+  - url: https://bip.com/en/privacy-policy/
+    updated_at: 2026-12-20
+  - url: https://bip.com/en/about-us/
+    updated_at: 2026-12-20

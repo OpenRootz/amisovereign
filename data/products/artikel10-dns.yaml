@@ -1,0 +1,20 @@
+id: artikel10-dns
+name: "Artikel10 DNS"
+categories: [dns]
+types: [public-dns]
+kind: service
+operator: artikel10
+website: https://dns.artikel10.org/
+description: "Public DNS resolver operated by Artikel10 e.V."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The DNS page names Artikel10 e.V. as operator. It gives no server location and no hosting provider."
+sources:
+  - url: https://dns.artikel10.org/
+    updated_at: 2026-12-20
+  - url: https://artikel10.org/impressum
+    updated_at: 2026-12-20

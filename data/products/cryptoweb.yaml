@@ -1,0 +1,20 @@
+id: cryptoweb
+name: CryptoWeb
+categories: [hosting]
+types: [web-hosting]
+kind: service
+operator: osiris-cybersecurity
+website: https://www.cryptoweb.fr
+description: French managed web hosting and Odoo server management service run from dedicated containers and clusters.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The homepage describes the hosting as French, without naming a data centre or location."
+sources:
+  - url: https://www.cryptoweb.fr/
+    updated_at: 2026-12-20
+  - url: https://www.cryptoweb.fr/mentions-legales/
+    updated_at: 2026-12-20

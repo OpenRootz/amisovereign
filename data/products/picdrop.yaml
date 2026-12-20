@@ -1,0 +1,18 @@
+id: picdrop
+name: Picdrop
+categories: [cloud-storage]
+types: [file-transfer]
+kind: service
+operator: picdrop-gmbh
+website: https://www.picdrop.com
+description: Online photo gallery and file delivery service for photographers.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site says 'Hosted in Germany, GDPR compliant'. No hosting provider is named."
+sources:
+  - url: https://www.picdrop.com
+    updated_at: 2026-12-20

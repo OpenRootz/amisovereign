@@ -1,0 +1,19 @@
+id: superlist
+name: Superlist
+categories: [project-management]
+types: [project-management]
+kind: service
+operator: superlist-software-gmbh
+website: https://www.superlist.com
+description: "App that brings tasks, notes and shared plans together for work and personal use."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://www.superlist.com/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://www.superlist.com
+    updated_at: 2026-12-20

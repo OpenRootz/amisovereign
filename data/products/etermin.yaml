@@ -1,0 +1,20 @@
+id: etermin
+name: eTermin
+categories: [scheduling]
+types: [appointment-booking]
+kind: service
+operator: etermin-gmbh
+website: https://www.etermin.net/index
+description: "Online appointment booking service."
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site says the server location is in Germany, in Frankfurt am Main, and that data is processed as order processing in the EU."
+sources:
+  - url: https://www.etermin.net/index
+    updated_at: 2026-12-20
+  - url: https://www.etermin.net/impressum
+    updated_at: 2026-12-20

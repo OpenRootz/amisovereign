@@ -1,12 +1,12 @@
 id: ionos
 name: IONOS
-brands: [1&1, STRATO]
+brands: [1&1]
 categories: [hosting, dns]
 types: [web-hosting, cloud-platform, servers, domain-registrar, object-storage]
 kind: service
 operator: ionos
 website: https://www.ionos.com
-description: Web hosting, domains and cloud infrastructure sold under IONOS, 1&1 and STRATO brands.
+description: Web hosting, domains and cloud infrastructure sold under the IONOS and 1&1 brands.
 hosting: [DE, GB, ES, US, FR]
 hosting_mode: customer-choice
 dependencies: []

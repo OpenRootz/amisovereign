@@ -1,0 +1,15 @@
+id: akenes
+name: Akenes SA
+country: CH
+kind: company
+owners:
+  - org: telekom-austria
+    share: "majority (group company of A1 Digital; stake not stated)"
+    sources:
+      - url: https://a1.digital/imprint/
+        updated_at: 2026-12-20
+website: https://www.exoscale.com
+notes: "Named as the Processor in the Exoscale data processing addendum, with its office in Lausanne, Switzerland."
+sources:
+  - url: https://www.exoscale.com/dpa/
+    updated_at: 2026-12-20

@@ -1,0 +1,18 @@
+id: ip-trust
+name: IP Trust
+categories: [maps]
+types: [ip-geolocation]
+kind: service
+operator: friendly-captcha-gmbh
+website: https://iptrust.co/
+description: IP intelligence API and databases that flag VPN, proxy, hosting and Tor addresses, offered by Friendly Captcha.
+hosting: [EU]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "The product page calls IP Trust 'part of Friendly Captcha' and carries an 'EU Hosted' label, saying it is 'Developed and operated in the EU'. No data centre or hosting provider is named, and the page says it never stores the IP addresses sent to its API."
+sources:
+  - url: https://iptrust.co/
+    updated_at: 2026-12-20

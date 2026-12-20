@@ -1,0 +1,18 @@
+id: hr-potentials
+name: HR Potentials
+categories: [recruiting]
+kind: service
+operator: hr-potentials-ou
+website: https://hrpotentials.com
+description: "Enterprise people assessment platform."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://hrpotentials.com
+    updated_at: 2026-12-20
+  - url: https://hrpotentials.com/terms
+    updated_at: 2026-12-20

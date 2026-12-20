@@ -1,0 +1,19 @@
+id: edalitics
+name: Edalitics
+categories: [data]
+types: [business-intelligence]
+kind: service
+hosting: []
+dependencies: []
+operator: jortilles
+website: https://www.edalitics.com
+description: Edalitics is a business intelligence and data analysis platform offered on its website.
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://www.edalitics.com/politica-de-privacidad-y-aviso-legal/
+    updated_at: 2026-12-20
+  - url: https://www.edalitics.com
+    updated_at: 2026-12-20

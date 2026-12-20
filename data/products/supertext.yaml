@@ -1,0 +1,22 @@
+id: supertext
+name: Supertext
+categories: [translation]
+types: [translation-services, translation]
+kind: service
+operator: supertext-ag
+website: https://www.supertext.com/en
+description: Translation service provider with Swiss-hosted platform and human translators.
+hosting: [CH]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "The Supertext website states 100% hosted in Switzerland. The privacy policy says personal data is processed and stored mainly in Switzerland and the EEA, that some third-party vendors may be located outside Switzerland, and it names no hosting provider. Supertext Deutschland GmbH in Berlin is also named in the legal notice."
+sources:
+  - url: https://www.supertext.com/en
+    updated_at: 2026-12-20
+  - url: https://www.supertext.com/en/neo/privacy
+    updated_at: 2026-12-20
+  - url: https://www.supertext.com/en/imprint
+    updated_at: 2026-12-20

@@ -1,0 +1,20 @@
+id: bluemind
+name: BlueMind
+categories: [mailbox]
+types: [business-email]
+kind: software
+operator: bluemind-sas
+website: https://www.bluemind.net
+description: "Open-source collaborative email and groupware platform."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+notes: "The vendor page calls BlueMind an open-source solution from a French publisher. It does not state whether a hosted version is offered by the company or where hosted data is stored."
+sources:
+  - url: https://www.bluemind.net/en/the-bluemind-solution/
+    updated_at: 2026-12-20
+  - url: https://www.bluemind.net/en/legal-notice/
+    updated_at: 2026-12-20

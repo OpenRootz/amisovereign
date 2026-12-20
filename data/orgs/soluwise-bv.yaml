@@ -1,0 +1,11 @@
+id: soluwise-bv
+name: "Soluwise B.V."
+country: "NL"
+kind: company
+website: https://auditreporter.io
+notes: "Trades as auditreporter.io."
+sources:
+  - url: https://auditreporter.io/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://auditreporter.io/terms-of-service
+    updated_at: 2026-12-20

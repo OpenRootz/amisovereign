@@ -1,0 +1,20 @@
+id: luzmo
+name: Luzmo
+brands: [Cumul.io]
+categories: [data]
+types: [business-intelligence]
+kind: service
+hosting: []
+dependencies: []
+operator: luzmo-nv
+website: https://www.luzmo.com
+description: Luzmo is an embedded analytics and dashboarding platform offered as a hosted service.
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://www.luzmo.com/information-pages/terms-and-conditions
+    updated_at: 2026-12-20
+  - url: https://www.luzmo.com/about
+    updated_at: 2026-12-20

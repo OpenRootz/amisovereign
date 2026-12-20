@@ -1,0 +1,20 @@
+id: myra-security
+name: Myra Security
+categories: [security, hosting]
+types: [ddos-protection, cdn, captcha]
+kind: service
+operator: myra-security-gmbh
+website: https://www.myrasecurity.com
+description: "DDoS protection, web application firewall, CDN and CAPTCHA services from a German provider."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy states that data processing for its EU CAPTCHA takes place in data centres within the EU, and that its Matomo analytics is hosted on servers in the EU. The cited pages do not state where customer data of its DDoS, WAF or CDN services is stored. The company says it is made in Germany and that its AI Workspace runs on its own EU infrastructure. No owner is stated in the cited sources."
+sources:
+  - url: https://www.myrasecurity.com/en/privacy-policy/
+    updated_at: 2026-12-20
+  - url: https://www.myrasecurity.com/en/
+    updated_at: 2026-12-20

@@ -1,0 +1,30 @@
+id: publytics
+name: Publytics
+categories: [analytics]
+types: [web-analytics]
+kind: service
+operator: publytics-srl
+website: https://publytics.net
+description: "Web analytics offered as a hosted service."
+hosting: [NL, IT, DE, FI]
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    sources: [{ url: https://publytics.net/dpa, updated_at: 2026-12-20 }]
+  - org: euclid-services-ltd
+    role: hosting
+    data: content
+    sources: [{ url: https://publytics.net/dpa, updated_at: 2026-12-20 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The data processing agreement says personal data is stored in the Netherlands, Italy, Germany and Finland and is not transferred outside the EU. It names Hetzner and EuroVPS (Euclid Services) for hosting, without saying which country belongs to which provider."
+sources:
+  - url: https://publytics.net/dpa
+    updated_at: 2026-12-20
+  - url: https://publytics.net/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://publytics.net/
+    updated_at: 2026-12-20

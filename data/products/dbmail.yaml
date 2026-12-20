@@ -1,0 +1,18 @@
+id: dbmail
+name: DBMail
+categories: [mailbox]
+types: [business-email]
+kind: software
+website: https://dbmail.org
+description: "Open source mail server suite with an IMAP, POP, ManageSieve and LMTP server."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: GPL-2.0
+self_hostable: true
+data_export: unknown
+notes: "The site names no legal entity for the project. It names Persistent Objects as the sponsor of commercial support, without a legal name or country."
+sources:
+  - url: https://dbmail.org
+    updated_at: 2026-12-20

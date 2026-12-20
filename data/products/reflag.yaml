@@ -1,0 +1,30 @@
+id: reflag
+name: Reflag
+brands: [Bucket]
+categories: [developer]
+types: [feature-flags]
+kind: service
+operator: bucket-aps
+website: https://reflag.com
+description: "Feature flag service for SaaS products, with targeting by company and plan."
+hosting: [EU]
+hosting_mode: customer-choice
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://reflag.com/legal/subprocessors
+        updated_at: 2026-12-20
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The primary database is in the European Union. By default data can also be processed in other Google Cloud regions; customers can choose EU data residency."
+sources:
+  - url: https://reflag.com/legal/subprocessors
+    updated_at: 2026-12-20
+  - url: https://reflag.com/security
+    updated_at: 2026-12-20
+  - url: https://reflag.com/legal/privacy-policy
+    updated_at: 2026-12-20

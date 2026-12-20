@@ -1,0 +1,34 @@
+id: psono
+name: Psono
+categories: [identity]
+types: [password-manager]
+kind: service
+operator: esaqa-gmbh
+website: https://psono.com
+description: Open-source password manager offered as a cloud service and as a self-hostable server.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://psono.com/security
+        updated_at: 2026-12-20
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://psono.com/privacy-policy
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: open-core
+self_hostable: true
+data_export: unknown
+notes: "The cloud service runs on AWS and Google Cloud, without stated regions. The server can also be self-hosted."
+sources:
+  - url: https://psono.com/legal-notice
+    updated_at: 2026-12-20
+  - url: https://psono.com/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://psono.com/security
+    updated_at: 2026-12-20

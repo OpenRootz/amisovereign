@@ -1,0 +1,17 @@
+id: librewolf
+name: LibreWolf
+categories: [devices]
+types: [web-browser]
+kind: software
+website: https://librewolf.net/
+description: Desktop web browser distributed by the LibreWolf project, which states it is not affiliated with Mozilla.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+notes: "No legal entity is named as operator in the cited sources. The FAQ says the source code is available on Forgejo and lists the outgoing connections it makes, such as block-list updates and add-on updates."
+sources:
+  - url: https://librewolf.net/docs/faq/
+    updated_at: 2026-12-20

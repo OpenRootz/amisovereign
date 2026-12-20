@@ -1,0 +1,21 @@
+id: glitchtip
+name: GlitchTip
+categories: [monitoring]
+types: [error-tracking]
+dependencies: []
+kind: software
+operator: burke-software-and-consulting-llc
+website: https://glitchtip.com
+description: Open source error tracking that is compatible with Sentry client SDKs and can be self-hosted.
+hosting: []
+self_hostable: true
+open_source: full
+license: MIT
+encryption: unknown
+data_export: unknown
+related: [glitchtip-cloud]
+sources:
+  - url: https://glitchtip.com/
+    updated_at: 2026-12-20
+  - url: https://github.com/burke-software/GlitchTip
+    updated_at: 2026-12-20

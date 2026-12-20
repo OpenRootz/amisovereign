@@ -1,0 +1,23 @@
+id: exoscale
+name: Exoscale
+categories: [hosting]
+types: [cloud-platform, object-storage]
+kind: service
+operator: akenes
+website: https://www.exoscale.com
+description: European cloud provider offering compute, Kubernetes and S3-compatible object storage across several European zones.
+hosting: [CH, AT, DE, BG, HR, ES]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The homepage says 'Teams can choose the exact zone where their data lives, and data stays within that jurisdiction unless explicitly moved' and lists zones in Switzerland, Austria, Germany, Bulgaria, Croatia and Spain. The data processing addendum names Aiven Oy (Helsinki, Finland) as sub-processor for managed database instances."
+sources:
+  - url: https://www.exoscale.com/
+    updated_at: 2026-12-20
+  - url: https://www.exoscale.com/datacenters/
+    updated_at: 2026-12-20
+  - url: https://www.exoscale.com/dpa/
+    updated_at: 2026-12-20

@@ -1,0 +1,19 @@
+id: tehtris
+name: "TEHTRIS"
+categories: [security]
+types: [endpoint-security, siem]
+kind: service
+operator: tehtris
+website: https://tehtris.com
+description: "TEHTRIS XDR AI platform for automated cyberattack detection and response."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://tehtris.com/
+    updated_at: 2026-12-20
+  - url: https://tehtris.com/mentions-legales
+    updated_at: 2026-12-20

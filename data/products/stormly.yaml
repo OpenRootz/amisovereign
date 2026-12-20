@@ -1,0 +1,36 @@
+id: stormly
+name: Stormly
+categories: [analytics]
+types: [product-analytics]
+kind: service
+operator: monon-bv
+website: https://www.stormly.com
+description: "Product analytics for e-commerce teams, offered as a hosted service."
+hosting: []
+dependencies:
+  - org: constant-company
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.stormly.com/dpa/security-architecture
+        updated_at: 2026-12-20
+  - org: hetzner
+    role: hosting
+    data: content
+    sources: [{ url: https://www.stormly.com/dpa/security-architecture, updated_at: 2026-12-20 }]
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.stormly.com/dpa/security-architecture, updated_at: 2026-12-20 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The sources disagree on storage: the security document says only companies with EU data residency process end-user data and that AWS backups use EU regions only, while the privacy policy says some data is on a server rented from Vultr USA. The security document lists Hetzner, AWS, Vultr and Microsoft Azure as providers that process or store client data."
+sources:
+  - url: https://www.stormly.com/dpa/security-architecture
+    updated_at: 2026-12-20
+  - url: https://www.stormly.com/privacy
+    updated_at: 2026-12-20
+  - url: https://www.stormly.com/
+    updated_at: 2026-12-20

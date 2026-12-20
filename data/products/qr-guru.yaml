@@ -1,0 +1,29 @@
+id: qr-guru
+name: "QR Guru"
+brands: [QR-Guru.de]
+categories: [marketing]
+types: [link-shortener]
+kind: service
+operator: xiosys-ug
+website: https://qr-guru.de
+description: "Web service for creating QR codes and short links, with GDPR-compliant data handling."
+hosting: [DE]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies:
+  - org: ionos
+    role: hosting
+    data: content
+    sources: [{ url: "https://qr-guru.de/datenschutz", updated_at: 2026-12-20 }]
+  - org: brevo
+    role: email-delivery
+    data: content
+    sources: [{ url: "https://qr-guru.de/datenschutz", updated_at: 2026-12-20 }]
+notes: "The privacy policy places the platform on IONOS servers in Germany."
+sources:
+  - url: https://qr-guru.de/datenschutz
+    updated_at: 2026-12-20
+  - url: https://qr-guru.de/impressum
+    updated_at: 2026-12-20

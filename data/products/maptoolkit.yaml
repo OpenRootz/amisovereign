@@ -1,0 +1,20 @@
+id: maptoolkit
+name: Maptoolkit
+categories: [maps]
+types: [maps-api]
+kind: service
+operator: toursprung-gmbh
+website: https://www.maptoolkit.com/
+description: EU-hosted map tiles, routing and search service for websites, with the option to run the map site on your own domain.
+hosting: [EU]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies: []
+notes: "The site says 'Our servers are in the EU.' No hosting provider or sub-processor is named on the cited page."
+sources:
+  - url: https://www.maptoolkit.com/
+    updated_at: 2026-12-20
+  - url: http://www.maptoolkit.com/imprint
+    updated_at: 2026-12-20

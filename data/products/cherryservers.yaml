@@ -1,0 +1,21 @@
+id: cherryservers
+name: Cherry Servers
+categories: [hosting]
+types: [dedicated-servers, servers]
+kind: service
+operator: uab-cherry-servers
+website: https://www.cherryservers.com
+description: Bare metal dedicated and virtual servers, with storage and networking.
+hosting: [LT, NL, US, SG, SE, DE, JP]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The homepage lists server locations in Lithuania, Amsterdam, Chicago, Singapore, Stockholm, Frankfurt and Tokyo. Customers pick the location when they order a server."
+sources:
+  - url: https://www.cherryservers.com/
+    updated_at: 2026-12-20
+  - url: https://www.cherryservers.com/legal/privacy-policy
+    updated_at: 2026-12-20

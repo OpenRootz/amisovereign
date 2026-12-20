@@ -1,0 +1,18 @@
+id: windcloud
+name: Windcloud
+categories: [hosting]
+types: [cloud-platform]
+kind: service
+operator: windcloud-4-0-gmbh
+website: https://windcloud.de
+description: "German cloud provider."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The homepage says the data centre is supplied with renewable energy generated on site, and names no location."
+sources:
+  - url: https://windcloud.de/
+    updated_at: 2026-12-20

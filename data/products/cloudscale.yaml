@@ -1,0 +1,20 @@
+id: cloudscale
+name: cloudscale.ch
+categories: [hosting]
+types: [servers, cloud-platform]
+kind: service
+operator: cloudscale-ch
+website: https://www.cloudscale.ch
+description: Swiss cloud provider offering virtual servers and cloud infrastructure from Zurich.
+hosting: [CH]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The homepage says the company operates its two cloud locations in Switzerland, without naming the cities or the data-centre operator. The privacy page is German-only and names no processors or hosting providers."
+sources:
+  - url: https://www.cloudscale.ch/en/
+    updated_at: 2026-12-20
+  - url: https://www.cloudscale.ch/en/privacy
+    updated_at: 2026-12-20

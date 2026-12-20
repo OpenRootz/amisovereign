@@ -1,0 +1,13 @@
+id: gridscale
+name: gridscale GmbH
+country: DE
+kind: company
+owners:
+  - { org: ovhcloud, share: "100%" }
+website: https://gridscale.io
+notes: "The imprint names gridscale GmbH, registered at Amtsgericht Köln (HRB 97235). OVHcloud announced in September 2023 that it had concluded the acquisition of 100% of the company."
+sources:
+  - url: https://corporate.ovhcloud.com/en/newsroom/news/closing-gridscale-acquisition/
+    updated_at: 2026-12-20
+  - url: https://gridscale.io/en/imprint-contact/
+    updated_at: 2026-12-20

@@ -1,0 +1,20 @@
+id: raiola-networks
+name: Raiola Networks
+categories: [hosting, dns]
+types: [web-hosting, domain-registrar, servers, dedicated-servers]
+kind: service
+operator: raiola-networks-sl
+website: https://raiolanetworks.com
+description: Spanish domain registration, web hosting and dedicated server provider with its own data centre in Lugo.
+hosting: [ES]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The homepage says the data centre is in Spain."
+sources:
+  - url: https://raiolanetworks.com/
+    updated_at: 2026-12-20
+  - url: https://raiolanetworks.com/politica-de-privacidad/
+    updated_at: 2026-12-20

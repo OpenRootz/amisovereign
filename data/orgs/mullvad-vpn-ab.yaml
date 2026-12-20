@@ -1,0 +1,13 @@
+id: mullvad-vpn-ab
+name: Mullvad VPN AB
+country: SE
+kind: company
+owners:
+  - { org: amagicom-ab, share: "majority (parent company; stake not stated)" }
+website: https://mullvad.net
+notes: "Registration number 559238-4001 per the privacy policy. Postal address in Gothenburg, Sweden."
+sources:
+  - url: https://mullvad.net/en/about
+    updated_at: 2026-12-20
+  - url: https://mullvad.net/en/help/privacy-policy
+    updated_at: 2026-12-20

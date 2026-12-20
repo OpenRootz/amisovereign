@@ -1,0 +1,26 @@
+id: luna-park
+name: Luna Park
+categories: [developer]
+types: [low-code]
+kind: service
+operator: the-midnight-team-sas
+website: https://luna-park.app
+description: "Visual programming platform for building applications, with web and desktop editors and export."
+hosting: []
+dependencies:
+  - org: ovhcloud
+    role: hosting
+    data: content
+    sources:
+      - url: https://luna-park.app/privacy-policy
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names OVH for hosting, without a storage location."
+sources:
+  - url: https://luna-park.app/legal-notices
+    updated_at: 2026-12-20
+  - url: https://luna-park.app/privacy-policy
+    updated_at: 2026-12-20

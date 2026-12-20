@@ -1,0 +1,22 @@
+id: egroupware
+name: EGroupware
+categories: [project-management, crm]
+types: [project-management, crm]
+kind: software
+operator: egroupware-gmbh
+license: GPL-2.0
+website: https://www.egroupware.org
+description: "Groupware suite that can be installed on the customer's own server."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+self_hostable: true
+data_export: unknown
+related: [egroupware-cloud]
+notes: "The Community Edition is licensed under GPL 2.0. The paid PRO Edition has additional features."
+sources:
+  - url: https://www.egroupware.org/en/download
+    updated_at: 2026-12-20
+  - url: https://www.egroupware.org/en/security-and-data-privacy
+    updated_at: 2026-12-20

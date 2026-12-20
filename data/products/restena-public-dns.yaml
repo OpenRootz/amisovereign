@@ -1,0 +1,18 @@
+id: restena-public-dns
+name: "RESTENA public DNS resolver"
+categories: [dns]
+types: [public-dns]
+kind: service
+operator: restena
+website: https://www.restena.lu/en/service/public-dns-resolver
+description: "Public DNS resolver run by Fondation Restena in Luxembourg."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The service page says the information collected to resolve a request is limited to the minimum necessary and is not shared with third parties. It names no resolver location and no hosting provider."
+sources:
+  - url: https://www.restena.lu/en/service/public-dns-resolver
+    updated_at: 2026-12-20

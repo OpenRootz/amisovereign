@@ -1,0 +1,49 @@
+id: clever-cloud
+name: Clever Cloud
+categories: [hosting]
+types: [app-platform, object-storage]
+kind: service
+operator: clever-cloud
+website: https://www.clever.cloud
+description: French cloud platform for deploying applications, with the Cellar object storage service.
+hosting: [FR, GB, PL, CA, SG, AU, AE]
+hosting_mode: customer-choice
+dependencies:
+  - org: ovhcloud
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.clever.cloud/security/
+        updated_at: 2026-12-20
+  - org: ionos
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.clever.cloud/security/
+        updated_at: 2026-12-20
+  - org: oracle
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.clever.cloud/security/
+        updated_at: 2026-12-20
+  - org: scaleway
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.clever.cloud/security/
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Customers choose the zone. The security page lists data centres in France (Telehouse, Etix Everywhere, nLighten, Scaleway, OVHcloud and others), London (IONOS), Warsaw, Beauharnois, Singapore and Sydney (OVHcloud) and Dubai (Oracle Cloud, on request). It says data is hosted in France by default. An on-premises edition is sold too."
+sources:
+  - url: https://www.clever.cloud/security/
+    updated_at: 2026-12-20
+  - url: https://www.clever.cloud/privacy-policy/
+    updated_at: 2026-12-20
+  - url: https://www.clever.cloud/general-terms-and-conditions-of-use/
+    updated_at: 2026-12-20
+  - url: https://www.clever.cloud/
+    updated_at: 2026-12-20

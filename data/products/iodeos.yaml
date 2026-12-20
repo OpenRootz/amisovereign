@@ -1,0 +1,20 @@
+id: iodeos
+name: iodéOS
+categories: [devices]
+types: [mobile-os]
+kind: software
+operator: iode-technologies
+website: https://iode.tech/iodeos/
+description: Mobile operating system from iodé technologies, built on LineageOS.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+self_hostable: true
+data_export: unknown
+notes: "Based on LineageOS and microG. Paid plans are sold through the company shop."
+sources:
+  - url: https://iode.tech/iodeos/
+    updated_at: 2026-12-20
+  - url: https://iode.tech/legal-notice/
+    updated_at: 2026-12-20

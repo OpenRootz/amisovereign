@@ -1,0 +1,13 @@
+id: kleinanzeigen-de-gmbh
+name: "kleinanzeigen.de GmbH"
+country: "DE"
+kind: company
+owners:
+  - { org: adevinta, share: "majority (stake not stated)" }
+website: https://www.kleinanzeigen.de
+notes: "Operates the Kleinanzeigen services, seated in Berlin according to its imprint. Its privacy policy says Kleinanzeigen is part of the Adevinta group."
+sources:
+  - url: https://www.kleinanzeigen.de/impressum.html
+    updated_at: 2026-12-20
+  - url: https://themen.kleinanzeigen.de/datenschutzerklaerung/
+    updated_at: 2026-12-20

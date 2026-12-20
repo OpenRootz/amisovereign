@@ -1,0 +1,20 @@
+id: twipla
+name: TWIPLA
+categories: [analytics]
+types: [behaviour-analytics, web-analytics]
+kind: service
+operator: visitor-analytics-gmbh
+website: https://www.twipla.com/en
+description: Web analytics and visitor tracking service for websites.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The FAQ states that all tracking data is stored in ISO 27001-certified data centers in Germany. The imprint names Visitor Analytics GmbH as operator. The cited pages name no sub-processors."
+sources:
+  - url: https://www.twipla.com/en
+    updated_at: 2026-12-20
+  - url: https://www.twipla.com/en/imprint
+    updated_at: 2026-12-20

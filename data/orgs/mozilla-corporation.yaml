@@ -1,0 +1,11 @@
+id: mozilla-corporation
+name: Mozilla Corporation
+country: US
+kind: company
+website: https://www.mozilla.org
+owners:
+  - { org: mozilla-foundation, share: "100%", sources: [{ url: https://www.mozilla.org/about/organizations.html, updated_at: 2026-12-20 }] }
+notes: "Publisher of Firefox and contracting party of the Firefox terms of use. Subsidiary of the Mozilla Foundation."
+sources:
+  - url: https://www.mozilla.org/en-US/about/legal/terms/firefox/
+    updated_at: 2026-12-20

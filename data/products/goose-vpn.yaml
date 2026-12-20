@@ -1,0 +1,18 @@
+id: goose-vpn
+name: GOOSE VPN
+categories: [security]
+types: [consumer-vpn]
+kind: service
+operator: goose-bv
+website: https://goosevpn.com
+description: Consumer VPN service operated by GOOSE B.V. in the Netherlands.
+hosting: []
+dependencies: []
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says the server network is administrated and monitored by GOOSE B.V. in Rotterdam, the Netherlands, and that account data is stored in its CMS on secure servers. No storage country or hosting provider is named. Cookie tables name Cloudflare, Google and Facebook for website use."
+sources:
+  - url: https://goosevpn.com/privacy-policy
+    updated_at: 2026-12-20

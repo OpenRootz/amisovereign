@@ -1,0 +1,22 @@
+id: cloudgermany
+name: Cloudgermany
+categories: [hosting]
+types: [managed-cloud]
+kind: service
+operator: cloudgermany-gmbh
+website: https://www.cloudgermany.de
+description: German managed cloud provider offering managed cloud, managed applications and SAP services.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The homepage states: All unsere Leistungen erbringen wir aus Deutschland mit höchstem Sicherheitsniveau (all our services are provided from Germany). The storage page names operation in German data centres (Betrieb in deutschen Rechenzentren)."
+sources:
+  - url: https://cloudgermany.de/managed-cloud/s3-storage/
+    updated_at: 2026-12-20
+  - url: https://www.cloudgermany.de
+    updated_at: 2026-12-20
+  - url: https://cloudgermany.de/datenschutzerklaerung/
+    updated_at: 2026-12-20

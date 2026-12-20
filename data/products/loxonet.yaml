@@ -1,0 +1,26 @@
+id: loxonet
+name: Loxonet
+categories: [knowledge]
+types: [employee-app]
+kind: service
+operator: loxonet-gmbh
+website: https://loxonet.com
+description: German employee app and social intranet for internal communication.
+hosting: [DE]
+dependencies:
+  - org: deutsche-telekom
+    role: hosting
+    data: content
+    sources:
+      - url: https://loxonet.com/en/datenschutz
+        updated_at: 2026-12-20
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Runs in the Open Telekom Cloud, with servers in Magdeburg."
+sources:
+  - url: https://loxonet.com/en/datenschutz
+    updated_at: 2026-12-20
+  - url: https://loxonet.com/en/impressum
+    updated_at: 2026-12-20

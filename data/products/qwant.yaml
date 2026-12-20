@@ -1,0 +1,26 @@
+id: qwant
+name: Qwant
+categories: [search]
+types: [web-search]
+kind: service
+operator: qwant
+website: https://www.qwant.com
+description: French web search engine.
+hosting: [EU]
+dependencies:
+  - org: microsoft
+    role: other
+    data: content
+    sources:
+      - url: https://en.wikipedia.org/wiki/Qwant
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The homepage describes the service as hosted in Europe without naming a country. Wikipedia says Bing is used when Qwant lacks information for a query and for image searches."
+sources:
+  - url: https://www.qwant.com/
+    updated_at: 2026-12-20
+  - url: https://en.wikipedia.org/wiki/Qwant
+    updated_at: 2026-12-20

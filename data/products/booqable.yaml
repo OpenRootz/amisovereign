@@ -1,0 +1,27 @@
+id: booqable
+name: Booqable
+categories: [ecommerce]
+kind: service
+operator: salad-days-bv
+website: https://booqable.com
+description: "Cloud rental software for managing inventory, bookings, contracts, invoices and payments."
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://booqable.com/security/
+        updated_at: 2026-12-20
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The security page says Booqable's infrastructure is hosted on Amazon Web Services, without naming a country. The data processing agreement names processing in the EEA and possible transfers outside it, and points to the security page for the current list of processing locations, which names no country. Its appendix lists sub-processors with the location of each company."
+sources:
+  - url: https://booqable.com/security/
+    updated_at: 2026-12-20
+  - url: https://booqable.com/dpa/
+    updated_at: 2026-12-20
+  - url: https://booqable.com/privacy-policy/
+    updated_at: 2026-12-20

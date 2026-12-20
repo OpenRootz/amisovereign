@@ -1,0 +1,34 @@
+id: woosmap
+name: "Woosmap"
+categories: [maps]
+types: [maps-api, gis]
+kind: service
+operator: woosmap
+website: https://www.woosmap.com
+description: "Geolocation platform with APIs for store locators, address search, geocoding and maps."
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.woosmap.com/policies/authorized-subprocessors-list
+        updated_at: 2026-12-20
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources:
+      - url: https://www.woosmap.com/policies/authorized-subprocessors-list
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The sub-processor list names AWS and Cloudflare, without locations."
+sources:
+  - url: https://www.woosmap.com/policies/authorized-subprocessors-list
+    updated_at: 2026-12-20
+  - url: https://www.woosmap.com/policies/dpa
+    updated_at: 2026-12-20
+  - url: https://www.woosmap.com/en-gb/policies/legal
+    updated_at: 2026-12-20

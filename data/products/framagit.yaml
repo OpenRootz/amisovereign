@@ -1,0 +1,20 @@
+id: framagit
+name: Framagit
+categories: [developer]
+types: [code-hosting]
+kind: service
+operator: framasoft
+website: https://framagit.org
+description: "GitLab instance run by Framasoft for code hosting and project collaboration."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+self_hostable: false
+data_export: unknown
+notes: "Framasoft says data on its services stays in Germany or France."
+sources:
+  - url: https://contact.framasoft.org/faq
+    updated_at: 2026-12-20
+  - url: https://framagit.org/
+    updated_at: 2026-12-20

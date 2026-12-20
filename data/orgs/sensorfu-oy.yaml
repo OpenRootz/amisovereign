@@ -1,0 +1,11 @@
+id: sensorfu-oy
+name: "SensorFu Oy"
+country: "FI"
+kind: company
+website: https://sensorfu.com
+notes: "Business ID 2811349-6 per the privacy policy."
+sources:
+  - url: https://sensorfu.com/privacy-policy.html
+    updated_at: 2026-12-20
+  - url: https://sensorfu.com/about.html
+    updated_at: 2026-12-20
