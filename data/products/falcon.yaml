@@ -1,9 +1,7 @@
 id: falcon
 name: Falcon
-categories:
-  - ai
-types:
-  - ai-models
+categories: [ai]
+types: [ai-models]
 kind: software
 operator: technology-innovation-institute
 website: https://falconllm.tii.ae

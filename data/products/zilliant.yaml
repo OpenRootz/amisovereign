@@ -1,9 +1,7 @@
 id: zilliant
 name: Zilliant
-categories:
-  - crm
-types:
-  - cpq
+categories: [crm]
+types: [cpq]
 kind: service
 operator: zilliant
 website: https://www.zilliant.com

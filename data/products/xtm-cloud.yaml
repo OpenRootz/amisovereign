@@ -1,7 +1,6 @@
 id: xtm-cloud
 name: XTM Cloud
-brands:
-  - XTM
+brands: [XTM]
 categories: [translation]
 types: [cat-tools]
 kind: service

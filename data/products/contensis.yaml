@@ -1,9 +1,7 @@
 id: contensis
 name: Contensis
-categories:
-  - cms
-types:
-  - enterprise-cms
+categories: [cms]
+types: [enterprise-cms]
 kind: service
 operator: zengenti
 website: https://www.contensis.com

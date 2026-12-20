@@ -1,9 +1,7 @@
 id: experlogix
 name: Experlogix
-categories:
-  - crm
-types:
-  - cpq
+categories: [crm]
+types: [cpq]
 kind: service
 operator: experlogix-llc
 website: https://www.experlogix.com

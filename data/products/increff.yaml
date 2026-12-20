@@ -1,9 +1,7 @@
 id: increff
 name: Increff
-categories:
-  - product-data
-types:
-  - order-management
+categories: [product-data]
+types: [order-management]
 kind: service
 operator: nextscm-solutions-private-limited
 website: https://www.increff.com

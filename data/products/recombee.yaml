@@ -1,18 +1,12 @@
 id: recombee
 name: Recombee
-categories:
-  - ecommerce
-types:
-  - shop-upsell
+categories: [ecommerce]
+types: [shop-upsell]
 kind: service
 operator: recombee-sro
 website: https://www.recombee.com
 description: Hosted recommendation engine API.
-hosting:
-  - US
-  - CA
-  - EU
-  - AU
+hosting: [US, CA, EU, AU]
 hosting_mode: customer-choice
 dependencies: []
 encryption: unknown

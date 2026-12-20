@@ -1,9 +1,7 @@
 id: tuxedo-os
 name: TUXEDO OS
-categories:
-  - devices
-types:
-  - desktop-os
+categories: [devices]
+types: [desktop-os]
 kind: software
 operator: tuxedo-computers-gmbh
 website: https://www.tuxedocomputers.com/en/TUXEDO-OS_1.tuxedo

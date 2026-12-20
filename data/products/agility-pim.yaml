@@ -1,12 +1,8 @@
 id: agility-pim
 name: Agility PIM
-brands:
-  - Agility Multichannel
-  - Magnitude Agility
-categories:
-  - product-data
-types:
-  - product-information
+brands: [Agility Multichannel, Magnitude Agility]
+categories: [product-data]
+types: [product-information]
 kind: service
 operator: insightsoftware
 website: https://agilitypim.com

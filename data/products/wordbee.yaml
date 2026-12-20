@@ -6,10 +6,7 @@ kind: service
 operator: wordbee-sarl
 website: https://www.wordbee.com
 description: Translation management platform for language service providers and enterprises.
-hosting:
-  - EU
-  - US
-  - CH
+hosting: [EU, US, CH]
 hosting_mode: customer-choice
 dependencies:
   - org: microsoft

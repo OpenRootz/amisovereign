@@ -1,9 +1,6 @@
 id: manhattan-active-omni
 name: Manhattan Active Omni
-brands:
-  - Manhattan Active Omni
-  - ActiveStore
-  - ActiveOrder
+brands: [Manhattan Active Omni, ActiveStore, ActiveOrder]
 categories: [product-data]
 types: [enterprise-order-management]
 kind: service

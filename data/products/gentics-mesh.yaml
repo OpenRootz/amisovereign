@@ -1,9 +1,7 @@
 id: gentics-mesh
 name: Gentics Mesh
-categories:
-  - cms
-types:
-  - headless-cms
+categories: [cms]
+types: [headless-cms]
 kind: software
 operator: gentics-software
 website: https://github.com/gentics/mesh

@@ -1,17 +1,12 @@
 id: marketplacer
 name: Marketplacer
-categories:
-  - marketplaces
-types:
-  - marketplace-software
+categories: [marketplaces]
+types: [marketplace-software]
 kind: service
 operator: marketplacer-holdings
 website: https://www.marketplacer.com
 description: Hosted marketplace platform for retailers and operators.
-hosting:
-  - AU
-  - US
-  - EU
+hosting: [AU, US, EU]
 dependencies:
   - org: aws
     role: hosting

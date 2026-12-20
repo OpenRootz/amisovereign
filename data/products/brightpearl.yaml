@@ -1,9 +1,7 @@
 id: brightpearl
 name: Brightpearl
-categories:
-  - product-data
-types:
-  - order-management
+categories: [product-data]
+types: [order-management]
 kind: service
 operator: brightpearl-limited
 website: https://www.brightpearl.com

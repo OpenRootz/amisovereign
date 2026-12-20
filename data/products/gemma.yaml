@@ -1,9 +1,7 @@
 id: gemma
 name: Gemma
-categories:
-  - ai
-types:
-  - ai-models
+categories: [ai]
+types: [ai-models]
 kind: software
 operator: google
 website: https://deepmind.google/models/gemma/

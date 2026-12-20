@@ -1,15 +1,12 @@
 id: channable
 name: Channable
-categories:
-  - product-data
-types:
-  - product-feeds
+categories: [product-data]
+types: [product-feeds]
 kind: service
 operator: productimpulse-bv
 website: https://www.channable.com
 description: Product feed management and marketplace listing platform.
-hosting:
-  - EU
+hosting: [EU]
 dependencies:
   - org: google
     role: hosting

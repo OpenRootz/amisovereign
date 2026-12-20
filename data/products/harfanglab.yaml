@@ -1,9 +1,7 @@
 id: harfanglab
 name: HarfangLab
-categories:
-  - security
-types:
-  - endpoint-security
+categories: [security]
+types: [endpoint-security]
 kind: service
 operator: harfanglab-sas
 website: https://harfanglab.io

@@ -1,9 +1,7 @@
 id: findologic
 name: Findologic
-categories:
-  - site-search
-types:
-  - site-search
+categories: [site-search]
+types: [site-search]
 kind: service
 operator: findologic-gmbh
 website: https://www.findologic.com

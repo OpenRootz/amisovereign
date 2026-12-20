@@ -1,15 +1,12 @@
 id: pope-tech
 name: Pope Tech
-categories:
-  - accessibility
-types:
-  - accessibility-tools
+categories: [accessibility]
+types: [accessibility-tools]
 kind: service
 operator: pope-tech
 website: https://pope.tech
 description: Web accessibility monitoring and evaluation platform for organisations.
-hosting:
-  - US
+hosting: [US]
 dependencies:
   - org: aws
     role: hosting

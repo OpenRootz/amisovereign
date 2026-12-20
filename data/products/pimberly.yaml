@@ -1,9 +1,7 @@
 id: pimberly
 name: Pimberly
-categories:
-  - product-data
-types:
-  - product-information
+categories: [product-data]
+types: [product-information]
 kind: service
 operator: pimberly-software-development-limited
 website: https://pimberly.com

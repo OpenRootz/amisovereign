@@ -1,9 +1,7 @@
 id: stegra
 name: Stegra.io
-categories:
-  - maps
-types:
-  - navigation
+categories: [maps]
+types: [navigation]
 kind: service
 operator: stegraio-ab
 website: https://stegra.io

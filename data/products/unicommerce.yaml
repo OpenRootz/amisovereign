@@ -1,19 +1,13 @@
 id: unicommerce
 name: Unicommerce Uniware
-brands:
-  - Uniware
-  - Unicommerce
-categories:
-  - product-data
-types:
-  - order-management
+brands: [Uniware, Unicommerce]
+categories: [product-data]
+types: [order-management]
 kind: service
 operator: unicommerce-esolutions-limited
 website: https://unicommerce.com
 description: Order, inventory and warehouse management platform for sellers in India and abroad.
-hosting:
-  - IN
-  - SG
+hosting: [IN, SG]
 dependencies: []
 encryption: unknown
 open_source: none

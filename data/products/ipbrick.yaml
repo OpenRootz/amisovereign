@@ -1,9 +1,7 @@
 id: ipbrick
 name: IPBRICK
-categories:
-  - telephony
-types:
-  - business-phone
+categories: [telephony]
+types: [business-phone]
 kind: service
 operator: expandindustria
 website: https://www.ipbrick.com

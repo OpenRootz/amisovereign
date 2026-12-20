@@ -1,9 +1,7 @@
 id: inriver
 name: Inriver
-categories:
-  - product-data
-types:
-  - product-information
+categories: [product-data]
+types: [product-information]
 kind: service
 operator: inriver-ab
 website: https://www.inriver.com

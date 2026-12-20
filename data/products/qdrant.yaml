@@ -13,8 +13,7 @@ open_source: full
 license: Apache-2.0
 self_hostable: true
 data_export: unknown
-related:
-  - qdrant-cloud
+related: [qdrant-cloud]
 sources:
   - url: https://github.com/qdrant/qdrant
     updated_at: "2026-12-17"

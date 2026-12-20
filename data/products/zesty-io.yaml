@@ -1,15 +1,12 @@
 id: zesty-io
 name: Zesty.io
-categories:
-  - cms
-types:
-  - headless-cms
+categories: [cms]
+types: [headless-cms]
 kind: service
 operator: zesty-io-platform-inc
 website: https://www.zesty.io
 description: Cloud headless CMS and web content platform.
-hosting:
-  - US
+hosting: [US]
 dependencies:
   - org: google
     role: hosting

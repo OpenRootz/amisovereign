@@ -1,9 +1,7 @@
 id: izberg
 name: Izberg
-categories:
-  - marketplaces
-types:
-  - marketplace-software
+categories: [marketplaces]
+types: [marketplace-software]
 kind: service
 operator: izberg
 website: https://www.izberg-marketplace.com

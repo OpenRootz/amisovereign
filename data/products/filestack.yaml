@@ -1,15 +1,12 @@
 id: filestack
 name: Filestack
-categories:
-  - cdn
-types:
-  - image-cdn
+categories: [cdn]
+types: [image-cdn]
 kind: service
 operator: idera-inc
 website: https://www.filestack.com
 description: File upload, transformation and delivery API.
-hosting:
-  - US
+hosting: [US]
 dependencies:
   - org: aws
     role: hosting

@@ -33,8 +33,7 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
-related:
-  - qdrant
+related: [qdrant]
 notes: "The cloud documentation offers AWS, GCP and Azure with a broad choice of regions chosen per cluster and lists no countries. The security page says data in a cluster is stored only in the cluster's deployment region, while telemetry and logs are pushed to Qdrant's US management plane."
 sources:
   - url: https://qdrant.tech/documentation/cloud/create-cluster/

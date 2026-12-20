@@ -1,9 +1,7 @@
 id: luigis-box
 name: Luigi's Box
-categories:
-  - site-search
-types:
-  - site-search
+categories: [site-search]
+types: [site-search]
 kind: service
 operator: luigis-box-sro
 website: https://www.luigisbox.com

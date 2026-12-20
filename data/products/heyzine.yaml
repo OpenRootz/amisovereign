@@ -1,7 +1,7 @@
 id: heyzine
 name: Heyzine
-categories:
-  - design
+categories: [design]
+types: [flipbooks]
 kind: service
 operator: heyzine-flipbooks-sl
 website: https://heyzine.com

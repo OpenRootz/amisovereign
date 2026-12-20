@@ -1,15 +1,12 @@
 id: intento
 name: Intento
-categories:
-  - translation
-types:
-  - translation
+categories: [translation]
+types: [translation]
 kind: service
 operator: intento-inc
 website: https://inten.to
 description: Machine translation and AI language hub for enterprise localization.
-hosting:
-  - US
+hosting: [US]
 dependencies:
   - org: aws
     role: hosting

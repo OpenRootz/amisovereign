@@ -1,9 +1,7 @@
 id: onbuy
 name: OnBuy
-categories:
-  - marketplaces
-types:
-  - marketplace
+categories: [marketplaces]
+types: [marketplace]
 kind: service
 operator: onbuy-ltd
 website: https://www.onbuy.com/

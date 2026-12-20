@@ -1,15 +1,12 @@
 id: struct-pim
 name: Struct PIM
-categories:
-  - product-data
-types:
-  - product-information
+categories: [product-data]
+types: [product-information]
 kind: service
 operator: struct-as
 website: https://struct.com
 description: Danish product information management system.
-hosting:
-  - NL
+hosting: [NL]
 dependencies:
   - org: microsoft
     role: hosting

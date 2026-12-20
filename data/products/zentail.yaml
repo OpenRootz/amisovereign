@@ -1,9 +1,7 @@
 id: zentail
 name: Zentail
-categories:
-  - product-data
-types:
-  - order-management
+categories: [product-data]
+types: [order-management]
 kind: service
 operator: zentail-inc
 website: https://www.zentail.com

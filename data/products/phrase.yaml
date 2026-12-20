@@ -1,21 +1,13 @@
 id: phrase
 name: Phrase
-brands:
-  - Memsource
-  - Phrase TMS
-  - Phrase Strings
-categories:
-  - translation
-types:
-  - translation-management
+brands: [Memsource, Phrase TMS, Phrase Strings]
+categories: [translation]
+types: [translation-management]
 kind: service
 operator: phrase-as
 website: https://phrase.com
 description: Localization platform with translation management and strings management.
-hosting:
-  - FR
-  - IE
-  - US
+hosting: [FR, IE, US]
 dependencies:
   - org: aws
     role: hosting

@@ -1,9 +1,7 @@
 id: rws-tridion
 name: RWS Tridion
-categories:
-  - cms
-types:
-  - enterprise-cms
+categories: [cms]
+types: [enterprise-cms]
 kind: software
 operator: rws-holdings
 website: https://www.rws.com

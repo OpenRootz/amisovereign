@@ -1,11 +1,8 @@
 id: conga-cpq
 name: Conga CPQ
-brands:
-  - Conga Revenue
-categories:
-  - crm
-types:
-  - cpq
+brands: [Conga Revenue]
+categories: [crm]
+types: [cpq]
 kind: service
 operator: conga
 website: https://conga.com

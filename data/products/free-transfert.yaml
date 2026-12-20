@@ -1,9 +1,7 @@
 id: free-transfert
 name: Free Transfert
-categories:
-  - cloud-storage
-types:
-  - file-transfer
+categories: [cloud-storage]
+types: [file-transfer]
 kind: service
 operator: free-sas
 website: https://transfert.free.fr/upload

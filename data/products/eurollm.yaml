@@ -1,9 +1,7 @@
 id: eurollm
 name: EuroLLM
-categories:
-  - ai
-types:
-  - ai-models
+categories: [ai]
+types: [ai-models]
 kind: software
 website: https://eurollm.io
 description: Open European multilingual language models from a university and company consortium.

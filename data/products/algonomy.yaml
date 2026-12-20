@@ -1,11 +1,6 @@
 id: algonomy
 name: Algonomy
-brands:
-  - RichRelevance
-  - ADA Digital Experience Personalization
-  - Recommend
-  - Find
-  - Discover
+brands: [RichRelevance, ADA Digital Experience Personalization, Recommend, Find, Discover]
 categories: [site-search, ecommerce]
 types: [site-search, shop-upsell]
 kind: service

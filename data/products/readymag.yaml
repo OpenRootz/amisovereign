@@ -1,9 +1,7 @@
 id: readymag
 name: Readymag
-categories:
-  - site-builders
-types:
-  - site-builder
+categories: [site-builders]
+types: [site-builder]
 kind: service
 operator: readymag-inc
 website: https://readymag.com

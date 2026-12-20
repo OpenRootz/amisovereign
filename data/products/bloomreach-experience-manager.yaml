@@ -1,8 +1,6 @@
 id: bloomreach-experience-manager
 name: Bloomreach Experience Manager
-brands:
-  - Hippo CMS
-  - Bloomreach Experience
+brands: [Hippo CMS, Bloomreach Experience]
 categories: [cms]
 types: [enterprise-cms, cms]
 kind: software

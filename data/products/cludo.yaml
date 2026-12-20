@@ -6,9 +6,7 @@ kind: service
 operator: cludo-aps
 website: https://cludo.com
 description: AI-powered site search, summaries and analytics for websites.
-hosting:
-  - DE
-  - US
+hosting: [DE, US]
 dependencies:
   - org: aws
     role: hosting

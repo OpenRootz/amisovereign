@@ -1,14 +1,12 @@
 id: filestage
 name: Filestage
-categories:
-  - design
+categories: [fonts-media]
+types: [digital-assets]
 kind: service
 operator: filestage-gmbh
 website: https://filestage.io/
 description: Online proofing and approval platform for creative and marketing files.
-hosting:
-  - EU
-  - DE
+hosting: [EU, DE]
 hosting_mode: customer-choice
 dependencies:
   - org: aws

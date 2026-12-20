@@ -1,9 +1,7 @@
 id: traduora
 name: Traduora
-categories:
-  - translation
-types:
-  - translation-management
+categories: [translation]
+types: [translation-management]
 kind: software
 operator: ever-co-ltd
 website: https://traduora.co

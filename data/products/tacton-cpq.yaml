@@ -1,16 +1,13 @@
 id: tacton-cpq
 name: Tacton CPQ
-brands:
-  - Tacton
+brands: [Tacton]
 categories: [crm]
 types: [cpq, product-configurator]
 kind: service
 operator: tacton-systems-ab
 website: https://www.tacton.com
 description: CPQ and configuration software for manufacturers of configurable products.
-hosting:
-  - IE
-  - US
+hosting: [IE, US]
 dependencies:
   - org: aws
     role: hosting

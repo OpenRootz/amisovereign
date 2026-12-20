@@ -1,9 +1,7 @@
 id: localize
 name: Localize
-categories:
-  - cms
-types:
-  - site-translation
+categories: [cms]
+types: [site-translation]
 kind: service
 operator: localize-corporation
 website: https://localizejs.com

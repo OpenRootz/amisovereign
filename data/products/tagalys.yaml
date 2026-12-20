@@ -1,17 +1,12 @@
 id: tagalys
 name: Tagalys
-categories:
-  - site-search
-types:
-  - site-search
+categories: [site-search]
+types: [site-search]
 kind: service
 operator: tagalys-inc
 website: https://www.tagalys.com
 description: Hosted search, merchandising and recommendations for online shops.
-hosting:
-  - US
-  - GB
-  - IN
+hosting: [US, GB, IN]
 dependencies:
   - org: google
     role: hosting

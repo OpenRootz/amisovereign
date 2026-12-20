@@ -1,12 +1,8 @@
 id: enterworks
 name: EnterWorks
-brands:
-  - Precisely EnterWorks
-  - Winshuttle EnterWorks
-categories:
-  - product-data
-types:
-  - product-information
+brands: [Precisely EnterWorks, Winshuttle EnterWorks]
+categories: [product-data]
+types: [product-information]
 kind: service
 operator: precisely
 website: https://www.precisely.com/product/precisely-enterworks/enterworks

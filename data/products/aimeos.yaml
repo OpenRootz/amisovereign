@@ -1,9 +1,7 @@
 id: aimeos
 name: Aimeos
-categories:
-  - ecommerce
-types:
-  - online-shop
+categories: [ecommerce]
+types: [online-shop]
 kind: software
 operator: aimeos-gmbh
 website: https://aimeos.org

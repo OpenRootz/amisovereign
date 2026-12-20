@@ -1,9 +1,7 @@
 id: fast-simon
 name: Fast Simon
-categories:
-  - site-search
-types:
-  - site-search
+categories: [site-search]
+types: [site-search]
 kind: service
 operator: fast-simon-inc
 website: https://www.fastsimon.com

@@ -6,9 +6,7 @@ kind: service
 operator: nosto-solutions-oy
 website: https://www.nosto.com
 description: Commerce experience platform with personalisation, recommendations and product discovery.
-hosting:
-  - US
-  - AU
+hosting: [US, AU]
 dependencies:
   - org: aws
     role: hosting

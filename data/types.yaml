@@ -80,6 +80,7 @@ types:
   - { id: graphic-design, category: design, name: "Graphic design" }
   - { id: whiteboard, category: design, name: "Online whiteboards & diagrams" }
   - { id: presentations, category: design, name: "Presentations" }
+  - { id: flipbooks, category: design, name: "Digital flipbooks & catalogues" }
   # e-signature
   - { id: e-signature, category: e-signature, name: "Electronic signatures" }
   - { id: contract-management, category: e-signature, name: "Contract lifecycle management" }

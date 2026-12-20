@@ -1,9 +1,7 @@
 id: ordway
 name: Ordway
-categories:
-  - billing
-types:
-  - subscription-billing
+categories: [billing]
+types: [subscription-billing]
 kind: service
 operator: ordway-labs-inc
 website: https://ordwaylabs.com

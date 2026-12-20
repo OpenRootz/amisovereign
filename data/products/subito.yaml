@@ -1,9 +1,7 @@
 id: subito
 name: Subito
-categories:
-  - marketplaces
-types:
-  - marketplace
+categories: [marketplaces]
+types: [marketplace]
 kind: service
 operator: subito-it-srl
 website: https://www.subito.it/

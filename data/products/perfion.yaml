@@ -1,9 +1,7 @@
 id: perfion
 name: Perfion
-categories:
-  - product-data
-types:
-  - product-information
+categories: [product-data]
+types: [product-information]
 kind: service
 operator: boyum-it-solutions
 website: https://perfion.boyum-solutions.com

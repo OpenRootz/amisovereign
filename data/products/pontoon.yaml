@@ -1,9 +1,7 @@
 id: pontoon
 name: Pontoon
-categories:
-  - translation
-types:
-  - translation-management
+categories: [translation]
+types: [translation-management]
 kind: software
 operator: mozilla-foundation
 website: https://pontoon.mozilla.org

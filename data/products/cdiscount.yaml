@@ -1,9 +1,7 @@
 id: cdiscount
 name: Cdiscount
-categories:
-  - marketplaces
-types:
-  - marketplace
+categories: [marketplaces]
+types: [marketplace]
 kind: service
 operator: cdiscount
 website: https://www.cdiscount.com/

@@ -1,9 +1,7 @@
 id: vendavo
 name: Vendavo
-categories:
-  - crm
-types:
-  - cpq
+categories: [crm]
+types: [cpq]
 kind: service
 operator: vendavo
 website: https://www.vendavo.com

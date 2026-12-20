@@ -1,9 +1,7 @@
 id: allegro
 name: Allegro
-categories:
-  - marketplaces
-types:
-  - marketplace
+categories: [marketplaces]
+types: [marketplace]
 kind: service
 operator: allegro-sp-z-o-o
 website: https://allegro.pl/

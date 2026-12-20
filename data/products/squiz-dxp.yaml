@@ -1,9 +1,7 @@
 id: squiz-dxp
 name: Squiz DXP
-categories:
-  - cms
-types:
-  - enterprise-cms
+categories: [cms]
+types: [enterprise-cms]
 kind: service
 operator: squiz-pty
 website: https://www.squiz.net

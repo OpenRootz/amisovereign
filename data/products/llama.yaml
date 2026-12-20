@@ -1,9 +1,7 @@
 id: llama
 name: Llama
-categories:
-  - ai
-types:
-  - ai-models
+categories: [ai]
+types: [ai-models]
 kind: software
 operator: meta-platforms
 website: https://www.llama.com

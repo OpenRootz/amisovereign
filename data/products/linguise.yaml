@@ -1,15 +1,12 @@
 id: linguise
 name: Linguise
-categories:
-  - cms
-types:
-  - site-translation
+categories: [cms]
+types: [site-translation]
 kind: service
 operator: dxt-one-llc
 website: https://www.linguise.com
 description: Website translation service combining machine translation with a hosted translation cache.
-hosting:
-  - US
+hosting: [US]
 dependencies:
   - org: linode
     role: hosting

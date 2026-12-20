@@ -1,15 +1,12 @@
 id: locize
 name: Locize
-categories:
-  - translation
-types:
-  - translation-management
+categories: [translation]
+types: [translation-management]
 kind: service
 operator: inweso-gmbh
 website: https://www.locize.com
 description: Translation management and delivery service for i18next.
-hosting:
-  - IE
+hosting: [IE]
 dependencies:
   - org: aws
     role: hosting

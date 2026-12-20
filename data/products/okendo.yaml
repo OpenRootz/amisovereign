@@ -7,8 +7,7 @@ kind: service
 operator: okendo-pty-ltd
 website: https://www.okendo.io
 description: Customer reviews, loyalty and referral platform for Shopify stores.
-hosting:
-  - US
+hosting: [US]
 dependencies:
   - org: aws
     role: hosting

@@ -1,9 +1,7 @@
 id: smartling
 name: Smartling
-categories:
-  - translation
-types:
-  - translation-management
+categories: [translation]
+types: [translation-management]
 kind: service
 operator: smartling-inc
 website: https://www.smartling.com

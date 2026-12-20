@@ -1,9 +1,7 @@
 id: akeneo
 name: Akeneo
-categories:
-  - product-data
-types:
-  - product-information
+categories: [product-data]
+types: [product-information]
 kind: service
 operator: akeneo-sas
 website: https://www.akeneo.com
@@ -20,8 +18,7 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
-related:
-  - akeneo-pim-community
+related: [akeneo-pim-community]
 notes: The security page says production environments are hosted on Google Cloud Platform and backups are replicated across multiple regions, without naming them. The privacy policy says user personal data
   is processed within the EEA whenever possible.
 sources:

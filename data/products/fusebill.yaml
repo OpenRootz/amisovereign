@@ -1,11 +1,8 @@
 id: fusebill
 name: Fusebill
-brands:
-  - Stax Bill
-categories:
-  - billing
-types:
-  - subscription-billing
+brands: [Stax Bill]
+categories: [billing]
+types: [subscription-billing]
 kind: service
 operator: fusebill-inc
 website: https://staxbill.com

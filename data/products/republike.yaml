@@ -1,9 +1,7 @@
 id: republike
 name: Republike
-categories:
-  - social
-types:
-  - social-network
+categories: [social]
+types: [social-network]
 kind: service
 operator: republike
 website: https://www.republike.io

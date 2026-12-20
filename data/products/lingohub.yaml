@@ -1,15 +1,12 @@
 id: lingohub
 name: Lingohub
-categories:
-  - translation
-types:
-  - translation-management
+categories: [translation]
+types: [translation-management]
 kind: service
 operator: lingohub-gmbh
 website: https://lingohub.com
 description: Software localization and translation management platform.
-hosting:
-  - IE
+hosting: [IE]
 dependencies:
   - org: aws
     role: hosting

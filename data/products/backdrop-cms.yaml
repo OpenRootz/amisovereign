@@ -1,9 +1,7 @@
 id: backdrop-cms
 name: Backdrop CMS
-categories:
-  - cms
-types:
-  - cms
+categories: [cms]
+types: [cms]
 kind: software
 operator: software-freedom-conservancy
 website: https://backdropcms.org

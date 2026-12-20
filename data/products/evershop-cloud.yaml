@@ -1,9 +1,7 @@
 id: evershop-cloud
 name: EverShop Cloud
-categories:
-  - ecommerce
-types:
-  - online-shop
+categories: [ecommerce]
+types: [online-shop]
 kind: service
 operator: evershop-llc
 website: https://evershop.io
@@ -14,8 +12,7 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-related:
-  - evershop
+related: [evershop]
 notes: "Operated by EverShop LLC (Delaware, United States) per the terms of service. The privacy policy and terms name no storage location or hosting provider; the privacy policy says data may be transferred and processed in different jurisdictions. The EverShop Cloud page says stores are hosted on fully managed infrastructure run by the EverShop team, without naming a provider or location."
 sources:
   - url: https://evershop.io/

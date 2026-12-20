@@ -1,16 +1,13 @@
 id: bureau-works
 name: Bureau Works
-brands:
-  - wxrks
+brands: [wxrks]
 categories: [translation]
 types: [cat-tools]
 kind: service
 operator: bureau-translations-inc
 website: https://wxrks.com
 description: Translation management platform for enterprises and translation agencies.
-hosting:
-  - IE
-  - US
+hosting: [IE, US]
 hosting_mode: customer-choice
 dependencies:
   - org: aws

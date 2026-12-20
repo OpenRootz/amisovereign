@@ -1,9 +1,7 @@
 id: empathy-co
 name: Empathy.co
-categories:
-  - site-search
-types:
-  - site-search
+categories: [site-search]
+types: [site-search]
 kind: service
 operator: empathy-systems-corporation-slu
 website: https://empathy.co

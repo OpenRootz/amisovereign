@@ -1,9 +1,7 @@
 id: ordoro
 name: Ordoro
-categories:
-  - product-data
-types:
-  - order-management
+categories: [product-data]
+types: [order-management]
 kind: service
 operator: ordoro-inc
 website: https://www.ordoro.com

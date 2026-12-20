@@ -1,7 +1,6 @@
 id: trados-enterprise
 name: Trados Enterprise
-brands:
-  - RWS Language Cloud
+brands: [RWS Language Cloud]
 categories: [translation]
 types: [cat-tools]
 kind: service

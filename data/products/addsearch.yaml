@@ -6,9 +6,7 @@ kind: service
 operator: addsearch-oy
 website: https://www.addsearch.com
 description: Hosted site search for websites and shops.
-hosting:
-  - US
-  - EU
+hosting: [US, EU]
 hosting_mode: customer-choice
 dependencies: []
 encryption: at-rest

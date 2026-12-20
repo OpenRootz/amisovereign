@@ -1,15 +1,12 @@
 id: qwice
 name: Qwice
-categories:
-  - social
-types:
-  - social-network
+categories: [social]
+types: [social-network]
 kind: service
 operator: qwice-sas
 website: https://qwice.com
 description: French social network for discussion between differing opinions, with groups and a reputation score.
-hosting:
-  - FR
+hosting: [FR]
 dependencies: []
 encryption: unknown
 open_source: none

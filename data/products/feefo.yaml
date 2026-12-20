@@ -1,9 +1,7 @@
 id: feefo
 name: Feefo
-categories:
-  - reviews
-types:
-  - customer-reviews
+categories: [reviews]
+types: [customer-reviews]
 kind: service
 operator: feefo-holdings-limited
 website: https://www.feefo.com

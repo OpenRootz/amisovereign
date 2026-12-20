@@ -1,9 +1,7 @@
 id: monetate
 name: Monetate
-categories:
-  - ecommerce
-types:
-  - shop-upsell
+categories: [ecommerce]
+types: [shop-upsell]
 kind: service
 operator: monetate-inc
 website: https://monetate.com

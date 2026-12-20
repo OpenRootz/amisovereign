@@ -1,9 +1,7 @@
 id: opensuse-leap
 name: openSUSE Leap
-categories:
-  - devices
-types:
-  - desktop-os
+categories: [devices]
+types: [desktop-os]
 kind: software
 website: https://www.opensuse.org/
 description: Community Linux distribution for desktops and servers, released as openSUSE Leap.

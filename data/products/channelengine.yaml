@@ -1,9 +1,7 @@
 id: channelengine
 name: ChannelEngine
-categories:
-  - product-data
-types:
-  - product-feeds
+categories: [product-data]
+types: [product-feeds]
 kind: service
 operator: channelengine-com-bv
 website: https://www.channelengine.com

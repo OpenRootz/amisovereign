@@ -1,15 +1,12 @@
 id: transifex
 name: Transifex
-categories:
-  - translation
-types:
-  - translation-management
+categories: [translation]
+types: [translation-management]
 kind: service
 operator: xtm-international-ltd
 website: https://www.transifex.com
 description: Software localization and translation management platform, now part of XTM.
-hosting:
-  - IE
+hosting: [IE]
 dependencies:
   - org: aws
     role: hosting

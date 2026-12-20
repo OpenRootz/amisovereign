@@ -13,8 +13,7 @@ open_source: open-core
 license: MIT
 self_hostable: true
 data_export: open-format
-related:
-  - meilisearch-cloud
+related: [meilisearch-cloud]
 notes: The community edition is MIT licensed; the vendor also offers enterprise features and a hosted cloud edition.
 sources:
   - url: https://www.meilisearch.com/privacy-policy

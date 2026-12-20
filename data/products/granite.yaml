@@ -1,9 +1,7 @@
 id: granite
 name: Granite
-categories:
-  - ai
-types:
-  - ai-models
+categories: [ai]
+types: [ai-models]
 kind: software
 operator: ibm
 website: https://www.ibm.com/granite

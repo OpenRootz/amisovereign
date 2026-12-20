@@ -6,22 +6,7 @@ kind: service
 operator: zilliz-inc
 website: https://zilliz.com
 description: Managed Milvus vector database service.
-hosting:
-  - US
-  - CA
-  - DE
-  - IE
-  - GB
-  - SE
-  - NL
-  - FR
-  - JP
-  - SG
-  - KR
-  - HK
-  - TH
-  - AU
-  - IN
+hosting: [US, CA, DE, IE, GB, SE, NL, FR, JP, SG, KR, HK, TH, AU, IN]
 hosting_mode: customer-choice
 dependencies:
   - org: aws
@@ -49,8 +34,7 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
-related:
-  - milvus
+related: [milvus]
 notes: The documentation says Zilliz Cloud is available on AWS, Google Cloud and Microsoft Azure; regional availability varies by deployment option.
 sources:
   - url: https://docs.zilliz.com/docs/cloud-providers-and-regions

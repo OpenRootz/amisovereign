@@ -1,7 +1,6 @@
 id: dynamicweb
 name: Dynamicweb
-brands:
-  - Truvio Commerce
+brands: [Truvio Commerce]
 categories: [cms, ecommerce]
 types: [cms, enterprise-shop]
 kind: software

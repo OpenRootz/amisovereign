@@ -6,10 +6,7 @@ kind: service
 operator: saleor-commerce
 website: https://saleor.io
 description: Hosted edition of Saleor run by Saleor Commerce.
-hosting:
-  - IE
-  - FR
-  - US
+hosting: [IE, FR, US]
 dependencies:
   - org: aws
     role: hosting
@@ -28,8 +25,7 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-related:
-  - saleor
+related: [saleor]
 notes: "Customers choose a region on creation: Ireland or N. Virginia as primary, with France or Ohio as the secondary disaster-recovery region."
 sources:
   - url: https://docs.saleor.io/cloud/regions

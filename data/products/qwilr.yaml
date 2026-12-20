@@ -6,8 +6,7 @@ kind: service
 operator: qwilr-pty-ltd
 website: https://qwilr.com
 description: Web-based proposal, quote and sales document software.
-hosting:
-  - AU
+hosting: [AU]
 dependencies: []
 encryption: at-rest
 open_source: none

@@ -1,9 +1,7 @@
 id: lingotek
 name: Lingotek
-categories:
-  - translation
-types:
-  - translation-management
+categories: [translation]
+types: [translation-management]
 kind: service
 operator: lingotek
 website: https://lingotek.com

@@ -1,11 +1,8 @@
 id: searchspring
 name: Searchspring
-brands:
-  - Athos Commerce
-categories:
-  - site-search
-types:
-  - site-search
+brands: [Athos Commerce]
+categories: [site-search]
+types: [site-search]
 kind: service
 operator: b7-interactive-llc
 website: https://athoscommerce.com

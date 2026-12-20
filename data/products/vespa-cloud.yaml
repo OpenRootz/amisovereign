@@ -6,18 +6,7 @@ kind: service
 operator: vespa-ai-as
 website: https://cloud.vespa.ai
 description: Managed Vespa service on AWS and GCP.
-hosting:
-  - US
-  - CA
-  - IE
-  - GB
-  - FR
-  - SE
-  - FI
-  - DE
-  - NL
-  - IN
-  - JP
+hosting: [US, CA, IE, GB, FR, SE, FI, DE, NL, IN, JP]
 hosting_mode: customer-choice
 dependencies:
   - org: aws
@@ -38,8 +27,7 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
-related:
-  - vespa
+related: [vespa]
 notes: The zones page lists production zones by region identifier only; the countries are derived from those identifiers, with AWS's availability zone ID table mapping the AWS ones to countries.
 sources:
   - url: https://docs.vespa.ai/en/cloud/zones.html

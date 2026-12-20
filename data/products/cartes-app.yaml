@@ -1,15 +1,12 @@
 id: cartes-app
 name: Cartes.app
-categories:
-  - maps
-types:
-  - navigation
+categories: [maps]
+types: [navigation]
 kind: service
 operator: menoz-sas
 website: https://cartes.app
 description: Open-source web map and route planner based on OpenStreetMap data.
-hosting:
-  - FR
+hosting: [FR]
 dependencies:
   - org: scaleway
     role: hosting

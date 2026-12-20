@@ -6,8 +6,7 @@ kind: service
 operator: feedonomics-holdings
 website: https://feedonomics.com
 description: "Product data feed management service for publishing listings to advertising, marketplace and AI channels."
-hosting:
-  - US
+hosting: [US]
 dependencies:
   - org: google
     role: hosting

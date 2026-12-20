@@ -12,8 +12,7 @@ encryption: unknown
 open_source: none
 self_hostable: true
 data_export: unknown
-related:
-  - sitevision-cloud
+related: [sitevision-cloud]
 sources:
   - url: https://sitevision.net/sv/
     updated_at: "2026-12-17"

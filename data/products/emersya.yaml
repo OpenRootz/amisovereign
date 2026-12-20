@@ -6,8 +6,7 @@ kind: service
 operator: emersya-sas
 website: https://emersya.com
 description: 3D and augmented reality product configurator platform.
-hosting:
-  - EEA
+hosting: [EEA]
 dependencies: []
 encryption: at-rest
 open_source: none

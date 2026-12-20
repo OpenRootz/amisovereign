@@ -1,9 +1,7 @@
 id: contentserv
 name: Contentserv
-categories:
-  - product-data
-types:
-  - product-information
+categories: [product-data]
+types: [product-information]
 kind: service
 operator: centric-software
 website: https://www.contentserv.com

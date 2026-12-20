@@ -6,8 +6,7 @@ kind: service
 operator: lionbridge-technologies
 website: https://gengo.com
 description: Crowdsourced human translation service with an API.
-hosting:
-  - US
+hosting: [US]
 dependencies: []
 encryption: at-rest
 open_source: none

@@ -1,9 +1,7 @@
 id: strikingly
 name: Strikingly
-categories:
-  - site-builders
-types:
-  - site-builder
+categories: [site-builders]
+types: [site-builder]
 kind: service
 operator: strikingly-inc
 website: https://www.strikingly.com

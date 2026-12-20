@@ -1,9 +1,7 @@
 id: kontent-ai
 name: Kontent.ai
-categories:
-  - cms
-types:
-  - headless-cms
+categories: [cms]
+types: [headless-cms]
 kind: service
 operator: kontent-s-r-o
 website: https://kontent.ai

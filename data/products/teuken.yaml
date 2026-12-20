@@ -1,9 +1,7 @@
 id: teuken
 name: Teuken
-categories:
-  - ai
-types:
-  - ai-models
+categories: [ai]
+types: [ai-models]
 kind: software
 operator: fraunhofer-gesellschaft
 website: https://opengpt-x.de/en/

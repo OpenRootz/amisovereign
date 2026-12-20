@@ -6,8 +6,7 @@ kind: service
 operator: gridly-ab
 website: https://www.gridly.com
 description: Spreadsheet-style content and data platform offered as a hosted service.
-hosting:
-  - DE
+hosting: [DE]
 dependencies:
   - org: aws
     role: hosting

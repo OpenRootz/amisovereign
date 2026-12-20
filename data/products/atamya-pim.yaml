@@ -1,12 +1,8 @@
 id: atamya-pim
 name: ATAMYA PIM
-brands:
-  - eggheads
-  - ATAMYA Product Cloud
-categories:
-  - product-data
-types:
-  - product-information
+brands: [eggheads, ATAMYA Product Cloud]
+categories: [product-data]
+types: [product-information]
 kind: service
 operator: atamya-gmbh
 website: https://www.atamya.com

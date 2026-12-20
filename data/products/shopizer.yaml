@@ -1,9 +1,7 @@
 id: shopizer
 name: Shopizer
-categories:
-  - ecommerce
-types:
-  - online-shop
+categories: [ecommerce]
+types: [online-shop]
 kind: software
 website: https://www.shopizer.com
 description: Java open-source e-commerce platform.

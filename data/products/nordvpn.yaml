@@ -1,9 +1,7 @@
 id: nordvpn
 name: NordVPN
-categories:
-  - vpn
-types:
-  - consumer-vpn
+categories: [vpn]
+types: [consumer-vpn]
 kind: service
 operator: nordvpn-sa
 website: https://nordvpn.com

@@ -1,9 +1,7 @@
 id: pipe17
 name: Pipe17
-categories:
-  - product-data
-types:
-  - order-management
+categories: [product-data]
+types: [order-management]
 kind: service
 operator: pipe17-inc
 website: https://www.pipe17.com

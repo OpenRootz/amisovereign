@@ -1,9 +1,7 @@
 id: olmo
 name: OLMo
-categories:
-  - ai
-types:
-  - ai-models
+categories: [ai]
+types: [ai-models]
 kind: software
 operator: allen-institute-for-ai
 website: https://allenai.org/olmo

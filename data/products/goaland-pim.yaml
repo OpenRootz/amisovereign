@@ -1,11 +1,8 @@
 id: goaland-pim
 name: Goaland PIM
-brands:
-  - Goaland
-categories:
-  - product-data
-types:
-  - product-information
+brands: [Goaland]
+categories: [product-data]
+types: [product-information]
 kind: service
 operator: goaland-france
 website: https://www.goaland.com

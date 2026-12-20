@@ -1,9 +1,7 @@
 id: pharia
 name: Pharia
-categories:
-  - ai
-types:
-  - ai-models
+categories: [ai]
+types: [ai-models]
 kind: software
 operator: aleph-alpha-gmbh
 website: https://aleph-alpha.com

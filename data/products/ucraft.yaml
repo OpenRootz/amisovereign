@@ -1,9 +1,7 @@
 id: ucraft
 name: Ucraft
-categories:
-  - site-builders
-types:
-  - site-builder
+categories: [site-builders]
+types: [site-builder]
 kind: service
 operator: soft-construct-llc
 website: https://www.ucraft.com

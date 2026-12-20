@@ -1,8 +1,6 @@
 id: searchstax
 name: SearchStax
-brands:
-  - SearchStax Managed Search
-  - SearchStax Site Search
+brands: [SearchStax Managed Search, SearchStax Site Search]
 categories: [cloud, site-search]
 types: [search-engine, website-search]
 kind: service

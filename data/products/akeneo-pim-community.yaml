@@ -1,9 +1,7 @@
 id: akeneo-pim-community
 name: Akeneo PIM Community Edition
-categories:
-  - product-data
-types:
-  - product-information
+categories: [product-data]
+types: [product-information]
 kind: software
 operator: akeneo-sas
 website: https://www.akeneo.com
@@ -15,8 +13,7 @@ open_source: open-core
 license: OSL-3.0
 self_hostable: true
 data_export: open-format
-related:
-  - akeneo
+related: [akeneo]
 notes: The Community Edition is released under the Open Software License 3.0; the enterprise and cloud editions are proprietary.
 sources:
   - url: https://github.com/akeneo/pim-community-dev

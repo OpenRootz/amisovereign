@@ -1,9 +1,7 @@
 id: seobility
 name: Seobility
-categories:
-  - social-media
-types:
-  - seo-tools
+categories: [social-media]
+types: [seo-tools]
 kind: service
 operator: seobility-gmbh
 website: https://www.seobility.net/en/
