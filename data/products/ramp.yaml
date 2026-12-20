@@ -18,6 +18,16 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Ramp for Government (RampGov)"
+    scope: edition
+    level: Class A
+    since: 2026-12-10
+    reference: "FR2516072131"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2516072131/
+        updated_at: 2026-12-20
 notes: "The trust centre lists Amazon Web Services under Infrastructure, with no region. Sub-processors are listed with locations, mostly United States (Duffel Technology Ltd. listed as EU), but those are provider locations, not a statement of where Ramp stores customer data. The security page and the Glass security article state no storage location ('Content stored in Glass' gives no place). The privacy policy says personal data 'may be transferred to, processed, used, handled, and stored in the United States and other jurisdictions', which is a possibility, not a storage location. The AWS dependency is recorded; hosting is not recorded."
 sources:
   - url: https://ramp.com/security

@@ -18,6 +18,13 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: open-format
+assurance:
+  - scheme: hds
+    service: "INTERCOM, INC.: activities 1 (physical sites), 2 (hardware), 3 (virtual infrastructure), 4 (hosting platform), 6 (backup)"
+    scope: part
+    sources:
+      - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+        updated_at: 2026-12-20
 notes: "Regional Data Hosting (US, EU, Australia on AWS) is limited to new workspaces on Advanced and Expert plans on contract; other workspaces are hosted in the US. Exceptions leave the region (billing, admin/support, usage metadata; Australian email routed via the US). Contacts and companies export as CSV; conversation data via API or S3 JSON export. Sub-processor list is not covered by the cited sources, so other dependencies are unrecorded."
 sources:
   - url: https://www.intercom.com/legal/privacy

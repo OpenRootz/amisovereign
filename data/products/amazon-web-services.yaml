@@ -14,6 +14,86 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "AWS GovCloud"
+    scope: edition
+    level: Class D
+    since: 2016-06-21
+    reference: "F1603047866"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/F1603047866/
+        updated_at: 2026-12-20
+  - scheme: fedramp
+    service: "AWS US East/West"
+    scope: part
+    level: Class C
+    since: 2013-05-01
+    reference: "AGENCYAMAZONEW"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/AGENCYAMAZONEW/
+        updated_at: 2026-12-20
+  - scheme: ismap
+    service: "Amazon Web Services"
+    scope: product
+    reference: "C21-0008-2"
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "23 listed services, among them Amazon Database Services, Amazon Networking & Content Delivery Services and Amazon Developers Tools Services"
+    scope: part
+    level: Level 2
+    since: 2025-06-23
+    until: 2028-06-23
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "Amazon Web Services"
+    scope: product
+    level: Alta
+    since: 2025-05-23
+    until: 2027-03-23
+    reference: "B0251"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/65a814aa-49d9-4e43-9752-2c636013648e/download
+        updated_at: 2026-12-20
+  - scheme: c5
+    service: 183 services in scope, incl. Amazon EC2, Amazon S3, Amazon RDS, Amazon Bedrock, AWS Lambda; regions Frankfurt, Ireland, London, Milan, Paris, Stockholm, Spain, Zurich and Singapore
+    scope: part
+    level: Type 2
+    audited:
+      from: 2024-10-01
+      to: 2025-09-30
+    sources:
+      - url: https://aws.amazon.com/blogs/security/aws-achieves-2025-c5-type-2-attestation-report-with-183-services-in-scope
+        updated_at: 2026-12-20
+      - url: https://aws.amazon.com/compliance/services-in-scope/C5/
+        updated_at: 2026-12-20
+  - scheme: hcf
+    service: Cloud Service offering (Australian Regions)
+    scope: part
+    level: Strategic
+    sources:
+      - url: https://www.hostingcertification.gov.au/certified-service-providers
+        updated_at: 2026-11-18
+  - scheme: csap
+    service: Cloud computing services in the AWS Seoul Region (low-grade IaaS, group C)
+    scope: part
+    level: Low-grade IaaS
+    since: 2025-03-28
+    until: 2030-03-27
+    reference: CSAP-2025-014
+    sources:
+      - url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
+        updated_at: 2026-12-20
+  - scheme: hds
+    service: "AMAZON WEB SERVICES INC: all six hosting activities"
+    scope: part
+    sources:
+      - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+        updated_at: 2026-12-20
 notes: Country list is approximate, taken from the countries with SES regional endpoints (AWS documents about 39 regions). Mainland China regions are operated separately by AWS China (Sinnet/NWCD) and are not included. AWS's sub-processor page names AMCS LLC (USA) as seller and provider of AWS services for all customers except those in Singapore (AMCS SG Private Limited). This may matter for the contracting entity and is not covered here.
 sources:
   - url: https://aws.amazon.com/compliance/sub-processors/

@@ -14,6 +14,34 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: ens
+    service: "Dynamics 365 Commerce"
+    scope: product
+    level: Alta
+    since: 2026-04-24
+    until: 2028-04-24
+    reference: "B0314"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/d4879a14-5970-40f8-ba9d-3d5b7f1fde89/download
+        updated_at: 2026-12-20
+  - scheme: ismap
+    service: Microsoft Azure, Dynamics 365, and Other Online Services
+    scope: product
+    renewal_pending: true
+    reference: C21-0012-2
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
+  - scheme: fedramp
+    service: Dynamics 365 Commerce
+    scope: part
+    level: Class D
+    since: 2019-05-03
+    reference: F1209051525
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/F1209051525/
+        updated_at: 2026-12-20
 notes: "Microsoft stores Dynamics 365 customer data at rest in the macro-region geography the customer selects. Commerce headquarters runs on the finance and operations platform, whose deployment page lists the geographies United States, Europe, France, Norway, South Africa, Switzerland and United Arab Emirates. Each cloud Commerce Scale Unit is placed in an Azure datacentre the customer selects and synchronises with headquarters. Brazil South data may be replicated to South Central US for disaster recovery."
 sources:
   - url: https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/deployment/deployment-options-geo

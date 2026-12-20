@@ -13,6 +13,25 @@ encryption: at-rest
 open_source: none
 self_hostable: true
 data_export: unknown
+assurance:
+  - scheme: ens
+    service: "Dynamics 365 Business Central"
+    scope: product
+    level: Alta
+    since: 2026-04-24
+    until: 2028-04-24
+    reference: "B0314"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/d4879a14-5970-40f8-ba9d-3d5b7f1fde89/download
+        updated_at: 2026-12-20
+  - scheme: ismap
+    service: Microsoft Azure, Dynamics 365, and Other Online Services
+    scope: product
+    renewal_pending: true
+    reference: C21-0012-2
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
 notes: "Data location is set by the environment localization, which maps to an Azure geography (Microsoft Learn). The Learn country and regional availability page maps each localization to an Azure geography (for example Europe, Australia, South Africa) and says environment databases are deployed there, but it gives geographies rather than countries. EU and EFTA localizations are inside the EU Data Boundary. Business Central online uses Azure Front Door, which is outside the EU Data Boundary, and is available in 21 Azure regions. Copilot prompts can be processed outside the environment geography where Azure OpenAI is hosted. The privacy FAQ gives no storage country or region for customer data, and the general Microsoft Online Services list is not Business Central-specific, so hosting is not recorded and Microsoft is listed as a front-door (cdn) dependency only. Also available as an on-premises deployment. Microsoft 365 app certification does not cover this product."
 sources:
   - url: https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/security/privacyfaq

@@ -13,6 +13,17 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: acn
+    service: "Cubbit DS3 Cloud"
+    scope: product
+    level: Level 1
+    since: 2025-07-15
+    until: 2028-07-15
+    reference: "SA-5825"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
 notes: "Data is encrypted and spread over several sites. The homepage says customers choose where their data lives, but names no countries. The pricing page says data is stored in partners' certified data centres in the EU or the UK, in the region(s) the customer selects. The privacy policy, which covers the company's own processing, says data is stored mainly in Italy or otherwise within the EU and the EEA."
 sources:
   - url: https://www.cubbit.io/legal/privacy-policy

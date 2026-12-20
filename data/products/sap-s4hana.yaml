@@ -32,6 +32,102 @@ encryption: at-rest
 open_source: none
 self_hostable: true
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "SAP NS2 Cloud Intelligent Enterprise"
+    scope: edition
+    level: Class C
+    since: 2017-11-13
+    reference: "FR1719841002"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR1719841002/
+        updated_at: 2026-12-20
+  - scheme: ismap
+    service: "SAP Cloud ERP Private"
+    scope: part
+    reference: "C23-0061-2"
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "SAP S/4HANA Cloud, Private Edition on AWS"
+    scope: part
+    level: Level 1
+    since: 2025-06-16
+    until: 2028-06-16
+    reference: "SA-6397"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "SAP S/4HANA Cloud, Private Edition on Azure"
+    scope: part
+    level: Level 1
+    since: 2025-06-16
+    until: 2028-06-16
+    reference: "SA-6398"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "SAP S/4HANA Cloud, Private Edition on GCP"
+    scope: part
+    level: Level 1
+    since: 2025-06-16
+    until: 2028-06-16
+    reference: "SA-6399"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "SAP S/4HANA Cloud Public Edition on Azure"
+    scope: part
+    level: Level 1
+    since: 2026-01-05
+    until: 2029-01-05
+    reference: "SA-7192"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "RISE with SAP S/4HANA Cloud, Private Edition"
+    scope: part
+    level: Alta
+    since: 2025-04-07
+    until: 2027-04-07
+    reference: "B0252"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/2cc437bd-0547-43b1-b2bc-8281c897bdf8/download
+        updated_at: 2026-12-20
+  - scheme: c5
+    service: "SAP Enterprise Cloud Services: SAP Cloud ERP Private and RISE with SAP S/4HANA Cloud, Private Edition"
+    scope: part
+    level: Type 2
+    audited:
+      from: 2025-04-01
+      to: 2026-03-31
+    sources:
+      - url: https://www.sap.com/about/trust-center/certification-compliance/sap-enterprise-cloud-services-c5-2026.html
+        updated_at: 2026-12-20
+  - scheme: c5
+    service: "SAP Enterprise Management: SAP S/4HANA Cloud Public Edition"
+    scope: part
+    level: Type 2
+    audited:
+      from: 2025-04-01
+      to: 2026-03-31
+    sources:
+      - url: https://www.sap.com/about/trust-center/certification-compliance/sap-enterprise-management-c5-2026.html
+        updated_at: 2026-12-20
+  - scheme: fedramp
+    service: "SAP NS2 DoD Cloud Intelligent Enterprise (DD-CIE): SAP S/4HANA Cloud Private Edition"
+    scope: edition
+    level: Class C
+    since: 2017-06-13
+    reference: F1602257856
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/F1602257856/
+        updated_at: 2026-12-20
 notes: "Self-hosting is possible: on-premise and private-cloud editions exist (RISE Private Edition on hyperscalers or customer DC). SAP's list of data centers for cloud services (v.9, 2026) is a per-service PDF, and hosting countries for S/4HANA Cloud are not recorded. For some SAP cloud services the customer can select the data center during implementation; this is not confirmed for S/4HANA Cloud. The S/4HANA sub-processor list is published behind an SAP support login. Dependencies are the hyperscalers named in SAP's reports, not a per-tenant mapping."
 sources:
   - url: https://web.archive.org/web/20260930062942/https://www.sap.com/about/trust-center/data-center.html

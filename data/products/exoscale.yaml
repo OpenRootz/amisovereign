@@ -13,6 +13,20 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: hds
+    service: "AKENES: activities 1 (physical sites), 2 (hardware), 3 (virtual infrastructure), 4 (hosting platform), 6 (backup)"
+    scope: part
+    sources:
+      - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+        updated_at: 2026-12-20
+  - scheme: c5
+    service: Exoscale cloud services
+    scope: product
+    level: Type 2
+    sources:
+      - url: https://www.exoscale.com/compliance/bsi-c5/
+        updated_at: 2026-12-20
 notes: "The homepage says 'Teams can choose the exact zone where their data lives, and data stays within that jurisdiction unless explicitly moved' and lists zones in Switzerland, Austria, Germany, Bulgaria, Croatia and Spain. The data processing addendum names Aiven Oy (Helsinki, Finland) as sub-processor for managed database instances."
 sources:
   - url: https://www.exoscale.com/

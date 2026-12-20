@@ -21,6 +21,16 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Snyk for Government"
+    scope: edition
+    level: Class C
+    since: 2025-04-07
+    reference: "FR2230451369"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2230451369/
+        updated_at: 2026-12-20
 notes: "US, EU (Frankfurt) and AU regions; non-US residency reportedly requires an Enterprise plan. Default US tenant appears to run on Google Cloud."
 sources:
   - url: https://snyk.io/policies/subprocessors/

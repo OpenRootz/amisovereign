@@ -14,6 +14,32 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: seal
+    service: "Scaleway, infrastructure and platform services"
+    scope: part
+    level: SEAL-3
+    since: 2026-04-13
+    sources:
+      - url: https://commission.europa.eu/news-and-media/news/commission-advances-cloud-sovereignty-through-strategic-procurement-2026-04-17_en
+        updated_at: 2026-12-20
+      - url: https://ted.europa.eu/en/notice/-/detail/416669-2026
+        updated_at: 2026-12-20
+  - scheme: secnumcloud
+    service: Scaleway Cloud
+    scope: part
+    since: 2026-12-04
+    until: 2029-12-04
+    reference: "4358"
+    sources:
+      - url: https://messervices.cyber.gouv.fr/visas/catalogue-produits-services-profils-de-protection-sites-certifies-qualifies-agrees-anssi.pdf
+        updated_at: 2026-12-20
+  - scheme: hds
+    service: "SCALEWAY: activities 1 (physical sites), 2 (hardware), 3 (virtual infrastructure), 4 (hosting platform), 5 (administration and operation)"
+    scope: part
+    sources:
+      - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+        updated_at: 2026-12-20
 notes: "Paris-area sites are documented on Wikipedia. Scaleway's product availability page lists the regions Paris, Amsterdam and Warsaw, plus a Milan availability zone (MIL1). Dependencies are not recorded."
 sources:
   - url: https://en.wikipedia.org/wiki/Scaleway

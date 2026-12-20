@@ -24,6 +24,16 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Valimail Enforce Platform"
+    scope: product
+    level: Class B LI-SaaS
+    since: 2018-08-02
+    reference: "FR1817874315"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR1817874315/
+        updated_at: 2026-12-20
 notes: "The Valimail data processing addendum says physical and environmental controls for customer data are managed by Amazon Web Services and Microsoft Azure, with no regions named, so both are recorded as dependencies and hosting is not recorded. The addendum also says Valimail uses unnamed cloud infrastructure providers, says the sub-processor list is available upon request, and gives the importer as Valimail Inc., Boulder, Colorado (a company address, not a storage location). Valimail says it operates as a dedicated DigiCert business unit (DigiCert acquired Valimail). Valimail's own legal entity and HQ are not stated."
 sources:
   - url: https://www.valimail.com/about/

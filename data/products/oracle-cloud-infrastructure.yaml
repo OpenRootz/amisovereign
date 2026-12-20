@@ -14,6 +14,55 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Oracle Cloud Infrastructure-Government Cloud"
+    scope: edition
+    level: Class D
+    since: 2020-10-01
+    reference: "FR1900048743"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR1900048743/
+        updated_at: 2026-12-20
+  - scheme: ismap
+    service: "Oracle Cloud Infrastructure"
+    scope: product
+    reference: "C21-0011-2"
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "18 listed services, among them Compute, Data Management and Migration and Disaster Recovery"
+    scope: part
+    level: Level 2
+    since: 2025-02-19
+    until: 2028-02-18
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "Oracle Cloud Infrastructure in European regions"
+    scope: part
+    level: Alta
+    since: 2025-12-12
+    until: 2027-12-12
+    reference: "B0288"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/a5722a90-2579-46dd-9a57-f8def49b8c27/download
+        updated_at: 2026-12-20
+  - scheme: hcf
+    service: Cloud Service offering
+    scope: part
+    level: Strategic
+    sources:
+      - url: https://www.hostingcertification.gov.au/certified-service-providers
+        updated_at: 2026-11-18
+  - scheme: hds
+    service: "ORACLE CLOUD INFRASTRUCTURE: activities 1 (physical sites), 2 (hardware), 3 (virtual infrastructure), 4 (hosting platform)"
+    scope: part
+    sources:
+      - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+        updated_at: 2026-12-20
 notes: "Countries are the main commercial regions from Oracle's public cloud regions page; the list is partial. Sovereign and government realms are isolated and not all are listed. Oracle NetSuite already runs on OCI."
 sources:
   - url: https://www.oracle.com/cloud/public-cloud-regions/

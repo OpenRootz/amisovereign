@@ -18,6 +18,13 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: hds
+    service: "SCALINGO: all six hosting activities"
+    scope: part
+    sources:
+      - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+        updated_at: 2026-12-20
 notes: "The datacenters page states: 'data centers located exclusively in France', and names two Paris-area regions run on 3DS Outscale infrastructure ('Our solution is based on the infrastructure proposed by 3DS Outscale'). The homepage says 'All datacenters in Europe'."
 sources:
   - url: https://scalingo.com/datacenters

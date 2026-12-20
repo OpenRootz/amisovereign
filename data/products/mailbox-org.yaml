@@ -13,6 +13,14 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: c5
+    service: mailbox cloud services
+    scope: product
+    level: Type 1
+    sources:
+      - url: https://mailbox.org/en/press/bsi-c5-certification-mailbox-full-compliance-bsi-criteria-cloud-security-confirmed/
+        updated_at: 2026-12-20
 notes: "FAQ says the mailbox servers are at two separate locations in Berlin and selected for German jurisdiction. Operator per legal information is Heinlein Hosting GmbH. Sub-processors are not stated in the cited sources."
 sources:
   - url: https://kb.mailbox.org/en/private/faq/where-are-the-servers-located/

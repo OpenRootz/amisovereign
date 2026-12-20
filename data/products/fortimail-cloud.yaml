@@ -12,6 +12,24 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: ismap
+    service: "FortiCloudサービス(FortiGate Cloud / FortiManager Cloud / FortiAnalyzer Cloud / FortiMail Cloud - Hosted / FortiEdge Cloud)"
+    scope: product
+    reference: "C23-0055-2"
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "FortiMail Cloud"
+    scope: product
+    level: Alta
+    since: 2026-10-09
+    until: 2028-10-09
+    reference: "ENS-0722/24"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/5d967b6e-6161-4dee-bd7a-4da97ffd4245/download
+        updated_at: 2026-12-20
 notes: "Fortinet privacy page says its data centres for processor data are located primarily in Canada, but it does not say that FortiMail Cloud stores customer mail there. 'Primarily' is a partial statement. No FortiMail Cloud sub-processor list is published. Hosting is not recorded; FortiCloud offers region options."
 sources:
   - url: https://www.fortinet.com/corporate/about-us/privacy

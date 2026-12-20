@@ -20,6 +20,16 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "PagerDuty Operations Cloud"
+    scope: product
+    level: Class B
+    since: 2025-03-10
+    reference: "FR2310974411"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2310974411/
+        updated_at: 2026-12-20
 notes: "Customers choose a US or EU service region. The EU primary hosting facility is in Frankfurt, Germany, on AWS per the 2021 press release. The sub-processor list gives the AWS locations as the United States, Germany and Ireland, and says the sub-processor location depends on the service region chosen."
 sources:
   - url: https://www.pagerduty.com/subprocessors

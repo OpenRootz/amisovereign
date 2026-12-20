@@ -19,6 +19,16 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "NiCE CXone"
+    scope: product
+    level: Class C
+    since: 2018-04-09
+    reference: "FR1704655535"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR1704655535/
+        updated_at: 2026-12-20
 notes: "Public cloud storage runs on AWS S3, EBS and Glacier per NICE's data-processing page. That page does not name data centre regions, and other sources disagree: help pages list US, EU, AU, CA, SG, JP, UK, BR and others, and a 2026 press release describes South Africa residency. The NICE help page 'AWS Data Regions and Centers' lists processing centres in Oregon, North Virginia, Frankfurt, London, Montreal, Sydney and Osaka, and the help pages also list US, Canada, UK, Germany, Australia, Brazil, Singapore and Japan; none says which one a tenant uses or that the customer chooses. The multi-region storage page leaves regions unnamed. The data-processing page states CXone does not support data sovereignty restrictions and allows cross-border transfer and processing. Hosting is not recorded until a tenant-level residency statement is published."
 sources:
   - url: https://help.nicecxone.com/Content/globalfeatures/tsa/securinginformation/dataprocessingstorage/tsadataprocessingstorage.htm

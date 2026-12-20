@@ -20,6 +20,14 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: open-format
+assurance:
+  - scheme: ismap
+    service: "Dropbox Business、Dropbox Business Plus、Dropbox Standard、Dropbox Advanced、Dropbox Enterprise、およびDropbox Education"
+    scope: part
+    reference: "C24-0075-2"
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
 notes: "Default storage is in the US. Australia, EU (country not given), Japan and UK storage is offered to eligible Business/Enterprise teams with a minimum of 10 licences and annual billing; migration between regions is a one-off request. The Dropbox sub-processor list is not confirmed here."
 sources:
   - url: https://help.dropbox.com/security/physical-location-data-storage

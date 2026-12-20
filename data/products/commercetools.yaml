@@ -23,6 +23,13 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: open-format
+assurance:
+  - scheme: hds
+    service: "COMMERCETOOLS GMBH: activities 3 (virtual infrastructure), 4 (hosting platform), 5 (administration and operation)"
+    scope: part
+    sources:
+      - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+        updated_at: 2026-12-20
 notes: "Hosting is chosen by the customer for cloud hosting: EU (Google Belgium or AWS Germany), USA or Australia, per the sub-processor page. MongoDB Atlas runs the database on the customer-selected cloud and CrowdStrike log management sits in Google Belgium; neither is recorded as a dependency. Export: the Merchant Center exports customers as CSV or JSON, and personal data can be exported as JSON via a commercetools tool. Bulk export of other resources is not documented."
 sources:
   - url: https://commercetools.com/subprocessors

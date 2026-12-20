@@ -17,6 +17,36 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Higher-Ed Platform (Alma, Primo, Leganto, Esploro)"
+    scope: edition
+    level: Class B LI-SaaS
+    since: 2019-09-10
+    reference: "F1305132147"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/F1305132147/
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "ALMA"
+    scope: product
+    level: Level 1
+    since: 2024-10-23
+    until: 2027-10-22
+    reference: "SA-4856"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "PRIMO (basato su piattaforma Alma)"
+    scope: part
+    level: Level 1
+    since: 2024-10-23
+    until: 2027-10-22
+    reference: "SA-4857"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
 notes: "Hosting per Clarivate's 2024 data-center notice: customers are placed in a regional primary/secondary pair (US Chicago and Seattle, Europe Amsterdam and Munich, APAC Singapore and Sydney). Older Clarivate material names Frankfurt and Canada, so the regions may have changed; the placement of individual tenants is not confirmed. Operator is the Clarivate group; the Ex Libris contracting entity and its country are not documented."
 sources:
   - url: https://clarivate.com/information-security/ex-libris-establishes-new-second-data-centers-in-three-regions/

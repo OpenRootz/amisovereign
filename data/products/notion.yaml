@@ -17,6 +17,14 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: open-format
+assurance:
+  - scheme: ismap
+    service: "Notion"
+    scope: product
+    reference: "C26-0120-2"
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
 notes: "Data residency options include Frankfurt and Ireland (EU), and Tokyo, Osaka and Seoul (Japan and Korea, contact account team). Not all data is covered by residency. Notion AI uses LLM providers (e.g. Anthropic, OpenAI) listed in the subprocessor list."
 sources:
   - url: https://www.notion.com/help/data-residency

@@ -13,6 +13,35 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Okta IDaaS Regulated Cloud"
+    scope: edition
+    level: Class C
+    since: 2017-04-26
+    reference: "F1512167750"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/F1512167750/
+        updated_at: 2026-12-20
+  - scheme: fedramp
+    service: "Okta IDaaS Government High Cloud (GHC)"
+    scope: edition
+    level: Class D
+    since: 2023-03-23
+    reference: "FR2131856836"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2131856836/
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "Okta in European regions"
+    scope: part
+    level: Alta
+    since: 2026-02-10
+    until: 2028-02-10
+    reference: "B0293"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/f83330c6-06ba-47c7-8e6a-df154788e45f/download
+        updated_at: 2026-12-20
 notes: "Okta lists cells in the US, Canada, India, Japan and Australia, plus an EMEA cell whose countries are not named on the page; a UK cell was announced. Customers choose the cell. Disaster recovery can fail over across regions, so backups may sit outside the primary cell's country. Auth0 is a separate product."
 sources:
   - url: https://okta.com/okta-data-residency

@@ -20,6 +20,16 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Autodesk for Government"
+    scope: edition
+    level: Class C
+    since: 2024-08-14
+    reference: "FR2226322745"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2226322745/
+        updated_at: 2026-12-20
 notes: "Regional storage options (US, EU, Australia, UK, Germany, Canada, India, Japan; some products fewer). Personal and identity data stay in the US. PlanGrid was acquired by Autodesk in 2018 and sold as Autodesk Build."
 sources:
   - url: https://help.autodesk.com/cloudhelp/ENG/Docs-About-ACC/files/Regional_Data_Storage.html

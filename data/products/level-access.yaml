@@ -25,6 +25,16 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Accessibility Management Platform (AMP)"
+    scope: part
+    level: Class B LI-SaaS
+    since: 2021-09-29
+    reference: "FR2020767053"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2020767053/
+        updated_at: 2026-12-20
 sources:
   - url: https://trust.levelaccess.com/
     updated_at: "2026-12-17"

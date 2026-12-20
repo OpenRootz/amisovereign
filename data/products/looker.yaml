@@ -12,6 +12,43 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: ismap
+    service: "Looker Data Platform"
+    scope: product
+    reference: "C23-0058-2"
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Looker (Google Cloud Core)"
+    scope: part
+    level: Level 2
+    since: 2025-11-11
+    until: 2028-11-11
+    reference: "PA-6923"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "Looker (Google Cloud core)"
+    scope: part
+    level: Alta
+    since: 2025-10-16
+    until: 2027-10-16
+    reference: "B0278"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/1ae68444-b6ac-491c-a9df-d5875a44783d/download
+        updated_at: 2026-12-20
+  - scheme: fedramp
+    service: Looker (Google Cloud Core)
+    scope: part
+    level: Class D
+    since: 2019-12-04
+    reference: FR1805751477
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR1805751477/
+        updated_at: 2026-12-20
 notes: "Looker (Google Cloud core) instances are created in a chosen region, which should match the region in the subscription contract. Countries listed are from Google's Looker (Google Cloud core) location page. Looker (original) is hosted in locations listed separately, not covered here. Looker Studio is a different product."
 dependencies: []
 sources:

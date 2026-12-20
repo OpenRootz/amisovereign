@@ -20,6 +20,26 @@ open_source: none
 self_hostable: true
 data_export: unknown
 related: [granite]
+assurance:
+  - scheme: ens
+    service: "IBM WatsonX AI"
+    scope: product
+    level: Alta
+    since: 2026-02-18
+    until: 2028-02-18
+    reference: "ES007110441626777"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/3c2e5ede-7eb3-4375-9715-59843cdbf7a7/download
+        updated_at: 2026-12-20
+  - scheme: fedramp
+    service: "IBM Data Services for Government: IBM watsonx.ai for Government"
+    scope: edition
+    level: Class C
+    since: 2026-02-10
+    reference: FR2524349489
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2524349489/
+        updated_at: 2026-12-20
 notes: "IBM's regional availability page lists watsonx on IBM Cloud in Dallas (US), Frankfurt (DE), London (GB), Tokyo (JP), Sydney (AU) and Toronto (CA), and watsonx.ai on AWS in Mumbai (IN) and Northern Virginia (US). The same page says Cloud Object Storage buckets for workspaces are regional buckets, but no page in the cited sources states that customer content is stored in the region chosen for the service, so storage locations are not recorded. By default data at rest is encrypted with keys managed by IBM, with customer-managed keys optional via IBM Key Protect. The sub-processor list and the service description with the operating legal entity are not covered by the cited sources. IBM also publishes watsonx.ai as installable software (IBM Software Hub, with an optional lightweight engine) that customers run on their own systems; this entry covers the hosted service. IBM's Granite models are among the foundation models offered."
 sources:
   - url: https://www.ibm.com/products/watsonx-ai

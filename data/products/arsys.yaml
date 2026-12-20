@@ -12,6 +12,17 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: ens
+    service: "Cloud, hosting, applications and domains"
+    scope: product
+    level: Alta
+    since: 2026-03-17
+    until: 2028-03-17
+    reference: "ENS-2018/0021"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/233ea295-9637-44c6-a576-946805aba034/download
+        updated_at: 2026-12-20
 notes: "The legal page says the Logroño data centre holds Tier III certification, so hosting is ES. The page also says Arsys belongs to the IONOS group."
 sources:
   - url: https://arsys.net/legal

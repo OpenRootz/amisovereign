@@ -11,6 +11,53 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "SAP NS2 Cloud Intelligent Enterprise"
+    scope: edition
+    level: Class C
+    since: 2017-11-13
+    reference: "FR1719841002"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR1719841002/
+        updated_at: 2026-12-20
+  - scheme: ismap
+    service: "SAP Business Technology Platform"
+    scope: product
+    reference: "C23-0060-2"
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "SAP Business Technology Platform"
+    scope: product
+    level: Level 1
+    since: 2025-06-16
+    until: 2028-06-16
+    reference: "PA-1350"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "SAP BTP"
+    scope: product
+    level: Alta
+    since: 2026-04-22
+    until: 2028-04-22
+    reference: "B0312"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/4f4ae0ec-82ea-41b0-948f-a0a7a407f923/download
+        updated_at: 2026-12-20
+  - scheme: c5
+    service: "SAP Central Cloud Services: SAP BTP runtimes (Cloud Foundry, Kyma, ABAP, Neo) and BTP services such as HANA Cloud, Integration Suite, AI Core, Build, Datasphere and Analytics Cloud"
+    scope: product
+    level: Type 2
+    audited:
+      from: 2025-04-01
+      to: 2026-03-31
+    sources:
+      - url: https://www.sap.com/about/trust-center/certification-compliance/central-cloud-services-c5-2026.html
+        updated_at: 2026-12-20
 notes: "Hosting regions depend on the chosen hyperscaler and region. SAP's BTP sub-processor list is published behind an SAP support login, and no public source gives data-centre countries for BTP, so hosting is not recorded."
 dependencies: []
 sources:

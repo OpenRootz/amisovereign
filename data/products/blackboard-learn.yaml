@@ -21,6 +21,16 @@ encryption: unknown
 open_source: none
 self_hostable: true
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Blackboard LMS"
+    scope: edition
+    level: Class C
+    since: 2020-04-21
+    reference: "F1506076709"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/F1506076709/
+        updated_at: 2026-12-20
 notes: "The privacy statement says Blackboard uses regional hosting but names no countries; AWS and Microsoft are named as hosting providers. The hosting-and-data-transfers page says many products are regionally hosted and that processing may occur outside the usual hosting location. Support access may occur from the US and the Netherlands; the trust-centre privacy statement names these only as places support may access data, not as hosting locations. The trust-centre sub-processor list names AWS for hosting of cloud products and Microsoft Azure for O365 and AI features, plus Cloudflare (content delivery), each with 'United States' beside it. That column is the sub-processor's seat, not a storage statement. Whether an on-premise option still exists is not confirmed. Hosting is not recorded. Anthology's support article of 21 January 2026 says customers with extended support contracts for a self-hosted deployment of Blackboard use the self-hosting help site, so a self-hosted Learn still exists under extended support."
 sources:
   - url: https://www.blackboard.com/trust-center/sub-processors

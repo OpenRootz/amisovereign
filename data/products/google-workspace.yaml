@@ -13,6 +13,49 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Google Workspace"
+    scope: product
+    level: Class D
+    since: 2021-10-28
+    reference: "F1206081364"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/F1206081364/
+        updated_at: 2026-12-20
+  - scheme: ismap
+    service: "Google Workspace"
+    scope: product
+    reference: "C21-0005-2"
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Workspace"
+    scope: product
+    level: Level 2
+    since: 2025-03-25
+    until: 2028-03-25
+    reference: "SA-690"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "Google Workspace"
+    scope: product
+    level: Alta
+    since: 2025-10-16
+    until: 2027-10-16
+    reference: "B0278"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/1ae68444-b6ac-491c-a9df-d5875a44783d/download
+        updated_at: 2026-12-20
+  - scheme: hds
+    service: "GOOGLE LLC WORKSPACE: activities 1 (physical sites), 2 (hardware), 3 (virtual infrastructure), 4 (hosting platform), 5 (administration and operation)"
+    scope: part
+    sources:
+      - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+        updated_at: 2026-12-20
 notes: "Data regions (US or Europe) are available only on supported paid editions (Business Standard/Plus, Enterprise Standard/Plus, Education Standard/Plus, Frontline and Enterprise Essentials Plus); other users are not covered and consumer accounts have no region choice. Individual countries inside 'Europe' are not stated, so the region is recorded as EU. Encryption and export are not documented."
 sources:
   - url: https://support.google.com/a/answer/9223653

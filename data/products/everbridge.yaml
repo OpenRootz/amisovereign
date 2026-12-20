@@ -11,6 +11,25 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Critical Event Management Suite"
+    scope: product
+    level: Class C
+    since: 2018-07-26
+    reference: "F1412165928"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/F1412165928/
+        updated_at: 2026-12-20
+  - scheme: fedramp
+    service: "Critical Event Management - GovCloud"
+    scope: edition
+    level: Class D
+    since: 2026-12-15
+    reference: "FR2615854261"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2615854261/
+        updated_at: 2026-12-20
 notes: "The cited sources do not say where customer data is stored."
 sources:
   - url: https://en.wikipedia.org/wiki/Everbridge

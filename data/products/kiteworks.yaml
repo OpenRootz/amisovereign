@@ -20,6 +20,27 @@ encryption: unknown
 open_source: none
 self_hostable: true
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Kiteworks Federal Cloud"
+    scope: edition
+    level: Class C
+    since: 2017-06-01
+    reference: "F1511167634"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/F1511167634/
+        updated_at: 2026-12-20
+  - scheme: c5
+    service: Kiteworks PDN Platform (Kiteworks Europe AG)
+    scope: part
+    level: Type 2
+    audited:
+      from: 2025-08-01
+      to: 2025-10-31
+      report: 2025-12-19
+    sources:
+      - url: https://www.kiteworks.com/platform/compliance/bsi-c5/
+        updated_at: 2026-12-20
 notes: "Kiteworks acquired the Dutch firm Zivver in 2025 (a separate product, not covered here). Kiteworks-hosted instances are single-tenant clusters on AWS or Azure in the country the customer chooses (FedRAMP in the US, IRAP in Australia). No list of available countries is published, so hosting is not recorded. US and EU options appear only as deployment models. An older Kiteworks hosting terms summary names AWS and Microsoft Azure data centres, with transfers possibly within and outside the EU and no regions named. The privacy notice says data may be stored or processed outside the EEA and in the US without naming locations. The DPA is a 2020 Accellion USA addendum with no sub-processor list. It can also run on-premises as a hardened appliance on the customer's own infrastructure."
 sources:
   - url: https://www.kiteworks.com/privacy-policy/

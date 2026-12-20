@@ -21,6 +21,17 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: ens
+    service: "HR management software as a service"
+    scope: product
+    level: Alta
+    since: 2024-02-19
+    until: 2028-02-19
+    reference: "34/5704/24/02083"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/e9b287db-e8c4-4190-8abc-025f93afef82/download
+        updated_at: 2026-12-20
 notes: Privacy policy says data is hosted in the EU. Sub-processor list gives AWS (Frankfurt) for web hosting and Azure (Germany and Sweden); Google Cloud is also listed with EU servers and is not recorded as a dependency.
 sources:
   - url: https://factorial.com/privacy

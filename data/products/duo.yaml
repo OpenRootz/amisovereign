@@ -20,6 +20,33 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Duo Federal"
+    scope: edition
+    level: Class C
+    since: 2019-11-15
+    reference: "FR1823149273"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR1823149273/
+        updated_at: 2026-12-20
+  - scheme: ismap
+    service: "Cisco Security Cloud - Duo"
+    scope: product
+    reference: "C23-0068-2"
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Cisco DUO"
+    scope: product
+    level: Level 1
+    since: 2025-11-27
+    until: 2028-11-27
+    reference: "SA-6391"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
 notes: "Duo states its data centres are in 9 countries and replicates customer data in real time to at least one additional AWS region. The page maps regions to data centres but does not say whether customers choose their location. Hosting list follows the Duo security page."
 sources:
   - url: https://duo.com/support/security-and-reliability

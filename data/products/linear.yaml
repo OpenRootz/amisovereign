@@ -13,6 +13,16 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Linear"
+    scope: product
+    level: Class A
+    since: 2026-11-16
+    reference: "FR2700555844"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2700555844/
+        updated_at: 2026-12-20
 notes: "Security page says customers choose EU or US storage when creating a workspace (the EU country is not named in sources, so it is not listed). The privacy page says services are hosted in the US through Linear and its service providers. The two statements conflict. The cloud host is not named in sources."
 sources:
   - url: https://linear.app/security

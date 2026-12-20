@@ -18,6 +18,16 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Thomson Reuters Legal Research (TR LR)"
+    scope: edition
+    level: Class C
+    since: 2026-11-10
+    reference: "FR2502148523"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2502148523/
+        updated_at: 2026-12-20
 notes: Privacy statement says Sensitive Government Personal Data and Government Customer Data are stored in the US and names AWS and Azure Government clouds for certain government products. General storage locations for Westlaw customer data are not documented, so hosting lists only the US for the documented government data.
 sources:
   - url: https://www.thomsonreuters.com/en/privacy-statement.html

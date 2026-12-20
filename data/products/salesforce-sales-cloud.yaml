@@ -22,6 +22,51 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: ens
+    service: "Sales Cloud"
+    scope: product
+    level: Alta
+    since: 2026-06-03
+    until: 2028-06-03
+    reference: "B0327"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/f2afc6d0-b8dc-43e6-a2c7-2f7480d09958/download
+        updated_at: 2026-12-20
+  - scheme: ismap
+    service: Salesforce Services
+    scope: product
+    renewal_pending: true
+    reference: C21-0006-2
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
+  - scheme: ismap
+    service: Salesforce Services on Hyperforce
+    scope: edition
+    renewal_pending: true
+    reference: C22-0037-2
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
+  - scheme: fedramp
+    service: "Salesforce Government Cloud Plus: Customer Relationship Management (CRM), including Sales Cloud and Service Cloud"
+    scope: edition
+    level: Class D
+    since: 2020-05-27
+    reference: FR2003061248
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2003061248/
+        updated_at: 2026-12-20
+  - scheme: c5
+    service: "Salesforce Services: Sales Cloud, Service Cloud, Platform and Industries, in Salesforce's own data centres and on Hyperforce"
+    scope: product
+    audited:
+      from: 2026-05-01
+      to: 2026-10-31
+    sources:
+      - url: https://compliance.salesforce.com/en/documents/a005A00000mzqYUQAY
+        updated_at: 2026-12-20
 notes: "Hosting list from the Salesforce infrastructure and sub-processor PDF: Salesforce Services orgs are hosted on AWS, Google Cloud or Salesforce infrastructure in one of 19 countries, chosen by the customer or an account executive when the org is created. Some features (mail transfer agent, PDF export and others) are processed on AWS in every region. EU Operating Zone (EU and Switzerland) is a paid option."
 sources:
   - url: https://www.salesforce.com/content/dam/web/en_us/www/documents/legal/misc/salesforce-infrastructure-and-subprocessors.pdf

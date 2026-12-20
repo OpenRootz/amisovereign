@@ -18,6 +18,44 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Proofpoint Email Archive"
+    scope: edition
+    level: Class C
+    since: 2016-11-23
+    reference: "F1304222071"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/F1304222071/
+        updated_at: 2026-12-20
+  - scheme: fedramp
+    service: "Proofpoint Email and Information Protection Service"
+    scope: edition
+    level: Class C
+    since: 2020-01-15
+    reference: "FR1720461312"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR1720461312/
+        updated_at: 2026-12-20
+  - scheme: fedramp
+    service: "Proofpoint Targeted Attack Protection"
+    scope: edition
+    level: Class C
+    since: 2020-01-15
+    reference: "FR1819168894"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR1819168894/
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "Proofpoint Email Security and Data Protection"
+    scope: product
+    level: Alta
+    since: 2025-11-07
+    until: 2027-11-07
+    reference: "ENS-0888/25"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/0d824cc7-8120-41fe-88b5-e27bbe9a46ad/download
+        updated_at: 2026-12-20
 notes: "Hosting differs per product in the sub-processor table, so the country list is the union of the listed locations (approximate). Core Email Protection API assigns the tenant to an EU or US data centre by location or customer choice. The per-product rows in the table are unclear and may differ."
 sources:
   - url: https://www.proofpoint.com/us/legal/trust/subprocessors

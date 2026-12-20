@@ -14,6 +14,33 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: acn
+    service: "Cyber Protect Cloud"
+    scope: product
+    level: Level 2
+    since: 2025-06-11
+    until: 2028-06-11
+    reference: "SA-3698"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "Acronis Cyber Cloud"
+    scope: product
+    level: Alta
+    since: 2025-12-12
+    until: 2027-12-12
+    reference: "ENS-0501/24"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/b1e461e3-5b5b-4d68-b5a0-1b202b45b9c6/download
+        updated_at: 2026-12-20
+  - scheme: hds
+    service: "ACRONIS INTERNATIONAL GMBH: all six hosting activities"
+    scope: part
+    sources:
+      - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+        updated_at: 2026-12-20
 notes: "Acronis Cyber Protect Cloud (for service providers) and Acronis Cyber Protect (for businesses) were renamed Acronis Cyber Platform on 14 October 2026. Data centres are in 34 countries per the Acronis data-centres page (list approximate). Customers choose the region. Google Cloud and Azure are also used, adding NL and IE."
 sources:
   - url: https://www.acronis.com/en/data-centers

@@ -12,6 +12,44 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: acn
+    service: "Cloud DNS"
+    scope: product
+    level: Level 2
+    since: 2025-03-25
+    until: 2028-03-25
+    reference: "IA-358"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "Cloud DNS"
+    scope: product
+    level: Alta
+    since: 2025-10-16
+    until: 2027-10-16
+    reference: "B0278"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/1ae68444-b6ac-491c-a9df-d5875a44783d/download
+        updated_at: 2026-12-20
+  - scheme: ismap
+    service: Google Cloud Platform
+    scope: product
+    renewal_pending: true
+    reference: C21-0004-2
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
+  - scheme: fedramp
+    service: Cloud DNS
+    scope: part
+    level: Class D
+    since: 2019-12-04
+    reference: FR1805751477
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR1805751477/
+        updated_at: 2026-12-20
 notes: "Google's data residency page lists Cloud DNS among services that 'do not store Customer Data at-rest or process Customer Data in use', so no storage country applies and hosting is not recorded. The Google Cloud sub-processor page lists Cloud DNS only as a service description, with no sub-processor or storage location."
 sources:
   - url: https://cloud.google.com/about/locations

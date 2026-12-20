@@ -14,6 +14,17 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: ens
+    service: "Zoho Workplace"
+    scope: product
+    level: Media
+    since: 2025-05-15
+    until: 2027-05-15
+    reference: "B0257"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/acf21a5f-5c90-43f9-a8aa-5d2c55990d47/download
+        updated_at: 2026-12-20
 notes: "Hosting follows the Zoho domain the admin signs up on (Zoho Mail GDPR page): zoho.com United States, zoho.eu European Union, zoho.in India, zoho.com.au Australia, zoho.jp Japan, zoho.com.cn China. Zoho Mail service data stays in its region; migration from US to EU can be requested. Zoho's account help page says the data center is set from the signup IP and cannot be picked, which conflicts with the GDPR page, so the choice is recorded as customer-choice with this caveat. Zoho's account help page lists further data centers (Canada, Saudi Arabia, United Arab Emirates, United Kingdom, Singapore) for Zoho accounts and the apps used with them; which Workplace apps are available in each is not stated in the cited sources. Mail is used as the proxy for Workplace; the locations of WorkDrive, Writer, Sheet and Show are not documented separately. The EU is shown as a bloc; Zoho does not name the EU facility country in its own docs (a community post cites Amsterdam and Dublin, not confirmed by Zoho)."
 sources:
   - url: https://www.zoho.com/mail/help/zoho-mail-gdpr-compliance.html

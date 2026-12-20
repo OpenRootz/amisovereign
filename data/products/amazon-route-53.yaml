@@ -20,6 +20,47 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: ens
+    service: "Amazon Route 53"
+    scope: product
+    level: Alta
+    since: 2025-05-23
+    until: 2027-03-23
+    reference: "B0251"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/65a814aa-49d9-4e43-9752-2c636013648e/download
+        updated_at: 2026-12-20
+  - scheme: c5
+    service: Amazon Route 53; regions Frankfurt, Ireland, London, Milan, Paris, Stockholm, Spain, Zurich and Singapore
+    scope: part
+    level: Type 2
+    audited:
+      from: 2024-10-01
+      to: 2025-09-30
+    sources:
+      - url: https://aws.amazon.com/compliance/services-in-scope/C5/
+        updated_at: 2026-12-20
+      - url: https://aws.amazon.com/blogs/security/aws-achieves-2025-c5-type-2-attestation-report-with-183-services-in-scope
+        updated_at: 2026-12-20
+  - scheme: fedramp
+    service: Amazon Route 53 (AWS GovCloud)
+    scope: part
+    level: Class D
+    since: 2016-06-21
+    reference: F1603047866
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/F1603047866/
+        updated_at: 2026-12-20
+  - scheme: fedramp
+    service: Amazon Route 53 (AWS US East/West)
+    scope: part
+    level: Class C
+    since: 2013-05-01
+    reference: AGENCYAMAZONEW
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/AGENCYAMAZONEW/
+        updated_at: 2026-12-20
 notes: "Route 53 is a global service without a customer-selectable region for DNS zone data. The Route 53 FAQ says DNS and domain services are global and names no storage location for hosted zone data. The AWS sub-processor page lists Key-Systems GmbH (Germany) for Route 53 domain registration, which is a registrar, not a storage location. Its 'AWS Region' rows give processing regions for AWS entities across services, not a Route 53 zone location. AWS and Key-Systems are recorded as dependencies. Hosting is not recorded."
 sources:
   - url: https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/Welcome.html

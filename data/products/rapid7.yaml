@@ -21,6 +21,23 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "InsightGovCloud"
+    scope: edition
+    level: Class C
+    since: 2025-07-11
+    reference: "FR2422240916"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2422240916/
+        updated_at: 2026-12-20
+  - scheme: c5
+    service: Command Platform and Threat Command
+    scope: part
+    level: Type 2
+    sources:
+      - url: https://www.rapid7.com/trust/compliance/
+        updated_at: 2026-12-20
 notes: "Hosting countries are AWS processing locations listed in the sub-processor table for customer security data. Google Cloud also processes customer PII in US and EU. Customer-choice not stated."
 sources:
   - url: https://www.rapid7.com/legal/subprocessors/

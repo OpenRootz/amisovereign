@@ -27,6 +27,16 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Citrix for Government"
+    scope: edition
+    level: Class C
+    since: 2022-04-18
+    reference: "FR1819254092"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR1819254092/
+        updated_at: 2026-12-20
 notes: "Region is chosen at onboarding (United States, European Union or Asia Pacific South) and cannot be changed. Customer content and logs are stored in the chosen region. The EU and Asia Pacific South regions are not listed as hosting countries because the country is not stated in sources (EU region is in the EU; APAC South country not confirmed); networking services use the US region. The sub-processor list for Citrix Cloud (cloud.com) names Amazon Web Services for a machine learning service and Microsoft Azure for storage and diagnostics, all with United States headquarters locations; it covers Cloud Software Group, Inc. and its subsidiaries that may have access to customer content when providing cloud or support services."
 sources:
   - url: https://docs.citrix.com/en-us/citrix-cloud/overview/signing-up-for-citrix-cloud/geographical-considerations.html

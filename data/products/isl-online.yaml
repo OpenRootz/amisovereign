@@ -18,6 +18,27 @@ encryption: e2e
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: acn
+    service: "ISL Online - Remote Desktop Solution"
+    scope: product
+    level: Level 1
+    since: 2025-05-16
+    until: 2028-05-16
+    reference: "SA-6085"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "Remote desktop software and services"
+    scope: product
+    level: Alta
+    since: 2026-10-02
+    until: 2028-10-02
+    reference: "ENS-0718/24"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/6ad4897c-1cfc-432f-b8b3-fe08653c4aff/download
+        updated_at: 2026-12-20
 notes: "Session data is end-to-end encrypted. PDQ acquired ISL Online in 2025. The privacy policy says the master servers holding controller data are located within the European Union; session metadata is replicated across servers worldwide."
 sources:
   - url: https://www.islonline.com/legal/privacy-policy

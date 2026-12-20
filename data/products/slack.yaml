@@ -13,6 +13,51 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Slack"
+    scope: part
+    level: Class C
+    since: 2020-05-20
+    reference: "FR1823447014"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR1823447014/
+        updated_at: 2026-12-20
+  - scheme: fedramp
+    service: "GovSlack"
+    scope: edition
+    level: Class D
+    since: 2024-01-25
+    reference: "FR2230252267"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2230252267/
+        updated_at: 2026-12-20
+  - scheme: ismap
+    service: "Slack"
+    scope: product
+    reference: "C21-0031-2"
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "Slack"
+    scope: product
+    level: Alta
+    since: 2025-11-18
+    until: 2027-11-18
+    reference: "B0285"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/0b99895d-5b8a-4ba1-ad52-3e3ef891efab/download
+        updated_at: 2026-12-20
+  - scheme: c5
+    service: Slack
+    scope: product
+    audited:
+      from: 2024-11-01
+      to: 2025-10-31
+    sources:
+      - url: https://compliance.salesforce.com/en/documents/a006e00001ANgAaAAL
+        updated_at: 2026-12-20
 notes: Default storage is the US. Data residency lets the customer choose one region (12 listed, each with a backup region); profiles, membership and flagged content may be stored outside the region.
 sources:
   - url: https://slack.com/help/articles/360035633934

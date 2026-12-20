@@ -18,6 +18,16 @@ encryption: transport
 open_source: none
 self_hostable: true
 data_export: unknown
+assurance:
+  - scheme: secnumcloud
+    service: Whaller Donjon SaaS
+    scope: edition
+    since: 2024-08-02
+    until: 2027-08-02
+    reference: "1369"
+    sources:
+      - url: https://messervices.cyber.gouv.fr/visas/catalogue-produits-services-profils-de-protection-sites-certifies-qualifies-agrees-anssi.pdf
+        updated_at: 2026-12-20
 notes: "Hosted at OVHcloud in France by default. Customers can also keep data on their own servers."
 sources:
   - url: https://whaller.com/en/cybersecurity

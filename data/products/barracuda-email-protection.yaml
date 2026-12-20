@@ -21,6 +21,17 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: ens
+    service: "Email Protection"
+    scope: product
+    level: Alta
+    since: 2026-07-10
+    until: 2028-07-10
+    reference: "ENS-1028/26"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/f2b8760c-40b2-4dca-a5f9-1c30b1e329bd/download
+        updated_at: 2026-12-20
 notes: "Barracuda's trust page points to a DPA and sub-processor list that are not publicly available. The trust center says Barracuda uses AWS and Azure data centres to store customer data at rest, with a per-product region table, so AWS and Microsoft are listed as hosting dependencies. The Email Protection products span many regions and no single location applies to the whole family, so hosting is not recorded at family level. Email Gateway Defense (the core of the family) uses AWS regions Sydney, Canada Central, Frankfurt, London, Mumbai and Ohio, so hosting is AU, CA, DE, GB, IN, US with customer choice. Other family products differ (Impersonation Protection, Incident Response and Security Awareness Training are US only; Cloud Archiving adds many Azure regions). Owner KKR per Wikipedia (acquisition completed Aug 2022). Gateway appliances exist as well; only the cloud service is listed."
 sources:
   - url: https://trust.barracuda.com/privacy

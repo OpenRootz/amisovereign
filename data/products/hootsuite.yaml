@@ -22,6 +22,16 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Hootsuite Enterprise"
+    scope: part
+    level: Class B LI-SaaS
+    since: 2021-03-11
+    reference: "FR1728349078"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR1728349078/
+        updated_at: 2026-12-20
 notes: "Germany applies to the Lumen by Talkwalker product; core services are listed as US. Sub-processor list (updated Oct 2026) names OpenAI, Microsoft and Google Cloud Canada for AI features. Ownership: no controlling owner confirmed."
 sources:
   - url: https://www.hootsuite.com/en-gb/legal/subprocessor-list

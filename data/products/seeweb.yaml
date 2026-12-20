@@ -12,6 +12,67 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: acn
+    service: "Foundation Server Pro (FS PRO)"
+    scope: part
+    level: Level 2
+    since: 2024-11-20
+    until: 2027-11-19
+    reference: "IA-310"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Seeweb Virtual Private Cloud (VPC)"
+    scope: part
+    level: Level 2
+    since: 2024-11-20
+    until: 2027-11-19
+    reference: "IA-3298"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Seeweb Cloud Server GPU"
+    scope: part
+    level: Level 2
+    since: 2025-10-23
+    until: 2028-10-23
+    reference: "IA-6958"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Seeweb Cloud Server High Memory"
+    scope: part
+    level: Level 2
+    since: 2025-10-23
+    until: 2028-10-23
+    reference: "IA-6952"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Seeweb Cloud Server Shared CPU"
+    scope: part
+    level: Level 2
+    since: 2025-10-23
+    until: 2028-10-23
+    reference: "IA-6946"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Seeweb Cloud Server"
+    scope: part
+    level: Level 2
+    since: 2026-07-24
+    until: 2029-07-24
+    reference: "IA-8220"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
 notes: "Seeweb's archived about-us page lists four proprietary data centres in Milan and Frosinone (Italy). Other sites mentioned elsewhere are not included."
 sources:
   - url: "https://web.archive.org/web/20260718001740/https://www.seeweb.it/en/company/about-us"

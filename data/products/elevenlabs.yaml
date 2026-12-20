@@ -11,6 +11,32 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "ElevenLabs Platform"
+    scope: part
+    level: Class A
+    since: 2026-09-23
+    reference: "FR2628647238"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2628647238/
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "ElevenAgents, ElevenCreative and ElevenAPI"
+    scope: product
+    level: Alta
+    since: 2026-11-03
+    until: 2028-11-03
+    reference: "B0355"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/2bd78af1-c747-4711-94be-6b20c4ec67bd/download
+        updated_at: 2026-12-20
+  - scheme: hds
+    service: "ELEVENLABS, INC.: activities 1 (physical sites), 2 (hardware), 3 (virtual infrastructure), 4 (hosting platform), 6 (backup)"
+    scope: part
+    sources:
+      - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+        updated_at: 2026-12-20
 notes: "Privacy policy says personal information is transferred to the United States for storage. Sub-processors and cloud providers are not named."
 sources:
   - url: https://elevenlabs.io/privacy-policy

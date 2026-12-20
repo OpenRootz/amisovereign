@@ -37,6 +37,23 @@ encryption: unknown
 open_source: none
 self_hostable: true
 data_export: unknown
+assurance:
+  - scheme: seal
+    service: "Offer led by Post Telecom, with OVHcloud and Clever Cloud"
+    scope: part
+    level: SEAL-3
+    since: 2026-04-13
+    sources:
+      - url: https://commission.europa.eu/news-and-media/news/commission-advances-cloud-sovereignty-through-strategic-procurement-2026-04-17_en
+        updated_at: 2026-12-20
+      - url: https://ted.europa.eu/en/notice/-/detail/416669-2026
+        updated_at: 2026-12-20
+  - scheme: hds
+    service: "CLEVER CLOUD: all six hosting activities"
+    scope: part
+    sources:
+      - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+        updated_at: 2026-12-20
 notes: "Customers choose the zone. The security page lists data centres in France (Telehouse, Etix Everywhere, nLighten, Scaleway, OVHcloud and others), London (IONOS), Warsaw, Beauharnois, Singapore and Sydney (OVHcloud) and Dubai (Oracle Cloud, on request). It says data is hosted in France by default. An on-premises edition is sold too."
 sources:
   - url: https://www.clever.cloud/security/

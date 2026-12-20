@@ -22,6 +22,42 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: ens
+    service: "Experience Cloud"
+    scope: product
+    level: Alta
+    since: 2026-06-03
+    until: 2028-06-03
+    reference: "B0327"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/f2afc6d0-b8dc-43e6-a2c7-2f7480d09958/download
+        updated_at: 2026-12-20
+  - scheme: ismap
+    service: Salesforce Services
+    scope: product
+    renewal_pending: true
+    reference: C21-0006-2
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
+  - scheme: ismap
+    service: Salesforce Services on Hyperforce
+    scope: edition
+    renewal_pending: true
+    reference: C22-0037-2
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
+  - scheme: fedramp
+    service: "Salesforce Government Cloud Plus: Experience Cloud (formerly Community Cloud)"
+    scope: edition
+    level: Class D
+    since: 2020-05-27
+    reference: FR2003061248
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2003061248/
+        updated_at: 2026-12-20
 notes: "Salesforce's trust index lists Experience Cloud (formerly Community Cloud) under Hyperforce or other infrastructure. The Salesforce instance-location article covers Salesforce Services in general and does not name Experience Cloud. Salesforce's infrastructure and sub-processor PDF lists Experience Cloud under Salesforce Services, hosted on AWS, Google Cloud or Salesforce infrastructure in a region chosen when the org is created (19 countries), so hosting is customer-choice."
 sources:
   - url: https://www.salesforce.com/content/dam/web/en_us/www/documents/legal/misc/salesforce-infrastructure-and-subprocessors.pdf

@@ -18,6 +18,16 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "NetDocuments Document Management System (DMS)"
+    scope: edition
+    level: Class C
+    since: 2021-05-07
+    reference: "FR2028977567"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2028977567/
+        updated_at: 2026-12-20
 notes: "Privacy policy names no data centres, cloud providers or sub-processors; customer data is processed under the customer's direction. Login information page lists separate services, each in its own data centre, for the US, UK, Germany, Canada and Australia (plus a US Government service); ndFlexStore adds regional storage on Microsoft Azure in other countries (2016 release: Canada, Singapore, Germany, Ireland, Japan, Brazil, India)."
 sources:
   - url: "https://www.netdocuments.com/privacy-policy"

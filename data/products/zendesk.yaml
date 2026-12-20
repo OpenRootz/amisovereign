@@ -27,6 +27,29 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Zendesk Customer Support and Help Desk Platform"
+    scope: product
+    level: Class B LI-SaaS
+    since: 2020-05-14
+    reference: "FR1821856903"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR1821856903/
+        updated_at: 2026-12-20
+  - scheme: ismap
+    service: "Zendesk Suite Professional、Zendesk Suite Enterprise、Zendesk Suite Enterprise Plusプラン"
+    scope: part
+    reference: "C26-0105-2"
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
+  - scheme: hds
+    service: "ZENDESK, INC.: activities 1 (physical sites), 2 (hardware), 3 (virtual infrastructure), 4 (hosting platform), 6 (backup)"
+    scope: part
+    sources:
+      - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+        updated_at: 2026-12-20
 notes: Data residency options are US, Australia, Japan and the EEA (EEA not listed as a country code), selectable through the Data Center Location add-on or plan. Some AI/QA features may run on Google Cloud in the US/Europe. Owned by Permira and Hellman & Friedman since 2022.
 sources:
   - url: https://www.zendesk.de/company/privacy-and-data-protection/

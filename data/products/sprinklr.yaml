@@ -20,6 +20,36 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Sprinklr CXM for Government (CXM)"
+    scope: edition
+    level: Class B LI-SaaS
+    since: 2022-09-27
+    reference: "FR2035740126"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2035740126/
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Spinklr Ccaas su Microsoft Azure"
+    scope: part
+    level: Level 1
+    since: 2026-01-21
+    until: 2029-01-21
+    reference: "SA-6717"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "Sprinklr Platform"
+    scope: product
+    level: Alta
+    since: 2026-06-05
+    until: 2028-06-05
+    reference: "B0337"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/0afce736-2bc0-4871-af0d-e569d78c347f/download
+        updated_at: 2026-12-20
 notes: "Hosting region is chosen on the Order Form; default is US. Regions named in press releases: Germany and Saudi Arabia (Google Cloud), Switzerland (Azure), Australia (announced for the Australia and New Zealand market, with data hosted in Australia), and the UAE, which a 2023 release lists among the hosting locations alongside the US and Europe. Access may occur from other regions (support teams in US, UAE, Singapore, India)."
 sources:
   - url: https://www.sprinklr.com/subprocessors/

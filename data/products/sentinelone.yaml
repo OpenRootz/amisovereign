@@ -20,6 +20,26 @@ encryption: unknown
 open_source: none
 self_hostable: true
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "SentinelOne Singularity Platform High"
+    scope: edition
+    level: Class D
+    since: 2024-09-10
+    reference: "FR1919071020A"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR1919071020A/
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "SentinelOne Singularity Platfform"
+    scope: product
+    level: Level 1
+    since: 2025-12-09
+    until: 2028-12-09
+    reference: "SA-6107"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
 notes: "Only the Singapore data centre is documented (customers can keep data in Singapore). Other regions (US, Germany) are not confirmed; a third-party blog claims EU telemetry in AWS Frankfurt or Dublin, which is not confirmed. SentinelOne's on-premises page says it secures on-premises infrastructure 'across air-gapped, sovereign, and hybrid environments' with 'No cloud dependency', that the same agent runs 'across SaaS, GovCloud, and self-hosted deployments', and that 'All telemetry and processing stay within customer environments'."
 sources:
   - url: https://www.sentinelone.com/press/sentinelone-launches-singaporean-data-center/

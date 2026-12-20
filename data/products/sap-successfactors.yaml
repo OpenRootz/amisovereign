@@ -11,6 +11,64 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "SAP NS2 Cloud Intelligent Enterprise"
+    scope: edition
+    level: Class C
+    since: 2017-11-13
+    reference: "FR1719841002"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR1719841002/
+        updated_at: 2026-12-20
+  - scheme: ismap
+    service: "SAP SuccessFactors"
+    scope: product
+    reference: "C23-0059-2"
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "SAP SuccessFactors"
+    scope: product
+    level: Level 1
+    since: 2025-02-13
+    until: 2028-02-12
+    reference: "SA-5647"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "SAP SuccessFactors HCM Suite in Germany, the Netherlands and Switzerland"
+    scope: part
+    level: Alta
+    since: 2026-04-17
+    until: 2028-04-17
+    reference: "B0309"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/c1e167c2-ccb1-4dcf-8c4a-8992dc12ab60/download
+        updated_at: 2026-12-20
+  - scheme: c5
+    service: SAP SuccessFactors Human Capital Management and Employee Central Payroll
+    scope: product
+    level: Type 2
+    audited:
+      from: 2025-04-01
+      to: 2026-03-31
+    sources:
+      - url: https://www.sap.com/about/trust-center/certification-compliance/sap-successfactors-hcm-c5-2026.html
+        updated_at: 2026-12-20
+      - url: https://www.sap.com/about/trust-center/certification-compliance/sap-successfactors-ecp-c5-2026.html
+        updated_at: 2026-12-20
+  - scheme: fedramp
+    service: "SAP NS2 DoD Cloud Intelligent Enterprise (DD-CIE): SAP SuccessFactors Human Capital Management"
+    scope: edition
+    level: Class C
+    since: 2017-06-13
+    reference: F1602257856
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/F1602257856/
+        updated_at: 2026-12-20
 notes: "SAP audit reports list many primary SuccessFactors sites (for example Grove Village IL, Virginia, Toronto, Sao Paulo, Frankfurt, St. Leon-Rot, Singapore, Sydney, Tokyo, Dubai, Riyadh, Shanghai), with Azure or Google Cloud in some cases. Hosting is not recorded because the sites are not tied to a single customer region; customer choice is not confirmed for SuccessFactors. The sub-processor list is in SAP knowledge base article 2796649, which requires an SAP for Me login."
 dependencies: []
 sources:

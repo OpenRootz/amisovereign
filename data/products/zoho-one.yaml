@@ -13,6 +13,17 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: ens
+    service: "Zoho One"
+    scope: product
+    level: Media
+    since: 2025-05-15
+    until: 2027-05-15
+    reference: "B0257"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/acf21a5f-5c90-43f9-a8aa-5d2c55990d47/download
+        updated_at: 2026-12-20
 notes: "Zoho runs regional data centers (US, EU, India, Australia, Japan, Canada, Saudi Arabia, UAE, UK, China, Singapore). Zoho's account help page says an account's data center is set automatically from the signup IP, and Zoho One's own region rule is not confirmed; the Zoho One page names no data location, so hosting is not recorded. The Zoho trust page says data is spread across geographically diverse data centres without naming countries. The Microsoft Teams app catalogue lists individual Zoho apps but states no storage location for Zoho One. Zoho's own UK G-Cloud 15 listing ('Zoho One – Integrated Digital Operations Platform for the Public Sector', not a reseller) answers 'Data storage and processing locations: United Kingdom, European Economic Area (EEA)'. This is limited evidence and incomplete, as it covers only the UK public-sector offering and Zoho runs further regional data centres not stated there."
 sources:
   - url: https://www.applytosupply.digitalmarketplace.service.gov.uk/g-cloud/services/738243349562994

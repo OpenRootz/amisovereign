@@ -25,6 +25,36 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Dynatrace Platform"
+    scope: edition
+    level: Class C
+    since: 2020-07-27
+    reference: "FR2016131254"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2016131254/
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Dynatrace SaaS"
+    scope: product
+    level: Level 1
+    since: 2025-09-24
+    until: 2028-09-24
+    reference: "SA-6424"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "Dynatrace platform as SaaS"
+    scope: product
+    level: Alta
+    since: 2025-07-24
+    until: 2027-07-24
+    reference: "34/5704/25/07296"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/55d87d03-6306-4cc9-8c3e-ff99467ac62a/download
+        updated_at: 2026-12-20
 notes: "The privacy page says Dynatrace is hosted in secure data centres but names no locations or sub-processor list. Listed company, no controlling owner recorded. A 2025-2026 take-private by Thoma Bravo is not confirmed. The docs page lists AWS, Azure and Google Cloud regions (Virginia, Oregon, Arizona, Ireland, Sydney, London, Frankfurt, Netherlands, Toronto, Sao Paulo, Singapore, Mumbai, Tokyo, Tel Aviv, Dubai, Zurich); countries are mapped from the regions here and regions marked on request are included, so the list is approximate and customer-selected."
 sources:
   - url: https://docs.dynatrace.com/docs/manage/data-privacy-and-security/data-security/data-security-controls

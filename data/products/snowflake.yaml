@@ -11,6 +11,77 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "The Data Cloud on AWS US East/West"
+    scope: part
+    level: Class C
+    since: 2020-07-02
+    reference: "FR1809360201"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR1809360201/
+        updated_at: 2026-12-20
+  - scheme: fedramp
+    service: "The Data Cloud on AWS GovCloud (High)"
+    scope: edition
+    level: Class D
+    since: 2023-12-08
+    reference: "FR2308159208"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2308159208/
+        updated_at: 2026-12-20
+  - scheme: fedramp
+    service: "The Data Cloud on Azure Government (High)"
+    scope: edition
+    level: Class D
+    since: 2025-06-17
+    reference: "FR1809360202A"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR1809360202A/
+        updated_at: 2026-12-20
+  - scheme: ismap
+    service: "Snowflake AIデータクラウド"
+    scope: product
+    reference: "C25-0100-2"
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "SNOWFLAKE DATA CLOUD"
+    scope: product
+    level: Level 2
+    since: 2026-07-03
+    until: 2029-07-03
+    reference: "SA-8021"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "SNOWFLAKE DATA CLOUD on AWS"
+    scope: part
+    level: Level 2
+    since: 2026-07-03
+    until: 2029-07-03
+    reference: "SA-8173"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "SNOWFLAKE DATA CLOUD on MSFT Azure"
+    scope: part
+    level: Level 2
+    since: 2026-07-03
+    until: 2029-07-03
+    reference: "SA-8174"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: hds
+    service: "SNOWFLAKE, INC.: activities 1 (physical sites), 2 (hardware), 3 (virtual infrastructure), 4 (hosting platform)"
+    scope: part
+    sources:
+      - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+        updated_at: 2026-12-20
 notes: "Hosting list is the regions offered (approximate, from the regions page); the customer picks a region per account. China region is operated separately by Digital China Cloud Technology. Runs on AWS, Google Cloud and Azure."
 dependencies:
   - org: aws

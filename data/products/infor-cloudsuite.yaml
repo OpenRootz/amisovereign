@@ -17,6 +17,16 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Infor Government Solutions (IGS) Software as a Service"
+    scope: edition
+    level: Class C
+    since: 2018-07-10
+    reference: "FR1710033970"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR1710033970/
+        updated_at: 2026-12-20
 notes: "Infor's cloud page says the Infor cloud runs across 10 AWS regions and 27 availability zones worldwide (older material cites higher region counts), without naming them. It does not say which regions host M3 or whether customers can choose a region. Infor CloudSuites run multi-tenant on AWS; Infor Government Solutions use AWS GovCloud. Private-cloud deployment is offered for compliance-heavy customers, operated by Infor. The trust centre (trust.infor.com) names AWS GovCloud for government suites and otherwise only unnamed AWS regions, plus data centres run by IaaS partners and BCP/DR among Infor data centres, without countries. The CloudSuite sub-processor list sits in the Infor Concierge customer portal (login required). Hosting countries are not published, so hosting is not recorded."
 sources:
   - url: "https://www.infor.com/resources/the-infor-cloud-built-on-aws"

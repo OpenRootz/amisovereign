@@ -23,6 +23,42 @@ encryption: transport
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Cloudflare for Government"
+    scope: edition
+    level: Class C
+    since: 2022-12-12
+    reference: "FR2000863987"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2000863987/
+        updated_at: 2026-12-20
+  - scheme: fedramp
+    service: "Cloudflare for Government"
+    scope: edition
+    level: Class D
+    since: 2026-08-06
+    reference: "FR2000863987A"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2000863987A/
+        updated_at: 2026-12-20
+  - scheme: ismap
+    service: "Cloudflare for Government"
+    scope: edition
+    reference: "C25-0104-2"
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "Cloudflare"
+    scope: product
+    level: Alta
+    since: 2024-12-23
+    until: 2026-12-23
+    reference: "B0245"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/6f361806-53d8-431a-a8b4-bddd3717b5a2/download
+        updated_at: 2026-12-20
 notes: 'Traffic is processed at edge locations in 100+ countries (348 cities per Cloudflare''s network page), so there is no single data location. Cloudflare''s GDPR FAQ says metadata about customers'' activity is processed in its data centres in the US and Europe for a limited period; this covers metadata only and is not recorded as hosting. The GDPR trust page (cloudflare.com/trust-hub/gdpr) says metadata is "processed on behalf of our customers in our data centers in the United States and Europe" and that most data stays on edge servers; this is processing wording, not storage of customer data. The Data Localization Suite offers controls over where traffic is inspected, keys stored and logs retained. The services sub-processor page lists Google and Oracle with processing regions for Developer Platform and Cache Reserve; these are processing locations, not stated storage. Cloudflare terminates TLS, so it can read content unless the customer uses end-to-end encryption; encryption is transport-level only. Hosting is edge-only and not recorded.'
 sources:
   - url: https://www.cloudflare.com/gdpr/subprocessors/cloudflare-services

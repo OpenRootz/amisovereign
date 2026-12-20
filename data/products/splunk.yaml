@@ -33,6 +33,72 @@ open_source: none
 self_hostable: false
 data_export: unknown
 related: [splunk-enterprise]
+assurance:
+  - scheme: fedramp
+    service: "Splunk Cloud Platform for FedRAMP Moderate"
+    scope: edition
+    level: Class C
+    since: 2019-10-11
+    reference: "F1607197917"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/F1607197917/
+        updated_at: 2026-12-20
+  - scheme: fedramp
+    service: "Splunk Cloud Platform for FedRAMP High"
+    scope: edition
+    level: Class D
+    since: 2024-09-13
+    reference: "FR2314156865"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2314156865/
+        updated_at: 2026-12-20
+  - scheme: ismap
+    service: "Splunk Cloud Platform"
+    scope: part
+    reference: "C24-0087-2"
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Splunk Cloud Platform"
+    scope: product
+    level: Level 2
+    since: 2026-04-13
+    until: 2029-04-13
+    reference: "SA-3722"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Splunk Enterprise Security"
+    scope: part
+    level: Level 2
+    since: 2026-04-13
+    until: 2029-04-13
+    reference: "SA-5554"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Splunk IT Service Intelligence"
+    scope: part
+    level: Level 2
+    since: 2026-04-13
+    until: 2029-04-13
+    reference: "SA-5574"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Splunk SOAR"
+    scope: part
+    level: Level 2
+    since: 2026-04-13
+    until: 2029-04-13
+    reference: "SA-5576"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
 notes: "Acquired by Cisco in March 2024; Cisco is the ultimate owner. Hosting is the set of regions listed for new Splunk Cloud Platform stacks in the service terms (AWS Victoria Experience, Google Cloud and Azure, plus Classic Experience sites in Stockholm and Belgium); the page does not spell out the selection mechanics, so customer-choice is inferred from the per-stack region list. The sub-processor list moved to Cisco's Trust Portal (the splunk.com page is retired). Splunk Enterprise, the self-hosted product, is listed as a separate entry."
 sources:
   - url: https://investor.cisco.com/news/news-details/2024/Cisco-Completes-Acquisition-of-Splunk/default.aspx

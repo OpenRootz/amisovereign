@@ -19,6 +19,16 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Drata Trust Management Platform"
+    scope: product
+    level: Class B
+    since: 2025-12-05
+    reference: "FR2600167032"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2600167032/
+        updated_at: 2026-12-20
 notes: "The trust center lists 'Major Cloud Provider' hosting on Amazon Web Services without regions. Its sub-processor names are Basedash, Apideck, Anthropic, Amplitude and AWS, with no locations. The privacy notice, GDPR page and help centre give no hosting regions, and the trust page names none. Drata says it uses a single-tenant database architecture. A third-party changelog mentions an EU-specific API endpoint, which is not confirmed in Drata's own docs. The status page region names (US, EU, APAC) and the api.eu host do not state a storage location. Hosting is not recorded; the trust center says to contact compliance@drata.com for regions."
 sources:
   - url: https://drata.com/privacy-policy

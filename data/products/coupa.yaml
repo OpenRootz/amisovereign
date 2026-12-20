@@ -22,6 +22,16 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Coupa Spend Management for Federal"
+    scope: edition
+    level: Class C
+    since: 2022-03-10
+    reference: "F1308202329"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/F1308202329/
+        updated_at: 2026-12-20
 notes: "Hosting regions and sub-processors are not documented on Coupa's own privacy, trust and home pages. Ownership is taken from the Thoma Bravo acquisition announcement (December 2022). Security whitepaper (July 2024): customers pick a Coupa Region at provisioning, each on AWS: USA (US East, US West), EU (Germany, Ireland), APAC (Singapore), AU (Sydney) and UAE; backups are copied between paired regions, APAC/AU/UAE are unpaired. InvoiceSmash and OpenAI-based features run on Microsoft Azure in the same region. Personnel outside the region may access data."
 sources:
   - url: "https://en.wikipedia.org/wiki/Thoma_Bravo"

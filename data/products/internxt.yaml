@@ -19,6 +19,16 @@ open_source: full
 license: AGPL-3.0
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: ens
+    service: "Cloud storage, file transfer, VPN, email and video calls"
+    scope: product
+    level: Alta
+    since: 2026-04-01
+    until: 2028-04-01
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/574ce259-7ffb-4c7f-9675-52ddc374333e/download
+        updated_at: 2026-12-20
 notes: "Operator name from the copyright line; the open-source claim comes from the site's open source page. The privacy page names no server country or cloud provider, and the security page mentions data centres (renewable energy) without a country. The SOC 2 report mentions subservice providers without naming them. The cloud data-centre FAQ says files are 'stored across multiple European cloud data centers' and that Internxt partners with OVHcloud 'to store your cloud data'. Hosting is set to EU and OVHcloud is a hosting dependency."
 sources:
   - url: "https://internxt.com/cloud-data-centers"

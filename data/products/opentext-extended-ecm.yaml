@@ -13,6 +13,26 @@ encryption: unknown
 open_source: none
 self_hostable: true
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "OpenText Cloud for Government"
+    scope: edition
+    level: Class C
+    since: 2024-04-15
+    reference: "FR2203732438"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2203732438/
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "OpenText Content Management"
+    scope: product
+    level: Level 1
+    since: 2026-08-06
+    until: 2029-08-06
+    reference: "SA-8119"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
 notes: "Hosting from OpenText's sovereign AI cloud page, which names data centres in Canada, UK, Germany, France and Australia as 'key regions'. It does not say which region a given customer uses, and it is marketing copy rather than a contractual statement. OpenText lists AWS, Google Cloud and Microsoft Azure as public-cloud partners; not confirmed as hosts of customer data, so not recorded as dependencies. Licence plans allow hosting in the customer's own data centre."
 sources:
   - url: https://www.opentext.com/ca/sovereign-ai-cloud

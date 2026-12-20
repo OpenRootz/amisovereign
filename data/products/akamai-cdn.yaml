@@ -13,6 +13,43 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Content Delivery Services"
+    scope: product
+    level: Class C
+    since: 2013-08-23
+    reference: "F1206061353"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/F1206061353/
+        updated_at: 2026-12-20
+  - scheme: ismap
+    service: "Ion, Dynamic Site Accelerator (DSA) and App & API Protector (AAP)"
+    scope: part
+    reference: "C26-0125-2"
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Akamai Web Application Firewall ( WAF e CDN )"
+    scope: part
+    level: Level 2
+    since: 2025-01-28
+    until: 2028-01-27
+    reference: "SA-5029"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "Ion, Dynamic Site Accelerator, App & API Protector"
+    scope: part
+    level: Alta
+    since: 2025-03-07
+    until: 2027-03-07
+    reference: "B0249"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/23c75306-bb14-47d5-8c72-d75639c4c9a8/download
+        updated_at: 2026-12-20
 notes: "Akamai acts as processor for customer content according to its data-protection overview. The Trust Center links a list of sub-processors for service provisioning and a list of countries with server points of presence; neither list is covered by the cited sources and no storage location is stated, so no hosting countries or sub-processors are recorded. The Linode sub-processor list does not cover the CDN."
 sources:
   - url: https://www.akamai.com/site/en/documents/akamai/overview-of-akamai-personal-data-processing-activities-and-role.pdf

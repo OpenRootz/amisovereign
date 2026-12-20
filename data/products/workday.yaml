@@ -27,6 +27,26 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Workday Government Cloud (WGC)"
+    scope: edition
+    level: Class C
+    since: 2022-07-11
+    reference: "FR2103344623"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2103344623/
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "Workday Platform"
+    scope: product
+    level: Alta
+    since: 2026-10-16
+    until: 2028-10-16
+    reference: "1002216"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/28645358-686c-4042-9d97-93e113df026f/download
+        updated_at: 2026-12-20
 notes: "The sub-processor list (updated December 1, 2026) names AWS (EEA, UK, Australia, Canada, Singapore, United States) and Google (EEA, United States) as hosting sub-processors, and Cloudflare for content delivery; which provider and location applies depends on the products purchased and the tenant. Workday's blog names European hosting centres in Belgium, Germany and Ireland (examples, not a full list) and says core data for EU-headquartered customers resides within the region; customers can limit access to staff in Europe or adequacy countries. A 2025 Workday newsroom release announces an India data centre on AWS, available for provisioning new customers from December 2025. Scope is the financial-management ERP product; HCM is not covered here."
 sources:
   - url: https://www.workday.com/content/dam/web/en-us/documents/legal/workday-subprocessors.pdf

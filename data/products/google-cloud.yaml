@@ -14,6 +14,162 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Google Services (Google Cloud Platform Products and Underlying Infrastructure)"
+    scope: product
+    level: Class D
+    since: 2019-12-04
+    reference: "FR1805751477"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR1805751477/
+        updated_at: 2026-12-20
+  - scheme: ismap
+    service: "Google Cloud Platform"
+    scope: product
+    reference: "C21-0004-2"
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "29 listed services, among them Compute Engine, Cloud SQL and Google Kubernetes Engine"
+    scope: part
+    level: Level 2
+    since: 2025-03-25
+    until: 2028-03-25
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "24 listed services, among them Cloud Run, Apigee and Cloud Monitoring"
+    scope: part
+    level: Level 2
+    since: 2025-06-17
+    until: 2028-06-17
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "AlloyDB"
+    scope: part
+    level: Level 2
+    since: 2025-11-11
+    until: 2028-11-11
+    reference: "PA-6977"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Cloud Build"
+    scope: part
+    level: Level 2
+    since: 2025-11-11
+    until: 2028-11-11
+    reference: "PA-6912"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Cloud Filestore"
+    scope: part
+    level: Level 2
+    since: 2025-11-11
+    until: 2028-11-11
+    reference: "PA-6922"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Google Cloud Armor"
+    scope: part
+    level: Level 2
+    since: 2025-11-11
+    until: 2028-11-11
+    reference: "PA-6943"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Looker (Google Cloud Core)"
+    scope: part
+    level: Level 2
+    since: 2025-11-11
+    until: 2028-11-11
+    reference: "PA-6923"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Cloud Data Fusion"
+    scope: part
+    level: Level 2
+    since: 2026-07-23
+    until: 2029-07-23
+    reference: "PA-7982"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "NetApp Volumes"
+    scope: part
+    level: Level 2
+    since: 2026-07-23
+    until: 2029-07-23
+    reference: "PA-7875"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Security Command Center"
+    scope: part
+    level: Level 2
+    since: 2026-07-23
+    until: 2029-07-23
+    reference: "PA-8060"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "Google Cloud"
+    scope: product
+    level: Alta
+    since: 2025-10-16
+    until: 2027-10-16
+    reference: "B0278"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/1ae68444-b6ac-491c-a9df-d5875a44783d/download
+        updated_at: 2026-12-20
+  - scheme: ismap
+    service: Bare Metal Solution
+    scope: part
+    renewal_pending: true
+    reference: C21-0029-2
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
+  - scheme: hcf
+    service: Cloud Service offering (Google Cloud Platform - Australian Regions)
+    scope: part
+    level: Strategic
+    sources:
+      - url: https://www.hostingcertification.gov.au/certified-service-providers
+        updated_at: 2026-11-18
+  - scheme: csap
+    service: Google Cloud Platform (low-grade IaaS, group C)
+    scope: part
+    level: Low-grade IaaS
+    since: 2025-01-22
+    until: 2030-01-21
+    reference: CSAP-2025-002
+    sources:
+      - url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
+        updated_at: 2026-12-20
+  - scheme: hds
+    service: "GOOGLE LLC GCP: activities 1 (physical sites), 2 (hardware), 3 (virtual infrastructure), 4 (hosting platform), 5 (administration and operation)"
+    scope: part
+    sources:
+      - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+        updated_at: 2026-12-20
 notes: "Google's locations page lists 43 regions and 130 zones (March 2026). The country list is approximate. Products such as Cloud DNS are global and have no location choice. The regions and zones list names no region in the United Arab Emirates or Malaysia."
 sources:
   - url: https://cloud.google.com/about/locations

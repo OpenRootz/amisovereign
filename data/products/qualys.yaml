@@ -14,6 +14,45 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Qualys Cloud Platform"
+    scope: product
+    level: Class C
+    since: 2016-11-02
+    reference: "F1508207205"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/F1508207205/
+        updated_at: 2026-12-20
+  - scheme: fedramp
+    service: "Qualys Government Platform"
+    scope: edition
+    level: Class D
+    since: 2025-08-14
+    reference: "FR2231052341"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2231052341/
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Qualys Cloud Platform"
+    scope: product
+    level: Level 2
+    since: 2025-05-21
+    until: 2028-05-21
+    reference: "SA-4087"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "Qualys Enterprise TruRisk"
+    scope: product
+    level: Alta
+    since: 2026-07-20
+    until: 2028-07-20
+    reference: "FR000200141642068"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/4835510a-e266-4494-b597-6ca303aa23c2/download
+        updated_at: 2026-12-20
 notes: "Platform list shows US, CA, EU, IN, AE, UK, AU and KSA regions; the EU platforms are not tied to one country and are not listed. The US platforms are named on the platform page; the US storage location is not stated in the cited sources. Regional platforms for Canada, the UK and Australia, the UAE, Saudi Arabia and India are described in vendor press releases as local platforms for data residency or sovereignty."
 sources:
   - url: https://www.qualys.com/platform-identification

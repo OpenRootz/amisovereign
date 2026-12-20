@@ -19,6 +19,75 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "CrowdStrike Falcon Platform for Government"
+    scope: edition
+    level: Class D
+    since: 2025-03-12
+    reference: "FR1807853629A"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR1807853629A/
+        updated_at: 2026-12-20
+  - scheme: fedramp
+    service: "CrowdStrike Falcon Platform IL5 SaaS"
+    scope: edition
+    level: Class D
+    since: 2026-09-25
+    reference: "FR2627547824"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2627547824/
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "CrowdStrike Endpoint Security"
+    scope: part
+    level: Level 1
+    since: 2025-05-27
+    until: 2028-05-27
+    reference: "SA-5166"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "CrowdStrike Falcon Cloud Security"
+    scope: part
+    level: Level 1
+    since: 2025-05-27
+    until: 2028-05-27
+    reference: "SA-5163"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "CrowdStrike Falcon Exposure Management"
+    scope: part
+    level: Level 1
+    since: 2025-05-27
+    until: 2028-05-27
+    reference: "SA-5164"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "CrowdStrike Falcon Identity Protection"
+    scope: part
+    level: Level 1
+    since: 2025-05-27
+    until: 2028-05-27
+    reference: "SA-5158"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "CrowdStrike Falcon Next-Gen SIEM"
+    scope: part
+    level: Level 1
+    since: 2025-05-27
+    until: 2028-05-27
+    reference: "SA-5162"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
 notes: "Regional clouds: a Saudi Arabia sovereign cloud is reported live; Saudi Arabia, India and the UAE were announced as planned in January 2026 (the press release names no cloud provider). A ServiceNow integration page lists CrowdStrike cloud identifiers US-1, US-2, EU-1, US-GOV-1 and US-GOV-2 but does not say where data is stored. A 2026 Schwarz Digits/STACKIT partnership runs Falcon on an EU-operated cloud, but no city or country is given. CrowdStrike's privacy notice excludes customer data and points to a Global Data Protection Agreement and the Trust Center. The sub-processor notification page is a subscription form and names no sub-processors or storage locations. Hosting is not recorded until per-region storage is documented."
 sources:
   - url: https://www.crowdstrike.com/en-us/press-releases/crowdstrike-announces-new-regional-clouds-to-expand-secure-data-sovereignty/

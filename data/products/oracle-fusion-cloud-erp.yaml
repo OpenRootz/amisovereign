@@ -13,6 +13,53 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Fusion Cloud"
+    scope: edition
+    level: Class C
+    since: 2020-01-13
+    reference: "F1603257882"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/F1603257882/
+        updated_at: 2026-12-20
+  - scheme: ismap
+    service: "Oracle Fusion Cloud:Enterprise Resource Planning (ERP),Enterprise Performance Management (EPM),Supply Chain & Manufacturing (SCM),Human Capital Management (HCM),Sales and Service"
+    scope: product
+    reference: "C25-0093-2"
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Oracle Fusion Cloud Services"
+    scope: product
+    level: Level 2
+    since: 2025-05-16
+    until: 2028-05-16
+    reference: "SA-5357"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Oracle Enterprise Resource Planning (ERP) cloud services – Add-ons"
+    scope: part
+    level: Level 1
+    since: 2025-05-16
+    until: 2028-05-16
+    reference: "SA-5364"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "Enterprise Resource Planning (ERP) in European regions"
+    scope: part
+    level: Alta
+    since: 2025-12-12
+    until: 2027-12-12
+    reference: "B0289"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/b5ef381d-9547-4447-b08c-45d8765d3ab7/download
+        updated_at: 2026-12-20
 notes: "Oracle's datasheet for Fusion Applications names an EU Sovereign Cloud option with regions in Frankfurt and Madrid. No list of the regions Fusion Cloud ERP runs in otherwise, or of the customer's region choice, is covered by the cited sources, so hosting is not recorded. Customers cannot run it themselves: in a customer data centre it runs only as Oracle-operated Dedicated Region Cloud@Customer."
 sources:
   - url: https://oracle.com/a/ocom/docs/cloud/oracle-eu-sovereign-cloud-for-fusion-apps-datasheet.pdf

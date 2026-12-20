@@ -21,6 +21,16 @@ open_source: none
 self_hostable: false
 data_export: unknown
 related: [circleci-server]
+assurance:
+  - scheme: fedramp
+    service: "CircleCI Cloud"
+    scope: edition
+    level: Class B LI-SaaS
+    since: 2018-09-26
+    reference: "FR1814240140"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR1814240140/
+        updated_at: 2026-12-20
 notes: "Hosting regions are not confirmed. The official sub-processor page (now on trust.circleci.com) lists only Mailgun and CircleCI, with no locations. A community post says job-execution machines run on AWS, Google Cloud and CircleCI's macOS cloud; a competitor blog says an EU (AWS eu-west-1, Ireland) option exists. Neither is confirmed by an official CircleCI page, so neither is recorded. The privacy policy names the US and says EU data may be transferred to the US; it also says third parties 'may access, process or store Personal Data'. The cloud data-retention article covers storage usage settings only. The CircleCI security page says CircleCI uses Amazon and Google Cloud Platform for its computing, and that macOS fleets are housed at data centres in Milwaukee, Las Vegas and Atlanta. It does not say where customer data is stored, so AWS and Google are recorded as hosting providers with content data, while hosting locations are not recorded (the macOS cities are US compute sites, not confirmed storage). No customer-data region is stated on the security page, trust centre or privacy policy. The self-hosted CircleCI Server is listed as a separate entry."
 sources:
   - url: https://trust.circleci.com/

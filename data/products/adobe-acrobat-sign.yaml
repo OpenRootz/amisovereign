@@ -23,6 +23,32 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Adobe Document Cloud including Adobe Acrobat, Adobe Acrobat Sign, Adobe Acrobat AI Assistant, Adobe Acrobat Analyzer, and Adobe Acrobat Services (APIs)"
+    scope: product
+    level: Class B LI-SaaS
+    since: 2018-05-14
+    reference: "FR1820435961"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR1820435961/
+        updated_at: 2026-12-20
+  - scheme: fedramp
+    service: "Adobe Acrobat Sign for Government"
+    scope: edition
+    level: Class C
+    since: 2022-05-25
+    reference: "FR2108360349"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2108360349/
+        updated_at: 2026-12-20
+  - scheme: ismap
+    service: "Adobe Document Cloudエンタープライズ版 (Adobe Acrobat Signソリューション / Adobe Acrobat Pro(Acrobat AI Assistant含む) / Acrobat Services(PDF Services API))"
+    scope: part
+    reference: "C23-0056-2"
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
 notes: "Adobe's Acrobat Sign data-centre page says Sign is hosted on AWS and Microsoft Azure and lists its shards: AU1 (Australia), EU1 (Frankfurt, Germany, with Dublin, Ireland as secondary), EU2 (Amsterdam, Netherlands, with Dublin as secondary), GC1 (Virginia, US), IN1 (Mumbai, India), JP1 (Tokyo, Japan), NA1 to NA4 (United States) and SG1 (Singapore). It does not say how an account is assigned to a shard, so no single storage location is recorded. Acrobat analyzer and knowledge-base data sit in US and Germany infrastructure per Adobe's hosting page; that is a different service. The Adobe sub-processor page lists Acrobat Sign-relevant third parties (LexisNexis, Mitek, Telesign) for identity and messaging with US/EU locations, which are not hosting."
 sources:
   - url: https://web.archive.org/web/20251204063235/https://helpx.adobe.com/sign/using/adobesign-data-centers.html

@@ -15,6 +15,52 @@ open_source: none
 self_hostable: false
 data_export: unknown
 related: [tableau-server]
+assurance:
+  - scheme: ismap
+    service: "Tableau Cloud on Hyperforce"
+    scope: part
+    reference: "C26-0110-2"
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "TABLEAU"
+    scope: product
+    level: Level 2
+    since: 2025-05-29
+    until: 2028-05-29
+    reference: "SA-5745"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "Tableau Cloud"
+    scope: part
+    level: Alta
+    since: 2026-06-03
+    until: 2028-06-03
+    reference: "B0333"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/bbbde521-b6b1-4f2c-9ac5-76a79d0468a9/download
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "Tableau on Hyperforce"
+    scope: part
+    level: Alta
+    since: 2025-05-12
+    until: 2027-05-12
+    reference: "B0256"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/0e54a304-7776-476d-89a0-f8080f37cad3/download
+        updated_at: 2026-12-20
+  - scheme: c5
+    service: Tableau Cloud on Hyperforce
+    scope: part
+    audited:
+      to: 2026-06-18
+    sources:
+      - url: https://compliance.salesforce.com/en/documents/a00Kd00000z7FmMIAU
+        updated_at: 2026-12-20
 notes: "Tableau Cloud regions named in Tableau's security help page: Asia Pacific (Australia, India, Indonesia, Japan, Singapore, South Korea), Europe (Germany, Switzerland, UK), North America (Canada/Quebec, US-East, US-West). The customer picks a region at site setup and can migrate later through a migration request. Tableau Cloud is hosted on Salesforce Hyperforce; the underlying cloud provider per region is not stated. Tableau Server, the on-premises option, is listed as a separate entry. Operator is the parent, Salesforce. Encryption and data export not confirmed."
 sources:
   - url: https://help.tableau.com/current/online/en-us/to_security.htm

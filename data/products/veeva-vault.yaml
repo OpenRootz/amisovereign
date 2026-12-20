@@ -13,6 +13,13 @@ dependencies:
     role: hosting
     data: content
     sources: [{ url: "https://www.veeva.com/eu/cloud-infrastructure/", updated_at: 2026-11-26 }]
+assurance:
+  - scheme: hds
+    service: "VEEVA SYSTEMS INC: all six hosting activities"
+    scope: part
+    sources:
+      - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+        updated_at: 2026-12-20
 notes: "Veeva states it uses third-party data centers and cloud services; regions and sub-processors are listed on an external status page. Veeva's customer notice (2017, move to AWS): Vault data stays in its region, US (West and East Coast), Europe (Germany and Ireland) or Japan, with backups in the same region; customers select the hosting region (HDS notice)."
 encryption: unknown
 open_source: none

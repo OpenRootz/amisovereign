@@ -20,6 +20,13 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: hds
+    service: "ORTTO INC.: activities 4 (hosting platform), 5 (administration and operation)"
+    scope: part
+    sources:
+      - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+        updated_at: 2026-12-20
 notes: "The privacy policy and security page name no storage location. The Trust Centre FAQ says 'Data processed in Ortto is stored and accessed in AWS data centers located in Australia, the US or EU. Customers are able to select a single-region during sign-up.' and 'Where is customer data stored? During sign up, customers are given the option of choosing the region where their data will be stored. Currently, we support the US, EU and Australia.' Hosting is therefore AU, US, EU as customer-choice, with AWS as hosting provider. Canva acquisition is reported in 2026 by a news headline and secondary sources only."
 sources:
   - url: https://ortto.com/privacy

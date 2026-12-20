@@ -12,6 +12,13 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: hds
+    service: "AQUA RAY: all six hosting activities"
+    scope: part
+    sources:
+      - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+        updated_at: 2026-12-20
 notes: "The site describes its own infrastructure as datacentres in the Paris region."
 sources:
   - url: https://www.aquaray.com/en/pages/legal-policy

@@ -17,6 +17,26 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: acn
+    service: "8 listed services, among them F5 Distributed Cloud Web Application Firewall e API Protection (WAAP), F5 Distributed Cloud CDN and F5 Distributed Cloud Bot Defense"
+    scope: part
+    level: Level 1
+    since: 2025-11-13
+    until: 2028-11-13
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "F5 Distributed Cloud (F5 XC)"
+    scope: product
+    level: Alta
+    since: 2026-10-16
+    until: 2028-10-16
+    reference: "ENS-0712/24"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/4a833430-f2fb-4e10-9700-aa63fea9c848/download
+        updated_at: 2026-12-20
 notes: "No data residency or PoP countries are stated in the cited sources; FedRAMP Moderate was in process. Customer Edge software can run in customer environments. The F5 privacy notice says recipients are in the US and elsewhere and names no storage location or hosting provider. The F5 data residency reference (docs.cloud.f5.com) lists persistent storage tenant regions India, EU, US and Canada and AWS as cloud hosting for DDoS, CDN and WAAP services; persistent storage locations differ per service (Bot Defense, for example, lists the US, Canada, the EU, Sydney and São Paulo) and the region choice is not explained. The trust-center compliance page names AWS, Equinix, Google Cloud and Azure as providers without regions. Because residency differs per service, hosting is not recorded for this umbrella entry."
 sources:
   - url: https://www.f5.com/cloud

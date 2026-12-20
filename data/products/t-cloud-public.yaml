@@ -14,6 +14,24 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: ens
+    service: "Open Telekom Cloud"
+    scope: product
+    level: Alta
+    since: 2025-10-17
+    until: 2027-10-17
+    reference: "ENS-0879/25"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/0ef48cf4-4ee8-4201-89aa-0aa03557de83/download
+        updated_at: 2026-12-20
+  - scheme: c5
+    service: T Cloud Public cloud services
+    scope: product
+    level: Type 2
+    sources:
+      - url: https://www.t-cloud-public.com/en/products-services/core-services/certifications
+        updated_at: 2026-12-20
 notes: "The site says the regions are operated exclusively within Europe: a twin-core region in Germany (Biere and Magdeburg) and further regions in the Netherlands. It also mentions complementary offerings in Switzerland, which are not listed as a region."
 sources:
   - url: https://www.t-cloud-public.com/en

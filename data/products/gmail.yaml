@@ -12,6 +12,33 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: open-format
+assurance:
+  - scheme: ens
+    service: "Gmail"
+    scope: product
+    level: Alta
+    since: 2025-10-16
+    until: 2027-10-16
+    reference: "B0278"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/1ae68444-b6ac-491c-a9df-d5875a44783d/download
+        updated_at: 2026-12-20
+  - scheme: ismap
+    service: Google Workspace
+    scope: product
+    reference: C21-0005-2
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
+  - scheme: fedramp
+    service: Gmail (Google Workspace)
+    scope: part
+    level: Class D
+    since: 2021-10-28
+    reference: F1206081364
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/F1206081364/
+        updated_at: 2026-12-20
 notes: "Export: Google Takeout includes Email; archive types zip or tgz; labels are kept in X-Gmail-Labels headers in the export; partial date-range export is not supported. Google operates data centres in about 19 countries (datacenters.google), but Gmail-specific storage locations for consumer accounts are not documented. The Google Workspace data regions help page (support.google.com/a/answer/9223653) lets Workspace admins choose United States or Europe for data at rest, covering Gmail subject line, body, senders, recipients and attachments. This applies to organisation accounts on eligible editions, not to consumer Gmail, and processing location is narrower (Enterprise Plus only). Google's Workspace sub-processor list (Core Services) names Google data-centre operations but gives no storage country. Google's privacy policy says 'We maintain servers around the world and your information may be processed on servers located outside of the country where you live'; no storage countries are given for consumer Gmail. Hosting is not recorded."
 sources:
   - url: https://en.wikipedia.org/wiki/Gmail
