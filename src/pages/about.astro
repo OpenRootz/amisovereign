@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import { CHANGES_NOTE, SITE_FEED } from '../lib/feeds.ts';
 import { PAGES } from '../lib/page-meta.ts';
 import { mailUrl, SITE } from '../site.ts';
 import { STALE_MONTHS } from '../lib/freshness.ts';
@@ -111,6 +112,20 @@ const pct = (x: number, of = shares.documented) => `${Math.round((x / of) * 100)
       <a href={mailUrl('Correction')}>{SITE.email}</a>. Say which entry is wrong and, if you can, link a source for the
       correct information.
     </p>
+
+    <h2 id="changes">Following changes</h2>
+    <p>
+      An{' '}
+      <a href={SITE_FEED} type="application/atom+xml" data-astro-prefetch="false">
+        Atom feed
+      </a>{' '}
+      lists the changes to the directory: tools added or removed, and new values for operators, owners, storage
+      locations, providers, encryption, licences, export and listings. New source dates, notes and descriptions are left
+      out, and the same kind of change to many entries on one day is summed up. Every tool page and every law page has a
+      feed of its own, and <a href="/check/">Check my tools</a> marks what changed in your saved list since your last
+      visit.
+    </p>
+    <p>{CHANGES_NOTE}</p>
 
     <h2 id="providers">How much rests on a few providers</h2>
     <p>

@@ -11,8 +11,10 @@ import { issueUrl, mailUrl, SITE } from '../../site.ts';
 import Cc from '../../components/Cc.astro';
 import ToolFaq from '../../components/ToolFaq.astro';
 import Cite from '../../components/Cite.astro';
+import RecentChanges from '../../components/RecentChanges.astro';
 import { categoryUrl, subcategoryIn, subcategoryPaths, subcategoryUrl } from '../../lib/categories.ts';
 import { companyPath } from '../../lib/companies.ts';
+import { toolFeedOf } from '../../lib/feeds.ts';
 import { faqContext, inShort } from '../../lib/faq.ts';
 import { formatDate, pageSources, STALE_MONTHS } from '../../lib/freshness.ts';
 import { alternativeHtml, rankGroups } from '../../lib/alternatives.ts';
@@ -114,6 +116,7 @@ const altContext = { countryName: (c: string) => ds.countries[c] ?? ds.blocs[c]?
     operator: chain[0] && { name: chain[0].name, country: chain[0].country, website: chain[0].website },
     updated: checked,
   })}
+  feed={toolFeedOf(view)}
 >
   <article data-product={product.id} class="product">
     <nav class="crumbs" aria-label="Breadcrumb">
@@ -487,6 +490,8 @@ const altContext = { countryName: (c: string) => ds.countries[c] ?? ds.blocs[c]?
             No GitHub account? Email <a href={mailUrl(`Correction: ${product.name}`)}>{SITE.email}</a>.
           </p>
         </section>
+
+        <RecentChanges id={product.id} />
       </aside>
     </div>
 

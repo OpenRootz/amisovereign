@@ -180,6 +180,23 @@
   cursor: pointer;
 }
 
+/* Changed since the last visit */
+#check-changes > p:only-child {
+  margin: 1.2rem 0 0;
+}
+#check-changes h2 {
+  margin-top: 2.2rem;
+}
+.check-new {
+  display: inline-block;
+  padding: 0 0.4rem;
+  border-radius: 6px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
 /* Findings */
 #check-report > h2 {
   margin-top: 2.2rem;

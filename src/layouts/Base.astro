@@ -20,8 +20,10 @@ interface Props {
   jsonLd?: unknown;
   /** The page's own preview image; without one, the site's. */
   preview?: Preview;
+  /** Atom feed of changes that belongs to the page. */
+  feed?: { title: string; path: string };
 }
-const { title, description = SITE.tagline, noindex = false, jsonLd, preview } = Astro.props;
+const { title, description = SITE.tagline, noindex = false, jsonLd, preview, feed } = Astro.props;
 const nav = [
   { href: '/', label: 'Directory' },
   { href: '/categories/', label: 'Categories' },
@@ -52,6 +54,7 @@ const current = (href: string) =>
     {!noindex && <link rel="canonical" href={canonical} />}
     <link rel="sitemap" href="/sitemap-index.xml" />
     {!noindex && <link rel="alternate" type="text/markdown" href={markdownPath(path)} />}
+    {feed && <link rel="alternate" type="application/atom+xml" title={feed.title} href={feed.path} />}
     <meta name="is-agentic-site-type" content="content" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={SITE.name} />

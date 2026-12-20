@@ -265,6 +265,8 @@ user can pick the jurisdictions they trust and see the verdicts.
 location and legal reach in short
 - [All tools A–Z](${page('/products.md')}): every tool's name and id
 - [All tools as JSON](${page('/directory.json')}): the same data the directory filters, in one file
+- [Changes](${page('/feed.xml')}): Atom feed of changes to the records; each tool has its own at \
+\`${SITE.url}/products/<id>/feed.xml\`. They are dated when the record changed, not when something happened at a company
 
 ## Background
 

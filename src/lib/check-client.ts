@@ -6,6 +6,15 @@ import { esc, type DirectoryEntry } from './card.ts';
 import { ICON } from './client.ts';
 import { expandTrust, sortScore, type Light } from './evaluate.ts';
 import { formatDate, STALE_MONTHS } from './freshness.ts';
+import {
+  asVisit,
+  changedSince,
+  deleteVisit,
+  loadVisit,
+  saveVisit,
+  type ChangedTool,
+  type ChangesFile,
+} from './last-visit.ts';
 import { matchTools, type OpenName } from './match-tools.ts';
 import {
   deleteTools,
@@ -72,14 +81,37 @@ export function initCheck() {
   const kept = (history.state as { tools?: ToolList } | null)?.tools;
   const linked = toolsFromHash(location.hash);
   let mine: ToolList = kept ?? linked ?? saved ?? { tools: [] };
+  let changes: ChangesFile | null = null;
+  // The visit the saved list is compared with. A reload keeps it, so the marks do not vanish with it.
+  let since = saved ? asVisit((history.state as { since?: unknown } | null)?.since) : null;
+  /** This visit is stored already. */
+  let visited = false;
 
   /** Keeps the list with this tab's history entry, which survives a reload and is sent nowhere. */
   const keep = () => {
     // An edited list no longer is the one in the link.
     const hash = toolsFromHash(location.hash);
     const url = hash && !sameTools(hash, mine) ? location.pathname + location.search : location.href;
-    history.replaceState({ ...(history.state as object | null), tools: mine }, '', url);
+    history.replaceState({ ...(history.state as object | null), tools: mine, since }, '', url);
   };
+
+  /** Stores this visit once the visitor sees their saved list with its changes. */
+  const visit = () => {
+    if (visited || !changes?.asOf || !saved || !sameTools(saved, mine)) return;
+    since ??= loadVisit();
+    saveVisit({ at: new Date().toISOString(), records: changes.asOf });
+    visited = true;
+    keep();
+  };
+  /** The tools of the saved list that changed since the last visit. */
+  const changed = (): ChangedTool[] =>
+    changes && saved
+      ? changedSince(
+          changes,
+          saved.tools.filter((id) => mine.tools.includes(id) && entries.has(id)),
+          since,
+        )
+      : [];
 
   const nameOf = (id: string) => entries.get(id)?.card.name ?? id;
 
@@ -95,6 +127,27 @@ export function initCheck() {
   let selected = '';
   const opened = new Set<string>();
   const lawHref = (short: string) => `/laws/${lawIds[short] ?? ''}/`;
+
+  const MAX_CHANGED = 5;
+  const changeLines = ({ changes: days }: ChangedTool) =>
+    days.flatMap((d) => d.lines.map((l) => `${esc(l)} <span class="muted">(${formatDate(d.day)})</span>`));
+  const changesHtml = (tools: ChangedTool[]) => {
+    const day = new Date(since!.at).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+    if (tools.length === 0)
+      return `<p class="small muted">No changes to your saved tools since your visit on ${day}.</p>`;
+    const item = (t: ChangedTool) =>
+      `<li><a href="/products/${esc(t.id)}/" ${QUIET}>${esc(nameOf(t.id))}</a><ul>${changeLines(t)
+        .map((l) => `<li>${l}</li>`)
+        .join('')}</ul></li>`;
+    const [first, rest] = [tools.slice(0, MAX_CHANGED), tools.slice(MAX_CHANGED)];
+    return (
+      `<h2 id="changed">Changed since your last visit</h2><p class="small muted">${plural(tools.length, 'record')} changed since ${day}. <a href="#since">What counts as a change</a></p>` +
+      `<ul class="changes">${first.map(item).join('')}</ul>` +
+      (rest.length > 0
+        ? `<details class="dep-details"><summary>${rest.length} more</summary><ul class="changes">${rest.map(item).join('')}</ul></details>`
+        : '')
+    );
+  };
 
   const findingsHtml = (r: Report) => {
     const { findings: found } = findings(r);
@@ -223,7 +276,7 @@ export function initCheck() {
     (h.binding ? (h.kind === 'sanctions' ? ' – binding on you' : ' – your own jurisdiction') : '');
 
   /** Everything recorded about one tool, below its row. */
-  const detailHtml = (t: ReportedTool, r: Report) => {
+  const detailHtml = (t: ReportedTool, r: Report, news: ChangedTool | undefined) => {
     const { card } = t.entry;
     const laws = r.laws.flatMap((l) => {
       const what = l.content.includes(card.id)
@@ -243,6 +296,7 @@ export function initCheck() {
     const org = (o: { name: string; country?: string; presumed?: true }) =>
       `${esc(o.name)}${o.country ? ` (${esc(place(o.country))})` : ''}${o.presumed ? ', presumed' : ''}`;
     const facts: Array<[string, string]> = [
+      ['Changed since your last visit', news ? changeLines(news).join('<br>') : ''],
       [card.kind === 'software' ? 'Developed by' : 'Run by', card.operator ? org(card.operator) : 'Not documented'],
       ['Owned by', card.owners.map(org).join('; ')],
       [
@@ -267,7 +321,7 @@ export function initCheck() {
   };
 
   const COLUMNS = ['Tool', 'Foreign laws', 'Listings', 'Runs on', 'Leaving', 'Not documented'];
-  const tableHtml = (r: Report) => {
+  const tableHtml = (r: Report, news: ChangedTool[]) => {
     const only = selections.get(selected)?.tools;
     const shown = r.tools
       .filter((t) => !only || only.includes(t.entry.card.id))
@@ -280,19 +334,20 @@ export function initCheck() {
     const row = (t: ReportedTool) => {
       const { id, name } = t.entry.card;
       const open = opened.has(id);
+      const own = news.find((n) => n.id === id);
       // Left out of the cards on small screens.
       const nothing = [false, t.entry.view.sanctions.length === 0, false, false, t.missing.length === 0 && !t.stale];
       const cells = [lawCell(t), listedCell(t), runsCell(t), leavingCell(t, r), gapsCell(t)];
       return (
         `<tr class="check-row" role="row"><th scope="row" role="rowheader"><button type="button" data-toggle="${esc(id)}" aria-expanded="${open}" aria-controls="detail-${esc(id)}">` +
-        `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg>${esc(name)}</button></th>` +
+        `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg><span>${esc(name)}${own ? ' <span class="check-new">Changed</span>' : ''}</span></button></th>` +
         cells
           .map(
             (c, i) =>
               `<td role="cell" data-label="${head[i + 1]}"${nothing[i] ? ' class="check-nothing"' : ''}>${c}</td>`,
           )
           .join('') +
-        `</tr><tr class="check-detail" role="row" id="detail-${esc(id)}"${open ? '' : ' hidden'}><td role="cell" colspan="${COLUMNS.length}">${detailHtml(t, r)}</td></tr>`
+        `</tr><tr class="check-detail" role="row" id="detail-${esc(id)}"${open ? '' : ' hidden'}><td role="cell" colspan="${COLUMNS.length}">${detailHtml(t, r, own)}</td></tr>`
       );
     };
     return (
@@ -308,6 +363,10 @@ export function initCheck() {
     const trust = document.body.dataset.trust;
     const report = toolsReport(known, trust ? expandTrust(trust.split(' '), cfg.blocs) : null);
     selections = new Map();
+    const news = changed();
+    const changesBox = $('#check-changes');
+    changesBox.hidden = !since || !changes || !saved;
+    changesBox.innerHTML = changesBox.hidden ? '' : changesHtml(news);
     $('#check-findings').innerHTML = findingsHtml(report);
     $('#check-common').innerHTML = commonHtml(report);
     // The selection may be gone with a removed tool or another perspective.
@@ -315,7 +374,7 @@ export function initCheck() {
     if (!selection) selected = '';
     const { quiet } = findings(report);
     $('#check-quiet').textContent = quiet.length > 0 ? `Nothing recorded: ${quiet.join(', ')}.` : '';
-    $('#check-table').innerHTML = tableHtml(report);
+    $('#check-table').innerHTML = tableHtml(report, news);
     $('#check-filter').innerHTML = selection
       ? `Showing ${selection.tools.length} of ${known.length}: <strong>${esc(selection.label)}</strong>${selection.href ? ` · <a href="${esc(selection.href)}" ${QUIET}>About this law</a>` : ''} · <button type="button" class="check-all" data-select="">Show all</button>`
       : report.contentExposed
@@ -445,6 +504,7 @@ export function initCheck() {
 
   const render = () => {
     if (entries.size === 0) return;
+    visit();
     renderOpen();
     renderActions();
     renderReport();
@@ -514,7 +574,10 @@ export function initCheck() {
     edit: () => setEditing(form.hidden !== false),
     save: () => {
       const ok = saveTools(mine);
-      if (ok) saved = mine;
+      if (ok) {
+        saved = mine;
+        visit();
+      }
       say(ok ? 'List saved in this browser.' : 'Your browser does not allow saving. Copy a link instead.');
       renderActions();
     },
@@ -527,9 +590,13 @@ export function initCheck() {
     },
     delete: () => {
       deleteTools();
-      saved = null;
+      deleteVisit();
+      saved = since = null;
+      visited = false;
+      keep();
       say('Saved list deleted from this browser.');
       renderActions();
+      renderReport();
     },
     link: async () => {
       const link = `${location.origin}/check/${toolsToHash(mine)}`;
@@ -570,6 +637,17 @@ export function initCheck() {
     render();
   });
 
+  // Loaded for every visitor, with a saved list or without: the request tells nothing about them.
+  const loadChanges = async () => {
+    try {
+      const r = await fetch('/changes.json');
+      if (!r.ok) return;
+      changes = (await r.json()) as ChangesFile;
+      render();
+    } catch {
+      /* The report works without it. The visit is not stored, so the next one shows the changes. */
+    }
+  };
   const load = async () => {
     retry.disabled = true;
     try {
@@ -593,4 +671,5 @@ export function initCheck() {
   root.hidden = false;
   keep();
   void load();
+  void loadChanges();
 }
