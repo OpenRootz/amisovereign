@@ -1,6 +1,6 @@
 id: ovpn
 name: OVPN
-categories: [security]
+categories: [vpn]
 types: [consumer-vpn]
 kind: service
 operator: ovpn-inc

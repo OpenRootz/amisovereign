@@ -1,7 +1,7 @@
 id: trustwave-mailmarshal
 name: Trustwave MailMarshal
 brands: [MailMarshal Cloud, Trustwave Secure Email Gateway]
-categories: [security]
+categories: [email-security]
 types: [email-security]
 kind: service
 operator: trustwave-holdings

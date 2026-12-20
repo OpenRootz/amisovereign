@@ -3,7 +3,7 @@ name: Fusebill
 brands:
   - Stax Bill
 categories:
-  - payments
+  - billing
 types:
   - subscription-billing
 kind: service

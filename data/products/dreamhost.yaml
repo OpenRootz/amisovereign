@@ -1,6 +1,6 @@
 id: dreamhost
 name: DreamHost
-categories: [hosting]
+categories: [hosting, servers]
 types: [web-hosting, servers, managed-wordpress]
 kind: service
 operator: dreamhost

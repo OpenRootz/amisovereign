@@ -1,6 +1,6 @@
 id: worldpay
 name: Worldpay
-categories: [payments]
+categories: [payments, pos]
 types: [payment-gateway, card-terminals]
 kind: service
 operator: worldpay

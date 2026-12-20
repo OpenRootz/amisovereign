@@ -1,7 +1,7 @@
 id: opensense
 name: Opensense
 brands: [SenderGen]
-categories: [mailbox, email-sending]
+categories: [mailbox, newsletters]
 types: [email-signature, newsletter]
 kind: service
 operator: opensense-inc

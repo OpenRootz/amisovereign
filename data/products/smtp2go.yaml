@@ -1,6 +1,6 @@
 id: smtp2go
 name: SMTP2GO
-categories: [email-sending]
+categories: [developer-apis]
 types: [transactional-email]
 kind: service
 operator: sand-dune-mail

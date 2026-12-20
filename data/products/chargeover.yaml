@@ -1,7 +1,7 @@
 id: chargeover
 name: ChargeOver
 categories:
-  - payments
+  - billing
 types:
   - subscription-billing
 kind: service

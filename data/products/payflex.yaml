@@ -1,6 +1,6 @@
 id: payflex
 name: Payflex
-categories: [payments]
+categories: [bnpl]
 types: [buy-now-pay-later]
 kind: service
 operator: payflex-proprietary-limited

@@ -1,7 +1,7 @@
 id: spotler
 name: Spotler
 brands: [Flowmailer, Spotler SendPro]
-categories: [email-sending]
+categories: [developer-apis, newsletters]
 types: [transactional-email, newsletter]
 kind: service
 operator: spotler-group

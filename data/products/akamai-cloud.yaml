@@ -1,7 +1,7 @@
 id: akamai-cloud
 name: Akamai Cloud
 brands: [Linode, Akamai Cloud Computing]
-categories: [hosting]
+categories: [cloud, servers]
 types: [cloud-platform, servers, object-storage]
 kind: service
 operator: akamai

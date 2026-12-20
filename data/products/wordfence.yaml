@@ -1,6 +1,6 @@
 id: wordfence
 name: Wordfence
-categories: [security]
+categories: [cdn]
 types: [ddos-protection]
 extends: [wordpress]
 kind: software

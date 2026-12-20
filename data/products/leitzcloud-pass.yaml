@@ -1,7 +1,7 @@
 id: leitzcloud-pass
 name: LC-Pass
 brands: [LC-Pass, Pass - LeitzCloud]
-categories: [identity]
+categories: [passwords]
 types: [password-manager]
 kind: service
 operator: vboxx

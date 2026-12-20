@@ -1,7 +1,7 @@
 id: toll
 name: "Toll"
 brands: [Toll Group, Toll Express]
-categories: [shipping]
+categories: [parcel-delivery]
 types: [parcel-carrier]
 kind: service
 operator: toll-group

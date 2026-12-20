@@ -1,7 +1,7 @@
 id: swiss-post-parcels
 name: Swiss Post parcels
 brands: [Die Schweizerische Post, Swiss Post]
-categories: [shipping]
+categories: [parcel-delivery]
 types: [parcel-carrier]
 kind: service
 operator: swiss-post

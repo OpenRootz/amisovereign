@@ -1,6 +1,6 @@
 id: dmarctrust
 name: DMARCTrust
-categories: [security]
+categories: [email-security]
 types: [dmarc]
 kind: service
 operator: flgxpl

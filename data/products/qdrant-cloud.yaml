@@ -1,6 +1,6 @@
 id: qdrant-cloud
 name: Qdrant Cloud
-categories: [hosting]
+categories: [cloud]
 types: [vector-database]
 kind: service
 operator: qdrant-solutions-gmbh

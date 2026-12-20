@@ -1,6 +1,6 @@
 id: clerk-io
 name: Clerk.io
-categories: [ecommerce]
+categories: [ecommerce, site-search]
 types: [shop-upsell, site-search]
 kind: service
 operator: clerk-io-aps

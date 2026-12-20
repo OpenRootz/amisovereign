@@ -1,6 +1,6 @@
 id: transparent-edge
 name: Transparent Edge
-categories: [hosting, security]
+categories: [cdn]
 types: [cdn, ddos-protection]
 kind: service
 operator: transparent-edge-services-sl

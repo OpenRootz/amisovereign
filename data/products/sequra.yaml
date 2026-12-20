@@ -1,7 +1,7 @@
 id: sequra
 name: "seQura"
 brands: ["SeQura"]
-categories: [payments]
+categories: [bnpl]
 types: [buy-now-pay-later]
 kind: service
 operator: sequra-worldwide-sa

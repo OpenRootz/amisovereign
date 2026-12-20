@@ -1,6 +1,6 @@
 id: powerdmarc
 name: PowerDMARC
-categories: [security]
+categories: [email-security]
 types: [dmarc]
 kind: service
 operator: menainfosec-inc

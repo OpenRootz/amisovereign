@@ -1,6 +1,6 @@
 id: zenlayer
 name: Zenlayer
-categories: [hosting]
+categories: [servers, cdn]
 types: [colocation, servers, cdn, ip-transit]
 kind: service
 operator: zenlayer-inc

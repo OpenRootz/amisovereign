@@ -1,6 +1,6 @@
 id: websupport
 name: Websupport
-categories: [hosting, dns]
+categories: [hosting, servers, dns]
 types: [web-hosting, servers, dedicated-servers, domain-registrar]
 kind: service
 operator: websupport-sro

@@ -1,6 +1,6 @@
 id: easydmarc
 name: EasyDMARC
-categories: [security]
+categories: [email-security]
 types: [dmarc]
 kind: service
 operator: easydmarc-inc

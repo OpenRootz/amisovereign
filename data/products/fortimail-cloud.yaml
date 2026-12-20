@@ -1,6 +1,6 @@
 id: fortimail-cloud
 name: FortiMail Cloud
-categories: [security]
+categories: [email-security]
 types: [email-security]
 kind: service
 operator: fortinet

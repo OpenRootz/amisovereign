@@ -1,7 +1,7 @@
 id: mail-baby
 name: Mail Baby
 brands: [MailBaby]
-categories: [email-sending]
+categories: [developer-apis]
 types: [transactional-email]
 kind: service
 operator: interserver-inc

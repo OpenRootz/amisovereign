@@ -1,7 +1,7 @@
 id: american-cloud
 name: "American Cloud"
 brands: ["EGIHosting", "OpenColo"]
-categories: [hosting]
+categories: [servers]
 types: [servers, colocation]
 kind: service
 operator: american-cloud-llc

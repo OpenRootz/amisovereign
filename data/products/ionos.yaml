@@ -1,7 +1,7 @@
 id: ionos
 name: IONOS
 brands: [1&1]
-categories: [hosting, dns]
+categories: [hosting, cloud, servers, dns]
 types: [web-hosting, cloud-platform, servers, domain-registrar, object-storage]
 kind: service
 operator: ionos

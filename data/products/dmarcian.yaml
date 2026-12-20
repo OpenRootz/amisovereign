@@ -1,6 +1,6 @@
 id: dmarcian
 name: dmarcian
-categories: [security]
+categories: [email-security]
 types: [dmarc]
 kind: service
 operator: dmarcian-inc

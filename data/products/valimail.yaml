@@ -1,6 +1,6 @@
 id: valimail
 name: Valimail
-categories: [security]
+categories: [email-security]
 types: [dmarc]
 kind: service
 operator: digicert

@@ -1,4 +1,4 @@
-// Directory page: category tree, search, filters and sorting. State lives in the URL hash-free query
+// Directory page: category tree (group, category, subcategory; see category-filter.ts), search, filters and sorting. State lives in the URL hash-free query
 // (cat, type, q, kind, f, country, in, provider, names, sort) next to the perspective params, so filtered views can be
 // shared.
 // The HTML carries only the first page of cards. All filtering, sorting and verdicts run on /directory.json,
@@ -8,6 +8,20 @@ import { cardHtml, type CardContext, type DirectoryEntry } from './card.ts';
 import { paintVerdicts } from './client.ts';
 import { contentOutOfReach, evaluate, expandTrust, sortScore, type Evaluation } from './evaluate.ts';
 import { isStale, STALE_MONTHS } from './freshness.ts';
+import {
+  categoryBox,
+  groupBox,
+  matchesSelection,
+  normalise,
+  removeTag,
+  selectionTags,
+  setCategory,
+  setGroup,
+  setSubcategory,
+  subcategoryBox,
+  touchesGroup,
+  type CategoryTree,
+} from './category-filter.ts';
 import { matchesProvider } from './provider-filter.ts';
 
 /** Cards per page, server-rendered and per "Show more". Divisible by 2, 3 and 4 columns. */
@@ -61,9 +75,11 @@ const inCountry = ({ card }: Entry, country: string, scope: Scope) =>
   );
 
 interface State {
+  /** Whole categories. */
   cats: Set<string>;
-  /** Tool type from an alternatives list (data/types.yaml). Set by links only; shown as a removable tag. */
-  type: string;
+  /** Subcategories (types of data/types.yaml) whose category is not selected whole. Links from tool pages may set
+   * types that the tree does not show; they appear as removable tags only. */
+  types: Set<string>;
   q: string;
   kind: string;
   checks: Set<Check>;
@@ -91,12 +107,24 @@ export function initDirectory() {
   let limit = PAGE_SIZE;
   let trustKey = '';
   const catBoxes = [...root.querySelectorAll<HTMLInputElement>('input[name="cat"]')];
+  const typeBoxes = [...root.querySelectorAll<HTMLInputElement>('input[name="type"]')];
   const groupBoxes = [...root.querySelectorAll<HTMLInputElement>('input[data-group-box]')];
   const activeCats = root.querySelector<HTMLElement>('.active-cats')!;
   const catName = new Map(catBoxes.map((b) => [b.value, b.dataset.name ?? b.value]));
-  const boxesOf = (group: HTMLInputElement) => [
-    ...group.closest('.cat-group')!.querySelectorAll<HTMLInputElement>('input[name="cat"]'),
-  ];
+  const subName = new Map(typeBoxes.map((b) => [b.value, b.dataset.name ?? b.value]));
+  // The tree as the HTML has it: categories per group, subcategories per category.
+  const tree: CategoryTree = {
+    groups: new Map(
+      groupBoxes.map((g) => [
+        g.dataset.groupBox!,
+        [...g.closest('.cat-group')!.querySelectorAll<HTMLInputElement>('input[name="cat"]')].map((b) => b.value),
+      ]),
+    ),
+    subs: new Map(),
+  };
+  for (const b of typeBoxes) tree.subs.set(b.dataset.cat!, [...(tree.subs.get(b.dataset.cat!) ?? []), b.value]);
+  const parent = new Map(typeBoxes.map((b) => [b.value, b.dataset.cat!]));
+  const typeLabel = (id: string) => subName.get(id) ?? typeNames.get(id) ?? id;
   const search = root.querySelector<HTMLInputElement>('#q')!;
   const sort = root.querySelector<HTMLSelectElement>('#sort')!;
   const filters = root.querySelector<HTMLElement>('#filters')!;
@@ -115,7 +143,8 @@ export function initDirectory() {
   const state: State = {
     // `cat` holds one or more category ids, comma-separated (old single-category links still work).
     cats: new Set((p.get('cat') ?? '').split(',').filter((c) => catName.has(c))),
-    type: p.get('type') ?? '',
+    // `type` holds one or more subcategory ids, comma-separated; unknown ones are dropped once the data has loaded.
+    types: new Set((p.get('type') ?? '').split(',').filter(Boolean)),
     q: p.get('q') ?? '',
     kind: p.get('kind') ?? '',
     checks: new Set((p.get('f') ?? '').split(',').filter((x): x is Check => (CHECKS as readonly string[]).includes(x))),
@@ -129,28 +158,28 @@ export function initDirectory() {
   // Ignore a country the list does not offer (e.g. an old link).
   if (state.country && ![...countrySelect.options].some((o) => o.value === state.country)) state.country = '';
   if (![...providerSelect.options].some((o) => o.value === state.provider)) state.provider = '';
+  normalise(state, tree);
 
   const sync = () => {
     search.value = state.q;
     sort.value = state.sort;
-    catBoxes.forEach((b) => (b.checked = state.cats.has(b.value)));
-    groupBoxes.forEach((g) => {
-      const boxes = boxesOf(g);
-      const on = boxes.filter((b) => b.checked).length;
-      g.checked = on === boxes.length;
-      g.indeterminate = on > 0 && on < boxes.length;
-    });
-    const tags = [...state.cats].map((id) => ({ id, name: catName.get(id) ?? id, type: false }));
-    // The name of a type comes with the data.
-    const typeName = typeNames.get(state.type);
-    if (typeName) tags.push({ id: state.type, name: typeName, type: true });
+    const paint = (box: HTMLInputElement, s: { checked: boolean; indeterminate: boolean }) => {
+      box.checked = s.checked;
+      box.indeterminate = s.indeterminate;
+    };
+    catBoxes.forEach((b) => paint(b, categoryBox(state, tree, b.value)));
+    typeBoxes.forEach((b) => paint(b, subcategoryBox(state, b.dataset.cat!, b.value)));
+    groupBoxes.forEach((g) => paint(g, groupBox(state, tree, g.dataset.groupBox!)));
+    const tags = selectionTags(state, tree, { cat: (id) => catName.get(id) ?? id, type: typeLabel });
+    const what = { cat: 'category', type: 'subcategory', subs: 'subcategories of' } as const;
     activeCats.replaceChildren(
-      ...tags.map(({ id, name, type }) => {
+      ...tags.map(({ kind, id, name }) => {
         const tag = document.createElement('button');
         tag.type = 'button';
         tag.className = 'cat-tag';
-        tag.dataset[type ? 'type' : 'cat'] = id;
-        tag.setAttribute('aria-label', `Remove ${type ? 'type' : 'category'} ${name}`);
+        tag.dataset.kind = kind;
+        tag.dataset.id = id;
+        tag.setAttribute('aria-label', `Remove ${what[kind]} ${kind === 'subs' ? (catName.get(id) ?? id) : name}`);
         tag.append(name);
         tag.insertAdjacentHTML(
           'beforeend',
@@ -183,7 +212,7 @@ export function initDirectory() {
     const url = new URL(location.href);
     const set = (k: string, v: string) => (v ? url.searchParams.set(k, v) : url.searchParams.delete(k));
     set('cat', [...state.cats].join(','));
-    set('type', state.type);
+    set('type', [...state.types].join(','));
     set('q', state.q.trim());
     set('kind', state.kind);
     set('f', [...state.checks].join(','));
@@ -233,7 +262,7 @@ export function initDirectory() {
     const active =
       state.checks.size +
       state.cats.size +
-      (state.type ? 1 : 0) +
+      state.types.size +
       (state.kind ? 1 : 0) +
       (state.country ? 1 : 0) +
       (state.provider ? 1 : 0);
@@ -247,8 +276,7 @@ export function initDirectory() {
     const words = state.q.toLowerCase().split(/\s+/).filter(Boolean);
     const matches = entries.filter(
       (e) =>
-        (!state.cats.size || e.card.categories.some((c) => state.cats.has(c))) &&
-        (!state.type || e.card.types?.includes(state.type)) &&
+        matchesSelection(e.card, state) &&
         (!state.kind || e.card.kind === state.kind) &&
         (!state.country || inCountry(e, state.country, state.scope)) &&
         (!state.provider || matchesProvider(e.view, state.provider, state.others)) &&
@@ -270,15 +298,25 @@ export function initDirectory() {
         'Show more tools <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>';
     }
     const [firstCat] = state.cats;
-    // With one category chosen: its page, with an introduction and figures.
-    about.hidden = !firstCat || state.cats.size > 1;
-    if (firstCat) about.href = `/categories/${firstCat}/`;
-    const where = state.type
-      ? ` in ${typeNames.get(state.type)}`
-      : firstCat && state.cats.size === 1
-        ? ` in ${catName.get(firstCat)}`
-        : state.cats.size > 1
-          ? ` in ${state.cats.size} categories`
+    const [firstType] = state.types;
+    const picked = state.cats.size + state.types.size;
+    // With one category or subcategory chosen: its page, with an introduction and figures.
+    const page =
+      picked !== 1
+        ? ''
+        : firstCat
+          ? `/categories/${firstCat}/`
+          : parent.has(firstType!)
+            ? `/categories/${parent.get(firstType!)}/${firstType}/`
+            : '';
+    about.hidden = !page;
+    if (page) about.href = page;
+    about.textContent = firstCat ? 'About this category' : 'About this subcategory';
+    const where =
+      picked === 1
+        ? ` in ${firstCat ? catName.get(firstCat) : typeLabel(firstType!)}`
+        : picked > 1
+          ? ` in ${picked} ${state.types.size === 0 ? 'categories' : state.cats.size === 0 ? 'subcategories' : 'categories and subcategories'}`
           : '';
     const providerName = providerSelect.selectedOptions[0]?.dataset.name;
     const using = state.provider
@@ -298,21 +336,24 @@ export function initDirectory() {
     apply();
   };
 
+  // A category box selects its category whole, a subcategory box one subcategory, a group box all its categories.
   catBoxes.forEach((b) =>
     b.addEventListener('change', () => {
-      if (b.checked) state.cats.add(b.value);
-      else state.cats.delete(b.value);
+      setCategory(state, tree, b.value, b.checked);
       sync();
       update();
     }),
   );
-  // A group box selects or clears all of its categories.
+  typeBoxes.forEach((b) =>
+    b.addEventListener('change', () => {
+      setSubcategory(state, tree, b.value, b.checked);
+      sync();
+      update();
+    }),
+  );
   groupBoxes.forEach((g) =>
     g.addEventListener('change', () => {
-      for (const b of boxesOf(g)) {
-        if (g.checked) state.cats.add(b.value);
-        else state.cats.delete(b.value);
-      }
+      setGroup(state, tree, g.dataset.groupBox!, g.checked);
       sync();
       update();
     }),
@@ -325,18 +366,19 @@ export function initDirectory() {
   expanders.forEach((btn) =>
     btn.addEventListener('click', () => expand(btn, btn.getAttribute('aria-expanded') !== 'true')),
   );
-  // Open the groups that already have a selection (e.g. from a shared link).
+  // Open the groups that already have a selection (e.g. from a shared link), and the categories where only some
+  // subcategories are chosen.
   expanders.forEach((btn) => {
-    if (
-      boxesOf(btn.closest('.cat-group')!.querySelector('input[data-group-box]')!).some((b) => state.cats.has(b.value))
-    )
-      expand(btn, true);
+    const category = btn.closest<HTMLElement>('.cat-category');
+    const open = category
+      ? (tree.subs.get(category.dataset.category!) ?? []).some((t) => state.types.has(t))
+      : touchesGroup(state, tree, btn.closest<HTMLElement>('.cat-group')!.dataset.group!);
+    if (open) expand(btn, true);
   });
   activeCats.addEventListener('click', (e) => {
     const tag = (e.target as HTMLElement).closest<HTMLElement>('.cat-tag');
     if (!tag) return;
-    if (tag.dataset.type) state.type = '';
-    else state.cats.delete(tag.dataset.cat!);
+    removeTag(state, tree, { kind: tag.dataset.kind as 'cat' | 'type' | 'subs', id: tag.dataset.id! });
     sync();
     update();
   });
@@ -379,7 +421,7 @@ export function initDirectory() {
     r.addEventListener('click', () => {
       Object.assign(state, {
         cats: new Set(),
-        type: '',
+        types: new Set(),
         q: '',
         kind: '',
         checks: new Set(),
@@ -460,7 +502,7 @@ export function initDirectory() {
     }
     setFailed(false);
     // An old or mistyped link.
-    if (!typeNames.has(state.type)) state.type = '';
+    for (const t of state.types) if (!typeNames.has(t)) state.types.delete(t);
     sync();
     evaluateAll();
     apply();

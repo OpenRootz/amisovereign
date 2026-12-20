@@ -1,6 +1,6 @@
 id: varnish-cdn
 name: Varnish CDN
-categories: [hosting]
+categories: [cdn]
 types: [cdn]
 kind: service
 operator: varnish-software-ab

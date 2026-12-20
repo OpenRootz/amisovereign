@@ -1,0 +1,177 @@
+---
+// The body of a category page (/categories/<id>/) and of a subcategory page (/categories/<id>/<type>/): breadcrumb,
+// introduction, figures and the tools. Facts only, the same for every visitor; `filter` opens the same tools in the
+// directory, with verdicts for the visitor's perspective.
+import {
+  figuresNote,
+  subcategoryUrl,
+  toolCount,
+  toolSummary,
+  type CategoryFigures,
+  type ToolSection,
+} from '../lib/categories.ts';
+import { lawPath } from '../lib/laws.ts';
+
+interface Link {
+  name: string;
+  href: string;
+  count?: number;
+}
+
+interface Props {
+  crumbs: Link[];
+  heading: string;
+  intro: string;
+  /** Directory address of the same tools, e.g. /?cat=hosting or /?type=servers. */
+  filter: string;
+  figures: CategoryFigures;
+  /** Law pages filter by category; on a subcategory page they open unfiltered. */
+  lawCategory?: string;
+  /** The category the sections belong to, for links to their subcategory pages. */
+  category: string;
+  sections: ToolSection[];
+  subcategories?: Link[];
+  siblings: { heading: string; links: Link[] };
+}
+
+const {
+  crumbs,
+  heading,
+  intro,
+  filter,
+  figures,
+  lawCategory,
+  category,
+  sections,
+  subcategories = [],
+  siblings,
+} = Astro.props;
+const anchor = (id?: string) => `type-${id ?? 'other'}`;
+const byType = sections.length > 1;
+const listedTwice = sections.reduce((n, s) => n + s.tools.length, 0) > figures.total;
+const join = (extra: string) => `${filter}${filter.includes('?') ? '&' : '?'}${extra}`;
+---
+
+<nav class="crumbs" aria-label="Breadcrumb">
+  <a href="/">Directory</a>
+  {crumbs.map((c) => (
+    <>
+      <span aria-hidden="true">/</span>
+      <a href={c.href}>{c.name}</a>
+    </>
+  ))}
+  <span aria-hidden="true">/</span>
+  <span aria-current="page">{heading}</span>
+</nav>
+<h1 class="cat-title">{heading}</h1>
+<p class="lead">{intro}</p>
+<p class="cat-action">
+  <a class="btn btn-primary" href={filter}>
+    See verdicts for your perspective
+  </a>
+</p>
+
+{subcategories.length > 0 && (
+  <nav class="block" aria-labelledby="subcategories">
+    <h2 id="subcategories">Subcategories</h2>
+    <ul class="cat-links">
+      {subcategories.map((s) => (
+        <li>
+          <a href={s.href}>{s.name}</a>
+          <span class="muted">{s.count}</span>
+        </li>
+      ))}
+    </ul>
+    {listedTwice && <p class="muted small">A tool that fits several subcategories is listed under each of them.</p>}
+  </nav>
+)}
+
+<section class="block" aria-labelledby="figures">
+  <h2 id="figures">In figures</h2>
+  <ul class="stats cat-stats">
+    <li>
+      <strong>{figures.total}</strong> <span>{figures.total === 1 ? 'tool' : 'tools'}</span>
+    </li>
+    <li>
+      <strong>{figures.open}</strong>{' '}
+      <span>{figures.open > 0 ? <a href={join('f=open')}>fully open source</a> : 'fully open source'}</span>
+    </li>
+    <li>
+      <strong>{figures.selfHostable}</strong>{' '}
+      <span>{figures.selfHostable > 0 ? <a href={join('f=selfhost')}>self-hostable</a> : 'self-hostable'}</span>
+    </li>
+  </ul>
+  <h3>Tools whose data each law reaches</h3>
+  <ul class="cat-laws">
+    {figures.laws.map(({ law, count }) => (
+      <li>
+        <a href={lawPath(law.id, count > 0 ? lawCategory : undefined)}>{law.short}</a>
+        <span class="cat-law-count">
+          {count} of {figures.total}
+        </span>
+        <svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true">
+          <rect width={(count / figures.total) * 100} height="1" />
+        </svg>
+      </li>
+    ))}
+  </ul>
+  <p class="muted small cat-note">{figuresNote(figures)}</p>
+</section>
+
+{sections.map(({ type, tools }) => (
+  <section class="block" aria-labelledby={anchor(type?.id)}>
+    <div class="block-head">
+      <h2 id={anchor(type?.id)}>
+        {byType ? type ? <a href={subcategoryUrl(category, type.id)}>{type.name}</a> : 'Other tools' : 'All tools'}
+      </h2>
+      <p class="muted">
+        {toolCount(tools.length)}
+        {byType && type && (
+          <>
+            {' '}
+            ·{' '}
+            <a href={`/?type=${type.id}&sort=fit`}>
+              Rank by your perspective<span class="sr-only">: {type.name}</span>
+            </a>
+          </>
+        )}
+        {!byType && (
+          <>
+            {' '}
+            · <a href={join('sort=fit')}>Rank by your perspective</a>
+          </>
+        )}
+      </p>
+    </div>
+    <ul class="cat-tools">
+      {tools.map((v) => (
+        <li>
+          <div class="cat-tool-name">
+            <a href={`/products/${v.product.id}/`}>{v.product.name}</a>
+            <span class="cat-tool-tags">
+              <span class:list={['tag', v.product.kind === 'software' ? 'tag-software' : 'tag-service']}>
+                {v.product.kind === 'software' ? 'Self-hosted' : 'Service'}
+              </span>
+              {v.product.open_source === 'full' && <span class="tag tag-open">Open source</span>}
+            </span>
+          </div>
+          <p>{toolSummary(v)}</p>
+        </li>
+      ))}
+    </ul>
+  </section>
+))}
+
+{siblings.links.length > 0 && (
+  <nav class="block" aria-labelledby="siblings">
+    <h2 id="siblings">{siblings.heading}</h2>
+    <ul class="cat-links">
+      {siblings.links.map((s) => (
+        <li>
+          <a href={s.href}>{s.name}</a>
+          <span class="muted">{s.count}</span>
+        </li>
+      ))}
+    </ul>
+  </nav>
+)}

@@ -1,7 +1,7 @@
 id: cookie-notice
 name: Cookie Notice
 brands: [Cookie Compliance]
-categories: [consent]
+categories: [privacy]
 types: [consent-management]
 extends: [wordpress]
 kind: service

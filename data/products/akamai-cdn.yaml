@@ -1,7 +1,7 @@
 id: akamai-cdn
 name: Akamai CDN & Security
 brands: [Akamai CDN, Akamai Edge]
-categories: [hosting, security]
+categories: [cdn]
 types: [cdn, ddos-protection]
 kind: service
 operator: akamai

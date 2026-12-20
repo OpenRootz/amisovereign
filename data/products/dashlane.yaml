@@ -1,7 +1,7 @@
 id: dashlane
 name: Dashlane
 brands: [Dashlane Password Manager]
-categories: [identity]
+categories: [passwords]
 types: [password-manager]
 kind: service
 operator: dashlane-sas

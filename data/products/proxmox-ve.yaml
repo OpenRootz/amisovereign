@@ -1,7 +1,7 @@
 id: proxmox-ve
 name: Proxmox VE
 brands: [Proxmox Virtual Environment]
-categories: [hosting]
+categories: [servers]
 types: [virtualization]
 kind: software
 operator: proxmox-server-solutions

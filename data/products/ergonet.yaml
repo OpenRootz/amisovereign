@@ -1,6 +1,6 @@
 id: ergonet
 name: Ergonet
-categories: [hosting, dns]
+categories: [hosting, dns, servers]
 types: [web-hosting, domain-registrar, servers]
 kind: service
 operator: ergonet-srl

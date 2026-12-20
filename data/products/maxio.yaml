@@ -1,7 +1,7 @@
 id: maxio
 name: Maxio
 brands: [Chargify, SaaSOptics]
-categories: [payments]
+categories: [billing]
 types: [subscription-billing]
 kind: service
 operator: maxio-llc

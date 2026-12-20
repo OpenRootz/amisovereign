@@ -1,7 +1,7 @@
 id: proofpoint
 name: Proofpoint
 brands: [Proofpoint Email Protection, Proofpoint Essentials]
-categories: [security]
+categories: [email-security, privacy]
 types: [email-security, security-awareness]
 kind: service
 operator: proofpoint

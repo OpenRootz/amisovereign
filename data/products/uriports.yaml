@@ -1,6 +1,6 @@
 id: uriports
 name: URIports
-categories: [security]
+categories: [email-security]
 types: [dmarc]
 kind: service
 operator: uriports-bv

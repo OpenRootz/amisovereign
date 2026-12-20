@@ -11,21 +11,18 @@ import { homeJsonLd } from '../lib/agents.ts';
 import { homeDescription } from '../lib/page-meta.ts';
 import { STALE_MONTHS } from '../lib/freshness.ts';
 import { providerOptions } from '../lib/provider-filter.ts';
+import { categoryGroups as sortedCategoryGroups, subcategoriesOf } from '../lib/categories.ts';
 
 const ds = loadDataset();
 const views = allViews();
 const all = Object.values(views).sort((a, b) => a.product.name.localeCompare(b.product.name));
-const categories = ds.categories
-  .map((c) => ({ ...c, count: all.filter((v) => v.product.categories.includes(c.id)).length }))
-  .filter((c) => c.count > 0);
-// Category tree: groups with the number of distinct tools in any of their categories.
-const categoryGroups = ds.categoryGroups
-  .map((g) => {
-    const items = categories.filter((c) => c.group === g.id);
-    const ids = new Set(items.map((c) => c.id));
-    return { ...g, items, count: all.filter((v) => v.product.categories.some((c) => ids.has(c))).length };
-  })
-  .filter((g) => g.items.length > 0);
+// Category tree: groups, categories and subcategories (types that tools can replace each other in), each level with
+// its number of distinct tools and sorted by it, most first (src/lib/categories.ts).
+const categoryGroups = sortedCategoryGroups().map(({ group, categories, count }) => ({
+  ...group,
+  count,
+  items: categories.map(({ category, count: n }) => ({ ...category, count: n, subs: subcategoriesOf(category.id) })),
+}));
 // Countries that appear as operator seat, confirmed ultimate owner or data location, with product counts.
 const countryCounts = new Map<string, number>();
 for (const v of all) {
@@ -160,12 +157,48 @@ const stats = [
                 </div>
                 <ul id={`cat-${g.id}`} class="cat-items" hidden>
                   {g.items.map((c) => (
-                    <li>
-                      <label class="opt" title={c.description}>
-                        <input type="checkbox" name="cat" value={c.id} data-name={c.name} />
-                        <span class="opt-name">{c.name}</span>
-                        <span class="opt-count">{c.count}</span>
-                      </label>
+                    <li class="cat-category" data-category={c.id}>
+                      <div class="cat-row">
+                        {c.subs.length > 0 ? (
+                          <button
+                            type="button"
+                            class="cat-expand"
+                            aria-expanded="false"
+                            aria-controls={`sub-${c.id}`}
+                            aria-label={`Show subcategories of ${c.name}`}
+                          >
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                              <path d="m9 6 6 6-6 6"></path>
+                            </svg>
+                          </button>
+                        ) : (
+                          <span class="cat-expand-space" aria-hidden="true"></span>
+                        )}
+                        <label class="opt" title={c.description}>
+                          <input type="checkbox" name="cat" value={c.id} data-name={c.name} />
+                          <span class="opt-name">{c.name}</span>
+                          <span class="opt-count">{c.count}</span>
+                        </label>
+                      </div>
+                      {c.subs.length > 0 && (
+                        <ul id={`sub-${c.id}`} class="cat-items cat-subs" hidden>
+                          {c.subs.map(({ type, count }) => (
+                            <li>
+                              <label class="opt">
+                                <input
+                                  type="checkbox"
+                                  name="type"
+                                  value={type.id}
+                                  data-cat={c.id}
+                                  data-name={type.name}
+                                />
+                                <span class="opt-name">{type.name}</span>
+                                <span class="opt-count">{count}</span>
+                              </label>
+                            </li>
+                          ))}
+                        </ul>
+                      )}
                     </li>
                   ))}
                 </ul>

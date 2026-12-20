@@ -1,7 +1,7 @@
 id: bird-email-api
 name: Bird Email API
 brands: [SparkPost, MessageBird Email]
-categories: [email-sending]
+categories: [developer-apis]
 types: [transactional-email]
 kind: service
 operator: bird-b-v

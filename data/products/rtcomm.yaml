@@ -1,6 +1,6 @@
 id: rtcomm
 name: RTComm
-categories: [hosting]
+categories: [servers]
 types: [ip-transit, colocation]
 kind: service
 operator: rtcomm-jsc

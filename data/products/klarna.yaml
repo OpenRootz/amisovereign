@@ -1,6 +1,6 @@
 id: klarna
 name: Klarna
-categories: [payments]
+categories: [bnpl]
 types: [buy-now-pay-later]
 kind: service
 operator: klarna

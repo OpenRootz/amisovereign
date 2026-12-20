@@ -1,7 +1,7 @@
 id: postnord
 name: PostNord
 brands: [PostNord Group, PostNord Logistics]
-categories: [shipping]
+categories: [parcel-delivery]
 types: [parcel-carrier]
 kind: service
 operator: postnord

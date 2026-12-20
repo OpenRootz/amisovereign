@@ -1,6 +1,6 @@
 id: elastic-email
 name: Elastic Email
-categories: [email-sending]
+categories: [developer-apis, newsletters]
 types: [transactional-email, newsletter]
 kind: service
 operator: elastic-email-inc

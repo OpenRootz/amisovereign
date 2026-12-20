@@ -1,6 +1,6 @@
 id: payone
 name: PAYONE
-categories: [payments]
+categories: [payments, pos]
 types: [payment-gateway, card-terminals]
 kind: service
 operator: payone-gmbh

@@ -1,7 +1,7 @@
 id: vmware-vsphere
 name: VMware vSphere
 brands: [VMware ESXi]
-categories: [hosting]
+categories: [servers]
 types: [virtualization]
 kind: software
 operator: broadcom

@@ -1,6 +1,6 @@
 id: hetzner
 name: Hetzner
-categories: [hosting, dns]
+categories: [hosting, cloud, servers, dns]
 types: [web-hosting, cloud-platform, servers, dedicated-servers, dns-hosting, object-storage]
 kind: service
 operator: hetzner

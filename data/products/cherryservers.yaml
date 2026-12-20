@@ -1,6 +1,6 @@
 id: cherryservers
 name: Cherry Servers
-categories: [hosting]
+categories: [servers]
 types: [dedicated-servers, servers]
 kind: service
 operator: uab-cherry-servers

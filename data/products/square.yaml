@@ -1,7 +1,7 @@
 id: square
 name: Square
 brands: [Square Point of Sale]
-categories: [payments]
+categories: [pos, payments]
 types: [point-of-sale, payment-gateway, card-terminals]
 kind: service
 operator: block

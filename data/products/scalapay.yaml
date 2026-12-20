@@ -1,6 +1,6 @@
 id: scalapay
 name: Scalapay
-categories: [payments]
+categories: [bnpl]
 types: [buy-now-pay-later]
 kind: service
 operator: scalapay-srl

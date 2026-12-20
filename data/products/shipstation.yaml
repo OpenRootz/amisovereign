@@ -1,7 +1,7 @@
 id: shipstation
 name: ShipStation
 brands: [Stamps.com, ShippingEasy, ShipWorks, ShipEngine]
-categories: [shipping, ecommerce]
+categories: [shipping, product-data]
 types: [shipping-platform, order-management]
 kind: service
 operator: auctane

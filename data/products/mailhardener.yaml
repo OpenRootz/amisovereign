@@ -1,6 +1,6 @@
 id: mailhardener
 name: Mailhardener
-categories: [security]
+categories: [email-security]
 types: [dmarc]
 kind: service
 operator: mailhardener-bv

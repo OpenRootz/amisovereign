@@ -1,7 +1,7 @@
 id: brevo
 name: Brevo
 brands: [Sendinblue]
-categories: [email-sending, crm]
+categories: [developer-apis, newsletters, crm]
 types: [transactional-email, newsletter, crm]
 kind: service
 operator: brevo

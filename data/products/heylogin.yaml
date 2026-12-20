@@ -1,6 +1,6 @@
 id: heylogin
 name: heylogin
-categories: [identity]
+categories: [passwords, identity]
 types: [password-manager, workforce-sso]
 kind: service
 operator: heylogin-gmbh

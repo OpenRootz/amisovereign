@@ -1,7 +1,7 @@
 id: securesafe
 name: SecureSafe
 brands: [SecureSafe Next, SecureSafe Classic]
-categories: [identity, cloud-storage]
+categories: [passwords, cloud-storage]
 types: [password-manager, cloud-storage]
 kind: service
 operator: dswiss-ag

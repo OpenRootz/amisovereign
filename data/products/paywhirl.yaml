@@ -1,6 +1,6 @@
 id: paywhirl
 name: PayWhirl
-categories: [ecommerce, payments]
+categories: [ecommerce, billing]
 types: [shop-subscriptions, subscription-billing]
 kind: service
 operator: paywhirl-inc

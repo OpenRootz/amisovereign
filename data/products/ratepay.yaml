@@ -1,6 +1,6 @@
 id: ratepay
 name: "RatePAY"
-categories: [payments]
+categories: [bnpl]
 types: [buy-now-pay-later]
 kind: service
 operator: ratepay-gmbh

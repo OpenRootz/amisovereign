@@ -1,6 +1,6 @@
 id: xorlab
 name: "xorlab"
-categories: [security]
+categories: [email-security]
 types: [email-security]
 kind: service
 operator: xorlab-ag

@@ -1,6 +1,6 @@
 id: hostpapa
 name: HostPapa
-categories: [hosting]
+categories: [hosting, servers]
 types: [web-hosting, servers, managed-wordpress]
 kind: service
 operator: hostpapa

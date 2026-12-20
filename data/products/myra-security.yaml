@@ -1,6 +1,6 @@
 id: myra-security
 name: Myra Security
-categories: [security, hosting]
+categories: [cdn, security]
 types: [ddos-protection, cdn, captcha]
 kind: service
 operator: myra-security-gmbh

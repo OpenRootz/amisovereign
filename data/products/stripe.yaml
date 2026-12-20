@@ -1,6 +1,6 @@
 id: stripe
 name: Stripe
-categories: [payments]
+categories: [payments, billing, pos]
 types: [payment-gateway, subscription-billing, card-terminals]
 kind: service
 operator: stripe

@@ -1,7 +1,7 @@
 id: smtp-com
 name: SMTP.com
 brands: [SMTP]
-categories: [email-sending]
+categories: [developer-apis]
 types: [transactional-email]
 kind: service
 operator: j2-global-canada

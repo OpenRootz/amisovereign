@@ -1,0 +1,45 @@
+---
+// One subcategory (a type of data/types.yaml): tools that can replace each other, with figures and the full list. The
+// directory's filter (/?type=<type>) shows the same tools with verdicts; this page states facts only.
+import '../../../styles/category.css';
+import Base from '../../../layouts/Base.astro';
+import CategoryBody from '../../../components/CategoryBody.astro';
+import {
+  categoryJsonLd,
+  categoryUrl,
+  subcategoryPage,
+  subcategoryPaths,
+  subcategoryUrl,
+} from '../../../lib/categories.ts';
+import type { Category, ToolType } from '../../../lib/types.ts';
+
+export function getStaticPaths() {
+  return subcategoryPaths().map(({ category, type }) => ({
+    params: { id: category.id, type: type.id },
+    props: { category, type },
+  }));
+}
+
+const { category, type } = Astro.props as { category: Category; type: ToolType };
+const page = subcategoryPage(category, type);
+const { heading, parent, title, description, intro, figures, sections, siblings } = page;
+---
+
+<Base title={title} description={description} jsonLd={categoryJsonLd(category, page, { type, parent })}>
+  <CategoryBody
+    crumbs={[
+      { name: 'Categories', href: '/categories/' },
+      { name: parent, href: categoryUrl(category.id) },
+    ]}
+    heading={heading}
+    intro={intro}
+    filter={`/?type=${type.id}`}
+    figures={figures}
+    category={category.id}
+    sections={sections}
+    siblings={{
+      heading: `More in ${parent}`,
+      links: siblings.map(({ type: t, count }) => ({ name: t.name, href: subcategoryUrl(category.id, t.id), count })),
+    }}
+  />
+</Base>

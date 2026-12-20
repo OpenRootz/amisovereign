@@ -1,6 +1,6 @@
 id: weaviate-cloud
 name: Weaviate Cloud
-categories: [hosting]
+categories: [cloud]
 types: [vector-database]
 kind: service
 operator: weaviate-bv

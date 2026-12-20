@@ -1,7 +1,7 @@
 id: ups
 name: UPS
 brands: [United Parcel Service]
-categories: [shipping]
+categories: [parcel-delivery]
 types: [parcel-carrier]
 kind: service
 operator: united-parcel-service

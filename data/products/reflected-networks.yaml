@@ -1,6 +1,6 @@
 id: reflected-networks
 name: Reflected Networks
-categories: [hosting]
+categories: [servers, cdn]
 types: [servers, cdn]
 kind: service
 operator: reflected-networks

@@ -1,6 +1,6 @@
 id: mailersend
 name: MailerSend
-categories: [email-sending]
+categories: [developer-apis]
 types: [transactional-email]
 kind: service
 operator: mailersend-inc

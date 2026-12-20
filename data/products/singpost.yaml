@@ -1,7 +1,7 @@
 id: singpost
 name: "SingPost"
 brands: [Singapore Post, POPStation]
-categories: [shipping]
+categories: [parcel-delivery]
 types: [parcel-carrier, parcel-pickup]
 kind: service
 operator: singapore-post

@@ -1,6 +1,6 @@
 id: dmarc-advisor
 name: DMARC Advisor
-categories: [security]
+categories: [email-security]
 types: [dmarc]
 kind: service
 operator: dmarc-advisor-bv

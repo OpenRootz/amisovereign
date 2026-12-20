@@ -1,7 +1,7 @@
 id: worldline
 name: Worldline
 brands: [Ogone, Bambora]
-categories: [payments]
+categories: [payments, pos]
 types: [payment-gateway, card-terminals]
 kind: service
 operator: worldline
