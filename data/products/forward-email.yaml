@@ -1,7 +1,7 @@
 id: forward-email
 name: Forward Email
 categories: [mailbox]
-types: [email-forwarding, email-provider]
+types: [email-forwarding, business-email]
 kind: service
 operator: forward-email-llc
 website: https://forwardemail.net

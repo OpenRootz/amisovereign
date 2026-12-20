@@ -3,10 +3,8 @@ name: ConnectWise CPQ
 brands:
   - Quosal
   - ConnectWise Sell
-categories:
-  - crm
-types:
-  - cpq
+categories: [crm]
+types: [sales-proposals]
 kind: service
 operator: connectwise
 website: https://www.connectwise.com

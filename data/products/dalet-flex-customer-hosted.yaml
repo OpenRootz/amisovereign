@@ -1,10 +1,8 @@
 id: dalet-flex-customer-hosted
 name: Dalet Flex (customer-hosted)
 brands: [Dalet Flex]
-categories:
-  - marketing
-types:
-  - digital-assets
+categories: [media-assets]
+types: [media-asset-management]
 kind: software
 operator: dalet-sa
 website: https://www.dalet.com/products/flex/

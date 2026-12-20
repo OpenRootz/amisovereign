@@ -1,7 +1,7 @@
 id: pandadoc
 name: PandaDoc
-categories: [e-signature]
-types: [e-signature]
+categories: [e-signature, crm]
+types: [e-signature, sales-proposals]
 kind: service
 operator: pandadoc
 website: https://www.pandadoc.com

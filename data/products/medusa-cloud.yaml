@@ -1,9 +1,7 @@
 id: medusa-cloud
 name: Medusa Cloud
-categories:
-  - ecommerce
-types:
-  - online-shop
+categories: [ecommerce]
+types: [headless-commerce]
 kind: service
 operator: medusajs-inc
 website: https://medusajs.com

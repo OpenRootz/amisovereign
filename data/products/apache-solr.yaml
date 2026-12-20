@@ -1,11 +1,7 @@
 id: apache-solr
 name: Apache Solr
-categories:
-  - ecommerce
-  - hosting
-types:
-  - site-search
-  - app-database
+categories: [hosting]
+types: [search-engine]
 kind: software
 operator: apache-software-foundation
 website: https://solr.apache.org

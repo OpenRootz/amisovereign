@@ -2,6 +2,7 @@ id: payt
 name: Payt
 brands: [Payt Software]
 categories: [payments]
+types: [bill-presentment]
 kind: service
 operator: payt-b-v
 website: https://paytsoftware.com

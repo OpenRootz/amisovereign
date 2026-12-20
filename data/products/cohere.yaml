@@ -1,7 +1,7 @@
 id: cohere
 name: Cohere
 categories: [ai]
-types: [ai-models]
+types: [ai-model-api]
 kind: service
 operator: cohere
 website: https://cohere.com

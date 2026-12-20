@@ -1,9 +1,7 @@
 id: okendo
 name: Okendo
-categories:
-  - marketing
-types:
-  - customer-reviews
+categories: [marketing]
+types: [product-reviews]
 extends: [shopify]
 kind: service
 operator: okendo-pty-ltd

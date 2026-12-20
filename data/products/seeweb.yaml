@@ -1,7 +1,7 @@
 id: seeweb
 name: Seeweb
 categories: [hosting]
-types: [cloud-platform, servers]
+types: [servers]
 kind: service
 operator: seeweb-srl
 website: https://www.seeweb.it

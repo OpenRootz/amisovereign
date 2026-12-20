@@ -1,7 +1,7 @@
 id: microsoft-365
 name: Microsoft 365
 categories: [office, mailbox]
-types: [office-suite, email-provider]
+types: [office-suite, business-email]
 kind: service
 operator: microsoft
 website: https://www.microsoft.com/microsoft-365

@@ -2,7 +2,7 @@ id: trustpilot
 name: Trustpilot
 brands: [Trustpilot Reviews, Trustpilot Business]
 categories: [marketing]
-types: [customer-reviews]
+types: [customer-reviews, review-portals]
 kind: service
 operator: trustpilot-group-plc
 website: https://www.trustpilot.com

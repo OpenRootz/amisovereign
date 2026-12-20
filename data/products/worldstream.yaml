@@ -1,7 +1,7 @@
 id: worldstream
 name: Worldstream
 categories: [hosting]
-types: [servers]
+types: [servers, dedicated-servers]
 kind: service
 operator: worldstream-bv
 website: https://www.worldstream.com

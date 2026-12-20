@@ -1,6 +1,7 @@
 id: merge
 name: Merge
 categories: [automation]
+types: [integration-platform]
 kind: service
 operator: merge-api
 website: https://www.merge.dev

@@ -2,10 +2,8 @@ id: icecat
 name: Icecat
 brands:
   - Open Icecat
-categories:
-  - ecommerce
-types:
-  - product-information
+categories: [ecommerce]
+types: [product-information, content-syndication]
 kind: service
 operator: icecat-nv
 website: https://icecat.biz

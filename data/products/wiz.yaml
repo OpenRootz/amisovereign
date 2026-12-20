@@ -2,6 +2,7 @@ id: wiz
 name: Wiz
 brands: [Wiz Cloud Security Platform]
 categories: [security]
+types: [vulnerability-management]
 kind: service
 operator: wiz
 website: https://www.wiz.io

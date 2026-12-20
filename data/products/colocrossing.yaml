@@ -1,7 +1,7 @@
 id: colocrossing
 name: ColoCrossing
 categories: [hosting]
-types: [servers, colocation]
+types: [dedicated-servers, colocation]
 kind: service
 operator: colocrossing
 website: https://www.colocrossing.com

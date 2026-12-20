@@ -1,7 +1,7 @@
 id: liveinternet
 name: "LiveInternet"
 categories: [analytics, cms]
-types: [web-analytics, publishing]
+types: [visitor-counters, publishing]
 kind: service
 website: https://www.liveinternet.ru
 description: "Russian visitor counter and blogging service."

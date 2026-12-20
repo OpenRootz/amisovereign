@@ -1,7 +1,7 @@
 id: ahosting
 name: Ahosting
 categories: [hosting]
-types: [web-hosting, servers]
+types: [web-hosting, servers, dedicated-servers]
 kind: service
 operator: ahosting-inc
 website: https://ahosting.net

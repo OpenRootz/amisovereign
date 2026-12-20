@@ -1,9 +1,7 @@
 id: unbabel
 name: Unbabel
-categories:
-  - translation
-types:
-  - translation-management
+categories: [translation]
+types: [translation-services]
 kind: service
 operator: unbabel-inc
 website: https://unbabel.com

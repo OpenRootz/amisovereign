@@ -1,7 +1,7 @@
 id: yandex-360
 name: Yandex 360 Mail
 categories: [mailbox]
-types: [email-provider]
+types: [email-provider, business-email]
 kind: service
 operator: yandex-llc
 website: https://yandex.com/mail

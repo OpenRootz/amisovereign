@@ -1,7 +1,7 @@
 id: fastmail
 name: Fastmail
 categories: [mailbox]
-types: [email-provider]
+types: [email-provider, business-email]
 kind: service
 operator: fastmail-pty-ltd
 website: https://www.fastmail.com

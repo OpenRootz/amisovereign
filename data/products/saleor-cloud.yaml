@@ -1,9 +1,7 @@
 id: saleor-cloud
 name: Saleor Cloud
-categories:
-  - ecommerce
-types:
-  - enterprise-shop
+categories: [ecommerce]
+types: [headless-commerce]
 kind: service
 operator: saleor-commerce
 website: https://saleor.io

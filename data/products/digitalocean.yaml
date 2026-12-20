@@ -1,7 +1,7 @@
 id: digitalocean
 name: DigitalOcean
 categories: [hosting]
-types: [cloud-platform, servers, app-platform, app-database]
+types: [cloud-platform, servers, app-platform, app-database, object-storage]
 kind: service
 operator: digitalocean
 website: https://www.digitalocean.com

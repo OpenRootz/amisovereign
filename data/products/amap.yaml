@@ -2,7 +2,7 @@ id: amap
 name: Amap
 brands: [Gaode Maps, 高德地图]
 categories: [maps]
-types: [maps-api]
+types: [navigation]
 kind: service
 operator: autonavi-software
 website: https://www.amap.com

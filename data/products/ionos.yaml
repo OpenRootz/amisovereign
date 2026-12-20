@@ -2,7 +2,7 @@ id: ionos
 name: IONOS
 brands: [1&1, STRATO]
 categories: [hosting, dns]
-types: [web-hosting, cloud-platform, domain-registrar]
+types: [web-hosting, cloud-platform, servers, domain-registrar, object-storage]
 kind: service
 operator: ionos
 website: https://www.ionos.com

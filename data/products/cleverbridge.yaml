@@ -1,9 +1,7 @@
 id: cleverbridge
 name: Cleverbridge
-categories:
-  - payments
-types:
-  - subscription-billing
+categories: [payments]
+types: [merchant-of-record, subscription-billing]
 kind: service
 operator: cleverbridge-gmbh
 website: https://www.cleverbridge.com

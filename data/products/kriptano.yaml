@@ -1,6 +1,7 @@
 id: kriptano
 name: Kriptano
-categories: [security]
+categories: [security, cloud-storage]
+types: [email-encryption, file-transfer]
 kind: service
 operator: pozivnet
 website: https://kriptano.com

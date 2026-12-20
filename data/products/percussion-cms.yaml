@@ -1,9 +1,7 @@
 id: percussion-cms
 name: Percussion CMS
-categories:
-  - cms
-types:
-  - cms
+categories: [cms]
+types: [enterprise-cms, cms]
 kind: software
 operator: percussion-software-inc
 website: https://percussion.com

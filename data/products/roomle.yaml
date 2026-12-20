@@ -1,9 +1,7 @@
 id: roomle
 name: Roomle
-categories:
-  - crm
-types:
-  - cpq
+categories: [crm]
+types: [product-configurator]
 kind: service
 operator: roomle-gmbh
 website: https://www.roomle.com

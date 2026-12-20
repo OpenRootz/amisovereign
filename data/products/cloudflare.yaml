@@ -2,7 +2,7 @@ id: cloudflare
 name: Cloudflare DNS
 brands: [Cloudflare DNS, 1.1.1.1]
 categories: [dns]
-types: [dns-hosting]
+types: [dns-hosting, public-dns]
 kind: service
 operator: cloudflare
 website: https://www.cloudflare.com/dns/

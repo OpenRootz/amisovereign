@@ -1,6 +1,7 @@
 id: instaleap
 name: "Instaleap"
-categories: [ecommerce, shipping]
+categories: [shipping]
+types: [last-mile]
 kind: service
 operator: instaleap-llc
 website: https://instaleap.io

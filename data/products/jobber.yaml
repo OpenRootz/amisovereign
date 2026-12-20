@@ -1,6 +1,7 @@
 id: jobber
 name: "Jobber"
-categories: [project-management, scheduling, crm]
+categories: [project-management]
+types: [field-service]
 kind: service
 operator: octopusapp
 website: https://www.getjobber.com

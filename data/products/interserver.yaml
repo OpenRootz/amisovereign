@@ -1,7 +1,7 @@
 id: interserver
 name: InterServer
 categories: [hosting]
-types: [web-hosting, servers, colocation]
+types: [web-hosting, servers, dedicated-servers, colocation]
 kind: service
 operator: interserver-inc
 website: https://www.interserver.net

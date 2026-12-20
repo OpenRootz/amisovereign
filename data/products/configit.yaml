@@ -2,10 +2,8 @@ id: configit
 name: Configit
 brands:
   - Configit Ace
-categories:
-  - crm
-types:
-  - cpq
+categories: [crm]
+types: [product-configurator]
 kind: service
 operator: configit-as
 website: https://configit.com

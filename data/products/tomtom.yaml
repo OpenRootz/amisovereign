@@ -1,7 +1,7 @@
 id: tomtom
 name: TomTom
 categories: [maps]
-types: [maps-api]
+types: [maps-api, navigation]
 kind: service
 operator: tomtom-nv
 website: https://www.tomtom.com

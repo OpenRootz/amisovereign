@@ -1,6 +1,7 @@
 id: quizlet
 name: Quizlet
 categories: [education]
+types: [classroom-tools]
 kind: service
 operator: quizlet
 website: https://quizlet.com

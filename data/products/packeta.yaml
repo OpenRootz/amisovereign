@@ -2,7 +2,7 @@ id: packeta
 name: Packeta
 brands: [Zasilkovna, Packeta eCommerce]
 categories: [shipping]
-types: [parcel-carrier]
+types: [parcel-pickup]
 kind: service
 operator: zasilkovna
 website: https://www.packeta.com

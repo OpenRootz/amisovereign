@@ -1,7 +1,7 @@
 id: emporix
 name: Emporix
 categories: [ecommerce]
-types: [enterprise-shop]
+types: [headless-commerce, enterprise-shop]
 kind: service
 operator: emporix-ag
 website: https://emporix.com

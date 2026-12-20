@@ -1,9 +1,7 @@
 id: nchannel
 name: nChannel
-categories:
-  - ecommerce
-types:
-  - product-feeds
+categories: [automation]
+types: [integration-platform]
 kind: service
 operator: nchannel-inc
 website: https://www.nchannel.com

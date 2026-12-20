@@ -1,7 +1,7 @@
 id: netcup
 name: netcup
 categories: [hosting, dns]
-types: [web-hosting, servers, domain-registrar]
+types: [web-hosting, servers, dedicated-servers, domain-registrar]
 kind: service
 operator: netcup
 website: https://www.netcup.eu

@@ -2,7 +2,7 @@ id: wero
 name: Wero
 brands: [EPI wallet]
 categories: [payments]
-types: [payment-method]
+types: [payment-method, pay-by-bank]
 kind: service
 operator: epi-company-se
 website: https://wero-wallet.eu

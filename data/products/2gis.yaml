@@ -2,7 +2,7 @@ id: 2gis
 name: 2GIS
 brands: [DoubleGIS, ДубльГИС]
 categories: [maps]
-types: [maps-api]
+types: [navigation]
 kind: service
 operator: doublegis-llc
 website: https://2gis.com

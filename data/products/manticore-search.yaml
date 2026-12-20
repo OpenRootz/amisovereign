@@ -1,11 +1,7 @@
 id: manticore-search
 name: Manticore Search
-categories:
-  - hosting
-  - ecommerce
-types:
-  - app-database
-  - site-search
+categories: [hosting]
+types: [search-engine]
 kind: software
 operator: manticore-software-ltd
 website: https://manticoresearch.com

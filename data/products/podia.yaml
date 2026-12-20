@@ -1,10 +1,7 @@
 id: podia
 name: Podia
-categories:
-  - ecommerce
-types:
-  - digital-products
-  - online-shop
+categories: [ecommerce, education]
+types: [digital-products, online-courses]
 kind: service
 operator: podia-labs-inc
 website: https://www.podia.com

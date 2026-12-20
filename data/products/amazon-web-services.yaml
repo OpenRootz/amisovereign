@@ -2,7 +2,7 @@ id: amazon-web-services
 name: Amazon Web Services (AWS)
 brands: [AWS]
 categories: [hosting]
-types: [cloud-platform]
+types: [cloud-platform, object-storage]
 kind: service
 operator: aws
 website: https://aws.amazon.com

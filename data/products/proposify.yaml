@@ -1,9 +1,7 @@
 id: proposify
 name: Proposify
-categories:
-  - crm
-types:
-  - cpq
+categories: [crm]
+types: [sales-proposals]
 kind: service
 operator: proposify
 website: https://www.proposify.com

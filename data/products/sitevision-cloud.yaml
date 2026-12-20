@@ -1,9 +1,7 @@
 id: sitevision-cloud
 name: Sitevision Cloud
-categories:
-  - cms
-types:
-  - cms
+categories: [cms]
+types: [enterprise-cms, cms]
 kind: service
 operator: sitevision-ab
 website: https://sitevision.net/sv/plattform/cloud

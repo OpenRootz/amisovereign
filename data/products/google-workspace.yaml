@@ -1,7 +1,7 @@
 id: google-workspace
 name: Google Workspace
 categories: [office, mailbox]
-types: [office-suite, email-provider]
+types: [office-suite, business-email]
 kind: service
 operator: google
 website: https://workspace.google.com

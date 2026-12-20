@@ -1,7 +1,7 @@
 id: brightspot
 name: "Brightspot"
 categories: [cms]
-types: [enterprise-cms]
+types: [enterprise-cms, news-publishing-cms]
 kind: service
 operator: perfect-sense
 website: https://www.brightspot.com

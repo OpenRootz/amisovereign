@@ -1,6 +1,7 @@
 id: soundcloud
 name: SoundCloud
 categories: [social]
+types: [music-streaming]
 kind: service
 operator: soundcloud-global
 website: https://soundcloud.com

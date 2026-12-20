@@ -3,10 +3,8 @@ name: Bloomreach Experience Manager
 brands:
   - Hippo CMS
   - Bloomreach Experience
-categories:
-  - cms
-types:
-  - cms
+categories: [cms]
+types: [enterprise-cms, cms]
 kind: software
 operator: bloomreach-inc
 website: https://www.bloomreach.com

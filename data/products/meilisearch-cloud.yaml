@@ -1,9 +1,7 @@
 id: meilisearch-cloud
 name: Meilisearch Cloud
-categories:
-  - ecommerce
-types:
-  - site-search
+categories: [hosting]
+types: [search-engine]
 kind: service
 operator: meili-sas
 website: https://www.meilisearch.com

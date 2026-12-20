@@ -1,9 +1,7 @@
 id: smartcat
 name: Smartcat
-categories:
-  - translation
-types:
-  - translation-management
+categories: [translation]
+types: [cat-tools, translation-services]
 kind: service
 operator: smartcat-platform-inc
 website: https://www.smartcat.com

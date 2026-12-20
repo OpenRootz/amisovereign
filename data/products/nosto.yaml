@@ -1,9 +1,7 @@
 id: nosto
 name: Nosto
-categories:
-  - ecommerce
-types:
-  - shop-upsell
+categories: [ecommerce]
+types: [shop-upsell, site-search]
 kind: service
 operator: nosto-solutions-oy
 website: https://www.nosto.com

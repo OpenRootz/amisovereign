@@ -2,7 +2,7 @@ id: kibo
 name: Kibo
 brands: [KIBO Commerce]
 categories: [ecommerce]
-types: [enterprise-shop]
+types: [enterprise-shop, enterprise-order-management]
 kind: service
 operator: kibo-software-inc
 website: https://kibocommerce.com

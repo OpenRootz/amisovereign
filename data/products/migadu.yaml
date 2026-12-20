@@ -1,7 +1,7 @@
 id: migadu
 name: Migadu
 categories: [mailbox]
-types: [email-provider]
+types: [business-email]
 kind: service
 operator: migadu-mail
 website: https://www.migadu.com

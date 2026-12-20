@@ -1,7 +1,7 @@
 id: deepinfra
 name: DeepInfra
 categories: [ai]
-types: [ai-models]
+types: [ai-model-api]
 kind: service
 operator: deepinfra
 website: https://deepinfra.com

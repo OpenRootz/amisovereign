@@ -2,7 +2,7 @@ id: kakao-map
 name: Kakao Map
 brands: [KakaoMap, Kakao Maps API]
 categories: [maps]
-types: [maps-api]
+types: [navigation]
 kind: service
 operator: kakao-corp
 website: https://map.kakao.com

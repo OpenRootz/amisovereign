@@ -1,9 +1,7 @@
 id: decap-turbo
 name: Decap Turbo
-categories:
-  - cms
-types:
-  - headless-cms
+categories: [cms]
+types: [git-content-editor]
 kind: service
 operator: pm-poslovni-mediji
 website: https://decapcms.org/turbo/

@@ -1,6 +1,7 @@
 id: statuspage
 name: Statuspage
 categories: [monitoring]
+types: [uptime-monitoring]
 kind: service
 operator: atlassian
 website: https://www.statuspage.io

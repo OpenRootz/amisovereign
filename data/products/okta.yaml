@@ -1,7 +1,7 @@
 id: okta
 name: Okta
 categories: [identity]
-types: [login-sso]
+types: [workforce-sso]
 kind: service
 operator: okta
 website: https://www.okta.com

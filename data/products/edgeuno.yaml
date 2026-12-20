@@ -1,7 +1,7 @@
 id: edgeuno
 name: EdgeUno
 categories: [hosting]
-types: [colocation]
+types: [colocation, ip-transit]
 kind: service
 operator: edgeuno-inc
 website: https://edgeuno.com

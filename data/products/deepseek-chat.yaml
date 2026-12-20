@@ -2,7 +2,7 @@ id: deepseek-chat
 name: DeepSeek Chat
 brands: [DeepSeek app, DeepSeek API, DeepSeek Open Platform]
 categories: [ai]
-types: [ai-assistant, ai-models]
+types: [ai-assistant, ai-model-api]
 kind: service
 operator: hangzhou-deepseek
 website: https://chat.deepseek.com

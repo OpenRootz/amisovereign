@@ -1,9 +1,7 @@
 id: typesense
 name: Typesense
-categories:
-  - ecommerce
-types:
-  - site-search
+categories: [hosting]
+types: [search-engine]
 kind: software
 operator: typesense-inc
 website: https://typesense.org

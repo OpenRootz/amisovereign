@@ -1,10 +1,7 @@
 id: virto-commerce
 name: Virto Commerce
-categories:
-  - ecommerce
-types:
-  - enterprise-shop
-  - marketplace-software
+categories: [ecommerce]
+types: [enterprise-shop, marketplace-software, b2b-commerce]
 kind: software
 operator: virto-solutions
 website: https://virtocommerce.com

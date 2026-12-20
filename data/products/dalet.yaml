@@ -1,9 +1,7 @@
 id: dalet
 name: Dalet
-categories:
-  - marketing
-types:
-  - digital-assets
+categories: [media-assets]
+types: [media-asset-management]
 kind: service
 operator: dalet-sa
 website: https://www.dalet.com

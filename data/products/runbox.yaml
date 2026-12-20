@@ -1,7 +1,7 @@
 id: runbox
 name: Runbox
 categories: [mailbox]
-types: [email-provider]
+types: [email-provider, business-email]
 kind: service
 operator: runbox-solutions-as
 website: https://runbox.com

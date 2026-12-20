@@ -1,7 +1,7 @@
 id: zaslat
 name: Zaslat
 categories: [shipping]
-types: [shipping-platform]
+types: [parcel-booking]
 kind: service
 operator: zaslat-sro
 website: https://www.zaslat.cz

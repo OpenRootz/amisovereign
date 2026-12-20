@@ -2,7 +2,7 @@ id: kolab-now
 name: Kolab Now
 brands: [Kolab]
 categories: [mailbox]
-types: [email-provider]
+types: [email-provider, business-email]
 kind: service
 operator: apheleia-it-ag
 website: https://kolabnow.com

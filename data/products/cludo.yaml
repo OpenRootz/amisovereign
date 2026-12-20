@@ -1,9 +1,7 @@
 id: cludo
 name: Cludo
-categories:
-  - ecommerce
-types:
-  - site-search
+categories: [ecommerce]
+types: [website-search]
 kind: service
 operator: cludo-aps
 website: https://cludo.com

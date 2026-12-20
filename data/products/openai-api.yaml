@@ -2,7 +2,7 @@ id: openai-api
 name: OpenAI API
 brands: [OpenAI Platform, GPT]
 categories: [ai]
-types: [ai-models]
+types: [ai-model-api]
 kind: service
 operator: openai
 website: https://openai.com/api

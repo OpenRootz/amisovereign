@@ -1,7 +1,7 @@
 id: splunk-enterprise
 name: Splunk Enterprise
-categories: [monitoring]
-types: [observability]
+categories: [monitoring, security]
+types: [observability, siem]
 kind: software
 operator: splunk
 website: https://www.splunk.com/en_us/products/splunk-enterprise.html

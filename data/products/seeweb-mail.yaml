@@ -1,7 +1,7 @@
 id: seeweb-mail
 name: Seeweb Mail
 categories: [mailbox]
-types: [email-provider]
+types: [business-email]
 kind: service
 operator: seeweb-srl
 website: https://www.seeweb.it/en/products/cloud-mail

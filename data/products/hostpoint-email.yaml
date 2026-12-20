@@ -1,7 +1,7 @@
 id: hostpoint-email
 name: Hostpoint E-Mail
 categories: [mailbox]
-types: [email-provider]
+types: [business-email]
 kind: service
 operator: hostpoint
 website: https://www.hostpoint.ch/en/email/

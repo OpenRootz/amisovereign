@@ -1,6 +1,7 @@
 id: unito
 name: Unito
 categories: [automation]
+types: [integration-platform]
 kind: service
 operator: unito-inc
 website: https://unito.io

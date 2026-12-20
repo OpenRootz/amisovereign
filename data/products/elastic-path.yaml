@@ -1,9 +1,7 @@
 id: elastic-path
 name: Elastic Path
-categories:
-  - ecommerce
-types:
-  - enterprise-shop
+categories: [ecommerce]
+types: [headless-commerce]
 kind: service
 operator: elastic-path-software
 website: https://www.elasticpath.com

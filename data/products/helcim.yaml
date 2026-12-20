@@ -1,7 +1,7 @@
 id: helcim
 name: Helcim
 categories: [payments]
-types: [payment-gateway, point-of-sale]
+types: [payment-gateway, point-of-sale, card-terminals]
 kind: service
 operator: helcim
 website: https://www.helcim.com

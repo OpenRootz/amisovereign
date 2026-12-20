@@ -1,9 +1,7 @@
 id: medusa
 name: Medusa
-categories:
-  - ecommerce
-types:
-  - online-shop
+categories: [ecommerce]
+types: [headless-commerce]
 kind: software
 operator: medusajs-inc
 website: https://medusajs.com

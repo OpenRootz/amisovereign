@@ -1,7 +1,7 @@
 id: tuta-mail
 name: Tuta Mail
 categories: [mailbox]
-types: [email-provider]
+types: [email-provider, business-email]
 kind: service
 operator: tutao
 website: https://tuta.com

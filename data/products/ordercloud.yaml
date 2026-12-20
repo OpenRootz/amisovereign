@@ -2,7 +2,7 @@ id: ordercloud
 name: Sitecore OrderCloud
 brands: [OrderCloud]
 categories: [ecommerce]
-types: [enterprise-shop]
+types: [headless-commerce, b2b-commerce]
 kind: service
 operator: sitecore
 website: https://ordercloud.io

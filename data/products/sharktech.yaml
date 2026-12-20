@@ -1,7 +1,7 @@
 id: sharktech
 name: Sharktech
 categories: [hosting]
-types: [servers, colocation]
+types: [servers, dedicated-servers, colocation]
 kind: service
 operator: sharktech-inc
 website: https://www.sharktech.net

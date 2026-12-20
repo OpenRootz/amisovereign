@@ -2,7 +2,7 @@ id: google-programmable-search
 name: Programmable Search Engine
 brands: [Google Custom Search]
 categories: [ecommerce]
-types: [site-search]
+types: [website-search]
 kind: service
 operator: google
 website: https://developers.google.com/custom-search/docs/overview

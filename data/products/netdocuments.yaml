@@ -1,7 +1,7 @@
 id: netdocuments
 name: NetDocuments
-categories: [legal]
-types: [legal-documents]
+categories: [legal, cloud-storage]
+types: [legal-documents, document-management]
 kind: service
 operator: netdocuments
 website: https://www.netdocuments.com

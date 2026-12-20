@@ -1,7 +1,7 @@
 id: paycom
 name: Paycom
 categories: [hr]
-types: [hr-suite]
+types: [hr-suite, enterprise-hcm]
 kind: service
 operator: paycom
 website: https://www.paycom.com

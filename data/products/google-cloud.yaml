@@ -2,7 +2,7 @@ id: google-cloud
 name: Google Cloud
 brands: [Google Cloud Platform, GCP]
 categories: [hosting]
-types: [cloud-platform]
+types: [cloud-platform, object-storage]
 kind: service
 operator: google
 website: https://cloud.google.com

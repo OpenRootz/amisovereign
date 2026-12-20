@@ -2,7 +2,7 @@ id: naver-maps
 name: Naver Maps
 brands: [Naver Map, NAVER Map API]
 categories: [maps]
-types: [maps-api]
+types: [navigation]
 kind: service
 operator: naver-corp
 website: https://map.naver.com

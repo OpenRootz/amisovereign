@@ -2,10 +2,8 @@ id: site-search-360
 name: Site Search 360
 brands:
   - SiteSearch360
-categories:
-  - ecommerce
-types:
-  - site-search
+categories: [ecommerce]
+types: [site-search, website-search]
 kind: service
 operator: zoovu-germany-gmbh
 website: https://www.sitesearch360.com

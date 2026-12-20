@@ -2,7 +2,7 @@ id: workday
 name: Workday
 brands: [Workday Financial Management, Workday HCM]
 categories: [hr, erp]
-types: [hr-suite, erp]
+types: [enterprise-hcm, erp-enterprise]
 kind: service
 operator: workday
 website: https://www.workday.com

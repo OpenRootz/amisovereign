@@ -1,7 +1,7 @@
 id: hubspot-marketing-hub
 name: HubSpot Marketing Hub
 categories: [marketing, email-sending]
-types: [marketing-automation, newsletter]
+types: [b2b-marketing-automation, newsletter]
 kind: service
 operator: hubspot
 website: https://www.hubspot.com/products/marketing

@@ -2,7 +2,7 @@ id: sentry-self-hosted
 name: Sentry Self-Hosted
 brands: [Sentry]
 categories: [monitoring]
-types: [error-tracking]
+types: [error-tracking, observability]
 kind: software
 operator: functional-software
 website: https://sentry.io

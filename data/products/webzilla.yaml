@@ -1,7 +1,7 @@
 id: webzilla
 name: "Webzilla"
 categories: [hosting]
-types: [servers]
+types: [dedicated-servers]
 kind: service
 operator: webzilla
 website: https://webzilla.com

@@ -1,7 +1,7 @@
 id: soverin
 name: Soverin
 categories: [mailbox]
-types: [email-provider]
+types: [email-provider, business-email]
 kind: service
 operator: soverin-bv
 website: https://soverin.com

@@ -1,7 +1,7 @@
 id: onesignal
 name: OneSignal
-categories: [marketing, email-sending]
-types: [customer-engagement, newsletter]
+categories: [marketing]
+types: [customer-engagement]
 kind: service
 operator: onesignal-inc
 website: https://onesignal.com

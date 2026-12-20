@@ -1,9 +1,7 @@
 id: deck-commerce
 name: Deck Commerce
-categories:
-  - ecommerce
-types:
-  - order-management
+categories: [ecommerce]
+types: [enterprise-order-management]
 kind: service
 operator: deck-commerce
 website: https://www.deckcommerce.com

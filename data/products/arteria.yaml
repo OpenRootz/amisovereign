@@ -2,7 +2,7 @@ id: arteria
 name: ARTERIA Networks
 brands: [ARTERIA, VECTANT]
 categories: [hosting]
-types: [servers, colocation]
+types: [servers, dedicated-servers, colocation]
 kind: service
 operator: arteria-networks
 website: https://www.arteria-net.com

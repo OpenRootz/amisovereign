@@ -1,7 +1,8 @@
 id: fingerprint-pro
 name: Fingerprint Pro
 brands: [FingerprintJS, FingerprintJS Pro]
-categories: [analytics, security]
+categories: [payments]
+types: [fraud-prevention]
 kind: service
 operator: fingerprintjs-inc
 website: https://fingerprint.com

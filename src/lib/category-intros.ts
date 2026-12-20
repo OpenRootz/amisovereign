@@ -47,6 +47,8 @@ export const CATEGORY_INTROS: Record<string, string> = {
     'Project tools show what an organisation is working on, who does it and what is late. The data looks harmless one task at a time, but together with attachments and comments it gives a full picture.',
   knowledge:
     'Wikis and knowledge bases collect what a team knows, including things nobody would send by email. Check the export before you start: pages and their links are tedious to move once there are many.',
+  search:
+    'A search engine sees what you are curious or worried about, often before anyone else does. Look at who runs it, whether searches are tied to an account or address, and whether results come from its own index or from a larger provider that also receives the query.',
   design:
     'Design tools and whiteboards hold unreleased products and ideas. File formats are often tied to one vendor, so besides owner and location, look at what you can export and open elsewhere.',
   'e-signature':
@@ -62,7 +64,11 @@ export const CATEGORY_INTROS: Record<string, string> = {
   erp: 'An ERP system runs purchasing, stock, production and accounts in one place, and replacing it takes a long time. Look at whether you can run it on your own servers, and who controls the vendor you would be tied to.',
   crm: 'A CRM holds what you know about your customers and what your sales team thinks of them. Connected tools often copy that data, so look at the operator, its owners and the providers it passes data to.',
   marketing:
-    'Marketing tools range from social media planners to advertising platforms, and many of them build profiles of people. The more data a tool combines, the more it matters who owns it and which laws reach it.',
+    'Marketing tools range from social media planners to automation platforms, and many of them build profiles of people. The more data a tool combines, the more it matters who owns it and which laws reach it.',
+  advertising:
+    'Advertising platforms follow people across websites and apps to decide which ad they see. A tag on your site reports your visitors to them, often before anything is bought, so look at who receives that data and what else the owner does with it.',
+  'media-assets':
+    'An asset library holds the images, videos and brand files that everything else is made from, sometimes before they are public. Check where the originals are stored, who can open them, and whether files and their descriptions can be exported together.',
   hr: 'HR and payroll systems hold salaries, bank details, sick days and reviews. Your staff cannot choose the provider themselves, so check who runs it, where records are stored and which other companies are involved.',
   recruiting:
     'Recruiting tools store applications, interview notes and sometimes background checks of people who may never work for you. Look at where this data is kept and which companies process it on the way.',
@@ -88,6 +94,8 @@ export const CATEGORY_INTROS: Record<string, string> = {
     'Security tools often need deep access to do their work: some read mail, others inspect traffic or run on every device. That makes the vendor’s owner and home country matter as much as the product’s features.',
   'it-management':
     'Device management and remote monitoring tools can install software and change settings on every computer they manage. Whoever controls the vendor controls that channel, even if little data is stored there.',
+  devices:
+    'The browser and the operating system sit beneath everything else you use and update themselves from the vendor’s servers. Check who decides about those updates, what is sent back by default, and whether accounts and sync are optional.',
   data: 'Data warehouses, pipelines and reporting tools bring together what is otherwise spread over many systems. The result is often the most complete copy of your data, so look closely at where it is stored.',
   automation:
     'Automation platforms connect other tools, and to do so they hold access to all of them. Data from each connected service passes through the platform, so its operator and location count for every workflow.',

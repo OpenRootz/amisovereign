@@ -1,7 +1,7 @@
 id: aleph-alpha
 name: "Aleph Alpha"
 categories: [ai]
-types: [ai-models]
+types: [ai-model-api]
 kind: service
 operator: aleph-alpha-gmbh
 website: https://aleph-alpha.com

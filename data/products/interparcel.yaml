@@ -1,7 +1,7 @@
 id: interparcel
 name: Interparcel
 categories: [shipping]
-types: [shipping-platform]
+types: [parcel-booking]
 kind: service
 operator: interparcel
 website: https://uk.interparcel.com

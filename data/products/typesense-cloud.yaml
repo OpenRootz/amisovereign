@@ -1,9 +1,7 @@
 id: typesense-cloud
 name: Typesense Cloud
-categories:
-  - ecommerce
-types:
-  - site-search
+categories: [hosting]
+types: [search-engine]
 kind: service
 operator: typesense-inc
 website: https://cloud.typesense.org

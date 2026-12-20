@@ -1,7 +1,7 @@
 id: selectel
 name: Selectel
 categories: [hosting]
-types: [cloud-platform, servers]
+types: [cloud-platform, servers, dedicated-servers]
 kind: service
 operator: selectel
 website: https://selectel.ru

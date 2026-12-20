@@ -2,7 +2,7 @@ id: microsoft-azure
 name: Microsoft Azure
 brands: [Azure]
 categories: [hosting]
-types: [cloud-platform]
+types: [cloud-platform, object-storage]
 kind: service
 operator: microsoft
 website: https://azure.microsoft.com

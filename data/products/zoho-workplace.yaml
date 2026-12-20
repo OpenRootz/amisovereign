@@ -2,7 +2,7 @@ id: zoho-workplace
 name: Zoho Workplace
 brands: [Zoho Mail, Zoho WorkDrive, Zoho Writer, Zoho Sheet, Zoho Show]
 categories: [office, mailbox, cloud-storage]
-types: [office-suite, email-provider, cloud-storage]
+types: [office-suite, business-email, cloud-storage]
 kind: service
 website: https://www.zoho.com
 operator: zoho-corporation

@@ -1,8 +1,8 @@
 id: salesforce-marketing-cloud
 name: Salesforce Marketing Cloud Account Engagement
 brands: [Pardot, Marketing Cloud Account Engagement]
-categories: [marketing, email-sending]
-types: [marketing-automation, newsletter]
+categories: [marketing]
+types: [b2b-marketing-automation, customer-engagement]
 kind: service
 operator: salesforce
 website: https://www.salesforce.com

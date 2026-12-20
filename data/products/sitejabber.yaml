@@ -2,10 +2,8 @@ id: sitejabber
 name: Sitejabber
 brands:
   - SmartCustomer
-categories:
-  - marketing
-types:
-  - customer-reviews
+categories: [marketing]
+types: [customer-reviews, review-portals]
 kind: service
 operator: ggl-projects-inc
 website: https://www.sitejabber.com

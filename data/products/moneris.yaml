@@ -1,7 +1,7 @@
 id: moneris
 name: Moneris
 categories: [payments]
-types: [payment-gateway, point-of-sale]
+types: [payment-gateway, point-of-sale, card-terminals]
 kind: service
 operator: moneris
 website: https://www.moneris.com

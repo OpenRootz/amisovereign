@@ -1,8 +1,8 @@
 id: yespo
 name: "Yespo"
 brands: ["eSputnik"]
-categories: [marketing, analytics, email-sending]
-types: [customer-engagement, customer-data, newsletter]
+categories: [marketing, analytics]
+types: [customer-engagement, customer-data]
 kind: service
 operator: retention-yes
 website: https://yespo.io

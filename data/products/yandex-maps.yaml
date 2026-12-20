@@ -1,7 +1,7 @@
 id: yandex-maps
 name: Yandex Maps
 categories: [maps]
-types: [maps-api]
+types: [navigation]
 kind: service
 operator: yandex-llc
 website: https://yandex.com/maps

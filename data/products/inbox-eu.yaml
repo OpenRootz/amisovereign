@@ -1,7 +1,7 @@
 id: inbox-eu
 name: inbox.eu
 categories: [mailbox]
-types: [email-provider]
+types: [email-provider, business-email]
 kind: service
 operator: sia-inbokss
 website: https://www.inbox.eu

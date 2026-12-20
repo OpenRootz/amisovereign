@@ -2,7 +2,7 @@ id: docusign
 name: DocuSign
 brands: [DocuSign eSignature]
 categories: [e-signature]
-types: [e-signature]
+types: [e-signature, contract-management]
 kind: service
 operator: docusign
 website: https://www.docusign.com

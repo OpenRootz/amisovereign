@@ -1,7 +1,7 @@
 id: mimecast
 name: Mimecast
 categories: [security]
-types: [email-security]
+types: [email-security, security-awareness]
 kind: service
 operator: mimecast
 website: https://www.mimecast.com

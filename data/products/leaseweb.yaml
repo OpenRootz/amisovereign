@@ -1,7 +1,7 @@
 id: leaseweb
 name: Leaseweb
 categories: [hosting]
-types: [cloud-platform, servers, colocation]
+types: [servers, dedicated-servers, colocation]
 kind: service
 operator: leaseweb
 website: https://www.leaseweb.com

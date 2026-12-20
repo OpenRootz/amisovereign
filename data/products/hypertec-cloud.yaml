@@ -1,7 +1,7 @@
 id: hypertec-cloud
 name: Hypertec Cloud
 categories: [hosting]
-types: [cloud-platform, managed-cloud, servers]
+types: [managed-cloud, servers, dedicated-servers]
 kind: service
 operator: hypertec-group
 website: https://www.hypertec.com

@@ -2,10 +2,8 @@ id: decap-cms
 name: Decap CMS
 brands:
   - Netlify CMS
-categories:
-  - cms
-types:
-  - headless-cms
+categories: [cms]
+types: [git-content-editor]
 kind: software
 operator: pm-poslovni-mediji
 website: https://decapcms.org

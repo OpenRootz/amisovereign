@@ -1,7 +1,7 @@
 id: proton-mail
 name: Proton Mail
 categories: [mailbox]
-types: [email-provider]
+types: [email-provider, business-email]
 kind: service
 operator: proton-ag
 website: https://proton.me/mail

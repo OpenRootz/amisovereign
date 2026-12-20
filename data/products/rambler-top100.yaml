@@ -1,7 +1,7 @@
 id: rambler-top100
 name: "Rambler Top 100"
 categories: [analytics]
-types: [web-analytics]
+types: [visitor-counters]
 kind: service
 operator: rambler-internet-holding
 website: https://top100.rambler.ru

@@ -1,7 +1,7 @@
 id: ketch
 name: Ketch
 categories: [consent]
-types: [consent-management]
+types: [privacy-management, consent-management]
 kind: service
 operator: ketch
 website: https://ketch.com

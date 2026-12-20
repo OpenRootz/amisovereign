@@ -1,6 +1,7 @@
 id: fruux
 name: fruux
-categories: [cloud-storage]
+categories: [scheduling]
+types: [calendar]
 kind: service
 operator: fruux-gmbh
 website: https://fruux.com

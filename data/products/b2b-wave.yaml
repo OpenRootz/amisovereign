@@ -1,9 +1,7 @@
 id: b2b-wave
 name: B2B Wave
-categories:
-  - ecommerce
-types:
-  - online-shop
+categories: [ecommerce]
+types: [online-shop, b2b-commerce]
 kind: service
 operator: b2b-wave-ltd
 website: https://www.b2bwave.com

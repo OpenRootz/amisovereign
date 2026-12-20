@@ -1,9 +1,7 @@
 id: tinacloud
 name: TinaCloud
-categories:
-  - cms
-types:
-  - headless-cms
+categories: [cms]
+types: [git-content-editor]
 kind: service
 operator: ssw-usa
 website: https://tina.io

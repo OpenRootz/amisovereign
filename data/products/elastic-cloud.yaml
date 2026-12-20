@@ -1,8 +1,8 @@
 id: elastic-cloud
 name: Elastic Cloud
 brands: [Elasticsearch Service, Elastic Cloud Serverless]
-categories: [monitoring, ecommerce]
-types: [observability, site-search]
+categories: [monitoring, hosting, security]
+types: [observability, search-engine, siem]
 kind: service
 operator: elastic
 website: https://www.elastic.co

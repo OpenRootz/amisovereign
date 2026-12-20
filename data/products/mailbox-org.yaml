@@ -2,7 +2,7 @@ id: mailbox-org
 name: mailbox.org
 brands: [mailbox]
 categories: [mailbox]
-types: [email-provider]
+types: [email-provider, business-email]
 kind: service
 operator: heinlein-hosting
 website: https://mailbox.org

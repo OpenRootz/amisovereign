@@ -13,7 +13,7 @@ categories:
   - { id: dns, group: web, name: DNS, description: Who answers for your domain name. }
   - { id: consent, group: web, name: Consent management, description: Cookie banners and consent management platforms. }
   - { id: shipping, group: web, name: "Shipping & logistics", description: "Parcel carriers, shipping software, tracking and returns." }
-  - { id: maps, group: web, name: "Maps & geodata", description: "Map tiles, geocoding, routing and IP geolocation." }
+  - { id: maps, group: web, name: "Maps & geodata", description: "Map tiles, geocoding, navigation and IP geolocation." }
   - { id: certificates, group: web, name: "TLS certificates", description: "Certificate authorities that issue the HTTPS certificates for your site." }
   - { id: accessibility, group: web, name: "Accessibility", description: "Accessibility overlays, widgets and site scanners." }
   - { id: fonts-media, group: web, name: "Fonts & stock media", description: "Web font services, stock photos and image CDNs." }
@@ -27,10 +27,13 @@ categories:
   - { id: office, group: workplace, name: "Office suites", description: "Documents, spreadsheets and bundled workplace suites." }
   - { id: project-management, group: workplace, name: "Project & work management", description: "Tasks, boards, issue tracking and time tracking." }
   - { id: knowledge, group: workplace, name: "Notes, wikis & knowledge bases", description: "Notes, team wikis, documentation and enterprise search." }
+  - { id: search, group: workplace, name: "Web search", description: "Search engines for the public web." }
   - { id: design, group: workplace, name: "Design & whiteboards", description: "Design, prototyping, diagramming and online whiteboards." }
   - { id: e-signature, group: workplace, name: "E-signature & contracts", description: "Electronic signatures and contract management." }
   - { id: crm, group: business, name: "CRM & sales", description: "Customer relationship management and sales tools." }
-  - { id: marketing, group: business, name: "Marketing & advertising", description: "Social media management, SEO, ads, reviews and loyalty." }
+  - { id: marketing, group: business, name: "Marketing", description: "Marketing automation, social media management, SEO, reviews and loyalty." }
+  - { id: advertising, group: business, name: "Advertising", description: "Ad platforms, programmatic advertising, affiliate networks and audience data." }
+  - { id: media-assets, group: business, name: "Digital asset management", description: "Libraries for images, video and brand material, and tools to plan and approve marketing content." }
   - { id: developer, group: it, name: "Developer tools", description: "Code hosting, CI/CD, APIs, feature flags and internal tools." }
   - { id: monitoring, group: it, name: "Monitoring & observability", description: "Logs, metrics, error tracking and incident response." }
   - { id: payments, group: finance, name: "Payments", description: "Payment processing, point of sale, buy-now-pay-later and payouts." }
@@ -43,13 +46,14 @@ categories:
   - { id: identity, group: it, name: "Identity & access", description: "Single sign-on, MFA, password managers and remote access." }
   - { id: security, group: it, name: "Security", description: "Endpoint protection, vulnerability management, compliance and backup." }
   - { id: it-management, group: it, name: "IT management", description: "Device management, remote monitoring and SaaS management." }
+  - { id: devices, group: it, name: "Browsers & operating systems", description: "Web browsers and the systems that run on computers and phones." }
   - { id: analytics, group: web, name: "Web & product analytics", description: "Visitor and product analytics, session recording and customer data." }
   - { id: data, group: it, name: "Data & BI", description: "Data warehouses, pipelines and business intelligence." }
   - { id: automation, group: it, name: "Automation & integration", description: "Workflow automation and integration platforms." }
   - { id: translation, group: workplace, name: "Translation & localisation", description: "Machine translation and translation management for websites, apps and documents." }
   - { id: ai, group: it, name: "AI assistants & models", description: "Chat assistants, model APIs, transcription and generative media." }
   - { id: forms, group: workplace, name: "Forms & surveys", description: "Online forms, surveys and research platforms." }
-  - { id: scheduling, group: workplace, name: "Scheduling & time tracking", description: "Appointment booking and time tracking." }
+  - { id: scheduling, group: workplace, name: "Scheduling & time tracking", description: "Appointment booking, calendars and time tracking." }
   - { id: healthcare, group: industry, name: "Healthcare", description: "Electronic medical records, practice management and virtual care." }
   - { id: legal, group: industry, name: "Legal", description: "Practice management, legal research, e-discovery and board portals." }
   - { id: education, group: industry, name: "Education", description: "Learning management, student information systems and classroom tools." }
@@ -61,4 +65,4 @@ categories:
   - { id: government, group: industry, name: "Government", description: "Permitting, budgeting, asset management and civic engagement software." }
   - { id: nonprofit, group: industry, name: "Nonprofit", description: "Donor management, fundraising and membership." }
   - { id: insurance, group: industry, name: "Insurance", description: "Broker and agency management systems." }
-  - { id: social, group: communication, name: "Social networks", description: "Social platforms used for business presence." }
+  - { id: social, group: communication, name: "Social networks", description: "Social platforms, share buttons and music streaming." }

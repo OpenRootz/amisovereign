@@ -1,7 +1,7 @@
 id: ovhcloud
 name: OVHcloud
 categories: [hosting, dns]
-types: [web-hosting, cloud-platform, servers, domain-registrar]
+types: [web-hosting, cloud-platform, servers, dedicated-servers, domain-registrar, object-storage]
 kind: service
 operator: ovhcloud
 website: https://www.ovhcloud.com

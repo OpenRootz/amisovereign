@@ -1,7 +1,8 @@
 id: surf
 name: "SURF"
 brands: ["SURFdrive", "SURFfilesender", "SURFconext"]
-categories: [education, cloud-storage]
+categories: [cloud-storage]
+types: [cloud-storage, file-transfer]
 kind: service
 operator: surf-bv
 website: https://www.surf.nl

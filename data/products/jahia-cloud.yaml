@@ -1,9 +1,7 @@
 id: jahia-cloud
 name: Jahia Cloud
-categories:
-  - cms
-types:
-  - cms
+categories: [cms]
+types: [enterprise-cms, cms]
 kind: service
 operator: jahia-solutions-group-sa
 website: https://www.jahia.com/product/jahia-cloud-and-security
