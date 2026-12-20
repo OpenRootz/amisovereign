@@ -1,0 +1,20 @@
+id: getinsights
+name: Insights
+categories: [analytics]
+types: [web-analytics]
+kind: service
+operator: unsourced-digital-og
+website: https://getinsights.io
+description: Cookie-free web analytics service for websites and apps.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names no storage location."
+sources:
+  - url: https://getinsights.io/
+    updated_at: 2026-12-20
+  - url: https://getinsights.io/privacy
+    updated_at: 2026-12-20

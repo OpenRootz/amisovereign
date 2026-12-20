@@ -3,9 +3,11 @@ name: Void One Technologies GmbH
 country: DE
 kind: company
 website: https://crolabs.com
-notes: "Registered at Amtsgericht Hamburg, HRB 190505."
+notes: "Registered at Amtsgericht Hamburg, HRB 190505. The Global LEI register gives natural persons as the direct and ultimate parent."
 sources:
   - url: https://crolabs.com/imprint/
     updated_at: 2026-12-20
   - url: https://crolabs.com/dpa/
+    updated_at: 2026-12-20
+  - url: "https://search.gleif.org/#/record/9845001F140U45FEFW09"
     updated_at: 2026-12-20

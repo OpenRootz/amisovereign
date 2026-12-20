@@ -3,7 +3,9 @@ name: Multim Oy
 country: FI
 kind: company
 website: https://www.shellit.org
-notes: "Trades as Shellit.org. Business ID FI24053510."
+notes: "Trades as Shellit.org. Business ID FI24053510. The Global LEI register gives natural persons as the ultimate parent."
 sources:
   - url: https://www.shellit.org/en/company/
+    updated_at: 2026-12-20
+  - url: https://search.gleif.org/#/record/743700PISPDY4R80NF36
     updated_at: 2026-12-20

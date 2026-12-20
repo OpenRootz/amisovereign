@@ -1,7 +1,7 @@
 id: hosttech
 name: hosttech
-categories: [hosting, dns]
-types: [web-hosting, domain-registrar]
+categories: [hosting, servers, dns]
+types: [web-hosting, servers, colocation, domain-registrar]
 kind: service
 operator: hosttech-gmbh
 website: https://www.hosttech.ch

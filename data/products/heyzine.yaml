@@ -1,0 +1,32 @@
+id: heyzine
+name: Heyzine
+categories:
+  - design
+kind: service
+operator: heyzine-flipbooks-sl
+website: https://heyzine.com
+description: Online tool that turns PDFs into shareable flipbooks.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://heyzine.com/legal/dpa
+        updated_at: "2026-12-20"
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    sources:
+      - url: https://heyzine.com/legal/dpa
+        updated_at: "2026-12-20"
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The data processing agreement lists Amazon Web Services as hosting provider and Cloudflare as content delivery network; its location column shows the providers' seats, so no storage country is stated.
+sources:
+  - url: https://heyzine.com/legal/dpa
+    updated_at: "2026-12-20"
+  - url: https://heyzine.com/legal/terms-of-service
+    updated_at: "2026-12-20"

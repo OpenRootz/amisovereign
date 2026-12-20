@@ -6,14 +6,25 @@ kind: service
 operator: swat-io-gmbh
 website: https://swat.io
 description: "Social media management software for publishing, engagement and reporting across social networks."
-hosting: []
+hosting: [EU]
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-dependencies: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://swat.io/wp-content/uploads/2026/06/20251006_AVV_swatio.pdf, updated_at: 2026-12-20 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://swat.io/wp-content/uploads/2026/06/20251006_AVV_swatio.pdf, updated_at: 2026-12-20 }]
+notes: "The data processing agreement lists Amazon Web Services EMEA SARL (hosting) and Microsoft Ireland Operations (hosting and AI services), each with a data centre in the European Union, so hosting is EU. E-mail channel delivery goes through a US provider."
 sources:
   - url: https://swat.io/de/legal/
     updated_at: 2026-12-20
   - url: https://swat.io/de/impressum/
+    updated_at: 2026-12-20
+  - url: https://swat.io/wp-content/uploads/2026/06/20251006_AVV_swatio.pdf
     updated_at: 2026-12-20

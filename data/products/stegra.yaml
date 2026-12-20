@@ -1,0 +1,22 @@
+id: stegra
+name: Stegra.io
+categories:
+  - maps
+types:
+  - navigation
+kind: service
+operator: stegraio-ab
+website: https://stegra.io
+description: Motorcycle route planner and GPS navigation app for web, iOS, Android, CarPlay and Android Auto.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The terms say third-party cloud providers host and process data; no provider or location is named.
+sources:
+  - url: https://stegra.io/policy/terms-and-conditions
+    updated_at: "2026-12-20"
+  - url: https://stegra.io/policy/privacy
+    updated_at: "2026-12-20"

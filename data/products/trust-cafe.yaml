@@ -1,0 +1,30 @@
+id: trust-cafe
+name: Trust Café
+categories:
+  - social
+types:
+  - social-network
+kind: service
+operator: wikitribune-ltd
+website: https://trustcafe.io
+description: Community-moderated social network.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://trustcafe.io/privacy-policy
+        updated_at: "2026-12-20"
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy says it uses Amazon Web Services (S3, RDS, Elasticache, EC2) and names no region or country.
+sources:
+  - url: https://trustcafe.io/terms-and-conditions
+    updated_at: "2026-12-20"
+  - url: https://trustcafe.io/privacy-policy
+    updated_at: "2026-12-20"
+  - url: https://trustcafe.io/about
+    updated_at: "2026-12-20"

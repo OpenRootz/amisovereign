@@ -1,0 +1,28 @@
+id: good-search
+name: GOOD Search
+categories: [search]
+types: [web-search]
+kind: service
+operator: good-search-ug
+website: https://good-search.org
+description: Ad-free, subscription-funded web search engine that forwards queries to third-party search providers.
+hosting: [EU]
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    sources: [{ url: "https://good-search.org/en/privacy", updated_at: 2026-12-20 }]
+  - org: mojeek-limited
+    role: other
+    data: content
+    sources: [{ url: "https://good-search.org/en/privacy", updated_at: 2026-12-20 }]
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says services and data are hosted with Hetzner on servers within the European Union, without a country. It names Staan, Mojeek and Brave Search as providers that receive search requests server-side without direct identifiers."
+sources:
+  - url: https://good-search.org/en/privacy
+    updated_at: 2026-12-20
+  - url: https://good-search.org/en/legal
+    updated_at: 2026-12-20

@@ -1,0 +1,21 @@
+id: leviia
+name: Leviia
+brands: [Leviia Next, Leviia Storag3]
+categories: [cloud-storage, cloud]
+types: [cloud-storage, object-storage]
+kind: service
+operator: leviia
+website: https://www.leviia.com/en/
+description: French provider of a collaborative file storage and sharing suite (Leviia Next) and S3-compatible object storage (Leviia Storag3).
+hosting: [FR]
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site describes data servers located in France with geographic distribution across three data centres in France, and says it uses open-source components throughout its storage process."
+sources:
+  - url: https://www.leviia.com/en/
+    updated_at: 2026-12-20
+  - url: https://www.leviia.com/en/privacy-policy/
+    updated_at: 2026-12-20

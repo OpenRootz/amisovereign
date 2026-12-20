@@ -3,6 +3,11 @@ name: Camunda Services GmbH
 country: DE
 kind: company
 website: https://camunda.com
+notes: "The Global LEI register gives natural persons as the direct and ultimate parent. Venture investors took part in funding rounds (Highland Europe, Insight Partners)."
 sources:
   - url: https://camunda.com/legal/imprint/
+    updated_at: 2026-12-20
+  - url: "https://search.gleif.org/#/record/8945003HC4MPLL2N4B28"
+    updated_at: 2026-12-20
+  - url: https://en.wikipedia.org/wiki/Camunda
     updated_at: 2026-12-20

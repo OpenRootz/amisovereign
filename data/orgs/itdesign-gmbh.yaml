@@ -3,7 +3,9 @@ name: "itdesign GmbH"
 country: DE
 kind: company
 website: https://www.itdesign.de
-notes: "Maker of Meisterplan."
+notes: "Maker of Meisterplan. The company describes itself as 100% self-funded."
 sources:
+  - url: https://meisterplan.com/about-us/
+    updated_at: 2026-12-20
   - url: https://meisterplan.com/trust-center/imprint/
     updated_at: 2026-12-20

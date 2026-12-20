@@ -1,0 +1,23 @@
+id: toucan
+name: Toucan
+brands: [Toucan Toco]
+categories: [data]
+types: [business-intelligence]
+kind: service
+operator: toucan-toco
+website: https://www.toucantoco.com
+description: Embedded analytics and data-app platform with a managed service and a self-service builder.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "The site refers to a self-hosted offering. The OEM licence terms say Toucan hosts that edition on a server in the United States; no storage location is named for the other plans."
+sources:
+  - url: https://www.toucantoco.com/mentions-legales
+    updated_at: 2026-12-20
+  - url: https://www.toucantoco.com/en/about
+    updated_at: 2026-12-20
+  - url: https://www.toucantoco.com/en/legal-oem-2024
+    updated_at: 2026-12-20

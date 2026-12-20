@@ -2,6 +2,15 @@ id: seznam-cz-as
 name: "Seznam.cz, a.s."
 country: CZ
 kind: company
+owners:
+  - org: masaryk-holding-ag
+    share: "presumed majority (press reports Seznam.cz is now part of Masaryk Holding AG, previously held through a Cypriot company; the Seznam spokesperson confirmed that the founder's company holding a stake in Seznam is seated in Switzerland; stake not stated)"
+    certainty: presumed
+    sources:
+      - url: https://www.echo24.cz/a/H8HGg/zpravy-domov-nejvetsi-internetova-firma-v-cesku-seznam-uz-nesidli-na-kypru-ale-ve-svycarsku
+        updated_at: 2026-12-20
+      - url: https://www.e15.cz/byznys/technologie-a-media/seznam-cz-uz-neni-kyperska-firma-lukacovic-jej-presunul-mimo-evropskou-unii-1430168
+        updated_at: 2026-12-20
 website: https://www.seznam.cz
 notes: "Registered office Radlická 3294/10, 150 00 Praha 5, company ID 26168685, per the privacy policy."
 sources:

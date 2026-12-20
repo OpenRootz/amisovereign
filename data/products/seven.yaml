@@ -7,7 +7,7 @@ kind: service
 operator: seven-communications
 website: https://www.seven.io/en
 description: SMS, voice and messaging API platform for businesses, operated from Kiel, Germany.
-hosting: []
+hosting: [DE]
 dependencies:
   - org: hubspot
     role: support
@@ -21,9 +21,11 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The privacy policy names no storage location for customer or message data. Its only stated server location is for web analytics (Umami), which runs on the company's own servers in Germany. Listed sub-processors include HubSpot and Intercom (support and live chat, both Dublin) and payment and marketing providers."
+notes: "The GDPR page states that the servers are located exclusively in Germany. The privacy policy states that web analytics (Umami) runs on the company's own servers in Germany. Listed sub-processors include HubSpot and Intercom (support and live chat, both Dublin) and payment and marketing providers."
 sources:
   - url: https://www.seven.io/en/company/privacy/
     updated_at: 2026-12-20
   - url: https://www.seven.io/en/company/imprint/
+    updated_at: 2026-12-20
+  - url: https://www.seven.io/en/company/gdpr/
     updated_at: 2026-12-20

@@ -6,18 +6,28 @@ kind: service
 operator: em-client-sro
 website: https://www.emclient.com
 description: "Desktop and mobile email client with the eM Sync cloud service."
-hosting: []
+hosting: [US]
 dependencies:
   - org: microsoft
     role: hosting
     data: content
-    sources: [{ url: "https://www.emclient.com/privacy-policy", updated_at: 2026-12-20 }]
+    sources: [{ url: "https://www.emclient.com/subprocessors", updated_at: 2026-12-20 }]
+  - org: hetzner
+    role: hosting
+    data: metadata
+    sources: [{ url: "https://www.emclient.com/subprocessors", updated_at: 2026-12-20 }]
+  - org: aws
+    role: other
+    data: content
+    sources: [{ url: "https://www.emclient.com/subprocessors", updated_at: 2026-12-20 }]
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The privacy policy says eM Sync data is stored on servers hosted by Microsoft Azure without naming a country or region. Its AI and translation features run on Azure and AWS servers in the United States, and push servers in Germany hold data only in memory."
+notes: "The sub-processor list gives Microsoft Azure in the USA (East US) as hosting for eM Sync. The translation engine runs on AWS in the USA (East US), and push notification servers at Hetzner in Germany hold data only in memory."
 sources:
+  - url: https://www.emclient.com/subprocessors
+    updated_at: 2026-12-20
   - url: https://www.emclient.com/privacy-policy
     updated_at: 2026-12-20
   - url: https://de.emclient.com/

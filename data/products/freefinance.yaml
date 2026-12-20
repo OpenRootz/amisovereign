@@ -7,13 +7,17 @@ kind: service
 operator: manubu-gmbh
 website: https://www.freefinance.at
 description: "Online bookkeeping software for small businesses, freelancers and tax offices in Germany and Austria."
-hosting: []
-dependencies: []
+hosting: [AT]
+dependencies:
+  - org: rise-engineering
+    role: hosting
+    data: content
+    sources: [{ url: https://www.freefinance.at/sicherheit.html, updated_at: 2026-12-20 }]
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "manubu gmbh is the contracting party in Austria, Das Finanzbuch Software GmbH in Vienna for the international site. manubu also processes the data for the latter."
+notes: "The security page says data is stored exclusively in certified data centres within Austria, run with the technology partner RISE in a Vienna data centre. manubu gmbh is the contracting party in Austria, Das Finanzbuch Software GmbH in Vienna for the international site. manubu also processes the data for the latter."
 sources:
   - url: https://www.freefinance.com/de-de/agb.html
     updated_at: 2026-12-20
@@ -22,4 +26,6 @@ sources:
   - url: https://www.freefinance.com/de-de/datenschutz.html
     updated_at: 2026-12-20
   - url: https://www.freefinance.at/impressum.html
+    updated_at: 2026-12-20
+  - url: https://www.freefinance.at/sicherheit.html
     updated_at: 2026-12-20

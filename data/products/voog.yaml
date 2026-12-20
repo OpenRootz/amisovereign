@@ -12,8 +12,22 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-dependencies: []
-notes: "The privacy policy says personal data is processed in databases in Estonia or elsewhere in the EU or EEA."
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.voog.com/privacy/list-of-partners
+        updated_at: 2026-12-20
+  - org: digitalocean
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.voog.com/privacy/list-of-partners
+        updated_at: 2026-12-20
+notes: "The privacy policy says personal data is processed in databases in Estonia or elsewhere in the EU or EEA. The list of partners names Amazon Web Services, DigitalOcean and Zone Media as web hosting providers without locations."
 sources:
   - url: https://www.voog.com/privacy
+    updated_at: 2026-12-20
+  - url: https://www.voog.com/privacy/list-of-partners
     updated_at: 2026-12-20

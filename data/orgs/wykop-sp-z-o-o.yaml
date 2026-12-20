@@ -2,8 +2,14 @@ id: wykop-sp-z-o-o
 name: "Wykop Sp. z o.o."
 country: PL
 kind: company
+owners:
+  - org: appverk-assets-sp-z-o-o
+    share: "100%"
+    sources:
+      - url: https://wyszukiwarka-krs.ms.gov.pl
+        updated_at: 2026-12-20
 website: https://wykop.pl
-notes: "Limited liability company seated in Poznań (ul. Grodziska 8, 60-363 Poznań), National Court Register KRS 0000280651."
+notes: "Limited liability company seated in Poznań (ul. Grodziska 8, 60-363 Poznań), National Court Register KRS 0000280651. The National Court Register lists a single limited liability company as holder of all shares."
 sources:
   - url: https://wykop.pl/kontakt
     updated_at: 2026-12-20

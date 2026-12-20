@@ -2,6 +2,15 @@ id: contraman-aps
 name: Contraman ApS
 country: DK
 kind: company
+owners:
+  - org: palmer-holding-aps
+    share: "presumed majority (100% owner per company register data shown by two aggregators)"
+    certainty: presumed
+    sources:
+      - url: https://estatistik.dk/virksomhed/contraman-aps/38580981/roller
+        updated_at: 2026-12-20
+      - url: https://www.proff.dk/firma/contraman-aps/frederiksberg-c/dataprogramvare-og-udvikling/0MYX9XI009O
+        updated_at: 2026-12-20
 website: https://govote.net
 notes: "CVR 38580981, Frederiksberg."
 sources:

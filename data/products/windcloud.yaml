@@ -1,18 +1,20 @@
 id: windcloud
 name: Windcloud
-categories: [cloud]
-types: [cloud-platform]
+categories: [hosting, servers, dns]
+types: [web-hosting, servers, colocation, domain-registrar]
 kind: service
 operator: windcloud-4-0-gmbh
 website: https://windcloud.de
 description: "German cloud provider."
-hosting: []
+hosting: [DE]
 dependencies: []
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The homepage says the data centre is supplied with renewable energy generated on site, and names no location."
+notes: "The homepage says the data centre is supplied with renewable energy generated on site. The about page says the data centre is on the GreenTEC Campus in Enge-Sande, North Frisia, Germany."
 sources:
+  - url: https://windcloud.de/uber-uns
+    updated_at: 2026-12-20
   - url: https://windcloud.de/
     updated_at: 2026-12-20

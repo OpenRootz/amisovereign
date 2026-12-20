@@ -1,0 +1,18 @@
+id: futurelearn
+name: FutureLearn
+categories: [education]
+types: [online-courses]
+kind: service
+operator: futurelearn-ltd
+website: https://www.futurelearn.com
+description: Online course platform offering courses from universities and other institutions.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited sources name no storage location."
+sources:
+  - url: https://find-and-update.company-information.service.gov.uk/company/08324083
+    updated_at: 2026-12-20

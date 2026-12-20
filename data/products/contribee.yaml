@@ -1,0 +1,20 @@
+id: contribee
+name: Contribee
+categories: [billing]
+types: [creator-support]
+kind: service
+operator: contribee-uab
+website: https://contribee.com
+description: Platform on which fans support and pay content creators.
+hosting: [LT]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says personal data collected through the site and app is stored in Lithuania."
+sources:
+  - url: https://web.archive.org/web/20261012070235/https://contribee.com/privacy-policy
+    updated_at: 2026-10-12
+  - url: https://web.archive.org/web/20261007142440/https://contribee.com/about
+    updated_at: 2026-10-07

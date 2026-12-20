@@ -2,6 +2,12 @@ id: vinted-uab
 name: Vinted, UAB
 country: LT
 kind: company
+owners:
+  - org: vinted-limited
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://search.gleif.org/#/record/2549006Z90S7DPNGV679
+        updated_at: 2026-12-20
 website: https://company.vinted.com
 notes: "Terms of service give Švitrigailos g. 13, Vilnius as the address and 302767152 as the company number. Vinted, Inc. in Delaware is the contracting party for the United States."
 sources:

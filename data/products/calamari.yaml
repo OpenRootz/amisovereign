@@ -6,7 +6,7 @@ kind: service
 operator: calamari-sp-z-o-o-sp-k
 website: https://www.calamari.io
 description: HR and time-tracking platform for time off, attendance, scheduling and performance reviews.
-hosting: []
+hosting: [IE, US]
 dependencies:
   - org: aws
     role: hosting
@@ -18,9 +18,11 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The security page says the apps are hosted on Amazon Web Services without naming a region."
+notes: "The security page says the apps are hosted on Amazon Web Services. The help centre names two data centres: AWS Ireland for customers in Europe, Africa and Asia (default) and AWS USA for customers in Asia and the Americas."
 sources:
   - url: https://www.calamari.io/security
     updated_at: 2026-12-20
   - url: https://www.calamari.io/terms-of-use
+    updated_at: 2026-12-20
+  - url: https://help.calamari.io/en/articles/24532-gdpr-where-is-the-data-stored
     updated_at: 2026-12-20

@@ -6,14 +6,22 @@ kind: service
 operator: maklesoft-ug
 website: https://padloc.app
 description: Open-source password manager with a cloud service.
-hosting: []
-dependencies: []
+hosting: [DE]
+dependencies:
+  - org: digitalocean
+    role: hosting
+    data: content
+    sources:
+      - url: https://padloc.app/help/faq/
+        updated_at: 2026-12-20
 encryption: unknown
 open_source: full
 self_hostable: false
 data_export: unknown
-notes: "The privacy policy says hosting providers hold the data, without names or locations."
+notes: "The FAQ says the data is stored in a data centre in Frankfurt, Germany, provided by DigitalOcean. The privacy policy says hosting providers hold the data, without names or locations."
 sources:
+  - url: https://padloc.app/help/faq/
+    updated_at: 2026-12-20
   - url: https://padloc.app/privacy
     updated_at: 2026-12-20
   - url: https://padloc.app/

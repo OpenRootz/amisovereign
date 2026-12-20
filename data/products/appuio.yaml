@@ -1,0 +1,31 @@
+id: appuio
+name: "APPUiO"
+categories: [cloud]
+types: [app-platform]
+kind: service
+operator: vshn-ag
+website: https://www.appuio.ch/offering/cloud/
+description: "Container hosting on Red Hat OpenShift in Swiss data centres, run by VSHN."
+hosting: [CH]
+hosting_mode: customer-choice
+dependencies:
+  - org: akenes
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.appuio.ch/
+        updated_at: 2026-12-20
+  - org: cloudscale-ch
+    role: hosting
+    data: content
+    sources: [{ url: https://www.appuio.ch/, updated_at: 2026-12-20 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Two Swiss zones are offered, at Cloudscale in Lupfig and at Exoscale in Geneva; the customer chooses the zone per project."
+sources:
+  - url: https://www.appuio.ch/
+    updated_at: 2026-12-20
+  - url: https://www.appuio.ch/offering/cloud/
+    updated_at: 2026-12-20

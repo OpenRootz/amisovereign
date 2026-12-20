@@ -3,7 +3,9 @@ name: "Bizum, S.L."
 country: ES
 kind: company
 website: https://bizum.com
-notes: "Registered office in Madrid, tax number B-87599478."
+notes: "Registered office in Madrid, tax number B-87599478. Owned by a group of Spanish banks; per Forbes Espana the largest shareholder holds 24%, and no shareholder controls the company."
 sources:
   - url: https://bizum.com/es/en/legal-notice/
+    updated_at: 2026-12-20
+  - url: https://forbes.es/economia/933355/club-banca-espanola-bizum-tiendas-europa/
     updated_at: 2026-12-20

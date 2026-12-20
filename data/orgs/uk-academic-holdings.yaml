@@ -1,0 +1,14 @@
+id: uk-academic-holdings
+name: UK Academic Holdings Ltd
+country: GB
+kind: company
+owners:
+  - org: st-patricks-holdings-bv
+    share: "75% or more"
+    certainty: confirmed
+    sources:
+      - url: https://find-and-update.company-information.service.gov.uk/company/11104387/persons-with-significant-control
+        updated_at: 2026-12-20
+sources:
+  - url: https://find-and-update.company-information.service.gov.uk/company/11104387
+    updated_at: 2026-12-20

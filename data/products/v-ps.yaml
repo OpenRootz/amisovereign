@@ -1,0 +1,24 @@
+id: v-ps
+name: V.PS
+brands: [xTom V.PS]
+categories: [servers]
+types: [servers]
+kind: service
+operator: xtom-ou
+website: https://v.ps
+description: KVM virtual server hosting sold by xTom.
+hosting: [SG, JP, HK, AU, NL, DE, GB, EE, PL, US]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Servers are offered in 12 data centers in Singapore, Tokyo, Osaka, Hong Kong, Sydney, Amsterdam, Frankfurt, London, Düsseldorf, Tallinn, Warsaw and San Jose. The terms name xTom OÜ, registered in Estonia, as the provider under the V.PS brand."
+sources:
+  - url: https://v.ps/about/
+    updated_at: 2026-12-20
+  - url: https://v.ps/locations/
+    updated_at: 2026-12-20
+  - url: https://v.ps/tos/
+    updated_at: 2026-12-20

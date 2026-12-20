@@ -1,0 +1,18 @@
+id: saas-group-zenloop-gmbh
+name: SaaS.group zenloop GmbH
+country: DE
+kind: company
+owners:
+  - org: saas-group
+    share: "majority (stake not stated)"
+    certainty: confirmed
+    sources:
+      - url: https://www.zenloop.com/en/company/career/
+        updated_at: 2026-12-20
+      - url: https://saas.group/portfolio
+        updated_at: 2026-12-20
+website: https://www.zenloop.com
+notes: "Imprint: SaaS.group zenloop GmbH, Schönefeld, commercial register Cottbus HRB 17057 CB."
+sources:
+  - url: https://www.zenloop.com/en/legal/impressum/
+    updated_at: 2026-12-20

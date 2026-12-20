@@ -1,0 +1,11 @@
+id: captcha-gmbh
+name: "Captcha GmbH"
+country: AT
+kind: company
+website: https://www.captcha.eu
+notes: "Vienna limited liability company (Firmenbuch 602312d). The privacy policy says it is part of a group of companies and uses Krone Multimedia GesmbH & Co KG as a service provider; the parent is not named."
+sources:
+  - url: https://www.captcha.eu/impressum__en/
+    updated_at: 2026-12-20
+  - url: https://www.captcha.eu/?p=206
+    updated_at: 2026-12-20

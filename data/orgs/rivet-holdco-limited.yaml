@@ -1,0 +1,14 @@
+id: rivet-holdco-limited
+name: Rivet Holdco Limited
+country: GB
+kind: company
+owners:
+  - org: rivet-midco-limited
+    share: "75% or more"
+    sources:
+      - url: https://find-and-update.company-information.service.gov.uk/company/16928851/persons-with-significant-control
+        updated_at: 2026-12-20
+notes: "Registered in England and Wales, number 16928851."
+sources:
+  - url: https://find-and-update.company-information.service.gov.uk/company/16928851
+    updated_at: 2026-12-20

@@ -1,0 +1,20 @@
+id: quickpay
+name: Quickpay
+categories: [payments]
+types: [payment-gateway]
+kind: service
+operator: quickpay-aps
+website: https://quickpay.net
+description: Payment gateway for online shops in Denmark and the Nordics, with modules for common shop systems.
+hosting: []
+dependencies: []
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The terms of service say that all transfers between Quickpay and the acquiring banks are encrypted. The cited pages name no storage location."
+sources:
+  - url: https://quickpay.net/about-us/
+    updated_at: 2026-12-20
+  - url: https://quickpay.net/terms-of-service/
+    updated_at: 2026-12-20

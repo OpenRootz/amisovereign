@@ -6,13 +6,13 @@ kind: service
 operator: quodari-bv
 website: https://quodari.com
 description: "App and website for private groups and workspaces where members store and share notes, photos, videos and documents."
-hosting: []
+hosting: [EU]
 dependencies: []
 encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The privacy statement (version 1.4, dated 13 September 2021) names no storage location or hosting provider."
+notes: "The homepage says all data is stored in Europe, without a country or hosting provider."
 sources:
   - url: https://quodari.com/nl/privacy-a
     updated_at: 2026-12-20

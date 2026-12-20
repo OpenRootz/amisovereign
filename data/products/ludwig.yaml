@@ -1,0 +1,20 @@
+id: ludwig
+name: Ludwig
+categories:
+  - translation
+kind: service
+operator: ludwig-srls
+website: https://ludwig.guru/
+description: Sentence search engine that shows English usage examples from published sources.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy names the owner and data controller as an Italian company and gives no storage location.
+sources:
+  - url: https://web.archive.org/web/20260103003407/https://ludwig.guru/privacy
+    updated_at: "2026-01-03"
+  - url: https://techcrunch.com/2016/08/05/online-linguistic-search-engine-ludwig-helps-get-your-english-on/
+    updated_at: "2026-12-20"

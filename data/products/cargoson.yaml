@@ -1,0 +1,18 @@
+id: cargoson
+name: Cargoson
+categories: [shipping]
+types: [freight-software]
+kind: service
+operator: cargoson-ou
+website: https://www.cargoson.com
+description: Cloud transport management platform for booking and tracking freight shipments.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The terms are governed by Estonian law. No storage location is named in the terms."
+sources:
+  - url: https://www.cargoson.com/en/terms
+    updated_at: 2026-12-20

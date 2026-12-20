@@ -3,7 +3,9 @@ name: Contacts Link LTD
 country: GB
 kind: company
 website: https://nurtzo.com
-notes: "Address in London."
+notes: "Address in London. The company register lists only a natural person as holding 75% or more of the shares."
 sources:
   - url: https://nurtzo.com/terms
+    updated_at: 2026-12-20
+  - url: https://find-and-update.company-information.service.gov.uk/company/13410257/persons-with-significant-control
     updated_at: 2026-12-20

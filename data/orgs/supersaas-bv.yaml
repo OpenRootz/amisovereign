@@ -2,7 +2,14 @@ id: supersaas-bv
 name: "SuperSaaS B.V."
 country: NL
 kind: company
+owners:
+  - org: occom-ventures
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://occomventures.com/
+        updated_at: 2026-12-20
 website: https://www.supersaas.com
+notes: "Listed by Occom Ventures as a portfolio company acquired in October 2026."
 sources:
   - url: https://www.supersaas.com/info/terms
     updated_at: 2026-12-20

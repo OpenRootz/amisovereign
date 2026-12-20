@@ -1,0 +1,22 @@
+id: republike
+name: Republike
+categories:
+  - social
+types:
+  - social-network
+kind: service
+operator: republike
+website: https://www.republike.io
+description: Social network operated from France.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The cited legal notices name no storage location.
+sources:
+  - url: https://republike.notion.site/Legal-Notices-7b62c71d34054d8d87a53472d1e958ba
+    updated_at: "2026-12-20"
+  - url: https://www.republike.io/
+    updated_at: "2026-12-20"

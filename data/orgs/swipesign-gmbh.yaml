@@ -3,6 +3,9 @@ name: swipesign GmbH
 country: AT
 kind: company
 website: https://swipesign.io
+notes: "Commercial register FN 664099 t, Vienna. The imprint and the commercial register list a single natural person, who is also managing director, as the only shareholder."
 sources:
   - url: https://swipesign.io/imprint
+    updated_at: 2026-12-20
+  - url: https://www.evi.gv.at/f/664099t
     updated_at: 2026-12-20

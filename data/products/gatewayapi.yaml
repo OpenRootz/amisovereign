@@ -1,0 +1,28 @@
+id: gatewayapi
+name: GatewayAPI
+categories: [developer-apis]
+types: [communication-api]
+kind: service
+operator: onlinecity-io-aps
+website: https://gatewayapi.com/
+description: SMS and RCS messaging gateway with REST APIs for developers.
+hosting: [EU]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://gatewayapi.com/
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The homepage states hosting at Google Cloud data centers in Europe. A separate .EU setup is offered with hosting and ownership entirely within the EU, powered by Hetzner."
+sources:
+  - url: https://gatewayapi.com/
+    updated_at: 2026-12-20
+  - url: https://gatewayapi.com/security-and-compliance/
+    updated_at: 2026-12-20
+  - url: https://onlinecity.io/legal-documents/gatewayapi/terms-and-conditions
+    updated_at: 2026-12-20

@@ -1,0 +1,17 @@
+id: seobility-gmbh
+name: Seobility GmbH
+country: DE
+kind: company
+owners:
+  - org: saas-group
+    share: majority (stake not stated)
+    sources:
+      - url: https://saas.group/blog/saas-group-announces-acquisition-of-seobility
+        updated_at: "2026-12-20"
+website: https://www.seobility.net
+notes: Registered in Nuremberg, Germany (Amtsgericht Nürnberg HRB 26545 per its imprint).
+sources:
+  - url: https://www.seobility.net/en/imprint/
+    updated_at: "2026-12-20"
+  - url: https://www.seobility.net/en/terms/
+    updated_at: "2026-12-20"

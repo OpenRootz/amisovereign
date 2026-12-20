@@ -6,14 +6,16 @@ kind: service
 operator: ergonet-srl
 website: https://www.ergonet.it
 description: Italian web hosting, domain registration and VPS provider with a proprietary control panel.
-hosting: []
+hosting: [IT]
 dependencies: []
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The company has its headquarters in Viterbo and an operational seat in Collegno (Turin). No storage country is stated."
+notes: "The company has its headquarters in Viterbo and an operational seat in Collegno (Turin). The site says all hosting, email and cloud servers are in Italy; some backup and disaster-recovery data is also kept in Amsterdam and Viterbo."
 sources:
+  - url: https://www.ergonet.it/caratteristiche/datacenter
+    updated_at: 2026-12-20
   - url: https://www.ergonet.it/azienda/data-center/
     updated_at: 2026-12-20
   - url: https://contratti.ergonet.it/informativa_privacy.pdf

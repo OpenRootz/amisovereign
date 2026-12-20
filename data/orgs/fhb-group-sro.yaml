@@ -2,7 +2,16 @@ id: fhb-group-sro
 name: "FHB Group, s.r.o."
 country: SK
 kind: company
+owners:
+  - org: eushipments-com-ad
+    share: "100%"
+    sources:
+      - url: "https://www.orsr.sk/vypis.asp?ID=133859&SID=2&P=0"
+        updated_at: 2026-12-20
+      - url: https://www.ipc.be/news-portal/e-commerce/2026/08/14/09/38/austrian-post-subsidiary-eushipments-com-acquires-slovakian
+        updated_at: 2026-12-20
 website: https://www.fulfillmenteurope.com
+notes: "The Slovak commercial register lists one partner, euShipments.com AD of Ruse, Bulgaria, which holds the whole share capital. The acquisition took effect in August 2026."
 sources:
   - url: https://www.fulfillmenteurope.com/contact
     updated_at: 2026-12-20

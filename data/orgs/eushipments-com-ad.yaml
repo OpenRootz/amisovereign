@@ -1,0 +1,15 @@
+id: eushipments-com-ad
+name: euShipments.com AD
+country: BG
+kind: company
+owners:
+  - org: oesterreichische-post-ag
+    share: "70%"
+    sources:
+      - url: https://www.ipc.be/news-portal/e-commerce/2026/08/14/09/38/austrian-post-subsidiary-eushipments-com-acquires-slovakian
+        updated_at: 2026-12-20
+website: https://eushipments.com
+notes: "Fulfilment and logistics group based in Ruse, Bulgaria. Austrian Post holds 70 per cent."
+sources:
+  - url: https://eushipments.com/
+    updated_at: 2026-12-20

@@ -2,8 +2,15 @@ id: surfshark-bv
 name: Surfshark B.V.
 country: NL
 kind: company
+owners:
+  - org: cyberspace-bv
+    share: "presumed majority (named as parent on Wikipedia; stake not stated)"
+    certainty: presumed
+    sources:
+      - url: https://en.wikipedia.org/wiki/Surfshark_B.V.
+        updated_at: 2026-12-20
 website: https://surfshark.com
-notes: "Merged with Nord Security under one holding company in 2022; the about page does not name it."
+notes: "Merged with Nord Security under one holding company in 2022. Wikipedia lists Cyberspace B.V. as the parent."
 sources:
   - url: https://surfshark.com/terms-of-service
     updated_at: 2026-12-20

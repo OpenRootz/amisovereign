@@ -2,7 +2,14 @@ id: picdrop-gmbh
 name: PicDrop GmbH
 country: DE
 kind: company
+owners:
+  - org: saas-group
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://saas.group/portfolio/
+        updated_at: 2026-12-20
 website: https://www.picdrop.com
+notes: "Listed in the saas.group portfolio as acquired in 2024."
 sources:
-  - url: https://www.picdrop.com
+  - url: https://www.picdrop.com/web/about-us-contact
     updated_at: 2026-12-20

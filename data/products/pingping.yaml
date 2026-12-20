@@ -1,0 +1,26 @@
+id: pingping
+name: "PingPing"
+categories: [monitoring]
+types: [uptime-monitoring]
+kind: service
+operator: newmatter-bv
+website: https://pingping.io
+description: "Website uptime monitoring with notifications and status pages."
+hosting: []
+dependencies:
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    sources: [{ url: https://pingping.io/privacy-policy, updated_at: 2026-12-20 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names Newmatter B.V. in The Hague as owner and data controller and lists Cloudflare for traffic distribution; it names no storage location for monitoring data."
+sources:
+  - url: https://pingping.io
+    updated_at: 2026-12-20
+  - url: https://pingping.io/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://pingping.io/terms-and-conditions
+    updated_at: 2026-12-20

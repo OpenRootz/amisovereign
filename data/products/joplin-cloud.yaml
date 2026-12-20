@@ -1,0 +1,22 @@
+id: joplin-cloud
+name: Joplin Cloud
+categories: [knowledge]
+types: [notes]
+kind: service
+operator: joplin-sas
+website: https://joplincloud.com/
+description: Hosted sync and publishing service for the Joplin note-taking apps.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: clients
+self_hostable: false
+data_export: unknown
+notes: "The privacy page says personal data is stored in a database with a regular backup on a secure server and names no location. End-to-end encryption can be enabled in the Joplin apps. Joplin Server is available as a self-hosted alternative."
+sources:
+  - url: https://joplincloud.com/terms
+    updated_at: 2026-12-20
+  - url: https://joplincloud.com/privacy
+    updated_at: 2026-12-20
+  - url: https://joplinapp.org/help/apps/sync/joplin_cloud/
+    updated_at: 2026-12-20

@@ -1,0 +1,22 @@
+id: intercolo-object-storage
+name: "Intercolo Object Storage"
+categories: [cloud]
+types: [object-storage]
+kind: service
+operator: intercolo-gmbh
+website: https://intercolo.de/object-storage
+description: "S3-compatible object storage from a data centre in Frankfurt am Main."
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The object storage page shows the data centre as Frankfurt am Main and the company states its servers are owned by it, not rented."
+sources:
+  - url: https://intercolo.de/object-storage
+    updated_at: 2026-12-20
+  - url: https://intercolo.de/en/about-us
+    updated_at: 2026-12-20
+  - url: https://intercolo.de/en/imprint
+    updated_at: 2026-12-20

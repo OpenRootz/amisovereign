@@ -6,15 +6,29 @@ kind: service
 operator: invokable
 website: https://bbbserver.com/
 description: "Hosted BigBlueButton video conferencing for schools, universities and businesses."
-hosting: []
-dependencies: []
+hosting: [DE, FI, FR, NL, PL]
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    sources:
+      - url: https://legal.invokable.gmbh/bbbserver.de/data_processing_agreement/dpa_preview_DE.pdf
+        updated_at: 2026-12-20
+  - org: scaleway
+    role: hosting
+    data: content
+    sources:
+      - url: https://legal.invokable.gmbh/bbbserver.de/data_processing_agreement/dpa_preview_DE.pdf
+        updated_at: 2026-12-20
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The homepage advertises EU-only hosting, without a country or provider."
+notes: "The homepage advertises EU-only hosting. The sample data processing agreement lists Hetzner (data centres in Germany and Finland) and Scaleway (France, the Netherlands and Poland) as sub-processors and says server operation is outsourced to Hetzner."
 sources:
   - url: https://bbbserver.com/
     updated_at: 2026-12-20
   - url: https://bbbserver.com/imprint
+    updated_at: 2026-12-20
+  - url: https://legal.invokable.gmbh/bbbserver.de/data_processing_agreement/dpa_preview_DE.pdf
     updated_at: 2026-12-20

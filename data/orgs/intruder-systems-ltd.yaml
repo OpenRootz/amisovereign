@@ -3,9 +3,11 @@ name: "Intruder Systems Ltd"
 country: "GB"
 kind: company
 website: https://www.intruder.io
-notes: "Registered in England under company number 09529593."
+notes: "Registered in England under company number 09529593. The company register lists only a natural person as holding more than 50% but less than 75% of the shares."
 sources:
   - url: https://www.intruder.io/legal/terms
     updated_at: 2026-12-20
   - url: https://www.intruder.io/about-us
+    updated_at: 2026-12-20
+  - url: https://find-and-update.company-information.service.gov.uk/company/09529593/persons-with-significant-control
     updated_at: 2026-12-20

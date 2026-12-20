@@ -3,7 +3,7 @@ name: Supermetrics
 categories: [data]
 types: [data-integration]
 kind: service
-hosting: []
+hosting: [US, NL, BE, DE, FI, IE]
 operator: supermetrics-oy
 website: https://supermetrics.com
 description: Supermetrics is a data integration service that moves marketing and analytics data into spreadsheets and reporting tools.
@@ -20,7 +20,7 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The subprocessor list gives processing locations in the United States, the EU and Asia. Regional processing is available for selected products."
+notes: "The subprocessor list gives Google servers and storage in the United States, the Netherlands, Belgium, Germany, Finland and Asia, and Amazon Web Services in the United States, Ireland and Germany. Regional specific processing is available for selected products."
 sources:
   - url: https://supermetrics.com/subprocessors
     updated_at: 2026-12-20

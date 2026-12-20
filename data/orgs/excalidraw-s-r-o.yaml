@@ -3,7 +3,9 @@ name: "Excalidraw s.r.o."
 country: CZ
 kind: company
 website: https://plus.excalidraw.com
-notes: "Seat in Brno."
+notes: "Seat in Brno. The Czech commercial register lists three shareholders, all natural persons."
 sources:
+  - url: "https://or.justice.cz/ias/ui/rejstrik-firma.vysledky?subjektId=1116755&typ=PLATNY"
+    updated_at: 2026-12-20
   - url: https://plus.excalidraw.com/terms-of-service
     updated_at: 2026-12-20

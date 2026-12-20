@@ -7,14 +7,20 @@ operator: zitec-com-srl
 website: https://mirro.io
 description: Performance management and employee engagement platform for continuous feedback, OKRs and surveys.
 hosting: []
-dependencies: []
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://mirro.io/contact/terms-conditions/, updated_at: 2026-12-20 }]
 encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The privacy policy says personal data is stored with cloud providers, one of them in the United States."
+notes: "The privacy policy says personal data is stored with cloud providers, one of them in the United States. The terms say the app is hosted on the Google Cloud computing platform, without naming a region for the live data."
 sources:
   - url: https://mirro.io/contact/privacy-policy/
     updated_at: 2026-12-20
   - url: https://mirro.io/about-us/
+    updated_at: 2026-12-20
+  - url: https://mirro.io/contact/terms-conditions/
     updated_at: 2026-12-20

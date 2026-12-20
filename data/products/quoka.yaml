@@ -1,0 +1,22 @@
+id: quoka
+name: Quoka
+categories:
+  - marketplaces
+types:
+  - marketplace
+kind: service
+operator: quoka-srl
+website: https://www.quoka.de/
+description: German classified ads portal.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy names no storage location.
+sources:
+  - url: https://hilfebereich.quoka.de/impressum/
+    updated_at: "2026-12-20"
+  - url: https://hilfebereich.quoka.de/dse/
+    updated_at: "2026-12-20"

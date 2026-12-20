@@ -1,0 +1,31 @@
+id: filestage
+name: Filestage
+categories:
+  - design
+kind: service
+operator: filestage-gmbh
+website: https://filestage.io/
+description: Online proofing and approval platform for creative and marketing files.
+hosting:
+  - EU
+  - DE
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://help.filestage.io/en/articles/9465087-data-residency
+        updated_at: "2026-12-20"
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Data residency is offered to Business and Enterprise plans with the regions European Union (multi-AZ) and Germany (Frankfurt, eu-central-1); user data such as email addresses is stored across multiple regions.
+sources:
+  - url: https://help.filestage.io/en/articles/9465087-data-residency
+    updated_at: "2026-12-20"
+  - url: https://help.filestage.io/en/articles/5028430-learn-how-filestage-ensures-it-security-encryption-and-data-protection
+    updated_at: "2026-12-20"
+  - url: https://help.filestage.io/en/articles/9465069-data-processing-agreement
+    updated_at: "2026-12-20"

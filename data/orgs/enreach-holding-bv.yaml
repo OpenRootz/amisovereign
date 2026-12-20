@@ -2,6 +2,13 @@ id: enreach-holding-bv
 name: Enreach Holding B.V.
 country: NL
 kind: company
+owners:
+  - org: waterland-private-equity
+    share: "presumed majority (described as backed by Waterland Private Equity in the company's press release; stake not stated)"
+    certainty: presumed
+    sources:
+      - url: https://www.enreach.com/en/news-knowledge/news/enreach-further-strengthens-european-footprint-with-acquisitions-in-the-netherlands-and-denmark
+        updated_at: 2026-12-20
 website: https://www.enreach.com
 sources:
   - url: https://www.enreach.com/en-en/privacy-policy

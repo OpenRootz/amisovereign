@@ -2,8 +2,14 @@ id: spark-mail-limited
 name: Spark Mail Limited
 country: IE
 kind: company
+owners:
+  - org: readdle-limited
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://sparkmailapp.com/about
+        updated_at: 2026-12-20
 website: https://sparkmailapp.com
-notes: "Privacy policy names Spark Mail Limited as controller, with an address in Dublin 2. The policy does not name a parent company."
+notes: "Privacy policy names Spark Mail Limited as controller, with an address in Dublin 2. The Spark about page says Spark is part of Readdle."
 sources:
   - url: https://sparkmailapp.com/privacy
     updated_at: 2026-12-20

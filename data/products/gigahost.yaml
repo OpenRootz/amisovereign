@@ -1,0 +1,22 @@
+id: gigahost
+name: "Gigahost"
+categories: [hosting]
+types: [web-hosting]
+kind: service
+operator: gigahost-aps
+website: https://gigahost.dk/en/
+description: "Web and email hosting from Copenhagen."
+hosting: [DK]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The terms say all private customer data is stored at rest on servers located in Denmark."
+sources:
+  - url: https://gigahost.dk/en/
+    updated_at: 2026-12-20
+  - url: https://gigahost.dk/en/about
+    updated_at: 2026-12-20
+  - url: https://gigahost.dk/en/tos
+    updated_at: 2026-12-20

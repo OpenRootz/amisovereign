@@ -3,7 +3,9 @@ name: SecureCloud GmbH
 country: DE
 kind: company
 website: https://www.securecloud.de
-notes: "The imprint gives the register court as Amtsgericht Nürnberg, number HRB 40174."
+notes: "The imprint gives the register court as Amtsgericht Nürnberg, number HRB 40174. The about page describes it as an independent company from the Upper Palatinate with no US parent company."
 sources:
+  - url: https://www.securecloud.de/en/about-us
+    updated_at: 2026-12-20
   - url: https://www.securecloud.de/impressum
     updated_at: 2026-12-20

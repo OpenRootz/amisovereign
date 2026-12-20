@@ -1,0 +1,21 @@
+id: gitea-cloud
+name: Gitea Cloud
+categories: [developer]
+types: [code-hosting, ci-cd]
+kind: service
+operator: commitgo-inc
+website: https://about.gitea.com/products/cloud/
+description: Managed single-tenant Gitea instances for Git hosting and CI/CD.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [gitea]
+notes: "Each customer gets a separate instance in the cloud region they choose. The product page does not list the regions or name the cloud providers."
+sources:
+  - url: https://about.gitea.com/products/cloud/
+    updated_at: 2026-12-20
+  - url: https://about.gitea.com/terms-of-service
+    updated_at: 2026-12-20

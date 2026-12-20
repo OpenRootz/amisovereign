@@ -1,0 +1,34 @@
+id: hostnet
+name: Hostnet
+categories: [hosting, dns]
+types: [web-hosting, domain-registrar]
+kind: service
+operator: hostnet-bv
+website: https://hostnet.nl
+description: Dutch provider of web hosting, WordPress hosting, VPS, e-mail and domain registration.
+hosting: [DK]
+dependencies:
+  - org: globalconnect
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.hostnet.nl/verwerkersovereenkomst
+        updated_at: 2026-12-20
+  - org: digital-realty-trust
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.hostnet.nl/verwerkersovereenkomst
+        updated_at: 2026-12-20
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The data processing agreement limits processing to the processor's data centre in Copenhagen and the sub-processors in its annex. Datacentre sub-processors are GlobalConnect A/S (primary) and Digital Realty Trust (backup), both in Denmark; the group.one companies in Denmark, India and Sweden are listed for monitoring, platform and support. The privacy statement says most data is stored within the EU."
+sources:
+  - url: https://hostnet.nl
+    updated_at: 2026-12-20
+  - url: https://www.hostnet.nl/verwerkersovereenkomst
+    updated_at: 2026-12-20
+  - url: https://www.hostnet.nl/over-hostnet/privacy-en-cookieverklaring
+    updated_at: 2026-12-20

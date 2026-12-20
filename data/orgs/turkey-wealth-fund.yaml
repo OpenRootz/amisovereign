@@ -1,0 +1,17 @@
+id: turkey-wealth-fund
+name: Türkiye Wealth Fund
+country: TR
+kind: company
+owners:
+  - org: government-of-turkiye
+    share: "100% (held by the Privatization Administration)"
+    sources:
+      - url: https://www.tvf.com.tr/uploads/file/6741-law.pdf
+        updated_at: 2026-12-20
+website: https://www.tvf.com.tr
+notes: "Sovereign wealth fund organised as a joint-stock company under private law, established by Law No. 6741."
+sources:
+  - url: https://en.wikipedia.org/wiki/Turkey_Wealth_Fund
+    updated_at: 2026-12-20
+  - url: https://www.tvf.com.tr/uploads/file/6741-law.pdf
+    updated_at: 2026-12-20

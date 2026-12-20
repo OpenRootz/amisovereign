@@ -1,0 +1,13 @@
+id: dnscale-ou
+name: "DNScale OÜ"
+country: EE
+kind: company
+website: https://www.dnscale.eu
+notes: "Estonian private limited company. The Estonian company register lists a single natural person as sole shareholder."
+sources:
+  - url: https://dnscale.eu/terms-of-service
+    updated_at: 2026-12-20
+  - url: https://dnscale.eu/subprocessors
+    updated_at: 2026-12-20
+  - url: https://ariregister.rik.ee/eng/company/17252444
+    updated_at: 2026-12-20

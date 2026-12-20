@@ -6,7 +6,7 @@ kind: service
 operator: dreamdata-io-aps
 website: https://www.dreamdata.io
 description: "B2B revenue attribution platform that connects marketing and sales touchpoints to revenue."
-hosting: []
+hosting: [EU]
 encryption: unknown
 open_source: none
 self_hostable: false
@@ -16,7 +16,9 @@ dependencies:
     role: hosting
     data: content
     sources: [{ url: "https://dreamdata.io/security", updated_at: 2026-12-20 }]
-notes: "The security page names Google Cloud Platform as the cloud provider, without a region."
+notes: "The security page says data is stored in data centres within the European Union, without naming a country, and names Google Cloud Platform as the cloud provider."
 sources:
+  - url: https://dreamdata.io/security
+    updated_at: 2026-12-20
   - url: https://www.dreamdata.io/legal
     updated_at: 2026-12-20

@@ -1,0 +1,22 @@
+id: seobility
+name: Seobility
+categories:
+  - social-media
+types:
+  - seo-tools
+kind: service
+operator: seobility-gmbh
+website: https://www.seobility.net/en/
+description: SEO suite with site audit, backlink analysis, keyword research and rank tracking.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy and terms name no storage location.
+sources:
+  - url: https://www.seobility.net/en/terms/
+    updated_at: "2026-12-20"
+  - url: https://www.seobility.net/en/privacy/
+    updated_at: "2026-12-20"

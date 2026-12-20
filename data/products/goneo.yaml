@@ -1,0 +1,20 @@
+id: goneo
+name: "goneo"
+categories: [hosting, dns]
+types: [web-hosting, domain-registrar]
+kind: service
+operator: goneo-internet-gmbh
+website: https://www.goneo.de/
+description: "Web hosting, email and domain services from Germany."
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The homepage says the servers are located in Germany."
+sources:
+  - url: https://www.goneo.de/
+    updated_at: 2026-12-20
+  - url: https://www.goneo.de/impressum
+    updated_at: 2026-12-20

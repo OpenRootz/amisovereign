@@ -6,8 +6,14 @@ kind: service
 operator: ecosia-gmbh
 website: https://www.ecosia.org
 description: Web search engine operated from Berlin.
-hosting: []
+hosting: [DE, CA]
 dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://trust.ecosia.org/faq
+        updated_at: 2026-12-20
   - org: google
     role: other
     data: content
@@ -30,7 +36,9 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Wikipedia says results came mainly from Google as of 2023, that a European index has partly answered queries since August 2025, and that ads are delivered by Yahoo and Microsoft Advertising. The cited sources name no hosting location."
+notes: "Wikipedia says results came mainly from Google as of 2023, that a European index has partly answered queries since August 2025, and that ads are delivered by Yahoo and Microsoft Advertising. The trust centre says core search data of European users is stored in AWS data centres in Frankfurt, Germany, and that traffic from outside Europe uses data centres in Germany and Canada."
 sources:
   - url: https://en.wikipedia.org/wiki/Ecosia
+    updated_at: 2026-12-20
+  - url: https://trust.ecosia.org/faq
     updated_at: 2026-12-20

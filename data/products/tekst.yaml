@@ -11,10 +11,16 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-dependencies: []
-notes: "The data processing agreement restricts transfers outside the European Economic Area."
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://trust.tekst.com/, updated_at: 2026-12-20 }]
+notes: "The data processing agreement restricts transfers outside the European Economic Area. The trust centre lists Amazon Web Services as cloud provider with the region EU."
 sources:
   - url: https://www.tekst.com/legal/privacy-policy
     updated_at: 2026-12-20
   - url: https://www.tekst.com/legal/terms-conditions
+    updated_at: 2026-12-20
+  - url: https://trust.tekst.com/
     updated_at: 2026-12-20

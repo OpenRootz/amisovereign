@@ -3,7 +3,9 @@ name: Verda Cloud Oy
 country: FI
 kind: company
 website: https://verda.com
-notes: "The terms name the supplier as Verda (Verda Cloud Oy), are governed by Finnish law and set arbitration in Helsinki."
+notes: "The terms name the supplier as Verda (Verda Cloud Oy), are governed by Finnish law and set arbitration in Helsinki. The company page lists seed and Series A funding rounds without naming a controlling owner."
 sources:
   - url: https://verda.com/terms-and-conditions
+    updated_at: 2026-12-20
+  - url: https://verda.com/company
     updated_at: 2026-12-20

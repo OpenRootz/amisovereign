@@ -1,0 +1,21 @@
+id: redpill-linpro-nordic-cloud
+name: Redpill Linpro Nordic Cloud
+brands: [RLNC]
+categories: [cloud]
+types: [managed-cloud]
+kind: service
+operator: redpill-linpro
+website: https://www.redpill-linpro.com
+description: Cloud service run by the Redpill Linpro CloudOps department in Oslo for Nordic customers.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The company describes RLNC as its own cloud service, run by its CloudOps department based in Oslo. The cited pages name no storage location."
+sources:
+  - url: https://careers.redpill-linpro.com/posts/redpill-linpro-nordic-cloud-a-secure-cloud-with-a-focus-on-personalised-service
+    updated_at: 2026-12-20
+  - url: https://www.redpill-linpro.com/en/privacy-policy
+    updated_at: 2026-12-20

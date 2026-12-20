@@ -1,0 +1,22 @@
+id: captcha-eu
+name: "Captcha.eu"
+categories: [security]
+types: [captcha]
+kind: service
+operator: captcha-gmbh
+website: https://www.captcha.eu
+description: "Cookie-free CAPTCHA and bot protection service hosted in Austria."
+hosting: [AT]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The homepage states the service is hosted in Austria; the exact hosting provider is not named in the cited sources."
+sources:
+  - url: https://www.captcha.eu/
+    updated_at: 2026-12-20
+  - url: https://www.captcha.eu/wordpress-recaptcha-alternative/
+    updated_at: 2026-12-20
+  - url: https://www.captcha.eu/impressum__en/
+    updated_at: 2026-12-20

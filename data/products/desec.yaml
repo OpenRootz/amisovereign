@@ -1,0 +1,23 @@
+id: desec
+name: "deSEC"
+categories: [dns]
+types: [dns-hosting]
+kind: service
+operator: desec-ev
+website: https://desec.io
+description: "Free DNS hosting with DNSSEC, run by a non-profit association."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT
+self_hostable: true
+data_export: open-format
+notes: "The cited pages name no storage location for zone data."
+sources:
+  - url: https://desec.io
+    updated_at: 2026-12-20
+  - url: https://desec.io/about
+    updated_at: 2026-12-20
+  - url: https://desec.io/privacy-policy/
+    updated_at: 2026-12-20

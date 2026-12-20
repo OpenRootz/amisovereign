@@ -1,0 +1,11 @@
+id: cargoson-ou
+name: Cargoson OÜ
+country: EE
+kind: company
+website: https://www.cargoson.com
+notes: "Registry code 14545832, Tallinn. The Estonian register shows no single shareholder above 20%; the largest holders are four companies with 20% each."
+sources:
+  - url: https://ariregister.rik.ee/eng/company/14545832
+    updated_at: 2026-12-20
+  - url: https://www.cargoson.com/en/terms
+    updated_at: 2026-12-20

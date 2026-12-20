@@ -1,0 +1,24 @@
+id: testomato
+name: "Testomato"
+categories: [monitoring]
+types: [uptime-monitoring]
+kind: service
+operator: testomato-sro
+website: https://testomato.com
+description: "Website monitoring for uptime, content, SSL certificates and meta tags."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The cited pages name no storage location for customer data; the monitoring locations page lists check locations only."
+sources:
+  - url: https://testomato.com/
+    updated_at: 2026-12-20
+  - url: https://testomato.com/contact/
+    updated_at: 2026-12-20
+  - url: https://testomato.com/privacy-policy/
+    updated_at: 2026-12-20
+  - url: https://testomato.com/monitoring-locations/
+    updated_at: 2026-12-20

@@ -1,0 +1,38 @@
+id: zenloop
+name: zenloop
+categories: [forms]
+types: [survey]
+kind: service
+operator: saas-group-zenloop-gmbh
+website: https://www.zenloop.com
+description: Survey platform for customer feedback, NPS and review management.
+hosting: [IE, DE, FR]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.zenloop.com/en/legal/data-processing/
+        updated_at: 2026-12-20
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.zenloop.com/en/legal/data-processing/
+        updated_at: 2026-12-20
+  - org: microsoft
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.zenloop.com/en/legal/data-processing/
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The sub-processor annex of the data processing agreement lists AWS (Ireland and Frankfurt), Elasticsearch (Ireland), Google Cloud (Frankfurt) and Microsoft Azure (France) as data centres. The privacy policy says the servers are in Germany or another EEA state."
+sources:
+  - url: https://www.zenloop.com/en/legal/data-processing/
+    updated_at: 2026-12-20
+  - url: https://www.zenloop.com/en/legal/privacy/
+    updated_at: 2026-12-20

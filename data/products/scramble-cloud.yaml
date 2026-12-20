@@ -1,0 +1,20 @@
+id: scramble-cloud
+name: Scramble Cloud
+categories: [cloud-storage]
+types: [cloud-storage]
+kind: service
+operator: lurus-gmbh
+website: https://info.scramble.cloud/en/
+description: Zero-knowledge, end-to-end encrypted cloud storage with file sharing, secure links and mobile apps.
+hosting: [DE, EU]
+dependencies: []
+encryption: zero-access
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site says files are stored in ISO 27001-certified data centres in Germany and, for redundancy, in Europe, and describes zero-knowledge encryption. The app store listings name Lurus GmbH as the provider."
+sources:
+  - url: https://info.scramble.cloud/en/
+    updated_at: 2026-12-20
+  - url: https://apps.apple.com/de/app/scramble-cloud/id6777809872
+    updated_at: 2026-12-20

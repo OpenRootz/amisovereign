@@ -1,0 +1,23 @@
+id: nexoware-smartflow
+name: NEXOWARE Smartflow
+brands: [DocBee SmartFlow, Smartflow]
+categories: [project-management]
+types: [field-service]
+kind: service
+operator: nexoware-gmbh
+website: https://nexoware.com
+description: Mobile service reports, checklists and digital records for field service teams, integrated with ERP systems through an API.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "DocBee now appears under the NEXOWARE brand, with NEXOWARE DocBee ITSM and NEXOWARE Smartflow as products. The cited pages name no storage location."
+sources:
+  - url: https://www.docbee.com
+    updated_at: 2026-12-20
+  - url: https://nexoware.com/en/products/service-automation/
+    updated_at: 2026-12-20
+  - url: https://nexoware.com/de/impressum/
+    updated_at: 2026-12-20

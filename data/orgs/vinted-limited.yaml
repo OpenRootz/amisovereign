@@ -1,0 +1,9 @@
+id: vinted-limited
+name: Vinted Limited
+country: GB
+kind: company
+website: https://company.vinted.com
+notes: "The Companies House register lists no registrable person or relevant legal entity with significant control. It is the direct parent of Vinted, UAB per the LEI register."
+sources:
+  - url: https://find-and-update.company-information.service.gov.uk/company/07874344/persons-with-significant-control
+    updated_at: 2026-12-20

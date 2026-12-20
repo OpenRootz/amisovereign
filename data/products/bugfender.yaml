@@ -7,13 +7,17 @@ kind: service
 operator: beenario-gmbh
 website: https://bugfender.com
 description: Hosted logging and error tracking service for app developers.
-hosting: []
+hosting: [EU]
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The cited pages do not state where data is stored or hosted."
+notes: "The help centre says logs are stored by default in the European Union, in an ISO 27001-certified data center, and that a private instance can be placed in any AWS or DigitalOcean data centre. The privacy policy names Wasabi Technologies for data storage in the EU."
 sources:
+  - url: https://support.bugfender.com/en/articles/118138-in-which-country-are-logs-stored
+    updated_at: 2026-12-20
+  - url: https://bugfender.com/privacy-policy/
+    updated_at: 2026-12-20
   - url: https://bugfender.com/
     updated_at: 2026-12-20
   - url: https://bugfender.com/legal-notice/

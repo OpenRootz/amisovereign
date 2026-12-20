@@ -3,7 +3,10 @@ name: "24metrics GmbH"
 country: "DE"
 kind: company
 website: https://www.24metrics.com
+notes: "The about page describes the company as bootstrapped and independent."
 sources:
+  - url: https://www.24metrics.com/about-us/
+    updated_at: 2026-12-20
   - url: https://www.24metrics.com/imprint/
     updated_at: 2026-12-20
   - url: https://www.24metrics.com/privacy-policy/

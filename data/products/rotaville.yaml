@@ -1,0 +1,20 @@
+id: rotaville
+name: Rotaville
+categories: [hr]
+types: [shift-planning]
+kind: service
+operator: jason-lee-limited
+website: https://rotaville.com
+description: Online staff rota and shift scheduling software.
+hosting: [GB]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The site says data is stored in a data centre in London and offers nightly backups to the customer's Google Drive."
+sources:
+  - url: https://rotaville.com/
+    updated_at: 2026-12-20
+  - url: https://rotaville.com/docs/privacy
+    updated_at: 2026-12-20

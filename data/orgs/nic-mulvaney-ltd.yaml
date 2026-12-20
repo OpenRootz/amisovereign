@@ -3,9 +3,11 @@ name: Nic Mulvaney Ltd
 country: GB
 kind: company
 website: https://withcabin.com
-notes: "Company number 08625310."
+notes: "Company number 08625310. The Cabin press page says it runs independently with no outside funding. The company register lists only a natural person as holding 75% or more of the shares."
 sources:
   - url: https://withcabin.com/press
     updated_at: 2026-12-20
   - url: https://withcabin.com/terms
+    updated_at: 2026-12-20
+  - url: https://find-and-update.company-information.service.gov.uk/company/08625310/persons-with-significant-control
     updated_at: 2026-12-20

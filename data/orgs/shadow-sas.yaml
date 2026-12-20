@@ -2,6 +2,14 @@ id: shadow-sas
 name: SHADOW SAS
 country: FR
 kind: company
+owners:
+  - org: jezby-ventures
+    share: "majority (stake not stated; acquired in 2021)"
+    sources:
+      - url: https://www.windowscentral.com/jezby-ventures-takes-over-blade-and-its-cloud-pc-service-shadow
+        updated_at: 2026-12-20
+      - url: https://annuaire-entreprises.data.gouv.fr/entreprise/891586299
+        updated_at: 2026-12-20
 website: https://shadow.tech
 notes: "The legal notice gives Paris Trade and Companies Register number 891 586 299."
 sources:

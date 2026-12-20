@@ -7,12 +7,13 @@ kind: service
 operator: novo-yazilim-bulut-teknolojileri
 website: https://www.bulutwebsite.com/
 description: "Provider of managed business websites, business e-mail, online payment and e-commerce solutions."
-hosting: []
+hosting: [TR]
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
 dependencies: []
+notes: "The package description lists hosting in Türkiye."
 sources:
   - url: https://www.bulutwebsite.com/
     updated_at: 2026-12-20

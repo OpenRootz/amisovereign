@@ -3,7 +3,9 @@ name: "EURO Kartensysteme GmbH"
 country: DE
 kind: company
 website: https://www.girocard.eu
-notes: "Runs the girocard system on behalf of Deutsche Kreditwirtschaft, the umbrella body of German banking associations. Amtsgericht Frankfurt am Main, HRB 80376."
+notes: "Runs the girocard system on behalf of Deutsche Kreditwirtschaft, the umbrella body of German banking associations. Amtsgericht Frankfurt am Main, HRB 80376. The company describes itself as a joint venture of the German banks and savings banks; no single controlling shareholder is named."
 sources:
+  - url: https://www.eurokartensysteme.de/unternehmen/
+    updated_at: 2026-12-20
   - url: https://www.girocard.eu/impressum/
     updated_at: 2026-12-20

@@ -3,7 +3,9 @@ name: "HR Potentials OÜ"
 country: EE
 kind: company
 website: https://hrpotentials.com
-notes: "Registry code 16472557, seat in Tallinn."
+notes: "Registry code 16472557, seat in Tallinn. The Estonian company register lists a single natural person as shareholder."
 sources:
   - url: https://hrpotentials.com/terms
+    updated_at: 2026-12-20
+  - url: https://ariregister.rik.ee/eng/company/16472557
     updated_at: 2026-12-20

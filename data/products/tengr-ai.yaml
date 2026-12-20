@@ -1,0 +1,24 @@
+id: tengr-ai
+name: Tengr.AI
+categories:
+  - ai
+types:
+  - ai-media
+kind: service
+operator: tengrai-artificial-intelligence-kft
+website: https://tengr.ai/en
+description: AI image generation service with a web app and an editing studio.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The terms name the operating company in Szeged, Hungary and are governed by Hungarian law. The privacy policy names no storage location.
+sources:
+  - url: https://tengr.ai/en
+    updated_at: "2026-12-20"
+  - url: https://tengrai.s3.eu-west-1.amazonaws.com/tos.pdf
+    updated_at: "2026-12-20"
+  - url: https://tengrai.s3.eu-west-1.amazonaws.com/privacy.pdf
+    updated_at: "2026-12-20"

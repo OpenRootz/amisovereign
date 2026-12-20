@@ -1,0 +1,15 @@
+id: styria-media-group
+name: Styria Media Group AG
+country: AT
+kind: company
+owners:
+  - org: katholischer-medien-verein-privatstiftung
+    share: 98.33%
+    sources:
+      - url: https://www.styria.com/de/offenlegung
+        updated_at: "2026-12-20"
+website: https://www.styria.com
+notes: Seated in Graz (FN 142663 z).
+sources:
+  - url: https://www.styria.com/de/offenlegung
+    updated_at: "2026-12-20"

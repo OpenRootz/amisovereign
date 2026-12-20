@@ -1,0 +1,15 @@
+id: oesterreichische-post-ag
+name: Österreichische Post AG
+country: AT
+kind: company
+owners:
+  - org: oebag
+    share: "52.8%"
+    sources:
+      - url: https://www.post.at/en/ir/c/shareholder-structure
+        updated_at: 2026-12-20
+website: https://www.post.at
+notes: "Listed company; free float 47.2 per cent."
+sources:
+  - url: https://www.post.at/en/ir/c/shareholder-structure
+    updated_at: 2026-12-20

@@ -6,16 +6,22 @@ kind: service
 operator: budibase-limited
 website: https://budibase.com
 description: "Low-code platform for building internal business apps, automations and data tables."
-hosting: []
-dependencies: []
+hosting: [IE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://res.cloudinary.com/daog6scxm/image/upload/v1709825272/cms/enterprise/budibase-security_ngt8gb.pdf", updated_at: 2026-12-20 }]
 encryption: unknown
 open_source: open-core
 self_hostable: false
 data_export: unknown
 related: [budibase-self-hosted]
-notes: "Hosted by an unnamed sub-contractor, according to the cloud terms."
+notes: "The cloud terms name an unnamed hosting sub-contractor. The security datasheet says all servers are hosted in Ireland in AWS data centers and that data is stored in a CouchDB cluster on AWS."
 sources:
   - url: https://budibase.com/terms/
     updated_at: 2026-12-20
   - url: https://budibase.com/privacy/
+    updated_at: 2026-12-20
+  - url: "https://res.cloudinary.com/daog6scxm/image/upload/v1709825272/cms/enterprise/budibase-security_ngt8gb.pdf"
     updated_at: 2026-12-20

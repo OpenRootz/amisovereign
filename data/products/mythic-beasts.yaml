@@ -1,0 +1,20 @@
+id: mythic-beasts
+name: "Mythic Beasts"
+categories: [hosting, servers, dns]
+types: [web-hosting, servers, dedicated-servers, colocation, domain-registrar]
+kind: service
+operator: mythic-beasts-ltd
+website: https://www.mythic-beasts.com/
+description: "UK hosting ISP offering web and email hosting, servers and domains."
+hosting: [GB]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The hosting page says all hosting servers are in UK data centres, with a fibre ring around London, Amsterdam and Cambridge."
+sources:
+  - url: https://www.mythic-beasts.com/hosting
+    updated_at: 2026-12-20
+  - url: https://www.mythic-beasts.com/
+    updated_at: 2026-12-20

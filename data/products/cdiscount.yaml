@@ -1,0 +1,20 @@
+id: cdiscount
+name: Cdiscount
+categories:
+  - marketplaces
+types:
+  - marketplace
+kind: service
+operator: cdiscount
+website: https://www.cdiscount.com/
+description: French online retailer and marketplace.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The legal notice says the site is published and hosted by Cdiscount and names no country.
+sources:
+  - url: https://www.cdiscount.com/resources/RWD/other/mentions_legales.pdf
+    updated_at: "2026-12-20"

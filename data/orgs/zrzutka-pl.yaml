@@ -1,0 +1,11 @@
+id: zrzutka-pl
+name: Zrzutka.pl sp. z o.o.
+country: PL
+kind: company
+website: https://4fund.com
+notes: "Licensed payment services provider (Polish Financial Supervision Authority), KRS 0000634168, Wrocław. The Polish company register lists only natural persons as shareholders."
+sources:
+  - url: https://web.archive.org/web/20260717142957/https://4fund.com/privacy
+    updated_at: 2026-07-17
+  - url: https://wyszukiwarka-krs.ms.gov.pl
+    updated_at: 2026-12-20

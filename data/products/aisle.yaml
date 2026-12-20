@@ -6,13 +6,20 @@ kind: service
 operator: aisle-inc
 website: https://aisle.com
 description: "AI-native vulnerability management platform that finds and helps fix vulnerabilities in source code."
-hosting: []
-dependencies: []
+hosting: [EU, GB, US]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://trust.aisle.com/
+        updated_at: 2026-12-20
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Cohere announced the acquisition in November 2026 and continues the service as Cohere Cyber. Customers of the managed service choose the region. Private cloud and on-premise deployments are also offered."
+notes: "Cohere announced the acquisition in November 2026 and continues the service as Cohere Cyber. Customers of the managed service choose the region; the trust page names Amazon Web Services as cloud provider and Ireland as the default region. Private cloud and on-premise deployments are also offered."
 sources:
   - url: https://aisle.com/blog/goodbye-aisle-hello-cohere-cyber
     updated_at: 2026-12-20
@@ -21,4 +28,6 @@ sources:
   - url: https://aisle.com/limited-use-terms
     updated_at: 2026-12-20
   - url: https://aisle.com/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://trust.aisle.com/
     updated_at: 2026-12-20

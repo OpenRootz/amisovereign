@@ -3,6 +3,9 @@ name: "Loxonet GmbH"
 country: DE
 kind: company
 website: https://loxonet.com
+notes: "The company describes itself as owner-managed ('inhabergeführt') and says it grows from its own resources rather than financing rounds."
 sources:
+  - url: https://loxonet.com/unternehmen
+    updated_at: 2026-12-20
   - url: https://loxonet.com/en/impressum
     updated_at: 2026-12-20

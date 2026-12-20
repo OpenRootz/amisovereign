@@ -6,13 +6,16 @@ kind: service
 operator: polaris-media-gmbh
 website: https://cool-captcha.de
 description: "CAPTCHA product for websites."
-hosting: []
+hosting: [DE]
 dependencies: []
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+notes: "The FAQ says only servers in Germany are used and no data centres in the USA."
 sources:
+  - url: https://cool-captcha.de/faq/
+    updated_at: 2026-12-20
   - url: https://cool-captcha.de/impressum/
     updated_at: 2026-12-20
   - url: https://cool-captcha.de/datenschutz/

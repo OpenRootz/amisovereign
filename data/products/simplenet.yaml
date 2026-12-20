@@ -1,0 +1,35 @@
+id: simplenet
+name: Simplenet
+categories: [hosting]
+types: [web-hosting]
+kind: service
+operator: simplenet-hosting-srl
+website: https://simplenet.ro
+description: Romanian web hosting provider with cPanel, managed WordPress hosting and managed VPS.
+hosting: [RO, DE, GB]
+hosting_mode: customer-choice
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    sources: [{ url: "https://simplenet.ro/acord-prelucrare-date/", updated_at: 2026-12-20 }]
+  - org: upcloud
+    role: hosting
+    data: content
+    sources: [{ url: "https://simplenet.ro/acord-prelucrare-date/", updated_at: 2026-12-20 }]
+  - org: constant-company
+    role: hosting
+    data: content
+    sources: [{ url: "https://simplenet.ro/acord-prelucrare-date/", updated_at: 2026-12-20 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The data processing agreement says the hosting servers currently used are in Romania, Germany and London, with the hosting location chosen per site; cPanel hosting runs only in Romania. Backups of the managed platform are stored on a server in Finland."
+sources:
+  - url: https://simplenet.ro/acord-prelucrare-date/
+    updated_at: 2026-12-20
+  - url: https://simplenet.ro/platforma/
+    updated_at: 2026-12-20
+  - url: https://simplenet.ro/termeni-si-conditii/
+    updated_at: 2026-12-20

@@ -1,0 +1,20 @@
+id: netim
+name: Netim
+categories: [dns]
+types: [domain-registrar]
+kind: service
+operator: netim-sas
+website: https://www.netim.com
+description: Domain name registrar that also sells web and email hosting and SSL certificates.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The legal notice names a data centre operator for the website; the cited pages give no storage location for customer data.
+sources:
+  - url: https://www.netim.com/en/legal-notices
+    updated_at: 2026-12-20
+  - url: https://www.netim.com/en/company
+    updated_at: 2026-12-20

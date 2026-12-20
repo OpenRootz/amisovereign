@@ -1,0 +1,20 @@
+id: blazingcdn
+name: BlazingCDN
+categories: [cdn]
+types: [cdn]
+kind: service
+operator: advanced-administrations
+website: https://blazingcdn.com
+description: Content delivery network with edge locations in the US, Europe and Asia.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The contact page names BCDN LTD in Limassol, Cyprus as technical partner company.
+sources:
+  - url: https://blazingcdn.com/terms-and-conditions/
+    updated_at: 2026-12-20
+  - url: https://blazingcdn.com/contact_us/
+    updated_at: 2026-12-20

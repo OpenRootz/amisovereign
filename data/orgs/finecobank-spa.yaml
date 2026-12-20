@@ -3,6 +3,9 @@ name: FinecoBank S.p.A.
 country: IT
 kind: company
 website: https://www.finecobank.com
+notes: "The LEI register reports no known controlling parent for FinecoBank S.p.A."
 sources:
+  - url: https://search.gleif.org/#/record/549300L7YCATGO57ZE10
+    updated_at: 2026-12-20
   - url: https://www.finecobank.com/
     updated_at: 2026-12-20

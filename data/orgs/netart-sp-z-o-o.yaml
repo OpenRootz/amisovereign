@@ -2,8 +2,14 @@ id: netart-sp-z-o-o
 name: "netart.com sp. z o.o."
 country: PL
 kind: company
+owners:
+  - org: nazwa-pl-sp-z-o-o
+    share: "100%"
+    sources:
+      - url: https://wyszukiwarka-krs.ms.gov.pl
+        updated_at: 2026-12-20
 website: https://netart.com
-notes: "Registered in Kraków, KRS 0001000590. The site describes the brand as part of NetArt Group."
+notes: "Registered in Kraków, KRS 0001000590. The site describes the brand as part of NetArt Group. The company register lists nazwa.pl sp. z o.o. as the sole shareholder."
 sources:
   - url: https://netart.com/us/privacy-policy/
     updated_at: 2026-12-20

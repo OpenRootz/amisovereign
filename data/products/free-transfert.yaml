@@ -1,0 +1,20 @@
+id: free-transfert
+name: Free Transfert
+categories:
+  - cloud-storage
+types:
+  - file-transfer
+kind: service
+operator: free-sas
+website: https://transfert.free.fr/upload
+description: File transfer service from the French operator Free, sending files by download link.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The terms name Free SAS as provider and state no storage location.
+sources:
+  - url: https://transfert.free.fr/data/CGU_FREE_TRANSFERT_080223.pdf
+    updated_at: "2026-12-20"

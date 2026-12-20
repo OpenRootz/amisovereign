@@ -1,0 +1,26 @@
+id: dnscale
+name: "DNScale"
+categories: [dns]
+types: [dns-hosting]
+kind: service
+operator: dnscale-ou
+website: https://www.dnscale.eu
+description: "Managed authoritative DNS hosting with EU or global anycast serving per zone."
+hosting: [EU]
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    sources: [{ url: https://dnscale.eu/subprocessors, updated_at: 2026-12-20 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The sub-processor list names Hetzner for EU-hosted application, database and zone data, and says Vultr operates edge transport only, with authoritative data stores not hosted there."
+sources:
+  - url: https://www.dnscale.eu
+    updated_at: 2026-12-20
+  - url: https://dnscale.eu/subprocessors
+    updated_at: 2026-12-20
+  - url: https://dnscale.eu/terms-of-service
+    updated_at: 2026-12-20

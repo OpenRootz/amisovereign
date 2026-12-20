@@ -3,7 +3,9 @@ name: "Słowo Niezależne sp. z o.o."
 country: PL
 kind: company
 website: https://albicla.com
-notes: "Limited liability company seated in Warsaw (ul. Filtrowa 63/43, 02-056 Warszawa), National Court Register KRS 0000246403."
+notes: "Limited liability company seated in Warsaw (ul. Filtrowa 63/43, 02-056 Warszawa), National Court Register KRS 0000246403. The National Court Register lists a natural person holding 324 shares worth PLN 162,000 of the PLN 247,000 share capital (about 66%) and Srebrna sp. z o.o. holding 150 shares (about 30%)."
 sources:
   - url: https://albicla.com/strona/kontakt
+    updated_at: 2026-12-20
+  - url: https://wyszukiwarka-krs.ms.gov.pl
     updated_at: 2026-12-20

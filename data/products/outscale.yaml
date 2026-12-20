@@ -7,17 +7,20 @@ kind: service
 operator: outscale
 website: https://en.outscale.com
 description: "French cloud provider, a brand of Dassault Systèmes."
-hosting: []
+hosting: [FR, US, JP]
+hosting_mode: customer-choice
 dependencies: []
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "The website and its data protection page name no storage location for customer data. The homepage names a SecNumCloud 3.2 region for an AI service without a country."
+notes: "The public documentation lists regions with data centres in France, the United States and Japan, and says data of resources stays in the region where the customer stored it. The website and its data protection page name no storage location."
 sources:
   - url: https://en.outscale.com/
     updated_at: 2026-12-20
   - url: https://en.outscale.com/legal-informations/
     updated_at: 2026-12-20
   - url: https://en.outscale.com/data-protection/
+    updated_at: 2026-12-20
+  - url: https://docs.outscale.com/en/userguide/About-Regions-and-Subregions.html
     updated_at: 2026-12-20

@@ -1,0 +1,24 @@
+id: leafcloud
+name: "Leafcloud"
+categories: [cloud]
+types: [cloud-platform]
+kind: service
+operator: leafcloud-bv
+website: https://leaf.cloud
+description: "Cloud compute and GPU services run in distributed data centres that reuse server heat."
+hosting: [NL]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The about page says the servers are housed in the Netherlands. The homepage says all data is stored and processed within EU jurisdiction."
+sources:
+  - url: https://leaf.cloud/
+    updated_at: 2026-12-20
+  - url: https://leaf.cloud/terms/
+    updated_at: 2026-12-20
+  - url: https://leaf.cloud/contact
+    updated_at: 2026-12-20
+  - url: https://leaf.cloud/about
+    updated_at: 2026-12-20

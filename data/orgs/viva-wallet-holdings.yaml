@@ -1,0 +1,16 @@
+id: viva-wallet-holdings
+name: Viva Wallet Holdings Software Development S.A.
+country: GR
+kind: company
+owners:
+  - org: jpmorgan-chase-and-co
+    share: "48.5%"
+    control: false
+    sources:
+      - url: https://www.viva.com/en-eu/blog/viva-wallet-announces-closing-of-jp-morgan-deal
+        updated_at: 2026-12-20
+website: https://www.viva.com
+notes: "Closing of the J.P. Morgan stake in December 2022: J.P. Morgan holds 48.5% and the founders hold the remaining 51.5%."
+sources:
+  - url: https://www.viva.com/en-eu/blog/viva-wallet-announces-closing-of-jp-morgan-deal
+    updated_at: 2026-12-20

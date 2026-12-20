@@ -1,0 +1,19 @@
+id: buildstash
+name: Buildstash
+categories: [developer]
+kind: service
+operator: buildstash-ltd
+website: https://buildstash.com
+description: Hosted storage and distribution of software build binaries for apps and games.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says data is stored where possible on servers in the general region where the user lives, without naming a country."
+sources:
+  - url: https://buildstash.com/privacy
+    updated_at: 2026-12-20
+  - url: https://buildstash.com/terms
+    updated_at: 2026-12-20

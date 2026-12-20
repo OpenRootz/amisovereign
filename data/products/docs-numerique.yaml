@@ -6,17 +6,25 @@ kind: service
 operator: government-of-france
 website: https://docs.numerique.gouv.fr
 description: Collaborative text editor and knowledge base provided by the French state.
-hosting: []
-dependencies: []
+hosting: [FR]
+dependencies:
+  - org: outscale
+    role: hosting
+    data: content
+    sources:
+      - url: https://lasuite.numerique.gouv.fr/produits/docs
+        updated_at: 2026-12-20
 encryption: unknown
 open_source: full
 license: MIT
 self_hostable: true
 data_export: unknown
-notes: "Led by the French digital directorate DINUM. The source code is available for self-hosting."
+notes: "The product page says Docs is hosted at OutScale (SecNumCloud) and operated by DINUM, and the LaSuite page says data is stored and processed in France. Led by the French digital directorate DINUM. The source code is available for self-hosting."
 related: [docs-numerique-self-hosted]
 sources:
   - url: https://docs.numerique.gouv.fr/
     updated_at: 2026-12-20
   - url: https://github.com/suitenumerique/docs
+    updated_at: 2026-12-20
+  - url: https://lasuite.numerique.gouv.fr/produits/docs
     updated_at: 2026-12-20

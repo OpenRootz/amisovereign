@@ -1,0 +1,17 @@
+id: actito-sa
+name: Actito S.A.
+country: BE
+kind: company
+owners:
+  - org: ibexa-as
+    share: majority (stake not stated)
+    sources:
+      - url: https://actito.com/en/about-us-page/contact
+        updated_at: "2026-12-20"
+website: https://actito.com
+notes: Registered in Louvain-la-Neuve, Belgium (VAT BE 471 860 557 per its terms).
+sources:
+  - url: https://actito.com/en/legal-pages/privacy-policy
+    updated_at: "2026-12-20"
+  - url: https://actito.com/en/legal-pages/security
+    updated_at: "2026-12-20"

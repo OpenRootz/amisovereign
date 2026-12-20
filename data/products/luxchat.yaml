@@ -1,0 +1,23 @@
+id: luxchat
+name: Luxchat
+brands: [Luxchat4Pro]
+categories: [messaging]
+types: [messenger]
+kind: service
+operator: lu-cix-management-gie
+website: https://www.luxchat.lu/en/
+description: Luxembourg instant messaging service based on the Matrix protocol, offered by several providers.
+hosting: [LU]
+dependencies: []
+encryption: e2e
+open_source: clients
+self_hostable: false
+data_export: unknown
+notes: "The service is run by a community of Luxembourg companies and users choose one of several providers; the website is operated by LU-CIX Management G.I.E. The apps are a fork of the Element open-source application."
+sources:
+  - url: https://www.luxchat.lu/en/
+    updated_at: 2026-12-20
+  - url: https://www.luxchat.lu/en/providers/
+    updated_at: 2026-12-20
+  - url: https://www.luxchat.lu/conditions-utilisation/
+    updated_at: 2026-12-20

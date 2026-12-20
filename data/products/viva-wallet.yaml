@@ -1,0 +1,21 @@
+id: viva-wallet
+name: Viva Wallet
+brands: [Viva.com]
+categories: [payments, pos, banking]
+types: [payment-gateway, card-terminals, business-banking]
+kind: service
+operator: vivabank
+website: https://www.viva.com/
+description: Payment acceptance, card terminals and business banking for merchants across Europe.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Viva.com website imprint names Vivabank Single Member Banking S.A. as provider. J.P. Morgan holds 48.5% of Viva Wallet Holdings and the founders hold 51.5% (December 2022). The cited pages name no storage location."
+sources:
+  - url: https://www.viva.com/en-de/imprint
+    updated_at: 2026-12-20
+  - url: https://www.viva.com/en-gr/about/the-company
+    updated_at: 2026-12-20

@@ -1,0 +1,20 @@
+id: vivabank
+name: Vivabank Single Member Banking S.A.
+country: GR
+kind: company
+owners:
+  - org: viva-wallet-holdings
+    share: "presumed majority (the company page says the Viva.com Group owns Vivabank, without naming the parent entity)"
+    certainty: presumed
+    sources:
+      - url: https://www.viva.com/en-gr/about/the-company
+        updated_at: 2026-12-20
+      - url: https://www.viva.com/en-eu/blog/viva-wallet-announces-closing-of-jp-morgan-deal
+        updated_at: 2026-12-20
+website: https://www.viva.com
+notes: "Credit institution licensed by the Bank of Greece; the Viva.com website imprint names it as the provider. Brands used: Viva.com, Viva Wallet."
+sources:
+  - url: https://www.viva.com/en-de/imprint
+    updated_at: 2026-12-20
+  - url: https://www.viva.com/en-gr/about/the-company
+    updated_at: 2026-12-20

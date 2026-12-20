@@ -7,17 +7,19 @@ kind: service
 operator: ivicos
 website: https://www.ivicos.eu/
 description: "Virtual office platform from ivicos with video meetings and team chat."
-hosting: []
+hosting: [DE]
 dependencies: []
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Meeting data is processed in German data centres and not stored, according to the privacy policy."
+notes: "The website and FAQ say the service is hosted in Germany. Meeting data is processed in German data centres and not stored, according to the privacy policy."
 sources:
   - url: https://www.ivicos.eu/
     updated_at: 2026-12-20
   - url: https://www.ivicos.eu/en/privacy
     updated_at: 2026-12-20
   - url: https://www.ivicos.eu/en/imprint
+    updated_at: 2026-12-20
+  - url: https://ivicos.eu/en/faq
     updated_at: 2026-12-20

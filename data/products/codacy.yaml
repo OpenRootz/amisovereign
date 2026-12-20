@@ -1,0 +1,28 @@
+id: codacy
+name: Codacy
+categories: [security]
+types: [app-security]
+kind: service
+operator: qamine-portugal
+website: https://codacy.com
+description: Automated code quality and security analysis for source code repositories.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.codacy.com/privacy
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: 'The privacy policy says that "by principle" all data is stored in AWS servers located in Ireland, without stating exceptions. A self-hosted edition is documented.'
+sources:
+  - url: https://www.codacy.com/terms
+    updated_at: 2026-12-20
+  - url: https://www.codacy.com/privacy
+    updated_at: 2026-12-20
+  - url: https://docs.codacy.com/organizations/data-security/
+    updated_at: 2026-12-20

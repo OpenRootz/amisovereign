@@ -1,0 +1,19 @@
+id: willhaben-holding-gmbh
+name: willhaben Holding GmbH
+country: AT
+kind: company
+owners:
+  - org: styria-digital-marketplaces-gmbh
+    share: 49.79%
+    sources:
+      - url: https://www.willhaben.at/iad/impressum
+        updated_at: "2026-12-20"
+  - org: sprints-blossom-sarl
+    share: 49.79%
+    sources:
+      - url: https://www.willhaben.at/iad/impressum
+        updated_at: "2026-12-20"
+notes: Per the willhaben imprint, two holders each own just under half; a further 0.41% sits with SDM MEP GmbH & Co KG.
+sources:
+  - url: https://www.willhaben.at/iad/impressum
+    updated_at: "2026-12-20"

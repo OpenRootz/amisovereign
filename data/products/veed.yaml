@@ -6,14 +6,21 @@ kind: service
 operator: veed-limited
 website: https://www.veed.io
 description: Online video editor with AI tools for subtitles, avatars and video generation.
-hosting: []
-dependencies: []
+hosting: [EU]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.veed.io/security", updated_at: 2026-12-20 }]
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+notes: "The security page says VEED servers are located in the EU on Google Cloud Platform (West 1) and refers to a sub-processor list for other providers."
 sources:
   - url: https://www.veed.io/privacy
     updated_at: 2026-12-20
   - url: https://www.veed.io/about
+    updated_at: 2026-12-20
+  - url: https://www.veed.io/security
     updated_at: 2026-12-20

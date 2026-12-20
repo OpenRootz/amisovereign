@@ -1,0 +1,22 @@
+id: elastx
+name: "Elastx"
+categories: [cloud]
+types: [cloud-platform]
+kind: service
+operator: elastx-ab
+website: https://elastx.se/en/
+description: "Swedish OpenStack cloud platform with managed Kubernetes across three availability zones."
+hosting: [SE]
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The platform overview says Elastx Cloud Platform has two regions in Sweden, the primary one spanning three data centres."
+sources:
+  - url: https://elastx.se/en/
+    updated_at: 2026-12-20
+  - url: https://elastx.se/en/overview
+    updated_at: 2026-12-20
+  - url: https://elastx.se/en/about-us
+    updated_at: 2026-12-20

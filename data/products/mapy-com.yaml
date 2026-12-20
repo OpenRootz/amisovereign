@@ -1,0 +1,21 @@
+id: mapy-com
+name: Mapy.com
+brands: [Mapy.cz]
+categories: [maps]
+types: [navigation]
+kind: service
+operator: seznam-cz-as
+website: https://mapy.com
+description: Map, hiking and navigation service and app with offline maps.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Seznam blog describes Mapy.cz as gradually becoming Mapy.com; the Google Play listing names Seznam.cz, a.s. as the developer."
+sources:
+  - url: "https://play.google.com/store/apps/details?id=cz.seznam.mapy"
+    updated_at: 2026-12-20
+  - url: https://blog.seznam.cz/en/2025/03/the-journey-from-mapy-cz-to-mapy-com-begins/
+    updated_at: 2026-12-20

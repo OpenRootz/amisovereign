@@ -1,0 +1,17 @@
+id: qboxmail-srl
+name: Qboxmail S.r.l.
+country: IT
+kind: company
+owners:
+  - org: vianova
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://www.qboxmail.com/about/
+        updated_at: 2026-12-20
+website: https://www.qboxmail.com
+notes: Registered office in Prato, Italy. The company site says it has been part of the Vianova Group since 2016.
+sources:
+  - url: https://www.qboxmail.com/contacts/
+    updated_at: 2026-12-20
+  - url: https://www.qboxmail.com/privacy/
+    updated_at: 2026-12-20

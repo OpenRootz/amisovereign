@@ -1,0 +1,19 @@
+id: infomaniak-euria
+name: Euria
+brands: [Infomaniak Euria]
+categories: [ai]
+types: [ai-assistant]
+kind: service
+operator: infomaniak
+website: https://euria.infomaniak.com
+description: AI chat assistant from Infomaniak running open-source models.
+hosting: [CH]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Infomaniak describes Euria as hosted exclusively in Switzerland and based on open-source AI models, with no dependence on external services."
+sources:
+  - url: https://www.infomaniak.com/en/euria
+    updated_at: 2026-12-20

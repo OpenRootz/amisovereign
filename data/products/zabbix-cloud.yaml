@@ -8,14 +8,22 @@ operator: zabbix-sia
 website: https://www.zabbix.com/zabbix_cloud
 description: "Hosted Zabbix monitoring environment offered by Zabbix."
 hosting: []
-dependencies: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://cloud.zabbix.com/privacy
+        updated_at: 2026-12-20
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Customers choose between ten data centre regions."
+notes: "Customers choose between ten data centre regions, and the privacy policy says customer content is located in the region the customer selects. The cited pages do not name the regions."
 related: [zabbix]
 sources:
+  - url: https://cloud.zabbix.com/privacy
+    updated_at: 2026-12-20
   - url: https://www.zabbix.com/zabbix_cloud
     updated_at: 2026-12-20
   - url: https://www.zabbix.com/cloud

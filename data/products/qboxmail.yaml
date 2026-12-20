@@ -1,0 +1,20 @@
+id: qboxmail
+name: Qboxmail
+categories: [mailbox]
+types: [business-email]
+kind: service
+operator: qboxmail-srl
+website: https://www.qboxmail.com
+description: Business email hosting and email delivery for IT resellers and their customers.
+hosting: [IT]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The company site says it runs two data centres managed and located in Italy.
+sources:
+  - url: https://www.qboxmail.com/about/
+    updated_at: 2026-12-20
+  - url: https://www.qboxmail.com/contacts/
+    updated_at: 2026-12-20

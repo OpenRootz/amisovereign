@@ -1,11 +1,13 @@
 id: ennova-spolka-jawna
-name: "ENNOVA Mirosław Nowoszewski Spółka Jawna"
+name: "ENNOVA NOW sp. z o.o."
 country: PL
 kind: company
 website: https://tomhrm.com
-notes: "General partnership (spółka jawna) with its seat in Elbląg, registered in the National Court Register under KRS 0000282777."
+notes: "Limited liability company with its seat in Elbląg, National Court Register KRS 0001275630. Created in December 2026 by converting the general partnership ENNOVA spółka jawna (KRS 0000282777), which the tomHRM terms name. The National Court Register lists only natural persons as shareholders."
 sources:
   - url: https://tomhrm.com/regulamin/
     updated_at: 2026-12-20
   - url: https://tomhrm.com/polityka-prywatnosci/
+    updated_at: 2026-12-20
+  - url: https://wyszukiwarka-krs.ms.gov.pl
     updated_at: 2026-12-20

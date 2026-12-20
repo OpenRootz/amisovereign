@@ -3,7 +3,9 @@ name: SigmaOS Inc.
 country: GB
 kind: company
 website: https://sigmaos.com
-notes: "Registered in England and Wales under company number 13201691, registered office Abbey House, London, per the privacy notice."
+notes: "Registered in England and Wales under company number 13201691, registered office Abbey House, London, per the privacy notice. The company register lists three natural persons, each with more than 25% but not more than 50% of the shares, and no company as a person with significant control."
 sources:
   - url: https://docs.sigmaos.com/privacy-policy
+    updated_at: 2026-12-20
+  - url: https://find-and-update.company-information.service.gov.uk/company/13201691/persons-with-significant-control
     updated_at: 2026-12-20

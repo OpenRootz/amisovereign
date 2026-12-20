@@ -3,9 +3,11 @@ name: "Polski Standard Płatności S.A."
 country: PL
 kind: company
 website: https://www.blik.com
-notes: "Registered office in Warsaw, KRS 0001141221."
+notes: "Registered office in Warsaw, KRS 0001141221. Seven shareholders hold equal numbers of shares: six Polish banks and Mastercard, so no single company controls it (per a news report)."
 sources:
   - url: https://www.blik.com/rodo
     updated_at: 2026-12-20
   - url: https://www.blik.com/media/POLITYKA_PRYWATNOSCI_I_POLITYKA_COOKIES_PSP.pdf
+    updated_at: 2026-12-20
+  - url: https://www.telepolis.pl/fintech/cashless/mastercard-formalnie-udzialowcem-blik
     updated_at: 2026-12-20
