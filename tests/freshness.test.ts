@@ -1,7 +1,10 @@
 import { describe, expect, it } from 'vitest';
 import { checkedDate, isStale, pageSources } from '../src/lib/freshness.ts';
 import { loadDataset } from '../src/lib/load.ts';
-import { allViews, lastmodByUrl } from '../src/lib/views.ts';
+import { categoryPage } from '../src/lib/categories.ts';
+import { companies } from '../src/lib/companies.ts';
+import { lastmodByUrl } from '../src/lib/page-dates.ts';
+import { allViews } from '../src/lib/views.ts';
 
 describe('freshness', () => {
   it('takes the newest dated source', () => {
@@ -36,8 +39,25 @@ describe('freshness', () => {
   it('gives every dated tool page a sitemap lastmod', () => {
     const views = Object.values(allViews());
     const map = lastmodByUrl('https://example.org');
-    expect(map.size).toBe(views.filter((v) => v.checked).length);
+    expect([...map.keys()].filter((url) => url.includes('/products/')).length).toBe(
+      views.filter((v) => v.checked).length,
+    );
     const [view] = views.filter((v) => v.checked);
     expect(map.get(`https://example.org/products/${view!.product.id}/`)).toBe(view!.checked);
+  });
+
+  it('dates the pages that list tools by the newest check among them, and no page that has none', () => {
+    const map = lastmodByUrl('https://example.org');
+    const category = loadDataset().categories.find((c) => c.id === 'servers')!;
+    const newest = categoryPage(category)
+      .sections.flatMap((s) => s.tools.flatMap((v) => v.checked ?? []))
+      .sort()
+      .at(-1);
+    expect(map.get('https://example.org/categories/servers/')).toBe(newest);
+    const company = companies()[0]!;
+    expect(map.get(`https://example.org/companies/${company.org.id}/`)).toBe(company.checked);
+    expect(map.get('https://example.org/laws/us-cloud-act/')).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+    expect(map.has('https://example.org/privacy/')).toBe(false);
+    for (const date of map.values()) expect(date).toMatch(/^\d{4}-\d{2}-\d{2}$/);
   });
 });

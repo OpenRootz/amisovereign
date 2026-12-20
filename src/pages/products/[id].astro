@@ -10,27 +10,36 @@ import { DIMENSIONS } from '../../lib/evaluate.ts';
 import { issueUrl, mailUrl, SITE } from '../../site.ts';
 import Cc from '../../components/Cc.astro';
 import ToolFaq from '../../components/ToolFaq.astro';
+import Cite from '../../components/Cite.astro';
+import { categoryUrl, subcategoryIn, subcategoryPaths, subcategoryUrl } from '../../lib/categories.ts';
+import { companyPath } from '../../lib/companies.ts';
+import { faqContext, inShort } from '../../lib/faq.ts';
 import { formatDate, pageSources, STALE_MONTHS } from '../../lib/freshness.ts';
 import { alternativeHtml, rankGroups } from '../../lib/alternatives.ts';
 import { alternativesOf, cardData, slimView } from '../../lib/directory-data.ts';
 import { lights } from '../../lib/card.ts';
 import { productSummary, productTitle } from '../../lib/summary.ts';
 import { productJsonLd } from '../../lib/agents.ts';
-import { providerOptions } from '../../lib/provider-filter.ts';
 import type { ProductView } from '../../lib/types.ts';
 
 export function getStaticPaths() {
-  // Providers the directory can be filtered by.
-  const filterable = new Set(providerOptions(loadDataset()).map(({ org }) => org.id));
-  return Object.values(allViews()).map((view) => ({ params: { id: view.product.id }, props: { view, filterable } }));
+  return Object.values(allViews()).map((view) => ({ params: { id: view.product.id }, props: { view } }));
 }
 
-const { view, filterable } = Astro.props as { view: ProductView; filterable: Set<string> };
+const { view } = Astro.props as { view: ProductView };
 const { product, chain, reaches, sanctions } = view;
 const ds = loadDataset();
 const card = cardData(view);
 const summary = productSummary(card, reaches, (c) => ds.countries[c] ?? ds.blocs[c]?.name ?? c, product.description);
 const categories = product.categories.map((id) => ds.categories.find((c) => c.id === id)!);
+// Each category with the subcategory the tool is in, if that has a page.
+const trails = categories.map((c) => ({ category: c, sub: subcategoryIn(c.id, product.types) }));
+/** The subcategory page that lists the same tools as a group of alternatives. */
+const typePage = (type: string) => {
+  const found = subcategoryPaths().find((s) => s.type.id === type);
+  return found && subcategoryUrl(found.category.id, type);
+};
+const operatorPath = chain[0] && companyPath(chain[0].id);
 const country = (c?: string) => (c ? (ds.countries[c] ?? c) : 'country not documented');
 const shortUrl = (u: string) => {
   try {
@@ -101,6 +110,7 @@ const altContext = { countryName: (c: string) => ds.countries[c] ?? ds.blocs[c]?
     summary,
     description: product.description,
     category: categories[0],
+    subcategory: trails[0]?.sub,
     operator: chain[0] && { name: chain[0].name, country: chain[0].country, website: chain[0].website },
     updated: checked,
   })}
@@ -108,10 +118,16 @@ const altContext = { countryName: (c: string) => ds.countries[c] ?? ds.blocs[c]?
   <article data-product={product.id} class="product">
     <nav class="crumbs" aria-label="Breadcrumb">
       <a href="/">Directory</a>
-      {categories.map((c) => (
+      {trails.map(({ category: c, sub }, i) => (
         <>
-          <span aria-hidden="true">/</span>
-          <a href={`/categories/${c.id}/`}>{c.name}</a>
+          <span aria-hidden="true">{i === 0 ? '/' : '·'}</span>
+          <a href={categoryUrl(c.id)}>{c.name}</a>
+          {sub && (
+            <>
+              <span aria-hidden="true">/</span>
+              <a href={subcategoryUrl(c.id, sub.id)}>{sub.name}</a>
+            </>
+          )}
         </>
       ))}
     </nav>
@@ -142,10 +158,15 @@ const altContext = { countryName: (c: string) => ds.countries[c] ?? ds.blocs[c]?
         </p>
       )}
       {product.description && <p class="lead">{product.description}</p>}
+      <p class="in-short">{inShort(view, faqContext(view, ds, allViews()))}</p>
       <p class="product-meta">
         <span>
           <Cc code={chain[0]?.country} /> {product.kind === 'software' ? 'Developed by' : 'Run by'}{' '}
-          {chain[0] ? <strong>{chain[0].name}</strong> : <span class="muted">not documented</span>}
+          {chain[0] ? (
+            <strong>{operatorPath ? <a href={operatorPath}>{chain[0].name}</a> : chain[0].name}</strong>
+          ) : (
+            <span class="muted">not documented</span>
+          )}
         </span>
         <a href={product.website} rel="noopener">
           {host(product.website)} ↗
@@ -312,7 +333,7 @@ const altContext = { countryName: (c: string) => ds.countries[c] ?? ds.blocs[c]?
                 <div class="owner-card">
                   <Cc code={o.country} size="lg" />
                   <div>
-                    <strong>{o.name}</strong>
+                    <strong>{companyPath(o.id) ? <a href={companyPath(o.id)}>{o.name}</a> : o.name}</strong>
                     <span class="muted small">
                       {country(o.country)}
                       {o.kind && <> · {o.kind}</>}
@@ -371,9 +392,9 @@ const altContext = { countryName: (c: string) => ds.countries[c] ?? ds.blocs[c]?
                   <li>
                     <span class="dep-role">{ROLE[d.role] ?? d.role}</span>
                     <span class="dep-org">
-                      <Cc code={o?.country} /> {o && !filterable.has(o.id) && o.name}
-                      {o && filterable.has(o.id) && (
-                        <a href={`/?provider=${o.id}`} title={`All tools that use ${o.name}`}>
+                      <Cc code={o?.country} /> {o && !companyPath(o.id) && o.name}
+                      {o && companyPath(o.id) && (
+                        <a href={companyPath(o.id)} title={`All tools that use ${o.name}`}>
                           {o.name}
                         </a>
                       )}
@@ -484,7 +505,9 @@ const altContext = { countryName: (c: string) => ds.countries[c] ?? ds.blocs[c]?
         </div>
         {groups.map((g, i) => (
           <div class="alt-group" hidden={!ranked[i]?.length}>
-            <h3 class="alt-cat">{g.type.name}</h3>
+            <h3 class="alt-cat">
+              {typePage(g.type.id) ? <a href={typePage(g.type.id)}>{g.type.name}</a> : g.type.name}
+            </h3>
             <ul
               class="alt-list"
               data-type={g.type.id}
@@ -492,9 +515,18 @@ const altContext = { countryName: (c: string) => ds.countries[c] ?? ds.blocs[c]?
             />
             {g.all.length - 1 > (ranked[i]?.length ?? 0) && (
               <p class="alt-more">
+                {typePage(g.type.id) && (
+                  <>
+                    <a href={typePage(g.type.id)}>
+                      See all {g.all.length}
+                      <span class="sr-only"> in {g.type.name}</span>
+                    </a>{' '}
+                    ·{' '}
+                  </>
+                )}
                 <a href={`/?type=${g.type.id}&sort=fit`}>
-                  See all {g.all.length}
-                  <span class="sr-only"> in {g.type.name}</span>
+                  {typePage(g.type.id) ? 'Rank them by your perspective' : `See all ${g.all.length}`}
+                  <span class="sr-only">: {g.type.name}</span>
                 </a>
               </p>
             )}
@@ -504,6 +536,7 @@ const altContext = { countryName: (c: string) => ds.countries[c] ?? ds.blocs[c]?
     )}
 
     <ToolFaq view={view} />
+    <Cite title={productTitle(card)} checked={checked} />
   </article>
   <script
     type="application/json"

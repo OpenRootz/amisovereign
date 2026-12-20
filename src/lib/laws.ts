@@ -1,5 +1,8 @@
 // The tools each law can reach, for the law pages (/laws/<id>/). Which laws reach a tool, and how, comes from graph.ts;
 // this only sorts the result by law and by the way that leads to the tool.
+import { pageGraph } from './agents.ts';
+import { citation } from './cite.ts';
+import { newestCheck } from './freshness.ts';
 import { reachesByLaw } from './graph.ts';
 import { loadDataset } from './load.ts';
 import { markdownFooter, markdownPath } from './markdown.ts';
@@ -159,36 +162,22 @@ export const LAW_LIMITS = [
   'A listed tool is within the reach of the law as described here. That does not mean that an order was ever issued.',
 ];
 
+/** The tools a law reaches, for the date of its page. */
+export const lawViews = (law: string) => Object.values(allViews()).filter((v) => v.reaches.some((r) => r.law === law));
+
 /** JSON-LD of a law page: the page and its breadcrumb. */
-export function lawJsonLd(law: Law, summary: string) {
-  const url = new URL(lawPath(law.id), SITE.url).href;
-  const crumbs = [
-    { name: 'Directory', item: `${SITE.url}/` },
-    { name: 'Laws', item: new URL('/laws/', SITE.url).href },
-    { name: law.short, item: url },
-  ];
-  return {
-    '@context': 'https://schema.org',
-    '@graph': [
-      {
-        '@type': 'WebPage',
-        '@id': url,
-        url,
-        name: lawTitle(law),
-        description: summary,
-        inLanguage: 'en',
-        isPartOf: { '@id': `${SITE.url}/#website` },
-        about: { '@type': 'Legislation', name: law.name, url: law.url },
-        breadcrumb: { '@id': `${url}#breadcrumb` },
-      },
-      {
-        '@type': 'BreadcrumbList',
-        '@id': `${url}#breadcrumb`,
-        itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, ...c })),
-      },
+export const lawJsonLd = (law: Law, summary: string) =>
+  pageGraph({
+    path: lawPath(law.id),
+    title: lawTitle(law),
+    description: summary,
+    checked: newestCheck(lawViews(law.id)),
+    crumbs: [
+      { name: 'Laws', path: '/laws/' },
+      { name: law.short, path: lawPath(law.id) },
     ],
-  };
-}
+    about: { '@type': 'Legislation', name: law.name, url: law.url },
+  });
 
 const md = (s: string) => s.replace(/([\\`*_[\]<>|])/g, '\\$1');
 
@@ -230,6 +219,8 @@ export function lawMarkdown(law: Law): string {
     for (const [path, group] of Map.groupBy(s.tools, (t) => t.path))
       lines.push(`- ${md(path)}: ${group.map((t) => `${md(t.name)} \`${t.id}\`${mark(t)}`).join(', ')}`);
   }
-  lines.push('', '## How to read this', '', ...LAW_LIMITS.map((l) => `- ${l}`), '', markdownFooter(url));
+  lines.push('', '## How to read this', '', ...LAW_LIMITS.map((l) => `- ${l}`));
+  lines.push('', `**Cite this page:** ${md(citation(lawTitle(law), lawPath(law.id), newestCheck(lawViews(law.id))))}`);
+  lines.push('', markdownFooter(url));
   return lines.join('\n');
 }

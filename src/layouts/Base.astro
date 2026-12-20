@@ -8,6 +8,7 @@ import ThemeToggle from '../components/ThemeToggle.astro';
 import { jsonLdScript } from '../lib/agents.ts';
 import { markdownPath } from '../lib/markdown.ts';
 import { ogTitle, pageTitle as fullTitle } from '../lib/page-meta.ts';
+import { PREVIEW_HEIGHT, PREVIEW_WIDTH, previewImage, type Preview } from '../lib/preview.ts';
 import { SITE } from '../site.ts';
 
 interface Props {
@@ -17,11 +18,14 @@ interface Props {
   noindex?: boolean;
   /** Structured data (schema.org) for the page head. */
   jsonLd?: unknown;
+  /** The page's own preview image; without one, the site's. */
+  preview?: Preview;
 }
-const { title, description = SITE.tagline, noindex = false, jsonLd } = Astro.props;
+const { title, description = SITE.tagline, noindex = false, jsonLd, preview } = Astro.props;
 const nav = [
   { href: '/', label: 'Directory' },
   { href: '/categories/', label: 'Categories' },
+  { href: '/companies/', label: 'Companies' },
   { href: '/check/', label: 'Check my tools' },
   { href: '/laws/', label: 'Laws' },
   { href: '/sanctions/', label: 'Sanctions' },
@@ -31,7 +35,8 @@ const path = Astro.url.pathname;
 const pageTitle = fullTitle(title);
 // Without the query string: the perspective and filters in the address do not make it another page.
 const canonical = new URL(path, SITE.url).href;
-const socialImage = new URL('/social.png', SITE.url).href;
+const socialImage = new URL(preview ? previewImage(preview) : '/social.png', SITE.url).href;
+const socialAlt = preview ? `${preview.heading}: ${preview.facts}. ${SITE.name}` : `${SITE.name} ${SITE.tagline}`;
 const current = (href: string) =>
   href === '/' ? path === '/' || path.startsWith('/products/') : path.startsWith(href);
 ---
@@ -43,7 +48,8 @@ const current = (href: string) =>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
-    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
+    <meta name="robots" content={noindex ? 'noindex' : 'max-image-preview:large'} />
+    {!noindex && <link rel="canonical" href={canonical} />}
     <link rel="sitemap" href="/sitemap-index.xml" />
     {!noindex && <link rel="alternate" type="text/markdown" href={markdownPath(path)} />}
     <meta name="is-agentic-site-type" content="content" />
@@ -53,9 +59,9 @@ const current = (href: string) =>
     <meta property="og:description" content={description} />
     {!noindex && <meta property="og:url" content={canonical} />}
     <meta property="og:image" content={socialImage} />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content={`${SITE.name} ${SITE.tagline}`} />
+    <meta property="og:image:width" content={String(PREVIEW_WIDTH)} />
+    <meta property="og:image:height" content={String(PREVIEW_HEIGHT)} />
+    <meta property="og:image:alt" content={socialAlt} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="color-scheme" content="light dark" />
     {[plex400, plex500, plex600].map((href) => (

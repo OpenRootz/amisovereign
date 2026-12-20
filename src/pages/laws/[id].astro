@@ -1,6 +1,7 @@
 ---
 // One law and every tool it can reach, with the path that leads there and what it exposes.
 import Base from '../../layouts/Base.astro';
+import Cite from '../../components/Cite.astro';
 import PerspectiveBar from '../../components/PerspectiveBar.astro';
 import {
   byRoute,
@@ -11,9 +12,12 @@ import {
   lawJsonLd,
   lawSummary,
   lawTitle,
+  lawViews,
   toolsUnder,
   TRIGGER_TEXT,
 } from '../../lib/laws.ts';
+import { newestCheck } from '../../lib/freshness.ts';
+import { lawPreview } from '../../lib/preview.ts';
 import { loadDataset } from '../../lib/load.ts';
 import type { Law } from '../../lib/types.ts';
 import { allViews } from '../../lib/views.ts';
@@ -39,7 +43,7 @@ const categories = ds.categoryGroups
   .filter((g) => g.items.length > 0);
 ---
 
-<Base title={lawTitle(law)} description={summary} jsonLd={lawJsonLd(law, summary)}>
+<Base title={lawTitle(law)} description={summary} jsonLd={lawJsonLd(law, summary)} preview={lawPreview(law)}>
   <nav class="crumbs" aria-label="Breadcrumb">
     <a href="/">Directory</a>
     <span aria-hidden="true">/</span>
@@ -156,6 +160,7 @@ const categories = ds.categoryGroups
       <a href="/about/">How it works</a> explains the facts, verdicts and limits of the directory.
     </p>
   </section>
+  <Cite title={lawTitle(law)} checked={newestCheck(lawViews(law.id))} />
 </Base>
 
 <style is:global>

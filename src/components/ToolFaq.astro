@@ -1,7 +1,6 @@
 ---
 import { jsonLdScript } from '../lib/agents.ts';
-import { alternativesOf } from '../lib/directory-data.ts';
-import { faqJsonLd, toolFaq } from '../lib/faq.ts';
+import { faqContext, faqJsonLd, toolFaq } from '../lib/faq.ts';
 import { loadDataset } from '../lib/load.ts';
 import type { ProductView } from '../lib/types.ts';
 import { allViews } from '../lib/views.ts';
@@ -13,13 +12,7 @@ interface Props {
 const { view } = Astro.props;
 const { product } = view;
 const ds = loadDataset();
-const items = toolFaq(view, {
-  blocs: ds.blocs,
-  countryName: (c) => ds.countries[c] ?? ds.blocs[c]?.name ?? c,
-  lawCount: Object.keys(ds.laws).length,
-  related: (product.related ?? []).flatMap((id) => ds.products[id] ?? []),
-  peers: (product.types ?? []).flatMap((type) => alternativesOf(type, allViews())),
-});
+const items = toolFaq(view, faqContext(view, ds, allViews()));
 const pageUrl = new URL(`/products/${product.id}/`, SITE.url).href;
 ---
 

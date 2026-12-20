@@ -1,15 +1,18 @@
 // The categories and their subcategories with their tools and figures, for the category pages (/categories/<id>/),
 // the subcategory pages (/categories/<id>/<type>/) and their markdown versions. A subcategory is a type of
 // data/types.yaml: tools in one subcategory can replace each other.
-// Everything here is the same for every visitor: facts and counts of facts, never verdicts.
+// Everything here is the same for every visitor: facts and counts of facts, never verdicts. The lists of tools based
+// in the EU and in the US follow one fixed rule, which the pages spell out.
+import { pageGraph } from './agents.ts';
 import { CATEGORY_INTROS } from './category-intros.ts';
 import { cardData } from './directory-data.ts';
+import { basedInside, basedInsideRule, expandTrust } from './evaluate.ts';
+import { newestCheck } from './freshness.ts';
 import { reachesByLaw } from './graph.ts';
 import { loadDataset } from './load.ts';
 import { productSummary } from './summary.ts';
 import type { Category, Code, Law, ProductView, ToolType } from './types.ts';
 import { allViews } from './views.ts';
-import { SITE } from '../site.ts';
 
 /** Address of a category page. */
 export const categoryUrl = (id: string) => `/categories/${id}/`;
@@ -20,6 +23,7 @@ export const subcategoryUrl = (category: string, type: string) => `/categories/$
 // Kept after the first call: every category page asks for all tools and all categories again.
 let sorted: ProductView[] | undefined;
 let groups: ReturnType<typeof groupCategories> | undefined;
+let paths: ReturnType<typeof findSubcategories> | undefined;
 
 export const sortedViews = () =>
   (sorted ??= Object.values(allViews()).sort((a, b) => a.product.name.localeCompare(b.product.name, 'en')));
@@ -99,6 +103,46 @@ export function categoryFigures(views: ProductView[], laws: Law[]): CategoryFigu
   };
 }
 
+/** Where the pages list the tools based there. The same two as in the questions on the tool pages, for every visitor. */
+const BASES = ['EU', 'US'] as const;
+
+export interface BasedIn {
+  code: (typeof BASES)[number];
+  tools: ProductView[];
+}
+
+/** The tools based in the EU and in the US as far as documented, by the rule of the tool pages (evaluate.ts). */
+export const basedIn = (views: ProductView[]): BasedIn[] =>
+  BASES.map((code) => {
+    const trust = expandTrust([code], loadDataset().blocs);
+    return { code, tools: views.filter((v) => basedInside(v, trust)) };
+  });
+
+/**
+ * What such a list says, and what it leaves open. A service without a documented hosting provider can be in it, so the
+ * note counts these: a provider from elsewhere would bring in further laws.
+ */
+export function basedNote({ code, tools }: BasedIn, total: number): string {
+  const rule = basedInsideRule(code);
+  const missing = 'Tools whose operator, country or storage location is not documented are left out';
+  if (tools.length === 0)
+    return `None of the ${toolCount(total)} here is documented as meeting all of this: ${rule}. ${missing}, so there may be some.`;
+  const open = tools.filter(
+    ({ product: p }) => p.kind === 'service' && !p.dependencies.some((d) => d.role === 'hosting'),
+  ).length;
+  const addons = tools.some((v) => v.hosts?.length) ? ' An add-on is judged without the platform it runs in.' : '';
+  return (
+    `${tools.length} of ${toolCount(total)} ${tools.length === 1 ? 'meets' : 'meet'} all of this as far as documented: ${rule}. ` +
+    `${missing}.` +
+    (open > 0 ? ` For ${open} of those listed, no hosting provider is documented, so further laws may apply.` : '') +
+    addons
+  );
+}
+
+/** A subcategory of a tool that has a page of its own, e.g. for its breadcrumb. */
+export const subcategoryIn = (category: string, types: string[] = []) =>
+  subcategoryPaths().find((s) => s.category.id === category && types.includes(s.type.id))?.type;
+
 export interface ToolSection {
   /** Undefined for the tools without a type of this category. */
   type?: ToolType;
@@ -150,6 +194,8 @@ export function categoryPage(category: Category) {
       `${figures.open} fully open source, ${figures.selfHostable} self-hostable.`,
     intro: CATEGORY_INTROS[category.id] ?? category.description ?? '',
     figures,
+    based: basedIn(tools),
+    checked: newestCheck(tools),
     sections: toolSections(category.id, tools, ds.toolTypes),
     subcategories: subcategoriesOf(category.id),
     group: group.group,
@@ -158,7 +204,9 @@ export function categoryPage(category: Category) {
 }
 
 /** Every subcategory page: one per subcategory of each category. */
-export const subcategoryPaths = () =>
+export const subcategoryPaths = () => (paths ??= findSubcategories());
+
+const findSubcategories = () =>
   categoryGroups().flatMap(({ categories }) =>
     categories.flatMap(({ category }) => subcategoriesOf(category.id).map(({ type }) => ({ category, type }))),
   );
@@ -180,6 +228,8 @@ export function subcategoryPage(category: Category, type: ToolType) {
       `A subcategory of ${parent}. The tools here do the same job, so each one can replace the others. This page ` +
       'compares who runs them, who owns them, where their data is stored and which laws can reach it.',
     figures,
+    based: basedIn(tools),
+    checked: newestCheck(tools),
     sections: [{ tools }] as ToolSection[],
     siblings: subcategoriesOf(category.id).filter((s) => s.type.id !== type.id),
   };
@@ -197,41 +247,24 @@ export function figuresNote({ noLocation, services, total }: CategoryFigures): s
 }
 
 /** JSON-LD of a category or subcategory page: the page and its breadcrumb. */
-export function categoryJsonLd(
+export const categoryJsonLd = (
   category: Category,
-  p: { title: string; description: string; heading: string },
+  p: { title: string; description: string; heading: string; checked?: string | undefined },
   sub?: { type: ToolType; parent: string },
-) {
-  const page = (path: string) => new URL(path, SITE.url).href;
-  const url = page(sub ? subcategoryUrl(category.id, sub.type.id) : categoryUrl(category.id));
-  const crumbs = sub
-    ? [
-        { name: sub.parent, item: page(categoryUrl(category.id)) },
-        { name: p.heading, item: url },
-      ]
-    : [{ name: p.heading, item: url }];
-  return {
-    '@context': 'https://schema.org',
-    '@graph': [
-      {
-        '@type': 'CollectionPage',
-        '@id': url,
-        url,
-        name: p.title,
-        description: p.description,
-        inLanguage: 'en',
-        isPartOf: { '@id': `${SITE.url}/#website` },
-        breadcrumb: { '@id': `${url}#breadcrumb` },
-      },
-      {
-        '@type': 'BreadcrumbList',
-        '@id': `${url}#breadcrumb`,
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Directory', item: page('/') },
-          { '@type': 'ListItem', position: 2, name: 'Categories', item: page('/categories/') },
-          ...crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 3, ...c })),
-        ],
-      },
+) =>
+  pageGraph({
+    type: 'CollectionPage',
+    path: sub ? subcategoryUrl(category.id, sub.type.id) : categoryUrl(category.id),
+    title: p.title,
+    description: p.description,
+    checked: p.checked,
+    crumbs: [
+      { name: 'Categories', path: '/categories/' },
+      ...(sub
+        ? [
+            { name: sub.parent, path: categoryUrl(category.id) },
+            { name: p.heading, path: subcategoryUrl(category.id, sub.type.id) },
+          ]
+        : [{ name: p.heading, path: categoryUrl(category.id) }]),
     ],
-  };
-}
+  });

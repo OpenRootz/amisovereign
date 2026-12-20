@@ -2599,3 +2599,18 @@ main > h1:first-child {
     padding: 0.45rem 0;
   }
 }
+
+/* The record in a few sentences at the top of a tool page (inShort in src/lib/faq.ts). */
+.in-short {
+  max-width: 46rem;
+  margin: 0.9rem 0 0;
+  line-height: 1.6;
+}
+/* "Cite this page" (Cite.astro) */
+.cite {
+  max-width: 46rem;
+  margin: 2.2rem 0 0;
+  font-size: 0.86rem;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}

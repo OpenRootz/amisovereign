@@ -36,6 +36,14 @@ export const PAGES = {
       'List the tools you use and see together which laws reach them, what they all depend on, which are hard to ' +
       'leave and what is undocumented. Runs in your browser.',
   },
+  companies: {
+    /** Name in breadcrumbs. */
+    crumb: 'Companies',
+    title: 'Companies behind digital tools',
+    description: (n: number) =>
+      `${n.toLocaleString('en')} companies and organisations behind several digital tools: what they run and own, who ` +
+      'owns them and which tools use them as a provider.',
+  },
   contact: {
     title: 'Contact and corrections',
     description: `How to reach the people behind ${SITE.name}: report a wrong fact or a missing tool, ask a question or report a security issue.`,

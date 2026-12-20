@@ -40,15 +40,19 @@ sources only point to are marked as presumed and never count as fact.
 ## Pages
 
 - **Directory** (home page): every tool, A–Z, with its verdicts from your perspective; one page per tool with the
-  full ownership chain, hosting, dependencies and the legal paths that reach it, and answers to common questions, such
-  as whether it is sovereign for the EU or the US (`src/lib/faq.ts`). The category filter is a tree of groups,
+  record in a few sentences, the full ownership chain, hosting, dependencies and the legal paths that reach it, and
+  answers to common questions, such as who owns it, whether it stores data in the EU and whether it is subject to the US
+  CLOUD Act (`src/lib/faq.ts`). The category filter is a tree of groups,
   categories and subcategories (`src/lib/category-filter.ts`); other filters include the providers a tool uses, or is
   documented without.
 - **Categories**: every category at a glance with its subcategories, a page for each category (`/categories/<id>/`)
   and one for each subcategory (`/categories/<id>/<type>/`), with their tools, facts in short, and figures that are the
-  same from every perspective (open source, self-hostable, reach of each law). A subcategory is a type from
+  same from every perspective (open source, self-hostable, reach of each law), and lists of those based in the EU and in
+  the US by one fixed rule (`basedInside` in `src/lib/evaluate.ts`). A subcategory is a type from
   `data/types.yaml`; a category has subcategories only if two or more of its types have tools. The introductions are
   in `src/lib/category-intros.ts`.
+- **Companies**: every organisation behind three or more tools, with a page for each (`/companies/<id>/`): its owner, the
+  tools it runs or owns and the tools that use it as a provider (`src/lib/companies.ts`).
 - **Laws**: the laws that let a government compel access to data, whom they reach (`control` or `location`
   triggers) and whether they count as foreign from your perspective; one page per law with the tools it can reach,
   the path that leads to each and whether content or only metadata is exposed.
@@ -63,6 +67,9 @@ pages, short answers for the EU and the US, but without the verdicts for your ow
 [`/llms.txt`](https://amisovereign.org/llms.txt) lists them, and `/directory.json` holds the directory's data. The
 build writes the markdown from the finished HTML (`src/lib/markdown.ts`), and the web server returns it for
 `Accept: text/markdown`.
+
+The pages that list tools (category, subcategory, law and company pages) get a preview image for shared links, drawn at
+build time (`src/lib/preview.ts`).
 
 ## Data
 

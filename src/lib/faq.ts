@@ -1,9 +1,11 @@
 // The questions and answers at the end of every tool page, written from the record. A fact that no source states is
 // always named as missing: it never turns into a yes or a no.
 import { rankAlternatives, type Alternative } from './alternatives.ts';
-import { contentOutOfReach, evaluate, expandTrust, type Light } from './evaluate.ts';
+import { alternativesOf } from './directory-data.ts';
+import { basedInside, basedInsideRule, evaluate, expandTrust, type Light } from './evaluate.ts';
+import { formatDate } from './freshness.ts';
 import { confirmedUltimate } from './graph.ts';
-import type { Bloc, Code, Org, Product, ProductView, Reach } from './types.ts';
+import type { Bloc, Code, Dataset, Org, Product, ProductView, Reach } from './types.ts';
 
 /** Plain text, or a link to another page of this site. */
 export type Part = string | { text: string; href: string };
@@ -28,6 +30,19 @@ export interface FaqContext {
   peers: Alternative[];
 }
 
+/** What the answers about one tool need from the rest of the data. */
+export const faqContext = (
+  { product: p }: ProductView,
+  ds: Dataset,
+  views: Record<string, ProductView>,
+): FaqContext => ({
+  blocs: ds.blocs,
+  countryName: (c) => ds.countries[c] ?? ds.blocs[c]?.name ?? c,
+  lawCount: Object.keys(ds.laws).length,
+  related: (p.related ?? []).flatMap((id) => ds.products[id] ?? []),
+  peers: (p.types ?? []).flatMap((type) => alternativesOf(type, views)),
+});
+
 const MAX_NAMED = 3;
 const MAX_ALTERNATIVES = 5;
 
@@ -37,7 +52,7 @@ const names = (all: string[], max = MAX_NAMED) => {
   const unique = [...new Set(all)];
   return and.format(unique.length > max ? [...unique.slice(0, max), `${unique.length - max} more`] : unique);
 };
-const article = (name: string) =>
+export const article = (name: string) =>
   /^(United|European|Netherlands|Philippines|Czech Republic|Russian|Five Eyes)/.test(name) ? `the ${name}` : name;
 /** Joins the sentences that apply; a name ending in a full stop ("Inc.") does not get a second one. */
 const sentences = (parts: Array<string | false | undefined>) =>
@@ -113,7 +128,7 @@ const unconfirmedNote = (view: ProductView, ctx: FaqContext) => {
     : '';
 };
 
-function control(view: ProductView, ctx: FaqContext): string {
+function control(view: ProductView, ctx: FaqContext, subject = 'It'): string {
   const { product, chain, presumed } = view;
   const operator = chain[0];
   if (!operator) return `No source names the ${makerOf(product)}.`;
@@ -122,12 +137,38 @@ function control(view: ProductView, ctx: FaqContext): string {
   const owners = top.filter((o) => o !== operator);
   const between = chain.filter((o) => o !== operator && !top.includes(o) && !presumed.includes(o.id));
   return sentences([
-    `It is ${product.kind === 'software' ? 'developed' : 'run'} by ${org(operator)}` +
+    `${subject} is ${product.kind === 'software' ? 'developed' : 'run'} by ${org(operator)}` +
       (owners.length > 0 ? `, ultimately controlled by ${names(owners.map(org))}` : '') +
       (between.length > 0 ? ` through ${names(between.map(org))}` : '') +
       '.',
     unconfirmedNote(view, ctx),
   ]);
+}
+
+/** "Who owns X?": the confirmed top of the chain, or the operator itself if no owner above it is recorded. */
+function owner(view: ProductView, ctx: FaqContext): FaqItem {
+  const { product: p, chain, presumed, minority } = view;
+  const item = { id: 'owner', question: `Who owns ${p.name}?` };
+  const operator = chain[0];
+  if (!operator) return { ...item, lead: 'Not documented.', details: [`No source names the ${makerOf(p)}.`] };
+  const owners = confirmedUltimate(chain, presumed).filter((o) => o !== operator);
+  const lead =
+    owners.length > 0
+      ? `${names(owners.map((o) => o.name))}.`
+      : presumed.length > 0
+        ? 'Not confirmed.'
+        : `${operator.name}, as far as documented.`;
+  return {
+    ...item,
+    lead: sentences([lead]),
+    details: [
+      sentences([
+        control(view, ctx),
+        owners.length === 0 && presumed.length === 0 && 'No company that controls it is documented.',
+        minority.length > 0 && `Minority stakes: ${names(minority.map((m) => orgName(m.owner, ctx)))}.`,
+      ]),
+    ],
+  };
 }
 
 /** "Is X sovereign for …?" from the same four checks as the verdicts above it (evaluate.ts). */
@@ -301,6 +342,156 @@ function authorities(view: ProductView, ctx: FaqContext): FaqItem {
   };
 }
 
+/** "Does X store data in the EU?": the location only, whoever runs the tool. */
+function storedInEu({ product: p }: ProductView, ctx: FaqContext): FaqItem {
+  const item = { id: 'eu-storage', question: `Does ${p.name} store data in the EU?` };
+  if (youHost(p))
+    return {
+      ...item,
+      lead: 'You host it, so you decide.',
+      details: ['Its data is where you run it, on your own hardware or with a provider you pick.'],
+    };
+  if (p.hosting.length === 0) return { ...item, lead: 'Not documented.', details: [NO_LOCATION] };
+  const trust = expandTrust(['EU'], ctx.blocs);
+  const named = (codes: Code[]) =>
+    names(
+      codes.map((c) => article(ctx.countryName(c))),
+      MAX_ALTERNATIVES,
+    );
+  const inside = p.hosting.filter((c) => trust.codes.has(c));
+  // Given only as a bloc that reaches beyond the EU, such as the EEA.
+  const unclear = p.hosting.some((c) => trust.partial.has(c));
+  const limit =
+    'This is about storage only: it does not say from where the data is accessed or which laws apply to it.';
+  if (p.hosting_mode === 'customer-choice')
+    return {
+      ...item,
+      lead:
+        inside.length > 0
+          ? 'Yes, if you choose a region there.'
+          : unclear
+            ? 'Not clear from the documented facts.'
+            : 'No region in the EU is documented.',
+      details: [`Storage regions are documented in ${named(inside.length > 0 ? inside : p.hosting)}. ${limit}`],
+    };
+  return {
+    ...item,
+    lead:
+      inside.length === p.hosting.length
+        ? 'Yes, as far as documented.'
+        : inside.length > 0
+          ? 'Only in part.'
+          : unclear
+            ? 'Not clear from the documented facts.'
+            : 'No.',
+    details: [`Data is stored in ${named(p.hosting)}. ${limit}`],
+  };
+}
+
+const CLOUD_ACT = 'us-cloud-act';
+
+/** "Is X subject to the US CLOUD Act?" with the party it applies to. A gap in the record never reads as a no. */
+function cloudAct(view: ProductView): FaqItem {
+  const { product: p, chain } = view;
+  const item = { id: 'cloud-act', question: `Is ${p.name} subject to the US CLOUD Act?` };
+  const all = view.reaches.filter((r) => r.law === CLOUD_ACT);
+  const confirmed = all.filter((r) => !r.presumed);
+  const toData = confirmed.filter((r) => r.exposes !== 'software-supply');
+  const direct = toData.filter((r) => r.via === 'operator');
+  const sealed = p.encryption === 'e2e' || p.encryption === 'zero-access';
+  const missing = gaps(view);
+  const law: Part[] = [
+    ' What the law says and which other tools it can reach: ',
+    { text: 'US CLOUD Act', href: `/laws/${CLOUD_ACT}/` },
+    '.',
+  ];
+  const answer = (lead: string, parts: Array<string | false | undefined>): FaqItem => ({
+    ...item,
+    lead,
+    details: [sentences([...parts, addonNote(view)]), ...law],
+  });
+  const reach = (list: Reach[]) => `It can apply to ${targets(list, p)}.`;
+
+  if (toData.length > 0)
+    return answer(
+      direct.length === 0
+        ? 'Not itself as far as documented, but a provider behind it is.'
+        : direct.some((r) => r.path.filter((s) => s.kind === 'org').length === 1)
+          ? `Yes, through its ${makerOf(p)}.`
+          : 'Yes, through its owner.',
+      [
+        reach(toData),
+        toData.some((r) => r.exposes === 'content')
+          ? CONTENT_NOTE[p.encryption]
+          : sealed
+            ? `${p.encryption === 'e2e' ? 'End-to-end' : 'Zero-access'} encryption keeps the content itself out of reach.`
+            : 'The confirmed access covers metadata, not content.',
+        p.hosting.length > 0 && !youHost(p) && 'The law applies wherever the data is stored.',
+      ],
+    );
+  if (confirmed.length > 0)
+    return answer(
+      confirmed.some((r) => r.via === 'vendor')
+        ? 'Its developer is, but no path to your data is documented.'
+        : 'A contracted developer is, but no path to your data is documented.',
+      [reach(confirmed), youHost(p) && 'It also depends on where, and with which provider, you host it.', ...missing],
+    );
+  if (all.length > 0)
+    return answer('Possibly, but not confirmed.', [
+      `It would apply to ${targets(all, p)}. Sources point to this owner but do not confirm it.`,
+      ...missing,
+    ]);
+  const unplaced = chain.filter((o) => !o.country);
+  const open = chain.length === 0 || unplaced.length > 0 || missing.length > 0;
+  return answer(open ? 'Not clear from the documented facts.' : 'No path is documented.', [
+    chain.length === 0 && `No source names the ${makerOf(p)}.`,
+    unplaced.length > 0 && `No country is documented for ${names(unplaced.map((o) => o.name))}.`,
+    chain.length > 0 &&
+      unplaced.length === 0 &&
+      `No documented ${makerOf(p)}, owner or provider with access to data is based in the United States of America.`,
+    youHost(p) && 'It also depends on where, and with which provider, you host it.',
+    ...missing,
+  ]);
+}
+
+/**
+ * The record in a few sentences at the top of a tool page: who runs and owns the tool, where its data is, whose
+ * infrastructure it runs on and which laws reach the data, with the date of the last check. Reads on its own.
+ */
+export function inShort(view: ProductView, ctx: FaqContext): string {
+  const { product: p, chain } = view;
+  const places = names(
+    p.hosting.map((c) => article(ctx.countryName(c))),
+    MAX_ALTERNATIVES,
+  );
+  const hosts = view.dependencyChains.filter((_, i) => p.dependencies[i]!.role === 'hosting').map((c) => c[0]!.name);
+  const confirmed = view.reaches.filter((r) => !r.presumed);
+  const content = confirmed.filter((r) => r.exposes === 'content');
+  const metadata = confirmed.filter((r) => r.exposes === 'metadata');
+  const open = chain.length === 0 || chain.some((o) => !o.country) || gaps(view).length > 0;
+  return sentences([
+    chain.length > 0 ? control(view, ctx, p.name) : `No source names the ${makerOf(p)} of ${p.name}.`,
+    youHost(p)
+      ? 'You host it yourself, so you decide where its data is.'
+      : p.hosting.length === 0
+        ? NO_LOCATION
+        : p.hosting_mode === 'customer-choice'
+          ? `Customers choose where data is stored; documented regions: ${places}.`
+          : `Its data is stored in ${places}.`,
+    hosts.length > 0 && `Documented hosting: ${names(hosts)}.`,
+    content.length > 0
+      ? `Laws that can reach its content: ${laws(content)}.`
+      : metadata.length > 0
+        ? `Laws that can reach its metadata, but not its content as far as documented: ${laws(metadata)}.`
+        : youHost(p)
+          ? 'No law recorded here is documented as reaching the data you host.'
+          : open
+            ? 'Which laws reach its data is not clear from the documented facts.'
+            : 'No law recorded here is documented as reaching its data.',
+    !!view.checked && `Last checked on ${formatDate(view.checked)}.`,
+  ]);
+}
+
 function storageCountry({ product: p, dependencyChains }: ProductView, ctx: FaqContext): FaqItem {
   const where = names(
     p.hosting.map((c) => article(ctx.countryName(c))),
@@ -377,22 +568,13 @@ function alternativesIn(view: ProductView, code: 'EU' | 'US', ctx: FaqContext): 
   const trust = expandTrust([code], ctx.blocs);
   const exclude = new Set([p.id, ...(p.related ?? []), ...(p.extends ?? [])]);
   const peers = [...new Map(ctx.peers.filter((a) => !exclude.has(a.id)).map((a) => [a.id, a])).values()];
-  const fits = peers.filter((a) => {
-    const e = evaluate(a.view, trust);
-    return (
-      e.ownership.light === 'good' &&
-      e.operations.light === 'good' &&
-      (e.data.light === 'good' || (e.data.light === 'self' && a.view.product.self_hostable)) &&
-      e.sanctions.light === 'good' &&
-      contentOutOfReach(e)
-    );
-  });
+  const fits = peers.filter((a) => basedInside(a.view, trust));
   const shown = rankAlternatives(fits, p.kind, trust, exclude, MAX_ALTERNATIVES).map((r) => r.alt);
   const item = {
     id: `${code.toLowerCase()}-alternatives`,
     question: `Which alternatives to ${p.name} are based in the ${code}?`,
   };
-  const rule = `owner and operator in the ${code}, storage there or with you, and no documented access to content under laws from outside the ${code}`;
+  const rule = basedInsideRule(code);
   const similar = `${peers.length} similar ${peers.length === 1 ? 'tool' : 'tools'}`;
   if (peers.length === 0)
     return {
@@ -420,8 +602,11 @@ function alternativesIn(view: ProductView, code: 'EU' | 'US', ctx: FaqContext): 
 }
 
 export const toolFaq = (view: ProductView, ctx: FaqContext): FaqItem[] => [
+  owner(view, ctx),
   sovereign(view, 'EU', ctx),
   sovereign(view, 'US', ctx),
+  storedInEu(view, ctx),
+  cloudAct(view),
   authorities(view, ctx),
   storageCountry(view, ctx),
   selfHost(view, ctx),

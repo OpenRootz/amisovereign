@@ -1,0 +1,45 @@
+---
+// Every organisation with a page of its own: those behind several tools (src/lib/companies.ts).
+import '../../styles/company.css';
+import Base from '../../layouts/Base.astro';
+import Cc from '../../components/Cc.astro';
+import { COMPANY_MIN_TOOLS, companies, companyUrl } from '../../lib/companies.ts';
+import { PAGES } from '../../lib/page-meta.ts';
+
+const all = companies();
+const n = (x: number) => (x > 0 ? x.toLocaleString('en') : '–');
+---
+
+<Base title={PAGES.companies.title} description={PAGES.companies.description(all.length)}>
+  <h1>Companies behind the tools</h1>
+  <p class="lead">
+    A few organisations stand behind many tools, as owner or as a provider that others build on. This list has every one
+    behind {COMPANY_MIN_TOOLS} or more tools in the directory, most tools first.
+  </p>
+  <p class="muted small company-note">
+    “Runs” counts tools it operates or develops itself, “owns” those of companies it controls, “used by” those that name
+    it as a provider. Unconfirmed owners are not counted.
+  </p>
+  <table class="companies">
+    <thead>
+      <tr>
+        <th scope="col">Organisation</th>
+        <th scope="col">Runs</th>
+        <th scope="col">Owns</th>
+        <th scope="col">Used by</th>
+      </tr>
+    </thead>
+    <tbody>
+      {all.map((c) => (
+        <tr>
+          <th scope="row">
+            <Cc code={c.org.country} /> <a href={companyUrl(c.org.id)}>{c.org.name}</a>
+          </th>
+          <td>{n(c.runs.length)}</td>
+          <td>{n(c.owns.length)}</td>
+          <td>{n(c.usedBy.length)}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</Base>
