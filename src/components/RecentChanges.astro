@@ -1,0 +1,38 @@
+---
+// "Recent changes" beside a tool page: what changed in its record, its operator and owners, with the address of its feed.
+import { changesOf } from '../lib/changes.ts';
+import { toolFeed } from '../lib/feeds.ts';
+import { formatDate } from '../lib/freshness.ts';
+
+interface Props {
+  id: string;
+}
+const { id } = Astro.props;
+const changes = changesOf(id);
+/** Days shown; the feed holds more. */
+const shown = changes.slice(0, 3);
+---
+
+{shown.length > 0 && (
+  <section aria-labelledby="changes" class="side-card side-changes">
+    <h2 id="changes">Recent changes</h2>
+    <ul class="changes">
+      {shown.map((c) => (
+        <li>
+          <time datetime={c.day}>{formatDate(c.day)}</time>
+          <ul>
+            {c.lines.map((l) => (
+              <li>{l}</li>
+            ))}
+          </ul>
+        </li>
+      ))}
+    </ul>
+    <p class="muted">
+      Edits to this record, dated when it changed. They do not mean that something happened at the company that day.{' '}
+      <a href={toolFeed(id)} type="application/atom+xml" data-astro-prefetch="false">
+        Atom feed
+      </a>
+    </p>
+  </section>
+)}

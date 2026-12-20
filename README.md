@@ -58,7 +58,8 @@ sources only point to are marked as presumed and never count as fact.
   the path that leads to each and whether content or only metadata is exposed.
 - **Sanctions**: organisations on sanctions and restriction lists, grouped by the tools they affect.
 - **Check my tools**: one report on all the tools you use, put together in the browser. The list of tools is never
-  sent anywhere; it can be saved in the browser or shared as a link.
+  sent anywhere; it can be saved in the browser or shared as a link. A saved list shows which records changed since your
+  last visit (`src/lib/last-visit.ts`).
 - **About**: how the verdicts work, their limits and the site's own providers.
 
 For AI agents and other tools that read text, every page also exists as markdown, with the facts and, on tool
@@ -70,6 +71,21 @@ build writes the markdown from the finished HTML (`src/lib/markdown.ts`), and th
 
 The pages that list tools (category, subcategory, law and company pages) get a preview image for shared links, drawn at
 build time (`src/lib/preview.ts`).
+
+Changes to the records are listed on each tool page and in Atom feeds: `/feed.xml` for the whole directory,
+`/products/<id>/feed.xml` for a tool with its operator and owners, and `/laws/<id>/feed.xml` for the tools a law can
+reach. The build derives them from the git history of `data/`:
+
+- **What counts** (`src/lib/record-diff.ts`): names, operators, owners with control and certainty, countries, storage
+  locations, providers with role and access, encryption, open source status and licence, self-hosting, data export,
+  sanctions and restriction listings, and what a law covers. Sources and their dates, notes, descriptions, websites,
+  categories and types do not.
+- **When** (`src/lib/changes.ts`): the commit date on `main`. All changes to a record on one day are one entry. They say
+  when the record changed, not when something happened in the world.
+- **Large updates**: a part that changes in 25 or more records on one day is one entry in the feeds of the directory and
+  the laws. From 200 records on, it is left off the tools' own lists too, except for new tools.
+- **History needed**: a build without the full git history (a shallow clone, a downloaded archive) works, but prints a
+  warning and has empty feeds.
 
 ## Data
 

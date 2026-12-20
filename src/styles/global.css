@@ -1714,6 +1714,48 @@ input[type='radio']:disabled {
   font-size: 0.78rem;
 }
 
+/* Changes to records (tool pages, /check/) */
+.changes {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.7rem;
+}
+.changes time,
+.changes > li > a {
+  font-weight: 550;
+}
+.changes ul {
+  margin: 0.15rem 0 0;
+  padding-left: 1.2rem;
+}
+.changes ul > li {
+  overflow-wrap: anywhere;
+}
+
+/* On tool pages: a card beside the facts, as small as the sources above it. */
+.side-changes .changes {
+  gap: 0.55rem;
+  font-size: 0.8rem;
+  line-height: 1.4;
+}
+.side-changes time {
+  font-size: 0.75rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+.side-changes .changes ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.side-changes > p {
+  margin: 0.8rem 0 0;
+  font-size: 0.75rem;
+  line-height: 1.4;
+}
+
 /* Reaches (laws & sanctions) */
 .reaches,
 .laws {

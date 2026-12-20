@@ -7,6 +7,7 @@ import { confirmedUltimate } from '../lib/graph.ts';
 import { cardData } from '../lib/directory-data.ts';
 import { cardHtml, type CardContext } from '../lib/card.ts';
 import { PAGE_SIZE } from '../lib/directory.ts';
+import { siteFeed } from '../lib/feeds.ts';
 import { homeJsonLd } from '../lib/agents.ts';
 import { homeDescription } from '../lib/page-meta.ts';
 import { STALE_MONTHS } from '../lib/freshness.ts';
@@ -62,6 +63,7 @@ const stats = [
     orgs: Object.keys(ds.orgs).length,
     laws: Object.keys(ds.laws).length,
   })}
+  feed={siteFeed()}
 >
   <section class="hero">
     <div class="hero-text">

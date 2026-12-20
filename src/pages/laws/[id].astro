@@ -16,6 +16,7 @@ import {
   toolsUnder,
   TRIGGER_TEXT,
 } from '../../lib/laws.ts';
+import { CHANGES_NOTE, lawFeedOf } from '../../lib/feeds.ts';
 import { newestCheck } from '../../lib/freshness.ts';
 import { lawPreview } from '../../lib/preview.ts';
 import { loadDataset } from '../../lib/load.ts';
@@ -32,6 +33,7 @@ const tools = toolsUnder(law.id, Object.values(allViews()));
 const counts = lawCounts(tools);
 const sections = byRoute(tools);
 const summary = lawSummary(law, tools, ds);
+const feed = lawFeedOf(law);
 const categories = ds.categoryGroups
   .map((g) => ({
     name: g.name,
@@ -43,7 +45,13 @@ const categories = ds.categoryGroups
   .filter((g) => g.items.length > 0);
 ---
 
-<Base title={lawTitle(law)} description={summary} jsonLd={lawJsonLd(law, summary)} preview={lawPreview(law)}>
+<Base
+  title={lawTitle(law)}
+  description={summary}
+  jsonLd={lawJsonLd(law, summary)}
+  preview={lawPreview(law)}
+  feed={feed}
+>
   <nav class="crumbs" aria-label="Breadcrumb">
     <a href="/">Directory</a>
     <span aria-hidden="true">/</span>
@@ -158,6 +166,12 @@ const categories = ds.categoryGroups
     </ul>
     <p>
       <a href="/about/">How it works</a> explains the facts, verdicts and limits of the directory.
+    </p>
+    <p class="muted small">
+      <a href={feed.path} type="application/atom+xml" data-astro-prefetch="false">
+        Changes to these tools (Atom feed)
+      </a>
+      . {CHANGES_NOTE}
     </p>
   </section>
   <Cite title={lawTitle(law)} checked={newestCheck(lawViews(law.id))} />

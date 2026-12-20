@@ -1,6 +1,7 @@
 ---
 import '../styles/check.css';
 import Base from '../layouts/Base.astro';
+import { CHANGES_NOTE } from '../lib/feeds.ts';
 import { PAGES } from '../lib/page-meta.ts';
 import PerspectiveBar from '../components/PerspectiveBar.astro';
 import { inlineJson } from '../lib/json.ts';
@@ -95,6 +96,7 @@ const lawIds = Object.fromEntries(Object.values(loadDataset().laws).map((l) => [
     </section>
 
     <div id="check-report" hidden>
+      <section id="check-changes" aria-label="Changed since your last visit" hidden></section>
       <h2 id="findings">What stands out</h2>
       <ul id="check-findings"></ul>
       <p id="check-quiet" class="small muted"></p>
@@ -157,11 +159,18 @@ const lawIds = Object.fromEntries(Object.values(loadDataset().laws).map((l) => [
       instead. Both match the Exit verdict on the tool's page. Prices, contract terms and the work of moving are not
       recorded, so they do not count.
     </p>
+    <h3 id="since">Changed since your last visit</h3>
+    <p>
+      When you open your saved list, the report marks the tools whose record, operator or owners changed in this
+      directory since you last opened it. {CHANGES_NOTE} Your browser loads the same file of changes for every list and
+      compares it on your device.
+    </p>
     <h3>Saving and sharing</h3>
     <p>
-      Nothing is saved unless you press “Save in this browser”. A copied link holds your list after the # sign, the part
-      of an address that browsers do not send to the server. Anyone who has the link can read the list. If you open a
-      tool's page from the report, our server delivers that page as on any other visit.
+      Nothing is saved unless you press “Save in this browser”. With a saved list, your browser also keeps the time of
+      your last visit to this page; deleting the list deletes it as well. A copied link holds your list after the #
+      sign, the part of an address that browsers do not send to the server. Anyone who has the link can read the list.
+      If you open a tool's page from the report, our server delivers that page as on any other visit.
     </p>
   </section>
 
