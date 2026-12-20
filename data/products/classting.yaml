@@ -1,0 +1,38 @@
+id: classting
+name: Classting
+brands: [클래스팅]
+categories: [education]
+types: [learning-management, school-communication]
+kind: service
+operator: ct-corp
+website: https://www.classting.com
+description: Korean learning platform and class communication service for teachers, students and parents.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://policies.classting.com/ko/privacy
+        updated_at: 2026-12-20
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: csap
+    service: Classting AI Powered LMS
+    scope: edition
+    level: SaaS Standard
+    since: 2024-11-12
+    until: 2029-11-11
+    reference: CSAP-2024-069
+    sources:
+      - url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
+        updated_at: 2026-12-20
+notes: "The privacy policy names Amazon Web Services for running the service but gives no region. It also lists OpenAI, OneSignal and Zendesk as processors in the United States for parts of the data."
+sources:
+  - url: https://policies.classting.com/ko/privacy
+    updated_at: 2026-12-20
+  - url: https://www.classting.com/
+    updated_at: 2026-12-20

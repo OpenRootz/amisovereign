@@ -1,0 +1,38 @@
+id: centron-ccloud
+name: ccloud³
+brands: [centron Cloud, centron Managed Cloud]
+categories: [cloud]
+types: [cloud-platform, managed-cloud]
+kind: service
+operator: centron
+website: https://www.centron.de/en/
+description: German cloud of centron with virtual machines, managed Kubernetes, GPU instances and S3 object storage, run from its own data centre in Hallstadt.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: it-grundschutz
+    service: "ccloud³ and Managed Cloud at Hallstadt, Nuremberg and Frankfurt"
+    scope: product
+    since: 2026-07-05
+    until: 2029-07-04
+    reference: BSI-IGZ-0773-2026
+    sources:
+      - url: https://www.bsi.bund.de/SharedDocs/Zertifikate_GS_ISO27001/Abgeschlossen/BSI-IGZ-0773-2026.html
+        updated_at: 2026-12-20
+  - scheme: c5
+    service: ccloud³ and Managed Cloud
+    scope: product
+    level: Type 2
+    sources:
+      - url: https://www.centron.de/en/road-to-c5-type-2
+        updated_at: 2026-12-20
+notes: "The site says everything runs in its own data centre in Hallstadt and that data stays in Germany. It states a BSI C5:2020 Type 2 attestation for ccloud³ and Managed Cloud, issued on 8 December 2026 by ADVANTA, but names no audited period."
+sources:
+  - url: https://www.centron.de/en/
+    updated_at: 2026-12-20
+  - url: https://www.centron.de/en/road-to-c5-type-2
+    updated_at: 2026-12-20

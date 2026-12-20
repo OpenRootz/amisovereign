@@ -1,0 +1,32 @@
+id: signok
+name: signOK
+brands: [싸인오케이]
+categories: [e-signature]
+types: [e-signature]
+kind: service
+operator: korea-information-certificate-authority
+website: https://www.signok.com
+description: Korean electronic contract and e-signature platform from the certificate authority KICA.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: csap
+    service: "싸인오케이(signOK)-전자계약(전자서식) 서비스"
+    scope: edition
+    level: SaaS Standard
+    since: 2024-08-21
+    until: 2029-08-20
+    reference: CSAP-2024-039
+    sources:
+      - url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
+        updated_at: 2026-12-20
+notes: "The site says contracts are kept in the operator's own data centre (자체 IDC센터) but names no country, so hosting is not recorded."
+sources:
+  - url: https://www.signok.com
+    updated_at: 2026-12-20
+  - url: https://www.kica.co.kr
+    updated_at: 2026-12-20

@@ -1,0 +1,22 @@
+id: delos-cloud
+name: Delos Cloud
+categories: [cloud]
+types: [cloud-platform]
+kind: service
+operator: delos-cloud
+website: https://www.deloscloud.de
+description: Sovereign cloud platform for German public administration, built on Microsoft hyperscaler technology and operated by an SAP subsidiary.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The provider's page says all customer data stays in Germany, that the platform is physically separated from Microsoft and is run by Delos Cloud without Microsoft access, and that it is open to German public bodies and publicly owned companies only. The portfolio consists of Microsoft services provided by Delos Cloud; the pages describe the offer as planned or becoming available, with a public simulation and pilot programme beforehand. The pages name no attestation."
+sources:
+  - url: https://web.archive.org/web/20261001135040/https://www.deloscloud.de/index.html
+    updated_at: 2026-10-01
+  - url: https://web.archive.org/web/20261122065744/https://www.deloscloud.de/products.html
+    updated_at: 2026-11-22
+  - url: https://web.archive.org/web/20260712183310/https://www.deloscloud.de/impressum.html
+    updated_at: 2026-07-12

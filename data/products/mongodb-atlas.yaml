@@ -1,0 +1,71 @@
+id: mongodb-atlas
+name: MongoDB Atlas
+brands: [Atlas]
+categories: [cloud]
+types: [app-database]
+kind: service
+operator: mongodb
+website: https://www.mongodb.com/atlas
+description: Managed MongoDB database service that runs clusters on AWS, Google Cloud or Microsoft Azure in the region the customer picks.
+hosting: [US, CA, GB, IE, DE, FR, NL, IT, ES, SE, CH, PL, FI, NO, BE, JP, KR, SG, AU, IN, BR, HK, TW]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.mongodb.com/docs/atlas/reference/amazon-aws/, updated_at: 2026-12-20 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://www.mongodb.com/docs/atlas/reference/google-gcp/, updated_at: 2026-12-20 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://www.mongodb.com/docs/atlas/reference/microsoft-azure/, updated_at: 2026-12-20 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: hds
+    service: "MONGODB, INC.: activities 1 (physical sites), 2 (hardware), 3 (virtual infrastructure), 4 (hosting platform) and 6 (backup)"
+    scope: part
+    sources:
+      - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+        updated_at: 2026-12-20
+  - scheme: fedramp
+    service: "Atlas for Government"
+    scope: edition
+    level: Class D
+    since: 2026-11-16
+    reference: "FR2122150307"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2122150307/
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "Plataforma ATLAS"
+    scope: product
+    level: Alta
+    since: 2025-07-07
+    until: 2027-07-07
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/0e917920-b4f8-4d86-98b5-a12bebe7f138/download
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Atlas MongodB"
+    scope: product
+    level: Level 2
+    since: 2025-11-17
+    until: 2028-11-17
+    reference: "PA-4141"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+notes: "Atlas runs on AWS, Google Cloud and Microsoft Azure; the docs list the regions of each, and the customer chooses the region for a cluster. Hosting lists the main countries of those regions. Atlas for Government is a separate FedRAMP-authorised edition. The ACN register lists the provider as MongoDB Limited."
+sources:
+  - url: https://www.mongodb.com/products/platform/trust
+    updated_at: 2026-12-20
+  - url: https://www.mongodb.com/legal/terms-of-use
+    updated_at: 2026-12-20
+  - url: https://www.mongodb.com/docs/atlas/cloud-providers-regions/
+    updated_at: 2026-12-20

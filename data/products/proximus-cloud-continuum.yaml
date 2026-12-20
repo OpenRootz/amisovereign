@@ -1,0 +1,35 @@
+id: proximus-cloud-continuum
+name: Proximus Cloud Continuum
+categories: [cloud]
+types: [cloud-platform]
+kind: service
+operator: proximus
+website: https://www.proximus.com
+description: Sovereign cloud offer from Proximus, built on the S3NS platform with Clarence and Mistral AI, awarded in the European Commission's sovereign cloud tender.
+hosting: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+dependencies:
+  - org: s3ns
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.proximus.com/news/2026/202604-proximus-nxt-sovereign-cloud.html
+        updated_at: 2026-12-20
+assurance:
+  - scheme: seal
+    service: "Offer led by Proximus, with S3NS, Clarence and Mistral"
+    scope: part
+    level: SEAL-2
+    since: 2026-04-13
+    sources:
+      - url: https://commission.europa.eu/news-and-media/news/commission-advances-cloud-sovereignty-through-strategic-procurement-2026-04-17_en
+        updated_at: 2026-12-20
+      - url: https://ted.europa.eu/en/notice/-/detail/416669-2026
+        updated_at: 2026-12-20
+notes: "The Commission awarded the offer to a partnership led by Proximus using S3NS, Clarence and Mistral on Google Cloud technology operated by EU companies; Proximus leads the offer. No storage country is stated on Proximus's page."
+sources:
+  - url: https://www.proximus.com/news/2026/202604-proximus-nxt-sovereign-cloud.html
+    updated_at: 2026-12-20

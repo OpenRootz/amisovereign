@@ -1,0 +1,35 @@
+id: ct-private-cloud
+name: CT Private Cloud
+brands: [Centorrino Technologies Cloud]
+categories: [cloud]
+types: [managed-cloud]
+kind: service
+operator: centorrino-technologies
+website: https://www.ct.com.au/products/cloud
+description: Australian private cloud and managed cloud services from Centorrino Technologies for government, education and enterprise customers.
+hosting: []
+dependencies:
+  - org: nextdc
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.nextdc.com/customer-stories/centorrino-technologies
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: hcf
+    service: Centorrino Technologies Pty Ltd - Government Cloud Service offering
+    scope: product
+    level: Strategic
+    sources:
+      - url: https://www.hostingcertification.gov.au/certified-service-providers
+        updated_at: 2026-11-18
+notes: "The product page states the cloud services are Certified Strategic under the Hosting Certification Framework and names no data-centre locations. NEXTDC's customer story says CT's primary private cloud infrastructure is in NEXTDC's M1 (Melbourne) and B2 (Brisbane) facilities. The product page offers it as 'Private Cloud Services' next to Microsoft Azure services."
+sources:
+  - url: https://www.ct.com.au/products/cloud
+    updated_at: 2026-12-20
+  - url: https://www.nextdc.com/customer-stories/centorrino-technologies
+    updated_at: 2026-12-20

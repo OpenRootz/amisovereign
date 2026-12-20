@@ -1,0 +1,32 @@
+id: edt
+name: EDT
+categories: [education]
+types: [student-information]
+kind: service
+operator: index-education
+website: https://www.index-education.com/fr/logiciel-emploi-du-temps.php
+description: French timetabling software for secondary schools (collèges and lycées), with a hosted edition operated by Index Éducation.
+hosting: [FR]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: secnumcloud
+    service: "EDT"
+    scope: product
+    since: 2025-05-05
+    until: 2027-06-18
+    reference: "798"
+    sources:
+      - url: https://messervices.cyber.gouv.fr/visas/catalogue-produits-services-profils-de-protection-sites-certifies-qualifies-agrees-anssi.pdf
+        updated_at: 2026-12-20
+notes: "A Docaposte page says Index Éducation operates its services in ISO 27001-certified data centres in France. The EDT page itself states no hosting location."
+sources:
+  - url: https://www.index-education.com/fr/logiciel-emploi-du-temps.php
+    updated_at: 2026-12-20
+  - url: https://www.docaposte.com/en/solutions/dedicated-to-digital-education
+    updated_at: 2026-12-20
+  - url: https://www.index-education.com/fr/mentions-legales.php
+    updated_at: 2026-12-20

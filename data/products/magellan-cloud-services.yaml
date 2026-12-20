@@ -1,0 +1,35 @@
+id: magellan-cloud-services
+name: Magellan Cloud Services
+brands: [Magellan Cloud Secured Services]
+categories: [cloud]
+types: [managed-cloud]
+kind: service
+operator: magellan-partners
+website: https://www.magellangroup.eu
+description: Sovereign cloud platform of the French IT services group Magellan Partners, qualified SecNumCloud.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: secnumcloud
+    service: "Magellan Cloud Services - Secured Services"
+    scope: product
+    since: 2026-11-17
+    until: 2028-03-21
+    reference: "4289"
+    sources:
+      - url: https://messervices.cyber.gouv.fr/visas/catalogue-produits-services-profils-de-protection-sites-certifies-qualifies-agrees-anssi.pdf
+        updated_at: 2026-12-20
+  - scheme: hds
+    service: "MAGELLAN STRATEGIC SOLUTIONS & SERVICES: all six hosting activities"
+    scope: part
+    sources:
+      - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+        updated_at: 2026-12-20
+notes: "The group page says the platform Magellan Cloud Secured Services was qualified SecNumCloud 3.2 on 24 March 2025 and that the group is certified HDS for all six activities. It does not state where customer data is stored."
+sources:
+  - url: https://www.magellangroup.eu/fr/technologie/cloud-infrastructure/souverainete/
+    updated_at: 2026-12-20

@@ -1,0 +1,27 @@
+id: bleu
+name: Bleu
+categories: [cloud]
+types: [cloud-platform]
+kind: service
+operator: bleu
+website: https://www.bleucloud.fr
+description: French trusted cloud from Orange and Capgemini offering Microsoft 365 and Azure services on Microsoft technology.
+hosting: [FR]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: hds
+    service: "BLEU: all six hosting activities"
+    scope: part
+    sources:
+      - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+        updated_at: 2026-12-20
+notes: "Bleu says its services run in a French cloud; the launch announcement says in geographically distributed data centres across France. Bleu's site says SecNumCloud qualification is in progress; the register lists none."
+sources:
+  - url: https://www.bleucloud.fr/
+    updated_at: 2026-12-20
+  - url: https://www.capgemini.com/ch-en/news/press-releases/capgemini-and-orange-are-pleased-to-announce-the-launch-of-commercial-activities-of-bleu-their-future-cloud-de-confiance-platform/
+    updated_at: 2026-12-20

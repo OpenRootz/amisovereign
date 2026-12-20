@@ -1,0 +1,32 @@
+id: whatap
+name: WhaTap
+brands: [와탭, WhaTap Monitoring]
+categories: [monitoring]
+types: [observability]
+kind: service
+operator: whatap-labs
+website: https://whatap.io
+description: Korean SaaS monitoring for applications, servers, Kubernetes, databases and logs from WhaTap Labs.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: csap
+    service: "와탭"
+    scope: edition
+    level: SaaS Simplified
+    since: 2024-06-09
+    until: 2029-06-08
+    reference: CSAP-2021-006
+    sources:
+      - url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
+        updated_at: 2026-12-20
+notes: "The company page mentions several regions and multi-cloud operation but names no storage country, so hosting is not recorded."
+sources:
+  - url: https://whatap.io/en
+    updated_at: 2026-12-20
+  - url: https://whatap.io/en/company/about
+    updated_at: 2026-12-20

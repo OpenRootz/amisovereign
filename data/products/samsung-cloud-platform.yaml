@@ -1,0 +1,40 @@
+id: samsung-cloud-platform
+name: Samsung Cloud Platform
+brands: [SCP, Samsung SDS Cloud]
+categories: [cloud, servers]
+types: [cloud-platform, servers]
+kind: service
+operator: samsung-sds
+website: https://www.samsungsds.com
+description: Cloud platform of Samsung SDS with compute, storage, networking and managed services, including a dedicated cloud for public bodies.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: csap
+    service: "Samsung Cloud Platform (G Cloud)"
+    scope: edition
+    level: IaaS
+    since: 2024-08-28
+    until: 2029-08-27
+    reference: CSAP-2019-004
+    sources:
+      - url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
+        updated_at: 2026-12-20
+  - scheme: csap
+    service: "Virtual Desktop"
+    scope: part
+    level: DaaS
+    since: 2024-09-25
+    until: 2029-09-24
+    reference: CSAP-2024-052
+    sources:
+      - url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
+        updated_at: 2026-12-20
+notes: "Samsung SDS pages mention Korean data centres (Suwon, Sangam) and a global data-centre list, but no statement ties customer data of Samsung Cloud Platform to a country."
+sources:
+  - url: https://www.samsungsds.com/en/cloud-service-list/cloud-service-list.html
+    updated_at: 2026-12-20

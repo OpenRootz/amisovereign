@@ -1,0 +1,32 @@
+id: claranet-cloud-platform
+name: Claranet Cloud Platform
+brands: [Cloud privé Claranet, Claranet Managed Platform]
+categories: [cloud]
+types: [cloud-platform]
+kind: service
+operator: claranet-france
+website: https://www.claranet.com/fr/nos-offres/claranet-cloud-platform/
+description: Private sovereign cloud with VMware, OpenShift and Nutanix platforms, hosted and operated in France by Claranet.
+hosting: [FR]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: hds
+    service: "CLARANET (GROUPE CLARANET FRANCE): all six hosting activities"
+    scope: part
+    sources:
+      - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+        updated_at: 2026-12-20
+notes: "Claranet says data in its private cloud is hosted exclusively in France. The HDS certificate is held for the Claranet e-Santé offer; the private-cloud page says HDS applies depending on scope."
+sources:
+  - url: https://www.claranet.com/fr/nos-offres/cloud-prive-claranet/
+    updated_at: 2026-12-20
+  - url: https://www.claranet.com/fr/nos-offres/claranet-cloud-platform/
+    updated_at: 2026-12-20
+  - url: https://www.claranet.com/fr/expertises/conformite/programme-de-conformite/certification-hds/
+    updated_at: 2026-12-20
+  - url: https://www.claranet.com/fr/mentions-legales/
+    updated_at: 2026-12-20

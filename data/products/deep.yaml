@@ -1,0 +1,32 @@
+id: deep
+name: DEEP
+brands: [DEEP by POST Luxembourg Group]
+categories: [cloud]
+types: [cloud-platform]
+kind: service
+operator: post-telecom
+website: https://www.deep.eu
+description: Luxembourg sovereign, trusted and public cloud offers with managed services from POST Group.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: seal
+    service: "Offer led by Post Telecom, with OVHcloud and Clever Cloud"
+    scope: part
+    level: SEAL-3
+    since: 2026-04-13
+    sources:
+      - url: https://commission.europa.eu/news-and-media/news/commission-advances-cloud-sovereignty-through-strategic-procurement-2026-04-17_en
+        updated_at: 2026-12-20
+      - url: https://ted.europa.eu/en/notice/-/detail/416669-2026
+        updated_at: 2026-12-20
+notes: "POST says the group runs three Tier IV data centres; no storage country is stated on the cited DEEP pages. The sovereign cloud is planned to run in DEEP's own data centres in Luxembourg, per a 2025 POST release."
+sources:
+  - url: https://www.deep.eu/en/lux
+    updated_at: 2026-12-20
+  - url: https://www.postgroup.lu/en/home/actualites/a2026/com-consortium-deep-ovhcloud-et-clever-cloud
+    updated_at: 2026-12-20

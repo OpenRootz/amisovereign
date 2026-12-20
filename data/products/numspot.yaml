@@ -1,0 +1,34 @@
+id: numspot
+name: NumSpot
+categories: [cloud]
+types: [cloud-platform]
+kind: service
+operator: numspot
+website: https://numspot.com
+description: French sovereign cloud platform from a joint venture of Docaposte, Banque des Territoires, Dassault Systèmes and Bouygues Telecom.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: secnumcloud
+    service: Plateforme des services cloud de Numspot
+    scope: part
+    since: 2026-07-31
+    until: 2029-07-31
+    reference: "3395"
+    sources:
+      - url: https://messervices.cyber.gouv.fr/visas/catalogue-produits-services-profils-de-protection-sites-certifies-qualifies-agrees-anssi.pdf
+        updated_at: 2026-12-20
+  - scheme: hds
+    service: "NUMSPOT: activities 1 (physical sites), 2 (hardware), 3 (virtual infrastructure), 4 (hosting platform)"
+    scope: part
+    sources:
+      - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+        updated_at: 2026-12-20
+notes: "The privacy page states no health data is transferred outside the EEA but names no storage location for customer data."
+sources:
+  - url: https://numspot.com/protection-donnes-personnelles/
+    updated_at: 2026-12-20

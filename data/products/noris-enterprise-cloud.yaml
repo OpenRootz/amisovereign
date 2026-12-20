@@ -1,0 +1,31 @@
+id: noris-enterprise-cloud
+name: noris Enterprise Cloud
+brands: [nEC, noris public cloud]
+categories: [cloud]
+types: [cloud-platform]
+kind: service
+operator: noris-network
+website: https://www.noris.de/en/it-services/cloud-services/
+description: Public and private cloud (IaaS) from noris network, run in its own data centres in Germany.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: c5
+    service: noris Enterprise Cloud (nEC)
+    scope: product
+    level: Type 2
+    sources:
+      - url: https://web.archive.org/web/20260302033624/https://www.noris.de/wp-content/uploads/Bescheinigung_C5-2020.pdf
+        updated_at: 2026-03-02
+notes: "noris network says all components of the noris Enterprise Cloud and its private cloud systems are in its German data centres. The attestation is dated 1 July 2025: it confirms C5:2020 as ISAE 3000 Type II, with an audit report of 30 June 2025; it states no audited period. The certifications page also lists C5 for two data centres. The BSI list of IT-Grundschutz certificates names no noris network certificate."
+sources:
+  - url: https://web.archive.org/web/20250815201923/https://www.noris.de/en/it-services/cloud-services/
+    updated_at: 2025-08-15
+  - url: https://web.archive.org/web/20250815201923/https://www.noris.de/en/company/certifications/
+    updated_at: 2025-08-15
+  - url: https://web.archive.org/web/20250815201923/https://www.noris.de/en/service/legal-notice/
+    updated_at: 2025-08-15

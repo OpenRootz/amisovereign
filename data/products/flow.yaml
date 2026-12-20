@@ -1,0 +1,40 @@
+id: flow
+name: Flow
+brands: [플로우, flow.team]
+categories: [messaging, project-management]
+types: [team-chat, project-management]
+kind: service
+operator: madras-check
+website: https://flow.team
+description: Korean collaboration tool combining team messenger, projects, calendar, wiki and file storage from Madras Check.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://flow.team/ko/security
+        updated_at: 2026-12-20
+      - url: https://flow.team/ko/privacy
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+assurance:
+  - scheme: csap
+    service: "공공 협업툴 플로우"
+    scope: edition
+    level: SaaS Simplified
+    since: 2025-10-16
+    until: 2030-10-15
+    reference: CSAP-2025-044
+    sources:
+      - url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
+        updated_at: 2026-12-20
+notes: "The security page says the service runs on AWS infrastructure and that an on-premises edition is offered for closed networks. The privacy policy names Amazon Web Services, Inc. for content storage and lists a transfer to the United States, but no page names a storage region, so hosting is not recorded."
+sources:
+  - url: https://flow.team/ko
+    updated_at: 2026-12-20
+  - url: https://flow.team/ko/security
+    updated_at: 2026-12-20

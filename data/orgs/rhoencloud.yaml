@@ -1,0 +1,15 @@
+id: rhoencloud
+name: rhöncloud GmbH
+country: DE
+kind: company
+owners:
+  - org: bittorf-technology-group
+    share: "shareholder (stake not stated)"
+    sources:
+      - url: https://www.rhoencloud.de/impressum
+        updated_at: 2026-12-20
+website: https://www.rhoencloud.de
+notes: "Cloud and managed hosting provider in Tann (Rhön), Hesse; the imprint states its services are for business customers only."
+sources:
+  - url: https://www.rhoencloud.de/impressum
+    updated_at: 2026-12-20

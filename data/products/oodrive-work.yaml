@@ -1,0 +1,44 @@
+id: oodrive-work
+name: Oodrive Work
+brands: [Oodrive Work Share]
+categories: [cloud-storage]
+types: [cloud-storage, document-management]
+kind: service
+operator: oodrive
+website: https://www.oodrive.com/fr/produits/oodrive-work/
+description: French secure collaboration and file sharing platform.
+hosting: [FR]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: secnumcloud
+    service: "Oodrive_Work"
+    scope: product
+    since: 2025-01-20
+    until: 2028-01-25
+    reference: "243"
+    sources:
+      - url: https://messervices.cyber.gouv.fr/visas/catalogue-produits-services-profils-de-protection-sites-certifies-qualifies-agrees-anssi.pdf
+        updated_at: 2026-12-20
+  - scheme: secnumcloud
+    service: "Oodrive_Work_Share"
+    scope: product
+    since: 2025-01-20
+    until: 2028-01-25
+    reference: "241"
+    sources:
+      - url: https://messervices.cyber.gouv.fr/visas/catalogue-produits-services-profils-de-protection-sites-certifies-qualifies-agrees-anssi.pdf
+        updated_at: 2026-12-20
+  - scheme: hds
+    service: "OODRIVE SAS: activities 2 (hardware), 3 (virtual infrastructure), 4 (hosting platform), 5 (administration and operation), 6 (backup)"
+    scope: part
+    sources:
+      - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+        updated_at: 2026-12-20
+notes: "The product page states the service is operated and hosted in France, on public or private cloud infrastructure qualified SecNumCloud 3.2. The page does not name the cloud providers."
+sources:
+  - url: https://www.oodrive.com/fr/produits/oodrive-work/
+    updated_at: 2026-12-20

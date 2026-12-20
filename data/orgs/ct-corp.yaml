@@ -1,0 +1,11 @@
+id: ct-corp
+name: CT Corp. (주식회사 CT)
+country: KR
+kind: company
+website: https://company.classting.com/ko/company
+notes: "Operates Classting. The privacy policy and terms name 주식회사 CT as the company behind the service; the CSAP register lists the same service under the earlier name 주식회사 클래스팅. No controlling owner is named in the sources."
+sources:
+  - url: https://policies.classting.com/ko/privacy
+    updated_at: 2026-12-20
+  - url: https://policies.classting.com/ko/terms
+    updated_at: 2026-12-20

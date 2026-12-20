@@ -1,0 +1,18 @@
+id: korea-information-certificate-authority
+name: Korea Information Certificate Authority Inc. (KICA)
+country: KR
+kind: company
+owners:
+  - org: daou-technology
+    share: "presumed majority (about 44-46%, consolidated subsidiary)"
+    certainty: presumed
+    sources:
+      - url: https://ceoscoredaily.com/page/view/2026101411460724843
+        updated_at: 2026-12-20
+      - url: https://etfshopping.com/stock/053300/company
+        updated_at: 2026-12-20
+website: https://www.kica.co.kr
+notes: "Korean certificate authority and e-signature provider (한국정보인증), listed company; Daou Technology is the largest shareholder per secondary sources."
+sources:
+  - url: https://www.kica.co.kr
+    updated_at: 2026-12-20

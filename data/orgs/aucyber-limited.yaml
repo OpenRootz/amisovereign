@@ -1,0 +1,20 @@
+id: aucyber-limited
+name: AUCyber Limited
+country: AU
+kind: company
+owners:
+  - org: 5g-networks-limited
+    share: "presumed majority (reported stake 68-90%, sources differ)"
+    certainty: presumed
+    sources:
+      - url: https://channellife.com.au/story/sovereign-cloud-rebrands-to-aucyber-launching-aucloud
+        updated_at: 2026-12-20
+      - url: https://aucyber.com.au/privacy-policy
+        updated_at: 2026-12-20
+website: https://aucyber.com.au
+notes: "ASX-listed (ASX: CYB), ABN 80 622 728 189; formerly Sovereign Cloud Holdings Limited, renamed in 2024 and operates the AUCyber and AUCloud brands. The privacy policy names AUCyber as one of three brands of the 5GN Group."
+sources:
+  - url: https://aucyber.com.au/
+    updated_at: 2026-12-20
+  - url: https://aucyber.com.au/privacy-policy
+    updated_at: 2026-12-20

@@ -1,0 +1,28 @@
+id: gohosting
+name: GoHosting
+categories: [hosting, servers]
+types: [web-hosting, servers]
+kind: service
+operator: gohosting
+website: https://www.gohosting.com.au
+description: Canberra-based hosting provider with managed and self-managed VPS, dedicated servers and colocation in Australian data centres.
+hosting: [AU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: hcf
+    service: GoHosting Pty Ltd - Cloud Service offering
+    scope: product
+    level: Strategic
+    sources:
+      - url: https://www.hostingcertification.gov.au/certified-service-providers
+        updated_at: 2026-11-18
+notes: "The site describes Australian Tier IV data centres and a Canberra colocation facility. The privacy policy states personal data collected by the company is stored in Australia."
+sources:
+  - url: https://www.gohosting.com.au
+    updated_at: 2026-12-20
+  - url: https://www.gohosting.com.au/privacy-policy
+    updated_at: 2026-12-20

@@ -1,0 +1,32 @@
+id: aioncloud
+name: AIONCLOUD
+brands: [AIONCLOUD Website Protection, MONITORAPP AIONCLOUD]
+categories: [cdn]
+types: [ddos-protection, cdn]
+kind: service
+operator: monitorapp
+website: https://www.monitorapp.com/en/products/aioncloud
+description: Cloud-based security service from MONITORAPP combining web application and API protection, DDoS mitigation, CDN and secure access (SSE).
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: csap
+    service: AIONCLOUD Website Protection
+    scope: edition
+    level: SaaS Standard
+    since: 2022-03-04
+    until: 2027-03-03
+    reference: CSAP-2022-003
+    sources:
+      - url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
+        updated_at: 2026-12-21
+notes: "The product page refers to a global edge infrastructure but names no data centre or storage locations, so hosting is not recorded. The register entry lists the company as 모니터랩."
+sources:
+  - url: https://www.monitorapp.com/en/products/aioncloud
+    updated_at: 2026-12-21
+  - url: https://www.monitorapp.com/en/company/privacy-policy
+    updated_at: 2026-12-21

@@ -1,0 +1,35 @@
+id: oodrive-board
+name: Oodrive Board
+
+categories: [legal]
+types: [board-portal]
+kind: service
+operator: oodrive
+website: https://www.oodrive.com/fr/produits/oodrive-board/
+description: French board portal for secure board and committee meetings.
+hosting: [FR]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: secnumcloud
+    service: "Oodrive_Board"
+    scope: product
+    since: 2026-11-10
+    until: 2028-01-25
+    reference: "4260"
+    sources:
+      - url: https://messervices.cyber.gouv.fr/visas/catalogue-produits-services-profils-de-protection-sites-certifies-qualifies-agrees-anssi.pdf
+        updated_at: 2026-12-20
+  - scheme: hds
+    service: "OODRIVE SAS: activities 2 (hardware), 3 (virtual infrastructure), 4 (hosting platform), 5 (administration and operation), 6 (backup)"
+    scope: part
+    sources:
+      - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+        updated_at: 2026-12-20
+notes: "The product page states the service is operated and hosted in France, on public or private cloud infrastructure qualified SecNumCloud 3.2. The page does not name the cloud providers."
+sources:
+  - url: https://www.oodrive.com/fr/produits/oodrive-board/
+    updated_at: 2026-12-20

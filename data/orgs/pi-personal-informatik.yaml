@@ -1,0 +1,15 @@
+id: pi-personal-informatik
+name: P&I Personal & Informatik AG
+country: DE
+kind: company
+owners:
+  - org: hg-capital
+    share: majority
+    sources:
+      - url: https://hgcapital.com/insights/hr-software-leader-p-and-i-secures-further-backing-from-hg/
+        updated_at: 2026-12-20
+website: https://www.pi-ag.com
+notes: "Wiesbaden HR software company. Hg states that it remains the majority shareholder after acquiring Permira's minority stake in March 2025."
+sources:
+  - url: https://www.pi-ag.com/impressum/
+    updated_at: 2026-12-20

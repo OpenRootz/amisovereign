@@ -1,0 +1,14 @@
+id: delos-cloud
+name: Delos Cloud GmbH
+country: DE
+kind: company
+owners:
+  - org: sap
+    share: "majority (stake not stated; Delos Cloud states it is a subsidiary of SAP SE)"
+website: https://www.deloscloud.de
+notes: "Founded in July 2022. Its own company page says Delos Cloud is a subsidiary of SAP SE. The commercial register entry is Amtsgericht Mannheim HRB 750748, seat Walldorf."
+sources:
+  - url: https://web.archive.org/web/20260712183310/https://www.deloscloud.de/impressum.html
+    updated_at: 2026-07-12
+  - url: https://web.archive.org/web/20261205004556/https://www.deloscloud.de/about-us.html
+    updated_at: 2026-12-05

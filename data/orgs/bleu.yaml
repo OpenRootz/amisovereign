@@ -1,0 +1,14 @@
+id: bleu
+name: Bleu
+country: FR
+kind: company
+owners:
+  - { org: orange, share: "50%" }
+  - { org: capgemini, share: "50%" }
+website: https://www.bleucloud.fr
+notes: "Joint venture of Orange and Capgemini, each with 50% of capital and voting rights per the European Commission merger filing. Microsoft is a technology partner and holds no stake. Legal form not stated in the cited sources."
+sources:
+  - url: https://ec.europa.eu/competition/mergers/cases1/202335/M_10855_9493372_745_3.pdf
+    updated_at: 2026-12-20
+  - url: https://www.bleucloud.fr/
+    updated_at: 2026-12-20

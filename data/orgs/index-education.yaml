@@ -1,0 +1,13 @@
+id: index-education
+name: Index Éducation
+country: FR
+kind: company
+website: https://www.index-education.com
+owners:
+  - { org: docaposte, share: "majority (stake not stated)" }
+notes: "Société par actions simplifiée registered in Créteil (RCS 384 351 599); its legal notice calls it a subsidiary of the Docaposte group. Docaposte bought the majority of the capital in December 2020 per press reports. Offices are in Marseille."
+sources:
+  - url: https://www.index-education.com/fr/mentions-legales.php
+    updated_at: 2026-12-20
+  - url: https://fr.wikipedia.org/wiki/Docaposte
+    updated_at: 2026-12-20

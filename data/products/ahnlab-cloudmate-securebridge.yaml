@@ -1,0 +1,29 @@
+id: ahnlab-cloudmate-securebridge
+name: SecureBridge
+brands: [AhnLab CloudMate SecureBridge, 시큐어브리지]
+categories: [security]
+kind: service
+operator: ahnlab-cloudmate
+website: https://www.ahnlabcloudmate.com
+description: Generative-AI security service from AhnLab CloudMate that protects data and blocks exposure of sensitive information when staff use AI.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: csap
+    service: "SecureBridge"
+    scope: edition
+    level: SaaS Standard
+    since: 2025-08-13
+    until: 2030-08-12
+    reference: CSAP-2025-029
+    sources:
+      - url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
+        updated_at: 2026-12-20
+notes: "The service pages name no storage location."
+sources:
+  - url: https://www.ahnlabcloudmate.com/
+    updated_at: 2026-12-20

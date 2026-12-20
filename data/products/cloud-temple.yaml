@@ -1,0 +1,45 @@
+id: cloud-temple
+name: Cloud Temple
+categories: [cloud]
+types: [cloud-platform]
+kind: service
+operator: cloud-temple
+website: https://www.cloud-temple.com
+description: French sovereign and trusted cloud provider with IaaS, PaaS and object storage offers.
+hosting: [FR]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: secnumcloud
+    service: PaaS Openshift
+    scope: part
+    since: 2025-05-30
+    until: 2028-05-30
+    reference: "919"
+    sources:
+      - url: https://messervices.cyber.gouv.fr/visas/catalogue-produits-services-profils-de-protection-sites-certifies-qualifies-agrees-anssi.pdf
+        updated_at: 2026-12-20
+  - scheme: secnumcloud
+    service: IAAS - Secure Temple (IaaS Vmware, IaaS Opensource, stockage objet S3, brique HSM-KMS, Baremetal, VPC, VMI)
+    scope: part
+    since: 2026-07-31
+    until: 2028-05-30
+    reference: "3389"
+    sources:
+      - url: https://messervices.cyber.gouv.fr/visas/catalogue-produits-services-profils-de-protection-sites-certifies-qualifies-agrees-anssi.pdf
+        updated_at: 2026-12-20
+  - scheme: hds
+    service: "CLOUD TEMPLE: activities 2 (hardware), 3 (virtual infrastructure), 4 (hosting platform), 5 (administration and operation), 6 (backup)"
+    scope: part
+    sources:
+      - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+        updated_at: 2026-12-20
+notes: "The health-data transparency page states storage location France for the hosting and backup activities, and names independent engineers in Tunisia as a subcontractor for administration, under standard contractual clauses. Other storage locations are not stated."
+sources:
+  - url: https://www.cloud-temple.com/transparence-sur-le-traitement-des-donnees-de-sante/
+    updated_at: 2026-12-20
+  - url: https://www.cloud-temple.com/mentions-legales/
+    updated_at: 2026-12-20

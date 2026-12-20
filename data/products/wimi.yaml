@@ -1,0 +1,46 @@
+id: wimi
+name: Wimi
+brands: [Wimi Teamwork]
+categories: [project-management, office]
+types: [project-management, office-suite]
+kind: service
+operator: cloud-solutions
+website: https://www.wimi-teamwork.com
+description: French collaboration suite with workspaces, tasks, chat, video calls, calendar and document co-editing.
+hosting: [FR]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: secnumcloud
+    service: "Wimi - Air times, Workboard, Espaces de travail, Communautés, Chat, Taches et gantt, Agenda (7 services)"
+    scope: part
+    since: 2026-05-18
+    until: 2029-05-19
+
+    sources:
+      - url: https://messervices.cyber.gouv.fr/visas/catalogue-produits-services-profils-de-protection-sites-certifies-qualifies-agrees-anssi.pdf
+        updated_at: 2026-12-20
+  - scheme: secnumcloud
+    service: "Wimi - Documents et co-édition"
+    scope: part
+    since: 2026-07-03
+    until: 2029-05-18
+    reference: "3110"
+    sources:
+      - url: https://messervices.cyber.gouv.fr/visas/catalogue-produits-services-profils-de-protection-sites-certifies-qualifies-agrees-anssi.pdf
+        updated_at: 2026-12-20
+  - scheme: hds
+    service: "CLOUD SOLUTIONS: all six hosting activities"
+    scope: part
+    sources:
+      - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+        updated_at: 2026-12-20
+notes: "The legal notice says the suite and all customer data are hosted in France in SecNumCloud-qualified data centres, or at a partner (Thales) for the Wimi Restricted edition. Shareholders of the operator are not stated in the cited sources."
+sources:
+  - url: https://www.wimi-teamwork.com/fr/mentions-legales
+    updated_at: 2026-12-20
+  - url: https://www.wimi-teamwork.com/fr/conformites/hds
+    updated_at: 2026-12-20

@@ -1,0 +1,32 @@
+id: lg-uplus-cloud-platform
+name: LG U+ Cloud Platform
+brands: [유플러스 클라우드 플랫폼]
+categories: [cloud]
+types: [cloud-platform]
+kind: service
+operator: lg-uplus
+website: https://www.lguplus.com/biz
+description: LG U+ Cloud Platform is LG Uplus's cloud infrastructure (IaaS) service for business and public customers in South Korea.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: csap
+    service: 유플러스 클라우드 플랫폼
+    scope: edition
+    level: IaaS
+    since: 2025-03-28
+    until: 2030-03-27
+    reference: CSAP-2025-011
+    sources:
+      - url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
+        updated_at: 2026-12-20
+notes: "LG Uplus describes its own data centres in Seoul and Gyeonggi (for example Gasan, Pyeongchon), but publishes no statement that customer data of this service is stored there, so hosting is not recorded. LG Uplus also holds a CSAP certificate for its identity service Alphakey (CSAP-2026-031, SaaS Standard)."
+sources:
+  - url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
+    updated_at: 2026-12-20
+  - url: https://www.lguplus.com/biz/solution/type/aidc
+    updated_at: 2026-12-20

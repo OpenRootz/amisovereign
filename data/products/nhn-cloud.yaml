@@ -1,0 +1,53 @@
+id: nhn-cloud
+name: NHN Cloud
+brands: [NHN Cloud, 엔에이치엔클라우드]
+categories: [cloud, servers]
+types: [cloud-platform, servers]
+kind: service
+operator: nhn-cloud-corp
+website: https://www.nhncloud.com
+description: South Korean cloud platform from NHN with compute, storage, databases, GPU and AI services.
+hosting: [KR, JP]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: csap
+    service: "NHN Cloud (public institutions)"
+    scope: edition
+    level: IaaS
+    since: 2022-12-13
+    until: 2027-12-12
+    reference: CSAP-2017-003
+    sources:
+      - url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
+        updated_at: 2026-12-20
+  - scheme: csap
+    service: "NHN Cloud (NCGN)"
+    scope: edition
+    level: IaaS
+    since: 2025-02-27
+    until: 2030-02-26
+    reference: CSAP-2025-006
+    sources:
+      - url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
+        updated_at: 2026-12-20
+  - scheme: csap
+    service: "NHN Cloud Virtual Desktop"
+    scope: part
+    level: DaaS
+    since: 2023-09-19
+    until: 2028-09-18
+    reference: CSAP-2023-028
+    sources:
+      - url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
+        updated_at: 2026-12-20
+notes: "The NHN Cloud region guide lists regions in Korea (Pangyo, Pyeongchon, Gwangju) and Japan (Tokyo); services differ by region."
+sources:
+  - url: https://docs.nhncloud.com/en/nhncloud/en/region-guide/
+    updated_at: 2026-12-20
+  - url: https://company.nhncloud.com/about
+    updated_at: 2026-12-20

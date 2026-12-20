@@ -1,0 +1,40 @@
+id: gabia-cloud
+name: Gabia Cloud
+brands: [g-cloud, 가비아 클라우드]
+categories: [cloud, servers]
+types: [cloud-platform, servers]
+kind: service
+operator: gabia
+website: https://cloud.gabia.com
+description: Cloud servers and virtual desktops from the Korean hosting and domain company Gabia, with a dedicated public-sector cloud.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: csap
+    service: "Gabia cloud for public institutions"
+    scope: edition
+    level: IaaS
+    since: 2022-05-11
+    until: 2027-05-10
+    reference: CSAP-2017-002
+    sources:
+      - url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
+        updated_at: 2026-12-20
+  - scheme: csap
+    service: "DaaS service for public institutions"
+    scope: edition
+    level: DaaS
+    since: 2023-01-19
+    until: 2028-01-18
+    reference: CSAP-2023-003
+    sources:
+      - url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
+        updated_at: 2026-12-20
+notes: "No Gabia page opened states where customer data is stored."
+sources:
+  - url: https://www.gabia.com/
+    updated_at: 2026-12-20

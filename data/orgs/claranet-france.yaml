@@ -1,0 +1,16 @@
+id: claranet-france
+name: Claranet SAS
+country: FR
+kind: company
+owners:
+  - org: claranet-group
+    share: "presumed 100% (French site names Claranet Group Limited as its host and publishes the group's pages)"
+    certainty: presumed
+    sources:
+      - url: https://www.claranet.com/fr/mentions-legales/
+        updated_at: 2026-12-20
+website: https://www.claranet.com/fr/
+notes: French operating company of the Claranet group, registered in Rennes (Cesson-Sevigne).
+sources:
+  - url: https://www.claranet.com/fr/mentions-legales/
+    updated_at: 2026-12-20

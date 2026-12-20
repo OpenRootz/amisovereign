@@ -1,0 +1,35 @@
+id: cegedim-sante
+name: Cegedim Santé
+brands: [Maiia, Mon Logiciel Médical, Crossway, Médimust, MédiClick, Veasy, Simply Vitale]
+categories: [healthcare]
+types: [medical-records, patient-booking]
+kind: service
+operator: cegedim-sante
+website: https://www.cegedim-sante.com
+description: French practice-management software and online services for doctors, physiotherapists, midwives, nurses and health centres (Maiia, Mon Logiciel Médical, Crossway and others), hosted in France.
+hosting: [FR]
+dependencies:
+  - org: cegedim
+    role: hosting
+    data: content
+    notes: "Hosting is by cegedim.cloud, a Cegedim Group company (RCS 790 173 066)."
+    sources:
+      - url: https://www.cegedim-sante.com/hebergement-des-donnees/
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: hds
+    service: "CEGEDIM SANTE: hosting activities 1 to 5"
+    scope: part
+    sources:
+      - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+        updated_at: 2026-12-20
+notes: "The hosting page states that data processed in Cegedim Santé solutions is hosted in France at cegedim.cloud. It does not name which products the HDS certificate covers. It lists a support subsidiary in Morocco with view-only remote access, and sub-processors per solution, some outside the EEA, in each solution's privacy policy."
+sources:
+  - url: https://www.cegedim-sante.com/hebergement-des-donnees/
+    updated_at: 2026-12-20
+  - url: https://www.cegedim-sante.com/mentions-legales-cegedim-sante/
+    updated_at: 2026-12-20

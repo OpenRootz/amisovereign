@@ -1,0 +1,26 @@
+id: secure-collaboration
+name: Secure Collaboration
+categories: [cloud]
+types: [managed-cloud]
+kind: service
+operator: secure-collaboration
+website: https://www.securecollaboration.com.au
+description: Fully managed platform-as-a-service cloud for Australian government agencies, run from dual Sydney and Canberra sites.
+hosting: [AU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: hcf
+    service: Secure Collaboration - Cloud Service offering
+    scope: product
+    level: Strategic
+    sources:
+      - url: https://www.hostingcertification.gov.au/certified-service-providers
+        updated_at: 2026-11-18
+notes: "The site describes ISM-compliant managed cloud with dual sites in Sydney and Canberra behind two ASD-certified gateways, and states it is certified Strategic. Macquarie Government is named as partner for the certified internet gateway."
+sources:
+  - url: https://www.securecollaboration.com.au/
+    updated_at: 2026-12-20

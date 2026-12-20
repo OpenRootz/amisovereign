@@ -1,0 +1,15 @@
+id: docaposte
+name: Docaposte
+country: FR
+kind: company
+website: https://www.docaposte.com
+owners:
+  - org: la-poste
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://www.docaposte.com/mentions-legales
+        updated_at: 2026-12-20
+notes: "Société par actions simplifiée with a share capital of 90 million euros, registered in Créteil (RCS 493 376 008). Its legal notice describes it as a subsidiary of the La Poste Group."
+sources:
+  - url: https://www.docaposte.com/mentions-legales
+    updated_at: 2026-12-20

@@ -1,0 +1,28 @@
+id: vault-cloud
+name: Vault Cloud
+categories: [cloud]
+types: [managed-cloud]
+kind: service
+operator: vault-systems
+website: https://vaultcloud.com.au
+description: Australian sovereign cloud (IaaS) for government, defence and critical infrastructure customers, assessed for PROTECTED and SECRET security controls.
+hosting: [AU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: hcf
+    service: Vault Cloud - Government Cloud Service offering (Australia)
+    scope: product
+    level: Strategic
+    sources:
+      - url: https://www.hostingcertification.gov.au/certified-service-providers
+        updated_at: 2026-12-21
+notes: "The government page describes Australian sovereign data centres, without naming sites."
+sources:
+  - url: https://vaultcloud.com.au/government/
+    updated_at: 2026-12-21
+  - url: https://vaultcloud.com.au/privacy-policy/
+    updated_at: 2026-12-21

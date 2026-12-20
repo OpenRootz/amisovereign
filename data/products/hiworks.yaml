@@ -1,0 +1,30 @@
+id: hiworks
+name: Hiworks
+brands: [하이웍스, Gabia Hiworks]
+categories: [mailbox]
+types: [business-email]
+kind: service
+operator: gabia
+website: https://www.hiworks.com
+description: Korean business mail and groupware service from Gabia.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: csap
+    service: "Hiworks public mail"
+    scope: edition
+    level: SaaS Simplified
+    since: 2025-04-07
+    until: 2030-04-06
+    reference: CSAP-2022-007
+    sources:
+      - url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
+        updated_at: 2026-12-20
+notes: "No Hiworks page opened states where mail data is stored."
+sources:
+  - url: https://main.hiworks.com/
+    updated_at: 2026-12-20

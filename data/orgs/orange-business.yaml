@@ -1,0 +1,13 @@
+id: orange-business
+name: Orange Business
+country: FR
+kind: company
+owners:
+  - { org: orange, share: "majority (stake not stated)" }
+website: https://www.orange-business.com
+notes: "Orange's business services arm, formerly Orange Business Services (renamed in February 2023 per Wikipedia). Headquartered in Paris. Legal form not stated in the cited sources."
+sources:
+  - url: https://en.wikipedia.org/wiki/Orange_S.A.
+    updated_at: 2026-12-20
+  - url: https://newsroom.orange.com/strengthening-digital-trust-orange-business-receives-secnumcloud-qualification-europes-strictest-security-standard-for-cloud-avenue-secnum?lang=eng
+    updated_at: 2026-12-20

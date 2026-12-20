@@ -1,0 +1,13 @@
+id: cegedim
+name: Cegedim SA
+country: FR
+kind: company
+website: https://www.cegedim.com
+owners:
+  - { org: fcb, share: "61.69%" }
+notes: "Listed on Euronext Paris. FCB holds 61.69% of the capital and 75.21% of the voting rights as of 30 November 2026 per the group's shareholding page. cegedim.cloud is described as a Cegedim Group subsidiary."
+sources:
+  - url: https://www.cegedim.com/finance/share/Pages/shareholding.aspx
+    updated_at: 2026-12-20
+  - url: https://cegedim.cloud/en/about-us/
+    updated_at: 2026-12-20

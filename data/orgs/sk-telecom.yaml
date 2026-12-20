@@ -1,0 +1,18 @@
+id: sk-telecom
+name: SK Telecom Co., Ltd.
+country: KR
+kind: company
+owners:
+  - org: sk-inc
+    share: "presumed majority (SK Inc. is the largest shareholder with 30.01 percent as of April 2023 and the group parent)"
+    certainty: presumed
+    sources:
+      - url: https://en.wikipedia.org/wiki/SK_Telecom
+        updated_at: 2026-12-20
+website: https://www.sktelecom.com
+notes: "Listed on the Korea Exchange and the NYSE. The SK Enterprise website footer names SK TELECOM CO., LTD."
+sources:
+  - url: https://www.sktenterprise.com
+    updated_at: 2026-12-20
+  - url: https://en.wikipedia.org/wiki/SK_Telecom
+    updated_at: 2026-12-20

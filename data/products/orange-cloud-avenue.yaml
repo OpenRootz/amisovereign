@@ -1,0 +1,45 @@
+id: orange-cloud-avenue
+name: Cloud Avenue
+brands: [Orange Cloud Avenue, Cloud Avenue SecNum]
+categories: [cloud]
+types: [cloud-platform]
+kind: service
+operator: orange-business
+website: https://www.orange-business.com/fr/solutions/cloud/cloud-avenue
+description: Orange Business cloud platform with a SecNumCloud-qualified IaaS edition.
+hosting: [FR, DE, "NO", SE]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: secnumcloud
+    service: Cloud Avenue SecNum
+    scope: part
+    since: 2025-07-11
+    until: 2028-07-11
+    reference: "1147"
+    sources:
+      - url: https://messervices.cyber.gouv.fr/visas/catalogue-produits-services-profils-de-protection-sites-certifies-qualifies-agrees-anssi.pdf
+        updated_at: 2026-12-20
+  - scheme: secnumcloud
+    service: Cloud Avenue Secnum Dynamic
+    scope: part
+    since: 2026-09-22
+    until: 2029-09-22
+    reference: "4111"
+    sources:
+      - url: https://messervices.cyber.gouv.fr/visas/catalogue-produits-services-profils-de-protection-sites-certifies-qualifies-agrees-anssi.pdf
+        updated_at: 2026-12-20
+  - scheme: hds
+    service: "ORANGE BUSINESS SERVICES: all six hosting activities"
+    scope: part
+    sources:
+      - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+        updated_at: 2026-12-20
+notes: "Orange says the SecNumCloud-qualified IaaS runs in its Grenoble data centre in France, and that Cloud Avenue infrastructure is in France, Germany, Norway and Sweden. The register lists the provider as Orange Business Services."
+sources:
+  - url: https://newsroom.orange.com/strengthening-digital-trust-orange-business-receives-secnumcloud-qualification-europes-strictest-security-standard-for-cloud-avenue-secnum?lang=eng
+    updated_at: 2026-12-20

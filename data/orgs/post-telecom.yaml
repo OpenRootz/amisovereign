@@ -1,0 +1,13 @@
+id: post-telecom
+name: POST Telecom S.A.
+country: LU
+kind: company
+owners:
+  - { org: post-luxembourg, share: "100%" }
+website: https://www.deep.eu
+notes: "RCS Luxembourg B43290, registered office 1 rue Emile Bian, L-1235 Luxembourg; operates the DEEP cloud brand. Wikipedia lists it as a wholly owned subsidiary of POST Luxembourg."
+sources:
+  - url: https://www.deep.eu/en/lux/infos/mentions-legales
+    updated_at: 2026-12-20
+  - url: https://en.wikipedia.org/wiki/Post_Luxembourg
+    updated_at: 2026-12-20
