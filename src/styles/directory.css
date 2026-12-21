@@ -1,0 +1,660 @@
+/* The directory on the homepage, tool cards and verdict lights. */
+
+/* ---------- Directory ---------- */
+.dir-toolbar {
+  display: flex;
+  gap: 0.7rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.search {
+  position: relative;
+  flex: 1 1 20rem;
+}
+.search svg {
+  position: absolute;
+  left: 0.85rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--muted);
+  pointer-events: none;
+}
+.search input {
+  width: 100%;
+  padding: 0.7rem 1rem 0.7rem 2.6rem;
+  font-size: 1rem;
+  border-radius: 12px;
+}
+.dir-toolbar-right {
+  display: flex;
+  gap: 0.5rem;
+  min-width: 0;
+}
+@media (max-width: 56rem) {
+  .dir-toolbar-right {
+    flex: 1 1 100%;
+  }
+  .dir-toolbar-right .select-wrap {
+    flex: 1;
+    min-width: 0;
+  }
+  .dir-toolbar-right select {
+    width: 100%;
+  }
+}
+.dir-toolbar-right select {
+  padding-top: 0.6rem;
+  padding-bottom: 0.6rem;
+  border-radius: 12px;
+}
+.filter-toggle {
+  display: none;
+  border-radius: 12px;
+  padding-top: 0.6rem;
+  padding-bottom: 0.6rem;
+}
+.filter-count {
+  display: inline-grid;
+  place-items: center;
+  min-width: 1.3rem;
+  height: 1.3rem;
+  padding: 0 0.3rem;
+  border-radius: 99px;
+  background: var(--text);
+  color: var(--bg);
+  font-size: 0.75rem;
+}
+
+.dir-body {
+  display: grid;
+  grid-template-columns: 17.5rem minmax(0, 1fr);
+  gap: 2.5rem;
+  align-items: start;
+  margin-top: 1.4rem;
+}
+/* Not sticky: the filters are taller than most screens and must never be clipped. */
+.filters {
+  display: grid;
+  gap: 1.3rem;
+}
+.filters fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.15rem;
+}
+.filters legend {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 0.45rem;
+  padding: 0;
+}
+.opt {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.9rem;
+  line-height: 1.35;
+  padding: 0.3rem 0.4rem;
+  margin: 0 -0.4rem;
+  border-radius: 7px;
+  cursor: pointer;
+  color: var(--text-2);
+}
+.opt:hover {
+  background: var(--bg-soft);
+  color: var(--text);
+}
+.opt:has(input:checked) {
+  color: var(--text);
+  font-weight: 550;
+}
+.filters-note {
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin: 0.3rem 0 0;
+}
+.filters.no-perspective .perspective-checks .opt {
+  color: var(--muted);
+}
+/* Dimmed until a perspective is picked; the text keeps readable contrast. */
+.filters.no-perspective .perspective-checks .opt input {
+  opacity: 0.5;
+}
+.filters.no-perspective .perspective-checks .filters-note {
+  color: var(--partial);
+}
+.filters .reset {
+  justify-self: start;
+}
+.filters-head,
+.filters-foot {
+  display: none;
+}
+.btn-primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-text);
+}
+.btn-primary:hover {
+  background: color-mix(in srgb, var(--accent) 88%, var(--text));
+}
+.filters .select-wrap {
+  display: flex;
+  margin-bottom: 0.35rem;
+}
+.filters .select-wrap select {
+  width: 100%;
+  min-width: 0;
+}
+.opt:has(input:disabled) {
+  opacity: 0.5;
+  cursor: default;
+}
+
+/* Category tree: chevron | checkbox | name | count, counts in one right-aligned column. */
+.cat-tree ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.cat-row {
+  display: flex;
+  align-items: flex-start;
+}
+.cat-tree .opt {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  align-items: flex-start;
+  gap: 0.55rem;
+  padding: 0.3rem 0.4rem;
+  font-size: 0.9rem;
+  line-height: 1.35;
+}
+.cat-tree .opt input {
+  margin-top: 0.1rem;
+}
+.cat-tree .opt:has(input:checked) {
+  font-weight: inherit;
+}
+.cat-group > .cat-row .opt {
+  color: var(--text);
+  font-weight: 500;
+}
+.opt-name {
+  flex: 1;
+  min-width: 0;
+}
+.opt-count {
+  flex: none;
+  min-width: 2ch;
+  text-align: right;
+  font-size: 0.78rem;
+  line-height: 1.7;
+  color: var(--muted);
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}
+.cat-expand {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: 1.5rem;
+  height: 1.85rem;
+  margin-left: -0.35rem;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+}
+.cat-expand:hover {
+  background: var(--bg-soft);
+  color: var(--text);
+}
+.cat-expand svg {
+  width: 15px;
+  height: 15px;
+  transition: transform 0.15s;
+}
+.cat-expand[aria-expanded='true'] svg {
+  transform: rotate(90deg);
+}
+.cat-items {
+  margin: 0 0 0.3rem 1.15rem !important;
+}
+.cat-items .opt {
+  font-size: 0.86rem;
+}
+/* Categories without subcategories keep their checkbox in line with those that have a chevron. */
+.cat-expand-space {
+  flex: none;
+  width: 1.5rem;
+  margin-left: -0.35rem;
+}
+.cat-subs {
+  margin-left: 1.15rem !important;
+}
+.cat-subs .opt {
+  font-size: 0.83rem;
+}
+
+.active-cats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 1rem 0 0;
+}
+.cat-tag {
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 32px;
+  padding: 0 0.5rem 0 0.75rem;
+  border-radius: 99px;
+  border: 1px solid var(--accent);
+  background: var(--accent-soft);
+  color: var(--text);
+  cursor: pointer;
+}
+.cat-tag svg {
+  width: 14px;
+  height: 14px;
+  color: var(--muted);
+}
+.cat-tag:hover svg {
+  color: var(--text);
+}
+
+.result-count {
+  margin: 0 0 0.8rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+  font-weight: 500;
+}
+.empty,
+.load-error {
+  text-align: center;
+  padding: 3rem 1rem;
+  border: 1px dashed var(--line-strong);
+  border-radius: var(--radius);
+}
+.load-error {
+  margin-bottom: 1.2rem;
+  padding: 1.4rem 1rem;
+}
+.more {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 2.4rem 0 0;
+}
+.more-status {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+.more-bar {
+  width: 12rem;
+  height: 3px;
+  border-radius: 99px;
+  background: var(--line);
+  overflow: hidden;
+}
+.more-bar svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+/* The bars are SVG: their width is an attribute, so the content security policy needs no inline styles. */
+.more-bar rect {
+  fill: var(--accent);
+  transition: width 0.2s;
+}
+.more-btn {
+  min-width: 15rem;
+  background: var(--surface);
+  border-color: var(--line-strong);
+}
+.more-btn:hover {
+  border-color: var(--muted);
+}
+.more-btn svg {
+  width: 16px;
+  height: 16px;
+  color: var(--muted);
+}
+
+.az-index {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.3rem;
+  margin: 1rem 0 1.5rem;
+  font-weight: 500;
+}
+.az-index a {
+  display: grid;
+  place-items: center;
+  min-width: 28px;
+  min-height: 28px;
+}
+.az-group h2 {
+  margin: 1.6rem 0 0.5rem;
+}
+.az-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  columns: 16rem;
+  column-gap: 2rem;
+}
+.az-list li {
+  padding: 0.15rem 0;
+  break-inside: avoid;
+}
+
+@media (max-width: 56rem) {
+  .dir-body {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .filter-toggle {
+    display: inline-flex;
+  }
+  .filters {
+    display: none;
+  }
+  .filters.open {
+    position: fixed;
+    inset: 0;
+    max-height: none;
+    z-index: 40;
+    display: grid;
+    align-content: start;
+    gap: 1.3rem;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    background: var(--bg);
+    padding: 0 var(--gutter);
+  }
+  .filters-head {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 calc(-1 * var(--gutter));
+    padding: 12px var(--gutter);
+    background: var(--bg);
+    border-bottom: 1px solid var(--line);
+  }
+  .filters-head h2 {
+    margin: 0;
+    font-size: 21px;
+  }
+  .filters-foot {
+    display: block;
+    position: sticky;
+    bottom: 0;
+    margin: 0 calc(-1 * var(--gutter));
+    padding: 12px var(--gutter) calc(12px + env(safe-area-inset-bottom));
+    background: var(--bg);
+    border-top: 1px solid var(--line);
+  }
+  .filters-foot .btn {
+    width: 100%;
+    min-height: 52px;
+    font-size: 17px;
+  }
+  :root.filters-open {
+    overflow: hidden;
+  }
+}
+
+/* Search, filters and sorting run in the browser; without JavaScript the A–Z list is linked below the cards. */
+:root:not([data-js]) :is(.dir-toolbar, .filters) {
+  display: none;
+}
+:root:not([data-js]) .dir-body {
+  grid-template-columns: 1fr;
+}
+
+/* ---------- Cards ---------- */
+.cards {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1.1rem;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 18.5rem), 1fr));
+}
+.card {
+  position: relative;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.25rem 1.3rem 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  transition: border-color 0.15s;
+}
+.card:hover {
+  border-color: var(--muted);
+}
+.card:focus-within {
+  border-color: var(--accent);
+}
+.card-top {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+.card-title {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.card-title a {
+  color: var(--text);
+  text-decoration: none;
+}
+.card-title a::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius);
+}
+.card-title a:focus-visible {
+  outline: none;
+}
+.card-badges {
+  display: flex;
+  gap: 0.3rem;
+  flex-wrap: wrap;
+}
+.card-brands {
+  margin: -0.3rem 0 0;
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+.card-addon,
+.product-addon {
+  margin: -0.3rem 0 0;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+.product-addon {
+  margin: 0.3rem 0 0;
+  font-size: 0.9rem;
+}
+.tag {
+  font-size: 0.75rem;
+  font-weight: 500;
+  padding: 0.1rem 0.5rem;
+  border-radius: 6px;
+  white-space: nowrap;
+  border: 1px solid var(--line-strong);
+  color: var(--muted);
+}
+.card-facts {
+  margin: 0;
+  display: grid;
+  gap: 0.3rem;
+  font-size: 0.88rem;
+}
+.card-facts > div {
+  display: grid;
+  grid-template-columns: 4.3rem 1fr;
+  gap: 0.5rem;
+}
+.card-facts dt {
+  color: var(--muted);
+}
+.card-facts dd {
+  margin: 0;
+  color: var(--text-2);
+  overflow-wrap: anywhere;
+}
+.flag-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  margin-right: 0.35rem;
+  font-variant-numeric: tabular-nums;
+}
+.flag-chip > span:first-child {
+  font-family: var(--flag);
+}
+.card-cats {
+  margin: auto 0 0;
+  padding-top: 0.7rem;
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 0.8rem;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+/* ---------- Verdict lights ---------- */
+.lights {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.3rem;
+}
+.light {
+  display: flex;
+  align-items: center;
+  gap: 0.28rem;
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 0.28rem 0.32rem;
+  border-radius: 7px;
+  color: var(--text-2);
+  white-space: nowrap;
+  overflow: hidden;
+  position: relative;
+  z-index: 1;
+}
+.light .label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.icon {
+  display: inline-grid;
+  place-items: center;
+  width: 1.05rem;
+  height: 1.05rem;
+  border-radius: 50%;
+  font-weight: 700;
+  font-size: 0.66rem;
+  flex: none;
+}
+
+[data-light] {
+  --state: var(--line-strong);
+}
+[data-light='good'] {
+  --state: var(--good);
+}
+[data-light='partial'] {
+  --state: var(--partial);
+}
+[data-light='bad'] {
+  --state: var(--bad);
+}
+[data-light='self'] {
+  --state: var(--self);
+}
+[data-light='unknown'] {
+  --state: var(--neutral);
+}
+[data-light] .icon {
+  color: var(--state);
+  background: color-mix(in srgb, var(--state) 14%, transparent);
+}
+
+.host-verdict {
+  margin-top: 1rem;
+}
+.host-verdict-head {
+  margin: 0 0 0.4rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+.host-verdict .lights {
+  grid-template-columns: repeat(auto-fill, minmax(7.5rem, 1fr));
+}
+.verdicts {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
+  gap: 0.7rem;
+}
+.verdict {
+  border-radius: var(--radius);
+  padding: 1rem 1.1rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+.verdict-head {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+.verdict .icon {
+  width: 1.5rem;
+  height: 1.5rem;
+  font-size: 0.85rem;
+}
+.verdict .label {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+.verdict .word {
+  margin-left: auto;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--state);
+}
+.verdict .reason {
+  margin: 0.5rem 0 0;
+  color: var(--text-2);
+  font-size: 0.9rem;
+  line-height: 1.45;
+  min-height: 1.45em;
+}
+.verdict[data-light='pending'] .reason {
+  color: var(--muted);
+}

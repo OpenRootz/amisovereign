@@ -1,0 +1,143 @@
+/* Law, sanctions and prose pages, provenance, and small parts shared by several pages. */
+
+/* ---------- Laws / sanctions / prose pages ---------- */
+.laws > li h2 {
+  margin: 0;
+  font-size: 1.1rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3rem 0.7rem;
+}
+.laws > li p {
+  font-size: 0.94rem;
+}
+.laws > li p.muted {
+  font-size: 0.86rem;
+}
+main > h2 {
+  margin-top: 2.6rem;
+}
+.lead + .laws {
+  margin-top: 1.6rem;
+}
+.laws > li::before {
+  content: '';
+  position: absolute;
+  left: -1px;
+  top: 0.7rem;
+  bottom: 0.7rem;
+  width: 3px;
+  border-radius: 3px;
+  background: transparent;
+}
+main > h1:first-child {
+  margin-top: 2.2rem;
+}
+
+.prose {
+  max-width: 40em;
+  padding-top: 0.6rem;
+  font-size: 18px;
+  line-height: 1.65;
+}
+.prose h2 {
+  margin-top: 1.8em;
+  font-size: 28px;
+}
+.prose ul,
+.prose ol {
+  padding-left: 1.4em;
+}
+.prose li {
+  margin: 0.35em 0;
+}
+.prose dl {
+  display: grid;
+  gap: 0.2rem;
+}
+.prose dt {
+  font-weight: 600;
+  margin-top: 0.9rem;
+}
+.prose dd {
+  margin-left: 0;
+  color: var(--text-2);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+  }
+}
+
+/* Card verdicts: plain labels sized to their content. */
+.card .lights {
+  grid-template-columns: repeat(3, max-content);
+  gap: 0.45rem 1.4rem;
+}
+.card .light {
+  padding: 0;
+  overflow: visible;
+}
+
+/* Provenance: when and from what a page was compiled. */
+.provenance {
+  font-size: 0.86rem;
+  color: var(--muted);
+  margin: 0.9rem 0 0;
+}
+.provenance a {
+  color: inherit;
+}
+/* Shown by the page script when the record's newest source is older than STALE_MONTHS (freshness.ts). */
+.stale-note {
+  font-size: 0.86rem;
+  color: var(--partial);
+  background: var(--partial-bg);
+  border-radius: var(--radius-sm);
+  padding: 0.5rem 0.75rem;
+  margin: 0.6rem 0 0;
+}
+.stale-note a {
+  color: inherit;
+}
+.tag-stale {
+  color: var(--partial);
+  border-color: currentColor;
+}
+.side-note {
+  margin: -0.4rem 0 0.9rem;
+  line-height: 1.45;
+}
+
+/* Small print that opens on request */
+.dep-details {
+  font-size: 0.86rem;
+}
+.dep-details summary {
+  cursor: pointer;
+  color: var(--muted);
+  font-weight: 500;
+  width: fit-content;
+}
+.dep-details summary:hover {
+  color: var(--accent);
+}
+
+/* The record in a few sentences at the top of a tool page (inShort in src/lib/faq.ts). */
+.in-short {
+  max-width: 46rem;
+  margin: 0.9rem 0 0;
+  line-height: 1.6;
+}
+/* "Cite this page" (Cite.astro) */
+.cite {
+  max-width: 46rem;
+  margin: 2.2rem 0 0;
+  font-size: 0.86rem;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
