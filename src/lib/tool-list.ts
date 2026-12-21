@@ -57,4 +57,4 @@ export function deleteTools() {
 
 /** The same tools, in any order? */
 export const sameTools = (a: ToolList, b: ToolList) =>
-  a.tools.length === b.tools.length && a.tools.every((id) => b.tools.includes(id));
+  a.tools.length === b.tools.length && new Set(a.tools).isSubsetOf(new Set(b.tools));

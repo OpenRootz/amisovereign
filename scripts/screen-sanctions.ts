@@ -13,10 +13,10 @@
 // Reviewed false positives go into `screening_cleared:` on the org so they stop showing up.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { XMLParser } from 'fast-xml-parser';
 import { loadDataset } from '../src/lib/load.ts';
 import type { SanctionRegime } from '../src/lib/types.ts';
-import { match, type Entry, type Source } from './match-names.ts';
+import { candidatesIn, match, type Entry, type Source } from './match-names.ts';
+import { ch, complete, eu, ofac, opensanctions, uk, un } from './sanctions-lists.ts';
 
 const CACHE = join(process.cwd(), '.cache', 'sanctions');
 const OFFLINE = process.argv.includes('--offline');
@@ -68,188 +68,9 @@ async function file(name: string): Promise<string> {
   return readFileSync(path, 'utf8').replace(/^\uFEFF/, '');
 }
 
-/** RFC 4180 CSV (quoted fields may contain delimiters and newlines). */
-function parseCsv(text: string): string[][] {
-  const rows: string[][] = [];
-  let row: string[] = [];
-  let field = '';
-  let quoted = false;
-  for (let i = 0; i < text.length; i++) {
-    const c = text[i];
-    if (quoted) {
-      if (c === '"' && text[i + 1] === '"') {
-        field += '"';
-        i++;
-      } else if (c === '"') quoted = false;
-      else field += c;
-    } else if (c === '"') quoted = true;
-    else if (c === ',') {
-      row.push(field);
-      field = '';
-    } else if (c === '\n' || c === '\r') {
-      if (c === '\r' && text[i + 1] === '\n') i++;
-      row.push(field);
-      rows.push(row);
-      row = [];
-      field = '';
-    } else field += c;
-  }
-  if (field || row.length) {
-    row.push(field);
-    rows.push(row);
-  }
-  return rows;
-}
-
-/**
- * Rows as objects with the given keys, read from the columns with the given titles. Fails if a title is missing:
- * a renamed column would otherwise look like a list without matches.
- */
-function records<K extends string>([header = [], ...rows]: string[][], columns: Record<K, string>) {
-  const index = (Object.entries(columns) as [K, string][]).map(([key, title]) => {
-    const i = header.indexOf(title);
-    if (i < 0) throw new Error(`Column "${title}" not found; has the format of the list changed?`);
-    return [key, i] as const;
-  });
-  return rows.map((r) => Object.fromEntries(index.map(([key, i]) => [key, r[i] ?? ''])) as Record<K, string>);
-}
-
 /** OpenSanctions "targets.simple.csv" export of one dataset, cached as os-<dataset>.csv. */
 const osUrl = (name: string) =>
   `https://data.opensanctions.org/datasets/latest/${name.replace(/^os-|\.csv$/g, '')}/targets.simple.csv`;
-
-const clean = (s: string | undefined) => (s ?? '').trim().replace(/^-0-$/, '');
-const asArray = <T>(x: T | T[] | undefined): T[] => (x === undefined ? [] : Array.isArray(x) ? x : [x]);
-
-async function ofac(): Promise<Entry[]> {
-  const aliases = new Map<string, string[]>();
-  for (const [id, , , alias] of parseCsv(await file('ofac-alt.csv'))) {
-    if (id === undefined || alias === undefined) continue;
-    aliases.set(id, [...(aliases.get(id) ?? []), clean(alias)]);
-  }
-  return parseCsv(await file('ofac-sdn.csv')).flatMap(([id, name, type, program]) =>
-    // empty type = entity (not individual, vessel, aircraft)
-    id === undefined || program === undefined || clean(type) !== ''
-      ? []
-      : [
-          {
-            source: 'ofac-sdn' as const,
-            name: clean(name),
-            aliases: aliases.get(id) ?? [],
-            reference: id,
-            program: clean(program),
-          },
-        ],
-  );
-}
-
-async function uk(): Promise<Entry[]> {
-  // first line is "Report Date: …"
-  const rows = records(parseCsv(await file('uk.csv')).slice(1), {
-    id: 'Unique ID',
-    name: 'Name 6',
-    nonLatin: 'Name non-latin script',
-    type: 'Designation Type',
-    program: 'Regime Name',
-    since: 'Date Designated',
-  });
-  const byId = new Map<string, Entry>();
-  for (const { id, name, nonLatin, type, program, since } of rows) {
-    if (type !== 'Entity' || !name) continue;
-    const others = nonLatin ? [nonLatin] : [];
-    const e = byId.get(id);
-    if (e) e.aliases.push(name, ...others);
-    else byId.set(id, { source: 'uk', name, aliases: others, reference: id, program, since });
-  }
-  return [...byId.values()];
-}
-
-async function opensanctions(regime: SanctionRegime): Promise<Entry[]> {
-  const rows = records(parseCsv(await file(`os-${regime.dataset}.csv`)), {
-    id: 'id',
-    schema: 'schema',
-    name: 'name',
-    aliases: 'aliases',
-    ids: 'identifiers',
-    sanctions: 'sanctions',
-    first: 'first_seen',
-  });
-  return rows
-    .filter((r) => r.schema !== 'Person' && r.name)
-    .filter((r) => !regime.filter || r.sanctions.includes(regime.filter))
-    .map((r) => ({
-      source: 'opensanctions' as const,
-      regime: regime.id,
-      name: r.name,
-      aliases: r.aliases ? r.aliases.split(';') : [],
-      ids: r.ids.split(/[;\s]+/).filter((x) => /\d{6,}/.test(x)),
-      reference: r.id,
-      program: r.sanctions.split(';')[0]?.slice(0, 120),
-      since: r.first.slice(0, 10),
-    }));
-}
-
-/* eslint-disable @typescript-eslint/no-explicit-any -- the parsed XML has no types */
-const xml = new XMLParser({ ignoreAttributes: false, attributeNamePrefix: '@', textNodeName: '#text' });
-
-async function un(): Promise<Entry[]> {
-  const doc = xml.parse(await file('un.xml'));
-  return asArray(doc.CONSOLIDATED_LIST?.ENTITIES?.ENTITY).map((e: any) => ({
-    source: 'un-xml' as const,
-    name: String(e.FIRST_NAME ?? ''),
-    aliases: asArray(e.ENTITY_ALIAS)
-      .map((a: any) => String(a.ALIAS_NAME ?? ''))
-      .filter(Boolean),
-    reference: String(e.REFERENCE_NUMBER ?? ''),
-    program: String(e.UN_LIST_TYPE ?? ''),
-    since: String(e.LISTED_ON ?? ''),
-  }));
-}
-
-async function eu(): Promise<Entry[]> {
-  const doc = xml.parse(await file('eu.xml'));
-  const entities = asArray(doc.export?.sanctionEntity);
-  if (entities.length === 0) throw new Error('eu.xml: no entries found; has the format of the list changed?');
-  console.log(`EU list of ${String(doc.export['@generationDate']).slice(0, 10)}`);
-  return entities.flatMap((e: any) => {
-    const [name, ...aliases] = asArray(e.nameAlias)
-      .map((n: any) => String(n['@wholeName'] ?? ''))
-      .filter(Boolean);
-    if (e.subjectType?.['@code'] !== 'enterprise' || name === undefined) return [];
-    const [regulation] = asArray(e.regulation) as any[];
-    return [
-      {
-        source: 'eu-fsf' as const,
-        name,
-        aliases,
-        reference: String(e['@euReferenceNumber']),
-        program: regulation?.['@programme'],
-        since: regulation?.['@publicationDate'],
-      },
-    ];
-  });
-}
-
-async function ch(): Promise<Entry[]> {
-  const doc = xml.parse(await file('ch.xml'));
-  const text = (v: any): string[] =>
-    asArray(v).flatMap((x: any) => (typeof x === 'object' ? [x['#text']].filter(Boolean) : [String(x)]));
-  const entries: Entry[] = [];
-  for (const t of asArray(doc['swiss-sanctions-list']?.target)) {
-    const target = t as any;
-    if (!target.entity) continue;
-    if (asArray(target.modification).some((m: any) => m['@modification-type'] === 'de-listed')) continue;
-    const [name, ...aliases] = asArray(target.entity.identity).flatMap((id: any) =>
-      asArray(id.name).flatMap((n: any) =>
-        asArray(n['name-part']).flatMap((p: any) => [...text(p.value), ...text(p['spelling-variant'])]),
-      ),
-    );
-    if (name !== undefined) entries.push({ source: 'ch-seco', name, aliases, reference: String(target['@ssid']) });
-  }
-  return entries;
-}
-
-/* eslint-enable @typescript-eslint/no-explicit-any */
 
 // ---------- run ----------
 
@@ -262,20 +83,25 @@ const regimeBySource = new Map(
 const regimeOf = (e: Entry) => (e.regime ? ds.sanctionRegimes[e.regime] : regimeBySource.get(e.source));
 
 const OFFICIAL: Partial<Record<Source, () => Promise<Entry[]>>> = {
-  'un-xml': un,
-  'ofac-sdn': ofac,
-  'eu-fsf': eu,
-  uk,
-  'ch-seco': ch,
+  'un-xml': async () => un(await file('un.xml')),
+  'ofac-sdn': async () => ofac(await file('ofac-sdn.csv'), await file('ofac-alt.csv')),
+  'eu-fsf': async () => eu(await file('eu.xml')),
+  uk: async () => uk(await file('uk.csv')),
+  'ch-seco': async () => ch(await file('ch.xml')),
 };
 const loaders: Array<[SanctionRegime, () => Promise<Entry[]>]> = Object.values(ds.sanctionRegimes)
   .filter((r) => r.screening)
-  .map((r) => [r, r.screening === 'opensanctions' ? () => opensanctions(r) : OFFICIAL[r.screening!]!]);
+  .map((r) => [
+    r,
+    r.screening === 'opensanctions'
+      ? async () => opensanctions(await file(`os-${r.dataset}.csv`), r)
+      : OFFICIAL[r.screening!]!,
+  ]);
 const entries: Entry[] = [];
 const failed = new Map<string, string>(); // regime id -> name
-for (const [{ id, name }, load] of loaders) {
+for (const [{ id, name, screening }, load] of loaders) {
   try {
-    const list = await load();
+    const list = complete(screening!, await load());
     entries.push(...list);
     console.log(`${name}: ${list.length} entities`);
   } catch (e) {
@@ -284,6 +110,7 @@ for (const [{ id, name }, load] of loaders) {
   }
 }
 
+const candidates = candidatesIn(entries);
 let unrecordedExact = 0;
 let partials = 0;
 let cleared = 0;
@@ -292,7 +119,7 @@ console.log('');
 for (const org of Object.values(ds.orgs)) {
   const listings = [...(org.sanctions ?? []), ...(org.restrictions ?? [])];
   const recorded = new Set(listings.map((s) => s.regime));
-  const hits = entries.flatMap((e) => {
+  const hits = candidates(org).flatMap((e) => {
     const m = match(org, e);
     return m ? [{ e, m }] : [];
   });

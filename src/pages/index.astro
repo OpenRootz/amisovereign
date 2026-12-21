@@ -229,7 +229,7 @@ const stats = [
             <input type="radio" name="kind" value="service" /> Services
           </label>
           <label class="opt">
-            <input type="radio" name="kind" value="software" /> Self-hosted software
+            <input type="radio" name="kind" value="software" /> Software, self-hosted or installed
           </label>
         </fieldset>
         <fieldset>
@@ -355,7 +355,7 @@ const stats = [
       <section class="results" aria-labelledby="result-count">
         <h2 class="sr-only">Tools</h2>
         <div class="result-head">
-          <p class="result-count" id="result-count" aria-live="polite">
+          <p class="result-count" id="result-count" aria-live="polite" tabindex="-1">
             {all.length} tools
           </p>
           <a class="cat-about" href="/categories/" hidden>

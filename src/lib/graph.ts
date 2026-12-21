@@ -66,10 +66,6 @@ export function controlGraph(orgId: string | undefined, orgs: Record<string, Org
   return nodes;
 }
 
-/** Operator and all its controllers, operator first. */
-export const controlChain = (orgId: string | undefined, orgs: Record<string, Org>): Org[] =>
-  controlGraph(orgId, orgs).map((n) => n.org);
-
 /**
  * Top of the confirmed part of a chain: orgs with no confirmed controlling owner inside it. Presumed owners
  * above them are left out, so this never states an unconfirmed owner as fact.
@@ -264,10 +260,11 @@ export function buildView(product: Product, ds: Dataset): ProductView {
   const chain = graph.map((n) => n.org);
   const presumedIds = (nodes: ControlNode[]) => nodes.filter((n) => n.presumed).map((n) => n.org.id);
   const ultimate = chain.filter((o) => isUltimate(o, ds.orgs));
-  const minority = chain.flatMap((of) =>
+  const minority = graph.flatMap(({ org: of, presumed }) =>
     (of.owners ?? []).flatMap((o) => {
       const owner = ds.orgs[o.org];
-      return owner && o.control === false ? [{ owner, of, share: o.share }] : [];
+      if (!owner || o.control !== false) return [];
+      return [{ owner, of, share: o.share, ...((presumed || isPresumed(o)) && { presumed: true as const }) }];
     }),
   );
   const depGraphs = product.dependencies.map((d) => controlGraph(d.org, ds.orgs));

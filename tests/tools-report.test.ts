@@ -142,7 +142,7 @@ describe('tools report', () => {
         [
           product('a', { operator: undefined, hosting: [], data_export: 'unknown', sources: source('2026-01-01') }),
           product('b', { operator: 'nowhere' }),
-          product('c', { operator: 'nowhere', kind: 'software', hosting: [] }),
+          product('c', { operator: 'nowhere', kind: 'software', self_hostable: true, hosting: [] }),
         ],
       ),
       eu,

@@ -15,13 +15,16 @@ import {
   type ChangedTool,
   type ChangesFile,
 } from './last-visit.ts';
+import { youHost } from './kind.ts';
 import { levelMeter, levelScale } from './levels.ts';
 import { matchTools, type OpenName } from './match-tools.ts';
+import { plain, searchWords } from './text.ts';
 import {
   deleteTools,
   loadTools,
   sameTools,
   saveTools,
+  TOOLS_KEY,
   toolsFromHash,
   toolsToHash,
   type ToolList,
@@ -105,7 +108,10 @@ export function initCheck() {
 
   /** Stores this visit once the visitor sees their saved list with its changes. */
   const visit = () => {
-    if (visited || !changes?.asOf || !saved || !sameTools(saved, mine)) return;
+    if (visited || !changes?.asOf || !saved) return;
+    // Another tab may have deleted the list: then nothing about it may be stored again.
+    saved = loadTools();
+    if (!saved || !sameTools(saved, mine)) return;
     since ??= loadVisit();
     saveVisit({ at: new Date().toISOString(), records: changes.asOf });
     visited = true;
@@ -264,7 +270,7 @@ export function initCheck() {
     const [first, ...rest] = runsOn;
     if (first)
       return `${esc(first)}${rest.length > 0 ? ` <span class="muted" title="${esc(rest.join(', '))}">+${rest.length}</span>` : ''}`;
-    return `<span class="muted">${entry.card.kind === 'software' ? 'Where you host it' : 'Not documented'}</span>`;
+    return `<span class="muted">${youHost(entry.view.product) ? 'Where you host it' : 'Not documented'}</span>`;
   };
   const leavingCell = ({ entry: { view, card } }: ReportedTool, r: Report) => {
     const { open_source: open, self_hostable: host } = view.product;
@@ -309,7 +315,7 @@ export function initCheck() {
       ['Owned by', card.owners.map(org).join('; ')],
       [
         'Data in',
-        card.kind === 'software'
+        youHost(t.entry.view.product)
           ? 'Where you host it'
           : where
             ? `${esc(where)}${card.choice ? ' (your choice)' : ''}`
@@ -515,12 +521,12 @@ export function initCheck() {
   };
 
   const renderResults = () => {
-    const words = search.value.toLowerCase().split(/\s+/).filter(Boolean);
+    const words = searchWords(search.value);
     if (words.length === 0) {
       found.textContent = '';
       return void results.replaceChildren();
     }
-    const starts = (e: DirectoryEntry) => Number(e.card.name.toLowerCase().startsWith(words[0]!));
+    const starts = (e: DirectoryEntry) => Number(plain(e.card.name).startsWith(words[0]!));
     const hits = [...entries.values()]
       .filter((e) => words.every((w) => e.card.search.includes(w)))
       .sort((a, b) => starts(b) - starts(a));
@@ -657,16 +663,36 @@ export function initCheck() {
     if (document.activeElement === document.body) title.focus();
   });
 
-  // Another list link opened in the same tab changes only the fragment.
-  window.addEventListener('hashchange', () => {
+  // The back button, a link to a part of this page and another list link change the entry without a new page: the
+  // list kept with the entry counts, then the one in the link. Otherwise the list stays as it is.
+  const navigated = () => {
+    const entry = (history.state as { tools?: ToolList } | null)?.tools;
     const next = toolsFromHash(location.hash);
-    if (!next) return;
+    if (entry) {
+      if (sameTools(entry, mine)) return;
+      open = [];
+      change(entry.tools);
+      return say('List of this step in your browser history opened.');
+    }
+    if (!next) return keep();
     open = [];
     change(next.tools);
     setEditing(false);
     say('List opened from the link.');
+  };
+  window.addEventListener('popstate', navigated);
+  window.addEventListener('hashchange', navigated);
+  // The list was saved or deleted in another tab.
+  window.addEventListener('storage', (e) => {
+    if (e.key !== TOOLS_KEY && e.key !== null) return;
+    saved = loadTools();
+    if (!saved) {
+      since = null;
+      visited = false;
+      keep();
+    }
+    render();
   });
-  // Choosing a perspective rewrites the history entry (client.ts), so the list is stored in it again.
   document.addEventListener('verdicts', () => {
     keep();
     render();
@@ -703,7 +729,6 @@ export function initCheck() {
     render();
   };
   retry.addEventListener('click', () => void load());
-  root.hidden = false;
   keep();
   void load();
   void loadChanges();

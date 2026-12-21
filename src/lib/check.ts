@@ -1,3 +1,4 @@
+import { youHost } from './kind.ts';
 import type { Dataset, Source } from './types.ts';
 
 export interface Issue {
@@ -10,6 +11,18 @@ const STALE_DAYS = 365;
 /** C5 reports are usually repeated every year; warn when the audited period ended longer ago than this. */
 const AUDIT_MONTHS = 18;
 
+/** Values that occur more than once, each named once. */
+export const duplicates = (values: string[]) => [...new Set(values.filter((v, i) => values.indexOf(v) !== i))];
+
+/** Addresses of the sources without a date, anywhere in a record: its page says "Date unknown" for them. */
+export function undated(value: unknown): string[] {
+  if (Array.isArray(value)) return value.flatMap(undated);
+  if (typeof value !== 'object' || value === null) return [];
+  return Object.entries(value).flatMap(([key, v]) =>
+    key === 'sources' ? (v as Source[]).filter((s) => !s.updated_at).map((s) => s.url) : undated(v),
+  );
+}
+
 /** Referential and semantic checks that JSON Schema cannot express. */
 export function checkDataset(ds: Dataset, today = new Date()): Issue[] {
   const issues: Issue[] = [];
@@ -21,8 +34,10 @@ export function checkDataset(ds: Dataset, today = new Date()): Issue[] {
     d.setUTCMonth(d.getUTCMonth() - months);
     return d.toISOString().slice(0, 10);
   };
-  const isCountry = (c: string) => c in ds.countries;
-  const isCode = (c: string) => isCountry(c) || c in ds.blocs;
+  const isCountry = (c: string) => Object.hasOwn(ds.countries, c);
+  const isCode = (c: string) => isCountry(c) || Object.hasOwn(ds.blocs, c);
+  // Own entries only: an id such as "constructor" must not find what every object has.
+  const get = <T>(all: Record<string, T>, id: string): T | undefined => (Object.hasOwn(all, id) ? all[id] : undefined);
   const categories = new Set(ds.categories.map((c) => c.id));
   const groups = new Set(ds.categoryGroups.map((g) => g.id));
   for (const c of ds.categories)
@@ -48,6 +63,10 @@ export function checkDataset(ds: Dataset, today = new Date()): Issue[] {
     }
   };
 
+  const notFuture = (where: string, what: string, date: string | undefined) => {
+    if (date && date > latestToday) err(where, `${what} date ${date} is in the future`);
+  };
+
   for (const bloc of Object.values(ds.blocs)) {
     for (const m of bloc.members) if (!isCountry(m)) err(`bloc ${bloc.id}`, `unknown country code "${m}"`);
   }
@@ -60,8 +79,15 @@ export function checkDataset(ds: Dataset, today = new Date()): Issue[] {
   for (const org of Object.values(ds.orgs)) {
     const where = `orgs/${org.id}`;
     if (org.country !== undefined && !isCountry(org.country)) err(where, `unknown country "${org.country}"`);
+    for (const id of duplicates((org.owners ?? []).map((o) => o.org))) err(where, `owner "${id}" is recorded twice`);
+    for (const l of [...(org.sanctions ?? []), ...(org.restrictions ?? [])])
+      notFuture(where, `${l.regime} since`, l.since);
+    for (const id of duplicates([...(org.sanctions ?? []), ...(org.restrictions ?? [])].map((l) => l.regime)))
+      err(where, `a listing under "${id}" is recorded twice`);
+    for (const c of org.screening_cleared ?? [])
+      if (!get(ds.sanctionRegimes, c.regime)) err(where, `screening_cleared names an unknown list "${c.regime}"`);
     for (const o of org.owners ?? []) {
-      if (!ds.orgs[o.org]) err(where, `owner "${o.org}" does not exist`);
+      if (!get(ds.orgs, o.org)) err(where, `owner "${o.org}" does not exist`);
       if (o.org === org.id) err(where, 'an org cannot own itself');
       const share = o.share ?? '';
       if (o.certainty === 'presumed' && !(o.sources ?? []).length)
@@ -76,14 +102,14 @@ export function checkDataset(ds: Dataset, today = new Date()): Issue[] {
       checkSources(where, o.sources);
     }
     for (const l of org.sanctions ?? []) {
-      const r = ds.sanctionRegimes[l.regime];
+      const r = get(ds.sanctionRegimes, l.regime);
       if (!r) err(where, `unknown sanctions regime "${l.regime}"`);
       else if (r.kind === 'restriction')
         err(where, `"${l.regime}" is a restriction list: record it under restrictions`);
       checkSources(where, l.sources);
     }
     for (const l of org.restrictions ?? []) {
-      const r = ds.sanctionRegimes[l.regime];
+      const r = get(ds.sanctionRegimes, l.regime);
       if (!r) err(where, `unknown restriction list "${l.regime}"`);
       else if (r.kind !== 'restriction') err(where, `"${l.regime}" is a sanctions regime: record it under sanctions`);
       checkSources(where, l.sources);
@@ -110,13 +136,14 @@ export function checkDataset(ds: Dataset, today = new Date()): Issue[] {
   // Ownership cycles along controlling links.
   const state = new Map<string, 'visiting' | 'done'>();
   const visit = (id: string, stack: string[]) => {
-    if (state.get(id) === 'done' || !ds.orgs[id]) return;
+    const org = get(ds.orgs, id);
+    if (state.get(id) === 'done' || !org) return;
     if (state.get(id) === 'visiting') {
       err(`orgs/${id}`, `ownership cycle: ${[...stack.slice(stack.indexOf(id)), id].join(' -> ')}`);
       return;
     }
     state.set(id, 'visiting');
-    for (const o of ds.orgs[id].owners ?? []) if (o.control !== false) visit(o.org, [...stack, id]);
+    for (const o of org.owners ?? []) if (o.control !== false) visit(o.org, [...stack, id]);
     state.set(id, 'done');
   };
   for (const id of Object.keys(ds.orgs)) visit(id, []);
@@ -128,7 +155,7 @@ export function checkDataset(ds: Dataset, today = new Date()): Issue[] {
 
   for (const p of Object.values(ds.products)) {
     const where = `products/${p.id}`;
-    if (p.operator !== undefined && !ds.orgs[p.operator]) err(where, `operator "${p.operator}" does not exist`);
+    if (p.operator !== undefined && !get(ds.orgs, p.operator)) err(where, `operator "${p.operator}" does not exist`);
     for (const c of p.categories) if (!categories.has(c)) err(where, `unknown category "${c}"`);
     for (const t of p.types ?? []) if (!types.has(t)) err(where, `unknown type "${t}"`);
     // The types decide the categories, so that a tool is never filed where its page offers no alternatives.
@@ -138,27 +165,32 @@ export function checkDataset(ds: Dataset, today = new Date()): Issue[] {
         err(where, `categories must be those of its types, in the same order: [${expected}]`);
     }
     for (const r of p.related ?? []) {
-      if (!ds.products[r]) err(where, `related product "${r}" does not exist`);
-      else if (!(ds.products[r].related ?? []).includes(p.id)) warn(where, `related product "${r}" does not link back`);
+      const other = get(ds.products, r);
+      if (!other) err(where, `related product "${r}" does not exist`);
+      else if (r === p.id) err(where, 'a product cannot be related to itself');
+      else if (!(other.related ?? []).includes(p.id)) warn(where, `related product "${r}" does not link back`);
     }
     for (const e of p.extends ?? []) {
-      if (!ds.products[e]) err(where, `extended product "${e}" does not exist`);
+      const platform = get(ds.products, e);
+      if (!platform) err(where, `extended product "${e}" does not exist`);
       else if (e === p.id) err(where, 'a product cannot extend itself');
-      else if (ds.products[e].extends?.length) err(where, `"${e}" is itself an add-on: extend the platform instead`);
+      else if (platform.extends?.length) err(where, `"${e}" is itself an add-on: extend the platform instead`);
     }
     if (p.hosting_mode === 'customer-choice' && p.hosting.length === 0)
       warn(where, 'customer-choice hosting should list the countries on offer');
     // A bloc (e.g. EU) is allowed when the vendor names only the region, not the country.
     for (const h of p.hosting) if (!isCode(h)) err(where, `unknown hosting country or bloc "${h}"`);
-    if (p.kind === 'software' && p.hosting.length > 0)
-      warn(where, 'software entries usually have no hosting (users host it)');
+    if (youHost(p) && p.hosting.length > 0)
+      warn(where, 'self-hosted software entries usually have no hosting (users host it)');
+    for (const d of duplicates(p.dependencies.map((d) => `${d.org}" as "${d.role}`)))
+      err(where, `dependency "${d}" is recorded twice`);
     for (const d of p.dependencies) {
-      if (!ds.orgs[d.org]) err(where, `dependency "${d.org}" does not exist`);
+      if (!get(ds.orgs, d.org)) err(where, `dependency "${d.org}" does not exist`);
       checkSources(where, d.sources);
     }
     const entries = new Set<string>();
     for (const a of p.assurance ?? []) {
-      const scheme = ds.assuranceSchemes[a.scheme];
+      const scheme = get(ds.assuranceSchemes, a.scheme);
       if (!scheme) err(where, `unknown assurance scheme "${a.scheme}"`);
       // A scheme without a register (C5) may leave the type out when the provider's page does not state it.
       else if (scheme.levels && !a.level && !scheme.no_register)
@@ -180,6 +212,8 @@ export function checkDataset(ds: Dataset, today = new Date()): Issue[] {
           where,
           `${a.scheme} entry "${a.service}" covers a period that ended on ${a.audited.to}: look for a newer report`,
         );
+      notFuture(where, `${a.scheme} entry "${a.service}": since`, a.since);
+      notFuture(where, `${a.scheme} entry "${a.service}": audited`, a.audited?.to);
       if (a.since && a.until && a.until < a.since) err(where, `${a.scheme} entry "${a.service}" ends before it starts`);
       if (a.until && a.until < today.toISOString().slice(0, 10) && !a.renewal_pending)
         warn(where, `${a.scheme} entry "${a.service}" ended on ${a.until}: look it up again`);

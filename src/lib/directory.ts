@@ -23,6 +23,7 @@ import {
   type CategoryTree,
 } from './category-filter.ts';
 import { matchesProvider } from './provider-filter.ts';
+import { searchWords } from './text.ts';
 
 /** Cards per page, server-rendered and per "Show more". Divisible by 2, 3 and 4 columns. */
 export const PAGE_SIZE = 48;
@@ -153,7 +154,7 @@ export function initDirectory() {
     // `type` holds one or more subcategory ids, comma-separated; unknown ones are dropped once the data has loaded.
     types: new Set((p.get('type') ?? '').split(',').filter(Boolean)),
     q: p.get('q') ?? '',
-    kind: p.get('kind') ?? '',
+    kind: ['service', 'software'].includes(p.get('kind') ?? '') ? p.get('kind')! : '',
     checks: new Set((p.get('f') ?? '').split(',').filter((x): x is Check => (CHECKS as readonly string[]).includes(x))),
     country: (p.get('country') ?? '').toUpperCase(),
     scope: ((SCOPES as readonly string[]).includes(p.get('in') ?? '') ? p.get('in') : '') as Scope,
@@ -232,7 +233,7 @@ export function initDirectory() {
     set('names', state.provider && state.others ? 'others' : '');
     set('register', state.register);
     set('sort', state.sort === 'fit' ? 'fit' : '');
-    history.replaceState(null, '', url.toString().replace(/%2C/g, ','));
+    history.replaceState(history.state, '', url.toString().replace(/%2C/g, ','));
   };
 
   const ctx: CardContext = {
@@ -270,8 +271,10 @@ export function initDirectory() {
 
   const apply = () => {
     const hasPerspective = document.body.dataset.perspective === 'set';
+    // Filters on verdicts have no effect without a perspective, so they do not count as active.
+    const checks = [...state.checks].filter((k) => hasPerspective || !NEEDS_PERSPECTIVE.includes(k));
     const active =
-      state.checks.size +
+      checks.length +
       state.cats.size +
       state.types.size +
       (state.kind ? 1 : 0) +
@@ -280,12 +283,14 @@ export function initDirectory() {
       (state.register ? 1 : 0);
     badge.hidden = active === 0;
     badge.textContent = String(active);
-    resets.forEach((r) => (r.hidden = active === 0 && !state.q && r.closest('.filters') !== null));
+    resets.forEach(
+      (r) => (r.hidden = active === 0 && state.checks.size === 0 && !state.q && r.closest('.filters') !== null),
+    );
     filters.classList.toggle('no-perspective', !hasPerspective);
     // Until the data has loaded, the server-rendered first page stays as it is.
     if (!entries) return;
 
-    const words = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+    const words = searchWords(state.q);
     const matches = entries.filter(
       (e) =>
         matchesSelection(e.card, state) &&
@@ -294,7 +299,7 @@ export function initDirectory() {
         (!state.provider || matchesProvider(e.view, state.provider, state.others)) &&
         (!state.register || inRegister(e, state.register)) &&
         words.every((w) => e.card.search.includes(w)) &&
-        [...state.checks].every((k) => (NEEDS_PERSPECTIVE.includes(k) && !hasPerspective) || TESTS[k](e)),
+        checks.every((k) => TESTS[k](e)),
     );
     if (state.sort === 'fit') matches.sort((a, b) => b.score - a.score || a.card.name.localeCompare(b.card.name));
     else matches.sort((a, b) => a.card.name.localeCompare(b.card.name));
@@ -393,9 +398,13 @@ export function initDirectory() {
   activeCats.addEventListener('click', (e) => {
     const tag = (e.target as HTMLElement).closest<HTMLElement>('.cat-tag');
     if (!tag) return;
+    const position = [...activeCats.children].indexOf(tag);
     removeTag(state, tree, { kind: tag.dataset.kind as 'cat' | 'type' | 'subs', id: tag.dataset.id! });
     sync();
     update();
+    // The tag is gone: go on at the next one, or at the results.
+    const left = activeCats.children;
+    ((left[Math.min(position, left.length - 1)] as HTMLElement | undefined) ?? count).focus();
   });
   let t: number | undefined;
   search.addEventListener('input', () => {
@@ -450,11 +459,28 @@ export function initDirectory() {
       });
       sync();
       update();
+      // The button is gone with the filters.
+      (filters.classList.contains('open') ? done : count).focus();
     }),
   );
   // Small screens: the filters open as a full-screen overlay.
   const done = filters.querySelector<HTMLButtonElement>('.filters-done')!;
+  /** What lies behind the open overlay: out of reach for keyboards and screen readers. */
+  let behind: Element[] = [];
   const setOpen = (open: boolean) => {
+    for (const el of behind) el.removeAttribute('inert');
+    behind = [];
+    if (open)
+      for (let el: Element = filters; el !== document.body; el = el.parentElement!)
+        for (const other of el.parentElement!.children)
+          if (other !== el && !other.hasAttribute('inert')) behind.push(other);
+    for (const el of behind) el.setAttribute('inert', '');
+    for (const [name, value] of [
+      ['role', 'dialog'],
+      ['aria-modal', 'true'],
+    ] as const)
+      if (open) filters.setAttribute(name, value);
+      else filters.removeAttribute(name);
     toggle.setAttribute('aria-expanded', String(open));
     filters.classList.toggle('open', open);
     document.documentElement.classList.toggle('filters-open', open);
@@ -472,6 +498,7 @@ export function initDirectory() {
   });
   // "/" focuses search, like many directories.
   document.addEventListener('keydown', (e) => {
+    if (e.ctrlKey || e.metaKey || e.altKey || filters.classList.contains('open')) return;
     if (e.key === '/' && document.activeElement?.tagName !== 'INPUT' && document.activeElement?.tagName !== 'SELECT') {
       e.preventDefault();
       search.focus();

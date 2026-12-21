@@ -2,9 +2,10 @@
 // always named as missing: it never turns into a yes or a no.
 import { rankAlternatives, type Alternative } from './alternatives.ts';
 import { alternativesOf } from './directory-data.ts';
-import { basedInside, basedInsideRule, evaluate, expandTrust, type Light } from './evaluate.ts';
+import { basedInside, basedInsideRule, evaluate, expandTrust } from './evaluate.ts';
 import { formatDate } from './freshness.ts';
 import { confirmedUltimate } from './graph.ts';
+import { youHost } from './kind.ts';
 import type { Bloc, Code, Dataset, Org, Product, ProductView, Reach } from './types.ts';
 
 /** Plain text, or a link to another page of this site. */
@@ -53,7 +54,11 @@ const names = (all: string[], max = MAX_NAMED) => {
   return and.format(unique.length > max ? [...unique.slice(0, max), `${unique.length - max} more`] : unique);
 };
 export const article = (name: string) =>
-  /^(United|European|Netherlands|Philippines|Czech Republic|Russian|Five Eyes)/.test(name) ? `the ${name}` : name;
+  /^(United|European|Netherlands|Philippines|Czech Republic|Russian|Five Eyes|Bahamas|Isle of|Virgin Islands|[A-Z][a-z]+ Islands)/.test(
+    name,
+  )
+    ? `the ${name}`
+    : name;
 /** Joins the sentences that apply; a name ending in a full stop ("Inc.") does not get a second one. */
 const sentences = (parts: Array<string | false | undefined>) =>
   parts
@@ -61,8 +66,6 @@ const sentences = (parts: Array<string | false | undefined>) =>
     .join(' ')
     .replace(/\.\.(?= |$)/g, '.');
 
-/** Software you run yourself. Installed software that is not self-hostable depends on its vendor like a service. */
-const youHost = (p: Product) => p.kind === 'software' && p.self_hostable;
 const makerOf = (p: Product) => (p.kind === 'software' ? 'developer' : 'operator');
 
 const NO_LOCATION = 'Where it stores data is not documented.';
@@ -149,6 +152,8 @@ function control(view: ProductView, ctx: FaqContext, subject = 'It'): string {
 function owner(view: ProductView, ctx: FaqContext): FaqItem {
   const { product: p, chain, presumed, minority } = view;
   const item = { id: 'owner', question: `Who owns ${p.name}?` };
+  const stakes = (unconfirmed: boolean) =>
+    minority.filter((m) => !!m.presumed === unconfirmed).map((m) => orgName(m.owner, ctx));
   const operator = chain[0];
   if (!operator) return { ...item, lead: 'Not documented.', details: [`No source names the ${makerOf(p)}.`] };
   const owners = confirmedUltimate(chain, presumed).filter((o) => o !== operator);
@@ -165,7 +170,8 @@ function owner(view: ProductView, ctx: FaqContext): FaqItem {
       sentences([
         control(view, ctx),
         owners.length === 0 && presumed.length === 0 && 'No company that controls it is documented.',
-        minority.length > 0 && `Minority stakes: ${names(minority.map((m) => orgName(m.owner, ctx)))}.`,
+        stakes(false).length > 0 && `Minority stakes: ${names(stakes(false))}.`,
+        stakes(true).length > 0 && `Sources point to minority stakes but do not confirm them: ${names(stakes(true))}.`,
       ]),
     ],
   };
@@ -178,8 +184,7 @@ function sovereign(view: ProductView, code: 'EU' | 'US', ctx: FaqContext): FaqIt
   const e = evaluate(view, trust);
   const choice = p.hosting_mode === 'customer-choice';
   const inside = p.hosting.filter((c) => trust.codes.has(c));
-  // Without a documented location there is nothing to judge, unless the software is yours to host.
-  const data: Light = !youHost(p) && p.hosting.length === 0 && e.data.light === 'self' ? 'unknown' : e.data.light;
+  const data = e.data.light;
   const lights = [e.ownership.light, e.operations.light, data, e.legal.light];
   const missing = gaps(view);
 
@@ -397,7 +402,8 @@ function cloudAct(view: ProductView): FaqItem {
   const all = view.reaches.filter((r) => r.law === CLOUD_ACT);
   const confirmed = all.filter((r) => !r.presumed);
   const toData = confirmed.filter((r) => r.exposes !== 'software-supply');
-  const direct = toData.filter((r) => r.via === 'operator');
+  // The operator, or the developer of software, and their owners.
+  const own = confirmed.filter((r) => r.via === 'operator' || r.via === 'vendor');
   const sealed = p.encryption === 'e2e' || p.encryption === 'zero-access';
   const missing = gaps(view);
   const law: Part[] = [
@@ -414,13 +420,13 @@ function cloudAct(view: ProductView): FaqItem {
 
   if (toData.length > 0)
     return answer(
-      direct.length === 0
+      own.length === 0
         ? 'Not itself as far as documented, but a provider behind it is.'
-        : direct.some((r) => r.path.filter((s) => s.kind === 'org').length === 1)
+        : own.some((r) => r.path.filter((s) => s.kind === 'org').length === 1)
           ? `Yes, through its ${makerOf(p)}.`
           : 'Yes, through its owner.',
       [
-        reach(toData),
+        reach([...own, ...toData.filter((r) => !own.includes(r))]),
         toData.some((r) => r.exposes === 'content')
           ? CONTENT_NOTE[p.encryption]
           : sealed

@@ -257,3 +257,9 @@ describe('order', () => {
     }
   });
 });
+
+it('gives every category and subcategory page its own title', () => {
+  const titles = [...new Set(subcategoryPaths().map((s) => s.category))].map((c) => categoryPage(c).title);
+  titles.push(...subcategoryPaths().map((s) => subcategoryPage(s.category, s.type).title));
+  expect(titles.filter((t, i) => titles.indexOf(t) !== i)).toEqual([]);
+});

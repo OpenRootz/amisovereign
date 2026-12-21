@@ -1,8 +1,12 @@
 // Filtering the directory by the providers a tool names among its dependencies, and the share of tools behind them.
 import { providers } from './concentration.ts';
+import { youHost } from './kind.ts';
 import type { Code, Dataset, Org, ProductView } from './types.ts';
 
-type Filterable = { product: Pick<ProductView['product'], 'kind'>; dependencyChains: Array<Array<{ id: string }>> };
+type Filterable = {
+  product: Pick<ProductView['product'], 'kind' | 'self_hostable'>;
+  dependencyChains: Array<Array<{ id: string }>>;
+};
 
 /**
  * Does the tool name this provider, for any purpose? `others`: the tools documented without it, which are those with
@@ -13,7 +17,7 @@ export function matchesProvider(view: Filterable, provider: string, others: bool
   // Each chain starts with the provider as the tool names it, followed by its owners.
   const named = view.dependencyChains.flatMap((chain) => chain[0]?.id ?? []);
   if (!others) return named.includes(provider);
-  return !named.includes(provider) && (named.length > 0 || view.product.kind === 'software');
+  return !named.includes(provider) && (named.length > 0 || youHost(view.product));
 }
 
 export interface ProviderOption {

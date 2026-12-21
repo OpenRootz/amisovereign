@@ -71,7 +71,7 @@ const own = [
 
   <section class="block" aria-labelledby="owner">
     <h2 id="owner">Owner</h2>
-    {owners.length === 0 && <p class="muted">No controlling owner is documented.</p>}
+    {owners.length === 0 && <p class="muted">No company that controls it is documented.</p>}
     <ul class="company-facts">
       {owners.map((l) => {
         const o = ds.orgs[l.org]!;

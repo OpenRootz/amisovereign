@@ -30,7 +30,7 @@ const schemes = Object.fromEntries(
     <p>The report is put together in your browser and needs JavaScript.</p>
   </noscript>
 
-  <div id="check" data-md="skip" hidden>
+  <div id="check" data-md="skip">
     <section class="check-entry" aria-labelledby="check-tools-title">
       <div class="check-bar">
         <h2 id="check-tools-title" tabindex="-1">
@@ -38,19 +38,26 @@ const schemes = Object.fromEntries(
         </h2>
         <p id="check-saved" class="small muted"></p>
         <div class="check-actions">
-          <button type="button" class="btn btn-small" data-do="edit" aria-expanded="true" aria-controls="check-form">
+          <button
+            type="button"
+            class="btn btn-small"
+            data-do="edit"
+            hidden
+            aria-expanded="true"
+            aria-controls="check-form"
+          >
             Edit list
           </button>
-          <button type="button" class="btn btn-small" data-do="save">
+          <button type="button" class="btn btn-small" data-do="save" hidden>
             Save in this browser
           </button>
-          <button type="button" class="btn btn-small" data-do="link">
+          <button type="button" class="btn btn-small" data-do="link" hidden>
             Copy link
           </button>
-          <button type="button" class="btn btn-small" data-do="load">
+          <button type="button" class="btn btn-small" data-do="load" hidden>
             Open saved list
           </button>
-          <button type="button" class="btn btn-small" data-do="delete">
+          <button type="button" class="btn btn-small" data-do="delete" hidden>
             Delete saved list
           </button>
         </div>

@@ -11,7 +11,8 @@
       "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
     },
     "name": {
-      "type": "string"
+      "type": "string",
+      "pattern": "\\S"
     },
     "aliases": {
       "type": "array",
@@ -42,7 +43,8 @@
             "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
           },
           "share": {
-            "type": "string"
+            "type": "string",
+            "pattern": "\\S"
           },
           "control": {
             "type": "boolean",
@@ -142,21 +144,24 @@
             "type": "string"
           },
           "note": {
-            "type": "string"
+            "type": "string",
+            "pattern": "\\S"
           }
         }
       }
     },
     "website": {
       "type": "string",
-      "format": "uri"
+      "format": "uri",
+      "pattern": "^https?://"
     },
     "wikidata": {
       "type": "string",
       "pattern": "^Q[0-9]+$"
     },
     "notes": {
-      "type": "string"
+      "type": "string",
+      "pattern": "\\S"
     },
     "sources": {
       "type": "array",
@@ -174,7 +179,8 @@
       "properties": {
         "url": {
           "type": "string",
-          "format": "uri"
+          "format": "uri",
+          "pattern": "^https?://"
         },
         "updated_at": {
           "type": "string",
@@ -182,7 +188,8 @@
           "description": "Date this source was last looked up"
         },
         "note": {
-          "type": "string"
+          "type": "string",
+          "pattern": "\\S"
         }
       }
     }

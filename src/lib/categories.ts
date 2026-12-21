@@ -220,7 +220,8 @@ export function subcategoryPage(category: Category, type: ToolType) {
   return {
     heading: type.name,
     parent,
-    title: `${type.name}: owners, data location and legal reach`,
+    // Some categories are named like their main subcategory: the two pages need different titles.
+    title: `${type.name}: ${type.name === parent ? 'alternatives by owner' : 'owners'}, data location and legal reach`,
     description:
       `${toolCount(figures.total)} in ${parent} compared by operator, owner, data location and the laws that can ` +
       `reach them. ${figures.open} fully open source, ${figures.selfHostable} self-hostable.`,

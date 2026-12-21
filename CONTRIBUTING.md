@@ -80,7 +80,7 @@ Templates: [`examples/product-service.yaml`](examples/product-service.yaml) and
 - `operator`: the org that runs the service, or that develops the software. Leave it out if no source names one, and
   say in `notes` what is documented. The same goes for an org's `country`. Both then show as unknown, never as good.
 - `hosting`: countries where **user data** is stored, or a bloc (`EU`, `EEA`) if the source names only the region.
-  Use `[]` if unknown, and for software. A provider's head office, or wording such as "may be stored in", is not a
+  Use `[]` if unknown, and for software people run themselves. A provider's head office, or wording such as "may be stored in", is not a
   storage location.
 - `hosting_mode: customer-choice`: for clouds where the customer picks the region; `hosting` then lists the
   countries on offer.
@@ -126,7 +126,8 @@ decision, never to a downloaded copy.
 `pnpm screen-sanctions` downloads the official UN, US (OFAC SDN), EU, UK and Swiss lists, plus the
 [OpenSanctions](https://www.opensanctions.org/) exports of the other lists (`screening: opensanctions`, screening
 input only), into the git-ignored `.cache/sanctions/`. If the EU address fails, it reads the copy of the EU file that
-OpenSanctions keeps and says so. It then prints matches against all orgs: by name, and for
+OpenSanctions keeps and says so. A list that is empty, far too short or has other columns than expected is reported as
+not screened. It then prints matches against all orgs: by name, and for
 OpenSanctions lists also by registry numbers that appear in an org's notes. It never edits data. A name match is not
 proof of identity, so review each one: record confirmed listings as above, and look-alikes so they stop showing up:
 
@@ -185,7 +186,7 @@ text. `triggers` decides whom it reaches:
 Good sources, roughly in order: company registers and annual reports, the provider's own privacy policy and
 sub-processor list, official legal texts, reputable reporting. Link the normal web page. Set `updated_at: YYYY-MM-DD`
 to the day the source was last looked up; for an archived copy, use the date of the snapshot. `pnpm validate` warns
-about sources older than a year.
+about sources without a date or older than a year.
 
 ## Neutrality
 

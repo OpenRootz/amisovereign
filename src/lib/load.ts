@@ -37,6 +37,12 @@ export function readDir<T>(dir: string): RawFile<T>[] {
     .map((f) => ({ file: join(dir, f), stem: basename(f, '.yaml'), value: readYaml<T>(join(full, f)) }));
 }
 
+/** Files that would silently be left out: another extension, or in a folder of their own. */
+export const strayFiles = (dir: string, root = DATA_DIR): string[] =>
+  readdirSync(join(root, dir), { withFileTypes: true })
+    .filter((e) => !e.isFile() || !e.name.endsWith('.yaml'))
+    .map((e) => join(dir, e.name));
+
 const byId = <T extends { id: string }>(files: RawFile<T>[]): Record<string, T> =>
   Object.fromEntries(files.map((f) => [f.value.id, f.value]));
 

@@ -40,7 +40,7 @@ export function productSummary(
       : `${software ? 'Developer' : 'Operator'} not documented`,
   );
 
-  if (software) parts.push('Runs where you host it');
+  if (software && card.selfhost) parts.push('Runs where you host it');
   else if (card.hosting.length === 0) parts.push('Data location not documented');
   else
     parts.push(

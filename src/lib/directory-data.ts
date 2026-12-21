@@ -2,6 +2,7 @@
 import type { Alternative } from './alternatives.ts';
 import type { CardData, DirectoryEntry, RegisterSummary } from './card.ts';
 import { confirmedUltimate } from './graph.ts';
+import { plain } from './text.ts';
 import type { AssuranceEntry, AssuranceScheme, Org, ProductView } from './types.ts';
 
 export function cardData(view: ProductView): CardData {
@@ -36,15 +37,15 @@ export function cardData(view: ProductView): CardData {
     ...(product.hosting_mode === 'customer-choice' ? { choice: true as const } : {}),
     categories: product.categories,
     ...(product.types ? { types: product.types } : {}),
-    search: [
-      product.name,
-      ...(product.brands ?? []),
-      ...chain.map((o) => o.name),
-      ...(view.hosts ?? []).map((h) => h.name),
-      product.id,
-    ]
-      .join(' ')
-      .toLowerCase(),
+    search: plain(
+      [
+        product.name,
+        ...(product.brands ?? []),
+        ...chain.map((o) => o.name),
+        ...(view.hosts ?? []).map((h) => h.name),
+        product.id,
+      ].join(' '),
+    ),
     ...(operator?.country ? { cOperator: operator.country } : {}),
     cOwner: [...new Set(confirmed.flatMap((o) => o.country ?? []))],
     ...(view.checked ? { checked: view.checked } : {}),
@@ -89,6 +90,7 @@ export function slimView(view: ProductView): ProductView {
     minority: view.minority.map((m) => ({
       owner: { name: m.owner.name, country: m.owner.country },
       ...(m.share ? { share: m.share } : {}),
+      ...(m.presumed ? { presumed: true } : {}),
     })),
     presumed: view.presumed,
     sanctions: view.sanctions.map((h) => ({

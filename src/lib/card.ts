@@ -1,6 +1,7 @@
 // Directory card markup, shared by the server (first page of results) and the browser (the rest, on demand).
 import { DIMENSIONS, type Dimension } from './evaluate.ts';
 import { flagUrl } from './flags.ts';
+import { kindClass, kindLabel, youHost } from './kind.ts';
 import type { AssuranceEntry, Code, Dependency, ProductView } from './types.ts';
 
 /** Perspective-independent facts a directory card shows and filters on. */
@@ -20,7 +21,7 @@ export interface CardData {
   choice?: true;
   categories: string[];
   types?: string[];
-  /** Lower-case text the search box matches against. */
+  /** Text in lower case and without accents (text.ts) that the search box matches against. */
   search: string;
   /** Country filter: operator seat, confirmed ultimate owners, data locations. */
   cOperator?: Code;
@@ -91,9 +92,9 @@ export const addonLabel = (hosts: string[]) =>
   `Add-on for ${hosts.length > 1 ? `${hosts.slice(0, -1).join(', ')} and ${hosts.at(-1)}` : hosts[0]}`;
 
 export function cardHtml(c: CardData, ctx: CardContext): string {
-  const software = c.kind === 'software';
+  const offer = { kind: c.kind, self_hostable: c.selfhost };
   const facts = [
-    `<div><dt>${software ? 'By' : 'Run by'}</dt><dd>${flag(c.operator?.country, ctx)}${c.operator ? esc(c.operator.name) : '<span class="muted">not documented</span>'}</dd></div>`,
+    `<div><dt>${c.kind === 'software' ? 'By' : 'Run by'}</dt><dd>${flag(c.operator?.country, ctx)}${c.operator ? esc(c.operator.name) : '<span class="muted">not documented</span>'}</dd></div>`,
   ];
   if (c.owners.length > 0)
     facts.push(
@@ -104,7 +105,7 @@ export function cardHtml(c: CardData, ctx: CardContext): string {
         )
         .join(', ')}</dd></div>`,
     );
-  if (!software) {
+  if (!youHost(offer)) {
     const hosting =
       c.hosting.length === 0
         ? '<span class="muted">not documented</span>'
@@ -121,7 +122,7 @@ export function cardHtml(c: CardData, ctx: CardContext): string {
   return (
     `<li class="card" data-product="${esc(c.id)}">` +
     `<div class="card-top"><h3 class="card-title"><a href="/products/${esc(c.id)}/">${esc(c.name)}</a></h3>` +
-    `<div class="card-badges"><span class="tag ${software ? 'tag-software' : 'tag-service'}">${software ? 'Self-hosted' : 'Service'}</span>` +
+    `<div class="card-badges"><span class="tag ${kindClass(offer)}">${kindLabel(offer)}</span>` +
     `${c.open === 'full' ? '<span class="tag tag-open">Open source</span>' : ''}</div></div>` +
     (c.extends?.length ? `<p class="card-addon">${esc(addonLabel(c.extends))}</p>` : '') +
     (c.brands?.length ? `<p class="card-brands">${esc(c.brands.join(' · '))}</p>` : '') +

@@ -18,15 +18,12 @@
   --accent-soft: #e3ece5;
   --accent-text: #ffffff;
   --good: #17703a;
-  --good-bg: #e2f2e7;
   --partial: #865600;
   --partial-bg: #fbf0d4;
   --bad: #b3261e;
   --bad-bg: #fbe4e1;
   --neutral: #56635c;
-  --neutral-bg: #eceee9;
   --self: #3446b0;
-  --self-bg: #e6e9fa;
   --radius: 12px;
   --radius-sm: 8px;
   --container: 84rem;
@@ -53,15 +50,12 @@
     --accent-soft: #23302a;
     --accent-text: #111413;
     --good: #7fd69a;
-    --good-bg: #15301f;
     --partial: #f0c162;
     --partial-bg: #352a10;
     --bad: #ff9a8f;
     --bad-bg: #3a1a17;
     --neutral: #a4a8a5;
-    --neutral-bg: #232625;
     --self: #aab6ff;
-    --self-bg: #20264a;
   }
 }
 :root[data-theme='dark'] {
@@ -80,15 +74,12 @@
   --accent-soft: #23302a;
   --accent-text: #111413;
   --good: #7fd69a;
-  --good-bg: #15301f;
   --partial: #f0c162;
   --partial-bg: #352a10;
   --bad: #ff9a8f;
   --bad-bg: #3a1a17;
   --neutral: #a4a8a5;
-  --neutral-bg: #232625;
   --self: #aab6ff;
-  --self-bg: #20264a;
 }
 
 /* ---------- Base ---------- */
@@ -385,7 +376,7 @@ select {
   cursor: pointer;
 }
 select:focus,
-input:focus {
+input:not([type='checkbox'], [type='radio']):focus {
   outline: none;
   border-color: var(--accent);
   box-shadow: 0 0 0 3px var(--accent-soft);
@@ -1005,7 +996,7 @@ input[type='radio']:disabled {
 .filters.no-perspective .perspective-checks .opt input {
   opacity: 0.5;
 }
-.filters.no-perspective .filters-note {
+.filters.no-perspective .perspective-checks .filters-note {
   color: var(--partial);
 }
 .filters .reset {
@@ -1300,6 +1291,14 @@ input[type='radio']:disabled {
   :root.filters-open {
     overflow: hidden;
   }
+}
+
+/* Search, filters and sorting run in the browser; without JavaScript the A–Z list is linked below the cards. */
+:root:not([data-js]) :is(.dir-toolbar, .filters) {
+  display: none;
+}
+:root:not([data-js]) .dir-body {
+  grid-template-columns: 1fr;
 }
 
 /* ---------- Cards ---------- */
@@ -1966,10 +1965,6 @@ input[type='radio']:disabled {
   background: var(--bg-soft);
   border: 1px solid var(--line);
 }
-.step-law {
-  font-weight: 600;
-  background: var(--surface);
-}
 
 /* Ownership tree */
 .owner-tree {
@@ -2447,17 +2442,6 @@ main > h1:first-child {
   line-height: 1.3;
   overflow-wrap: anywhere;
 }
-.sx-reach {
-  grid-area: reach;
-  justify-self: end;
-  align-self: start;
-  white-space: nowrap;
-  padding: 0.15rem 0.55rem;
-  border-radius: 999px;
-  background: var(--bg-soft);
-  color: var(--text-2);
-  font-weight: 550;
-}
 
 .sx-chips {
   list-style: none;
@@ -2527,11 +2511,6 @@ main > h1:first-child {
   color: var(--bad);
 }
 
-.sx-tools {
-  margin: 0;
-  color: var(--text-2);
-  line-height: 1.5;
-}
 .sx-details {
   margin-top: auto;
   border-top: 1px solid var(--line);
@@ -2616,10 +2595,6 @@ main > h1:first-child {
   }
   .sx-org-head > :first-child {
     margin-top: 0.2rem;
-  }
-  .sx-reach {
-    justify-self: start;
-    margin-top: 0.15rem;
   }
   .sx-details .sx-table thead {
     display: none;

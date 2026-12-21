@@ -1,6 +1,7 @@
 // Matches pasted tool names against the directory. Only an exact name counts (ignoring case, accents, spaces and
 // punctuation); everything else is returned as open, with similar names to pick from, and never decided here.
 import type { CardData } from './card.ts';
+import { plain } from './text.ts';
 
 type Named = Pick<CardData, 'id' | 'name' | 'brands'>;
 
@@ -19,7 +20,6 @@ export interface OpenName {
 
 const MAX_CANDIDATES = 4;
 
-const plain = (s: string) => s.normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase();
 /** "+" and "#" tell names apart (Notepad and Notepad++). */
 const key = (s: string) => plain(s).replace(/[^\p{L}\p{N}+#]/gu, '');
 const words = (s: string) =>

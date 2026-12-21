@@ -274,7 +274,7 @@ const categories = ds.categoryGroups
   /** Rows shown before "Show all", as in the style above. */
   const FIRST = 40;
   const select = document.querySelector<HTMLSelectElement>('#law-category')!;
-  let categoryPage = document.querySelector<HTMLAnchorElement>('#law-category-page')!;
+  const categoryPage = document.querySelector<HTMLAnchorElement>('#law-category-page')!;
   const status = document.querySelector<HTMLElement>('#law-status')!;
   const sections = [...document.querySelectorAll<HTMLElement>('.law-route')].map((el) => ({
     el,
@@ -309,12 +309,8 @@ const categories = ds.categoryGroups
     }
     const tools = `${total} ${total === 1 ? 'tool' : 'tools'} in this category`;
     status.textContent = !category ? '' : data < total ? `${tools}, ${data} with data in reach` : tools;
-    // A new element each time: client.ts remembers the first address of a link it has added the perspective to.
-    const link = categoryPage.cloneNode(true) as HTMLAnchorElement;
-    link.hidden = !category;
-    link.setAttribute('href', `/categories/${category ? `${category}/` : ''}`);
-    categoryPage.replaceWith(link);
-    categoryPage = link;
+    categoryPage.hidden = !category;
+    categoryPage.setAttribute('href', `/categories/${category ? `${category}/` : ''}`);
   }
 
   /** Keeps the category in the address, so a filtered list can be shared. */
@@ -322,7 +318,7 @@ const categories = ds.categoryGroups
     const url = new URL(location.href);
     if (select.value) url.searchParams.set('cat', select.value);
     else url.searchParams.delete('cat');
-    history.replaceState(null, '', url.toString().replace(/%2C/g, ','));
+    history.replaceState(history.state, '', url.toString().replace(/%2C/g, ','));
   }
 
   select.addEventListener('change', () => {

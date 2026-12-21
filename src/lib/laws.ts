@@ -5,7 +5,7 @@ import { citation } from './cite.ts';
 import { newestCheck } from './freshness.ts';
 import { reachesByLaw } from './graph.ts';
 import { loadDataset } from './load.ts';
-import { markdownFooter, markdownPath } from './markdown.ts';
+import { markdownFooter, markdownPath, md } from './markdown.ts';
 import type { Dataset, Law, ProductView, Reach } from './types.ts';
 import { allViews } from './views.ts';
 import { SITE } from '../site.ts';
@@ -178,8 +178,6 @@ export const lawJsonLd = (law: Law, summary: string) =>
     ],
     about: { '@type': 'Legislation', name: law.name, url: law.url },
   });
-
-const md = (s: string) => s.replace(/([\\`*_[\]<>|])/g, '\\$1');
 
 /**
  * /laws/<id>.md. Not made from the HTML like most pages: the longest lists would not fit one page (MARKDOWN_LIMIT), so
