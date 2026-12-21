@@ -1,0 +1,68 @@
+/* ---------- Small screens: less introduction, content sooner ---------- */
+@media (max-width: 46rem) {
+  h1 {
+    font-size: 30px;
+    margin: 1.2rem 0 0.5rem;
+  }
+  .lead {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+  .prose {
+    font-size: 17px;
+  }
+  .prose h2 {
+    font-size: 23px;
+  }
+  /* iPhones zoom into fields with smaller text. */
+  select,
+  input[type='search'],
+  input:not([type]),
+  input[type='text'] {
+    font-size: 16px;
+  }
+  .hero {
+    padding: 1.1rem 0 0.9rem;
+  }
+  .hero h1 {
+    font-size: clamp(20px, 6.4vw, 30px);
+    margin-bottom: 0.4rem;
+  }
+  .hero .lead {
+    font-size: 15px;
+    line-height: 1.45;
+  }
+  .hero .stats,
+  .hero .provenance,
+  .lead-more {
+    display: none;
+  }
+  .dir-toolbar {
+    gap: 0.5rem;
+  }
+  .dir-body {
+    margin-top: 0.9rem;
+  }
+  .result-count {
+    margin-bottom: 0.5rem;
+  }
+  :is(.lead, .provenance, .stale-note) + .perspective {
+    margin-block: 1rem;
+  }
+  .az-index {
+    gap: 0;
+  }
+  .az-index a {
+    display: grid;
+    place-items: center;
+    min-width: 40px;
+    min-height: 40px;
+  }
+  .az-list li {
+    padding: 0;
+  }
+  .az-list a {
+    display: block;
+    padding: 0.45rem 0;
+  }
+}

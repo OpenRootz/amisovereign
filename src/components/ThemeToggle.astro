@@ -15,19 +15,28 @@
   const KEY = 'amisovereign.theme';
   const root = document.documentElement;
   const current = () => root.dataset.theme ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  // Switches the theme with transitions off, so every colour changes at once (data-theme-switch in base.css).
+  const instantly = (change: () => void) => {
+    root.dataset.themeSwitch = '';
+    change();
+    void getComputedStyle(root).color; // apply the new colours while transitions are off
+    delete root.dataset.themeSwitch;
+  };
   document.querySelectorAll<HTMLButtonElement>('.theme-toggle').forEach((btn) =>
-    btn.addEventListener('click', () => {
-      const next = current() === 'dark' ? 'light' : 'dark';
-      root.dataset.theme = next;
-      try {
-        // Back to "follow the system" if the choice matches it.
-        if (next === (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')) {
-          localStorage.removeItem(KEY);
-          delete root.dataset.theme;
-        } else localStorage.setItem(KEY, next);
-      } catch {
-        /* storage disabled: theme lasts for this page */
-      }
-    }),
+    btn.addEventListener('click', () =>
+      instantly(() => {
+        const next = current() === 'dark' ? 'light' : 'dark';
+        root.dataset.theme = next;
+        try {
+          // Back to "follow the system" if the choice matches it.
+          if (next === (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')) {
+            localStorage.removeItem(KEY);
+            delete root.dataset.theme;
+          } else localStorage.setItem(KEY, next);
+        } catch {
+          /* storage disabled: theme lasts for this page */
+        }
+      }),
+    ),
   );
 </script>
