@@ -240,10 +240,10 @@ describe('official registers in the report', () => {
     expect(toolRegisters(entries, real.assuranceSchemes, expandTrust(['CH'], real.blocs), now)).toEqual([]);
   });
 
-  it('shows all registers without a perspective', () => {
+  it('shows all registers without a perspective, those with most tools first', () => {
     expect(toolRegisters(entries, real.assuranceSchemes, null, now).map((g) => g.name)).toEqual([
-      fedramp!.name,
       ens!.name,
+      fedramp!.name,
     ]);
   });
 

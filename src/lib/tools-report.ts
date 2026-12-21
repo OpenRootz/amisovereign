@@ -222,8 +222,8 @@ export interface RegisterTool extends RegisterSummary {
 export const EXPIRY_MONTHS = 6;
 
 /**
- * Tools with entries in official registers, by scheme: those run by authorities within your trust, or all without a
- * perspective. Facts only: an entry changes no verdict, and tools without one are not mentioned.
+ * Tools with entries in official registers, by scheme, most tools first: those run by authorities within your trust, or
+ * all without a perspective. Facts only: an entry changes no verdict, and tools without one are not mentioned.
  */
 export function toolRegisters(
   entries: DirectoryEntry[],
@@ -252,7 +252,8 @@ export function toolRegisters(
             Number(!!b.ends) - Number(!!a.ends) || (a.ends && b.ends ? a.until![0]!.localeCompare(b.until![0]!) : 0),
         ),
     }))
-    .filter((s) => s.tools.length > 0);
+    .filter((s) => s.tools.length > 0)
+    .sort((a, b) => b.tools.length - a.tools.length || a.name.localeCompare(b.name, 'en'));
 }
 
 export interface Finding {
