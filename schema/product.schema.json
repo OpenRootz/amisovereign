@@ -24,7 +24,8 @@
       "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
     },
     "name": {
-      "type": "string"
+      "type": "string",
+      "pattern": "\\S"
     },
     "brands": {
       "type": "array",
@@ -63,10 +64,12 @@
     },
     "website": {
       "type": "string",
-      "format": "uri"
+      "format": "uri",
+      "pattern": "^https?://"
     },
     "description": {
-      "type": "string"
+      "type": "string",
+      "pattern": "\\S"
     },
     "hosting": {
       "type": "array",
@@ -112,7 +115,8 @@
             "description": "What user data this dependency can access in the clear"
           },
           "notes": {
-            "type": "string"
+            "type": "string",
+            "pattern": "\\S"
           },
           "sources": {
             "type": "array",
@@ -215,7 +219,8 @@
       }
     },
     "notes": {
-      "type": "string"
+      "type": "string",
+      "pattern": "\\S"
     },
     "sources": {
       "type": "array",
@@ -251,7 +256,8 @@
       "properties": {
         "url": {
           "type": "string",
-          "format": "uri"
+          "format": "uri",
+          "pattern": "^https?://"
         },
         "updated_at": {
           "type": "string",
@@ -259,7 +265,8 @@
           "description": "Date this source was last looked up"
         },
         "note": {
-          "type": "string"
+          "type": "string",
+          "pattern": "\\S"
         }
       }
     }

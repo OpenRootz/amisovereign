@@ -18,7 +18,8 @@
             "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
           },
           "name": {
-            "type": "string"
+            "type": "string",
+            "pattern": "\\S"
           },
           "short": {
             "type": "string",
@@ -37,7 +38,8 @@
           },
           "url": {
             "type": "string",
-            "format": "uri"
+            "format": "uri",
+            "pattern": "^https?://"
           },
           "screening": {
             "enum": ["un-xml", "ofac-sdn", "eu-fsf", "uk", "ch-seco", "opensanctions"]

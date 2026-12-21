@@ -4,8 +4,8 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { Ajv } from 'ajv';
 import addFormats from 'ajv-formats';
-import { loadRaw, loadDataset } from '../src/lib/load.ts';
-import { checkDataset, type Issue } from '../src/lib/check.ts';
+import { loadDataset, loadRaw, strayFiles } from '../src/lib/load.ts';
+import { checkDataset, duplicates, undated, type Issue } from '../src/lib/check.ts';
 
 const ajv = new Ajv({ allErrors: true });
 addFormats.default(ajv);
@@ -41,6 +41,12 @@ for (const [dir, name] of [
   ['products', 'product'],
   ['laws', 'law'],
 ] as const) {
+  for (const where of strayFiles(dir))
+    issues.push({
+      level: 'error',
+      where,
+      message: 'is not read: files must be named <id>.yaml and stand in this folder',
+    });
   for (const f of raw[dir]) {
     schemaOk = validateWith(name, f.file, f.value) && schemaOk;
     const id = (f.value as { id?: string } | null)?.id;
@@ -57,10 +63,26 @@ schemaOk = validateWith('types', 'types.yaml', raw.types) && schemaOk;
 schemaOk = validateWith('sanctions', 'sanctions.yaml', raw.sanctions) && schemaOk;
 schemaOk = validateWith('assurance', 'assurance.yaml', raw.assurance) && schemaOk;
 
+// Later entries with the same id would replace earlier ones.
+for (const [where, list] of Object.entries({
+  'jurisdictions.yaml': raw.jurisdictions?.blocs,
+  'perspectives.yaml': raw.perspectives?.perspectives,
+  'categories.yaml, groups': raw.categories?.groups,
+  'categories.yaml': raw.categories?.categories,
+  'types.yaml': raw.types?.types,
+  'sanctions.yaml': raw.sanctions?.regimes,
+  'assurance.yaml': raw.assurance?.schemes,
+}))
+  for (const id of schemaOk ? duplicates(list.map((x) => x.id)) : [])
+    issues.push({ level: 'error', where, message: `id "${id}" is used twice` });
+
 // Referential checks only make sense on structurally valid data.
 if (schemaOk) {
   const ds = loadDataset();
   issues.push(...checkDataset(ds));
+  for (const f of [...raw.orgs, ...raw.products, ...raw.laws])
+    for (const url of undated(f.value))
+      issues.push({ level: 'warning', where: f.file, message: `source ${url} has no updated_at date` });
   for (const t of ds.toolTypes)
     if (Object.values(ds.products).filter((p) => p.types?.includes(t.id)).length < 2)
       issues.push({
