@@ -1,5 +1,6 @@
 import type { Bloc, Code, ProductView, Reach } from './types.ts';
 import { confirmedUltimate } from './graph.ts';
+import { youHost } from './kind.ts';
 
 export type Light = 'good' | 'partial' | 'bad' | 'unknown' | 'self';
 
@@ -62,11 +63,13 @@ export const isOwnAuthority = (code: Code, trust: Trust): boolean => trust.codes
 export function evaluate(view: ProductView, trust: Trust): Evaluation {
   const { product, chain, reaches, dependencyChains, dependencyPresumed } = view;
   const ok = (c: Code) => trust.codes.has(c);
+  const software = product.kind === 'software';
+  const op = chain[0];
   // Without a documented country an org is neither inside nor outside your trust: it can only make a verdict unknown.
   const foreign = (o: { country?: Code }) => o.country !== undefined && !ok(o.country);
   const named = (o: { name: string; country?: Code }) => `${o.name} (${o.country ?? 'country unknown'})`;
   // Fully open, self-hostable software can be run and forked without its vendor: a foreign vendor matters less.
-  const independent = product.kind === 'software' && product.open_source === 'full' && product.self_hostable;
+  const independent = youHost(product) && product.open_source === 'full';
   const softened = (v: Verdict): Verdict =>
     independent && v.light === 'bad'
       ? { light: 'partial', reason: `${v.reason}; fully open source, so it can be run without them` }
@@ -86,7 +89,7 @@ export function evaluate(view: ProductView, trust: Trust): Evaluation {
   const unplaced = confirmed.filter((o) => o.country === undefined);
   const foreignMinority = minority.filter((m) => foreign(m.owner));
   const minorityNote = foreignMinority.length
-    ? `; minority stake: ${foreignMinority.map((m) => `${named(m.owner)}${m.share ? ` ${m.share}` : ''}`).join(', ')}`
+    ? `; minority stake: ${foreignMinority.map((m) => `${named(m.owner)}${m.share ? ` ${m.share}` : ''}${m.presumed ? ' (presumed)' : ''}`).join(', ')}`
     : '';
   const presumedNote = presumedOrgs.length ? `; presumed, not confirmed: ${presumedOrgs.map(named).join(', ')}` : '';
   const controlledBy = (orgs: typeof ultimate) =>
@@ -103,14 +106,16 @@ export function evaluate(view: ProductView, trust: Trust): Evaluation {
       : { light: 'good', reason: controlledBy(ultimate) + presumedNote + minorityNote };
   else if (foreignUltimate.length > 0)
     ownership = softened({ light: 'bad', reason: controlledBy(ultimate) + presumedNote + minorityNote });
-  else
-    ownership = {
-      light: 'partial',
-      reason: `Intermediate owner outside your trust: ${foreignControllers.map(named).join(', ')}${presumedNote}${minorityNote}`,
-    };
+  else {
+    const between = foreignControllers.filter((o) => o !== op);
+    const outside = [
+      ...(op && foreign(op) ? [`${software ? 'Developer' : 'Operator'} outside your trust: ${named(op)}`] : []),
+      ...(between.length > 0 ? [`Intermediate owner outside your trust: ${between.map(named).join(', ')}`] : []),
+    ];
+    ownership = { light: 'partial', reason: `${outside.join('; ')}${presumedNote}${minorityNote}` };
+  }
 
   // Operator: where the operating (or developing) entity is legally based.
-  const op = chain[0];
   const operations: Verdict = !op
     ? { light: 'unknown', reason: 'Operator unknown' }
     : op.country === undefined
@@ -125,7 +130,7 @@ export function evaluate(view: ProductView, trust: Trust): Evaluation {
   const inside = product.hosting.filter(ok);
   // Hosting given only as a bloc you trust in part: the country may or may not be one of yours.
   const unclear = product.hosting.filter((c) => trust.partial.has(c));
-  if (product.kind === 'software') {
+  if (youHost(product)) {
     const recipients = product.dependencies.flatMap((d, i) => {
       if (d.data === 'none') return [];
       const orgs = dependencyChains[i] ?? [];
@@ -185,7 +190,7 @@ export function evaluate(view: ProductView, trust: Trust): Evaluation {
       : !op || unplaced.length > 0
         ? {
             light: 'unknown',
-            reason: `No foreign legal reach documented, but ${op ? `the country of ${unplaced.map((o) => o.name).join(', ')}` : product.kind === 'software' ? 'the developer' : 'the operator'} is unknown`,
+            reason: `No foreign legal reach documented, but ${op ? `the country of ${unplaced.map((o) => o.name).join(', ')}` : software ? 'the developer' : 'the operator'} is unknown`,
           }
         : { light: 'good', reason: 'No known foreign legal reach' };
   else if (certainReaches.some((r) => r.exposes === 'content'))
@@ -240,7 +245,6 @@ export function evaluate(view: ProductView, trust: Trust): Evaluation {
   let exit: Verdict;
   let exitScore: number;
   // Software that is not self-hostable is installed on your devices, so it is no service either.
-  const software = product.kind === 'software';
   const closed = software ? 'Proprietary software, not self-hostable' : 'Service only';
   const openExport = product.data_export === 'open-format' ? ', export in open formats' : '';
   if (product.self_hostable && product.open_source === 'full') {
@@ -290,7 +294,7 @@ export function basedInside(view: ProductView, trust: Trust): boolean {
   return (
     e.ownership.light === 'good' &&
     e.operations.light === 'good' &&
-    (e.data.light === 'good' || (e.data.light === 'self' && view.product.self_hostable)) &&
+    (e.data.light === 'good' || e.data.light === 'self') &&
     e.sanctions.light === 'good' &&
     contentOutOfReach(e)
   );

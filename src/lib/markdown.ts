@@ -12,6 +12,9 @@ import { SITE } from '../site.ts';
 /** Most characters of one markdown page (~25K tokens); the build fails above it (src/integrations/markdown-pages.ts). */
 export const MARKDOWN_LIMIT = 100_000;
 
+/** Text for a markdown page, with the characters escaped that have a meaning there. */
+export const md = (s: string) => s.replace(/([\\`*_[\]<>|])/g, '\\$1');
+
 /** Address of the markdown version of a page path: `/` → `/index.md`, `/about/` → `/about.md`. */
 export const markdownPath = (pagePath: string) =>
   pagePath === '/' || pagePath === '' ? '/index.md' : `${pagePath.replace(/\/$/, '')}.md`;
@@ -121,6 +124,6 @@ export function htmlToMarkdown(html: string): string | undefined {
   if (!main) return undefined;
   const [body] = clean(main, new URL(pageUrl));
   const root = { type: 'root', children: [body] };
-  const md = toMarkdown.stringify(toMarkdown.runSync(root as never) as never);
-  return `${md.trim()}\n\n${markdownFooter(pageUrl)}`;
+  const text = toMarkdown.stringify(toMarkdown.runSync(root as never) as never);
+  return `${text.trim()}\n\n${markdownFooter(pageUrl)}`;
 }

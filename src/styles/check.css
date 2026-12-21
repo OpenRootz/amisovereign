@@ -1,4 +1,7 @@
 /* "Check my tools" page. Most of its markup is made in the browser (check-client.ts). */
+:root:not([data-js]) #check {
+  display: none;
+}
 .check-entry {
   margin-top: 1.6rem;
   padding: 1.2rem;

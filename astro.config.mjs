@@ -29,8 +29,8 @@ export default defineConfig({
   // Load a page when its link is hovered or focused, so it opens at once.
   prefetch: { prefetchAll: true, defaultStrategy: 'hover' },
   // A content security policy in every page: scripts only from this site or with the hash of an inline script
-  // Astro wrote, styles only from this site. The server adds the rest (openrootz-infra/sites/amisovereign/site.caddy).
-  security: { csp: true },
+  // Astro wrote, styles only from this site, no frames, media or workers. The server adds the rest (openrootz-infra/sites/amisovereign/site.caddy).
+  security: { csp: { directives: ["frame-src 'none'", "media-src 'none'", "worker-src 'none'"] } },
   integrations: [
     sitemap({
       // Pages with facts carry the date these were last checked; loaded on first use, so `astro dev` skips it.

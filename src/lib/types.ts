@@ -32,8 +32,6 @@ export interface SanctionListing {
   program?: string;
   /** Listing id on the official list. */
   reference?: string;
-  /** For schemes without a register: the audited period as the provider's report states it. */
-  audited?: { from?: string; to: string; report?: string };
   sources: Source[];
 }
 
@@ -157,7 +155,7 @@ export interface Product {
   operator?: string;
   website: string;
   description?: string;
-  /** Countries where user data is stored. Empty = unknown (services) or "wherever you host it" (software). */
+  /** Countries where user data is stored. Empty = unknown, or "wherever you host it" for software you run yourself. */
   hosting: Code[];
   /**
    * fixed: the provider decides where data is stored (default).
@@ -278,8 +276,8 @@ export interface ProductView {
   chain: Org[];
   /** Controllers with no controlling owner of their own. */
   ultimate: Org[];
-  /** Non-controlling stakes anywhere in the chain. */
-  minority: Array<{ owner: Org; of: Org; share?: string }>;
+  /** Non-controlling stakes anywhere in the chain. `presumed`: the stake, or the control above it, is not confirmed. */
+  minority: Array<{ owner: Org; of: Org; share?: string; presumed?: true }>;
   /** Ids of chain orgs reached only through a presumed (unconfirmed) ownership link. */
   presumed: string[];
   /** Sanctions and restriction listings of the operator, its controlling owners and data-holding dependencies. */

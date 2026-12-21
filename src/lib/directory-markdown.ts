@@ -18,13 +18,13 @@ import {
   type ToolSection,
 } from './categories.ts';
 import { citation } from './cite.ts';
+import { kindLabel } from './kind.ts';
 import { lawPath } from './laws.ts';
 import { loadDataset } from './load.ts';
-import { markdownFooter, markdownPath } from './markdown.ts';
+import { markdownFooter, markdownPath, md } from './markdown.ts';
 import type { Category, ToolType } from './types.ts';
 import { SITE } from '../site.ts';
 
-const md = (s: string) => s.replace(/([\\`*_[\]<>|])/g, '\\$1');
 const page = (path: string) => new URL(path, SITE.url).href;
 export const categoryPath = (id: string) => `/categories/${id}.md`;
 export const subcategoryPath = (category: string, type: string) => `/categories/${category}/${type}.md`;
@@ -150,7 +150,7 @@ function listingMarkdown(p: {
     const name = sections.length > 1 ? (type?.name ?? 'Other tools') : 'All tools';
     lines.push('', `## ${md(name)}`, '');
     for (const v of tools) {
-      const kind = v.product.kind === 'software' ? 'self-hosted software' : 'service';
+      const kind = kindLabel(v.product).toLowerCase();
       const link = page(`/products/${v.product.id}.md`);
       lines.push(`- [${md(v.product.name)}](${link}) (${kind}): ${md(toolSummary(v))}`);
     }

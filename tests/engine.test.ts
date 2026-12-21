@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { buildView, controlChain } from '../src/lib/graph.ts';
+import { buildView, controlGraph } from '../src/lib/graph.ts';
 import { contentOutOfReach, evaluate, expandTrust, sortScore } from '../src/lib/evaluate.ts';
 import { checkDataset } from '../src/lib/check.ts';
 import { addonLabel, cardHtml } from '../src/lib/card.ts';
@@ -129,7 +129,7 @@ const US = (ds: Dataset) => expandTrust(['US'], ds.blocs);
 describe('ownership chain', () => {
   it('walks to the ultimate owner and survives cycles', () => {
     const ds = dataset([org('a', 'DE', 'b'), org('b', 'US', 'a')]);
-    expect(controlChain('a', ds.orgs).map((o) => o.id)).toEqual(['a', 'b']);
+    expect(controlGraph('a', ds.orgs).map((n) => n.org.id)).toEqual(['a', 'b']);
   });
 });
 
@@ -156,6 +156,21 @@ describe('joint and minority ownership', () => {
     const e = evaluate(buildView(product({ hosting: ['DE'] }), ds), EU(ds));
     expect(e.ownership.light).toBe('good');
     expect(e.legal.light).toBe('good');
+  });
+
+  it('calls an operator outside the trust an operator, not an intermediate owner', () => {
+    const ds = dataset([org('op', 'CH', 'mid'), org('mid', 'US', 'top'), org('top', 'DE')]);
+    const { ownership } = evaluate(buildView(product({}), ds), EU(ds));
+    expect(ownership.light).toBe('partial');
+    expect(ownership.reason).toBe(
+      'Operator outside your trust: op (CH); Intermediate owner outside your trust: mid (US)',
+    );
+  });
+
+  it('marks a minority stake that is not confirmed', () => {
+    const owners: Org['owners'] = [{ org: 'fund', control: false, certainty: 'presumed', sources: src }];
+    const ds = dataset([{ ...org('op', 'DE'), owners }, org('fund', 'US')]);
+    expect(evaluate(buildView(product({}), ds), EU(ds)).ownership.reason).toContain('fund (US) (presumed)');
   });
 
   it('a contracted developer abroad adds software-supply exposure only', () => {
@@ -357,7 +372,7 @@ describe('register entries', () => {
       { ...entry },
       { ...entry, scheme: 'tiered' },
       { ...entry, scheme: 'tiered', service: 'B', level: 'Medium' },
-      { ...entry, service: 'C', since: '2028-01-01', until: '2027-01-01' },
+      { ...entry, service: 'C', since: '2026-02-01', until: '2026-01-01', renewal_pending: true },
     ]).map((i) => i.message);
     expect(messages).toEqual([
       'unknown assurance scheme "nope"',
@@ -510,7 +525,11 @@ describe('self-hosting and region choice', () => {
   it('software that syncs data to a foreign cloud is not "you decide"', () => {
     const ds = dataset([org('op', 'US'), org('cloud', 'US')]);
     const view = buildView(
-      product({ kind: 'software', dependencies: [{ org: 'cloud', role: 'sync', data: 'content' }] }),
+      product({
+        kind: 'software',
+        self_hostable: true,
+        dependencies: [{ org: 'cloud', role: 'sync', data: 'content' }],
+      }),
       ds,
     );
     const e = evaluate(view, EU(ds));
@@ -525,11 +544,33 @@ describe('self-hosting and region choice', () => {
       org('pe', 'US'),
     ]);
     const { data } = evaluate(
-      buildView(product({ kind: 'software', dependencies: [{ org: 'cloud', role: 'sync', data: 'content' }] }), ds),
+      buildView(
+        product({
+          kind: 'software',
+          self_hostable: true,
+          dependencies: [{ org: 'cloud', role: 'sync', data: 'content' }],
+        }),
+        ds,
+      ),
       EU(ds),
     );
     expect(data.light).toBe('unknown');
     expect(data.reason).toContain('cloud, presumably controlled by pe (US) (not confirmed)');
+  });
+
+  it('a foreign provider that receives no data does not count against software you host', () => {
+    const ds = dataset([org('op', 'DE'), org('pay', 'US')]);
+    const dependencies: Product['dependencies'] = [{ org: 'pay', role: 'payments', data: 'none' }];
+    const view = buildView(product({ kind: 'software', self_hostable: true, dependencies }), ds);
+    expect(evaluate(view, EU(ds)).data).toEqual({ light: 'self', reason: 'You run it: data is where you host it' });
+  });
+
+  it('judges an installed app that is not self-hostable by where its vendor stores data', () => {
+    const ds = dataset([org('op', 'DE')]);
+    const app = (hosting: string[]) => evaluate(buildView(product({ kind: 'software', hosting }), ds), EU(ds));
+    expect(app([]).data.light).toBe('unknown');
+    expect(app(['DE']).data.light).toBe('good');
+    expect(app(['US']).data.light).toBe('bad');
   });
 
   it('does not call installed software a service', () => {

@@ -1,0 +1,12 @@
+// What kind of offer a tool is, in one place: whether you host it, and the badge that says so.
+import type { Product } from './types.ts';
+
+type Offer = Pick<Product, 'kind' | 'self_hostable'>;
+
+/** Software you run yourself. Installed software that is not self-hostable depends on its vendor like a service. */
+export const youHost = (p: Offer) => p.kind === 'software' && p.self_hostable;
+
+export const kindLabel = (p: Offer) =>
+  p.kind === 'service' ? 'Service' : youHost(p) ? 'Self-hosted' : 'Installed app';
+
+export const kindClass = (p: Offer) => (p.kind === 'software' ? 'tag-software' : 'tag-service');

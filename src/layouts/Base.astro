@@ -50,6 +50,8 @@ const current = (href: string) =>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
+    {/* Not even this site's own requests say which search, filters or perspective the address holds. */}
+    <meta name="referrer" content="strict-origin" />
     <meta name="robots" content={noindex ? 'noindex' : 'max-image-preview:large'} />
     {!noindex && <link rel="canonical" href={canonical} />}
     <link rel="sitemap" href="/sitemap-index.xml" />
@@ -83,8 +85,9 @@ const current = (href: string) =>
       } catch {}
       // Which form the "Viewing as" box will take, so its space is kept until the page script fills it (client.ts).
       try {
-        const own = /[?&](view|trust)=/.exec(location.search)?.[1];
-        const saved = own ? '' : (localStorage.getItem('amisovereign.perspective') ?? '');
+        const stored = localStorage.getItem('amisovereign.perspective') ?? '';
+        const own = !(history.state?.chosen && stored) && /[?&](view|trust)=/.exec(location.search)?.[1];
+        const saved = own ? '' : stored;
         const asked = localStorage.getItem('amisovereign.suggestion-dismissed') === '1';
         document.documentElement.dataset.hint =
           own === 'trust' || saved.startsWith('trust=') ? 'custom' : own || saved ? 'set' : asked ? 'line' : 'suggest';

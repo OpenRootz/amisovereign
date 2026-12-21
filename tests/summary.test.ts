@@ -52,8 +52,10 @@ describe('tool page summary', () => {
 
   it('claims no data location or data access for software you host', () => {
     expect(productTitle(card({ kind: 'software' }))).toBe('Acme: owner, licence and legal reach');
-    expect(summary({ kind: 'software', hosting: [] }, [reach('US CLOUD Act', { exposes: 'software-supply' })])).toBe(
-      'Developed by Acme GmbH (Germany). Runs where you host it.',
-    );
+    expect(
+      summary({ kind: 'software', selfhost: true, hosting: [] }, [
+        reach('US CLOUD Act', { exposes: 'software-supply' }),
+      ]),
+    ).toBe('Developed by Acme GmbH (Germany). Runs where you host it.');
   });
 });

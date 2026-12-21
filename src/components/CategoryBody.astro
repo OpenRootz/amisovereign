@@ -13,6 +13,7 @@ import {
   type ToolSection,
 } from '../lib/categories.ts';
 import Cite from './Cite.astro';
+import { kindClass, kindLabel } from '../lib/kind.ts';
 import { lawPath } from '../lib/laws.ts';
 
 interface Link {
@@ -176,9 +177,7 @@ const join = (extra: string) => `${filter}${filter.includes('?') ? '&' : '?'}${e
           <div class="cat-tool-name">
             <a href={`/products/${v.product.id}/`}>{v.product.name}</a>
             <span class="cat-tool-tags">
-              <span class:list={['tag', v.product.kind === 'software' ? 'tag-software' : 'tag-service']}>
-                {v.product.kind === 'software' ? 'Self-hosted' : 'Service'}
-              </span>
+              <span class:list={['tag', kindClass(v.product)]}>{kindLabel(v.product)}</span>
               {v.product.open_source === 'full' && <span class="tag tag-open">Open source</span>}
             </span>
           </div>

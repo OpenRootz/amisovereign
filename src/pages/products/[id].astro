@@ -4,6 +4,7 @@ import PerspectiveBar from '../../components/PerspectiveBar.astro';
 import Light from '../../components/Light.astro';
 import { loadDataset } from '../../lib/load.ts';
 import { reachesByLaw } from '../../lib/graph.ts';
+import { kindClass, kindLabel, youHost } from '../../lib/kind.ts';
 import { allViews } from '../../lib/views.ts';
 import { inlineJson } from '../../lib/json.ts';
 import { DIMENSIONS } from '../../lib/evaluate.ts';
@@ -149,9 +150,7 @@ const altContext = { countryName: (c: string) => ds.countries[c] ?? ds.blocs[c]?
       <div class="product-title">
         <h1>{product.name}</h1>
         <div class="card-badges">
-          <span class:list={['tag', product.kind === 'software' ? 'tag-software' : 'tag-service']}>
-            {product.kind === 'software' ? 'Self-hosted software' : 'Service'}
-          </span>
+          <span class:list={['tag', kindClass(product)]}>{kindLabel(product)}</span>
           <span class:list={['tag', product.open_source === 'full' ? 'tag-open' : 'tag-plain']}>
             {OPEN[product.open_source]}
             {product.license && ` · ${product.license}`}
@@ -247,7 +246,9 @@ const altContext = { countryName: (c: string) => ds.countries[c] ?? ds.blocs[c]?
             <p class="muted">
               {chain.length === 0 || chain.some((o) => !o.country)
                 ? 'Unknown: without a documented operator and country, legal reach cannot be assessed.'
-                : 'No documented law reaches this product.'}
+                : !youHost(product) && product.hosting.length === 0
+                  ? 'No documented law reaches this product, but where it stores data is not documented.'
+                  : 'No documented law reaches this product.'}
             </p>
           )}
           <ul class="reaches">
@@ -357,7 +358,7 @@ const altContext = { countryName: (c: string) => ds.countries[c] ?? ds.blocs[c]?
                         )}
                       />
                       {scheme.status && <span class="level-meter">· {scheme.status}</span>}
-                      {scheme.ranked === false && (
+                      {scheme.ranked === false && entries.some((a) => a.level) && (
                         <span class="level-meter">
                           · {[...new Set(entries.flatMap((a) => a.level ?? []))].join(', ')}
                         </span>
@@ -516,7 +517,7 @@ const altContext = { countryName: (c: string) => ds.countries[c] ?? ds.blocs[c]?
             ))}
           </ol>
           {chain.at(-1) && (chain.at(-1)!.owners ?? []).length === 0 && (
-            <p class="muted small">No further controlling owner is known.</p>
+            <p class="muted small">No company that controls it is documented.</p>
           )}
         </section>
 
@@ -563,7 +564,7 @@ const altContext = { countryName: (c: string) => ds.countries[c] ?? ds.blocs[c]?
           <dl class="glance">
             <dt>Data stored in</dt>
             <dd>
-              {product.kind === 'software' ? (
+              {youHost(product) ? (
                 'Wherever you host it'
               ) : product.hosting.length ? (
                 <>

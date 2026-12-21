@@ -237,6 +237,15 @@ describe('US CLOUD Act', () => {
     expect(ask({ ...software, operator: 'us' }).lead).toBe('Its developer is, but no path to your data is documented.');
   });
 
+  it('names a US developer first when the software also sends data to a US provider', () => {
+    const { lead, text } = ask({ kind: 'software', hosting: [], operator: 'us', dependencies: [host('us')] });
+    expect(lead).toBe('Yes, through its developer.');
+    expect(text).toContain('its developer Big Inc. (US); its provider Big Inc. (US)');
+    expect(ask({ kind: 'software', operator: 'de-of-us', dependencies: [host('us')] }).lead).toBe(
+      'Yes, through its owner.',
+    );
+  });
+
   it('says what is missing instead of no', () => {
     expect(ask({ operator: 'de-maybe-us' }).lead).toBe('Possibly, but not confirmed.');
     expect(ask({ dependencies: [] }).lead).toBe('Not clear from the documented facts.');
@@ -382,6 +391,12 @@ describe('every tool in the directory', () => {
       expect(text).toContain(view.product.name.replace(/\.$/, ''));
       if (view.checked) expect(text).toMatch(/Last checked on \d{1,2} \w+ \d{4}\.$/);
     }
+  });
+
+  it('never says that a US operator or developer is not itself subject to the CLOUD Act', () => {
+    for (const { view, items } of all)
+      if (view.operator?.country === 'US')
+        expect(items.find((i) => i.id === 'cloud-act')!.lead, view.product.id).not.toMatch(/^Not itself/);
   });
 
   it('never answers no to the CLOUD Act, authorities or self-hosting', () => {

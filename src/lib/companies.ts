@@ -8,7 +8,7 @@ import { newestCheck, checkedDate } from './freshness.ts';
 import { controlGraph, inJurisdiction } from './graph.ts';
 import { jurisdictionName } from './laws.ts';
 import { loadDataset } from './load.ts';
-import { markdownFooter, markdownPath } from './markdown.ts';
+import { markdownFooter, markdownPath, md } from './markdown.ts';
 import { PAGES } from './page-meta.ts';
 import type { Dataset, Dependency, Law, Org, ProductView, Source } from './types.ts';
 import { allViews } from './views.ts';
@@ -204,8 +204,6 @@ export function companyJsonLd(c: Company, ds: Dataset) {
   });
 }
 
-const md = (s: string) => s.replace(/([\\`*_[\]<>|])/g, '\\$1');
-
 /** /companies/<id>.md. Written here and not from the HTML: the longest lists would not fit one page (MARKDOWN_LIMIT). */
 export function companyMarkdown(c: Company): string {
   const ds = loadDataset();
@@ -219,7 +217,7 @@ export function companyMarkdown(c: Company): string {
   const items = (views: ProductView[]) => views.map((v) => `${md(v.product.name)} \`${v.product.id}\``).join(', ');
   const lines = [`# ${md(org.name)}`, '', md(companySummary(c, ds)), '', '## Owner', ''];
   const links = (org.owners ?? []).filter((l) => ds.orgs[l.org]);
-  if (links.length === 0) lines.push('- No controlling owner is documented.');
+  if (links.length === 0) lines.push('- No company that controls it is documented.');
   for (const l of links) {
     const how =
       l.control === false

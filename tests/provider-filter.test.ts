@@ -7,7 +7,7 @@ import { allViews } from '../src/lib/views.ts';
 
 describe('matchesProvider', () => {
   const view = (kind: Product['kind'], ...chains: string[][]) => ({
-    product: { kind },
+    product: { kind, self_hostable: kind === 'software' },
     dependencyChains: chains.map((c) => c.map((id) => ({ id }))),
   });
 

@@ -34,11 +34,30 @@ let suggestion: PerspectiveState | null = null;
 /** The perspective is only in the address (a shared link, or storage is off): internal links have to pass it on. */
 let inAddressOnly = false;
 
+/** This page's address was written by a choice made here, not by a link: a later choice on another page wins over it. */
+const chosenHere = () => !!(history.state as { chosen?: boolean } | null)?.chosen;
+
 export function init() {
+  resolve();
+  setupPicker();
+  setupLinks();
+  render();
+  // The back button can bring a page back as it was left, before another perspective was chosen elsewhere.
+  window.addEventListener('pageshow', (e) => {
+    if (!e.persisted || state.source === 'url' || saved() === (state.id ? paramsOf(state) : null)) return;
+    resolve();
+    render();
+  });
+}
+
+function resolve() {
+  const stored = saved();
+  const outdated = chosenHere() && stored !== null;
+  suggestion = null;
   state = resolvePerspective(
     {
-      params: new URLSearchParams(location.search),
-      saved: saved(),
+      params: new URLSearchParams(outdated ? '' : location.search),
+      saved: stored,
       timeZone: Intl.DateTimeFormat().resolvedOptions().timeZone,
       languages: navigator.languages ?? [navigator.language],
     },
@@ -48,23 +67,32 @@ export function init() {
     if (!dismissed()) suggestion = state;
     state = { id: null, trust: [], source: 'none' };
   }
-  inAddressOnly = state.source === 'url' && saved() !== paramsOf(state);
-  setupPicker();
-  setupLinks();
-  render();
+  inAddressOnly = state.source === 'url' && stored !== paramsOf(state);
+  if (outdated && state.id) writeAddress(new URL(location.href));
+}
+
+/** Puts the chosen perspective into the address of this page. */
+function writeAddress(url: URL) {
+  url.searchParams.delete('view');
+  url.searchParams.delete('trust');
+  toParams(state).forEach((v, k) => url.searchParams.set(k, v));
+  history.replaceState({ ...(history.state as object | null), chosen: true }, '', url.toString().replace(/%2C/g, ','));
 }
 
 /** Adds the perspective to internal links just before they are prefetched or followed, including links added later. */
 function setupLinks() {
-  const original = new WeakMap<HTMLAnchorElement, string>();
+  const known = new WeakMap<HTMLAnchorElement, { original: string; written: string }>();
   const update = (e: Event) => {
     const link = e.target instanceof Element ? e.target.closest<HTMLAnchorElement>('a[href]') : null;
     if (!link) return;
-    // The perspective may have changed since the link was last touched.
-    const href = original.get(link) ?? link.getAttribute('href')!;
+    const now = link.getAttribute('href')!;
+    // The perspective may have changed since the link was last touched, or a page script may have set a new address.
+    const last = known.get(link);
+    const href = last?.written === now ? last.original : now;
     const next = inAddressOnly && state.id ? withPerspective(href, location.href, state) : null;
-    if (next) original.set(link, href);
-    if (link.getAttribute('href') !== (next ?? href)) link.setAttribute('href', next ?? href);
+    if (next) known.set(link, { original: href, written: next });
+    else known.delete(link);
+    if (now !== (next ?? href)) link.setAttribute('href', next ?? href);
   };
   for (const type of ['pointerover', 'focusin', 'click']) document.addEventListener(type, update, { capture: true });
 }
@@ -90,8 +118,8 @@ function choose(next: Pick<PerspectiveState, 'id' | 'trust'>) {
     inAddressOnly = true; // storage disabled: the URL still carries the choice
   }
   const url = new URL(location.href);
-  url.search = params;
-  history.replaceState(null, '', url);
+  url.search = '';
+  writeAddress(url);
   render();
   // An explicit choice is the cue for the directory to rank by fit.
   document.dispatchEvent(new Event('perspective-chosen'));
@@ -192,7 +220,12 @@ function renderHint(hint: HTMLElement) {
   yes.type = 'button';
   yes.className = 'btn btn-small btn-primary';
   yes.textContent = `View as ${label}`;
-  yes.addEventListener('click', () => choose(s));
+  // Both buttons disappear once used: keyboard users go on at the select they stand for.
+  const toSelect = () => document.querySelector<HTMLElement>('#perspective-select')?.focus();
+  yes.addEventListener('click', () => {
+    choose(s);
+    toSelect();
+  });
   const no = document.createElement('button');
   no.type = 'button';
   no.className = 'perspective-dismiss';
@@ -205,6 +238,7 @@ function renderHint(hint: HTMLElement) {
       /* storage disabled: the prompt returns on the next visit */
     }
     render();
+    toSelect();
   });
   hint.replaceChildren(text, yes, no);
 }
@@ -243,7 +277,9 @@ function render() {
         ? ''
         : listing
           ? own
-            ? 'binding on you'
+            ? kind === 'restriction'
+              ? 'your own jurisdiction'
+              : 'binding on you'
             : kind === 'restriction'
               ? 'foreign restriction'
               : 'foreign sanctions'

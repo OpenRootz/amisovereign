@@ -5,6 +5,7 @@ import { BACK_OFFICE_ROLES, owners, PRODUCT_ROLES, providers } from './concentra
 import { evaluate, isBinding, isOwnAuthority, type Evaluation, type Trust } from './evaluate.ts';
 import { isStale, STALE_MONTHS } from './freshness.ts';
 import { reachesByLaw } from './graph.ts';
+import { youHost } from './kind.ts';
 import type { AssuranceScheme, Code, Dataset, Org, SanctionHit } from './types.ts';
 
 /** Ids of tools in the list. */
@@ -114,7 +115,8 @@ const shared = (list: Array<{ org: Org; tools: Set<string> }>): Shared[] =>
 
 function unknownFacts({ view, roles = [] }: DirectoryEntry): UnknownFact[] {
   const { product, chain, presumed } = view;
-  const service = product.kind === 'service';
+  // Installed software that is not self-hostable depends on its vendor like a service.
+  const service = !youHost(product);
   const checks: Array<[UnknownFact, boolean]> = [
     ['operator', chain.length === 0],
     ['country', chain.some((o) => o.country === undefined)],

@@ -17,7 +17,7 @@ const others = perspectives.filter((p) => !PINNED.includes(p.id)).sort((a, b) =>
         Viewing as
       </label>
       <div class="select-wrap">
-        <select id="perspective-select">
+        <select id="perspective-select" autocomplete="off">
           <option value="" disabled selected>
             Choose one…
           </option>
