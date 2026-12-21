@@ -12,6 +12,17 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: ens
+    service: "Traffic protection, web, API and video delivery"
+    scope: product
+    level: Alta
+    since: 2025-02-02
+    until: 2027-02-02
+    reference: "002/25-ENS"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/62988348-4795-4678-acbb-817d21edbdf2/download
+        updated_at: 2026-12-20
 notes: "The homepage states the technology is born, operated and hosted in Europe, and that more than 70 PoPs are spread across forty countries. It does not name a storage country."
 sources:
   - url: https://www.transparentedge.eu

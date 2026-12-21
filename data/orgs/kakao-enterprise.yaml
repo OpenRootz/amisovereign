@@ -1,0 +1,20 @@
+id: kakao-enterprise
+name: Kakao Enterprise Corp.
+country: KR
+kind: company
+owners:
+  - org: kakao-corp
+    share: "about 98 percent (98.03 percent after the 2025 rights offering per a press report)"
+    certainty: presumed
+    sources:
+      - url: https://dealsite.co.kr/articles/143779
+        updated_at: 2026-12-20
+      - url: https://t1.kakaocdn.net/kakaocorp/admin/ir/group-statement/5924.pdf
+        updated_at: 2026-12-20
+website: https://www.kakaoenterprise.com
+notes: "Legal name (주)카카오엔터프라이즈 per the KakaoCloud footer, Seongnam. Kakao's group statement of 23 December 2025 lists it among the Kakao group companies. In 2021 Korea Development Bank became the second-largest shareholder with 8.8 percent (news report); a June 2025 report says Kakao raised its stake to 98.03 percent by subscribing 257 billion won in a rights offering. A 2026 report says Kakao plans to split off its AI and cloud business into a new company; Kakao Enterprise is to be placed under the continuing company first."
+sources:
+  - url: https://www.kakaocloud.com/
+    updated_at: 2026-12-20
+  - url: https://en.edaily.co.kr/news/eda202608235123
+    updated_at: 2026-12-20

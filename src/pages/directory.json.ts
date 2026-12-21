@@ -4,11 +4,13 @@ import { directoryEntries } from '../lib/directory-data.ts';
 import { loadDataset } from '../lib/load.ts';
 import { allViews } from '../lib/views.ts';
 
-export const GET: APIRoute = () =>
-  new Response(
+export const GET: APIRoute = () => {
+  const ds = loadDataset();
+  return new Response(
     JSON.stringify({
-      types: Object.fromEntries(loadDataset().toolTypes.map((t) => [t.id, t.name])),
-      entries: directoryEntries(allViews()),
+      types: Object.fromEntries(ds.toolTypes.map((t) => [t.id, t.name])),
+      entries: directoryEntries(allViews(), ds.assuranceSchemes),
     }),
     { headers: { 'Content-Type': 'application/json' } },
   );
+};

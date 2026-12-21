@@ -1,0 +1,31 @@
+id: cocktail-cloud
+name: Cocktail Cloud
+brands: [칵테일 클라우드, Cocktail Cloud Online, Acornsoft]
+categories: [cloud]
+types: [cloud-platform]
+kind: service
+operator: cocktailio
+website: https://cocktail.io.kr
+description: Container-based multi/hybrid cloud-native platform (PaaS) from the Korean company CocktailIO, formerly Acornsoft, offered as an online SaaS.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: csap
+    service: Cocktail Cloud Online
+    scope: edition
+    level: SaaS Standard
+    since: 2021-12-17
+    until: 2026-12-16
+    renewal_pending: true
+    reference: CSAP-2021-024
+    sources:
+      - url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
+        updated_at: 2026-12-21
+notes: "The privacy policy and cloud service document are linked from the site footer; the pages read state no storage location, so hosting is not recorded. The register entry lists the company as 칵테일아이오."
+sources:
+  - url: https://cocktail.io.kr/en
+    updated_at: 2026-12-21

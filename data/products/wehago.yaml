@@ -1,0 +1,40 @@
+id: wehago
+name: WEHAGO
+brands: [WEHAGO T, wehagov, 위하고, DOUZONE Public Cloud]
+categories: [erp]
+types: [erp]
+kind: service
+operator: douzone-bizon
+website: https://www.wehago.com
+description: Cloud business platform from Douzone Bizon for accounting, tax, payroll and collaboration, popular with Korean small businesses.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: csap
+    service: "wehagov (WEHAGO for public bodies)"
+    scope: edition
+    level: SaaS Standard
+    since: 2024-08-28
+    until: 2029-08-27
+    reference: CSAP-2019-006
+    sources:
+      - url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
+        updated_at: 2026-12-20
+  - scheme: csap
+    service: "DOUZONE PUBLIC CLOUD"
+    scope: edition
+    level: IaaS
+    since: 2024-08-28
+    until: 2029-08-27
+    reference: CSAP-2019-005
+    sources:
+      - url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
+        updated_at: 2026-12-20
+notes: "The Douzone Bizon site lists WEHAGO under its platform business and states no data location."
+sources:
+  - url: https://www.douzone.com/en
+    updated_at: 2026-12-20

@@ -1,0 +1,30 @@
+id: amaranth-10
+name: Amaranth 10
+brands: [Douzone Amaranth 10, ERP 10]
+categories: [erp]
+types: [erp-enterprise]
+kind: service
+operator: douzone-bizon
+website: https://www.douzone.com
+description: Cloud ERP suite from Douzone Bizon for Korean mid-sized and large organisations.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: csap
+    service: "Amaranth 10 for public institutions"
+    scope: edition
+    level: SaaS Standard
+    since: 2025-02-27
+    until: 2030-02-26
+    reference: CSAP-2025-005
+    sources:
+      - url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
+        updated_at: 2026-12-20
+notes: "The Douzone Bizon site lists ERP 10 under its ERP business and states no data location."
+sources:
+  - url: https://www.douzone.com/en
+    updated_at: 2026-12-20

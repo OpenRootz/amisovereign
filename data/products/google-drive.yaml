@@ -13,6 +13,33 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: open-format
+assurance:
+  - scheme: ens
+    service: "Google Drive"
+    scope: product
+    level: Alta
+    since: 2025-10-16
+    until: 2027-10-16
+    reference: "B0278"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/1ae68444-b6ac-491c-a9df-d5875a44783d/download
+        updated_at: 2026-12-20
+  - scheme: ismap
+    service: Google Workspace
+    scope: product
+    reference: C21-0005-2
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
+  - scheme: fedramp
+    service: Google Drive (Google Workspace)
+    scope: part
+    level: Class D
+    since: 2021-10-28
+    reference: F1206081364
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/F1206081364/
+        updated_at: 2026-12-20
 notes: "Workspace admins set a data region (US, Europe (country not given) or none) for data at rest. Drive files follow the data-region policy of the user who creates them. The search index is covered for the US region only. Edition requirements differ across Google pages. Consumer Google Drive is not covered by the admin data-region setting."
 sources:
   - url: https://support.google.com/a/answer/9223653

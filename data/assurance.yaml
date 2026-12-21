@@ -1,0 +1,121 @@
+# Schemes whose official registers list assessed or certified services (see `assurance:` in data/products).
+# Entries are facts with a source. They never change a verdict: most schemes check security, not who controls a service.
+# `jurisdiction`: whose authorities use the scheme. `levels`: as the register names them, lowest first; left out if there is only one.
+# `status`: one word shown instead of a level, for schemes without levels.
+# `ranked: false`: the levels are kinds, not steps; shown as words, without a step bar.
+# `no_register`: for a scheme without an official register, one sentence saying so and what its entries rest on.
+# `means`: one plain sentence for visitors on what an entry says about the listed services.
+# `updated_at`: the day the register was last looked up.
+schemes:
+  # SEAL-0 (no sovereignty) is left out of the levels, so that the step bar starts at SEAL-1.
+  - id: seal
+    name: EU Cloud Sovereignty Framework (SEAL)
+    issuer: European Commission
+    jurisdiction: EU
+    levels: [SEAL-1, SEAL-2, SEAL-3, SEAL-4]
+    covers: offers assessed for sovereignty in the Commission's Sovereign Cloud tender of April 2026; from SEAL-1 to SEAL-4, with SEAL-0 for none
+    means: "The European Commission assessed how sovereign the listed offer is and gave it this level. This is the result of one tender, not a certificate."
+    url: https://commission.europa.eu/news-and-media/news/commission-advances-cloud-sovereignty-through-strategic-procurement-2026-04-17_en
+    updated_at: 2026-12-20
+  - id: secnumcloud
+    name: SecNumCloud
+    issuer: ANSSI, the French cybersecurity agency
+    jurisdiction: FR
+    status: Qualified
+    covers: cloud services qualified for the security of information systems
+    means: "France's cybersecurity agency has checked the listed services and confirmed that they meet its security requirements for cloud services."
+    url: https://messervices.cyber.gouv.fr/visas/catalogue-produits-services-profils-de-protection-sites-certifies-qualifies-agrees-anssi.pdf
+    updated_at: 2026-12-20
+  - id: fedramp
+    name: FedRAMP
+    issuer: General Services Administration, United States
+    jurisdiction: US
+    levels: [Class A, Class B LI-SaaS, Class B, Class C, Class D]
+    covers: cloud services certified for use by US federal agencies; from Class A to Class D, for increasingly sensitive uses
+    means: "The listed services have passed the US government's security assessment for cloud services used by federal agencies."
+    url: https://www.fedramp.gov/marketplace/products/
+    updated_at: 2026-12-20
+  - id: ismap
+    name: ISMAP
+    issuer: ISMAP Steering Committee, Japan
+    jurisdiction: JP
+    status: Listed
+    covers: cloud services registered as meeting the security requirements of the Japanese government
+    means: "The listed services are registered as meeting the Japanese government's security requirements for cloud services it buys."
+    url: https://www.ismap.go.jp/csm?id=cloud_service_list
+    updated_at: 2026-12-20
+  - id: acn
+    name: ACN cloud qualification
+    issuer: Agenzia per la cybersicurezza nazionale, Italy
+    jurisdiction: IT
+    levels: [Level 1, Level 2, Level 3, Level 4]
+    covers: cloud services qualified for use by Italian public administrations; from Level 1 to Level 4, for increasingly critical data and services
+    means: "Italian public administrations may use the listed services, for data and services as critical as the level allows."
+    url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+    updated_at: 2026-12-20
+  - id: ens
+    name: Esquema Nacional de Seguridad (ENS)
+    issuer: Centro Criptológico Nacional, Spain; certificates come from accredited bodies
+    jurisdiction: ES
+    levels: [Básica, Media, Alta]
+    covers: information systems certified under the Spanish national security framework for the public sector and its suppliers
+    means: "The listed services are certified under Spain's security rules for the public sector and its suppliers."
+    url: https://gobernanza.ccn-cert.cni.es/certificados
+    updated_at: 2026-12-20
+  # The BSI keeps no list of attestations. An entry needs the provider's own report or page stating the type or the
+  # audited period. The types describe the audit, not how strict it is, so they are not ranked.
+  - id: c5
+    name: C5 (Cloud Computing Compliance Criteria Catalogue)
+    issuer: BSI, the German cybersecurity agency, writes the criteria; auditors attest them
+    jurisdiction: DE
+    levels: [Type 1, Type 2]
+    ranked: false
+    no_register: "The BSI keeps no list of attestations. Entries rest on the provider's own report or page, which states the type or the audited period."
+    covers: cloud services audited against the German security criteria for cloud computing; Type 1 at one point in time, Type 2 over a period
+    means: "An auditor confirmed that the listed services met Germany's security criteria for cloud services: Type 1 checks the controls at one point in time, Type 2 also checks that they worked over the audited period."
+    url: https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Empfehlungen-nach-Angriffszielen/Cloud-Computing/Kriterienkatalog-C5/C5-FAQ/kriterienkatalog-c5-faq_node.html
+    updated_at: 2026-12-20
+  - id: it-grundschutz
+    name: ISO 27001 on the basis of IT-Grundschutz
+    issuer: Federal Office for Information Security (BSI), Germany
+    jurisdiction: DE
+    status: Certified
+    covers: information networks (a named service or operation, with its processes, systems and sites) certified by the BSI against ISO 27001 with the BSI IT-Grundschutz methodology
+    means: Germany's cybersecurity agency has audited the named service or operation against ISO 27001 and its own IT-Grundschutz catalogue, and issued the certificate itself.
+    url: https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/Zertifizierung-und-Anerkennung/Zertifizierung-von-Managementsystemen/ISO-27001-Basis-IT-Grundschutz/ErteilteZertifikate/iso27001zertifikate_node.html
+    updated_at: 2026-12-20
+  - id: hcf
+    name: Hosting Certification Framework (HCF)
+    issuer: Department of Finance, Australia
+    jurisdiction: AU
+    levels:
+      - Assured
+      - Strategic
+    covers: cloud services and data centres certified for hosting Australian Government data; Strategic is the higher level, with ownership and control conditions the government can set
+    means: The Australian Government has certified the listed provider's cloud service offering for hosting government data, with Strategic as the highest level.
+    url: https://www.hostingcertification.gov.au/certified-service-providers
+    updated_at: 2026-12-20
+  - id: csap
+    name: CSAP (Cloud Security Assurance Program)
+    issuer: KISA, the Korea Internet and Security Agency, for the Ministry of Science and ICT
+    jurisdiction: KR
+    levels:
+      - SaaS Simplified
+      - SaaS Standard
+      - DaaS
+      - IaaS
+      - Low-grade IaaS
+    ranked: false
+    covers: cloud services certified for use by South Korean public institutions; the type names the kind of service and, for SaaS, the depth of the audit
+    means: South Korea's internet agency has certified the listed cloud services for use by public institutions, as the kind of service the level names.
+    url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
+    updated_at: 2026-12-20
+  - id: hds
+    name: Hébergeur de Données de Santé (HDS)
+    issuer: Agence du Numérique en Santé, France; certificates come from accredited certification bodies
+    jurisdiction: FR
+    status: Certified
+    covers: hosting providers certified to host personal health data in France, for the hosting activities named in the list (1 physical sites, 2 hardware, 3 virtual infrastructure, 4 hosting platform, 5 administration and operation, 6 backup)
+    means: "An accredited body has certified the provider of the listed service to host personal health data from France, for the hosting activities named."
+    url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+    updated_at: 2026-12-20

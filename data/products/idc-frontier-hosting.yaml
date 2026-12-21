@@ -13,6 +13,21 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: ismap
+    service: "IDCFクラウド"
+    scope: part
+    reference: "C23-0070-2"
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
+  - scheme: ismap
+    service: "IDCF プライベートクラウド(TypeV 2020/TypeV 2020 Mini) ／ IDCFクラウド ベアメタルサーバー"
+    scope: part
+    reference: "C23-0071-2"
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
 notes: "Facilities listed in Tokyo, Fukushima, Osaka and Fukuoka per the company profile. The data centre business was moved to SoftBank Corp. from April 2026 per the company's history page, so the operator may change for colocation customers. Hosting in JP is based on the locations of its facilities."
 sources:
   - url: https://www.idcf.jp/en/company/about/company_profile/

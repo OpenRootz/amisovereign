@@ -12,6 +12,106 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: acn
+    service: "6 listed services, among them Aruba Cloud DBaaS, Aruba Cloud Object Storage and Aruba Cloud Backup"
+    scope: part
+    level: Level 1
+    since: 2025-01-17
+    until: 2028-01-16
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Aruba Hosted Private Cloud"
+    scope: part
+    level: Level 3
+    since: 2025-12-31
+    until: 2028-12-31
+    reference: "IA-3270"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Aruba Block Storage"
+    scope: part
+    level: Level 1
+    since: 2025-06-09
+    until: 2028-06-09
+    reference: "IA-4041"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Aruba Managed Kubernetes"
+    scope: part
+    level: Level 1
+    since: 2025-06-09
+    until: 2028-06-09
+    reference: "PA-4039"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Aruba Backup for Microsoft 365"
+    scope: part
+    level: Level 1
+    since: 2025-08-18
+    until: 2028-08-18
+    reference: "PA-4231"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Aruba Cloud VPS"
+    scope: part
+    level: Level 1
+    since: 2025-08-18
+    until: 2028-08-18
+    reference: "IA-4350"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Cloud Backup Platform"
+    scope: part
+    level: Level 1
+    since: 2025-08-18
+    until: 2028-08-18
+    reference: "PA-6563"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Aruba Red Hat Open Hybrid Cloud"
+    scope: part
+    level: Level 2
+    since: 2025-01-17
+    until: 2028-01-16
+    reference: "PA-3812"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Virtual Data Center"
+    scope: part
+    level: Level 1
+    since: 2025-11-11
+    until: 2028-11-11
+    reference: "IA-7024"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Aruba Virtual Private Cloud"
+    scope: part
+    level: Level 3
+    since: 2025-11-26
+    until: 2028-11-26
+    reference: "IA-57"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
 notes: "The data-protection page describes proprietary data centres in Italy and Europe and names no country beyond Italy. It names Bitdefender as a partner for cybersecurity services without a location."
 sources:
   - url: https://www.arubacloud.com/data-protection-in-our-services.aspx

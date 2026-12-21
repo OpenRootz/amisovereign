@@ -25,6 +25,25 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Ivanti Neurons for MDM (Formerly MobileIron)"
+    scope: edition
+    level: Class C
+    since: 2016-12-08
+    reference: "F1507116930"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/F1507116930/
+        updated_at: 2026-12-20
+  - scheme: fedramp
+    service: "Ivanti Neurons for ITSM (Formerly Service Manager)"
+    scope: part
+    level: Class C
+    since: 2019-11-19
+    reference: "FR1816364586"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR1816364586/
+        updated_at: 2026-12-20
 notes: Hosting list is the union of countries across Neurons modules in Ivanti's subprocessor list; each module uses a different subset (AWS or Azure, depending on product). Ivanti also launched a German sovereign cloud option for Neurons for MDM in 2026, operated by a third party (sector27), not covered here.
 sources:
   - url: https://www.ivanti.com/company/legal/ivanti-subprocessors

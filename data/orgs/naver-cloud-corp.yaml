@@ -1,0 +1,13 @@
+id: naver-cloud-corp
+name: NAVER Cloud Corp.
+country: KR
+kind: company
+owners:
+  - { org: naver-corp, share: "majority (stake not stated)" }
+website: https://www.ncloud.com
+notes: "Seongnam, South Korea (address in the NAVER WORKS and Naver Cloud Platform footers). NAVER Corp. lists NAVER Cloud among its affiliates; the stake is not stated."
+sources:
+  - url: https://navercorp.com/en/company/affiliates
+    updated_at: 2026-12-20
+  - url: https://naver.worksmobile.com/
+    updated_at: 2026-12-20

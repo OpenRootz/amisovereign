@@ -1,0 +1,32 @@
+id: eformsign
+name: eformsign
+brands: [이폼사인]
+categories: [e-signature]
+types: [e-signature]
+kind: service
+operator: forcs
+website: https://www.eformsign.com
+description: Cloud electronic document and e-signature service from FORCS.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: csap
+    service: eformsign for public institutions
+    scope: edition
+    level: SaaS Standard
+    since: 2023-02-16
+    until: 2028-02-15
+    reference: CSAP-2023-006
+    sources:
+      - url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
+        updated_at: 2026-12-20
+notes: "The terms say FORCS operates and develops eformsign and that files are stored with AES-256 encryption. The terms and privacy policy name no storage location or hosting provider."
+sources:
+  - url: https://www.eformsign.com/eform/account/terms.html?tab=2
+    updated_at: 2026-12-20
+  - url: https://www.eformsign.com/kr/features/document-data-security.html
+    updated_at: 2026-12-20

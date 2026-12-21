@@ -1,0 +1,20 @@
+id: cocktailio
+name: CocktailIO Co., Ltd. (칵테일아이오)
+country: KR
+kind: company
+owners:
+  - org: namu-ax
+    share: "presumed majority (reported as its subsidiary)"
+    certainty: presumed
+    sources:
+      - url: https://byline.network/2024/09/240924_003/
+        updated_at: 2026-12-21
+      - url: https://ko.wikipedia.org/wiki/%EB%82%98%EB%AC%B4%EA%B8%B0%EC%88%A0
+        updated_at: 2026-12-21
+website: https://cocktail.io.kr
+notes: "Formerly Acornsoft (아콘소프트); renamed CocktailIO in October 2025. The footer of cocktail.io.kr names CocktailIO Co., Ltd. The press describes the company as a subsidiary of Namu Tech (now NAMU AX); the stake is not stated."
+sources:
+  - url: https://cocktail.io.kr/en
+    updated_at: 2026-12-21
+  - url: https://www.venturesquare.net/1009238
+    updated_at: 2026-12-21

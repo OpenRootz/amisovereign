@@ -32,6 +32,8 @@ export interface SanctionListing {
   program?: string;
   /** Listing id on the official list. */
   reference?: string;
+  /** For schemes without a register: the audited period as the provider's report states it. */
+  audited?: { from?: string; to: string; report?: string };
   sources: Source[];
 }
 
@@ -97,6 +99,48 @@ export interface Dependency {
   sources?: Source[];
 }
 
+/** A scheme whose official register lists assessed or certified services (data/assurance.yaml). */
+export interface AssuranceScheme {
+  id: string;
+  name: string;
+  issuer: string;
+  jurisdiction: Code;
+  /** One word shown instead of a level, for schemes without levels. */
+  status?: string;
+  /** Lowest first. Omitted when the scheme has only one level. */
+  levels?: string[];
+  /** The levels are kinds that are not ranked (C5 Type 1 and Type 2): shown as words, without a step bar. */
+  ranked?: false;
+  /** For a scheme without an official register: one sentence saying so and what its entries rest on instead. */
+  no_register?: string;
+  /** What an entry says about a service, in a few words. */
+  covers: string;
+  /** One plain sentence for visitors: what an entry says about the listed services. */
+  means: string;
+  /** The official register, or the issuer's page on the scheme if there is none. */
+  url: string;
+  /** ISO date when the register was last looked up. */
+  updated_at: string;
+}
+
+/** An entry in an official register. A sourced fact that never changes a verdict. */
+export interface AssuranceEntry {
+  scheme: string;
+  /** Name of the service exactly as in the register. */
+  service: string;
+  /** product: covers this product. edition: a separate edition. part: only some of its services or regions. */
+  scope: 'product' | 'edition' | 'part';
+  level?: string;
+  since?: string;
+  until?: string;
+  /** Stays valid after `until` while a renewal is decided, according to the register. */
+  renewal_pending?: boolean;
+  reference?: string;
+  /** For schemes without a register: the audited period as the provider's report states it. */
+  audited?: { from?: string; to: string; report?: string };
+  sources: Source[];
+}
+
 export type Encryption = 'e2e' | 'zero-access' | 'at-rest' | 'transport' | 'unknown';
 
 export interface Product {
@@ -131,6 +175,8 @@ export interface Product {
   extends?: string[];
   /** Hosted/self-hosted counterparts or closely related products (e.g. wordpress <-> wordpress-com). */
   related?: string[];
+  /** Entries in official assurance and certification registers. */
+  assurance?: AssuranceEntry[];
   notes?: string;
   sources: Source[];
 }
@@ -199,6 +245,7 @@ export interface Dataset {
   toolTypes: ToolType[];
   countries: Record<Code, string>;
   sanctionRegimes: Record<string, SanctionRegime>;
+  assuranceSchemes: Record<string, AssuranceScheme>;
 }
 
 // ---------- derived (perspective-independent, computed at build time) ----------

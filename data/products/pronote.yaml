@@ -1,0 +1,40 @@
+id: pronote
+name: PRONOTE
+brands: [PRONOTE Primaire]
+categories: [education]
+types: [school-communication]
+kind: service
+operator: index-education
+website: https://www.index-education.com
+description: French school administration software (timetables, grades, school life) with a hosted edition, used by secondary and primary schools.
+hosting: [FR]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: secnumcloud
+    service: "Pronote"
+    scope: product
+    since: 2025-05-05
+    until: 2027-06-18
+    reference: "795"
+    sources:
+      - url: https://messervices.cyber.gouv.fr/visas/catalogue-produits-services-profils-de-protection-sites-certifies-qualifies-agrees-anssi.pdf
+        updated_at: 2026-12-20
+  - scheme: secnumcloud
+    service: "Pronote Primaire"
+    scope: product
+    since: 2025-05-05
+    until: 2027-06-18
+    reference: "796"
+    sources:
+      - url: https://messervices.cyber.gouv.fr/visas/catalogue-produits-services-profils-de-protection-sites-certifies-qualifies-agrees-anssi.pdf
+        updated_at: 2026-12-20
+notes: "A Docaposte page says Index Éducation operates its services in ISO 27001-certified data centres in France."
+sources:
+  - url: https://www.docaposte.com/en/solutions/dedicated-to-digital-education
+    updated_at: 2026-12-20
+  - url: https://www.index-education.com/fr/mentions-legales.php
+    updated_at: 2026-12-20

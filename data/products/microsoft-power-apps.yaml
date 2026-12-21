@@ -12,6 +12,53 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: acn
+    service: "Microsoft PowerPlatform"
+    scope: product
+    level: Level 2
+    since: 2025-01-20
+    until: 2028-01-19
+    reference: "PA-5027"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "Power Apps"
+    scope: product
+    level: Alta
+    since: 2026-04-24
+    until: 2028-04-24
+    reference: "B0314"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/d4879a14-5970-40f8-ba9d-3d5b7f1fde89/download
+        updated_at: 2026-12-20
+  - scheme: ismap
+    service: Microsoft Azure, Dynamics 365, and Other Online Services
+    scope: product
+    renewal_pending: true
+    reference: C21-0012-2
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
+  - scheme: fedramp
+    service: Microsoft PowerApps
+    scope: part
+    level: Class D
+    since: 2020-04-29
+    reference: F1603087869
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/F1603087869/
+        updated_at: 2026-12-20
+  - scheme: fedramp
+    service: Microsoft PowerApps
+    scope: part
+    level: Class D
+    since: 2019-05-03
+    reference: F1209051525
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/F1209051525/
+        updated_at: 2026-12-20
 notes: "Customer data stays in the tenant's Azure macro-region geography (for example North America covers US and Canada); the exact datacenter can change within it unless the Advanced Data Residency add-on is bought. The Microsoft data-storage page says the admin can select a macro geography 'such as North America, Europe, or Asia-Pacific' and the platform assigns the datacenter region. The Power Platform compliance page says data is kept in the customer-selected geo (with Microsoft Azure Blob and Azure SQL for metadata). The geo country list is only on a Trust Center page that gives no countries. No country is fixed by the sources, so hosting is not recorded; Microsoft is listed as the Azure hosting dependency. Customer-configured connectors can move data out of the geography."
 dependencies: []
 sources:

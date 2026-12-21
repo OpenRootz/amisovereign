@@ -10,6 +10,26 @@ encryption: unknown
 open_source: none
 self_hostable: true
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Palantir Federal Cloud Service"
+    scope: edition
+    level: Class D
+    since: 2024-11-19
+    reference: "FR2434554673"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2434554673/
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "Foundry"
+    scope: product
+    level: Alta
+    since: 2024-04-26
+    until: 2028-04-24
+    reference: "B0316"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/42edfc74-3f4e-4876-8c93-86cd67a3ea3d/download
+        updated_at: 2026-12-20
 notes: "A Foundry onboarding deck dated Dec 2021 lists United States, Canada and European Union as selectable residency regions; a later SlideShare copy also lists United Kingdom, Japan, Australia and Brazil. These are not recorded in hosting because the list is dated and not confirmed on a current page. Palantir's sub-processor page shows only a sitemap link. Foundry security overview (Nov 2026), data-protection and governance pages, the administration docs and the palantir.com privacy-and-security page name no storage country or region for the managed SaaS. Sources name Oracle OCI and Rackspace as deployment options for some customers, not as a default host. AWS is named for UK processing in one NHS Federated Data Platform deployment; this covers one customer only and is not recorded. Self-hosted installs exist per Palantir docs, so self-hosting is not recorded until confirmed. Hosting is not recorded. Palantir's Rubix page says Foundry, AIP and Apollo can be deployed across AWS, Azure, Google Cloud, Oracle Cloud or on-premises environments, and its Apollo introduction says Apollo supports on-premises and disconnected (air-gapped) environments; the security guide covers 'self-hosted installations' of Foundry."
 dependencies: []
 sources:

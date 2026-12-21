@@ -13,6 +13,17 @@ encryption: unknown
 open_source: none
 self_hostable: true
 data_export: unknown
+assurance:
+  - scheme: ens
+    service: "ManageEngine Cloud"
+    scope: part
+    level: Media
+    since: 2025-05-15
+    until: 2027-05-15
+    reference: "B0257"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/acf21a5f-5c90-43f9-a8aa-5d2c55990d47/download
+        updated_at: 2026-12-20
 notes: Data centre list from ManageEngine's Know Your Datacenter page. Customer's account country picks the data centre. Geo-mirrors for disaster recovery are on select products; their locations are not given. Self-hosted editions exist for many products; the cloud service is the one listed here.
 sources:
   - url: https://www.manageengine.com/know-your-datacenter.html

@@ -18,6 +18,42 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Cloudflare for Government"
+    scope: edition
+    level: Class C
+    since: 2022-12-12
+    reference: "FR2000863987"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2000863987/
+        updated_at: 2026-12-20
+  - scheme: fedramp
+    service: "Cloudflare for Government"
+    scope: edition
+    level: Class D
+    since: 2026-08-06
+    reference: "FR2000863987A"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2000863987A/
+        updated_at: 2026-12-20
+  - scheme: ismap
+    service: "Cloudflare for Government"
+    scope: edition
+    reference: "C25-0104-2"
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "Cloudflare"
+    scope: product
+    level: Alta
+    since: 2024-12-23
+    until: 2026-12-23
+    reference: "B0245"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/6f361806-53d8-431a-a8b4-bddd3717b5a2/download
+        updated_at: 2026-12-20
 notes: "DNS runs on a global anycast network, so there is no default data location. The Data Localization Suite (paid, Enterprise) lets customers choose where Cloudflare inspects and stores data: keys (Geo Key Manager), traffic metadata (Customer Metadata Boundary) and which data centres may decrypt traffic (Regional Services). Customer Metadata Boundary supports two regions, the European Union and the United States; by default no boundary is applied and logs may be stored in Cloudflare's core data centres globally. The DLS overview page and the customer DPA name no further countries. Cloudflare's sub-processor list covers all Cloudflare services and lists Google, Oracle, AWS, CoreWeave and Nebius for other services (not DNS), so no dependencies are recorded; it does not tie DNS to a storage country. Zendesk (support) is listed with US, EEA, Japan and Australia hosting, but that is a support provider. The trust hub GDPR page says metadata for Core Application Layer Services is processed in data centres in the US and Europe; that is about application services and processing, not DNS storage."
 sources:
   - url: https://developers.cloudflare.com/data-localization/

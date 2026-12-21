@@ -13,6 +13,24 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: ismap
+    service: "Firebase"
+    scope: product
+    reference: "C22-0042-2"
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "Cloud Functions for Firebase, Cloud Storage for Firebase, Firebase App Check"
+    scope: part
+    level: Alta
+    since: 2025-10-16
+    until: 2027-10-16
+    reference: "B0278"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/1ae68444-b6ac-491c-a9df-d5875a44783d/download
+        updated_at: 2026-12-20
 notes: "Location is chosen per resource: Cloud Firestore database, Realtime Database instance and Cloud Storage bucket are each set to a region when provisioned, with no global default. Countries listed are those in the Cloud Firestore regional and multi-region list, which is the main Firebase data store; Realtime Database and Cloud Storage offer their own (smaller) lists, which are not covered here. Firebase Hosting is not covered by the location pages. Some Firebase products do not allow location selection. The data processing terms say data may be processed in any country where Google has facilities."
 sources:
   - url: https://firebase.google.com/docs/firestore/locations

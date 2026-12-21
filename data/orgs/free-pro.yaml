@@ -1,0 +1,15 @@
+id: free-pro
+name: Free Pro SAS
+country: FR
+kind: company
+website: https://www.freepro.com
+owners:
+  - org: iliad
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://xpr.freepro.com/
+        updated_at: 2026-12-20
+notes: "Registered in Marseille (RCS 439 099 656). Its site calls Free Pro the B2B subsidiary of the iliad Group."
+sources:
+  - url: https://www.freepro.com/mentions-legales
+    updated_at: 2026-12-20

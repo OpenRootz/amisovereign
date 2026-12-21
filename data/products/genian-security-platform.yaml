@@ -1,0 +1,31 @@
+id: genian-security-platform
+name: Genian Security Platform
+brands: [Genian Cloud, Genian Cloud NAC, Genian ZTNA, 지니언스]
+categories: [security]
+kind: service
+operator: genians
+website: https://www.genians.co.kr
+description: Korean network access control and zero trust access platform from Genians, offered as an on-premises or cloud edition.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+assurance:
+  - scheme: csap
+    service: "Genian Security Platform"
+    scope: edition
+    level: SaaS Standard
+    since: 2024-07-03
+    until: 2029-07-02
+    reference: CSAP-2024-025
+    sources:
+      - url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
+        updated_at: 2026-12-20
+notes: "The product pages list Genian NAC and Genian ZTNA in on-premises and cloud editions. The privacy policy names HubSpot Inc. (United States) for customer-relationship data only. No page states where cloud-edition data is stored, so hosting is not recorded."
+sources:
+  - url: https://www.genians.co.kr/
+    updated_at: 2026-12-20
+  - url: https://www.genians.co.kr/notice/privacy
+    updated_at: 2026-12-20

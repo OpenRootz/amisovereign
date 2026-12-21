@@ -19,6 +19,14 @@ encryption: transport
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: c5
+    service: DeepL cloud services
+    scope: product
+    level: Type 2
+    sources:
+      - url: https://www.deepl.com/en/press-release/deepl-achieves-c5-type-2-attestation-cementing-its-position-as-the-enterprise-language-ai-solution-of-choice-in-germany
+        updated_at: 2026-12-20
 notes: "The privacy policy and Pro security page state no storage location. The Pro data security page refers to a Trust Center. A support article on infrastructure says services in Europe run on DeepL's own infrastructure plus AWS, and other regions on AWS only; no country is named. It also says 'By default, customer content may be processed in different regions' and that a data residency option is sales-managed. The DORA info page names no sub-processor or location and defers processing locations to DPA Annex 1. Saved-translations and file-storage help articles name no location. Hosting is therefore not recorded."
 sources:
   - url: https://www.deepl.com/pro-data-security

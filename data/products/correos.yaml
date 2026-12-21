@@ -13,6 +13,17 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: ens
+    service: "Websites correos.com and correos.es, online office and digital mailbox"
+    scope: part
+    level: Media
+    since: 2026-06-20
+    until: 2028-06-20
+    reference: "34/5704/26/06475"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/2e18de49-cabc-42c4-824d-8b3a43fae78d/download
+        updated_at: 2026-12-20
 notes: "The web privacy and data protection policy pages name only the Madrid controller address and no storage location. No sub-processor list is published; the only related document is a 2020 regulatory one. Hosting locations are not documented in public sources."
 sources:
   - url: https://en.wikipedia.org/wiki/Correos

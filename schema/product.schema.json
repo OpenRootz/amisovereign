@@ -138,6 +138,82 @@
     "data_export": {
       "enum": ["open-format", "proprietary", "none", "unknown"]
     },
+    "assurance": {
+      "type": "array",
+      "description": "Entries in official assurance and certification registers. Shown as facts; they never change a verdict",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["scheme", "service", "scope", "sources"],
+        "properties": {
+          "scheme": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+            "description": "Scheme id from data/assurance.yaml"
+          },
+          "service": {
+            "type": "string",
+            "description": "Name of the service as in the register"
+          },
+          "scope": {
+            "enum": ["product", "edition", "part"],
+            "description": "product: the entry covers this product. edition: a separate edition, e.g. for governments. part: only some of its services or regions"
+          },
+          "level": {
+            "type": "string",
+            "description": "One of the scheme's levels; only if it has any"
+          },
+          "since": {
+            "type": "string",
+            "format": "date"
+          },
+          "until": {
+            "type": "string",
+            "format": "date",
+            "description": "End of validity, if the register states it"
+          },
+          "renewal_pending": {
+            "type": "boolean",
+            "description": "The register says the entry stays valid after `until` while a renewal is decided"
+          },
+          "reference": {
+            "type": "string",
+            "description": "Entry or decision number in the register"
+          },
+          "audited": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["to"],
+            "description": "For schemes without a register: the audited period as the provider's report states it",
+            "properties": {
+              "from": {
+                "type": "string",
+                "format": "date",
+                "description": "Start of the audited period; left out for an audit at one point in time"
+              },
+              "to": {
+                "type": "string",
+                "format": "date",
+                "description": "End of the audited period, or the date of an audit at one point in time"
+              },
+              "report": {
+                "type": "string",
+                "format": "date",
+                "description": "Date of the audit report"
+              }
+            }
+          },
+          "sources": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "$ref": "#/definitions/source"
+            }
+          }
+        }
+      }
+    },
     "notes": {
       "type": "string"
     },

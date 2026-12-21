@@ -1,0 +1,13 @@
+id: hancom
+name: Hancom Inc.
+country: KR
+kind: company
+owners:
+  - { org: hancom-with, share: "31.2% (40.15% with related parties)" }
+website: https://www.hancom.com
+notes: "KOSDAQ-listed, headquartered in Seongnam (Hancom Tower). Hancom With is the largest shareholder; in July 2026 its direct stake rose to 31.20 percent, and 40.15 percent with related parties."
+sources:
+  - url: https://view.asiae.co.kr/en/article/2026071011592338000
+    updated_at: 2026-12-20
+  - url: https://www.hancom.com/en
+    updated_at: 2026-12-20

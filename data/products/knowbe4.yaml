@@ -22,6 +22,26 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "KnowBe4 Platform"
+    scope: part
+    level: Class C
+    since: 2023-11-14
+    reference: "FR2201340492"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2201340492/
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "KnowBe4"
+    scope: product
+    level: Level 1
+    since: 2026-05-27
+    until: 2029-05-27
+    reference: "SA-7451"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
 notes: "KnowBe4's data storage article says customers can select their storage location. Production storage for security awareness training and PhishER is in US East (Virginia), Canada (Montreal), UK (London), EU (Dublin) and EU (Frankfurt), with DR copies elsewhere. KCM GRC uses Northern Virginia or London. Defend uses AWS in US, UK, EU and Australia. Prevent, Protect and Secure Workspace use Azure in Virginia, London, the Netherlands and New South Wales. The FAQ maps console hosts to regions (training=US-East, eu=Ireland, uk=London, de=Frankfurt). Older documents differ on details. Hosting above is the storage options for the core training product. Owned by Vista Equity Partners since 2023."
 sources:
   - url: https://www.knowbe4.com/privacy-policy

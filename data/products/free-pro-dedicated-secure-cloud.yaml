@@ -1,0 +1,35 @@
+id: free-pro-dedicated-secure-cloud
+name: Free Pro Dedicated Secure Cloud
+brands: [Free Pro XPR Cloud]
+categories: [cloud]
+types: [managed-cloud]
+kind: service
+operator: free-pro
+website: https://xpr.freepro.com
+description: Dedicated private cloud (IaaS) from the business arm of the iliad group, qualified SecNumCloud.
+hosting: [FR]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: secnumcloud
+    service: "Dedicated Secure Cloud"
+    scope: product
+    since: 2026-11-17
+    until: 2029-11-17
+    reference: "4291"
+    sources:
+      - url: https://messervices.cyber.gouv.fr/visas/catalogue-produits-services-profils-de-protection-sites-certifies-qualifies-agrees-anssi.pdf
+        updated_at: 2026-12-20
+  - scheme: hds
+    service: "FREE PRO: activities 1 (physical sites), 2 (hardware), 3 (virtual infrastructure), 4 (hosting platform), 6 (backup)"
+    scope: part
+    sources:
+      - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+        updated_at: 2026-12-20
+notes: "The certifications page describes the service as hosted in data centres in France and operated from France."
+sources:
+  - url: https://xpr.freepro.com/certifications/
+    updated_at: 2026-12-20

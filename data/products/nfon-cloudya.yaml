@@ -1,0 +1,33 @@
+id: nfon-cloudya
+name: Cloudya
+brands: [NFON Cloudya, NFON Cloud Telephony]
+categories: [telephony]
+types: [business-phone]
+kind: service
+operator: nfon
+website: https://www.nfon.com/en/products/cloud-telephony/
+description: Cloud telephony service of NFON AG for business phone systems.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: c5
+    service: Cloudya cloud service
+    scope: product
+    level: Type 2
+    audited:
+      from: 2025-01-01
+      to: 2025-12-31
+      report: 2026-10-09
+    sources:
+      - url: https://www.nfon.com/en/security/c5-attestation/
+        updated_at: 2026-12-20
+      - url: https://a.storyblok.com/f/290788/x/7098a5d8c4/bsi-c5-testat-typ-2.pdf
+        updated_at: 2026-12-20
+notes: "The security page says data is stored in georedundant data centres in Germany. The Type 2 letter, issued by ADVANTA in Frankfurt on 9 October 2026, confirms the design of the controls and reports individual findings on their effectiveness."
+sources:
+  - url: https://www.nfon.com/en/security/
+    updated_at: 2026-12-20

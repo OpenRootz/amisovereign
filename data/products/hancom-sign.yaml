@@ -1,0 +1,30 @@
+id: hancom-sign
+name: Hancom Sign
+brands: [한컴싸인]
+categories: [e-signature]
+types: [e-signature]
+kind: service
+operator: hancom
+website: https://www.hancomsign.com
+description: E-signature service from Hancom with built-in Hancom Office web editing; cloud, on-premises and public-sector editions.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+assurance:
+  - scheme: csap
+    service: "Hancom Sign (public institutions)"
+    scope: edition
+    level: SaaS Standard
+    since: 2024-04-12
+    until: 2029-04-11
+    reference: CSAP-2024-011
+    sources:
+      - url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
+        updated_at: 2026-12-20
+notes: "The Hancom Sign site offers cloud SaaS, on-premises and public cloud SaaS deployments and states no data location."
+sources:
+  - url: https://www.hancomsign.com/
+    updated_at: 2026-12-20

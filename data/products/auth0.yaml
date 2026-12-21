@@ -22,6 +22,17 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: ens
+    service: "Auth0 in European regions"
+    scope: part
+    level: Alta
+    since: 2026-02-10
+    until: 2028-02-10
+    reference: "B0293"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/f83330c6-06ba-47c7-8e6a-df154788e45f/download
+        updated_at: 2026-12-20
 notes: "Tenant data stays in the region chosen at creation (US, EU or AU per community sources; the endpoint documentation also lists Canada, Japan and UK, and the EU region's country is not named, so it is not listed). Tenants cannot be moved between regions. Aggregate telemetry is stored in the EU. Part of the information comes from community posts and is not confirmed by the vendor."
 sources:
   - url: https://auth0.com/docs/security/public-cloud-service-endpoints

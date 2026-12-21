@@ -17,6 +17,16 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "LaunchDarkly"
+    scope: edition
+    level: Class C
+    since: 2023-01-06
+    reference: "FR2120962552"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2120962552/
+        updated_at: 2026-12-20
 notes: "EU instance in AWS Frankfurt (eu-central-1); monitoring (Datadog) and CDN (Fastly) still operate from the US."
 sources:
   - url: https://launchdarkly.com/docs/home/infrastructure/eu

@@ -1,0 +1,11 @@
+id: post-luxembourg
+name: POST Luxembourg
+country: LU
+kind: company
+owners:
+  - { org: government-of-luxembourg, share: "100%" }
+website: https://www.postgroup.lu
+notes: "Public company, 100% state-owned per POST Group; its telecom and ICT activities run through POST Telecom, POST Technologies and DEEP."
+sources:
+  - url: https://www.postgroup.lu/en/home/le-groupe/notre-identite
+    updated_at: 2026-12-20

@@ -1,0 +1,35 @@
+id: s3ns
+name: S3NS
+brands: [PREMI3NS, Cloud de confiance S3NS]
+categories: [cloud]
+types: [cloud-platform]
+kind: service
+operator: s3ns
+website: https://www.s3ns.io
+description: French trusted cloud built on Google Cloud technology and operated by S3NS.
+hosting: [FR]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: secnumcloud
+    service: Cloud de confiance S3NS
+    scope: part
+    since: 2025-12-17
+    until: 2028-12-17
+    reference: "2057"
+    sources:
+      - url: https://messervices.cyber.gouv.fr/visas/catalogue-produits-services-profils-de-protection-sites-certifies-qualifies-agrees-anssi.pdf
+        updated_at: 2026-12-20
+  - scheme: hds
+    service: "THALES CLOUD SECURISE: activities 1 (physical sites), 2 (hardware), 3 (virtual infrastructure), 4 (hosting platform), 5 (administration and operation)"
+    scope: part
+    sources:
+      - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+        updated_at: 2026-12-20
+notes: "S3NS states it operates three data centres in France. The register lists the provider as Thales Cloud Sécurisé."
+sources:
+  - url: https://www.s3ns.io/
+    updated_at: 2026-12-20

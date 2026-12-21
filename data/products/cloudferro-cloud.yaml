@@ -13,6 +13,16 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: c5
+    service: CloudFerro cloud, PaaS service model
+    scope: part
+    level: Type 1
+    audited:
+      to: 2026-02-27
+    sources:
+      - url: https://cloudferro.s3.waw3-2.cloudferro.com/wp-content/uploads/2026/07/Audit-opinion-BSI-C5-CloudFerro-2026-EN.pdf
+        updated_at: 2026-12-20
 notes: 'The homepage says "EU data residency, no US CLOUD Act exposure". The public cloud page lists regions in Warsaw and Frankfurt.'
 sources:
   - url: https://www.cloudferro.com/public-cloud-locations/

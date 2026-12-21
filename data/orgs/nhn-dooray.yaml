@@ -1,0 +1,16 @@
+id: nhn-dooray
+name: NHN Dooray Corp.
+country: KR
+kind: company
+owners:
+  - org: nhn
+    share: "100 percent (wholly owned subsidiary as of 31 March 2025)"
+    certainty: confirmed
+    sources:
+      - url: https://www.nhn.com/ko_/ir/AuditReport/2025/%5B%EC%97%94%EC%97%90%EC%9D%B4%EC%B9%98%EC%97%94%5D%20%EB%B6%84%EA%B8%B0%EB%B3%B4%EA%B3%A0%EC%84%9C(20250515).pdf
+        updated_at: 2026-12-20
+website: https://dooray.com
+notes: "Legal name 엔에이치엔두레이 주식회사 per the Dooray footer; address at NHN Play Museum, Seongnam. NHN Corporation's Q1 2025 report lists it as a consolidated subsidiary held 100 percent, after NHN bought out the 19.18 percent held by a private equity fund through a put option."
+sources:
+  - url: https://dooray.com/
+    updated_at: 2026-12-20

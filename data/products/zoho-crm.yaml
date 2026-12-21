@@ -13,6 +13,17 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: ens
+    service: "Zoho CRM"
+    scope: product
+    level: Media
+    since: 2025-05-15
+    until: 2027-05-15
+    reference: "B0257"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/acf21a5f-5c90-43f9-a8aa-5d2c55990d47/download
+        updated_at: 2026-12-20
 notes: "Data centers listed in Zoho's privacy FAQ: US, EU, India, Australia, Canada, Saudi Arabia. Zoho's company-wide data-center page also lists Ireland, Netherlands, Japan and the UK (plus Singapore, China, UAE, not recorded); per-product availability is not confirmed for CRM, so those countries are presumed. Region is set from the sign-up IP address and can be migrated. EU-hosted data may be accessed from India for technical support. Zoho operates its own data centers."
 sources:
   - url: https://www.zoho.com/privacy/privacy-faq.html

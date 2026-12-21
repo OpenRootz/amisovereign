@@ -14,6 +14,17 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: acn
+    service: "Sophos Central"
+    scope: product
+    level: Level 1
+    since: 2025-08-04
+    until: 2028-08-04
+    reference: "SA-5417"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
 notes: "Hosting list is taken from Sophos announcements and a community support reply (blog posts from several years ago; the region list may be outdated). No sub-processor list is available, so dependencies are not recorded. Account region is chosen at creation."
 sources:
   - url: https://www.sophos.com/en-gb/blog/new-sophos-central-data-center-is-now-live-in-australia

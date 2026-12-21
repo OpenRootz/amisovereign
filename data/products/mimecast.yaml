@@ -17,6 +17,17 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: ens
+    service: "Mimecast cloud services for customers in Spain"
+    scope: part
+    level: Alta
+    since: 2026-05-29
+    until: 2028-05-28
+    reference: "C874339-ENS"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/a5167def-cdfe-48a4-a566-4d9441826426/download
+        updated_at: 2026-12-20
 notes: "Owner is Permira via Magnesium Bidco (Wikipedia). A Mimecast support article says the account (grid) code determines the data-centre location, with regions United States (A and B grids), Canada, Europe (excluding Germany), Germany and Singapore; API hostnames also show South Africa (za) and Australia (au) regions. Mimecast's transfer impact assessment says personal data is processed and stored in the hosting jurisdiction the customer selects at onboarding, with primary hosting jurisdictions in Germany, UK, South Africa, Jersey, USA, Australia and Canada. The region is fixed per account and cannot be changed by administrators. 'Europe (excluding Germany)' names no country, so it is recorded as EU. A Canadian data-centre press release names Montreal and Toronto for Canadian data residency, and a Singapore blog says new customers in Singapore, Hong Kong, Indonesia, Malaysia, Myanmar, the Philippines, Taiwan and Thailand can have their data stored in Singapore, hosted on AWS."
 sources:
   - url: https://en.wikipedia.org/wiki/Mimecast

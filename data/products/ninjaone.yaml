@@ -17,6 +17,16 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "NinjaOne for Government"
+    scope: edition
+    level: Class C
+    since: 2025-09-10
+    reference: "FR2430847803"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2430847803/
+        updated_at: 2026-12-20
 notes: "The privacy policy names no hosting providers or regions and points to a Trust Center. The Trust Center reportedly says data is stored in AWS in the region the customer chooses. Regional instances are US, US2, CA, EU, OC, JP and FedRAMP; the sub-processor list gives AWS hosting locations USA, Canada, Germany and Australia, and Japan's storage location is not stated. Backup storage regions per instance include Oregon, Virginia, Ohio, Canada, Frankfurt, Stockholm, Ireland, London, Paris, Switzerland and Sydney, fixed per account. Usage analytics run in GCP EU multi-region. Hosting is unknown."
 sources:
   - url: "https://www.ninjaone.com/privacy-policy/"

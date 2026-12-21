@@ -1,0 +1,30 @@
+id: kakaocloud
+name: KakaoCloud
+brands: [Kakao Cloud, Kakao i Cloud, 카카오클라우드]
+categories: [cloud, servers]
+types: [cloud-platform, servers]
+kind: service
+operator: kakao-enterprise
+website: https://www.kakaocloud.com
+description: South Korean cloud platform from Kakao Enterprise with compute, storage, databases and AI services.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: csap
+    service: "KakaoCloud for public institutions"
+    scope: edition
+    level: IaaS
+    since: 2026-06-09
+    until: 2031-06-08
+    reference: CSAP-2021-007
+    sources:
+      - url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
+        updated_at: 2026-12-20
+notes: "The KakaoCloud site names no regions or data-centre locations."
+sources:
+  - url: https://www.kakaocloud.com/
+    updated_at: 2026-12-20

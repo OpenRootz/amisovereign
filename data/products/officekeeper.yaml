@@ -1,0 +1,30 @@
+id: officekeeper
+name: OfficeKeeper
+brands: [오피스키퍼, OfficeKeeper Cloud]
+categories: [security]
+types: [endpoint-security]
+kind: service
+operator: jiransoft
+website: https://www.officekeeper.co.kr
+description: Integrated PC security and data loss prevention (DLP) solution from Jiransoft, also offered as a cloud service for public institutions.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: csap
+    service: OfficeKeeper Cloud for public institutions
+    scope: edition
+    level: SaaS Standard
+    since: 2023-11-17
+    until: 2028-11-16
+    reference: CSAP-2023-033
+    sources:
+      - url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
+        updated_at: 2026-12-21
+notes: "The OfficeKeeper site does not state where the cloud service stores data, so hosting is not recorded. The register entry lists the company as ㈜지란지교소프트."
+sources:
+  - url: https://www.officekeeper.co.kr
+    updated_at: 2026-12-21

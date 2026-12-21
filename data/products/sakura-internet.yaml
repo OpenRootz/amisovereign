@@ -12,6 +12,14 @@ open_source: none
 self_hostable: false
 data_export: unknown
 dependencies: []
+assurance:
+  - scheme: ismap
+    service: "さくらのクラウド"
+    scope: part
+    reference: "C21-0030-2"
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
 notes: "Company report: Tokyo (rented floor space), Osaka (rented) and Ishikari, Hokkaido (owned)."
 sources:
   - url: https://www.sakura.ad.jp/corporate/wp-content/uploads/2024/12/en-s-report2024.pdf

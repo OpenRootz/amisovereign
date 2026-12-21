@@ -23,6 +23,17 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: acn
+    service: "Servizio CRM Creatio"
+    scope: product
+    level: Level 1
+    since: 2025-05-21
+    until: 2028-05-21
+    reference: "SA-6022"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
 notes: "Countries are from the 23 Dec 2025 UAE data-centre announcement (which says eleven data centres but lists ten locations); a 2024 Frankfurt release also mentions the Netherlands. Customers choose the region. Headquarters are reported as Boston, MA, per a secondary source rather than a company page. Ownership is not confirmed."
 sources:
   - url: https://www.creatio.com/company/news/24556

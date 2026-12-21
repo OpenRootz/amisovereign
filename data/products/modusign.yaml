@@ -1,0 +1,38 @@
+id: modusign
+name: Modusign
+brands: [모두싸인]
+categories: [e-signature]
+types: [e-signature, contract-management]
+kind: service
+operator: modusign-inc
+website: https://www.modusign.co.kr
+description: Korean electronic signature and e-contract service.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.modusign.co.kr/security
+        updated_at: 2026-12-20
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: csap
+    service: Modusign simple e-contract service
+    scope: edition
+    level: SaaS Standard
+    since: 2024-05-20
+    until: 2029-05-19
+    reference: CSAP-2024-018
+    sources:
+      - url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
+        updated_at: 2026-12-20
+notes: "The security page says customer data is stored on Amazon Web Services but names no region."
+sources:
+  - url: https://www.modusign.co.kr/security
+    updated_at: 2026-12-20
+  - url: https://www.modusign.co.kr/
+    updated_at: 2026-12-20

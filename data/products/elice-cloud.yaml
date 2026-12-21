@@ -1,0 +1,30 @@
+id: elice-cloud
+name: Elice Cloud
+brands: [엘리스클라우드]
+categories: [cloud, servers]
+types: [cloud-platform, servers]
+kind: service
+operator: elice-group
+website: https://elice.io
+description: GPU and AI cloud infrastructure from the Korean company Elice, with a public-sector edition.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: csap
+    service: "Elice Cloud for public institutions"
+    scope: edition
+    level: IaaS
+    since: 2025-02-27
+    until: 2030-02-26
+    reference: CSAP-2025-007
+    sources:
+      - url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
+        updated_at: 2026-12-20
+notes: "The Elice site states no storage location for customer data."
+sources:
+  - url: https://elice.io/en
+    updated_at: 2026-12-20

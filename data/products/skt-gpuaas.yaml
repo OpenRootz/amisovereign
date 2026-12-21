@@ -1,0 +1,34 @@
+id: skt-gpuaas
+name: SKT GPUaaS
+brands: [SK텔레콤 GPUaaS, SKT Enterprise GPUaaS]
+categories: [cloud]
+types: [cloud-platform]
+kind: service
+operator: sk-telecom
+website: https://www.sktenterprise.com
+description: SKT GPUaaS is SK Telecom's GPU cloud service that rents Nvidia GPU clusters to companies and public institutions.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: csap
+    service: SKT GPUaaS
+    scope: edition
+    level: Low-grade IaaS
+    since: 2026-06-19
+    until: 2031-06-18
+    reference: CSAP-2026-027
+    sources:
+      - url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
+        updated_at: 2026-12-20
+notes: "SK Telecom says the service runs in the Gasan AI data centre in Seoul, built in an SK Broadband data centre. Neither the product page nor the privacy policy states where customer data is stored, so hosting is not recorded. The privacy policy lists SKT Enterprise GPUaaS and collects name, company name and email for console sign-up."
+sources:
+  - url: https://news.sktelecom.com/209322
+    updated_at: 2026-12-20
+  - url: https://www.sktenterprise.com
+    updated_at: 2026-12-20
+  - url: https://privacy.sktelecom.com/view.do?ctg=policy&name=policy
+    updated_at: 2026-12-20

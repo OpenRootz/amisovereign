@@ -13,6 +13,16 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Lucid GovSuite"
+    scope: edition
+    level: Class C
+    since: 2023-09-07
+    reference: "FR2218073444"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2218073444/
+        updated_at: 2026-12-20
 notes: "Lucid's global data residency (Enterprise plans only) stores content at rest in one selected region. US is the default (stored in Virginia, backups Ohio or Oregon); EU is stored in Germany with backups in Ireland; AUS is stored in Sydney with backups in Melbourne. The help centre names no cloud provider or sub-processors. Region changes need sales contact."
 sources:
   - url: https://help.lucid.co/hc/en-us/articles/21413220876948

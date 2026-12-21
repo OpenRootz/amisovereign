@@ -1,0 +1,11 @@
+id: proximus
+name: Proximus NV
+country: BE
+kind: company
+owners:
+  - { org: government-of-belgium, share: "53.51%" }
+website: https://www.proximus.com
+notes: "Belgian public-law limited company listed on Euronext Brussels; the Belgian State held 53.51% at 31 December 2023 per Wikipedia."
+sources:
+  - url: https://en.wikipedia.org/wiki/Proximus_Group
+    updated_at: 2026-12-20

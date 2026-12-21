@@ -12,6 +12,25 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: none
+assurance:
+  - scheme: ens
+    service: "reCAPTCHA Enterprise"
+    scope: part
+    level: Alta
+    since: 2025-10-16
+    until: 2027-10-16
+    reference: "B0278"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/1ae68444-b6ac-491c-a9df-d5875a44783d/download
+        updated_at: 2026-12-20
+  - scheme: ismap
+    service: Google Cloud Platform (reCAPTCHA Enterprise)
+    scope: edition
+    renewal_pending: true
+    reference: C21-0004-2
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
 notes: "Google's privacy policy says it maintains servers around the world and may process data outside the user's country. The reCAPTCHA FAQ and the Google Cloud reCAPTCHA page name no data location, storage country, provider or sub-processor, only a cookie and an alternative domain. Hosting is not recorded."
 sources:
   - url: https://developers.google.com/recaptcha/docs/faq

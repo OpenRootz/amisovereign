@@ -1,0 +1,15 @@
+id: s3ns
+name: S3NS
+country: FR
+kind: company
+owners:
+  - org: thales
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://www.thalesgroup.com/en/news-centre/press-releases/thales-introduces-s3ns-partnership-google-cloud-and-unveils-its-offering
+        updated_at: 2026-12-20
+website: https://www.s3ns.io
+notes: "French-law company described by Thales as majority owned and controlled by Thales, in partnership with Google Cloud. Google's stake is not disclosed. Legal form not stated in the cited sources."
+sources:
+  - url: https://www.s3ns.io/
+    updated_at: 2026-12-20

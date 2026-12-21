@@ -18,6 +18,16 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Diligent One Platform (D1P)"
+    scope: edition
+    level: Class C
+    since: 2019-11-20
+    reference: "FR1834172478"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR1834172478/
+        updated_at: 2026-12-20
 notes: "The privacy notice names no hosting regions or sub-processors, only categories, and data residency is not documented. Trust page: Diligent One is hosted on AWS; data and backups stay in a single region, set by the order-form address unless the customer picks another: US East (N. Virginia), Canada Central, Frankfurt, London, Tokyo, Singapore, Sydney, Brazil, South Africa, plus AWS GovCloud for US public sector."
 sources:
   - url: "https://www.diligent.com/privacy"

@@ -12,6 +12,17 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: ens
+    service: "Clouding"
+    scope: product
+    level: Media
+    since: 2026-08-31
+    until: 2028-08-31
+    reference: "ES037100141646230"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/28a8b3e6-7282-45de-a6da-75152551f3a0/download
+        updated_at: 2026-12-20
 notes: "The website says the platform is hosted in the industrial zone of Barcelona and that all IP addresses geolocate to Spain. It names no data-centre operator."
 sources:
   - url: https://clouding.io/en/

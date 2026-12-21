@@ -20,6 +20,17 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: ens
+    service: "Email marketing and web services for campaigns"
+    scope: product
+    level: Alta
+    since: 2025-05-07
+    until: 2027-05-07
+    reference: "ENS.0039.25"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/3a35a9ff-8d43-4cce-b45e-9cb852606f5e/download
+        updated_at: 2026-12-20
 notes: "Spanish seat supported by the Ciudad Real address and Spanish DPA reference. The terms of use, Appendix 3, list Stackscale S.L. for hosting services with location Spain, and AWS for storing images uploaded in the editor."
 sources:
   - url: https://acumbamail.com/en/privacy-policy/

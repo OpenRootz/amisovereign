@@ -13,6 +13,20 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: c5
+    service: gridscale Cloud-Services
+    scope: product
+    level: Type 2
+    audited:
+      from: 2025-01-01
+      to: 2025-12-31
+      report: 2026-01-23
+    sources:
+      - url: https://gridscale.io/about-us/zertifizierungen-und-konformitaet/
+        updated_at: 2026-12-20
+      - url: https://gridscale.io/wp-content/uploads/gridscale-GmbH-IDW-PS-860-BSI-C5-Typ-2-Cloud-Computing.pdf
+        updated_at: 2026-12-20
 notes: "The data-centre page says 'Your data always stays in the region you choose' and lists locations in Frankfurt, Eichenzell, Paderborn and Hannover (Germany), Amsterdam (Netherlands), Gais and Lucerne (Switzerland) and Vienna (Austria)."
 sources:
   - url: https://gridscale.io/en/about-us/data-centers/

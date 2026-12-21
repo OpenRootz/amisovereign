@@ -13,6 +13,26 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Geotab Telematics Platform Government (GTP Gov)"
+    scope: edition
+    level: Class C
+    since: 2020-07-21
+    reference: "FR1918150046"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR1918150046/
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "MyGeotab and MyAdmin in European regions"
+    scope: part
+    level: Alta
+    since: 2025-10-01
+    until: 2027-10-01
+    reference: "B0274"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/d6c79b55-8f66-41c0-a4fb-51c6e350b001/download
+        updated_at: 2026-12-20
 notes: "Hosting lists the storage regions customers can choose (Geotab data-residency page, archived 2025 snapshot): USA, Continental USA (for public and federal agencies), Canada, European Union, Australia, Brazil, Singapore. Scope is telematics data at rest in Gateway, MyGeotab and the Data Warehouse only; data in transit and G06-and-older devices are excluded, and the location cannot be changed after registration. The privacy policy separately says personal data is primarily stored in North America, Europe and Asia. The sub-processor list is available on request only, so dependencies are unknown."
 sources:
   - url: https://www.geotab.com/privacy-policy/

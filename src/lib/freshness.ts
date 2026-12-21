@@ -13,7 +13,8 @@ export const formatDate = (iso: string | undefined) =>
 
 /**
  * Every source a tool page lists, each URL once: the product's, its dependencies', its ownership chain's (orgs and
- * owner links) and those of the sanctions and restriction listings that reach it.
+ * owner links) and those of the sanctions and restriction listings that reach it. Register entries (`assurance`) are
+ * left out: they show their own date, and looking up a register says nothing about the rest of the record.
  */
 export function pageSources(view: ProductView, orgs: Record<string, Org>): Source[] {
   const { product, chain, sanctions } = view;

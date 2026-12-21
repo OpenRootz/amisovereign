@@ -14,6 +14,16 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Rackspace Government Cloud"
+    scope: edition
+    level: Class C
+    since: 2015-10-09
+    reference: "F1510137547"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/F1510137547/
+        updated_at: 2026-12-20
 notes: 'The data-centre page says customers can "Place workloads in regions that meet data residency and jurisdictional requirements", so the countries below are the locations on offer, not where all customer data is stored. Data centres per the company page: Ashburn, Chicago, Dallas, Kansas City, New York metro, San Jose, Amsterdam, Frankfurt, London, Hong Kong, Shanghai, Singapore and Sydney. The Shanghai site is included as listed.'
 sources:
   - url: https://www.rackspace.com/about/data-centers

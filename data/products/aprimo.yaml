@@ -20,6 +20,16 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Aprimo"
+    scope: product
+    level: Class B LI-SaaS
+    since: 2025-06-09
+    reference: "FR2326654692"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2326654692/
+        updated_at: 2026-12-20
 notes: "The DPA security measures say personal data is stored in the EU or US, and its sub-processor list names Microsoft as hosting provider with locations USA, Australia and/or EEA and Fastly as CDN. The security page says digital assets are stored in Azure Blob Storage with replication within the same continental region."
 sources:
   - url: https://www.aprimo.com/dpa

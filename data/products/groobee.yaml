@@ -1,0 +1,44 @@
+id: groobee
+name: Groobee
+brands: [그루비, GROOBEE]
+categories: [marketing]
+types: [marketing-automation]
+kind: service
+operator: plateer
+website: https://www.groobee.net
+description: Real-time personalisation and marketing automation SaaS from Plateer for e-commerce sites (on-site personalisation, app push, KakaoTalk, SMS, email).
+hosting: [KR]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://groobee.net/privacy/", updated_at: 2026-12-21 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://groobee.net/privacy/", updated_at: 2026-12-21 }]
+  - org: mongodb
+    role: hosting
+    data: content
+    sources: [{ url: "https://groobee.net/privacy/", updated_at: 2026-12-21 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: csap
+    service: GROOBEE for public institutions
+    scope: edition
+    level: SaaS Simplified
+    since: 2023-11-17
+    until: 2028-11-16
+    reference: CSAP-2023-034
+    sources:
+      - url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
+        updated_at: 2026-12-21
+notes: "The Groobee privacy policy lists Amazon Web Services Korea (cloud infrastructure and data storage), Google Cloud Korea (data storage) and MongoDB Atlas, each in the Seoul region, so hosting is KR. Messaging goes through NHN Cloud (SMS) and Kakao. App push through the customer's own Firebase account may transfer data to Google's global infrastructure. The register entry lists the company as ㈜플래티어."
+sources:
+  - url: https://groobee.net/privacy/
+    updated_at: 2026-12-21
+  - url: https://docs.groobee.ai/new-admin/notes/privacy-policy
+    updated_at: 2026-12-21

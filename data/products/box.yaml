@@ -13,6 +13,29 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: open-format
+assurance:
+  - scheme: fedramp
+    service: "Box Enterprise Cloud Content Collaboration Platform"
+    scope: product
+    level: Class D
+    since: 2025-03-25
+    reference: "F1212191840A"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/F1212191840A/
+        updated_at: 2026-12-20
+  - scheme: ismap
+    service: "Box"
+    scope: product
+    reference: "C21-0017-2"
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
+  - scheme: hds
+    service: "BOX, INC.: activities 1 (physical sites), 2 (hardware), 3 (virtual infrastructure), 4 (hosting platform), 6 (backup)"
+    scope: part
+    sources:
+      - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+        updated_at: 2026-12-20
 notes: "Box Zones lets enterprise customers pick one or more regions, with a total of about ten. Only the countries named in Box's support announcement are listed here, so the list is incomplete. Processing is not yet fully in-region for France and Canada."
 sources:
   - url: https://www.box.com/zones

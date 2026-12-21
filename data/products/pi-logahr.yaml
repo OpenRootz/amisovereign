@@ -1,0 +1,29 @@
+id: pi-logahr
+name: P&I LogaHR
+brands: [LogaAll-in, P&I Loga]
+categories: [hr]
+types: [hr-suite]
+kind: service
+operator: pi-personal-informatik
+website: https://www.pi-ag.com
+description: HR and payroll cloud platform of P&I, run as application service providing in its own data centre in Wiesbaden.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: it-grundschutz
+    service: "ASP and LogaAll-in/LogaHR operation for customers in the P&I data centre in Wiesbaden, with replication to the backup data centre in Iserlohn"
+    scope: product
+    since: 2025-05-07
+    until: 2028-05-06
+    reference: BSI-IGZ-0697-2025
+    sources:
+      - url: https://www.bsi.bund.de/SharedDocs/Zertifikate_GS_ISO27001/Abgeschlossen/BSI-IGZ-0697-2025.html
+        updated_at: 2026-12-20
+notes: "The product page names the P&I HR cloud data centre in Wiesbaden, Germany; the certificate also names a backup data centre in Iserlohn."
+sources:
+  - url: https://www.pi-ag.com/
+    updated_at: 2026-12-20

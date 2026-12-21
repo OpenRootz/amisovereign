@@ -26,6 +26,26 @@ encryption: unknown
 open_source: none
 self_hostable: true
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Tanium Cloud for US Government (TC-USG)"
+    scope: edition
+    level: Class C
+    since: 2023-11-08
+    reference: "FR2110342613"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2110342613/
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "Tanium platform, modules and cloud services"
+    scope: product
+    level: Alta
+    since: 2026-05-29
+    until: 2028-05-28
+    reference: "ENS 844477"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/6fe35805-977d-4470-9c68-7eb5e27d1928/download
+        updated_at: 2026-12-20
 notes: "The sub-processor list refers to 'Global Data Regions' in the Tanium trust centre. Customer region choice is assumed from that wording, not confirmed. Anthropic provides AI features on Microsoft Azure. Tanium documents installing the Tanium Core Platform servers on customer-provided infrastructure, and the Tanium Server release notes state an 'On-premises availability date' (Windows and Linux servers); Tanium Cloud is the vendor-run option. Tanium Cloud documentation lists the data host regions as United States, European Union, Japan, Canada, United Kingdom, Australia, South America and Singapore; the customer selects one region before onboarding, and customer data, backups and encryption keys stay in it. South America is not tied to a country and is not listed. AWS provides hosting and storage."
 sources:
   - url: "https://www.tanium.com/subprocessors"

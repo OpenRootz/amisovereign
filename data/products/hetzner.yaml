@@ -13,6 +13,18 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: c5
+    service: "Dedicated and managed servers, cloud, storage, web hosting and colocation at the European sites"
+    scope: part
+    level: Type 2
+    audited:
+      from: 2025-02-01
+      to: 2025-08-31
+      report: 2025-11-17
+    sources:
+      - url: https://docs.hetzner.com/general/company-and-policy/information-security-at-hetzner/
+        updated_at: 2026-12-20
 notes: "Locations: Nuremberg and Falkenstein (Germany), Helsinki (Finland), Ashburn and Hillsboro (USA), Singapore. Shareholders are not stated."
 sources:
   - url: https://www.hetzner.com/unternehmen/rechenzentrum/

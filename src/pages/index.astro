@@ -38,6 +38,14 @@ const countries = [...countryCounts]
   .map(([code, count]) => ({ code, count, name: ds.countries[code] ?? code }))
   .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name, 'en'));
 const providers = providerOptions(ds);
+// Schemes of data/assurance.yaml with the number of tools that have an entry, and the number with any entry.
+const registerCounts = Object.values(ds.assuranceSchemes)
+  .map((scheme) => ({
+    scheme,
+    count: all.filter((v) => v.product.assurance?.some((a) => a.scheme === scheme.id)).length,
+  }))
+  .filter((r) => r.count > 0);
+const anyRegister = all.filter((v) => (v.product.assurance ?? []).length > 0).length;
 // Only the first page of cards ships in the HTML; the browser loads /directory.json for filtering and the rest.
 const catNames = new Map(ds.categories.map((c) => [c.id, c.name]));
 const ctx: CardContext = {
@@ -282,6 +290,30 @@ const stats = [
             <input type="radio" name="in" value="data" /> Data stored there
           </label>
           <p class="filters-note">Owners count only when confirmed; presumed owners are left out.</p>
+        </fieldset>
+        <fieldset>
+          <legend>Official registers</legend>
+          <label class="sr-only" for="register">
+            Official register
+          </label>
+          <div class="select-wrap">
+            <select id="register" name="register">
+              <option value="">Any tool</option>
+              <option value="any" data-name="any official register">
+                In any register ({anyRegister})
+              </option>
+              {registerCounts.map(({ scheme, count }) => (
+                <option value={scheme.id} data-name={scheme.name}>
+                  {scheme.name}, {ds.countries[scheme.jurisdiction] ?? ds.blocs[scheme.jurisdiction]?.name} ({count})
+                </option>
+              ))}
+            </select>
+          </div>
+          <p class="filters-note">
+            Tools with an entry in a register of assessed or certified services; for C5, which has no register, the
+            provider's own audit report. Entries mostly cover security and do not change the verdicts.{' '}
+            <a href="/about/#registers">About the registers</a>
+          </p>
         </fieldset>
         <fieldset>
           <legend>Provider</legend>

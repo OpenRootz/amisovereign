@@ -1,7 +1,7 @@
 // Directory card markup, shared by the server (first page of results) and the browser (the rest, on demand).
 import { DIMENSIONS, type Dimension } from './evaluate.ts';
 import { flagUrl } from './flags.ts';
-import type { Code, Dependency, ProductView } from './types.ts';
+import type { AssuranceEntry, Code, Dependency, ProductView } from './types.ts';
 
 /** Perspective-independent facts a directory card shows and filters on. */
 export interface CardData {
@@ -35,6 +35,21 @@ export interface DirectoryEntry {
   view: ProductView;
   /** Role of each dependency, aligned with the view's dependencies. Omitted when there are none. */
   roles?: Dependency['role'][];
+  /** Entries in official registers, summed up per scheme. Omitted when there are none. */
+  registers?: RegisterSummary[];
+}
+
+export interface RegisterSummary {
+  /** Scheme id from data/assurance.yaml. */
+  scheme: string;
+  entries: number;
+  /** Lowest first. */
+  levels?: string[];
+  scopes: AssuranceEntry['scope'][];
+  /** End dates the register states, soonest first, without entries that stay valid while a renewal is decided. */
+  until?: string[];
+  /** For schemes without a register: the latest end of an audited period. */
+  audited?: string;
 }
 
 export interface CardContext {

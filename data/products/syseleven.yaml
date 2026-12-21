@@ -12,6 +12,23 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: it-grundschutz
+    service: MetaKube, OpenStack Cloud, Managed Hosting and SINA Cloud as a Service, in data centres in Berlin, Frankfurt, Hilden and Ahrensburg
+    scope: product
+    since: 2025-03-06
+    until: 2028-03-05
+    reference: BSI-IGZ-0671-2025
+    sources:
+      - url: https://www.bsi.bund.de/SharedDocs/Zertifikate_GS_ISO27001/Abgeschlossen/BSI-IGZ-0671-2025.html
+        updated_at: 2026-12-20
+  - scheme: c5
+    service: SysEleven cloud services
+    scope: product
+    level: Type 2
+    sources:
+      - url: https://www.secunet.cloud/vorteile/zertifizierungen
+        updated_at: 2026-12-20
 notes: "Sold as secunet cloud since SysEleven became part of secunet; MetaKube is its managed Kubernetes service. The site states 'Six data centers in four German cities, georedundant, no third-country transfer' and names no cities."
 sources:
   - url: https://www.secunet.cloud/en/

@@ -29,6 +29,16 @@ license: MIT
 self_hostable: false
 data_export: open-format
 related: [gitlab-self-managed]
+assurance:
+  - scheme: fedramp
+    service: "GitLab Dedicated for Government"
+    scope: edition
+    level: Class C
+    since: 2025-05-15
+    reference: "FR2411959145"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2411959145/
+        updated_at: 2026-12-20
 notes: "Hosting countries are only partly documented. Cited sources list US Google Cloud regions and AWS us-east-1 for macOS runners. No EU residency option was confirmed."
 sources:
   - url: https://docs.gitlab.com/ee/user/gitlab_com/index.html

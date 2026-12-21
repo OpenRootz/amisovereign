@@ -55,6 +55,7 @@ schemaOk = validateWith('perspectives', 'perspectives.yaml', raw.perspectives) &
 schemaOk = validateWith('categories', 'categories.yaml', raw.categories) && schemaOk;
 schemaOk = validateWith('types', 'types.yaml', raw.types) && schemaOk;
 schemaOk = validateWith('sanctions', 'sanctions.yaml', raw.sanctions) && schemaOk;
+schemaOk = validateWith('assurance', 'assurance.yaml', raw.assurance) && schemaOk;
 
 // Referential checks only make sense on structurally valid data.
 if (schemaOk) {

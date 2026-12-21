@@ -18,6 +18,16 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "RelativityOne Government"
+    scope: edition
+    level: Class C
+    since: 2020-11-05
+    reference: "FR2004753002"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2004753002/
+        updated_at: 2026-12-20
 notes: "Hosting regions are not confirmed. Relativity aiR (aiR for Review, aiR for Privilege, aiR for Case Strategy) is an AI feature suite inside RelativityOne, not a rename; LLMs use Microsoft Azure OpenAI services per the vendor help pages. RelativityOne is hosted on Microsoft Azure in the region the customer selects: US (Iowa, Virginia), Canada, Brazil, UK, Ireland, France, Germany, Netherlands, Switzerland, South Africa, UAE, India, Singapore, Hong Kong, South Korea, Japan and Australia; a Government edition is hosted on Azure Government in the US. aiR AI inference may take place outside the storage region (e.g. EU Data Boundary, Japan)."
 sources:
   - url: "https://www.relativity.com/news-events/press-release-relativity-announces-strategic-investment-from-silver-lake/"

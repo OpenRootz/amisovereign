@@ -13,6 +13,43 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Webex for Government"
+    scope: edition
+    level: Class C
+    since: 2016-02-02
+    reference: "F1511207635"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/F1511207635/
+        updated_at: 2026-12-20
+  - scheme: ismap
+    service: "Webex"
+    scope: product
+    reference: "C23-0050-2"
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Cisco Webex Suite"
+    scope: product
+    level: Level 1
+    since: 2025-11-14
+    until: 2028-11-14
+    reference: "SA-6450"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "Webex Calling, Messaging and Meeting"
+    scope: product
+    level: Alta
+    since: 2025-12-23
+    until: 2027-12-23
+    reference: "B0290"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/2f039375-3d7d-45e8-83c6-7a5591d5c2c3/download
+        updated_at: 2026-12-20
 notes: "Partial list. Full EU residency stores data in Frankfurt and Amsterdam; Canadian residency for meetings and profiles. Other regions offered (North America, Asia) are not enumerated in the cited sources."
 sources:
   - url: https://blogs.cisco.com/news/webex-offers-full-data-residency-in-the-eu

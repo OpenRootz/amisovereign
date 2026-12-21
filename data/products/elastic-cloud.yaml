@@ -26,6 +26,25 @@ encryption: at-rest
 open_source: open-core
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Elastic Cloud"
+    scope: edition
+    level: Class C
+    since: 2020-07-22
+    reference: "FR2004446306"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2004446306/
+        updated_at: 2026-12-20
+  - scheme: fedramp
+    service: "Elastic Cloud Hosted - High"
+    scope: edition
+    level: Class D
+    since: 2026-03-23
+    reference: "FR2523939103"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2523939103/
+        updated_at: 2026-12-20
 notes: "Customers choose the region on AWS, GCP or Azure; countries derived from the regions page (approximate, a few such as Spain, Poland, UAE may be missing). Elasticsearch core is available under AGPL, but the cloud service is proprietary."
 sources:
   - url: https://www.elastic.co/agreements/external_subprocessors

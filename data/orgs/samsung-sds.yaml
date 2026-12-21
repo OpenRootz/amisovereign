@@ -1,0 +1,11 @@
+id: samsung-sds
+name: Samsung SDS Co., Ltd.
+country: KR
+kind: company
+owners:
+  - { org: samsung-electronics, share: "22.58%", control: false }
+website: https://www.samsungsds.com
+notes: "Listed in Seoul. Samsung Electronics is the largest shareholder with about 22.6 percent and Samsung C&T holds about 17 percent (Wikipedia, figures differ by source and date). No single controlling owner is stated, so none is recorded as controlling. Part of the Samsung group."
+sources:
+  - url: https://en.wikipedia.org/wiki/Samsung_SDS
+    updated_at: 2026-12-20

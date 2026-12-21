@@ -13,6 +13,26 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Talkdesk CX Cloud™ Government Edition"
+    scope: edition
+    level: Class C
+    since: 2025-06-03
+    reference: "FR2213647361"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2213647361/
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "Talkdesk cloud contact centre"
+    scope: product
+    level: Alta
+    since: 2026-02-09
+    until: 2028-02-09
+    reference: "34/5704/26/02049"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/3c6e8645-03e1-417b-afcc-0f0acb22d565/download
+        updated_at: 2026-12-20
 notes: "The policy says 'by default, Talkdesk processes and stores personal data in the United States' and that customers can choose other processing facilities ('such as Europe, Canada, Australia and the United Kingdom'); Europe is recorded as EU because no country is named. Canada, Australia and the UK are named as selectable regions only; storage there is not separately stated. Sub-processor list is available on request only, so none are recorded."
 sources:
   - url: https://www.talkdesk.com/privacy-policy/

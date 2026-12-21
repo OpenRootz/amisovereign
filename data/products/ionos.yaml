@@ -14,6 +14,23 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: it-grundschutz
+    service: "IONOS Cloud Services in Germany: Compute Engine, Managed Kubernetes, S3 Object Storage and the IONOS backbone"
+    scope: part
+    since: 2025-09-14
+    until: 2028-09-13
+    reference: BSI-IGZ-0730-2025
+    sources:
+      - url: https://www.bsi.bund.de/SharedDocs/Zertifikate_GS_ISO27001/Abgeschlossen/BSI-IGZ-0730-2025.html
+        updated_at: 2026-12-20
+  - scheme: c5
+    service: 33 services in 10 service clusters
+    scope: part
+    level: Type 1
+    sources:
+      - url: https://cloud.ionos.de/zertifikate
+        updated_at: 2026-12-20
 notes: "Data centre locations come from the IONOS cloud page and third-party guides (Frankfurt, Berlin, London, Worcester, Logrono, Newark, Las Vegas, Lenexa, Paris for VPS); sources disagree on counts. Shared hosting location is auto-assigned. The parent chain United Internet > IONOS is taken from IONOS financial statements."
 sources:
   - url: https://cloud.ionos.com/data-centers

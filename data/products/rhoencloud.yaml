@@ -1,0 +1,31 @@
+id: rhoencloud
+name: rhöncloud
+brands: [rhönmail, rhöncloud DataRock]
+categories: [cloud]
+types: [managed-cloud]
+kind: service
+operator: rhoencloud
+website: https://www.rhoencloud.de
+description: German cloud and managed server provider for business customers, operating its own data centres.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: it-grundschutz
+    service: "Managed servers, cloud services and managed services at the Eichenzell site"
+    scope: product
+    since: 2026-10-21
+    until: 2029-10-20
+    reference: BSI-IGZ-0711-2026
+    sources:
+      - url: https://www.bsi.bund.de/SharedDocs/Zertifikate_GS_ISO27001/Abgeschlossen/BSI-IGZ-0711-2026.html
+        updated_at: 2026-12-20
+notes: "The site says it runs its own certified data centres in Germany; the certificate names the Eichenzell site."
+sources:
+  - url: https://www.rhoencloud.de/
+    updated_at: 2026-12-20
+  - url: https://www.rhoencloud.de/impressum
+    updated_at: 2026-12-20

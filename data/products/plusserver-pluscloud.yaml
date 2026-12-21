@@ -1,0 +1,38 @@
+id: plusserver-pluscloud
+name: pluscloud
+brands: [pluscloud open, pluscloud VMware, plusserver]
+categories: [cloud]
+types: [cloud-platform, managed-cloud]
+kind: service
+operator: plusserver
+website: https://www.plusserver.com/en/
+description: German cloud platform of plusserver, offered as pluscloud open (OpenStack) and pluscloud VMware, with managed Kubernetes, databases, S3 storage and backup.
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: it-grundschutz
+    service: "Data centre operation and network connectivity for cloud, hosting and colocation services at Cologne, Düsseldorf and Hamburg"
+    scope: part
+    since: 2026-03-04
+    until: 2029-03-03
+    reference: BSI-IGZ-0753-2026
+    sources:
+      - url: https://www.bsi.bund.de/SharedDocs/Zertifikate_GS_ISO27001/Abgeschlossen/BSI-IGZ-0753-2026.html
+        updated_at: 2026-12-20
+  - scheme: c5
+    service: plusserver cloud services
+    scope: part
+    level: Type 2
+    sources:
+      - url: https://www.plusserver.com/en/company/certificates-and-attestations/
+        updated_at: 2026-12-20
+notes: "The company page states four pluscloud data centres in Germany. The certificates page lists a BSI C5 Type II report without naming the audited period."
+sources:
+  - url: https://www.plusserver.com/en/about-us/
+    updated_at: 2026-12-20
+  - url: https://www.plusserver.com/en/
+    updated_at: 2026-12-20

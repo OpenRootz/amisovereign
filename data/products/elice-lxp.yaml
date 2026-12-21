@@ -1,0 +1,30 @@
+id: elice-lxp
+name: Elice LXP
+brands: [엘리스LXP]
+categories: [education]
+types: [learning-management]
+kind: service
+operator: elice-group
+website: https://elice.io
+description: Online learning and coding practice platform from Elice for companies, schools and public institutions.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: csap
+    service: "Elice LXP and AIDT educational materials"
+    scope: edition
+    level: SaaS Standard
+    since: 2024-01-31
+    until: 2029-01-30
+    reference: CSAP-2024-004
+    sources:
+      - url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
+        updated_at: 2026-12-20
+notes: "The Elice site states no storage location for customer data."
+sources:
+  - url: https://elice.io/en
+    updated_at: 2026-12-20

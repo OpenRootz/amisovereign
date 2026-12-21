@@ -12,6 +12,27 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: acn
+    service: "Qboxmail Email Delivery"
+    scope: part
+    level: Level 1
+    since: 2024-09-24
+    until: 2027-09-23
+    reference: "SA-4707"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Qboxmail Email Hosting"
+    scope: part
+    level: Level 1
+    since: 2024-09-24
+    until: 2027-09-23
+    reference: "SA-4708"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
 notes: The company site says it runs two data centres managed and located in Italy.
 sources:
   - url: https://www.qboxmail.com/about/

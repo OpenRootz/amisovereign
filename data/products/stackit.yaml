@@ -13,6 +13,43 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: seal
+    service: "STACKIT, infrastructure and platform services"
+    scope: part
+    level: SEAL-3
+    since: 2026-04-13
+    sources:
+      - url: https://commission.europa.eu/news-and-media/news/commission-advances-cloud-sovereignty-through-strategic-procurement-2026-04-17_en
+        updated_at: 2026-12-20
+      - url: https://ted.europa.eu/en/notice/-/detail/416669-2026
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "Cloud services in data centres in Germany and Austria"
+    scope: product
+    level: Alta
+    since: 2026-10-01
+    until: 2028-10-01
+    reference: "B0352"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/ce0dfe46-eff3-4190-9c1d-95913545a4ef/download
+        updated_at: 2026-12-20
+  - scheme: it-grundschutz
+    service: "STACKIT IaaS and PaaS cloud services: Compute Engine, Network & Security, Block Storage, Object Storage (S3)"
+    scope: part
+    since: 2025-04-30
+    until: 2028-04-29
+    reference: BSI-IGZ-0691-2025
+    sources:
+      - url: https://www.bsi.bund.de/SharedDocs/Zertifikate_GS_ISO27001/Abgeschlossen/BSI-IGZ-0691-2025.html
+        updated_at: 2026-12-20
+  - scheme: c5
+    service: 21 cloud products, incl. Compute Engine, Kubernetes Engine, Object Storage
+    scope: part
+    level: Type 2
+    sources:
+      - url: https://stackit.com/en/why-stackit/benefits/certificates
+        updated_at: 2026-12-20
 notes: "The documentation says all regions are hosted exclusively in Germany (eu01) and Austria (eu02). The cited pages name no sub-processors."
 sources:
   - url: https://stackit.com/en/

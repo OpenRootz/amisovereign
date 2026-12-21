@@ -19,6 +19,17 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: acn
+    service: "Jaggaer SaaS"
+    scope: product
+    level: Level 2
+    since: 2026-03-06
+    until: 2029-03-06
+    reference: "SA-7126"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
 notes: "Operator per the trademark notice on jaggaer.com. Category is spend management, not shipping. Vista Equity Partners acquired JAGGAER from Cinven in 2024. The privacy page names no storage location and refers to a separate service privacy policy. The AU sub-processor list says AWS hosts JAGGAER with processing in US, Germany, Ireland, UK and UAE, routed by client region (EU clients to Germany or Ireland, UK and APAC clients to UK, UAE-region clients to UAE)."
 sources:
   - url: https://www.jaggaer.com/au/subprocessors/

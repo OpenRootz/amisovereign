@@ -1,0 +1,29 @@
+id: aucloud
+name: AUCloud
+brands: [AUCyber Managed Cloud, Sovereign Cloud Australia]
+categories: [cloud]
+types: [managed-cloud]
+kind: service
+operator: aucyber-limited
+website: https://aucyber.com.au
+description: Australian sovereign managed cloud (OpenStack or VMware) with hosting, compute, storage, backup and disaster recovery for government and enterprise customers.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: hcf
+    service: AUCloud - Government Cloud Service offering
+    scope: product
+    level: Strategic
+    sources:
+      - url: https://www.hostingcertification.gov.au/certified-service-providers
+        updated_at: 2026-11-18
+notes: "The site describes Australian data residency but names no data-centre locations. AUCloud was the brand of Sovereign Cloud Holdings, now AUCyber Limited."
+sources:
+  - url: https://aucyber.com.au/
+    updated_at: 2026-12-20
+  - url: https://channellife.com.au/story/sovereign-cloud-rebrands-to-aucyber-launching-aucloud
+    updated_at: 2026-12-20

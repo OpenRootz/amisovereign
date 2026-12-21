@@ -13,6 +13,51 @@ open_source: none
 self_hostable: false
 data_export: unknown
 related: [power-bi-report-server]
+assurance:
+  - scheme: ens
+    service: "Power BI"
+    scope: product
+    level: Alta
+    since: 2026-04-24
+    until: 2028-04-24
+    reference: "B0314"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/d4879a14-5970-40f8-ba9d-3d5b7f1fde89/download
+        updated_at: 2026-12-20
+  - scheme: ismap
+    service: Microsoft Office 365
+    scope: product
+    renewal_pending: true
+    reference: C21-0013-2
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
+  - scheme: ismap
+    service: Microsoft Azure, Dynamics 365, and Other Online Services
+    scope: product
+    renewal_pending: true
+    reference: C21-0012-2
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
+  - scheme: fedramp
+    service: Power BI
+    scope: part
+    level: Class D
+    since: 2020-04-29
+    reference: F1603087869
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/F1603087869/
+        updated_at: 2026-12-20
+  - scheme: fedramp
+    service: Power BI
+    scope: part
+    level: Class D
+    since: 2019-05-03
+    reference: F1209051525
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/F1209051525/
+        updated_at: 2026-12-20
 notes: "Home region is the Azure region chosen when the Fabric/Power BI tenant was created (Microsoft Learn 'Find your Fabric home region'); customers can also use capacities in other regions. Hosting lists the countries of the Azure regions where Fabric is available (North Europe = Ireland, West Europe = Netherlands, East Asia = Hong Kong, Southeast Asia = Singapore). Microsoft's general Online Services subprocessor PDF names no Power BI storage countries. Power BI Report Server, the on-premises edition, is a separate entry."
 dependencies: []
 sources:

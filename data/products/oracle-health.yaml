@@ -9,6 +9,53 @@ website: https://www.oracle.com/health/
 description: Electronic health record platform (formerly Cerner Millennium), owned by Oracle since the 2022 acquisition.
 hosting: []
 dependencies: []
+assurance:
+  - scheme: ens
+    service: Oracle Health CareAware
+    scope: part
+    level: Alta
+    since: 2025-04-28
+    until: 2027-04-28
+    reference: B0254
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/4fbcc4bf-3f22-44de-bdf1-a64d71b9331b/download
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: CareAware Multimedia (CAMM)
+    scope: part
+    level: Alta
+    since: 2026-02-20
+    until: 2028-02-20
+    reference: B0294
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/cd412554-d245-4a7e-8660-8f94c5ec8299/download
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: Oracle Health Privacy Analytics (P2 Sentinel)
+    scope: part
+    level: Alta
+    since: 2026-02-17
+    until: 2028-02-17
+    reference: B0295
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/6cc2ddbb-75d0-46b3-bf23-ca3f7bf5fdfe/download
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: OH Remote Hosting
+    scope: part
+    level: Alta
+    since: 2025-01-22
+    until: 2027-01-22
+    reference: B0246
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/d782691f-d810-498f-a623-b80c0d270927/download
+        updated_at: 2026-12-20
+  - scheme: hds
+    service: "ORACLE AMERICA, INC. (ORACLE HEALTH): all six hosting activities"
+    scope: product
+    sources:
+      - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+        updated_at: 2026-12-20
 notes: "Oracle acquired Cerner for about USD 28.3 billion; closed June 2022. Oracle's sovereign-cloud material says data stays in regional Oracle Cloud Infrastructure data centres or in-country sovereign setups, and the Oracle Health security programme says OCI hosting is offered around the globe, but no per-country list for Oracle Health tenants is published. The Oracle OCI region list is generic and does not name Oracle Health tenant data; the supplier DPA and HDS hosting pages give no per-country tenant list. Oracle's HDS documentation says remote support access can come from the US, India and other non-EEA countries; that concerns access, not storage, and is not recorded. Hosting is not recorded."
 encryption: unknown
 open_source: none

@@ -1,0 +1,18 @@
+id: lg-uplus
+name: LG Uplus Corp. (주식회사 엘지유플러스)
+country: KR
+kind: company
+owners:
+  - org: lg-corp
+    share: "presumed majority (LG Corporation holds 37 percent per Wikipedia and is the group parent)"
+    certainty: presumed
+    sources:
+      - url: https://en.wikipedia.org/wiki/LG_Uplus
+        updated_at: 2026-12-20
+website: https://www.lguplus.com
+notes: "Listed on the Korea Exchange. The official cloud security certification register lists the company as ㈜엘지유플러스."
+sources:
+  - url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
+    updated_at: 2026-12-20
+  - url: https://en.wikipedia.org/wiki/LG_Uplus
+    updated_at: 2026-12-20

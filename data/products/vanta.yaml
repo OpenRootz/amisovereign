@@ -18,6 +18,25 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Vanta - Trust Management Platform"
+    scope: product
+    level: Class B
+    since: 2025-07-25
+    reference: "FR2525556241"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2525556241/
+        updated_at: 2026-12-20
+  - scheme: fedramp
+    service: "Vanta Government Cloud"
+    scope: edition
+    level: Class C
+    since: 2026-04-24
+    reference: "FR2525556241XM"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2525556241XM/
+        updated_at: 2026-12-20
 notes: "Regions are US (default), EU (AWS Frankfurt) and AUS. A regional tenant does not guarantee that all sub-processors operate only in that region. Choice follows the sign-in region, not the customer's location."
 sources:
   - url: https://help.vanta.com/en/articles/14667543-vanta-eu-and-aus-regions-sign-in-integrations-and-data-residency

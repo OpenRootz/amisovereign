@@ -12,6 +12,47 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: acn
+    service: "Aruba PA Email"
+    scope: part
+    level: Level 1
+    since: 2025-01-17
+    until: 2028-01-16
+    reference: "SA-729"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Aruba Email"
+    scope: part
+    level: Level 1
+    since: 2025-08-18
+    until: 2028-08-18
+    reference: "SA-4336"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Aruba Hosting Linux Professional"
+    scope: part
+    level: Level 1
+    since: 2025-08-18
+    until: 2028-08-18
+    reference: "IA-4340"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Aruba Server Dedicati Virtuali (VDS)"
+    scope: part
+    level: Level 1
+    since: 2025-06-09
+    until: 2028-06-09
+    reference: "IA-4043"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
 notes: "Hosting is limited to Italy: Aruba's data-protection page says it runs proprietary data centers in Italy and Europe, but names no city or other country, so only IT is listed. Partner sites in other EU countries are mentioned in its cloud material but not named. No sub-processor list is published. Controlling owner is not confirmed."
 sources:
   - url: https://www.datacentermap.com/c/aruba-s-p-a/

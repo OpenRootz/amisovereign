@@ -14,6 +14,22 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: secnumcloud
+    service: IaaS Cloud on Demand
+    scope: part
+    since: 2026-11-24
+    until: 2029-11-24
+    reference: "4310"
+    sources:
+      - url: https://messervices.cyber.gouv.fr/visas/catalogue-produits-services-profils-de-protection-sites-certifies-qualifies-agrees-anssi.pdf
+        updated_at: 2026-12-20
+  - scheme: hds
+    service: "OUTSCALE: activities 1 (physical sites), 2 (hardware), 3 (virtual infrastructure), 4 (hosting platform)"
+    scope: part
+    sources:
+      - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+        updated_at: 2026-12-20
 notes: "The public documentation lists regions with data centres in France, the United States and Japan, and says data of resources stays in the region where the customer stored it. The website and its data protection page name no storage location."
 sources:
   - url: https://en.outscale.com/

@@ -1,0 +1,46 @@
+id: ecritel-secure-cloud
+name: Ecritel Secure Cloud
+brands: [Ecritel Secure Backup, Ecritel Medical Hosting]
+categories: [cloud, cloud-storage]
+types: [managed-cloud, backup]
+kind: service
+operator: ecritel
+website: https://www.ecritel.fr
+description: French managed cloud provider; Secure Cloud is a SecNumCloud-qualified private IaaS and Secure Backup a qualified backup SaaS.
+hosting: [FR]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: secnumcloud
+    service: "Ecritel Secure Cloud (IaaS)"
+    scope: product
+    since: 2026-09-22
+    until: 2029-09-22
+    reference: "4267"
+    sources:
+      - url: https://messervices.cyber.gouv.fr/visas/catalogue-produits-services-profils-de-protection-sites-certifies-qualifies-agrees-anssi.pdf
+        updated_at: 2026-12-20
+  - scheme: secnumcloud
+    service: "Ecritel Secure Backup (SaaS)"
+    scope: product
+    since: 2026-11-10
+    until: 2029-09-22
+    reference: "4268"
+    sources:
+      - url: https://messervices.cyber.gouv.fr/visas/catalogue-produits-services-profils-de-protection-sites-certifies-qualifies-agrees-anssi.pdf
+        updated_at: 2026-12-20
+  - scheme: hds
+    service: "ECRITEL: all six hosting activities"
+    scope: part
+    sources:
+      - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+        updated_at: 2026-12-20
+notes: "The SecNumCloud page says the offers host and protect data in France, and that backups are stored in two data centres in France; the HDS page says its data centres are in France."
+sources:
+  - url: https://www.ecritel.fr/fr/solutions/cloud-souverain-secnumcloud/
+    updated_at: 2026-12-20
+  - url: https://www.ecritel.fr/fr/solutions/ecritel-medical-hosting-hds/
+    updated_at: 2026-12-20

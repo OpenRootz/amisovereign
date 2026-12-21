@@ -1,11 +1,11 @@
 // The report on a list of tools: what the directory records about them, taken together. Judges each tool with the same
 // code as the rest of the site (evaluate.ts, concentration.ts, freshness.ts) and only adds up the results.
-import type { DirectoryEntry } from './card.ts';
+import type { DirectoryEntry, RegisterSummary } from './card.ts';
 import { BACK_OFFICE_ROLES, owners, PRODUCT_ROLES, providers } from './concentration.ts';
-import { evaluate, isBinding, type Evaluation, type Trust } from './evaluate.ts';
+import { evaluate, isBinding, isOwnAuthority, type Evaluation, type Trust } from './evaluate.ts';
 import { isStale, STALE_MONTHS } from './freshness.ts';
 import { reachesByLaw } from './graph.ts';
-import type { Code, Dataset, Org, SanctionHit } from './types.ts';
+import type { AssuranceScheme, Code, Dataset, Org, SanctionHit } from './types.ts';
 
 /** Ids of tools in the list. */
 type Tools = string[];
@@ -205,6 +205,54 @@ export function toolsReport(entries: DirectoryEntry[], trust: Trust | null, now 
       .filter((u) => u.tools.length > 0),
     stale: tools.filter((t) => t.stale).map((t) => t.entry.card.id),
   };
+}
+
+/** A scheme as the report needs it. */
+export type RegisterScheme = Pick<
+  AssuranceScheme,
+  'name' | 'jurisdiction' | 'means' | 'levels' | 'status' | 'ranked' | 'no_register'
+>;
+
+export interface RegisterTool extends RegisterSummary {
+  id: string;
+  /** The soonest end date lies within EXPIRY_MONTHS, or has passed. */
+  ends?: 'soon' | 'passed';
+}
+
+export const EXPIRY_MONTHS = 6;
+
+/**
+ * Tools with entries in official registers, by scheme: those run by authorities within your trust, or all without a
+ * perspective. Facts only: an entry changes no verdict, and tools without one are not mentioned.
+ */
+export function toolRegisters(
+  entries: DirectoryEntry[],
+  schemes: Record<string, RegisterScheme>,
+  trust: Trust | null,
+  now = new Date(),
+): Array<RegisterScheme & { tools: RegisterTool[] }> {
+  const today = now.toISOString().slice(0, 10);
+  const limit = new Date(now);
+  limit.setUTCMonth(limit.getUTCMonth() + EXPIRY_MONTHS);
+  const soon = limit.toISOString().slice(0, 10);
+  const ends = (first: string | undefined) => {
+    if (!first || first > soon) return {};
+    return { ends: first < today ? ('passed' as const) : ('soon' as const) };
+  };
+  return Object.entries(schemes)
+    .filter(([, s]) => !trust || isOwnAuthority(s.jurisdiction, trust))
+    .map(([id, s]) => ({
+      ...s,
+      tools: entries
+        .flatMap(({ card, registers = [] }) =>
+          registers.filter((r) => r.scheme === id).map((r) => ({ ...r, id: card.id, ...ends(r.until?.[0]) })),
+        )
+        .sort(
+          (a, b) =>
+            Number(!!b.ends) - Number(!!a.ends) || (a.ends && b.ends ? a.until![0]!.localeCompare(b.until![0]!) : 0),
+        ),
+    }))
+    .filter((s) => s.tools.length > 0);
 }
 
 export interface Finding {

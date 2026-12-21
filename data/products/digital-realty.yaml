@@ -13,6 +13,20 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: hds
+    service: "INTERXION FRANCE: activity 1 (physical sites)"
+    scope: part
+    sources:
+      - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+        updated_at: 2026-12-20
+  - scheme: hcf
+    service: "Digital Realty: certified strategic enclaves SYD10, SYD11, SYD14 and MEL11"
+    scope: part
+    level: Strategic
+    sources:
+      - url: https://www.hostingcertification.gov.au/certified-service-providers
+        updated_at: 2026-12-20
 notes: 'The site lists 300+ data centres in 55+ metros but names no countries and makes no data residency statement, so hosting is not recorded (about 35 countries are implied by city names). The sub-processor list (66 entries) covers Digital Realty''s own corporate vendors such as AWS for IT infrastructure, with their server locations; it does not say where customer data in its data centres is hosted. The data-centre pages (digitalrealty.com/data-centers, /emea, /asia-pacific, /emea/paris) are marketing for colocation capacity by region and say "we''re ready to secure and scale your data" with no statement of where customer data is stored. A list of cities is not a storage statement.'
 sources:
   - url: https://www.digitalrealty.com/data-centers

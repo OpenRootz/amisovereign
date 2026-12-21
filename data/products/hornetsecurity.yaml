@@ -12,6 +12,17 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: ens
+    service: "Email and data protection, workplace backup"
+    scope: product
+    level: Media
+    since: 2024-01-18
+    until: 2028-01-18
+    reference: "34/5704/24/01091"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/c3dc45aa-1af0-4360-b31d-4304a8cb73cd/download
+        updated_at: 2026-12-20
 notes: "Proofpoint completed the acquisition on 8 Dec 2025. The privacy page names storage through ActiveCampaign, OTRS and 'our servers' and transfers outside the EEA, but gives no hosting countries for the product, so hosting is not recorded. A Proofpoint-hosted North America site is mentioned but not documented. No Hornetsecurity sub-processor list is published; the WatchGuard list naming Hornetsecurity is another vendor's list. The 'Where are my backups stored?' help article lists regions for O365 Backup data only ('will have their data stored in the Hornet Security Data Center that they choose'), which is a single feature."
 sources:
   - url: https://www.hornetsecurity.com/en/privacy-policy/

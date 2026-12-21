@@ -12,6 +12,17 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: ens
+    service: "Digital certificates, time stamps and digital signatures"
+    scope: product
+    level: Alta
+    since: 2025-02-03
+    until: 2027-02-03
+    reference: "ENS.0013.25"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/008cae23-3b7c-4378-96fe-58415f56da2e/download
+        updated_at: 2026-12-20
 notes: "The site says the Chambers of Commerce take part in the company; stakes are not stated, so no owner is recorded. Camerfirma publishes no sub-processor list, so hosting is not recorded. A third-party list naming Camerfirma for another vendor does not apply."
 sources:
   - url: https://www.camerfirma.com/

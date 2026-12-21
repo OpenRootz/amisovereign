@@ -13,6 +13,159 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "IBM Cloud for Government"
+    scope: edition
+    level: Class D
+    since: 2019-11-14
+    reference: "F1211011660"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/F1211011660/
+        updated_at: 2026-12-20
+  - scheme: ismap
+    service: "IBM Cloud IaaS およびPaaS"
+    scope: product
+    reference: "C23-0049-2"
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
+  - scheme: ismap
+    service: "IBM Power Virtual Server on IBM Cloud"
+    scope: part
+    reference: "C25-0097-2"
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "IBM Cloud Code Engine"
+    scope: part
+    level: Level 1
+    since: 2025-08-04
+    until: 2028-08-04
+    reference: "PA-5407"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "IBM® Db2® as a Service"
+    scope: part
+    level: Level 1
+    since: 2025-08-04
+    until: 2028-08-04
+    reference: "SA-6456"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Servizi Storage su IBM Cloud: Block Storage & Cloud object Storage"
+    scope: part
+    level: Level 1
+    since: 2025-08-04
+    until: 2028-08-04
+    reference: "IA-5376"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "IBM Cloud Containers"
+    scope: part
+    level: Level 1
+    since: 2025-06-16
+    until: 2028-06-16
+    reference: "PA-5327"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "IBM Cloud DataBase as a Service (DBaaS)"
+    scope: part
+    level: Level 1
+    since: 2025-06-16
+    until: 2028-06-16
+    reference: "PA-5457"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "IBM Cloud VMware Solutions"
+    scope: part
+    level: Level 1
+    since: 2025-06-16
+    until: 2028-06-16
+    reference: "IA-5419"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "IBM Power Virtual Server"
+    scope: part
+    level: Level 1
+    since: 2025-06-16
+    until: 2028-06-16
+    reference: "IA-5119"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "6 listed services, among them IBM Key Protect for IBM Cloud, IBM Cloud Virtual Private Cloud (VPC) and File Storage for Classic"
+    scope: part
+    level: Level 1
+    since: 2025-11-03
+    until: 2028-11-03
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "IBM Cloud Databases for MySQL and PostgreSQL, IBM Cloud Hyper Protect Crypto Services"
+    scope: part
+    level: Alta
+    since: 2026-11-28
+    until: 2028-11-28
+    reference: "ES007110342655155"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/31478324-7ef7-4203-97df-4742fc2b800b/download
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "IBM Public Cloud, infrastructure services"
+    scope: part
+    level: Alta
+    since: 2026-11-28
+    until: 2028-11-28
+    reference: "ES007100146655161"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/719d1170-222b-40ce-8c7b-5a9a887f8777/download
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "IBM Cloud Virtual Private Cloud, Platform as a Service, databases and Power Virtual Server"
+    scope: part
+    level: Alta
+    since: 2025-11-29
+    until: 2027-11-29
+    reference: "ES007110242618667"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/e952a713-9495-4c0d-acd1-d48326befc76/download
+        updated_at: 2026-12-20
+  - scheme: hcf
+    service: Cloud Service offering
+    scope: part
+    level: Strategic
+    sources:
+      - url: https://www.hostingcertification.gov.au/certified-service-providers
+        updated_at: 2026-11-18
+  - scheme: hds
+    service: "IBM CLOUD INFRASTRUCTURE AS A SERVICE (IaaS): all six hosting activities"
+    scope: part
+    sources:
+      - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+        updated_at: 2026-12-20
+  - scheme: c5
+    service: VPC and PaaS offerings in public multi-zone regions
+    scope: part
+    level: Type 2
+    sources:
+      - url: https://www.ibm.com/new/announcements/ibm-cloud-expands-c5-compliance
+        updated_at: 2026-12-20
 notes: "Countries from IBM's data centre page, which lists dedicated hosting in US, DE, NL, IN, ID, SG and VPS hosting in CA, DE, NL, GB, AU, IN, JP, SG. IBM says clients choose where workloads run. Some services and regions differ; sub-processor list is not covered by the cited sources. Federal US facilities are not stated in the cited sources."
 sources:
   - url: https://www.ibm.com/cloud/data-centers

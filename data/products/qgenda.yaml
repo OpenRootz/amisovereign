@@ -19,6 +19,16 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "QGenda"
+    scope: product
+    level: Class B LI-SaaS
+    since: 2020-03-23
+    reference: "FR1924942935"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR1924942935/
+        updated_at: 2026-12-20
 notes: "Privacy notice says personal information is processed in the US and subject to US law; it does not state a storage location or provider. The FedRAMP marketplace entry FR1924942935 names no hosting environment or region, and UpGuard gives headquarters only. The sub-processor table (columns Sub-processor, Description, Location) lists Amazon Web Services as Hosting with location United States; the Location column is the sub-processor's seat, not a storage statement, so hosting is not recorded. The AWS hosting dependency cites the sub-processor page as a source."
 sources:
   - url: https://www.qgenda.com/privacy-policy

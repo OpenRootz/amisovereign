@@ -13,6 +13,24 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: ens
+    service: "Webex Contact Center"
+    scope: product
+    level: Alta
+    since: 2025-12-23
+    until: 2027-12-23
+    reference: "B0290"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/2f039375-3d7d-45e8-83c6-7a5591d5c2c3/download
+        updated_at: 2026-12-20
+  - scheme: ismap
+    service: Webex
+    scope: product
+    reference: C23-0050-2
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
 notes: Tenant is placed in the data centre closest to the country of operation chosen at setup. Storage countries listed are the covered countries per data centre; there is no separate EU region (EU countries fall under Germany, most of them). Chat may reside in a different data centre.
 sources:
   - url: https://help.webex.com/en-us/article/n0p6xa1/Data-Locality-in-Webex-Contact-Center

@@ -1,0 +1,26 @@
+id: ironstar
+name: Ironstar
+categories: [hosting]
+types: [web-hosting]
+kind: service
+operator: ironstar-hosting-services
+website: https://ironstar.io
+description: Specialist Drupal and GovCMS hosting for enterprise and government customers, with CDN, web application firewall, DDoS protection and disaster recovery.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: hcf
+    service: Ironstar Hosting Services Pty Ltd - Government Cloud Service offering
+    scope: product
+    level: Strategic
+    sources:
+      - url: https://www.hostingcertification.gov.au/certified-service-providers
+        updated_at: 2026-11-18
+notes: "The site names Sydney, Tokyo and Singapore as service locations and AWS regions for cross-region disaster recovery, but does not state where customer data is stored."
+sources:
+  - url: https://ironstar.io/
+    updated_at: 2026-12-20

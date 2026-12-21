@@ -12,6 +12,16 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: it-grundschutz
+    service: Myra Security DDoS protection, operated at six data centre sites
+    scope: product
+    since: 2024-12-18
+    until: 2027-12-17
+    reference: BSI-IGZ-0667-2024
+    sources:
+      - url: https://www.bsi.bund.de/SharedDocs/Zertifikate_GS_ISO27001/Abgeschlossen/BSI-IGZ-0667-2024.html
+        updated_at: 2026-12-20
 notes: "The privacy policy states that data processing for its EU CAPTCHA takes place in data centres within the EU, and that its Matomo analytics is hosted on servers in the EU. The cited pages do not state where customer data of its DDoS, WAF or CDN services is stored. The company says it is made in Germany and that its AI Workspace runs on its own EU infrastructure. No owner is stated in the cited sources."
 sources:
   - url: https://www.myrasecurity.com/en/privacy-policy/

@@ -1,0 +1,30 @@
+id: bizplay
+name: Bizplay
+brands: [bzp Expense, 비즈플레이]
+categories: [accounting]
+types: [expense-management]
+kind: service
+operator: bizplay-corp
+website: https://www.bizplay.co.kr
+description: Korean expense-management and e-accounting system (bzp Expense) with electronic receipt collection and automatic voucher posting.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: csap
+    service: "bzp Expense (비용관리토탈솔루션)"
+    scope: edition
+    level: SaaS Standard
+    since: 2025-11-14
+    until: 2030-11-13
+    reference: CSAP-2025-053
+    sources:
+      - url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
+        updated_at: 2026-12-20
+notes: "The product page names no storage location. An Enterprise On-Premises edition can be deployed in the customer's own data centre."
+sources:
+  - url: https://www.bizplay.co.kr/
+    updated_at: 2026-12-20

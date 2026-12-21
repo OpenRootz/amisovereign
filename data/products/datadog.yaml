@@ -25,6 +25,16 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Datadog for Government"
+    scope: edition
+    level: Class D
+    since: 2026-05-05
+    reference: "FR2023864279A"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2023864279A/
+        updated_at: 2026-12-20
 notes: "Hosting on the sites listed: US1/US3/US5, EU1 (Germany), AP1 (Japan), AP2 (Australia), UK1 (UK). Support access can extend beyond the host country. Subprocessor locations are not a hosting statement."
 sources:
   - url: https://docs.datadoghq.com/getting_started/site/

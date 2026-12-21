@@ -1,11 +1,11 @@
 import { describe, expect, it } from 'vitest';
 import { BACK_OFFICE_ROLES, owners, PRODUCT_ROLES, providers } from '../src/lib/concentration.ts';
-import { directoryEntries } from '../src/lib/directory-data.ts';
+import { directoryEntries, registerSummaries } from '../src/lib/directory-data.ts';
 import { evaluate, expandTrust } from '../src/lib/evaluate.ts';
 import { buildView } from '../src/lib/graph.ts';
 import { loadDataset } from '../src/lib/load.ts';
-import { findings, toolsDataset, toolsReport } from '../src/lib/tools-report.ts';
-import type { Dataset, Org, Product } from '../src/lib/types.ts';
+import { findings, toolRegisters, toolsDataset, toolsReport } from '../src/lib/tools-report.ts';
+import type { AssuranceEntry, Dataset, Org, Product } from '../src/lib/types.ts';
 import { allViews } from '../src/lib/views.ts';
 
 const real = loadDataset();
@@ -198,6 +198,80 @@ describe('findings', () => {
     const { findings: found, quiet } = of([product('a', hosted)], null);
     expect(found.map((f) => f.id)).not.toContain('content');
     expect(quiet.join()).not.toContain('foreign');
+  });
+});
+
+describe('official registers in the report', () => {
+  const entry = (rest: Partial<AssuranceEntry>): AssuranceEntry => ({
+    scheme: 'ens',
+    service: 'a',
+    scope: 'product',
+    sources: source('2026-12-01'),
+    ...rest,
+  });
+  const views = (list: Product[]) =>
+    Object.fromEntries(list.map((p) => [p.id, buildView(p, { ...real, products: {} })]));
+  const entries = directoryEntries(
+    views([
+      product('later', { assurance: [entry({ level: 'Alta', until: '2028-01-01' })] }),
+      product('soon', { assurance: [entry({ until: '2027-05-01' }), entry({ scheme: 'fedramp', service: 'b' })] }),
+      product('passed', { assurance: [entry({ until: '2026-12-01' })] }),
+      product('none'),
+    ]),
+    real.assuranceSchemes,
+  );
+  const ids = (list: ReturnType<typeof toolRegisters>) => list.map((g) => [g.name, g.tools.map((t) => [t.id, t.ends])]);
+  const { ens, fedramp } = real.assuranceSchemes;
+
+  it('shows the registers of your trust, entries that end soon first, and no tools without an entry', () => {
+    expect(ids(toolRegisters(entries, real.assuranceSchemes, eu, now))).toEqual([
+      [
+        ens!.name,
+        [
+          ['passed', 'passed'],
+          ['soon', 'soon'],
+          ['later', undefined],
+        ],
+      ],
+    ]);
+    expect(ids(toolRegisters(entries, real.assuranceSchemes, expandTrust(['US'], real.blocs), now))).toEqual([
+      [fedramp!.name, [['soon', undefined]]],
+    ]);
+    expect(toolRegisters(entries, real.assuranceSchemes, expandTrust(['CH'], real.blocs), now)).toEqual([]);
+  });
+
+  it('shows all registers without a perspective', () => {
+    expect(toolRegisters(entries, real.assuranceSchemes, null, now).map((g) => g.name)).toEqual([
+      fedramp!.name,
+      ens!.name,
+    ]);
+  });
+
+  it('shows a bloc register to visitors who trust one of its members', () => {
+    const seal = directoryEntries(
+      views([product('a', { assurance: [entry({ scheme: 'seal', level: 'SEAL-3' })] })]),
+      real.assuranceSchemes,
+    );
+    const shown = (trust: string[]) =>
+      toolRegisters(seal, real.assuranceSchemes, expandTrust(trust, real.blocs), now).length;
+    expect([shown(['EU']), shown(['DE']), shown(['US']), shown(['CH'])]).toEqual([1, 1, 0, 0]);
+  });
+
+  it('sums up several entries of one scheme', () => {
+    const list = [
+      entry({ level: 'Alta', scope: 'part', until: '2028-01-01' }),
+      entry({ level: 'Básica', scope: 'part', until: '2027-01-01' }),
+      entry({ level: 'Alta', until: '2026-01-01', renewal_pending: true }),
+    ];
+    expect(registerSummaries(list, real.assuranceSchemes)).toEqual([
+      {
+        scheme: 'ens',
+        entries: 3,
+        levels: ['Básica', 'Alta'],
+        scopes: ['part', 'product'],
+        until: ['2027-01-01', '2028-01-01'],
+      },
+    ]);
   });
 });
 

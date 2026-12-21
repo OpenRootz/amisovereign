@@ -1,0 +1,35 @@
+id: cegedim-cloud
+name: cegedim.cloud
+brands: [CegNumCloud Secured]
+categories: [cloud]
+types: [managed-cloud, cloud-platform]
+kind: service
+operator: cegedim
+website: https://cegedim.cloud
+description: French sovereign cloud hosting and managed IT services from the Cegedim Group, including the SecNumCloud-qualified CegNumCloud Secured IaaS.
+hosting: [FR]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: secnumcloud
+    service: "CegNumCloud Secured (IaaS)"
+    scope: part
+    since: 2024-12-04
+    until: 2027-12-04
+    reference: "1951"
+    sources:
+      - url: https://messervices.cyber.gouv.fr/visas/catalogue-produits-services-profils-de-protection-sites-certifies-qualifies-agrees-anssi.pdf
+        updated_at: 2026-12-20
+  - scheme: hds
+    service: "CEGEDIM.CLOUD: all six hosting activities"
+    scope: part
+    sources:
+      - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+        updated_at: 2026-12-20
+notes: "The about page states four data centres in France. The legal entity operating cegedim.cloud is not named on the cited page; it is described as a Cegedim Group subsidiary. A separate HDS entry exists for CEGEDIM SANTE (activities 1 to 5), which is not recorded here."
+sources:
+  - url: https://cegedim.cloud/en/about-us/
+    updated_at: 2026-12-20

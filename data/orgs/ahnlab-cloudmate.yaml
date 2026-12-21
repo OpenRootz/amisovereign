@@ -1,0 +1,18 @@
+id: ahnlab-cloudmate
+name: AhnLab CloudMate Co., Ltd.
+country: KR
+kind: company
+owners:
+  - org: ahnlab
+    share: "presumed majority (95.71% acquired in 2024, current stake not stated)"
+    certainty: presumed
+    sources:
+      - url: https://byline.network/2024/03/11-341/
+        updated_at: 2026-12-20
+      - url: https://www.zdnet.co.kr/view/?no=20250616202746
+        updated_at: 2026-12-20
+website: https://www.ahnlabcloudmate.com
+notes: "Cloud managed-service and security subsidiary of AhnLab; formed from the 2024 acquisition of CloudMate and merged with AhnLab's cloud service unit."
+sources:
+  - url: https://www.ahnlabcloudmate.com/
+    updated_at: 2026-12-20

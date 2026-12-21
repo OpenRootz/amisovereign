@@ -13,6 +13,90 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: seal
+    service: "Offer led by Post Telecom, with OVHcloud and Clever Cloud"
+    scope: part
+    level: SEAL-3
+    since: 2026-04-13
+    sources:
+      - url: https://commission.europa.eu/news-and-media/news/commission-advances-cloud-sovereignty-through-strategic-procurement-2026-04-17_en
+        updated_at: 2026-12-20
+      - url: https://ted.europa.eu/en/notice/-/detail/416669-2026
+        updated_at: 2026-12-20
+  - scheme: secnumcloud
+    service: Hosted Private Cloud powered by VMware
+    scope: part
+    since: 2023-12-28
+    until: 2026-12-29
+    reference: "2279"
+    sources:
+      - url: https://messervices.cyber.gouv.fr/visas/catalogue-produits-services-profils-de-protection-sites-certifies-qualifies-agrees-anssi.pdf
+        updated_at: 2026-12-20
+  - scheme: secnumcloud
+    service: Bare Metal Pod
+    scope: part
+    since: 2025-03-24
+    until: 2028-03-24
+    reference: "559"
+    sources:
+      - url: https://messervices.cyber.gouv.fr/visas/catalogue-produits-services-profils-de-protection-sites-certifies-qualifies-agrees-anssi.pdf
+        updated_at: 2026-12-20
+  - scheme: secnumcloud
+    service: SNC Cloud Platform
+    scope: part
+    since: 2026-07-31
+    until: 2029-07-31
+    reference: "3393"
+    sources:
+      - url: https://messervices.cyber.gouv.fr/visas/catalogue-produits-services-profils-de-protection-sites-certifies-qualifies-agrees-anssi.pdf
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Dedicated Server"
+    scope: part
+    level: Level 2
+    since: 2025-03-04
+    until: 2028-03-03
+    reference: "IA-1331"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Hosted Private Cloud"
+    scope: part
+    level: Level 2
+    since: 2025-03-04
+    until: 2028-03-03
+    reference: "IA-1303"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Public Cloud"
+    scope: part
+    level: Level 2
+    since: 2025-03-04
+    until: 2028-03-03
+    reference: "IA-1544"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "Hosted Private Cloud, Public Cloud and Bare Metal in European data centres"
+    scope: part
+    level: Alta
+    since: 2023-10-18
+    until: 2027-11-03
+    reference: "B0282"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/793704ee-c850-4f97-88a7-f8a0adcd089f/download
+        updated_at: 2026-12-20
+  - scheme: hds
+    service: "OVH GROUPE: all six hosting activities"
+    scope: part
+    sources:
+      - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+        updated_at: 2026-12-20
 notes: "Region list is partial: Gravelines and Roubaix (France) and Warsaw (Poland) confirmed in the region table; Beauharnois (Canada) and Frankfurt (Germany) mentioned. Singapore and Australia omitted because operating status was unclear in the cited sources."
 sources:
   - url: https://www.ovhcloud.com/en-ie/about-us/global-infrastructure/regions/

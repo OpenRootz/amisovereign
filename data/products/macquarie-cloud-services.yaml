@@ -1,0 +1,27 @@
+id: macquarie-cloud-services
+name: Macquarie Cloud Services
+brands: [Macquarie Government]
+categories: [cloud]
+types: [managed-cloud]
+kind: service
+operator: macquarie-technology-group
+website: https://www.macquariecloudservices.com
+description: Managed Azure, private and hybrid cloud services, with Macquarie Government offering secure cloud and VMware cloud for Australian Government customers.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: hcf
+    service: Macquarie Technology Group - Government Cloud Service offering
+    scope: part
+    level: Strategic
+    sources:
+      - url: https://www.hostingcertification.gov.au/certified-service-providers
+        updated_at: 2026-11-18
+notes: "The site refers to Tier III certified data centres but names no storage locations for customer data."
+sources:
+  - url: https://www.macquariecloudservices.com
+    updated_at: 2026-12-20

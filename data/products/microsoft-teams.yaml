@@ -13,6 +13,43 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: ens
+    service: "Microsoft Teams"
+    scope: product
+    level: Alta
+    since: 2026-04-24
+    until: 2028-04-24
+    reference: "B0315"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/ba2f606b-4837-4495-ab2f-ea7f896e5818/download
+        updated_at: 2026-12-20
+  - scheme: ismap
+    service: Microsoft Office 365
+    scope: product
+    renewal_pending: true
+    reference: C21-0013-2
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
+  - scheme: fedramp
+    service: Microsoft Teams (MS Teams)
+    scope: part
+    level: Class D
+    since: 2024-12-26
+    reference: FR1824057433
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR1824057433/
+        updated_at: 2026-12-20
+  - scheme: fedramp
+    service: Microsoft Teams (MS Teams)
+    scope: part
+    level: Class D
+    since: 2026-10-19
+    reference: MSO365MTA
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/MSO365MTA/
+        updated_at: 2026-12-20
 notes: "Customer data location: tenants sign up in a Local Region Geography, the EU or the US, and Multi-Geo / Advanced Data Residency add-ons let admins place data in additional geographies. Hosting lists the US and the Local Region Geography countries named on the Microsoft data-location page (updated 2026-10); Macro Region Geographies such as Europe and Asia-Pacific are not broken down into countries, so the list is not exhaustive. Teams is listed among services with data residency commitments. The Teams chat data location is assumed to follow the tenant geography."
 sources:
   - url: https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-workload-teams

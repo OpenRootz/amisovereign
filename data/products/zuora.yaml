@@ -12,6 +12,13 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: hds
+    service: "ZUORA, INC.: activities 1 (physical sites), 2 (hardware), 3 (virtual infrastructure), 4 (hosting platform), 6 (backup)"
+    scope: part
+    sources:
+      - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+        updated_at: 2026-12-20
 notes: "Take-private by Silver Lake with GIC completed February 2025 per Wikipedia. The docs.zuora.com data-centre page names a US Cloud Data Center, an EU Cloud Data Center and an APAC data center located in Japan; assignment follows customer location and provisioning, not an explicit customer choice. Hosting is US, EU, JP."
 sources:
   - url: https://en.wikipedia.org/wiki/Zuora

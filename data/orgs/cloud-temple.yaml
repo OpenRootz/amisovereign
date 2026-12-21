@@ -1,0 +1,16 @@
+id: cloud-temple
+name: Cloud Temple SAS
+country: FR
+kind: company
+owners:
+  - org: neurones
+    share: "presumed majority (called parent company, stake not stated)"
+    certainty: presumed
+    sources:
+      - url: https://www.journaldunet.com/cloud/1516079-cloud-temple-le-cloud-souverain-francais-qui-cible-l-europe/
+        updated_at: 2026-12-20
+website: https://www.cloud-temple.com
+notes: "Single-shareholder simplified joint-stock company (SAS à associé unique), RCS 825 400 336, registered office Le Belvédère, 1-7 cours Valmy, 92800 Puteaux. Its legal notice does not name the shareholder; Journal du Net calls Neurones its parent company."
+sources:
+  - url: https://www.cloud-temple.com/mentions-legales/
+    updated_at: 2026-12-20

@@ -13,6 +13,13 @@ open_source: none
 self_hostable: false
 data_export: unknown
 dependencies: []
+assurance:
+  - scheme: hds
+    service: "PROGINOV: all six hosting activities"
+    scope: part
+    sources:
+      - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+        updated_at: 2026-12-20
 notes: "Hosted in Proginov's own data centres in France."
 sources:
   - url: https://www.proginov.com/en/cloud/private-cloud.php

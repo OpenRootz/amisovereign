@@ -1,0 +1,36 @@
+id: dooray
+name: Dooray!
+brands: [NHN Dooray, 두레이]
+categories: [mailbox, messaging]
+types: [business-email, team-chat]
+kind: service
+operator: nhn-dooray
+website: https://dooray.com
+description: Collaboration suite from NHN with mail, messenger, tasks, e-approval, video meetings and AI features.
+hosting: []
+dependencies:
+  - org: nhn-cloud-corp
+    role: hosting
+    data: content
+    sources: [{ url: https://dooray.com/, updated_at: 2026-12-20 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: csap
+    service: "Dooray! (public mail, collaboration tools, messenger, e-approval, video meetings, AI)"
+    scope: edition
+    level: SaaS Standard
+    since: 2024-12-18
+    until: 2029-12-17
+    reference: CSAP-2019-010
+    sources:
+      - url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
+        updated_at: 2026-12-20
+notes: "The Dooray site says the service runs on NHN Cloud's IaaS and that stored data is encrypted. It names no country or region for storage."
+sources:
+  - url: https://dooray.com/
+    updated_at: 2026-12-20
+  - url: https://gov-dooray.com/main/en/
+    updated_at: 2026-12-20

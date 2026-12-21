@@ -19,6 +19,33 @@ open_source: none
 self_hostable: false
 data_export: unknown
 related: [confluence-data-center]
+assurance:
+  - scheme: fedramp
+    service: "Atlassian Government Cloud"
+    scope: edition
+    level: Class C
+    since: 2025-03-14
+    reference: "FR2412062433"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2412062433/
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "Confluence"
+    scope: product
+    level: Alta
+    since: 2026-11-23
+    until: 2028-11-23
+    reference: "B0358"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/5c0694c3-b954-44e7-a23b-2c718b42b997/download
+        updated_at: 2026-12-20
+  - scheme: c5
+    service: Confluence Cloud
+    scope: product
+    level: Type 2
+    sources:
+      - url: https://community.atlassian.com/forums/Trust-Security-discussions/Atlassian-achieves-BSI-C5-Type-2-for-Jira-Jira-Service/td-p/3205040
+        updated_at: 2026-12-20
 notes: "Atlassian data residency (Jira and Confluence): pinned data can be placed in US, EU, Germany, UK, Switzerland, Canada, Australia, Japan, Singapore, South Korea or India (AWS regions: US East/West, Frankfurt, Dublin, London, Zurich, Canada Central, Sydney, Tokyo, Singapore, Seoul, Mumbai); the default 'Global' setting is dynamically placed in any AWS region. Hosting lists the countries of the pinnable regions (IE for the EU option via Dublin). Self-hosted Confluence Data Center is listed as a separate entry. Encryption and export are not documented. Atlassian's legal notice names Atlassian Pty Ltd (Australia) as service provider, and its privacy policy names Atlassian Pty Ltd and Atlassian, Inc. as controllers; the operator is recorded as the group parent, Atlassian Corporation."
 sources:
   - url: https://www.atlassian.com/legal/sub-processors

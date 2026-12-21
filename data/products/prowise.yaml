@@ -1,0 +1,29 @@
+id: prowise
+name: Prowise
+brands: [Prowise Presenter, Prowise Teach, Prowise Go, Prowise Cloud, Prowise Screen Control]
+categories: [education]
+types: [classroom-tools]
+kind: service
+operator: prowise
+website: https://www.prowise.com
+description: Digital classroom software and cloud for Prowise touchscreens and devices, developed in-house.
+hosting: [EU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: it-grundschutz
+    service: "Development and delivery of Prowise Presenter, Teach, Screen Control, Go and Cloud for provisioning on Prowise devices"
+    scope: product
+    since: 2025-08-24
+    until: 2028-08-23
+    reference: BSI-IGZ-0685-2025
+    sources:
+      - url: https://www.bsi.bund.de/SharedDocs/Zertifikate_GS_ISO27001/Abgeschlossen/BSI-IGZ-0685-2025.html
+        updated_at: 2026-12-20
+notes: "The site says classroom data remains on European servers; no country is named."
+sources:
+  - url: https://www.prowise.com/en/
+    updated_at: 2026-12-20

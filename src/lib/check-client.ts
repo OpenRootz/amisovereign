@@ -15,6 +15,7 @@ import {
   type ChangedTool,
   type ChangesFile,
 } from './last-visit.ts';
+import { levelMeter, levelScale } from './levels.ts';
 import { matchTools, type OpenName } from './match-tools.ts';
 import {
   deleteTools,
@@ -26,10 +27,14 @@ import {
   type ToolList,
 } from './tool-list.ts';
 import {
+  EXPIRY_MONTHS,
   findings,
+  toolRegisters,
   toolsReport,
   type LawRow,
   type ListedTool,
+  type RegisterScheme,
+  type RegisterTool,
   type Report,
   type ReportedTool,
   type Shared,
@@ -48,6 +53,7 @@ const FACT: Record<UnknownFact, string> = {
   providers: 'Providers it runs on',
   export: 'Data export',
 };
+const COVERS = { product: 'The product', edition: 'A separate edition', part: 'Part of the offer' };
 const ROLE = { operator: 'operator', owner: 'owner', dependency: 'provider' };
 
 const place = (code: string | undefined) => (code ? (cfg.blocs[code]?.name ?? cfg.countries[code] ?? code) : '');
@@ -73,6 +79,8 @@ export function initCheck() {
   const reportBox = $('#check-report');
   const action = (name: string) => $<HTMLButtonElement>(`[data-do="${name}"]`);
   const lawIds = JSON.parse(document.getElementById('check-laws')!.textContent!) as Record<string, string>;
+
+  const schemes = JSON.parse(document.getElementById('check-schemes')!.textContent!) as Record<string, RegisterScheme>;
 
   let entries = new Map<string, DirectoryEntry>();
   let saved = loadTools();
@@ -356,12 +364,36 @@ export function initCheck() {
     );
   };
 
+  const registersHtml = (groups: ReturnType<typeof toolRegisters>) => {
+    const until = ({ until: dates = [], ends, audited }: RegisterTool) => {
+      const [first] = dates;
+      if (!first) return audited ? `Audited to ${formatDate(audited)}` : '<span class="muted">Not stated</span>';
+      const date = `${dates.length > 1 ? 'First ends ' : ''}${formatDate(first)}`;
+      if (!ends) return date;
+      return `${date} <strong class="check-ends">${ends === 'soon' ? `Within ${EXPIRY_MONTHS} months` : 'This date has passed'}</strong>`;
+    };
+    const row = (scheme: RegisterScheme) => (t: RegisterTool) =>
+      `<tr><th scope="row"><a href="/products/${esc(t.id)}/#registers" ${QUIET}>${esc(nameOf(t.id))}</a></th>` +
+      `<td>${esc(t.levels?.join(', ') ?? scheme.status ?? 'Not stated')}${t.levels ? ` ${levelMeter(t.levels, scheme)}` : ''}${t.entries > 1 ? ` <span class="muted">(${t.entries} entries)</span>` : ''}</td>` +
+      `<td>${t.scopes.map((s) => COVERS[s]).join(', ')}</td><td>${until(t)}</td></tr>`;
+    return groups
+      .map(
+        (g) =>
+          `<table class="check-registers"><caption>${esc(g.name)} <span class="small muted">${esc(place(g.jurisdiction))}</span>` +
+          `<span class="check-means small muted">${esc(g.means)}${g.no_register ? ` ${esc(g.no_register)}` : ''}${g.levels ? ` ${esc(levelScale(g))}` : ''}</span></caption>` +
+          `<thead><tr><th scope="col">Tool</th><th scope="col">Level</th><th scope="col">Covers</th><th scope="col">Valid until</th></tr></thead>` +
+          `<tbody>${g.tools.map(row(g)).join('')}</tbody></table>`,
+      )
+      .join('');
+  };
+
   const renderReport = () => {
     const known = mine.tools.flatMap((id) => entries.get(id) ?? []);
     reportBox.hidden = known.length === 0;
     if (known.length === 0) return;
     const trust = document.body.dataset.trust;
-    const report = toolsReport(known, trust ? expandTrust(trust.split(' '), cfg.blocs) : null);
+    const trusted = trust ? expandTrust(trust.split(' '), cfg.blocs) : null;
+    const report = toolsReport(known, trusted);
     selections = new Map();
     const news = changed();
     const changesBox = $('#check-changes');
@@ -375,6 +407,9 @@ export function initCheck() {
     const { quiet } = findings(report);
     $('#check-quiet').textContent = quiet.length > 0 ? `Nothing recorded: ${quiet.join(', ')}.` : '';
     $('#check-table').innerHTML = tableHtml(report, news);
+    const registers = toolRegisters(known, schemes, trusted);
+    $('#check-registers').hidden = registers.length === 0;
+    $('#check-registers-list').innerHTML = registersHtml(registers);
     $('#check-filter').innerHTML = selection
       ? `Showing ${selection.tools.length} of ${known.length}: <strong>${esc(selection.label)}</strong>${selection.href ? ` · <a href="${esc(selection.href)}" ${QUIET}>About this law</a>` : ''} · <button type="button" class="check-all" data-select="">Show all</button>`
       : report.contentExposed

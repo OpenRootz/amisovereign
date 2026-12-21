@@ -1,8 +1,8 @@
 // Build side of the directory: the data the browser loads from /directory.json.
 import type { Alternative } from './alternatives.ts';
-import type { CardData, DirectoryEntry } from './card.ts';
+import type { CardData, DirectoryEntry, RegisterSummary } from './card.ts';
 import { confirmedUltimate } from './graph.ts';
-import type { Org, ProductView } from './types.ts';
+import type { AssuranceEntry, AssuranceScheme, Org, ProductView } from './types.ts';
 
 export function cardData(view: ProductView): CardData {
   const { product, chain, ultimate } = view;
@@ -110,13 +110,48 @@ export function slimView(view: ProductView): ProductView {
   } as unknown as ProductView;
 }
 
+const unique = <T>(list: T[]) => [...new Set(list)];
+
+/** Register entries of a product, one summary per scheme in the order of data/assurance.yaml. */
+export const registerSummaries = (
+  entries: AssuranceEntry[] = [],
+  schemes: Record<string, AssuranceScheme>,
+): RegisterSummary[] =>
+  Object.values(schemes).flatMap((scheme) => {
+    const own = entries.filter((a) => a.scheme === scheme.id);
+    if (own.length === 0) return [];
+    const levels = (scheme.levels ?? []).filter((l) => own.some((a) => a.level === l));
+    const until = unique(own.flatMap((a) => (a.until && !a.renewal_pending ? [a.until] : []))).sort();
+    const audited = own
+      .flatMap((a) => a.audited?.to ?? [])
+      .sort()
+      .at(-1);
+    return {
+      scheme: scheme.id,
+      entries: own.length,
+      ...(levels.length > 0 ? { levels } : {}),
+      scopes: unique(own.map((a) => a.scope)),
+      ...(until.length > 0 ? { until } : {}),
+      ...(audited ? { audited } : {}),
+    };
+  });
+
 /** All directory entries, sorted by name. */
-export const directoryEntries = (views: Record<string, ProductView>): DirectoryEntry[] =>
+export const directoryEntries = (
+  views: Record<string, ProductView>,
+  schemes: Record<string, AssuranceScheme> = {},
+): DirectoryEntry[] =>
   Object.values(views)
     .sort((a, b) => a.product.name.localeCompare(b.product.name))
     .map((v) => {
       const roles = v.product.dependencies.map((d) => d.role);
-      return { card: cardData(v), view: slimView(v), ...(roles.length > 0 ? { roles } : {}) };
+      const registers = registerSummaries(v.product.assurance, schemes);
+      return {
+        card: cardData(v),
+        view: slimView(v),
+        ...(roles.length > 0 ? { roles } : {}),
+        ...(registers.length > 0 ? { registers } : {}),
+      };
     });
 
 const byType = new WeakMap<object, Map<string, Alternative[]>>();

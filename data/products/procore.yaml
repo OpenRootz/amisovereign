@@ -21,6 +21,16 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Procore for Government"
+    scope: edition
+    level: Class C
+    since: 2026-01-23
+    reference: "FR2516365096"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2516365096/
+        updated_at: 2026-12-20
 notes: "Application Zones offered in US, UK and EU (EU hosted in Germany per support page). Some data leaves the region (authentication is global; Connection Manager and Sandboxes are US-only). Sub-processor list not confirmed."
 sources:
   - url: https://support.procore.com/faq/what-are-procore-zones

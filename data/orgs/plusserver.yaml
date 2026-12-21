@@ -1,0 +1,20 @@
+id: plusserver
+name: plusserver GmbH
+country: DE
+kind: company
+owners:
+  - org: bc-partners
+    share: "presumed majority (acquired by funds advised by BC Partners in 2017; 2021 board mostly BC Partners representatives; no later change found)"
+    certainty: presumed
+    sources:
+      - url: https://de.wikipedia.org/wiki/Plusserver
+        updated_at: 2026-12-20
+      - url: https://www.unquote.com/dach/official-record/3005827/godaddy-sells-plus-server-to-bc-partners-for-eur397m
+        updated_at: 2026-12-20
+      - url: https://get.plusserver.com/hubfs/Assets-(Downloads)/Nachhaltigkeit/plusserver-ESG-Report-2021.pdf
+        updated_at: 2026-12-20
+website: https://www.plusserver.com
+notes: "Cologne cloud and hosting provider. The imprint names plusserver GmbH, Welserstraße 14, 51149 Cologne, commercial register Cologne HRB 84977. Funds advised by BC Partners agreed to buy it in July 2017; a trade report from August 2023 says the owner was seeking a sale, and no completed sale is documented in the cited sources."
+sources:
+  - url: https://www.plusserver.com/en/imprint/
+    updated_at: 2026-12-20

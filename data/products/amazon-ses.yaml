@@ -14,6 +14,47 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: ens
+    service: "Amazon Simple Email Service"
+    scope: product
+    level: Alta
+    since: 2025-05-23
+    until: 2027-03-23
+    reference: "B0251"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/65a814aa-49d9-4e43-9752-2c636013648e/download
+        updated_at: 2026-12-20
+  - scheme: c5
+    service: Amazon Simple Email Service (SES); regions Frankfurt, Ireland, London, Milan, Paris, Stockholm, Spain, Zurich and Singapore
+    scope: part
+    level: Type 2
+    audited:
+      from: 2024-10-01
+      to: 2025-09-30
+    sources:
+      - url: https://aws.amazon.com/compliance/services-in-scope/C5/
+        updated_at: 2026-12-20
+      - url: https://aws.amazon.com/blogs/security/aws-achieves-2025-c5-type-2-attestation-report-with-183-services-in-scope
+        updated_at: 2026-12-20
+  - scheme: fedramp
+    service: Amazon Simple Email Service (SES) (AWS GovCloud)
+    scope: part
+    level: Class D
+    since: 2016-06-21
+    reference: F1603047866
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/F1603047866/
+        updated_at: 2026-12-20
+  - scheme: fedramp
+    service: Amazon Simple Email Service (SES) (AWS US East/West)
+    scope: part
+    level: Class C
+    since: 2013-05-01
+    reference: AGENCYAMAZONEW
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/AGENCYAMAZONEW/
+        updated_at: 2026-12-20
 notes: Country list is based on the SES regional endpoints table (GovCloud excluded). The customer picks the sending region, and the data location follows that choice.
 sources:
   - url: https://docs.aws.amazon.com/general/latest/gr/ses.html

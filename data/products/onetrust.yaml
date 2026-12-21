@@ -18,6 +18,27 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: acn
+    service: "Servizio SaaS OneTrust Platform"
+    scope: product
+    level: Level 1
+    since: 2026-11-18
+    until: 2029-11-18
+    reference: "SA-8238"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "AI-Ready Governance Platform"
+    scope: product
+    level: Alta
+    since: 2026-11-03
+    until: 2028-11-03
+    reference: "1807504-1"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/ccb7be6d-3daa-477b-8040-bbbf94a75113/download
+        updated_at: 2026-12-20
 notes: "Hosting region is chosen per tenant environment (US, Germany, UK, France, Switzerland, Australia, Singapore, Japan, India, UAE, Canada, Brazil); the cloud is Azure, with disaster recovery in a second site in the same country. No sub-processor list is available. Security page names OneTrust, LLC and OneTrust Technology Limited for SOC 2. Ownership is not confirmed beyond investor reports."
 sources:
   - url: https://www.onetrust.com/news/onetrust-insight-series-a-200m/

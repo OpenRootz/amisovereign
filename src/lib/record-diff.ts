@@ -6,8 +6,9 @@
 //   providers with their role and access, encryption, open source and licence, self-hosting, data export
 // - organisations: name, country, owners with control and certainty, sanctions and restriction listings
 // - laws: name, jurisdiction, what triggers them, what they cover
-// Left out: sources and their dates, notes, descriptions, websites and brands, how the directory sorts its tools
-// (categories, types, related tools, add-ons), owner shares (free text), and what only the sanctions screening reads.
+// Left out: entries in official registers (they never change a verdict), sources and their dates, notes, descriptions,
+// websites and brands, how the directory sorts its tools (categories, types, related tools, add-ons), owner shares
+// (free text), and what only the sanctions screening reads.
 import type { Dependency, Law, Org, Ownership, Product, SanctionListing } from './types.ts';
 
 export type RecordKind = 'product' | 'org' | 'law';

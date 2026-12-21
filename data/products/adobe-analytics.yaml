@@ -13,6 +13,16 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Adobe Analytics"
+    scope: product
+    level: Class B LI-SaaS
+    since: 2019-09-18
+    reference: "FR1832869359"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR1832869359/
+        updated_at: 2026-12-20
 notes: "Adobe's Analytics privacy overview says its three data processing locations, which receive raw data and hold the report suites, are Oregon (US), London (UK) and Singapore. Adobe's hosting page says most solutions run in leading cloud providers' data centers and that locations are provisioned at contract signing; its map is an image. Adobe's privacy policy says main processing locations are the US and India, which is not Analytics-specific and is not recorded as hosting. Use in mainland China needs a regional exception."
 sources:
   - url: https://www.adobe.com/trust/experience-cloud-hosting-locations

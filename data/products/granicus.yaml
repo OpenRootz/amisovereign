@@ -24,6 +24,16 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "GovDelivery Communications Cloud"
+    scope: part
+    level: Class C
+    since: 2016-04-08
+    reference: "F1311252652"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/F1311252652/
+        updated_at: 2026-12-20
 notes: "The security page says the cloud infrastructure relies on Azure and AWS and that data at rest is encrypted; no regions or countries are named, so hosting is not recorded. The privacy policy and privacy notice say some recipients are outside the UK/EEA and that group entities in the US, India and Costa Rica may access personal data (access, not storage). The trust page (granicus.com/trust) shows regional site navigation only and its sub-processor section names no sub-processors or locations. The EngagementHQ security and compliance PDF (2023) lists per-country AWS hosting: Australia and New Zealand in Sydney, Canada in Canada (Central), United Kingdom in London and United States in US West (Northern California). It covers only that product, not GovDelivery or GovQA; it supports the AWS dependency, not the suite's hosting."
 sources:
   - url: https://granicus.com/privacy-policy/

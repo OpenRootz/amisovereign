@@ -1,0 +1,20 @@
+id: centorrino-technologies
+name: Centorrino Technologies Pty Ltd
+country: AU
+kind: company
+owners:
+  - org: centorrino-group
+    share: "presumed majority (same CT Group, stake not stated)"
+    certainty: presumed
+    sources:
+      - url: https://www.ct.com.au/privacy
+        updated_at: 2026-12-20
+website: https://www.ct.com.au
+notes: "ABN 83 606 931 524. Australian IT services and managed cloud provider (CT). Acquired the Canberra consultancy DQA in 2025."
+sources:
+  - url: https://abr.business.gov.au/ABN/View?abn=83606931524
+    updated_at: 2026-12-21
+  - url: https://www.ct.com.au/privacy
+    updated_at: 2026-12-20
+  - url: https://www.techpartner.news/news/centorrino-technologies-acquires-canberras-dqa-617125
+    updated_at: 2026-12-20

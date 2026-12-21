@@ -20,6 +20,16 @@ open_source: none
 self_hostable: false
 data_export: unknown
 related: [github-enterprise-server]
+assurance:
+  - scheme: fedramp
+    service: "GitHub Enterprise Cloud"
+    scope: part
+    level: Class B LI-SaaS
+    since: 2018-10-08
+    reference: "FR1812058188"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR1812058188/
+        updated_at: 2026-12-20
 notes: "Default GitHub.com data is stored in the USA. Enterprise Cloud with data residency lets customers choose EU (Azure regions in Norway and Switzerland), Australia, US or Japan; that option is a separate offering, not covered here. GitHub Enterprise Server, the self-hosted product, is listed as a separate entry."
 sources:
   - url: https://docs.github.com/en/enterprise-cloud@latest/admin/data-residency/about-github-enterprise-cloud-with-data-residency

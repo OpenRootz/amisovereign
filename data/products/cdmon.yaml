@@ -12,6 +12,16 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: ens
+    service: "Domain registration and cloud platform services"
+    scope: part
+    level: Media
+    since: 2026-07-01
+    until: 2028-07-01
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/77f9de19-6462-4ae8-904b-8ccbba234b2d/download
+        updated_at: 2026-12-20
 notes: "The compliance page (Infrastructure in Spain) says 'All our data centers are located in Spain'; the French hosting starter-kit page says the site and data are hosted on cdmon servers in Spain. Hosting is ES. Owner presumed from registry summaries only."
 sources:
   - url: "https://www.cdmon.com/en/compliance-security"

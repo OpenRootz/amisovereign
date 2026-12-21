@@ -15,6 +15,16 @@ open_source: none
 self_hostable: false
 data_export: unknown
 related: [gpt-oss]
+assurance:
+  - scheme: fedramp
+    service: "ChatGPT Enterprise and API Platform"
+    scope: product
+    level: Class C
+    since: 2026-01-09
+    reference: "FR2533155773"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2533155773/
+        updated_at: 2026-12-20
 notes: "Data residency is for eligible organisations who contact sales. Storage is listed for the regions shown; processing is limited for some regions and models. Europe (EEA plus Switzerland) is a storage region and is recorded as the EEA bloc plus Switzerland, as no member country is named. Default is global with no residency constraint. Sub-processor list not confirmed. The API lists the flagship models GPT-6.3 Astra, GPT-6.2 Sol, GPT-6.1 Terra and GPT-6 Luna; these are closed models. OpenAI's open-weight gpt-oss models are listed separately."
 sources:
   - url: https://developers.openai.com/api/docs/guides/data-residency

@@ -1,0 +1,63 @@
+id: naver-cloud-platform
+name: Naver Cloud Platform
+brands: [NAVER Cloud, NCP, 네이버클라우드플랫폼]
+categories: [cloud, servers]
+types: [cloud-platform, servers, object-storage]
+kind: service
+operator: naver-cloud-corp
+website: https://www.ncloud.com
+description: Cloud computing platform of South Korea's NAVER group with servers, storage, databases and AI services in regions in Asia, Europe and the US.
+hosting: [KR, US, SG, JP, DE]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: csap
+    service: "Naver Cloud Platform for public institutions"
+    scope: edition
+    level: IaaS
+    since: 2022-02-24
+    until: 2027-02-23
+    reference: CSAP-2017-001
+    sources:
+      - url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
+        updated_at: 2026-12-20
+  - scheme: csap
+    service: "Cloud DB"
+    scope: part
+    level: SaaS Standard
+    since: 2024-03-28
+    until: 2029-03-27
+    reference: CSAP-2024-007
+    sources:
+      - url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
+        updated_at: 2026-12-20
+  - scheme: csap
+    service: "Cloud Desktop"
+    scope: part
+    level: DaaS
+    since: 2023-02-16
+    until: 2028-02-15
+    reference: CSAP-2023-005
+    sources:
+      - url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
+        updated_at: 2026-12-20
+  - scheme: csap
+    service: "NAVER CLOUD SECaaS"
+    scope: part
+    level: SaaS Standard
+    since: 2024-09-12
+    until: 2029-09-11
+    reference: CSAP-2024-043
+    sources:
+      - url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
+        updated_at: 2026-12-20
+notes: "The NAVER Cloud documentation says the platform is available in the Korea, U.S. West, Singapore, Japan and Germany regions, and customers pick the region. The operator is NAVER Cloud Corp., a NAVER Corp. affiliate."
+sources:
+  - url: https://guide.ncloud-docs.com/release-20261124/docs/en/environment-environment-1-1
+    updated_at: 2026-12-20
+  - url: https://www.ncloud.com/
+    updated_at: 2026-12-20

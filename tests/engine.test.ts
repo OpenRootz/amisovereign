@@ -71,6 +71,43 @@ function dataset(orgs: Org[], products: Product[] = []): Dataset {
       RU: 'Russia',
       UA: 'Ukraine',
     },
+    assuranceSchemes: {
+      plain: {
+        id: 'plain',
+        name: 'Plain',
+        issuer: 'Agency',
+        jurisdiction: 'FR',
+        status: 'Listed',
+        covers: 'security',
+        means: 'The listed services are certified.',
+        url: 'https://example.org',
+        updated_at: '2026-12-01',
+      },
+      audit: {
+        id: 'audit',
+        name: 'Audit',
+        issuer: 'Agency',
+        jurisdiction: 'DE',
+        levels: ['Type 1', 'Type 2'],
+        ranked: false,
+        no_register: 'The agency keeps no list.',
+        covers: 'security',
+        means: 'An auditor checked the listed services.',
+        url: 'https://example.org',
+        updated_at: '2026-12-01',
+      },
+      tiered: {
+        id: 'tiered',
+        name: 'Tiered',
+        issuer: 'Agency',
+        jurisdiction: 'US',
+        levels: ['Low', 'High'],
+        covers: 'security',
+        means: 'The listed services are certified.',
+        url: 'https://example.org',
+        updated_at: '2026-12-01',
+      },
+    },
     sanctionRegimes: {
       un: { id: 'un', name: 'UN', global: true, url: 'https://example.org' },
       eu: { id: 'eu', name: 'EU', jurisdiction: 'EU', url: 'https://example.org' },
@@ -295,6 +332,80 @@ describe('sanctions', () => {
   it('flags unknown regimes', () => {
     const ds = dataset([listed('nope')]);
     expect(checkDataset(ds).map((i) => i.message)).toContain('unknown sanctions regime "nope"');
+  });
+});
+
+describe('register entries', () => {
+  const entry = { scheme: 'plain', service: 'P Cloud', scope: 'product' as const, sources: src };
+  const issues = (assurance: Product['assurance']) =>
+    checkDataset(dataset([org('op', 'DE')], [product({ assurance })]), new Date('2026-12-20T12:00:00Z'));
+
+  it('accepts valid entries', () => {
+    expect(
+      issues([
+        { ...entry, since: '2026-01-01', until: '2026-12-20' },
+        { ...entry, scheme: 'tiered', level: 'High' },
+        { ...entry, service: 'Other', until: '2026-01-01', renewal_pending: true },
+      ]),
+    ).toEqual([]);
+  });
+
+  it('flags unknown schemes, wrong or missing levels, duplicates and reversed dates', () => {
+    const messages = issues([
+      { ...entry, scheme: 'nope' },
+      { ...entry, level: 'High' },
+      { ...entry },
+      { ...entry, scheme: 'tiered' },
+      { ...entry, scheme: 'tiered', service: 'B', level: 'Medium' },
+      { ...entry, service: 'C', since: '2028-01-01', until: '2027-01-01' },
+    ]).map((i) => i.message);
+    expect(messages).toEqual([
+      'unknown assurance scheme "nope"',
+      '"High" is not a level of assurance scheme "plain"',
+      'plain entry "P Cloud" is recorded twice',
+      'tiered entry "P Cloud" needs a level',
+      '"Medium" is not a level of assurance scheme "tiered"',
+      'plain entry "C" ends before it starts',
+    ]);
+  });
+
+  it('needs a type or the audited period for schemes without a register, and audited only there', () => {
+    const audit = { ...entry, scheme: 'audit', level: 'Type 2' };
+    expect(issues([{ ...audit, audited: { from: '2026-01-01', to: '2026-06-30', report: '2026-09-01' } }])).toEqual([]);
+    expect(issues([{ ...audit, service: 'T1', level: 'Type 1', audited: { to: '2026-06-30' } }])).toEqual([]);
+    // The type may be left out when the provider does not state it.
+    expect(issues([{ ...entry, scheme: 'audit', audited: { from: '2026-01-01', to: '2026-06-30' } }])).toEqual([]);
+    // The period may be left out when the provider states only the type.
+    expect(issues([audit])).toEqual([]);
+    expect(
+      issues([
+        { ...entry, scheme: 'audit' },
+        { ...entry, service: 'B', audited: { to: '2026-06-30' } },
+        { ...audit, service: 'C', audited: { from: '2026-07-01', to: '2026-06-30' } },
+      ]).map((i) => i.message),
+    ).toEqual([
+      'audit entry "P Cloud" needs a type or the audited period: the scheme has no register',
+      'plain entry "B": audited is only for schemes without a register',
+      'audit entry "C" has an audited period that ends before it starts',
+    ]);
+  });
+
+  it('warns when the audited period ended long ago', () => {
+    const old = { ...entry, scheme: 'audit', level: 'Type 2', audited: { from: '2024-01-01', to: '2025-06-01' } };
+    expect(issues([old])).toMatchObject([{ level: 'warning' }]);
+  });
+
+  it('warns once an entry has ended', () => {
+    expect(issues([{ ...entry, until: '2026-12-19' }])).toMatchObject([{ level: 'warning' }]);
+  });
+
+  it('never changes a verdict or the date of the record', () => {
+    const ds = dataset([org('op', 'US')]);
+    const dated = [{ url: 'https://example.org/register', updated_at: '2026-12-20' }];
+    const plain = buildView(product({}), ds);
+    const listed = buildView(product({ assurance: [{ ...entry, sources: dated }] }), ds);
+    expect(evaluate(listed, EU(ds))).toEqual(evaluate(plain, EU(ds)));
+    expect(listed.checked).toBe(plain.checked);
   });
 });
 

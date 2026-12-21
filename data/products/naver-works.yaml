@@ -1,0 +1,30 @@
+id: naver-works
+name: NAVER WORKS
+brands: [Naver Works, 네이버웍스]
+categories: [messaging]
+types: [team-chat]
+kind: service
+operator: naver-cloud-corp
+website: https://naver.worksmobile.com
+description: Workplace collaboration suite from NAVER Cloud with messenger, mail, calendar, drive and video meetings for companies and public bodies.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: csap
+    service: "NAVER WORKS for public sector"
+    scope: edition
+    level: SaaS Simplified
+    since: 2025-11-30
+    until: 2030-11-29
+    reference: CSAP-2022-024
+    sources:
+      - url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
+        updated_at: 2026-12-20
+notes: "The NAVER WORKS site names NAVER CLOUD Corp. as the Korean operator and links the Naver Cloud privacy policy, which was not found to state a storage location for NAVER WORKS data. LINE WORKS is the Japanese edition of the same product line, run by a separate company."
+sources:
+  - url: https://naver.worksmobile.com/
+    updated_at: 2026-12-20

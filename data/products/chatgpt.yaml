@@ -35,6 +35,16 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "ChatGPT Enterprise and API Platform"
+    scope: part
+    level: Class C
+    since: 2026-01-09
+    reference: "FR2533155773"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2533155773/
+        updated_at: 2026-12-20
 notes: "Data residency (storage at rest) is selectable only for new ChatGPT Enterprise/Edu customers (Australia, Canada, Europe (EEA + Switzerland), India, Japan, Singapore, South Korea, UAE, UK, US) and eligible API customers; consumer storage location is not stated. The sub-processor list (updated 14 Oct 2026) also names CoreWeave and Cerebras for cloud infrastructure; Microsoft, Google and Oracle regions span many countries. Data export is not confirmed. The GPT models behind it are closed; OpenAI's open-weight gpt-oss models are listed separately."
 sources:
   - url: https://openai.com/policies/sub-processor-list/

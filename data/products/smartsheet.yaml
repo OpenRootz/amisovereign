@@ -18,6 +18,16 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: open-format
+assurance:
+  - scheme: fedramp
+    service: "Smartsheet Gov"
+    scope: edition
+    level: Class C
+    since: 2019-08-12
+    reference: "FR1730866868"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR1730866868/
+        updated_at: 2026-12-20
 notes: Taken private in January 2025 by funds managed by Blackstone and Vista Equity Partners. Region (US, EU, Australia) is fixed at account creation with no migration path. Sheets and reports export to Excel, PDF and Google Sheets per the help article; a CSV menu entry was not confirmed.
 sources:
   - url: https://www.smartsheet.com/content-center/news/blackstone-and-vista-equity-partners-complete-acquisition-smartsheet

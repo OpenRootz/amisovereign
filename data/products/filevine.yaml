@@ -29,6 +29,16 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Filevine Platform"
+    scope: edition
+    level: Class C
+    since: 2026-05-06
+    reference: "FR2335850594XL"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2335850594XL/
+        updated_at: 2026-12-20
 notes: "Privacy policy says data may be stored and processed in any country where Filevine or its providers operate, including the United States. Named sub-processors include Google and Microsoft analytics tools; AI providers are unnamed. Security addendum: data is stored in US data centres unless the sales order says otherwise; other regions are best effort. The DataBridge article asks US customers to use a Snowflake account in AWS US West (Oregon) and Canadian customers one in AWS Canada (Central); that is the customer's own Snowflake account, not Filevine storage. The sub-processor list names Amazon Web Services (data hosting facilities), Microsoft (translation, VDI and hosting services) and Google (productivity suite, cloud services, AI processing)."
 sources:
   - url: "https://filevine.com/privacy-policy/"

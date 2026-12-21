@@ -1,0 +1,18 @@
+id: nhn-cloud-corp
+name: NHN Cloud Corp.
+country: KR
+kind: company
+owners:
+  - org: nhn
+    share: "presumed majority (cloud subsidiary of NHN per press reports; stake not stated)"
+    certainty: presumed
+    sources:
+      - url: https://www.kedglobal.com/newsView/ked202204030002
+        updated_at: 2026-12-20
+      - url: https://www.asiae.co.kr/en/article/2022040110082118596
+        updated_at: 2026-12-20
+website: https://www.nhncloud.com
+notes: "Spun off from NHN's cloud and AI business and launched in April 2022. Address: NHN Play Museum, Bundang-gu, Seongnam-si (company page)."
+sources:
+  - url: https://company.nhncloud.com/about
+    updated_at: 2026-12-20

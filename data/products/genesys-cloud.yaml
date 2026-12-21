@@ -18,6 +18,49 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Genesys Cloud CX"
+    scope: product
+    level: Class C
+    since: 2023-06-26
+    reference: "FR2131766015"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2131766015/
+        updated_at: 2026-12-20
+  - scheme: ismap
+    service: "Genesys Cloud"
+    scope: product
+    reference: "C26-0119-2"
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "Genesys Cloud"
+    scope: product
+    level: Level 1
+    since: 2025-06-26
+    until: 2028-06-26
+    reference: "SA-2095"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "Genesys Cloud Services in European regions"
+    scope: part
+    level: Alta
+    since: 2023-10-18
+    until: 2027-10-16
+    reference: "B0277"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/16fc666e-856e-406d-bdf2-fc56d6f97952/download
+        updated_at: 2026-12-20
+  - scheme: hds
+    service: "GENESYS: activities 3 (virtual infrastructure), 4 (hosting platform), 5 (administration and operation), 6 (backup)"
+    scope: part
+    sources:
+      - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
+        updated_at: 2026-12-20
 notes: "Genesys Cloud runs in AWS regions chosen per subscription; customer data stays in the selected region (access from elsewhere for support is allowed). Core regions: US East/West, Canada, São Paulo, Mexico, Frankfurt, Ireland, London, Zurich, UAE, Mumbai, Tokyo, Seoul, Osaka, Singapore, Sydney, plus a European Sovereign Region (Brandenburg, limited availability) and US East 2 for US public sector. Cape Town, Paris, Jakarta and Hong Kong are media-only. The vendor operates in multiple core and satellite regions (AWS-based per vendor announcements), but the country list is not confirmed by the vendor's global availability page, so hosting is not recorded."
 sources:
   - url: "https://en.wikipedia.org/wiki/Genesys_(company)"

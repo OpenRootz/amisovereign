@@ -1,0 +1,26 @@
+id: emantra-govcloud
+name: Emantra GovCloud
+categories: [cloud]
+types: [managed-cloud]
+kind: service
+operator: emantra
+website: https://www.emantra.com.au/sovereign-hosting
+description: Single-tenant private cloud hosting for Australian government and defence workloads at PROTECTED level, run in a secure enclave in Canberra.
+hosting: [AU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+assurance:
+  - scheme: hcf
+    service: Emantra - Government Cloud Service offering
+    scope: product
+    level: Strategic
+    sources:
+      - url: https://www.hostingcertification.gov.au/certified-service-providers
+        updated_at: 2026-11-18
+notes: "Emantra says GovCloud is hosted in Canberra, is designed, owned and operated by Emantra on Australian-owned infrastructure, and is administered by cleared Australian staff."
+sources:
+  - url: https://www.emantra.com.au/sovereign-hosting
+    updated_at: 2026-12-21

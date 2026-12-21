@@ -41,6 +41,16 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+assurance:
+  - scheme: fedramp
+    service: "Lexis+® for Government"
+    scope: edition
+    level: Class C
+    since: 2026-07-06
+    reference: "FR2510634052"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2510634052/
+        updated_at: 2026-12-20
 notes: "Hosting countries come from LexisNexis's global sub-processor page for Lexis+ AI (DMS), in its 'location of processing' column. The file-upload and UK lists differ, so the page should be read for each market. Other Lexis+ modules are not covered. The page is dated 17 September 2026. A 2020 move of the database to AWS does not apply to Lexis+ AI."
 sources:
   - url: https://en.wikipedia.org/wiki/LexisNexis

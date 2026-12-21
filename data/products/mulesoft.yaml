@@ -22,6 +22,61 @@ open_source: none
 self_hostable: false
 data_export: unknown
 related: [mulesoft-anypoint-platform-pce]
+assurance:
+  - scheme: fedramp
+    service: "MuleSoft Government Cloud"
+    scope: edition
+    level: Class C
+    since: 2019-07-31
+    reference: "FR1818161169"
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR1818161169/
+        updated_at: 2026-12-20
+  - scheme: ismap
+    service: "MuleSoft on Hyperforce"
+    scope: part
+    reference: "C26-0109-2"
+    sources:
+      - url: https://www.ismap.go.jp/csm?id=cloud_service_list
+        updated_at: 2026-12-20
+  - scheme: acn
+    service: "MULESOFT"
+    scope: product
+    level: Level 2
+    since: 2025-05-29
+    until: 2028-05-29
+    reference: "SA-3901"
+    sources:
+      - url: https://www.acn.gov.it/portale/en/open-data-servizi-cloud
+        updated_at: 2026-12-20
+  - scheme: ens
+    service: "MuleSoft Anypoint Services, RPA, Composer and IDP"
+    scope: product
+    level: Alta
+    since: 2026-06-03
+    until: 2028-06-03
+    reference: "B0328"
+    sources:
+      - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/c1c294e9-2711-41ab-885c-3b7472f28b3f/download
+        updated_at: 2026-12-20
+  - scheme: fedramp
+    service: "Salesforce Government Cloud Plus: MuleSoft Anypoint Platform"
+    scope: edition
+    level: Class D
+    since: 2020-05-27
+    reference: FR2003061248
+    sources:
+      - url: https://www.fedramp.gov/marketplace/products/FR2003061248/
+        updated_at: 2026-12-20
+  - scheme: c5
+    service: MuleSoft
+    scope: product
+    audited:
+      from: 2025-11-01
+      to: 2026-04-30
+    sources:
+      - url: https://compliance.salesforce.com/en/documents/a00Kd00000zh1GtIAI
+        updated_at: 2026-12-20
 notes: "Control planes are regional 'clouds' and each Anypoint Platform organization lives in exactly one cloud, which is chosen by the customer. Listed clouds: US (default), EU, Canada, Brazil, Japan, India, Australia, United Kingdom, and MuleSoft Government Cloud (US, FedRAMP). The EU Cloud's country is not stated on the hosting page (a secondary source says Dublin and Frankfurt), so it is recorded as EU. Runtime region (e.g. CloudHub 2.0 Frankfurt) is separate from control-plane data residency. Anypoint Platform Private Cloud Edition, the self-managed product, is listed as a separate entry. Salesforce owns MuleSoft; the 2017 EU control plane release notes say migration between regions is manual."
 sources:
   - url: https://en.wikipedia.org/wiki/MuleSoft

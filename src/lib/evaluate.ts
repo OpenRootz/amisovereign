@@ -56,6 +56,9 @@ export const isBinding = (h: { global?: boolean; jurisdiction?: Code }, trust: T
   !!h.global ||
   (h.jurisdiction !== undefined && (trust.codes.has(h.jurisdiction) || trust.partial.has(h.jurisdiction)));
 
+/** Authorities of a jurisdiction you trust, or of a bloc that a country you trust belongs to. */
+export const isOwnAuthority = (code: Code, trust: Trust): boolean => trust.codes.has(code) || trust.partial.has(code);
+
 export function evaluate(view: ProductView, trust: Trust): Evaluation {
   const { product, chain, reaches, dependencyChains, dependencyPresumed } = view;
   const ok = (c: Code) => trust.codes.has(c);

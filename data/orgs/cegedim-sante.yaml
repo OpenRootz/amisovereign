@@ -1,0 +1,13 @@
+id: cegedim-sante
+name: Cegedim Santé
+country: FR
+kind: company
+website: https://www.cegedim-sante.com
+owners:
+  - { org: cegedim, share: "majority (stake not stated)" }
+notes: "Société par actions simplifiée registered in Nanterre (RCS 348 940 255), registered office in Boulogne-Billancourt. Its own site calls it a subsidiary of the Cegedim Group."
+sources:
+  - url: https://www.cegedim-sante.com/mentions-legales-cegedim-sante/
+    updated_at: 2026-12-20
+  - url: https://www.cegedim-sante.com/cegedim-sante/
+    updated_at: 2026-12-20
