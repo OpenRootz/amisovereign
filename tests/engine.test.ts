@@ -569,6 +569,7 @@ describe('self-hosting and region choice', () => {
     const ds = dataset([org('op', 'DE')]);
     const app = (hosting: string[]) => evaluate(buildView(product({ kind: 'software', hosting }), ds), EU(ds));
     expect(app([]).data.light).toBe('unknown');
+    expect(app([]).legal.light).toBe('unknown');
     expect(app(['DE']).data.light).toBe('good');
     expect(app(['US']).data.light).toBe('bad');
   });
@@ -787,6 +788,14 @@ describe('undocumented operator or country', () => {
     const passes = (operator?: string) =>
       contentOutOfReach(evaluate(buildView(product({ operator, hosting: ['DE'] }), ds), EU(ds)));
     expect([passes('op'), passes(undefined)]).toEqual([true, false]);
+  });
+
+  it('never scores legal reach as good without a storage location, unless you host the tool', () => {
+    expect(lights([org('op', 'DE')], { hosting: [] }).legal).toBe('unknown');
+    expect(lights([org('op', 'DE')], {}).legal).toBe('good');
+    expect(lights([org('op', 'DE')], { kind: 'software', self_hostable: true, hosting: [] }).legal).toBe('good');
+    // A known foreign law still counts.
+    expect(lights([org('op', 'US')], { hosting: [] }).legal).toBe('bad');
   });
 
   it('never scores a missing country as good', () => {

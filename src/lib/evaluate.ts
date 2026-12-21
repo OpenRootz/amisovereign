@@ -192,7 +192,12 @@ export function evaluate(view: ProductView, trust: Trust): Evaluation {
             light: 'unknown',
             reason: `No foreign legal reach documented, but ${op ? `the country of ${unplaced.map((o) => o.name).join(', ')}` : software ? 'the developer' : 'the operator'} is unknown`,
           }
-        : { light: 'good', reason: 'No known foreign legal reach' };
+        : !youHost(product) && product.hosting.length === 0
+          ? {
+              light: 'unknown',
+              reason: 'No foreign legal reach documented, but where it stores data is unknown',
+            }
+          : { light: 'good', reason: 'No known foreign legal reach' };
   else if (certainReaches.some((r) => r.exposes === 'content'))
     legal = { light: 'bad', reason: `Content reachable under ${certainLaws.join(', ')}${possibleNote}` };
   else {
@@ -282,7 +287,7 @@ export function evaluate(view: ProductView, trust: Trust): Evaluation {
   return { ownership, operations, data, legal, sanctions, exit, foreignReaches, exitScore };
 }
 
-/** No foreign law is known to reach content. An undocumented operator or a presumed owner leaves that open. */
+/** No foreign law is known to reach content. An undocumented operator or storage location or a presumed owner leaves that open. */
 export const contentOutOfReach = (e: Evaluation) => e.legal.light === 'good' || e.legal.light === 'partial';
 
 /**
