@@ -38,13 +38,14 @@ const countries = [...countryCounts]
   .map(([code, count]) => ({ code, count, name: ds.countries[code] ?? code }))
   .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name, 'en'));
 const providers = providerOptions(ds);
-// Schemes of data/assurance.yaml with the number of tools that have an entry, and the number with any entry.
+// Schemes of data/assurance.yaml with the number of tools that have an entry, most first, and the number with any entry.
 const registerCounts = Object.values(ds.assuranceSchemes)
   .map((scheme) => ({
     scheme,
     count: all.filter((v) => v.product.assurance?.some((a) => a.scheme === scheme.id)).length,
   }))
-  .filter((r) => r.count > 0);
+  .filter((r) => r.count > 0)
+  .sort((a, b) => b.count - a.count || a.scheme.name.localeCompare(b.scheme.name, 'en'));
 const anyRegister = all.filter((v) => (v.product.assurance ?? []).length > 0).length;
 // Only the first page of cards ships in the HTML; the browser loads /directory.json for filtering and the rest.
 const catNames = new Map(ds.categories.map((c) => [c.id, c.name]));
