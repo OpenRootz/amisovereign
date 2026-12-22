@@ -14,6 +14,12 @@ open_source: full
 license: MPL-2.0
 self_hostable: true
 data_export: open-format
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/CollaboraOnline/online
+      updated_at: 2026-12-21
 notes: Free Development Edition under MPL-2.0; the paid enterprise offer adds long-term support, an SLA and signed security updates. Operator name taken from the company website copyright line.
 sources:
   - url: https://www.collaboraonline.com/about-us/

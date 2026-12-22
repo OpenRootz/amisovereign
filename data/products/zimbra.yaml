@@ -13,6 +13,12 @@ open_source: open-core
 license: "GPL-2.0 (server), CPAL-1.0 (web client)"
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/Zimbra/zm-build
+      updated_at: 2026-12-21
 notes: "Described as an open-source email, calendaring and collaboration software suite that runs on many Linux distributions (Wikipedia). Synacor is the owner of Zimbra per Wikipedia (acquired 2015). Licence and any hosted-service data locations are not documented; the SaaS/ISP-hosted variant is not covered here."
 sources:
   - url: https://en.wikipedia.org/wiki/Zimbra

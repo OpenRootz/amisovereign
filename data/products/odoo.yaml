@@ -15,6 +15,12 @@ license: LGPL-3.0
 self_hostable: true
 data_export: unknown
 related: [odoo-online]
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/odoo/odoo
+      updated_at: 2026-12-21
 notes: "Community edition LGPL-3.0; Enterprise edition under the proprietary Odoo Enterprise Edition License v1.0. Developer Odoo S.A. is Belgian."
 sources:
   - url: https://www.odoo.com/documentation/master/legal/licenses.html

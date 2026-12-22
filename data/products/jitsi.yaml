@@ -14,6 +14,12 @@ open_source: full
 license: Apache-2.0
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/jitsi/jitsi-meet
+      updated_at: 2026-12-21
 notes: "Jitsi is a trademark of 8x8, Inc. per jitsi.org. The hosted version (JaaS) is a separate offering not covered here. 8x8's incorporation jurisdiction is not confirmed; headquarters are in Campbell, California."
 sources:
   - url: https://jitsi.org/

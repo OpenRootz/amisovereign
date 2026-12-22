@@ -12,6 +12,12 @@ license: AGPL-3.0-or-later
 self_hostable: true
 data_export: unknown
 dependencies: []
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/go-vikunja/vikunja
+      updated_at: 2026-12-21
 notes: "Open source task manager for the user's own server. A hosted version is offered by its developers."
 sources:
   - url: https://vikunja.io/

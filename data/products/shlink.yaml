@@ -12,6 +12,12 @@ open_source: full
 license: MIT
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/getshlink/shlink
+      updated_at: 2026-12-21
 notes: "Open source project created by Alejandro Celaya. Installed on the user's own server, for example as a Docker image."
 sources:
   - url: https://getshlink.org/

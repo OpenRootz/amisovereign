@@ -14,6 +14,12 @@ license: GPL-3.0
 self_hostable: true
 data_export: open-format
 related: [openproject-cloud]
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/opf/openproject
+      updated_at: 2026-12-21
 notes: 'Community edition is GPL-3.0. The OpenProject pricing page lists Enterprise on-premises plans per user per month (Basic from 5.95 EUR) next to the free Community edition, and the Enterprise edition page says "upgrade your self-hosted Community edition to the Enterprise on-premises". Hosted OpenProject cloud is listed separately as OpenProject Cloud, with its locations taken from the OpenProject enterprise cloud FAQ.'
 sources:
   - url: https://www.openproject.org/pricing/

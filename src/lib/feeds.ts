@@ -103,6 +103,7 @@ const BULK_TEXT: Record<Field, string> = {
   licence: 'open source status or licence updated',
   'self-hosting': 'self-hosting updated',
   export: 'data export updated',
+  maintenance: 'End of the tool',
   country: 'countries updated',
   owners: 'owners updated',
   listings: 'sanctions and restriction listings updated',

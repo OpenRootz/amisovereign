@@ -30,7 +30,13 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "AI features use models from OpenAI, Anthropic and AWS."
+maintenance:
+  status: discontinued
+  end_date: "2025-05-01"
+  sources:
+    - url: https://godmodehq.com/godsend/sunset
+      updated_at: 2026-12-22
+notes: "AI features use models from OpenAI, Anthropic and AWS. The maker announced in April 2025 that Godmode was shutting down, with access until 1 May 2025 and all subscriptions cancelled after that."
 sources:
   - url: https://godmodehq.com/privacy-policy
     updated_at: 2026-12-20

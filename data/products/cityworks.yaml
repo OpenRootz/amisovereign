@@ -17,6 +17,12 @@ encryption: unknown
 open_source: none
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-03"
+  sources:
+    - url: https://apps.apple.com/us/app/cityworks-12/id1670745802
+      updated_at: 2026-12-21
 notes: "Acquired by Trimble in October 2019 from Azteca Systems LLC (which does business as Cityworks). Cityworks Online (cloud offering) is described in Trimble's blog as running on AWS; the source is marketing and gives no region, so hosting is not recorded. No Azure link is documented for Cityworks Online. The cityworks.com privacy page redirects to Trimble's asset lifecycle site, which names no storage countries or cloud region. Trimble's privacy notice names Trimble Europe B.V. and transfer safeguards but no storage location or country for this product. The cityworks.com sub-processor URL also redirects to Trimble's asset lifecycle site. Cityworks on-premise deployments have no hosting. The Cityworks 23.x install guide covers installing a new Cityworks site: the installer asks for the IIS website to install under and for 'either SQL Server or Oracle for the Cityworks database', and the guide says that 'MFA is required for any hosted sites (i.e., Cityworks Online), but is optional for on-premises sites.'"
 sources:
   - url: https://news.trimble.com/2019-10-03-Trimble-to-Acquire-Cityworks-to-Expand-Its-Digital-Asset-and-Infrastructure-Management-Solutions

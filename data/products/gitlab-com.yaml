@@ -39,6 +39,12 @@ assurance:
     sources:
       - url: https://www.fedramp.gov/marketplace/products/FR2411959145/
         updated_at: 2026-12-20
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://gitlab.com/gitlab-org/gitlab
+      updated_at: 2026-12-21
 notes: "Hosting countries are only partly documented. Cited sources list US Google Cloud regions and AWS us-east-1 for macOS runners. No EU residency option was confirmed."
 sources:
   - url: https://docs.gitlab.com/ee/user/gitlab_com/index.html

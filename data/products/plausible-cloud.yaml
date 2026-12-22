@@ -18,6 +18,12 @@ license: AGPL-3.0
 self_hostable: false
 data_export: unknown
 related: [plausible-community-edition]
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/plausible/analytics
+      updated_at: 2026-12-21
 notes: "Vendor page says main servers are at Hetzner in Falkenstein (Germany), database and data exports at UpCloud (Finland), and the global CDN and DDoS protection at Bunny (Slovenia). UpCloud and Bunny are not listed as dependencies. Says website data never leaves the EU. Privacy policy says customer account data may be processed outside the EU with safeguards, without a location. No sub-processor list is covered by the cited sources."
 sources:
   - url: https://plausible.io/privacy-focused-web-analytics

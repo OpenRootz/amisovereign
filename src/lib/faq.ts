@@ -573,7 +573,7 @@ function alternativesIn(view: ProductView, code: 'EU' | 'US', ctx: FaqContext): 
   const { product: p } = view;
   const trust = expandTrust([code], ctx.blocs);
   const exclude = new Set([p.id, ...(p.related ?? []), ...(p.extends ?? [])]);
-  const peers = [...new Map(ctx.peers.filter((a) => !exclude.has(a.id)).map((a) => [a.id, a])).values()];
+  const peers = [...new Map(ctx.peers.filter((a) => !a.ends && !exclude.has(a.id)).map((a) => [a.id, a])).values()];
   const fits = peers.filter((a) => basedInside(a.view, trust));
   const shown = rankAlternatives(fits, p.kind, trust, exclude, MAX_ALTERNATIVES).map((r) => r.alt);
   const item = {

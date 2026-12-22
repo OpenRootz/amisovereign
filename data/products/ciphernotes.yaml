@@ -12,6 +12,12 @@ open_source: full
 license: MIT
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/cipherapps/cipher-notes
+      updated_at: 2026-12-21
 notes: "The project names no legal entity. Notes stay on the device; the app has no internet permission."
 sources:
   - url: https://cipherapps.github.io/

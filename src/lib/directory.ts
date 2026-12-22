@@ -1,17 +1,16 @@
 // Directory page: category tree (group, category, subcategory; see category-filter.ts), search, filters and sorting. State lives in the URL hash-free query
-// (cat, type, q, kind, f, country, in, provider, names, register, sort) next to the perspective params, so filtered views can be
+// (cat, type, q, kind, f, status, country, in, provider, names, register, sort) next to the perspective params, so filtered views can be
 // shared.
 // The HTML carries only the first page of cards. All filtering, sorting and verdicts run on /directory.json,
 // and cards beyond the first page are rendered on demand ("Show more").
 import cfg from 'virtual:site-config';
 import { cardHtml, type CardContext, type DirectoryEntry } from './card.ts';
 import { paintVerdicts } from './client.ts';
-import { contentOutOfReach, evaluate, expandTrust, sortScore, type Evaluation } from './evaluate.ts';
+import { evaluate, expandTrust, sortScore } from './evaluate.ts';
 import { isStale, STALE_MONTHS } from './freshness.ts';
 import {
   categoryBox,
   groupBox,
-  matchesSelection,
   normalise,
   removeTag,
   selectionTags,
@@ -22,21 +21,20 @@ import {
   touchesGroup,
   type CategoryTree,
 } from './category-filter.ts';
-import { matchesProvider } from './provider-filter.ts';
-import { searchWords } from './text.ts';
+import {
+  activeChecks,
+  CHECK_NAMES,
+  filterEntries,
+  isCheck,
+  isStatus,
+  SCOPES,
+  type Entry,
+  type Filters,
+  type Scope,
+} from './directory-filters.ts';
 
 /** Cards per page, server-rendered and per "Show more". Divisible by 2, 3 and 4 columns. */
 export const PAGE_SIZE = 48;
-
-const CHECKS = ['open', 'selfhost', 'owned', 'reach', 'data', 'nosanction', 'fresh'] as const;
-type Check = (typeof CHECKS)[number];
-
-interface Entry extends DirectoryEntry {
-  result: Evaluation | null;
-  score: number;
-  /** Last checked more than STALE_MONTHS ago, as of today in the browser. */
-  stale: boolean;
-}
 
 const monthYear = (iso: string) =>
   new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-GB', { month: 'short', year: 'numeric', timeZone: 'UTC' });
@@ -51,52 +49,9 @@ const markStale = (el: HTMLElement, e: Entry) => {
   el.querySelector('.card-badges')?.append(tag);
 };
 
-const TESTS: Record<Check, (e: Entry) => boolean> = {
-  open: (e) => e.card.open === 'full',
-  selfhost: (e) => e.card.selfhost,
-  owned: (e) => e.result?.ownership.light === 'good',
-  reach: (e) => !!e.result && contentOutOfReach(e.result),
-  data: (e) => ['good', 'self'].includes(e.result?.data.light ?? ''),
-  nosanction: (e) => e.result?.sanctions.light === 'good',
-  fresh: (e) => !e.stale,
-};
-const NEEDS_PERSPECTIVE: Check[] = ['owned', 'reach', 'data', 'nosanction'];
-
-const SCOPES = ['operator', 'owner', 'data'] as const;
-type Scope = (typeof SCOPES)[number] | '';
-
-/** Does the tool have `country` as operator seat, ultimate owner or data location (or the one scope asked for)? */
-const inCountry = ({ card }: Entry, country: string, scope: Scope) =>
-  (scope ? [scope] : SCOPES).some((s) =>
-    s === 'operator'
-      ? card.cOperator === country
-      : s === 'owner'
-        ? card.cOwner.includes(country)
-        : card.hosting.includes(country),
-  );
-
-interface State {
-  /** Whole categories. */
-  cats: Set<string>;
-  /** Subcategories (types of data/types.yaml) whose category is not selected whole. Links from tool pages may set
-   * types that the tree does not show; they appear as removable tags only. */
-  types: Set<string>;
-  q: string;
-  kind: string;
-  checks: Set<Check>;
-  country: string;
-  scope: Scope;
-  /** Org id of a provider, and whether to show the tools that name only others instead of those that name it. */
-  provider: string;
-  others: boolean;
-  /** Scheme id of data/assurance.yaml, or "any": tools with an entry in that register (any register). */
-  register: string;
+interface State extends Filters {
   sort: 'fit' | 'name';
 }
-
-/** Does the tool have an entry in the register (in any register for "any")? */
-const inRegister = ({ registers = [] }: Entry, register: string) =>
-  registers.some((r) => register === 'any' || r.scheme === register);
 
 export function initDirectory() {
   const root = document.querySelector<HTMLElement>('#directory');
@@ -148,6 +103,7 @@ export function initDirectory() {
   const registerSelect = root.querySelector<HTMLSelectElement>('#register')!;
 
   const p = new URLSearchParams(location.search);
+  const status = p.get('status') ?? '';
   const state: State = {
     // `cat` holds one or more category ids, comma-separated (old single-category links still work).
     cats: new Set((p.get('cat') ?? '').split(',').filter((c) => catName.has(c))),
@@ -155,7 +111,8 @@ export function initDirectory() {
     types: new Set((p.get('type') ?? '').split(',').filter(Boolean)),
     q: p.get('q') ?? '',
     kind: ['service', 'software'].includes(p.get('kind') ?? '') ? p.get('kind')! : '',
-    checks: new Set((p.get('f') ?? '').split(',').filter((x): x is Check => (CHECKS as readonly string[]).includes(x))),
+    checks: new Set((p.get('f') ?? '').split(',').filter(isCheck)),
+    status: isStatus(status) ? status : '',
     country: (p.get('country') ?? '').toUpperCase(),
     scope: ((SCOPES as readonly string[]).includes(p.get('in') ?? '') ? p.get('in') : '') as Scope,
     provider: p.get('provider') ?? '',
@@ -202,6 +159,9 @@ export function initDirectory() {
     filters
       .querySelectorAll<HTMLInputElement>('input[name="kind"]')
       .forEach((r) => (r.checked = r.value === state.kind));
+    filters
+      .querySelectorAll<HTMLInputElement>('input[name="status"]')
+      .forEach((r) => (r.checked = r.value === state.status));
     countrySelect.value = state.country;
     filters.querySelectorAll<HTMLInputElement>('input[name="in"]').forEach((r) => {
       r.checked = r.value === state.scope;
@@ -213,7 +173,7 @@ export function initDirectory() {
       r.checked = (r.value === 'others') === state.others;
       r.disabled = !state.provider;
     });
-    CHECKS.forEach((k) => {
+    CHECK_NAMES.forEach((k) => {
       const box = filters.querySelector<HTMLInputElement>(`input[name="${k}"]`);
       if (box) box.checked = state.checks.has(k);
     });
@@ -227,6 +187,7 @@ export function initDirectory() {
     set('q', state.q.trim());
     set('kind', state.kind);
     set('f', [...state.checks].join(','));
+    set('status', state.status);
     set('country', state.country);
     set('in', state.country ? state.scope : '');
     set('provider', state.provider);
@@ -272,12 +233,13 @@ export function initDirectory() {
   const apply = () => {
     const hasPerspective = document.body.dataset.perspective === 'set';
     // Filters on verdicts have no effect without a perspective, so they do not count as active.
-    const checks = [...state.checks].filter((k) => hasPerspective || !NEEDS_PERSPECTIVE.includes(k));
+    const checks = activeChecks(state.checks, hasPerspective);
     const active =
       checks.length +
       state.cats.size +
       state.types.size +
       (state.kind ? 1 : 0) +
+      (state.status ? 1 : 0) +
       (state.country ? 1 : 0) +
       (state.provider ? 1 : 0) +
       (state.register ? 1 : 0);
@@ -290,17 +252,7 @@ export function initDirectory() {
     // Until the data has loaded, the server-rendered first page stays as it is.
     if (!entries) return;
 
-    const words = searchWords(state.q);
-    const matches = entries.filter(
-      (e) =>
-        matchesSelection(e.card, state) &&
-        (!state.kind || e.card.kind === state.kind) &&
-        (!state.country || inCountry(e, state.country, state.scope)) &&
-        (!state.provider || matchesProvider(e.view, state.provider, state.others)) &&
-        (!state.register || inRegister(e, state.register)) &&
-        words.every((w) => e.card.search.includes(w)) &&
-        checks.every((k) => TESTS[k](e)),
-    );
+    const matches = filterEntries(entries, state, hasPerspective);
     if (state.sort === 'fit') matches.sort((a, b) => b.score - a.score || a.card.name.localeCompare(b.card.name));
     else matches.sort((a, b) => a.card.name.localeCompare(b.card.name));
     list.replaceChildren(...matches.slice(0, limit).map(element));
@@ -427,6 +379,7 @@ export function initDirectory() {
   filters.addEventListener('change', (e) => {
     const input = e.target as HTMLInputElement;
     if (input.name === 'kind') state.kind = input.value;
+    else if (input.name === 'status') state.status = isStatus(input.value) ? input.value : '';
     else if (input.name === 'country') {
       state.country = input.value;
       sync();
@@ -436,9 +389,9 @@ export function initDirectory() {
       sync();
     } else if (input.name === 'names') state.others = input.value === 'others';
     else if (input.name === 'register') state.register = input.value;
-    else if ((CHECKS as readonly string[]).includes(input.name)) {
-      if (input.checked) state.checks.add(input.name as Check);
-      else state.checks.delete(input.name as Check);
+    else if (isCheck(input.name)) {
+      if (input.checked) state.checks.add(input.name);
+      else state.checks.delete(input.name);
     }
     update();
   });
@@ -450,6 +403,7 @@ export function initDirectory() {
         q: '',
         kind: '',
         checks: new Set(),
+        status: '',
         country: '',
         scope: '',
         provider: '',

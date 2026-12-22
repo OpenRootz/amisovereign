@@ -1,4 +1,5 @@
 // Browser-side: resolves the visitor's perspective and paints verdicts onto server-rendered markup.
+import { ENDED_LABEL, ENDED_TITLE, isOver } from './maintenance.ts';
 import cfg from 'virtual:site-config';
 import { DIMENSIONS, evaluate, expandTrust, isBinding, type Evaluation, type Light } from './evaluate.ts';
 import { resolvePerspective, toParams, withPerspective, type PerspectiveState } from './detect.ts';
@@ -37,7 +38,18 @@ let inAddressOnly = false;
 /** This page's address was written by a choice made here, not by a link: a later choice on another page wins over it. */
 const chosenHere = () => !!(history.state as { chosen?: boolean } | null)?.chosen;
 
+/** Badges of an announced end, once it has come: a page that is not rebuilt still ages. */
+function markEnded() {
+  for (const el of document.querySelectorAll<HTMLElement>('.tag[data-ends]'))
+    if (isOver(el.dataset.ends!)) {
+      el.textContent = ENDED_LABEL;
+      el.title = ENDED_TITLE;
+      el.classList.replace('tag-stale', 'tag-ended');
+    }
+}
+
 export function init() {
+  markEnded();
   resolve();
   setupPicker();
   setupLinks();

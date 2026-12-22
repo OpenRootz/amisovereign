@@ -14,6 +14,12 @@ open_source: full
 license: MIT
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/dnnsoftware/Dnn.Platform
+      updated_at: 2026-12-21
 notes: "Per Wikipedia, the open-source community edition is maintained under the .NET Foundation, while DNN Corp (acquired by ESW Capital in 2017) focuses on the commercial Evoq product, which is not recorded here. The dnnsoftware.com URL is not confirmed."
 sources:
   - url: https://en.wikipedia.org/wiki/DNN_(software)

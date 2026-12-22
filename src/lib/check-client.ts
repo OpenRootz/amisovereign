@@ -5,6 +5,7 @@ import cfg from 'virtual:site-config';
 import { esc, type DirectoryEntry } from './card.ts';
 import { ICON } from './client.ts';
 import { expandTrust, sortScore, type Light } from './evaluate.ts';
+import { markLabel, markOn } from './maintenance.ts';
 import { formatDate, STALE_MONTHS } from './freshness.ts';
 import {
   asVisit,
@@ -326,6 +327,7 @@ export function initCheck() {
       ['Runs on', esc(t.runsOn.join(', '))],
       ['Vendor also uses', esc(t.uses.join(', '))],
       ['Not documented', esc(t.missing.map((f) => FACT[f]).join(', '))],
+      ['Maintenance', card.mark ? esc(markLabel(markOn(card.mark))) : ''],
       ['Last checked', `${formatDate(card.checked)}${t.stale ? ` (more than ${STALE_MONTHS} months ago)` : ''}`],
     ];
     return (

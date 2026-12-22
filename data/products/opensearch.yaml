@@ -13,6 +13,12 @@ open_source: full
 license: Apache-2.0
 self_hostable: true
 data_export: open-format
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/opensearch-project/OpenSearch
+      updated_at: 2026-12-21
 notes: A project of the Linux Foundation under the OpenSearch Software Foundation, formed in September 2024.
 sources:
   - url: https://opensearch.org/about/

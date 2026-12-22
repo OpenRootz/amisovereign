@@ -12,6 +12,12 @@ encryption: unknown
 open_source: open-core
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/growthbook/growthbook
+      updated_at: 2026-12-21
 notes: "Privacy policy says cloud data is held by third-party providers located in the United States. README says Open Core: most code is MIT, but some directories are under the GrowthBook Enterprise Licence. Self-hosted version is available via Docker."
 sources:
   - url: https://growthbook.io/privacy

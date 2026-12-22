@@ -13,6 +13,12 @@ open_source: open-core
 license: GPL-3.0
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/atrocore/atropim
+      updated_at: 2026-12-21
 notes: "The site describes AtroPIM as free open-source software from AtroCore GmbH and says additional modules can be bought or rented. The repository states GPL-3.0 and describes premium modules developed by AtroCore under a commercial licence."
 sources:
   - url: https://www.atropim.com/

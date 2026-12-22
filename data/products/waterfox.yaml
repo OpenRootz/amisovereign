@@ -12,6 +12,12 @@ encryption: unknown
 open_source: full
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/BrowserWorks/Waterfox
+      updated_at: 2026-12-21
 notes: "The GitHub repository is public and labelled the official Waterfox source code repository. The homepage says Waterfox does not collect or sell personal data. The company information page names BrowserWorks Ltd as the developer and operator, and no owner is stated in the cited sources."
 sources:
   - url: https://www.waterfox.com/

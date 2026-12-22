@@ -14,6 +14,12 @@ open_source: open-core
 license: LGPL-2.1-or-later
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/liferay/liferay-portal
+      updated_at: 2026-12-21
 notes: "Community edition (Liferay Portal) is open source; Liferay DXP is the commercial subscription edition. Liferay also sells hosted deployments, which are not recorded here. The repository's LICENSING.md says the software is dual-licensed: LGPL-2.1-or-later, or a proprietary Liferay DXP EULA for subscription customers."
 sources:
   - url: https://en.wikipedia.org/wiki/Liferay

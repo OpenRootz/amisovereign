@@ -1,7 +1,9 @@
 // Directory card markup, shared by the server (first page of results) and the browser (the rest, on demand).
 import { DIMENSIONS, type Dimension } from './evaluate.ts';
 import { flagUrl } from './flags.ts';
-import { kindClass, kindLabel, youHost } from './kind.ts';
+import { toolBadges, type Badge } from './badges.ts';
+import { youHost } from './kind.ts';
+import { markOn, type MaintenanceMark } from './maintenance.ts';
 import type { AssuranceEntry, Code, Dependency, ProductView } from './types.ts';
 
 /** Perspective-independent facts a directory card shows and filters on. */
@@ -28,6 +30,8 @@ export interface CardData {
   cOwner: Code[];
   /** When the record was last checked (freshness.ts); the browser flags and filters stale records. */
   checked?: string;
+  /** Discontinued, about to end or without a recent update. Omitted otherwise. */
+  mark?: MaintenanceMark;
 }
 
 /** One directory entry: card facts plus the trimmed view the browser evaluates per perspective. */
@@ -91,6 +95,9 @@ export const lights = () =>
 export const addonLabel = (hosts: string[]) =>
   `Add-on for ${hosts.length > 1 ? `${hosts.slice(0, -1).join(', ')} and ${hosts.at(-1)}` : hosts[0]}`;
 
+const badgeHtml = (b: Badge) =>
+  `<span class="tag ${b.class}"${b.title ? ` title="${esc(b.title)}"` : ''}${b.ends ? ` data-ends="${esc(b.ends)}"` : ''}>${esc(b.label)}</span>`;
+
 export function cardHtml(c: CardData, ctx: CardContext): string {
   const offer = { kind: c.kind, self_hostable: c.selfhost };
   const facts = [
@@ -122,8 +129,9 @@ export function cardHtml(c: CardData, ctx: CardContext): string {
   return (
     `<li class="card" data-product="${esc(c.id)}">` +
     `<div class="card-top"><h3 class="card-title"><a href="/products/${esc(c.id)}/">${esc(c.name)}</a></h3>` +
-    `<div class="card-badges"><span class="tag ${kindClass(offer)}">${kindLabel(offer)}</span>` +
-    `${c.open === 'full' ? '<span class="tag tag-open">Open source</span>' : ''}</div></div>` +
+    `<div class="card-badges">${toolBadges({ ...offer, open: c.open === 'full', mark: c.mark && markOn(c.mark) })
+      .map(badgeHtml)
+      .join('')}</div></div>` +
     (c.extends?.length ? `<p class="card-addon">${esc(addonLabel(c.extends))}</p>` : '') +
     (c.brands?.length ? `<p class="card-brands">${esc(c.brands.join(' · '))}</p>` : '') +
     `<dl class="card-facts">${facts.join('')}</dl>` +

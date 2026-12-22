@@ -24,6 +24,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://tagchangelog.abtasty.com
+      updated_at: 2026-12-21
 notes: "AB Tasty agreed to combine with VWO (Wingify) in January 2026 under Everstone Capital; the brand continues as part of Wingify. AB Tasty's own sub-processor page redirects to the Wingify home page. Section B of the Wingify sub-processor page (wingify.com/compliance/subprocessors) covers the AB Tasty platform and lists Google Cloud (location EU, USA, India), AWS (global), ClickHouse (EU and USA) and Snowflake (EU) as processing locations without a customer region. The backup policy says 'All backups will be securely stored in Google Cloud, within the europe-west3 region'; this covers backups only, not primary customer data. Hosting is not recorded (Google is listed as a hosting dependency). The Wingify VWO entry records a Google Cloud North Virginia hosting statement for that product only."
 sources:
   - url: https://techcrunch.com/2026/01/20/everstone-combines-wingify-ab-tasty-for-100m-digital-experience-optimization-platform/

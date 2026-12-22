@@ -171,6 +171,30 @@ assurance:
 - Remove an entry that the register no longer lists. `pnpm validate` warns when `until` has passed.
 - Entries never change a verdict, and a missing entry says nothing about a tool.
 
+### Maintenance
+
+`maintenance` on a product says whether it is still maintained. Leave it out if nothing is documented.
+
+```yaml
+maintenance:
+  status: ending # active, ending or discontinued
+  last_update: "2026-12" # newest documented update, YYYY-MM or YYYY; required for active
+  end_date: "2027-09-30" # YYYY, YYYY-MM or YYYY-MM-DD, as precise as the source; required for ending
+  successor: splunk # optional: product id of the replacement its maker names
+  sources:
+    - url: https://…
+      updated_at: 2026-12-21
+```
+
+- `active`: the source shows a dated update of the tool itself: a release, a changelog entry or a commit. If the last
+  one is more than a year older than the day it was looked up, the site shows its date on the card.
+- `ending`: its maker has announced an end that has not come yet. `discontinued`: it has ended, or its maker has stopped
+  support. Use the maker's own notice, or reputable reporting if there is none. An archived repository is not enough:
+  the project may have moved.
+- Leave the field out for open-weight models, and if only a companion app or a related product was updated.
+- Discontinued tools stay listed, marked as such, but are not suggested as alternatives. Verdicts do not change.
+- `pnpm validate` warns when an announced end has passed.
+
 ### Laws (`data/laws/`)
 
 Template: [`examples/law.yaml`](examples/law.yaml).

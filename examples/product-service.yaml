@@ -39,6 +39,12 @@ related: [example-notes] # optional: the self-hosted edition; link back from the
 #     sources:
 #       - url: https://example.org/register
 #         updated_at: 2026-12-14
+maintenance: # optional: only if documented; see CONTRIBUTING "Maintenance"
+  status: active # active, ending (needs end_date) or discontinued
+  last_update: "2026-12" # newest documented update, YYYY-MM or YYYY
+  sources:
+    - url: https://example.org/changelog
+      updated_at: 2026-12-14
 notes: Short facts and caveats from the sources. Shown on the site. # optional
 sources: # at least one
   - url: https://example.org/privacy

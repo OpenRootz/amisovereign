@@ -28,6 +28,12 @@ open_source: full
 license: AGPL-3.0
 self_hostable: false
 data_export: proprietary
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/signalapp/Signal-Android
+      updated_at: 2026-12-21
 notes: "Signal's blog (November 2023) says it rents server infrastructure from providers like Amazon AWS, Google Compute Engine, Microsoft Azure and others. The terms of service cover the transfer of encrypted information and metadata to the United States and other countries where Signal has or uses facilities, service providers or partners; no other storage country is named. Message history is stored on the user's devices. Opt-in secure backups are end-to-end encrypted archives that can only be restored into Signal. Clients and server are published under AGPL-3.0, but the service is run only by Signal."
 sources:
   - url: https://signal.org/legal/

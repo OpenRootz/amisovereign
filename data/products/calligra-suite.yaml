@@ -12,6 +12,12 @@ license: LGPL-2.0-or-later and GPL (mixed)
 self_hostable: true
 data_export: unknown
 dependencies: []
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://invent.kde.org/office/calligra
+      updated_at: 2026-12-21
 notes: "Part of the KDE community; KDE e.V. owns the KDE trademarks. The repository is mostly LGPL 2+ and partly GPL."
 sources:
   - url: https://calligra.org/

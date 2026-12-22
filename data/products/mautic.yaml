@@ -13,6 +13,12 @@ open_source: full
 license: GPL-3.0
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/mautic/mautic
+      updated_at: 2026-12-21
 notes: "Trademarks and project are held by Open Source Collective as fiscal host, after Acquia transferred them in 2023. Acquia (Mautic Inc, bought 2019) continues to run its own hosted service. The GitHub repository states GPL-3.0."
 sources:
   - url: https://mautic.org/

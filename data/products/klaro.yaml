@@ -13,6 +13,12 @@ open_source: full
 license: BSD-3-Clause
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2025-03"
+  sources:
+    - url: https://github.com/kiprotect/klaro
+      updated_at: 2026-12-21
 notes: "Hosted SaaS plan by KIProtect (EUR 79/mo annual or EUR 99/mo monthly, per its pricing page) is not separately listed as a product. The hosted service's hosting locations are not documented. The README gives the licence as BSD-3; the exact SPDX identifier is not confirmed."
 sources:
   - url: https://github.com/kiprotect/klaro

@@ -12,7 +12,13 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Hosting locations are not documented in public sources. No hosting provider, data centre or residency statement is published."
+maintenance:
+  status: discontinued
+  end_date: "2025"
+  sources:
+    - url: https://www.housingwire.com/articles/lone-wolf-liondesk-crm-platform-to-be-discontinued/
+      updated_at: 2026-12-22
+notes: "Hosting locations are not documented in public sources. No hosting provider, data centre or residency statement is published. HousingWire reported in May 2025 that Lone Wolf was discontinuing LionDesk, which would stay in operation through September 2025, and that users were to move to Lone Wolf's CRM Relationships. The exact last day is not confirmed by a primary source."
 sources:
   - url: https://lwolf.com/press-releases/lone-wolf-acquires-liondesk-and-homespotter-expanding-real-estates-leading-end-to-end-technology-suite
     updated_at: 2026-11-25

@@ -11,6 +11,12 @@ open_source: full
 self_hostable: true
 data_export: unknown
 dependencies: []
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://gitlab.com/parrotsec/build/containers
+      updated_at: 2026-12-21
 notes: "The project names no legal entity. The privacy policy says the system contains no trackers or telemetry."
 sources:
   - url: https://parrotsec.org/privacy/

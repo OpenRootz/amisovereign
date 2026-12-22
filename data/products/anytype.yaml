@@ -13,6 +13,12 @@ open_source: open-core
 license: "MIT (protocols); source-available (apps)"
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/anyproto/any-sync
+      updated_at: 2026-12-21
 notes: "Protocols, including the any-sync sync layer, are MIT-licensed; the apps use a source-available licence (FAQ). The sync network can be self-hosted."
 sources:
   - url: https://anytype.io/faq

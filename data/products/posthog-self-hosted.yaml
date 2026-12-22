@@ -14,6 +14,12 @@ license: MIT
 self_hostable: true
 data_export: unknown
 related: [posthog]
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/PostHog/posthog
+      updated_at: 2026-12-21
 notes: "The repository README says 'This repo is available under the MIT expat license', except for the ee directory, which is under the PostHog Enterprise licence (production use requires a valid PostHog Enterprise license). A hobby instance deploys on one Ubuntu machine with Docker (8 GB or more of memory and a domain); the README says open-source deployments should scale to approximately 100k events per month, after which PostHog recommends migrating to PostHog Cloud, and that PostHog does not provide customer support or guarantees for open-source deployments."
 sources:
   - url: https://github.com/posthog/posthog

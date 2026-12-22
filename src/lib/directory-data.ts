@@ -2,6 +2,7 @@
 import type { Alternative } from './alternatives.ts';
 import type { CardData, DirectoryEntry, RegisterSummary } from './card.ts';
 import { confirmedUltimate } from './graph.ts';
+import { maintenanceMark } from './maintenance.ts';
 import { plain } from './text.ts';
 import type { AssuranceEntry, AssuranceScheme, Org, ProductView } from './types.ts';
 
@@ -21,6 +22,7 @@ export function cardData(view: ProductView): CardData {
       ...(o.country ? { country: o.country } : {}),
       ...(presumed ? { presumed: true as const } : {}),
     }));
+  const mark = maintenanceMark(product.maintenance);
   return {
     id: product.id,
     name: product.name,
@@ -49,6 +51,7 @@ export function cardData(view: ProductView): CardData {
     ...(operator?.country ? { cOperator: operator.country } : {}),
     cOwner: [...new Set(confirmed.flatMap((o) => o.country ?? []))],
     ...(view.checked ? { checked: view.checked } : {}),
+    ...(mark ? { mark } : {}),
   };
 }
 
@@ -158,15 +161,23 @@ export const directoryEntries = (
 
 const byType = new WeakMap<object, Map<string, Alternative[]>>();
 
-/** The tools of a type as the alternatives list needs them. Kept per set of views: every tool page asks for it. */
+/** The tools of a type as the alternatives list needs them; `ends` marks those not to suggest. Kept per set of views: every tool page asks for it. */
 export function alternativesOf(type: string, views: Record<string, ProductView>): Alternative[] {
   let map = byType.get(views);
   if (!map) {
     map = new Map();
     for (const view of Object.values(views)) {
-      const { id, name, kind, types = [] } = view.product;
+      const { id, name, kind, types = [], maintenance } = view.product;
+      const ends = maintenance !== undefined && maintenance.status !== 'active';
       const country = view.chain[0]?.country;
-      const alt: Alternative = { id, name, kind, ...(country ? { country } : {}), view: slimView(view) };
+      const alt: Alternative = {
+        id,
+        name,
+        kind,
+        ...(country ? { country } : {}),
+        ...(ends ? { ends } : {}),
+        view: slimView(view),
+      };
       for (const t of types) map.set(t, [...(map.get(t) ?? []), alt]);
     }
     byType.set(views, map);

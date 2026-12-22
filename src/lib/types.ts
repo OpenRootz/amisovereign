@@ -139,6 +139,19 @@ export interface AssuranceEntry {
   sources: Source[];
 }
 
+/** Whether the tool is still maintained. A sourced fact that never changes a verdict (maintenance.ts). */
+export interface Maintenance {
+  /** active: updates are documented. ending: its maker has announced an end. discontinued: it has ended. */
+  status: 'active' | 'ending' | 'discontinued';
+  /** Newest documented update: YYYY-MM or YYYY. */
+  last_update?: string;
+  /** YYYY, YYYY-MM or YYYY-MM-DD, as precise as the source. */
+  end_date?: string;
+  /** Product id of the replacement its maker names. */
+  successor?: string;
+  sources: Source[];
+}
+
 export type Encryption = 'e2e' | 'zero-access' | 'at-rest' | 'transport' | 'unknown';
 
 export interface Product {
@@ -175,6 +188,8 @@ export interface Product {
   related?: string[];
   /** Entries in official assurance and certification registers. */
   assurance?: AssuranceEntry[];
+  /** Omitted when nothing is documented. */
+  maintenance?: Maintenance;
   notes?: string;
   sources: Source[];
 }

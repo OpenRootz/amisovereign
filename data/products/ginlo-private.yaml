@@ -12,6 +12,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://apps.apple.com/de/app/ginlo2/id6450537075
+      updated_at: 2026-12-21
 notes: "The privacy policy says data is stored on ginlo servers without naming a country; the German privacy page and imprint give no location either. The ginlo Private product page says 'Servers located in Germany with ISO 27001 certification', and the terms of use for ginlo Private say 'The server and its associated storage system must be operated in a computer center in Germany'. Hosting is set to DE. No ginlo sub-processor list is published."
 sources:
   - url: https://www.ginlo.net/en/privacy-policy/

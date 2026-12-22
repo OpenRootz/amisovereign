@@ -1,0 +1,14 @@
+---
+import type { Badge } from '../lib/badges.ts';
+
+interface Props {
+  badges: Badge[];
+}
+const { badges } = Astro.props;
+---
+
+{badges.map((b) => (
+  <span class:list={['tag', b.class]} title={b.title} data-ends={b.ends}>
+    {b.label}
+  </span>
+))}

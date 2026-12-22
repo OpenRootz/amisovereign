@@ -18,7 +18,14 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Standard Quip is listed in Salesforce compliance materials as running on Hyperforce/AWS. Salesforce's infrastructure and sub-processor PDF (dated 2026-11-24) lists AWS in the United States as the hosting provider for all Quip functionality, so hosting is US. Quip VPC, a separate dedicated deployment, is not covered here."
+maintenance:
+  status: ending
+  end_date: "2027-03-31"
+  successor: slack
+  sources:
+    - url: https://help.salesforce.com/s/articleView?id=005299603&language=en_US&type=1
+      updated_at: 2026-12-22
+notes: "Standard Quip is listed in Salesforce compliance materials as running on Hyperforce/AWS. Salesforce's infrastructure and sub-processor PDF (dated 2026-11-24) lists AWS in the United States as the hosting provider for all Quip functionality, so hosting is US. Quip VPC, a separate dedicated deployment, is not covered here. Salesforce is retiring all Quip products: no new customers since 17 February 2026, no renewals after 1 March 2027, and free users lose access on 31 March 2027. It points to Slack and Agentforce Sales for the common uses."
 sources:
   - url: https://www.salesforce.com/content/dam/web/en_us/www/documents/legal/misc/salesforce-infrastructure-and-subprocessors.pdf
     updated_at: 2026-12-02

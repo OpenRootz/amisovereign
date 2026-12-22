@@ -6,6 +6,7 @@ import { evaluate, isBinding, isOwnAuthority, type Evaluation, type Trust } from
 import { isStale, STALE_MONTHS } from './freshness.ts';
 import { reachesByLaw } from './graph.ts';
 import { youHost } from './kind.ts';
+import { formatPartial, markOn } from './maintenance.ts';
 import type { AssuranceScheme, Code, Dataset, Org, SanctionHit } from './types.ts';
 
 /** Ids of tools in the list. */
@@ -72,6 +73,8 @@ export interface Report {
   leavingUnknown: Tools;
   unknown: Array<{ fact: UnknownFact; tools: Tools }>;
   stale: Tools;
+  /** Discontinued, or with an announced end. */
+  ending: Array<{ id: string; name: string; ended: boolean; date?: string }>;
 }
 
 const NO_TRUST: Trust = { codes: new Set(), partial: new Set() };
@@ -206,6 +209,14 @@ export function toolsReport(entries: DirectoryEntry[], trust: Trust | null, now 
       .map((fact) => ({ fact, tools: tools.filter((t) => t.missing.includes(fact)).map((t) => t.entry.card.id) }))
       .filter((u) => u.tools.length > 0),
     stale: tools.filter((t) => t.stale).map((t) => t.entry.card.id),
+    ending: entries
+      .flatMap(({ card }) => {
+        const mark = card.mark && markOn(card.mark, now);
+        if (!mark || mark.state === 'quiet') return [];
+        const { date } = mark;
+        return { id: card.id, name: card.name, ended: mark.state === 'ended', ...(date ? { date } : {}) };
+      })
+      .sort((a, b) => Number(b.ended) - Number(a.ended) || (a.date ?? '').localeCompare(b.date ?? '')),
   };
 }
 
@@ -259,7 +270,7 @@ export function toolRegisters(
 }
 
 export interface Finding {
-  id: 'binding' | 'content' | 'provider' | 'hard' | 'listed' | 'gap' | 'stale';
+  id: 'binding' | 'content' | 'ending' | 'provider' | 'hard' | 'listed' | 'gap' | 'stale';
   light: 'bad' | 'partial' | 'unknown';
   title: string;
   detail: string;
@@ -317,6 +328,15 @@ export function findings(r: Report): { findings: Finding[]; quiet: string[] } {
       },
       'foreign laws known to reach your content',
     );
+  add({
+    id: 'ending',
+    light: r.ending.some((t) => t.ended) ? 'bad' : 'partial',
+    title: `${of(r.ending.map((t) => t.id))}: discontinued or about to end`,
+    detail: names(
+      r.ending.map((t) => `${t.name} (${t.ended ? 'discontinued' : `ends ${t.date ? formatPartial(t.date) : ''}`})`),
+    ),
+    tools: r.ending.map((t) => t.id),
+  });
   const top = r.builtOn[0];
   add(
     {

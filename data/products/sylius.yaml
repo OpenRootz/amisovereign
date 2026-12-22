@@ -13,6 +13,12 @@ open_source: open-core
 license: MIT
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/Sylius/Sylius
+      updated_at: 2026-12-21
 notes: "The Sylius repository is MIT-licensed. Sylius Plus is sold on top as a commercial edition with paid modules. Legal entity behind the project not confirmed."
 sources:
   - url: https://sylius.com/

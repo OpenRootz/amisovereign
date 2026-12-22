@@ -25,6 +25,12 @@ encryption: unknown
 open_source: open-core
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/redis/redis
+      updated_at: 2026-12-21
 notes: "The Redis repository describes Redis Open Source (licensed under RSALv2, SSPLv1 or AGPLv3 depending on version) and says Redis Ltd. also offers the proprietary Redis Software (self-managed) and Redis Cloud (managed service), so it is open-core. Redis Cloud is the managed service; Redis Cloud is the managed service. The privacy policy says 'We store and process information collected ... within the European Union, the United States, and certain Asia locations including Japan, on our cloud-based services' websites'. This is a partial list about data collected on the websites, not customer database data. The sub-processor page lists AWS, Google and Microsoft as cloud providers that 'may process' personal data, with no region stated (the region depends on the customer deployment); the corporate SaaS sub-processors are not recorded. Customer region choice is described in the cloud product documentation. Hosting is not recorded."
 sources:
   - url: https://redis.io/legal/subprocessors/

@@ -14,6 +14,12 @@ license: AGPL-3.0
 self_hostable: true
 data_export: unknown
 related: [plausible-cloud]
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/plausible/analytics
+      updated_at: 2026-12-21
 notes: "Repo README says the Community Edition omits premium features such as SSO and the sites API."
 sources:
   - url: https://github.com/plausible/analytics

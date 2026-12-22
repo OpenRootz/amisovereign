@@ -13,6 +13,12 @@ open_source: full
 license: MIT
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/roadiz/core-bundle-dev-app
+      updated_at: 2026-12-21
 notes: The README says Roadiz is released under the MIT licence. The documentation site says Roadiz is built and maintained by the Rezo Zero team; the licence names Ambroise Maupate and Julien Blanchet as copyright holders. Rezo Zero also publishes the Roadiz-related PHP packages (rezozero namespace).
 sources:
   - url: https://docs.roadiz.io/

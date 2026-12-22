@@ -12,6 +12,12 @@ open_source: full
 self_hostable: true
 data_export: unknown
 dependencies: []
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://sourceforge.net/projects/ufficiozero
+      updated_at: 2026-12-21
 notes: "The project says it is promoted by Boost Media APS."
 sources:
   - url: https://ufficiozero.org

@@ -15,6 +15,12 @@ encryption: unknown
 data_export: unknown
 self_hostable: true
 related: [glitchtip]
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://gitlab.com/glitchtip/glitchtip-backend
+      updated_at: 2026-12-21
 notes: "The privacy policy says accounts on eu.glitchtip.com are hosted in Frankfurt, Germany, and accounts on app.glitchtip.com are hosted in New York, USA. It says EU-hosted data may still be accessed from or transferred to the US, for example for support."
 sources:
   - url: https://glitchtip.com/legal/privacy

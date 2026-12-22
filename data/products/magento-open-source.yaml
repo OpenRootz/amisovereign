@@ -14,6 +14,12 @@ license: OSL-3.0
 self_hostable: true
 data_export: unknown
 related: [adobe-commerce]
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/magento/magento2
+      updated_at: 2026-12-21
 notes: "Source is OSL 3.0, but the repository README says commercial agreements with Adobe supersede OSL 3.0 for each file, and Adobe's on-premise PSLT restricts combining Magento Open Source with paid Adobe products. Open source with an Adobe-licence caveat. Some files are AFL-3.0 per a third-party mirror."
 sources:
   - url: https://github.com/magento/magento2/blob/2.4-develop/README.md

@@ -115,6 +115,14 @@ const pct = (x: number, of = shares.documented) => `${Math.round((x / of) * 100)
       US. These answers sum up ownership, operator, data location and legal reach; they leave out sanctions and exit.
     </p>
 
+    <h2 id="maintenance">Discontinued tools</h2>
+    <p>
+      Where a source says so, a tool is marked as discontinued or with its announced end. If no update is known from the
+      year before we looked, its card shows the date of the last one. This never changes a verdict, and a tool without
+      such a mark may still have ended: for most tools nothing is recorded. Discontinued tools stay listed, but are not
+      suggested as alternatives.
+    </p>
+
     <h2 id="registers">Official registers</h2>
     <p>
       Some authorities publish registers of cloud services they have assessed or certified. Where such a register names
@@ -189,10 +197,10 @@ const pct = (x: number, of = shares.documented) => `${Math.round((x / of) * 100)
         Atom feed
       </a>{' '}
       lists the changes to the directory: tools added or removed, and new values for operators, owners, storage
-      locations, providers, encryption, licences, export and listings. New source dates, notes, descriptions and entries
-      in official registers are left out, and the same kind of change to many entries on one day is summed up. Every
-      tool page and every law page has a feed of its own, and <a href="/check/">Check my tools</a> marks what changed in
-      your saved list since your last visit.
+      locations, providers, encryption, licences, export and listings, and tools that end. New source dates, notes,
+      descriptions and entries in official registers are left out, and the same kind of change to many entries on one
+      day is summed up. Every tool page and every law page has a feed of its own, and{' '}
+      <a href="/check/">Check my tools</a> marks what changed in your saved list since your last visit.
     </p>
     <p>{CHANGES_NOTE}</p>
 

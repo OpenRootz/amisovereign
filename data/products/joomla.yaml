@@ -13,6 +13,12 @@ license: GPL-2.0-or-later
 self_hostable: true
 data_export: unknown
 dependencies: []
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/joomla/joomla-cms
+      updated_at: 2026-12-21
 sources:
   - url: https://www.joomla.org/about-joomla/the-project.html
     updated_at: 2026-11-25

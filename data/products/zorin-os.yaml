@@ -12,6 +12,12 @@ encryption: unknown
 open_source: full
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-04"
+  sources:
+    - url: https://blog.zorin.com/
+      updated_at: 2026-12-21
 notes: "The product page describes Zorin OS as open source and says it can be audited. The operator's contracting entity is Zorin OS Technologies Ltd, registered in Ireland."
 sources:
   - url: https://zorin.com/os/

@@ -14,6 +14,12 @@ open_source: full
 license: BSD-3-Clause
 self_hostable: true
 data_export: open-format
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/SimpleMachines/SMF
+      updated_at: 2026-12-21
 notes: "SMF 2.0 and 2.1 are BSD 3-clause. SMF 1.x used a source-available licence. Operated by the Simple Machines nonprofit."
 sources:
   - url: https://en.wikipedia.org/wiki/Simple_Machines_Forum

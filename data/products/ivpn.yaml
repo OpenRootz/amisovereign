@@ -13,6 +13,12 @@ open_source: clients
 license: GPL-3.0
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/ivpn/android-app
+      updated_at: 2026-12-21
 notes: "The trust page says servers are hosted in data centres that IVPN vets, and names no country or provider. The privacy page names Braintree as card payment processor without a country. Client apps are open source under GPL-3.0."
 sources:
   - url: https://www.ivpn.net/trust

@@ -11,6 +11,10 @@ import { DIMENSIONS } from '../../lib/evaluate.ts';
 import { issueUrl, mailUrl, SITE } from '../../site.ts';
 import Cc from '../../components/Cc.astro';
 import ToolFaq from '../../components/ToolFaq.astro';
+import Badges from '../../components/Badges.astro';
+import MaintenanceNotice from '../../components/MaintenanceNotice.astro';
+import { maintenanceBadge } from '../../lib/badges.ts';
+import { formatPartial, maintenanceMark } from '../../lib/maintenance.ts';
 import Cite from '../../components/Cite.astro';
 import RecentChanges from '../../components/RecentChanges.astro';
 import { categoryUrl, subcategoryIn, subcategoryPaths, subcategoryUrl } from '../../lib/categories.ts';
@@ -155,6 +159,7 @@ const altContext = { countryName: (c: string) => ds.countries[c] ?? ds.blocs[c]?
             {OPEN[product.open_source]}
             {product.license && ` · ${product.license}`}
           </span>
+          <Badges badges={maintenanceBadge(maintenanceMark(product.maintenance))} />
         </div>
       </div>
       {(view.hosts?.length ?? 0) > 0 && (
@@ -215,6 +220,8 @@ const altContext = { countryName: (c: string) => ds.countries[c] ?? ds.blocs[c]?
         : 'None of the sources of this record is dated, so some facts may be out of date.'}{' '}
       <a href={issueUrl('correction.yml', `Correction: ${product.name}`)}>Report a change</a>
     </p>
+
+    <MaintenanceNotice product={product} />
 
     <PerspectiveBar />
 
@@ -590,6 +597,24 @@ const altContext = { countryName: (c: string) => ds.countries[c] ?? ds.blocs[c]?
               {OPEN[product.open_source]}
               {product.license && ` (${product.license})`}
             </dd>
+            {product.maintenance?.last_update && (
+              <>
+                <dt>Last known update</dt>
+                <dd>
+                  {formatPartial(product.maintenance.last_update)}
+                  {product.maintenance.status === 'active' &&
+                    product.maintenance.sources.map((s) => (
+                      <>
+                        {' '}
+                        <a class="small" href={s.url} rel="noopener">
+                          Source
+                        </a>
+                        {s.updated_at && <span class="muted small">, checked {formatDate(s.updated_at)}</span>}
+                      </>
+                    ))}
+                </dd>
+              </>
+            )}
           </dl>
         </section>
 

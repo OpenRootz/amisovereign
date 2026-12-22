@@ -5,7 +5,7 @@ categories: [advertising]
 types: [ad-tech]
 kind: service
 operator: yahoo-inc
-website: https://dsp.yahoo.com
+website: https://www.yahooinc.com/yahoo-dsp
 description: Demand-side advertising platform for buying programmatic ads, run by Yahoo Inc.
 hosting: []
 dependencies: []
@@ -13,6 +13,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://help.yahooinc.com/dsp-api/docs/traffic-api-release-notes
+      updated_at: 2026-12-21
 notes: "Yahoo's privacy policy (legal.yahoo.com) says data may be stored in the United States and other countries, without naming them or any provider, so hosting is not recorded. No Yahoo DSP sub-processor list is published. Owner chain follows Yahoo Inc."
 sources:
   - url: https://legal.yahoo.com/us/en/yahoo/privacy/index.html

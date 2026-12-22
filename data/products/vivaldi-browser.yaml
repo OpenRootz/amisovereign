@@ -13,6 +13,12 @@ open_source: open-core
 license: BSD (Chromium changes)
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://vivaldi.com/blog/desktop/
+      updated_at: 2026-12-21
 notes: "Changes to the Chromium source are published under a BSD licence; there is no single open source licence for the whole browser. The browser sends a usage message with a device ID to servers in Iceland every 24 hours."
 sources:
   - url: https://vivaldi.com/privacy/browser/

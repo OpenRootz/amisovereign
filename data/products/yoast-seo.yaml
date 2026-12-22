@@ -13,6 +13,12 @@ open_source: full
 license: GPL-3.0
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://wordpress.org/plugins/wordpress-seo/
+      updated_at: 2026-12-21
 notes: "WordPress.org describes the plugin as open source; the plugin readme states licence GPLv3. Operator owned by Newfold Digital since 2021."
 sources:
   - url: https://wordpress.org/plugins/wordpress-seo/

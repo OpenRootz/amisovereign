@@ -13,6 +13,12 @@ open_source: open-core
 license: MIT
 self_hostable: true
 data_export: open-format
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/RocketChat/Rocket.Chat
+      updated_at: 2026-12-21
 notes: 'The company is Rocket.Chat Technologies Corp. with a Wilmington DE notice address (not DE for Germany). Cloud hosting exists but is not recorded here. The repository LICENSE puts content outside the "ee/" directories under the MIT (Expat) licence and content under "ee/" under a separate licence.'
 sources:
   - url: https://docs.rocket.chat/docs/customer-terms-of-service

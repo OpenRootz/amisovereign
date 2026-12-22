@@ -17,6 +17,12 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2025-02"
+  sources:
+    - url: https://releases.sigmaos.com/appcast.xml
+      updated_at: 2026-12-21
 notes: "Cloud sync is off by default. When enabled, browsing data is stored encrypted on AWS servers, without a stated region."
 sources:
   - url: https://docs.sigmaos.com/privacy-policy

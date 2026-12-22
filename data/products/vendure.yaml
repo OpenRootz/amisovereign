@@ -20,6 +20,12 @@ open_source: full
 license: GPL-3.0-or-later
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/vendure-ecommerce/vendure
+      updated_at: 2026-12-21
 notes: "The repository licence offers Vendure as Community Edition under GPLv3 or later, with an exception allowing plugins under other licences, or under a separate Vendure Commercial License. The legal notice names Elevantiq GmbH (Austria) as the company behind Vendure; the licence file's copyright line reads Vendure GmbH. Michael Bromley started the project in 2018. Since v3.6.0 the framework sends usage telemetry about once a day to telemetry.vendure.io: a random installation ID, versions, system details, database type, plugin names, ranges of entity, order and customer counts, and security-configuration flags, with no personal data from the shop. It is on by default, off in CI environments, and can be turned off with VENDURE_DISABLE_TELEMETRY=true; linking an installation to Vendure Console ties it to the customer account. Opening the Dashboard's Platform page loads a plan catalogue from Vendure, which reveals the Dashboard's web address. Vendure's privacy policy (20 Oct 2026) does not cover shop data in self-hosted installations, which stays with the operator of the installation. Vendure Cloud, a managed hosting service with Frankfurt, Ireland and US East regions shown on its product page, had not launched as of that policy. Vendure's own services (website, Vendure Console, support) run on Northflank and Vercel in Frankfurt, with WorkOS for sign-in, Amazon SES (Frankfurt) for email, Sentry and PostHog in their EU regions, Stripe for payments, and Anthropic and OpenAI for support work."
 sources:
   - url: https://github.com/vendure-ecommerce/vendure/blob/master/LICENSE.md

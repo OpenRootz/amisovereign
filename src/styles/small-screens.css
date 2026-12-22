@@ -46,7 +46,7 @@
   .result-count {
     margin-bottom: 0.5rem;
   }
-  :is(.lead, .provenance, .stale-note) + .perspective {
+  :is(.lead, .provenance, .stale-note, .end-note) + .perspective {
     margin-block: 1rem;
   }
   .az-index {

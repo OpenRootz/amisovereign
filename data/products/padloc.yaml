@@ -18,6 +18,12 @@ encryption: unknown
 open_source: full
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/padloc/padloc
+      updated_at: 2026-12-21
 notes: "The FAQ says the data is stored in a data centre in Frankfurt, Germany, provided by DigitalOcean. The privacy policy says hosting providers hold the data, without names or locations."
 sources:
   - url: https://padloc.app/help/faq/

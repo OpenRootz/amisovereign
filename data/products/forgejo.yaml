@@ -12,6 +12,12 @@ open_source: full
 self_hostable: true
 data_export: unknown
 dependencies: []
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://codeberg.org/forgejo/forgejo
+      updated_at: 2026-12-21
 notes: "The homepage names Codeberg e.V., a democratic non-profit organization, in connection with the project and says Forgejo is and will remain Free and Open Source Software."
 sources:
   - url: https://forgejo.org/

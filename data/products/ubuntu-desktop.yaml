@@ -12,6 +12,12 @@ encryption: unknown
 open_source: full
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-10"
+  sources:
+    - url: https://lists.ubuntu.com/archives/ubuntu-announce/2026-October/thread.html
+      updated_at: 2026-12-21
 notes: "The product page describes Ubuntu as fully open source and free to download, use and share. Optional Ubuntu Pro subscriptions are described as free for up to 5 machines and for personal use."
 sources:
   - url: https://ubuntu.com/desktop

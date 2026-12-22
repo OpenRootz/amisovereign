@@ -14,6 +14,12 @@ license: AGPL-3.0
 self_hostable: true
 data_export: unknown
 related: [lago-cloud]
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/getlago/lago
+      updated_at: 2026-12-21
 notes: Self-hosted instances collect basic product analytics by default; the repository says users can opt out.
 sources:
   - url: https://github.com/getlago/lago

@@ -20,6 +20,12 @@ open_source: open-core
 license: "CC-BY-4.0 / SIL OFL / MIT (free icons); Pro proprietary"
 self_hostable: true
 data_export: none
+maintenance:
+  status: active
+  last_update: "2026-07"
+  sources:
+    - url: https://github.com/FortAwesome/Font-Awesome
+      updated_at: 2026-12-21
 notes: "Free edition can be downloaded and self-hosted; the CDN path is a web service. Pro icons are under a proprietary licence. The privacy page says account, website-use and CDN-use data are stored on servers in the United States; Cloudflare (CDN) and AWS (cloud servers) are named as providers."
 sources:
   - url: https://fontawesome.com/privacy

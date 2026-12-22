@@ -42,6 +42,12 @@ dependencies:
     sources:
       - url: https://sayr.io/legal/subprocessors
         updated_at: 2026-12-20
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/dorasto/sayr
+      updated_at: 2026-12-21
 notes: "The privacy policy says the primary infrastructure is hosted in the EU (Czechia) via Zerops and that object storage and internal tooling are hosted in the EU (Germany, Finland) via Hetzner. The subprocessor page lists Cloudflare, GitHub, Slack, UseSend and Axiom as United States based. The software is source-available, with a free self-hosted community edition. AI features, when used, run through Mistral in France."
 sources:
   - url: https://sayr.io/

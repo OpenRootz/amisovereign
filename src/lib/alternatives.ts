@@ -10,6 +10,8 @@ export interface Alternative {
   kind: 'service' | 'software';
   /** Country of the operator or developer. */
   country?: Code;
+  /** Discontinued or with an announced end: never suggested. */
+  ends?: boolean;
   /** Trimmed view (directory-data.ts) to judge the tool from. */
   view: ProductView;
 }
@@ -41,7 +43,7 @@ export function rankAlternatives(
   limit: number,
 ): Ranked[] {
   const ranked = alts
-    .filter((a) => !exclude.has(a.id))
+    .filter((a) => !a.ends && !exclude.has(a.id))
     .map((alt) => {
       const result = evaluate(alt.view, trusted ?? NONE);
       return { alt, result: trusted ? result : null, score: trusted ? sortScore(result) : result.exitScore };

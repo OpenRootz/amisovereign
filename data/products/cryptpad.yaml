@@ -14,6 +14,12 @@ license: AGPL-3.0
 self_hostable: true
 data_export: open-format
 related: [cryptpad-fr]
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/cryptpad/cryptpad
+      updated_at: 2026-12-21
 notes: Project page states it is made at XWiki; the hosted cryptpad.fr service is a separate product (cryptpad-fr).
 sources:
   - url: https://cryptpad.org/about/

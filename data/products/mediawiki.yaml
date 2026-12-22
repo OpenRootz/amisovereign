@@ -13,6 +13,12 @@ open_source: full
 license: GPL-2.0-or-later
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/wikimedia/mediawiki
+      updated_at: 2026-12-21
 notes: "Development is coordinated by the Wikimedia Foundation. The MediaWiki licence page says it is free software under the GNU General Public License, version 2 or (at your option) any later version."
 sources:
   - url: https://www.mediawiki.org/wiki/MediaWiki

@@ -12,6 +12,12 @@ encryption: unknown
 open_source: open-core
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/ecosia/ios-browser
+      updated_at: 2026-12-21
 notes: "The source code of the iOS and Android browsers is public on GitHub; the iOS version is a fork of Firefox for iOS (MPL-2.0) and the Android version a fork of Chromium."
 sources:
   - url: https://github.com/Ecosia

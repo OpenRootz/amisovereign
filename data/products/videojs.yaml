@@ -13,6 +13,12 @@ open_source: full
 license: Apache-2.0
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/videojs/video.js
+      updated_at: 2026-12-21
 notes: 'The repository LICENSE file says "Licensed under the Apache License, Version 2.0". Community open-source project. Brightcove was the corporate shepherd from 2013 to 2025; Mux, Inc. has been the corporate shepherd since 2025 per its blog post. Mux''s ownership is not stated in the cited sources, so no owner is recorded for Mux.'
 sources:
   - url: https://github.com/videojs/video.js/blob/main/LICENSE

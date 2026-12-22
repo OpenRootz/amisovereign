@@ -13,6 +13,12 @@ license: GPL-2.0-or-later
 self_hostable: true
 data_export: unknown
 dependencies: []
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/drupal/drupal
+      updated_at: 2026-12-21
 notes: "Drupal is a registered trademark of Dries Buytaert, who keeps sole control of trademark licensing; licences are granted as sub-licences through his company Dries Buytaert BVBA. He also holds the drupal.org domain."
 sources:
   - url: https://www.drupal.org/trademark

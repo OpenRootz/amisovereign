@@ -12,6 +12,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-05"
+  sources:
+    - url: https://www.logmein.com/blog/2026-resolve-rescue-ai-features
+      updated_at: 2026-12-21
 notes: "Remote access product of GoTo, the company formerly named LogMeIn. The cited sources name no storage location or hosting provider for it."
 sources:
   - url: https://www.goto.com/company/legal/privacy

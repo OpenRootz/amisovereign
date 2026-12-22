@@ -15,6 +15,12 @@ license: MIT
 self_hostable: true
 data_export: unknown
 related: [gitlab-com]
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://gitlab.com/gitlab-org/gitlab
+      updated_at: 2026-12-21
 notes: The repository is MIT-licensed for the core (Community Edition). Directories marked as enterprise (ee/) are under a proprietary licence, so the Enterprise Edition is not fully open source.
 sources:
   - url: https://gitlab.com/gitlab-org/gitlab/-/blob/master/LICENSE

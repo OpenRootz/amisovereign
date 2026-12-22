@@ -247,6 +247,22 @@ const stats = [
             <input type="checkbox" name="fresh" /> Checked in the last {STALE_MONTHS} months
           </label>
         </fieldset>
+        <fieldset>
+          <legend>Maintenance</legend>
+          <label class="opt">
+            <input type="radio" name="status" value="" checked /> Everything
+          </label>
+          <label class="opt">
+            <input type="radio" name="status" value="maintained" /> Hide discontinued or about to end
+          </label>
+          <label class="opt">
+            <input type="radio" name="status" value="ending" /> Only discontinued or about to end
+          </label>
+          <label class="opt">
+            <input type="radio" name="status" value="quiet" /> Only without a recent update
+          </label>
+          <p class="filters-note">Not recorded for most tools, so one without a mark may still have ended.</p>
+        </fieldset>
         <fieldset class="perspective-checks">
           <legend>For my perspective</legend>
           <label class="opt">

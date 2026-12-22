@@ -13,6 +13,12 @@ open_source: full
 license: AGPL-3.0
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/pentacent/keila
+      updated_at: 2026-12-21
 notes: "The hosted version at keila.io is described as 'Hosted in the EU' with no country named, so hosting is not recorded. Sub-processors are not documented."
 sources:
   - url: https://www.keila.io/legal

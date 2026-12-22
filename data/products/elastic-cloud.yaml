@@ -45,6 +45,12 @@ assurance:
     sources:
       - url: https://www.fedramp.gov/marketplace/products/FR2523939103/
         updated_at: 2026-12-20
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/elastic/elasticsearch
+      updated_at: 2026-12-21
 notes: "Customers choose the region on AWS, GCP or Azure; countries derived from the regions page (approximate, a few such as Spain, Poland, UAE may be missing). Elasticsearch core is available under AGPL, but the cloud service is proprietary."
 sources:
   - url: https://www.elastic.co/agreements/external_subprocessors
