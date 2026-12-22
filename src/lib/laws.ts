@@ -4,6 +4,7 @@ import { pageGraph } from './agents.ts';
 import { citation } from './cite.ts';
 import { newestCheck } from './freshness.ts';
 import { reachesByLaw } from './graph.ts';
+import { isDataRoute } from './law-filter.ts';
 import { loadDataset } from './load.ts';
 import { markdownFooter, markdownPath, md } from './markdown.ts';
 import type { Dataset, Law, ProductView, Reach } from './types.ts';
@@ -129,7 +130,7 @@ export function lawCounts(tools: LawTool[]) {
 export const lawPath = (id: string, category?: string) => `/laws/${id}/${category ? `?cat=${category}` : ''}`;
 
 /** Does a confirmed path reach the tool's data? The figures on the category pages count these tools. */
-export const reachesData = (t: LawTool) => t.route !== 'software' && t.route !== 'possible';
+export const reachesData = (t: LawTool) => isDataRoute(t.route);
 
 export const TRIGGER_TEXT: Record<Law['triggers'][number], string> = {
   control: 'organisations based in or owned from this jurisdiction, wherever the data is',
