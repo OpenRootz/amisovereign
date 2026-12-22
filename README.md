@@ -60,7 +60,8 @@ sources only point to are marked as presumed and never count as fact.
   tools it runs or owns and the tools that use it as a provider (`src/lib/companies.ts`).
 - **Laws**: the laws that let a government compel access to data, whom they reach (`control` or `location`
   triggers) and whether they count as foreign from your perspective; one page per law with the tools it can reach,
-  the path that leads to each and whether content or only metadata is exposed.
+  the path that leads to each and whether content or only metadata is exposed. The tools can be filtered by category
+  and by the list saved on "Check my tools" (`src/lib/law-filter.ts`).
 - **Sanctions**: organisations on sanctions and restriction lists, grouped by the tools they affect.
 - **Check my tools**: one report on all the tools you use, put together in the browser. The list of tools is never
   sent anywhere; it can be saved in the browser or shared as a link. A saved list shows which records changed since your

@@ -119,7 +119,7 @@ const categories = ds.categoryGroups
         {categories.map((g) => (
           <optgroup label={g.name}>
             {g.items.map((c) => (
-              <option value={c.id}>
+              <option value={c.id} data-name={c.name}>
                 {c.name} ({c.n})
               </option>
             ))}
@@ -127,6 +127,12 @@ const categories = ds.categoryGroups
         ))}
       </select>
     </div>
+    <label id="law-mine-control" class="law-mine" hidden>
+      <input id="law-mine" type="checkbox" autocomplete="off" /> Only my tools
+    </label>
+    <span id="law-mine-hint" class="small muted" hidden>
+      To see only your tools, save a list on <a href="/check/">Check my tools</a>.
+    </span>
     <span id="law-status" class="small muted" role="status"></span>
     <a id="law-category-page" class="small" href="/categories/" hidden>
       About this category
@@ -141,7 +147,7 @@ const categories = ds.categoryGroups
       <p class="sx-intro">{s.intro}</p>
       <ul class="law-tools">
         {s.tools.map((t) => (
-          <li data-c={t.categories.join(' ')}>
+          <li data-id={t.id} data-c={t.categories.join(' ')}>
             <a href={`/products/${t.id}/`}>{t.name}</a>
             <span>
               {t.path}
@@ -197,6 +203,13 @@ const categories = ds.categoryGroups
   .law-filter label {
     font-weight: 550;
   }
+  .law-mine {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    min-height: 44px;
+    cursor: pointer;
+  }
   .law-filter .select-wrap,
   .law-filter select {
     max-width: 100%;
@@ -225,7 +238,7 @@ const categories = ds.categoryGroups
   .law-tools > li[hidden] {
     display: none;
   }
-  /* Long lists start short; the button, or a category, shows the rest. */
+  /* Long lists start short; the button, or a filter, shows the rest. */
   [data-js] .law-tools:not([data-all]) > li:nth-child(n + 41) {
     display: none;
   }
@@ -271,49 +284,65 @@ const categories = ds.categoryGroups
 </style>
 
 <script>
-  /** Rows shown before "Show all", as in the style above. */
-  const FIRST = 40;
+  import { categoryCounts, filterLaw, filterStatus, FIRST, type LawFilter } from '../../lib/law-filter.ts';
+  import type { Route } from '../../lib/laws.ts';
+  import { loadTools, TOOLS_KEY } from '../../lib/tool-list.ts';
+
   const select = document.querySelector<HTMLSelectElement>('#law-category')!;
+  const onlyMine = document.querySelector<HTMLInputElement>('#law-mine')!;
+  const mineControl = document.querySelector<HTMLElement>('#law-mine-control')!;
+  const mineHint = document.querySelector<HTMLElement>('#law-mine-hint')!;
   const categoryPage = document.querySelector<HTMLAnchorElement>('#law-category-page')!;
   const status = document.querySelector<HTMLElement>('#law-status')!;
-  const sections = [...document.querySelectorAll<HTMLElement>('.law-route')].map((el) => ({
-    el,
-    list: el.querySelector<HTMLElement>('.law-tools')!,
-    rows: [...el.querySelectorAll<HTMLElement>('.law-tools > li')],
-    more: el.querySelector<HTMLButtonElement>('.law-all')!,
-    counts: document.querySelectorAll<HTMLElement>(
-      `.sx-nav [data-route="${el.dataset.route}"], .law-route[data-route="${el.dataset.route}"] .sx-count`,
-    ),
-    link: document.querySelector<HTMLElement>(`.sx-nav a[href="#${el.dataset.route}"]`)!,
-    expanded: false,
-  }));
+  const sections = [...document.querySelectorAll<HTMLElement>('.law-route')].map((el) => {
+    const items = [...el.querySelectorAll<HTMLElement>('.law-tools > li')];
+    return {
+      el,
+      route: el.dataset.route as Route,
+      list: el.querySelector<HTMLElement>('.law-tools')!,
+      items,
+      rows: items.map((li) => ({ id: li.dataset.id!, categories: li.dataset.c!.split(' ') })),
+      more: el.querySelector<HTMLButtonElement>('.law-all')!,
+      counts: document.querySelectorAll<HTMLElement>(
+        `.sx-nav [data-route="${el.dataset.route}"], .law-route[data-route="${el.dataset.route}"] .sx-count`,
+      ),
+      link: document.querySelector<HTMLElement>(`.sx-nav a[href="#${el.dataset.route}"]`)!,
+      expanded: false,
+    };
+  });
+
+  /** The list saved on /check/, or null if there is none. */
+  let saved: ReadonlySet<string> | null = null;
 
   function apply() {
-    const category = select.value;
-    let total = 0;
-    /** Tools whose data a confirmed path reaches: the figure on the category page. */
-    let data = 0;
-    for (const s of sections) {
-      let shown = 0;
-      for (const row of s.rows) {
-        row.hidden = category !== '' && !row.dataset.c!.split(' ').includes(category);
-        if (!row.hidden) shown++;
-      }
-      total += shown;
-      if (s.el.dataset.route !== 'software' && s.el.dataset.route !== 'possible') data += shown;
-      const all = category !== '' || s.expanded || s.rows.length <= FIRST;
-      s.list.toggleAttribute('data-all', all);
-      s.more.hidden = all;
+    const filter: LawFilter = { category: select.value, mine: onlyMine.checked ? saved : null };
+    const result = filterLaw(sections, filter);
+    sections.forEach((s, i) => {
+      const { matches, shown, whole } = result.sections[i]!;
+      s.items.forEach((li, j) => (li.hidden = !matches[j]));
+      s.list.toggleAttribute('data-all', whole);
+      s.more.hidden = whole;
       s.counts.forEach((c) => (c.textContent = String(shown)));
       s.el.hidden = s.link.hidden = shown === 0;
-    }
-    const tools = `${total} ${total === 1 ? 'tool' : 'tools'} in this category`;
-    status.textContent = !category ? '' : data < total ? `${tools}, ${data} with data in reach` : tools;
-    categoryPage.hidden = !category;
-    categoryPage.setAttribute('href', `/categories/${category ? `${category}/` : ''}`);
+    });
+    const perCategory = categoryCounts(sections, filter.mine);
+    for (const o of select.options) if (o.value) o.textContent = `${o.dataset.name} (${perCategory.get(o.value) ?? 0})`;
+    status.textContent = filterStatus(result, filter);
+    categoryPage.hidden = !filter.category;
+    categoryPage.setAttribute('href', `/categories/${filter.category ? `${filter.category}/` : ''}`);
   }
 
-  /** Keeps the category in the address, so a filtered list can be shared. */
+  /** Offers the filter by the visitor's own tools only if they saved a list. */
+  function readSaved() {
+    const tools = loadTools()?.tools ?? [];
+    saved = tools.length > 0 ? new Set(tools) : null;
+    if (!saved) onlyMine.checked = false;
+    mineControl.hidden = !saved;
+    mineHint.hidden = !!saved;
+    apply();
+  }
+
+  /** Keeps the category in the address, so a filtered list can be shared. The visitor's tools never go there. */
   function remember() {
     const url = new URL(location.href);
     if (select.value) url.searchParams.set('cat', select.value);
@@ -325,16 +354,24 @@ const categories = ds.categoryGroups
     apply();
     remember();
   });
+  onlyMine.addEventListener('change', apply);
+  // The list was saved, changed or deleted: in another tab, or before the back button brought this page back as it was.
+  window.addEventListener('storage', (e) => {
+    if (e.key === TOOLS_KEY || e.key === null) readSaved();
+  });
+  window.addEventListener('pageshow', (e) => {
+    if (e.persisted) readSaved();
+  });
   // Picking a perspective rewrites the address.
   document.addEventListener('perspective-chosen', remember);
   for (const s of sections)
     s.more.addEventListener('click', () => {
       s.expanded = true;
       apply();
-      s.rows[FIRST]?.querySelector('a')?.focus();
+      s.items[FIRST]?.querySelector('a')?.focus();
     });
 
   const asked = new URLSearchParams(location.search).get('cat');
   if (asked && [...select.options].some((o) => o.value === asked)) select.value = asked;
-  apply();
+  readSaved();
 </script>
