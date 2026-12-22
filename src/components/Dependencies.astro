@@ -1,0 +1,55 @@
+---
+// Infrastructure and sub-processors of a tool, with the data each can access.
+import { companyPath } from '../lib/companies.ts';
+import { loadDataset } from '../lib/load.ts';
+import type { Product } from '../lib/types.ts';
+import Cc from './Cc.astro';
+
+interface Props {
+  product: Product;
+}
+const { product } = Astro.props;
+const ds = loadDataset();
+const ROLE: Record<string, string> = {
+  hosting: 'Hosting',
+  cdn: 'CDN',
+  dns: 'DNS',
+  'email-delivery': 'Email delivery',
+  payments: 'Payments',
+  analytics: 'Analytics',
+  support: 'Support',
+  ai: 'AI',
+  sync: 'Sync',
+  development: 'Development',
+  other: 'Other',
+};
+---
+
+<section aria-labelledby="deps" class="block">
+  <h2 id="deps">Infrastructure &amp; sub-processors</h2>
+  {product.dependencies.length === 0 && <p class="muted">None documented.</p>}
+  {product.dependencies.length > 0 && (
+    <ul class="deps">
+      {product.dependencies.map((d) => {
+        const o = ds.orgs[d.org];
+        return (
+          <li>
+            <span class="dep-role">{ROLE[d.role] ?? d.role}</span>
+            <span class="dep-org">
+              <Cc code={o?.country} /> {o && !companyPath(o.id) && o.name}
+              {o && companyPath(o.id) && (
+                <a href={companyPath(o.id)} title={`All tools that use ${o.name}`}>
+                  {o.name}
+                </a>
+              )}
+            </span>
+            <span class:list={['dep-data', `dep-${d.data}`]}>
+              {d.data === 'none' ? 'no data access' : `access: ${d.data}`}
+            </span>
+            {d.notes && <p class="muted small dep-notes">{d.notes}</p>}
+          </li>
+        );
+      })}
+    </ul>
+  )}
+</section>

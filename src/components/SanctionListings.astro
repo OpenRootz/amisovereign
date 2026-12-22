@@ -1,0 +1,44 @@
+---
+// Sanctions and restriction lists that name the operator, its owners or a provider. Nothing without a listing.
+import type { SanctionHit } from '../lib/types.ts';
+import Cc from './Cc.astro';
+
+interface Props {
+  sanctions: SanctionHit[];
+}
+const { sanctions } = Astro.props;
+---
+
+{sanctions.length > 0 && (
+  <section aria-labelledby="sanctions" class="block">
+    <h2 id="sanctions">
+      {sanctions.some((h) => h.kind === 'restriction')
+        ? sanctions.some((h) => h.kind !== 'restriction')
+          ? 'Sanctions and restrictions'
+          : 'Restrictions'
+        : 'Sanctions'}
+    </h2>
+    <ul class="reaches">
+      {sanctions.map((h) => (
+        <li
+          class="reach"
+          data-reach-jurisdiction={h.global ? 'UN' : h.jurisdiction}
+          data-global={h.global ? 'true' : undefined}
+          data-kind={h.kind === 'restriction' ? 'restriction' : 'sanction'}
+        >
+          <div class="reach-head">
+            <a class="reach-law" href={`/sanctions/#${h.regime}`}>
+              {h.regimeName}
+            </a>
+            <span class="trust-tag" />
+          </div>
+          <p class="reach-meta">
+            <Cc code={h.org.country} /> {h.org.name} · {h.presumed ? `presumed ${h.role} (not confirmed)` : h.role}
+            {h.since && <> · since {h.since}</>}
+          </p>
+          {h.program && <p class="muted small">{h.program}</p>}
+        </li>
+      ))}
+    </ul>
+  </section>
+)}

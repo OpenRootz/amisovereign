@@ -1,0 +1,73 @@
+---
+// "At a glance" beside a tool page: data location, encryption, export, licence and last known update.
+import { formatDate } from '../lib/freshness.ts';
+import { OPEN_SOURCE_LABELS, youHost } from '../lib/kind.ts';
+import { formatPartial } from '../lib/maintenance.ts';
+import type { Product } from '../lib/types.ts';
+import Cc from './Cc.astro';
+
+interface Props {
+  product: Product;
+}
+const { product } = Astro.props;
+const EXPORT = { 'open-format': 'Open formats', proprietary: 'Proprietary format', none: 'None', unknown: 'Unknown' };
+const ENCRYPTION = {
+  e2e: 'End-to-end encrypted',
+  'zero-access': 'Zero-access encryption (provider cannot read stored content)',
+  'at-rest': 'Encrypted at rest (provider holds the keys)',
+  transport: 'Encrypted in transit only',
+  unknown: 'Unknown',
+};
+---
+
+<section class="side-card" aria-labelledby="glance">
+  <h2 id="glance">At a glance</h2>
+  <dl class="glance">
+    <dt>Data stored in</dt>
+    <dd>
+      {youHost(product) ? (
+        'Wherever you host it'
+      ) : product.hosting.length ? (
+        <>
+          {product.hosting_mode === 'customer-choice' && <span class="muted small">You choose from:</span>}
+          <span class="flag-list">
+            {product.hosting.map((c) => (
+              <Cc code={c} label />
+            ))}
+          </span>
+        </>
+      ) : (
+        <span class="muted">Not documented</span>
+      )}
+    </dd>
+    <dt>Encryption</dt>
+    <dd>{ENCRYPTION[product.encryption]}</dd>
+    <dt>Self-hostable</dt>
+    <dd>{product.self_hostable ? 'Yes' : 'No'}</dd>
+    <dt>Data export</dt>
+    <dd>{EXPORT[product.data_export]}</dd>
+    <dt>Licence</dt>
+    <dd>
+      {OPEN_SOURCE_LABELS[product.open_source]}
+      {product.license && ` (${product.license})`}
+    </dd>
+    {product.maintenance?.last_update && (
+      <>
+        <dt>Last known update</dt>
+        <dd>
+          {formatPartial(product.maintenance.last_update)}
+          {product.maintenance.status === 'active' &&
+            product.maintenance.sources.map((s) => (
+              <>
+                {' '}
+                <a class="small" href={s.url} rel="noopener">
+                  Source
+                </a>
+                {s.updated_at && <span class="muted small">, checked {formatDate(s.updated_at)}</span>}
+              </>
+            ))}
+        </dd>
+      </>
+    )}
+  </dl>
+</section>

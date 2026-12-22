@@ -1,0 +1,72 @@
+---
+// The operator or developer and everyone who owns it, each with its direct owners.
+import { companyPath } from '../lib/companies.ts';
+import { loadDataset } from '../lib/load.ts';
+import type { ProductView } from '../lib/types.ts';
+import Cc from './Cc.astro';
+
+interface Props {
+  view: ProductView;
+}
+const { view } = Astro.props;
+const { product, chain } = view;
+const ds = loadDataset();
+const country = (c?: string) => (c ? (ds.countries[c] ?? c) : 'country not documented');
+---
+
+<section aria-labelledby="ownership" class="block">
+  <h2 id="ownership">Ownership</h2>
+  {chain.length === 0 && <p class="muted">No source names a company or organisation behind this tool.</p>}
+  <ol class="owner-tree">
+    {chain.map((o, i) => (
+      <li class:list={['owner', { 'owner-top': (o.owners ?? []).filter((l) => l.control !== false).length === 0 }]}>
+        <div class="owner-card">
+          <Cc code={o.country} size="lg" />
+          <div>
+            <strong>{companyPath(o.id) ? <a href={companyPath(o.id)}>{o.name}</a> : o.name}</strong>
+            <span class="muted small">
+              {country(o.country)}
+              {o.kind && <> · {o.kind}</>}
+              {i === 0 && <> · {product.kind === 'software' ? 'developer' : 'operator'}</>}
+            </span>
+          </div>
+        </div>
+        {o.notes && <p class="muted small owner-notes">{o.notes}</p>}
+        {(o.owners ?? []).length > 0 && (
+          <ul class="owner-links">
+            {(o.owners ?? []).map((link) => (
+              <li class:list={{ minority: link.control === false, presumed: link.certainty === 'presumed' }}>
+                <span class="rel">
+                  {link.control === false
+                    ? 'minority stake'
+                    : link.certainty === 'presumed'
+                      ? 'presumably controlled by'
+                      : 'controlled by'}
+                </span>
+                <Cc code={ds.orgs[link.org]?.country} /> {ds.orgs[link.org]?.name ?? link.org}
+                {link.share && <span class="muted small"> · {link.share}</span>}
+                {link.certainty === 'presumed' && (
+                  <span class="presumed-tag small">
+                    {' '}
+                    · not confirmed
+                    {(link.sources ?? []).map((src, k) => (
+                      <>
+                        {' '}
+                        <a href={src.url} rel="noopener nofollow">
+                          [{k + 1}]
+                        </a>
+                      </>
+                    ))}
+                  </span>
+                )}
+              </li>
+            ))}
+          </ul>
+        )}
+      </li>
+    ))}
+  </ol>
+  {chain.at(-1) && (chain.at(-1)!.owners ?? []).length === 0 && (
+    <p class="muted small">No company that controls it is documented.</p>
+  )}
+</section>

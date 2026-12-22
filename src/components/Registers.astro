@@ -1,0 +1,146 @@
+---
+// "Official registers": entries by scheme. src/lib/registers-client.ts shows those of the visitor's own authorities first.
+import { formatDate } from '../lib/freshness.ts';
+import { levelMeter, levelScale } from '../lib/levels.ts';
+import { loadDataset } from '../lib/load.ts';
+import type { Product } from '../lib/types.ts';
+import Cc from './Cc.astro';
+
+interface Props {
+  product: Product;
+}
+const { product } = Astro.props;
+const SCOPE = {
+  product: undefined,
+  edition: 'Covers a separate edition, not the standard product.',
+  part: 'Covers only part of what is offered under this name.',
+};
+// Register entries by scheme, so that a provider with several listed services names the scheme once.
+const registers = Object.values(loadDataset().assuranceSchemes)
+  .map((scheme) => ({ scheme, entries: (product.assurance ?? []).filter((a) => a.scheme === scheme.id) }))
+  .filter((g) => g.entries.length > 0);
+---
+
+{registers.length > 0 && (
+  <section aria-labelledby="registers" class="block">
+    <h2 id="registers">Official registers</h2>
+    <p class="muted small">
+      Entries in public registers of assessed or certified services. They do not change the verdicts: most such schemes
+      check security, not who controls a service. Levels can be compared only within one register. A scheme without a
+      register says so in its entry.
+    </p>
+    <ul class="registers" id="register-list">
+      {registers.map(({ scheme, entries }) => (
+        <li data-jurisdiction={scheme.jurisdiction}>
+          <details>
+            <summary>
+              <Cc code={scheme.jurisdiction} />
+              <strong>{scheme.name}</strong>{' '}
+              <span class="muted small">
+                {entries.length} {entries.length === 1 ? 'entry' : 'entries'}
+              </span>{' '}
+              <Fragment
+                set:html={levelMeter(
+                  entries.flatMap((a) => a.level ?? []),
+                  scheme,
+                )}
+              />
+              {scheme.status && <span class="level-meter">· {scheme.status}</span>}
+              {scheme.ranked === false && entries.some((a) => a.level) && (
+                <span class="level-meter">· {[...new Set(entries.flatMap((a) => a.level ?? []))].join(', ')}</span>
+              )}
+            </summary>
+            <p>{scheme.means}</p>
+            {scheme.no_register && <p class="small">{scheme.no_register}</p>}
+            <p class="muted small">
+              {scheme.issuer}
+              {scheme.levels ? `. ${levelScale(scheme)}` : '. No levels: a service is listed or not.'}
+            </p>
+            <ul class="register-entries">
+              {entries.map((a) => (
+                <li>
+                  <p class="register-service">
+                    {a.service}
+                    {a.level && (
+                      <>
+                        {` · ${a.level} `}
+                        <Fragment set:html={levelMeter([a.level], scheme)} />
+                      </>
+                    )}
+                    {!a.level && scheme.levels && ' · type not stated'}
+                  </p>
+                  {SCOPE[a.scope] && <p class="small">{SCOPE[a.scope]}</p>}
+                  {a.audited && (
+                    <p class="small">
+                      {a.audited.from ? (
+                        <>
+                          Audited period <time datetime={a.audited.from}>{formatDate(a.audited.from)}</time> to{' '}
+                          <time datetime={a.audited.to}>{formatDate(a.audited.to)}</time>
+                        </>
+                      ) : (
+                        <>
+                          Audited on <time datetime={a.audited.to}>{formatDate(a.audited.to)}</time>
+                        </>
+                      )}
+                      {a.audited.report && (
+                        <>
+                          , report of <time datetime={a.audited.report}>{formatDate(a.audited.report)}</time>
+                        </>
+                      )}
+                      .
+                    </p>
+                  )}
+                  {!a.audited && scheme.no_register && <p class="small">Audited period not stated.</p>}
+                  <p class="muted small">
+                    {a.since && (
+                      <>
+                        From <time datetime={a.since}>{formatDate(a.since)}</time>{' '}
+                      </>
+                    )}
+                    {a.until && (
+                      <>
+                        {a.since ? 'to' : 'Until'} <time datetime={a.until}>{formatDate(a.until)}</time>
+                        {a.renewal_pending ? (
+                          ', valid beyond that while a renewal is decided'
+                        ) : (
+                          <strong class="register-ended" data-until={a.until} hidden>
+                            {' '}
+                            (this date has passed)
+                          </strong>
+                        )}{' '}
+                      </>
+                    )}
+                    {(a.since || a.until) && '· '}
+                    {a.sources.map((src, i) => (
+                      <>
+                        {i > 0 && ' · '}
+                        <a href={src.url} rel="noopener">
+                          Source
+                        </a>
+                        {a.reference && `, no. ${a.reference}`}
+                        {src.updated_at && (
+                          <>
+                            , checked <time datetime={src.updated_at}>{formatDate(src.updated_at)}</time>
+                          </>
+                        )}
+                      </>
+                    ))}
+                  </p>
+                </li>
+              ))}
+            </ul>
+          </details>
+        </li>
+      ))}
+    </ul>
+    <p class="registers-other muted small" data-md="skip" hidden>
+      <span></span> <button type="button" aria-controls="register-list"></button>
+    </p>
+  </section>
+)}
+
+{registers.length === 0 && product.kind === 'service' && (
+  <p class="muted small">
+    No entry recorded in <a href="/about/#registers">official registers</a> of assessed or certified services.
+  </p>
+)}
