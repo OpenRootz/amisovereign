@@ -13,6 +13,12 @@ open_source: none
 self_hostable: false
 data_export: unknown
 dependencies: []
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://apps.apple.com/app/id452186370
+      updated_at: 2026-12-22
 notes: "Available only in Chinese per Wikipedia. Map data comes from NavInfo, MapKing, HERE, LocalKing and OpenStreetMap (Wikipedia, cited as community-edited). The map.baidu.com page shows no storage or privacy statement and no Baidu Maps sub-processor list exists; a third-party vendor's sub-processor page naming Baidu does not describe Baidu Maps hosting. Hosting is not recorded."
 sources:
   - url: https://apps.apple.com/app/id452186370

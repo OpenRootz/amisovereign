@@ -30,6 +30,12 @@ open_source: none
 license: BUSL-1.1
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/forwardemail/forwardemail.net
+      updated_at: 2026-12-22
 notes: "Operator from the terms and footer (Forward Email LLC). Governing law Delaware; country set to US from that, not from a registered-office statement. The GitHub repository describes the service as '100% open-source' and states its licence as BUSL-1.1 AND MPL-2.0 (Forward Email LLC). The webmail, desktop and mobile apps repository is licensed under the Business Source License 1.1 as well; the Business Source Licence is not an open-source licence, so the service and its apps are not treated as open source. Owner is not named (founding team per About page). The DPA lists DataPacket, DigitalOcean and Vultr as hosting providers and Cloudflare for DNS, networking and security. The privacy page says mailboxes are on an encrypted disk and backups are stored on Cloudflare R2. The 'Email Hosting in Europe' landing page claims 'secure data residency within the EU' without a country. The same stack can be self-hosted with Docker, following the vendor's setup guide."
 sources:
   - url: https://forwardemail.net/en/privacy

@@ -31,6 +31,12 @@ open_source: none
 license: PolyForm-Noncommercial-1.0.0
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/PrivateCaptcha/PrivateCaptcha
+      updated_at: 2026-12-22
 notes: "The end-user privacy policy says all usage data is always stored within the EU. The DPA names BunnyWay, Hetzner, Scaleway and Lettermint as sub-processors; Lettermint handles email for the customer portal only. The DPA names no data centre or country for storage."
 sources:
   - url: https://privatecaptcha.com/legal/privacy-end-user

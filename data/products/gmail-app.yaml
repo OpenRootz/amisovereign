@@ -21,6 +21,12 @@ encryption: transport
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://apps.apple.com/gb/app/gmail/id422689480
+      updated_at: 2026-12-22
 notes: Gmailify (Android) links Yahoo and Outlook accounts to Gmail spam filtering; it is set up in the app and then shows on the web too. Mail for linked accounts is still held by those providers.
 sources:
   - url: https://apps.apple.com/gb/app/gmail/id422689480

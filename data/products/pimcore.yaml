@@ -13,6 +13,12 @@ open_source: none
 license: "Pimcore Open Core License (POCL)"
 self_hostable: true
 data_export: open-format
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/pimcore/pimcore
+      updated_at: 2026-12-22
 notes: "The Pimcore repository is licensed under the Pimcore Open Core License, which covers software whose source code is public but which is not licensed as open source; free production use is limited to organisations with global revenue up to EUR 5 million. Pimcore GmbH sells enterprise add-ons and support."
 sources:
   - url: https://pimcore.com/en/about/imprint?hsLang=en

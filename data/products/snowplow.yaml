@@ -18,6 +18,12 @@ open_source: none
 license: Snowplow Limited Use License Agreement 1.1
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://github.com/snowplow/enrich
+      updated_at: 2026-12-22
 notes: 'Cloud deployments use AWS with a customer-selected region; the sub-processor list at snowplow.io/subprocessors names AWS for "Hosting and storage systems" with location "Selected by customer" and gives no default region or country list. The DPA limits the customer choice to the UK or EEA without naming countries. The Snowflake/Databricks help articles concern the customer''s own warehouse, not Snowplow hosting. Since 8 January 2024 the core pipeline is released under the Snowplow Limited Use License Agreement (Non-Production or Non-Commercial Use only, no Competing Use), so it is source-available, not open source; earlier versions were Apache-2.0 and the repository README lists Apache-2.0. Support entities in the UK, US and Australia see support data. No countries can be set, so hosting is not recorded.'
 sources:
   - url: https://snowplow.io/subprocessors

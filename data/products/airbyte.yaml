@@ -15,6 +15,12 @@ license: Elastic-2.0
 self_hostable: true
 data_export: unknown
 related: [airbyte-cloud]
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/airbytehq/airbyte
+      updated_at: 2026-12-22
 notes: "The repository LICENSE file is the Elastic License 2.0, which is not an open-source licence; the README says Airbyte Enterprise adds security features on top of Airbyte open-source and that the project is available self-hosted and as Cloud."
 sources:
   - url: https://airbyte.com/security
