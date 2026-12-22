@@ -12,6 +12,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://docs.snipcart.com/v3/release-notes
+      updated_at: 2026-12-22
 notes: "Acquired by Duda (2021 per BetaKit and a secondary source) and still offered as its own product. Neither the homepage nor the terms of service state a storage location. Hosting is not recorded."
 sources:
   - url: https://snipcart.com

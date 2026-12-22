@@ -13,6 +13,12 @@ encryption: unknown
 open_source: none
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-02"
+  sources:
+    - url: https://3dswym.3dexperience.3ds.com/post/geovia-user-community/geovia-surpac-2026-release-refresh-1_egpg5SEGQcic7XAl9LmHTg
+      updated_at: 2026-12-22
 notes: 'Installed software with a cloud connection option ("Connecting Surpac to the Cloud"); deployment details are not documented. Acquired via Gemcom Software (2012 deal, completed 2013).'
 sources:
   - url: https://www.3ds.com/products/geovia

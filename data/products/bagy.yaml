@@ -12,6 +12,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-09"
+  sources:
+    - url: https://www.bagy.com.br/novidades
+      updated_at: 2026-12-22
 notes: "Locaweb (now LWSA) bought 100 percent of Bagy in 2021 per press. The Bagy terms of use name BAGY SOLUÇÕES DE COMÉRCIO DIGITAL LTDA (CNPJ 27.357.470/0001-63, Belo Horizonte) as a contracting party, which joined the LWSA S/A - TRAY portfolio. The LWSA group policy says data may go to service providers abroad, including cloud providers, and Locaweb's data-centre claim is not tied to Bagy. No sub-processor list is published. Hosting is not recorded."
 sources:
   - url: https://bagy.com.br/contratos-politicas

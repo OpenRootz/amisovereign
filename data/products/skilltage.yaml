@@ -27,6 +27,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://skilltage.com/en/changelog
+      updated_at: 2026-12-22
 notes: "Current sub-processor list gives Supabase Central EU (Frankfurt) for the database, AWS eu-central-1 as primary application region, and Cloudflare R2 in the EU jurisdiction for candidate files. OpenAI processes CV content for AI features with API retention up to 30 days."
 sources:
   - url: https://skilltage.com/en/privacy

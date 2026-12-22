@@ -13,6 +13,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://www.ecert.gov.hk/news/press/menu_c.html
+      updated_at: 2026-12-22
 notes: "Government service; the operator's ownership record is incomplete. The e-Cert privacy pages state no storage location or hosting provider. The e-Cert CPS only refers to a subcontractor appendix (Appendix G). Hosting is not recorded."
 sources:
   - url: https://www.ecert.gov.hk/en/index.html

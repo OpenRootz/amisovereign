@@ -1,18 +1,24 @@
 id: sitejabber
-name: Sitejabber
-brands: [SmartCustomer]
+name: SmartCustomer
+brands: [Sitejabber]
 categories: [reviews]
 types: [customer-reviews, review-portals]
 kind: service
 operator: ggl-projects-inc
-website: https://www.sitejabber.com
-description: Consumer review site and review collection tools for businesses; the site now also uses the SmartCustomer name.
+website: https://www.smartcustomer.com
+description: Consumer review site and review collection tools for businesses; named Sitejabber until March 2026.
 hosting: []
 dependencies: []
 encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-03"
+  sources:
+    - url: https://www.smartcustomer.com/resources/smart-customer-a-new-name
+      updated_at: 2026-12-22
 notes: The terms say users from outside the United States consent to transfer and processing of personal data in the United States.
 sources:
   - url: https://www.smartcustomer.com/terms
@@ -21,3 +27,5 @@ sources:
     updated_at: "2026-12-17"
   - url: https://www.smartcustomer.com/privacy/preview
     updated_at: 2026-12-19
+  - url: https://www.smartcustomer.com/resources/smart-customer-a-new-name
+    updated_at: 2026-12-22

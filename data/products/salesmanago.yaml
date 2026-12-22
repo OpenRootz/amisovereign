@@ -1,19 +1,25 @@
 id: salesmanago
-name: SALESmanago
-brands: [Manago AI]
+name: Manago AI
+brands: [SALESmanago]
 categories: [marketing]
 types: [marketing-automation, customer-engagement]
 kind: service
 operator: benhauer-sp-z-oo
-website: https://www.salesmanago.com
-description: Marketing automation and customer engagement platform (rebranding to Manago AI).
+website: https://manago.ai
+description: Marketing automation and customer engagement platform; formerly SALESmanago.
 hosting: [PL]
 dependencies: []
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "GDPR page states data centres are located in Poland within the EEA and that data is not transferred outside the EEA except where tied to the customer's business. Www.salesmanago.com URLs now redirect to manago.ai. Sub-processors: Leadoo (FI, support), 360dialog (DE, WhatsApp only), Google Cloud (AI modules only); not listed as dependencies because they are not general hosting. The sub-processor page is a current list."
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://manago.ai/product-hub-updates
+      updated_at: 2026-12-22
+notes: "GDPR page states data centres are located in Poland within the EEA and that data is not transferred outside the EEA except where tied to the customer's business. Sub-processors: Leadoo (FI, support), 360dialog (DE, WhatsApp only), Google Cloud (AI modules only); not listed as dependencies because they are not general hosting. The sub-processor page is a current list."
 sources:
   - url: https://manago.ai/gdpr
     updated_at: 2026-12-01
@@ -21,3 +27,5 @@ sources:
     updated_at: 2026-12-01
   - url: https://www.salesmanago.com/marketing-automation/information-obligation.htm
     updated_at: 2026-12-19
+  - url: https://manago.ai/
+    updated_at: 2026-12-22

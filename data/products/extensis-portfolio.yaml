@@ -13,6 +13,12 @@ encryption: unknown
 open_source: none
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://www.portfoliodam.com/product
+      updated_at: 2026-12-22
 notes: "Portfolio runs on a server in the customer's network (physical or virtual) or in a private cloud instance the customer runs, for example on AWS, Azure or OVH. Axle AI acquired the product from Extensis, a Monotype company, in March 2026 and runs it through Portfolio DAM, LLC."
 sources:
   - url: https://www.portfoliodam.com/

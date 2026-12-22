@@ -1,11 +1,12 @@
 id: prowly
-name: Prowly
+name: Semrush AI PR Toolkit
+brands: [Prowly]
 categories: [social-media]
 types: [public-relations]
 kind: service
 operator: prowly-com-sp-z-o-o
 website: https://prowly.com
-description: Public relations software for press releases, media lists and media monitoring, part of Semrush.
+description: Public relations software for press releases, media lists and media monitoring, part of Semrush; formerly Prowly.
 hosting: []
 dependencies:
   - org: aws
@@ -30,3 +31,5 @@ sources:
     updated_at: 2026-12-01
   - url: https://www.prnewswire.com/news-releases/semrush-acquires-fast-growing-saas-pr-tech-company-prowly-301132366.html
     updated_at: 2026-12-01
+  - url: https://prowly.com/
+    updated_at: 2026-12-22

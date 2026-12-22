@@ -12,6 +12,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://www.histats.com/en/help.php?a=whats-new
+      updated_at: 2026-12-22
 notes: "Operator is uncertain: the Histats footer names Wisecode S.r.l. Unipersonale only, and no register confirms it. Italy is from the footer form and secondary sources. The privacy policy (at /?act=102) names no storage location for Histats data, only that Google Analytics data goes to a Google server in the USA. No Histats sub-processor list is published, so hosting is not recorded."
 sources:
   - url: https://www.histats.com/?act=102

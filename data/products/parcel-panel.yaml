@@ -1,12 +1,13 @@
 id: parcel-panel
-name: Parcel Panel
+name: CWILL Order Tracking
+brands: [ParcelPanel, Parcel Panel, ParcelWILL]
 categories: [shipping]
 types: [parcel-tracking]
 extends: [shopify]
 kind: service
 operator: cwill-inc
-website: https://parcelpanel.com
-description: Order-tracking app and tracking pages for Shopify e-commerce stores, operated by CWILL Inc.
+website: https://www.cwill.com/solutions/post-purchase/
+description: Order-tracking app and tracking pages for Shopify e-commerce stores, operated by CWILL Inc.; formerly ParcelPanel.
 hosting: []
 dependencies:
   - org: aws
@@ -27,9 +28,19 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://parcelpanel.canny.io/announcements
+      updated_at: 2026-12-22
 notes: "The CWILL privacy policy says CWILL 'may process, store, and transfer' personal data to the United States and names AWS and Google Cloud without regions. The 'may' wording is not treated as a hosting statement. The sub-processor list at trust.cwill.com/subprocessors (the parcelpanel.com list redirects there) names AWS for infrastructure and Google Workspace for email and document storage, each with a United States location column that is the sub-processor's location, not a hosting region. The policy's section on US state privacy rights adds no storage location. Hosting is not recorded. The policy is linked from parcelpanel.com via redirect."
 sources:
   - url: https://www.cwill.com/privacy-policy/
     updated_at: 2026-12-01
   - url: https://trust.cwill.com/subprocessors/
     updated_at: 2026-12-02
+  - url: https://www.cwill.com/solutions/post-purchase/
+    updated_at: 2026-12-22
+  - url: https://apps.shopify.com/parcelpanel
+    updated_at: 2026-12-22

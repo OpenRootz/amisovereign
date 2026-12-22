@@ -25,6 +25,12 @@ dependencies:
     sources:
       - url: https://www.komoot.com/privacy
         updated_at: 2026-12-20
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://www.komoot.com/whats-new
+      updated_at: 2026-12-22
 notes: "The privacy policy says all location data is processed exclusively on servers located in the EU. Amazon Web Services EMEA is named for the website; Zendesk handles support requests in the USA. Google reCAPTCHA and Vimeo also process data in the USA."
 sources:
   - url: https://www.komoot.com/privacy

@@ -12,6 +12,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://www.shoper.pl/learn/wsparcie/aktualizacja-5-26-72
+      updated_at: 2026-12-22
 notes: "Site links to a merger plan for Shoper and cyber_Folks, so the product may be merged into cyber_Folks. The privacy policy names no storage or hosting location for the shop; the only named locations are the US and Ireland for AI providers and the US for Google services. Regional hosts eu.app.shoper.pl and us.app.shoper.pl exist, but no statement ties them to data storage. Hosting is not recorded."
 sources:
   - url: https://www.shoper.pl/

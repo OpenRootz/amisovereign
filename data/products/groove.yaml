@@ -1,23 +1,25 @@
 id: groove
-name: Groove
-brands: [GrooveHQ]
+name: Helply
+brands: [Groove, GrooveHQ]
 categories: [support]
 types: [help-desk]
 kind: service
 operator: groove-networks-holding-inc
-website: https://www.groovehq.com
-description: Shared inbox and help desk for team email, run by Groove.
+website: https://helply.com
+description: Help desk and shared inbox for customer support, with optional AI agents; formerly Groove.
 hosting: [US]
-dependencies:
-  - org: aws
-    role: hosting
-    data: content
-    sources: [{ url: "https://www.groovehq.com/privacy", updated_at: 2026-12-02 }]
+dependencies: []
 encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: 'The product is now presented as Helply ("Helply, formerly Groove") at helply.com, which serves the Groove terms and privacy policy naming Groove Networks Holding, Inc. as provider. Privacy policy says Groove is hosted on AWS in the United States. A full sub-processor list is linked from the policy.'
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://helply.com/changelog
+      updated_at: 2026-12-22
+notes: "Groove was renamed Helply in 2026; its maker says existing accounts are being upgraded with their data. The Helply privacy policy names Groove Networks Holding, Inc., doing business as Helply, and says personal data is stored in databases hosted by third parties in the United States, without naming them. The older Groove service ran on AWS per its own privacy policy, which does not apply to Helply. Helply shares its list of subprocessors on request."
 sources:
   - url: https://www.groovehq.com/privacy
     updated_at: 2026-12-02
@@ -25,3 +27,9 @@ sources:
     updated_at: 2026-12-19
   - url: https://www.groovehq.com/shared-inbox
     updated_at: 2026-12-02
+  - url: https://helply.com/blog/groove-is-now-helply
+    updated_at: 2026-12-22
+  - url: https://helply.com/privacy
+    updated_at: 2026-12-22
+  - url: https://helply.com/security
+    updated_at: 2026-12-22

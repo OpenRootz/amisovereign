@@ -17,6 +17,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://wyllo.ai/wyllo-policies-allowlist-blocklist/
+      updated_at: 2026-12-22
 notes: "Renamed from NoFraud in March 2026. No sub-processor list is published. The privacy policy names only Google Analytics as a third-party service and gives no hosting country, only 'stored by us, our affiliates and other third parties', so hosting is not recorded. The security page says all systems are hosted in AWS (Amazon Web Services) with no region, so AWS is recorded as a hosting dependency."
 sources:
   - url: https://wyllo.ai/terms/
