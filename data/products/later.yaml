@@ -12,6 +12,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-02"
+  sources:
+    - url: https://later.com/blog/later-360/
+      updated_at: 2026-12-22
 notes: Privacy notice says personal information is stored in the USA and processed where Later operates; no cloud provider or sub-processor is named. Group companies named in the notice include MyFavoriteThings, Inc. (Mavely). Later acquired Mavely in January 2025.
 sources:
   - url: https://later.com/privacy/

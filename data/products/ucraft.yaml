@@ -4,7 +4,7 @@ categories: [site-builders]
 types: [site-builder]
 kind: service
 operator: soft-construct-llc
-website: https://www.ucraft.com
+website: https://www.ucraft.net
 description: Website builder.
 hosting: []
 dependencies: []
@@ -20,3 +20,5 @@ sources:
     updated_at: 2026-12-19
   - url: https://www.ucraft.net/about-company
     updated_at: "2026-12-17"
+  - url: https://www.ucraft.net/
+    updated_at: 2026-12-22

@@ -17,6 +17,12 @@ encryption: at-rest
 open_source: none
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://gitana.io/release-notes
+      updated_at: 2026-12-22
 notes: "The security page says services and data are hosted in Amazon Web Services facilities in Virginia (US) or Frankfurt (EU). It does not say whether customers can choose the region. Self-managed deployments run on the customer's own infrastructure."
 sources:
   - url: https://gitana.io/security

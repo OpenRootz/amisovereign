@@ -4,7 +4,7 @@ categories: [scheduling]
 types: [time-tracking]
 kind: service
 operator: timely-as
-website: https://memory.ai/timely
+website: https://www.timely.com
 description: Automatic time tracking and timesheets for professional services teams.
 hosting: [IE]
 dependencies:
@@ -16,6 +16,12 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://www.timely.com/changelog/
+      updated_at: 2026-12-22
 notes: "The privacy page says data is stored in AWS data centers in Ireland; the security page says Timely is built on AWS using EU-based data centres. ISO 27001 certified. Operator Timely AS, Oslo."
 sources:
   - url: https://www.timelyapp.com/security
@@ -24,3 +30,5 @@ sources:
     updated_at: 2026-11-30
   - url: https://www.timely.com/privacy-at-timely/
     updated_at: 2026-12-19
+  - url: https://www.timely.com/
+    updated_at: 2026-12-22

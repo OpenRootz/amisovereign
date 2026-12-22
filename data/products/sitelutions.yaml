@@ -12,6 +12,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-10"
+  sources:
+    - url: https://sitelutions.com/index.php?rp=/announcements
+      updated_at: 2026-12-22
 notes: "The cited sources do not say where customer data is stored."
 sources:
   - url: https://sitelutions.com/legal/acceptable-use-policy

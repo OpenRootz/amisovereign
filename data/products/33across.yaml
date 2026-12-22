@@ -6,14 +6,14 @@ kind: service
 operator: 33across
 website: https://www.33across.com
 description: Digital advertising and audience-targeting company for publishers and advertisers.
-brands: [Tynt]
+brands: [Tynt, WealthStage]
 hosting: []
 dependencies: []
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Tynt is a publisher content-sharing and analytics tool acquired in 2012. No hosting location is documented in public sources, so hosting is not recorded."
+notes: "Tynt is a publisher content-sharing and analytics tool acquired in 2012. No hosting location is documented in public sources, so hosting is not recorded. In September 2026 the company took the name WealthStage for its financial services advertising; its press release says 33Across continues its data and publisher businesses as a division of WealthStage."
 sources:
   - url: https://en.wikipedia.org/wiki/33Across
     updated_at: 2026-12-01
@@ -21,3 +21,5 @@ sources:
     updated_at: 2026-12-01
   - url: https://web.archive.org/web/20261218113000/https://www.33across.com/privacy-policy
     updated_at: 2026-12-18
+  - url: https://www.cmswire.com/the-wire/33across-rebrands-as-wealthstage-launching-new-digital-advertising-platform-built-for-finan/
+    updated_at: 2026-12-22

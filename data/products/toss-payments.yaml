@@ -13,6 +13,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://docs.tosspayments.com/resources/release-note
+      updated_at: 2026-12-22
 notes: "The site footer names 토스페이먼츠 주식회사 (Seoul), a wholly owned subsidiary of Viva Republica that was to be merged into it on 30 November 2026 (Herald, July 2026); the operator is therefore recorded as Viva Republica. No sub-processor list is published; a cross-border consent page names no recipients. Hosting is not recorded."
 sources:
   - url: https://www.tosspayments.com/

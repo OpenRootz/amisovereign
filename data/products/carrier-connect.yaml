@@ -4,7 +4,7 @@ categories: [servers]
 types: [colocation]
 kind: service
 operator: carrier-connect-data-solutions
-website: https://www.carrierconnect.ca
+website: https://www.carrierconnectds.com
 description: Colocation and data centre services (Tier II/III facilities).
 hosting: [CA, AU]
 dependencies: []
@@ -18,3 +18,5 @@ sources:
     updated_at: 2026-11-26
   - url: https://www.finanznachrichten.de/nachrichten-2026-06/68907690-market-one-media-group-inc-market-one-carrier-connect-data-solutions-expands-its-international-data-centre-portfolio-296.htm
     updated_at: 2026-12-17
+  - url: https://www.carrierconnectds.com/
+    updated_at: 2026-12-22

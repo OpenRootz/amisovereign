@@ -14,6 +14,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-10"
+  sources:
+    - url: https://boldtrail.com/resources/blog-boldtrail-mcp-ai-crm-chatgpt-claude/
+      updated_at: 2026-12-22
 notes: "kvCORE was renamed BoldTrail in June 2024 ('kvCORE is now BoldTrail' on the BoldTrail site). The BoldTrail security help article says 'Data residency. BoldTrail is hosted with cloud providers in the United States.' Public descriptions name no cloud provider. No sub-processor list is published."
 sources:
   - url: https://www.insiderealestate.com/about

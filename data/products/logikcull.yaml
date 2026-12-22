@@ -18,6 +18,12 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://www.logikcull.com/product-updates/november-2026-product-updates
+      updated_at: 2026-12-22
 notes: "Security page says files are stored in US and EU AWS data centres; EU countries not named, so the region is recorded as EU. Acquired by Reveal in August 2023 alongside IPRO."
 sources:
   - url: https://www.logikcull.com/security

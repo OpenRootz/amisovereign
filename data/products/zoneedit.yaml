@@ -12,6 +12,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-07"
+  sources:
+    - url: https://www.zoneedit.com/articles/automating-acme-dns-01-certificates-with-zoneedit-txt-endpoints/
+      updated_at: 2026-12-22
 notes: "The site footer names easyZone Acquisition Corp, a division of easyBrand, as operator; easyDNS acquired ZoneEdit in 2014. The privacy policy contains PIPEDA and EU-registrant wording but states no data storage location, so hosting is not recorded. No ZoneEdit sub-processor list is published."
 sources:
   - url: https://zoneedit.com/

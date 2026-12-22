@@ -1,13 +1,17 @@
 id: keal-technology
-name: Keal Technology
+name: Vertafore Canada, Inc.
 country: CA
 kind: company
 owners:
   - { org: vertafore, share: "100%" }
-website: https://www.keal.com
-notes: Canadian broker management software company, acquired by Vertafore in 2016 (deal closed March 2016 per sources).
+website: https://www.vertafore.ca
+notes: Canadian broker management software company, named Keal Technology until September 2020. Acquired by Vertafore in 2016 (deal closed March 2016 per sources).
 sources:
   - url: https://vertafore.com/resources/press-releases/vertafore-acquires-keal-technology
     updated_at: 2026-11-25
   - url: https://www.insurancejournal.com/news/international/2016/02/29/400170.htm
     updated_at: 2026-11-25
+  - url: https://www.vertafore.ca/privacy-statement
+    updated_at: 2026-12-22
+  - url: https://www.vertafore.ca/resources/press-releases
+    updated_at: 2026-12-22

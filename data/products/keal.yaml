@@ -1,10 +1,11 @@
 id: keal
 name: Keal
+brands: [SIG, Vertafore Canada]
 categories: [banking]
 types: [insurance-broker]
 kind: service
 operator: keal-technology
-website: https://www.keal.com
+website: https://www.vertafore.ca/products/sig
 description: Canadian broker management system for insurance brokers, owned by Vertafore since 2016.
 hosting: []
 dependencies: []
@@ -12,7 +13,11 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Hosting location and sub-processors are not documented in public sources. News of the Vertafore acquisition and rebrand gives no hosting location."
+notes: "Hosting location and sub-processors are not documented in public sources. News of the Vertafore acquisition and rebrand gives no hosting location. Keal Technologies was renamed Vertafore Canada in September 2020; the broker system is sold as SIG."
 sources:
   - url: https://vertafore.com/resources/press-releases/vertafore-acquires-keal-technology
     updated_at: 2026-11-25
+  - url: https://www.vertafore.ca/products/sig
+    updated_at: 2026-12-22
+  - url: https://www.vertafore.ca/resources/press-releases
+    updated_at: 2026-12-22

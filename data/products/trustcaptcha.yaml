@@ -5,7 +5,7 @@ categories: [security]
 types: [captcha]
 kind: service
 operator: trustcaptcha-gmbh
-website: https://www.trustcaptcha.com
+website: https://www.trustcomponent.com/en
 description: "CAPTCHA and bot-protection service for websites and forms."
 hosting: [EU]
 dependencies: []
@@ -13,9 +13,17 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://docs.trustcomponent.com/captcha/widget/release-notes/
+      updated_at: 2026-12-22
 notes: "The legal notice footer carries the statement 'Made and hosted in the European Union'. The DPA says the sub-processors are listed in its annexes; the cited sources do not state their names or locations."
 sources:
   - url: https://www.trustcomponent.com/en/legal/legal-notice
     updated_at: 2026-12-20
   - url: https://www.trustcomponent.com/en/legal/data-processing-agreement
     updated_at: 2026-12-20
+  - url: https://www.trustcomponent.com/en
+    updated_at: 2026-12-22

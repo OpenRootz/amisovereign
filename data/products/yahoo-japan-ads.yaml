@@ -1,25 +1,31 @@
 id: yahoo-japan-ads
-name: Yahoo! JAPAN Ads
+name: LY Ads
 categories: [advertising]
 types: [ad-platform]
 kind: service
 operator: ly-corporation
-website: https://www.lycbiz.com
-description: Advertising platform for the Yahoo! JAPAN portal, run by LY Corporation.
-brands: [LY Ads]
+website: https://www.lycbiz.jp/en/
+description: Advertising platform for Yahoo! JAPAN and LINE, run by LY Corporation.
+brands: ["Yahoo! JAPAN Ads", LINE Ads]
 hosting: []
 dependencies: []
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "LY Corporation announced in September 2025 that Yahoo! JAPAN Ads and LINE Ads would be combined and renamed LY Ads from spring 2026; rollout date from secondary sources only. The lycbiz.jp English page, the privacy.lycorp.co.jp archives page and related terms and privacy disclosures name no storage location, so hosting is not recorded. No sub-processor list is published."
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://www.lycbiz.jp/en/
+      updated_at: 2026-12-22
+notes: "LY Corporation announced in September 2025 that Yahoo! JAPAN Ads and LINE Ads would be combined and renamed LY Ads; it reports the integration as completed on 1 April 2026. The lycbiz.jp English page, the privacy.lycorp.co.jp archives page and related terms and privacy disclosures name no storage location, so hosting is not recorded. No sub-processor list is published."
 sources:
   - url: https://www.lycbiz.com/en/news/yahoo-ads/20250925/
     updated_at: 2026-12-01
   - url: https://en.wikipedia.org/wiki/LY_Corporation
     updated_at: 2026-12-01
   - url: https://www.lycbiz.jp/en/
-    updated_at: 2026-12-02
+    updated_at: 2026-12-22
   - url: https://privacy.lycorp.co.jp/en/acquisition/archives.html
     updated_at: 2026-12-02

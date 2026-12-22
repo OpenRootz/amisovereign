@@ -1,10 +1,11 @@
 id: xitrust-moxis
-name: XiTrust MOXIS
+name: MOXIS
+brands: [XiTrust MOXIS]
 categories: [e-signature]
 types: [e-signature]
 kind: service
 operator: xitrust-secure-technologies-gmbh
-website: https://www.xitrust.com/en/moxis/
+website: https://www.moxis.co
 description: Electronic signature platform from Austria.
 hosting: [EU]
 dependencies: []
@@ -12,9 +13,17 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Operator name from the XiTrust site. The MOXIS product page (moxis.co) says 'Datenhosting in ausschliesslich europaeischen Rechenzentren' (marketing wording, no country named), so hosting is the EU bloc. Operator is Austrian."
+maintenance:
+  status: active
+  last_update: "2026-09"
+  sources:
+    - url: https://www.moxis.co/webinare-events/moxis-fall-release-2026/
+      updated_at: 2026-12-22
+notes: "Operator name from the XiTrust site. The MOXIS product page (moxis.co) says 'Datenhosting in ausschliesslich europaeischen Rechenzentren' (marketing wording, no country named), so hosting is the EU bloc. Operator is Austrian. Since May 2026 XiTrust Secure Technologies GmbH presents itself under the product name MOXIS; the company itself is unchanged."
 sources:
   - url: https://www.xitrust.com/en/moxis/
     updated_at: 2026-11-30
   - url: https://www.moxis.co/funktionen/moxis-digitale-signatur-software/
     updated_at: 2026-11-30
+  - url: https://www.moxis.co/en/blog/press-release-xitrust-to-operate-under-its-product-name-going-forward/
+    updated_at: 2026-12-22

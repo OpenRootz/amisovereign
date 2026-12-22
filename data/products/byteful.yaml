@@ -12,6 +12,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://documentation.byteful.com/product-updates
+      updated_at: 2026-12-22
 notes: "The site states that Ping was rebranded as Byteful in 2026. The privacy policy says information may be transferred to and processed in other countries and does not name a storage location."
 sources:
   - url: https://byteful.com/

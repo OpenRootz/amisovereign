@@ -12,6 +12,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://apps.apple.com/us/app/tricount-split-settle-bills/id349866256
+      updated_at: 2026-12-22
 notes: "bunq acquired Tricount in May 2022. The privacy policy says data may be transferred and processed in countries other than the user's country; it names no storage location and no processors."
 sources:
   - url: https://www.tricount.com/en-us/documents/privacy-policy

@@ -4,7 +4,7 @@ categories: [healthcare]
 types: [medical-records]
 kind: service
 operator: qhr-technologies
-website: https://qhrtechnologies.com
+website: https://accuroemr.com
 description: Canadian electronic medical record platform for primary care physicians, made by QHR Technologies.
 hosting: [CA]
 encryption: unknown
@@ -20,3 +20,5 @@ sources:
     updated_at: 2026-11-25
   - url: https://qhrtechnologies.com/privacy
     updated_at: 2026-11-26
+  - url: https://accuroemr.com/
+    updated_at: 2026-12-22

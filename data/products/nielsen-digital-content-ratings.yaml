@@ -13,6 +13,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-10"
+  sources:
+    - url: https://engineeringportal.nielsen.com/wiki/Browser_SDK_Release_Notes
+      updated_at: 2026-12-22
 notes: "The website tag is Nielsen's digital measurement (DCR) SDK. Operator is set to the group holding company; the contracting subsidiary is not identified. No Digital Content Ratings sub-processor list is published, only the us.nielsen.com regional host appears, and no storage location is stated. Hosting is not recorded."
 sources:
   - url: https://en.wikipedia.org/wiki/Nielsen_Holdings

@@ -30,6 +30,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://improvmx.com/blog/
+      updated_at: 2026-12-22
 notes: "Company reportedly acquired in January 2025 by an individual, so no company owner is recorded. The about page says the service is AWS-powered with no region given, so AWS is a dependency. The GDPR FAQ answers 'Where is your customer data physically stored?' with 'Inbound email is received and stored transiently in France, in AWS's Paris region, and is deleted once delivered. Outbound delivery is performed by infrastructure hosted with Scaleway in France and with PhoenixNAP and Servers.com in the United States.' Hosting is set to FR and US, the only locations named for customer data; inbound storage is transient. Scaleway and Servers.com are hosting providers. PhoenixNAP is not recorded as a hosting provider."
 sources:
   - url: https://improvmx.com/about
