@@ -7,3 +7,5 @@ notes: "Publisher of the Wimi collaboration suite; registered in Paris (RCS 528 
 sources:
   - url: https://www.wimi-teamwork.com/fr/mentions-legales
     updated_at: 2026-12-20
+screening_cleared:
+  - { regime: us-ofac, reference: "54569", note: "Russian Cloud Solutions LLC (Samara), linked to Aeza Group; unrelated to the French Cloud Solutions SAS" }
