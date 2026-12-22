@@ -29,6 +29,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://razuna.com/blog/find-and-share-razuna-assets-in-chatgpt/
+      updated_at: 2026-12-21
 notes: "Razuna was once open source; the current service is hosted. The home and pricing pages say data is stored in data centres in the region the customer chooses, the USA or the EU, without naming a provider or city; the privacy policy says data entered is transferred to the United States. The security page names Amazon, DigitalOcean, LiquidWeb and Hetzner as data centre providers (and InMotion elsewhere on the page), without locations. The GDPR page says that, as of May 2023, the hosted edition could not be located in Europe while dedicated cloud servers could, and that a European data centre for the hosted edition was planned; the site footer links separate US and EU status pages."
 sources:
   - url: https://razuna.com/

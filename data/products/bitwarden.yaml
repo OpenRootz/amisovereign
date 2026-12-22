@@ -22,6 +22,12 @@ license: AGPL-3.0
 self_hostable: false
 data_export: unknown
 related: [bitwarden-self-hosted]
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/bitwarden/server
+      updated_at: 2026-12-21
 notes: "Vault data is stored on Azure in the US or EU; the EU country is not named, so it is recorded as EU. The region is chosen when the account is created. Client and server code is open source; some modules are proprietary (Wikipedia). Self-hosted edition is a separate product."
 sources:
   - url: https://bitwarden.com/help/data-storage/

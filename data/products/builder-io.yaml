@@ -32,6 +32,12 @@ encryption: unknown
 open_source: clients
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/BuilderIO/builder
+      updated_at: 2026-12-21
 notes: "Client SDKs are open source; the hosted platform is not. The live sub-processor list (trust.builder.io/subprocessors) names Google Cloud as main hosting provider and AWS, Anthropic and OpenAI as other processors. The trust centre FAQ answers 'Where is our data stored?' with 'Data is stored in GCP us-central-1 (Council Bluffs, Iowa)', so hosting is US (a single region is stated, with no customer choice)."
 sources:
   - url: https://trust.builder.io/subprocessors

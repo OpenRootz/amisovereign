@@ -13,6 +13,12 @@ open_source: full
 license: MPL-2.0
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/mozilla-firefox/firefox
+      updated_at: 2026-12-21
 notes: "The terms of use say the source code is available under open source licences including the Mozilla Public License. Browsing data stays on the device unless a feature says otherwise."
 sources:
   - url: https://www.mozilla.org/en-US/about/legal/terms/firefox/

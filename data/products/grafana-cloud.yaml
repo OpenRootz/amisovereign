@@ -26,6 +26,12 @@ open_source: open-core
 license: AGPL-3.0
 self_hostable: false
 data_export: open-format
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/grafana/grafana
+      updated_at: 2026-12-21
 notes: "Regions are on AWS and GCP. The countries come from the regional availability doc (US East and West, Canada, Brazil, Belgium, Sweden, Switzerland, India, Singapore, Australia). The UAE region was not yet available at the time of the doc. Grafana does not move existing stacks between regions."
 sources:
   - url: https://grafana.com/docs/grafana-cloud/account-management/regional-availability/

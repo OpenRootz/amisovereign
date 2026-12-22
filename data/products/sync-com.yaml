@@ -12,7 +12,13 @@ encryption: zero-access
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Company says files are stored on Canadian soil in Toronto-area data centers. Hosting provider for the data centers not identified. Some third-party sites report the company has closed; unconfirmed."
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://www.sync.com/blog
+      updated_at: 2026-12-21
+notes: "Company says files are stored on Canadian soil in Toronto-area data centers. Hosting provider for the data centers not identified."
 sources:
   - url: https://www.sync.com/blog/sync-com-truly-canadian-cloud-storage
     updated_at: 2026-11-25

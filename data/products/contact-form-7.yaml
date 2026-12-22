@@ -14,6 +14,12 @@ open_source: full
 license: GPL-2.0-or-later
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://wordpress.org/plugins/contact-form-7/
+      updated_at: 2026-12-21
 notes: 'Author line on WordPress.org is Rock Lobster Inc.; legal entity and owners are not confirmed. The plugin readme states "License: GPLv2 or later".'
 sources:
   - url: https://wordpress.org/plugins/contact-form-7/

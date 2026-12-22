@@ -14,6 +14,12 @@ open_source: open-core
 self_hostable: true
 data_export: unknown
 related: [egroupware-cloud]
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/EGroupware/egroupware
+      updated_at: 2026-12-21
 notes: "The Community Edition is licensed under GPL 2.0. The paid PRO Edition has additional features."
 sources:
   - url: https://www.egroupware.org/en/download

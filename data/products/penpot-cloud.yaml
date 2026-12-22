@@ -15,6 +15,12 @@ license: MPL-2.0
 self_hostable: false
 data_export: unknown
 related: [penpot]
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/penpot/penpot
+      updated_at: 2026-12-21
 notes: "Penpot's security whitepaper says customer data is stored in EU-based data centers, but no country or provider is named, so hosting is recorded as EU. The privacy policy names none either. Google Analytics and PostHog are used for analytics."
 sources:
   - url: https://penpot.app/security-whitepaper

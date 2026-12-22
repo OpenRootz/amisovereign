@@ -13,6 +13,12 @@ open_source: full
 license: Apache-2.0
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/harvester/harvester
+      updated_at: 2026-12-21
 notes: "Commercial edition of the open source project Harvester. The product page describes it as 100% open source with no per-CPU or per-VM fees; support is sold as a subscription."
 sources:
   - url: https://www.suse.com/products/rancher/virtualization/

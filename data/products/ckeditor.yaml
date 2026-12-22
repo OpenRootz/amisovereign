@@ -12,6 +12,12 @@ open_source: open-core
 license: GPL-2.0-or-later
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/ckeditor/ckeditor5
+      updated_at: 2026-12-21
 notes: "Operator is CKSource Holding sp. z o.o. (Warsaw). The privacy policy says its services run on AWS (region not named) and some data may go to the USA under SCCs/DPF. CKEditor 5 is dual-licensed: the open-source distribution is GPL 2+ and commercial plans are sold on top."
 dependencies:
   - org: aws

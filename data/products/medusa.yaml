@@ -14,6 +14,12 @@ license: MIT
 self_hostable: true
 data_export: unknown
 related: [medusa-cloud]
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/medusajs/medusa
+      updated_at: 2026-12-21
 notes: "The repository README says the core is licensed under the MIT License and that the Enterprise Edition packages listed in ENTERPRISE-LICENSE.md require a commercial agreement."
 sources:
   - url: https://github.com/medusajs/medusa

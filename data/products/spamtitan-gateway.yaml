@@ -14,6 +14,12 @@ open_source: none
 self_hostable: true
 data_export: unknown
 related: [spamtitan]
+maintenance:
+  status: active
+  last_update: "2026-04"
+  sources:
+    - url: https://docs.titanhq.com/en/13161-spamtitan-release-notes.html
+      updated_at: 2026-12-21
 notes: 'TitanHQ says SpamTitan is "available as a cloud based or on premise solution" and offers the Gateway with the choice "Host it yourself - or use our infrastructure", including a SpamTitan Private Cloud option in TitanHQ data centres. Licence terms and end of sale are not stated in the cited sources.'
 sources:
   - url: https://www.spamtitan.com/spamtitan-gateway/

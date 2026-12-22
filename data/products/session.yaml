@@ -13,6 +13,12 @@ encryption: e2e
 open_source: full
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/session-foundation/session-desktop
+      updated_at: 2026-12-21
 notes: "Messages pass through a network of nodes run by a global community."
 sources:
   - url: https://getsession.org/

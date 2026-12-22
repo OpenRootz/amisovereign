@@ -13,6 +13,12 @@ open_source: open-core
 license: MIT
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/altcha-org/altcha
+      updated_at: 2026-12-21
 notes: "Open-source widget is MIT licensed; Cloud and Sentinel products are paid and not described as open source. Operator is BAU Software s.r.o. (Czechia), 'made and operated in Europe'. Hosting of the cloud product not stated."
 sources:
   - url: https://altcha.org/

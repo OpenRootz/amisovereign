@@ -14,6 +14,12 @@ license: AGPL-3.0
 self_hostable: true
 data_export: unknown
 related: [fluxer-self-hosted]
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/fluxerapp/fluxer
+      updated_at: 2026-12-21
 notes: "Hosting providers store the data in the EU. Instances hosted by others run under their own terms."
 sources:
   - url: https://fluxer.com/privacy

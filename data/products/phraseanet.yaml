@@ -14,6 +14,12 @@ open_source: full
 license: GPL-3.0
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/alchemy-fr/Phraseanet
+      updated_at: 2026-12-21
 notes: "Phraseanet is published under GPL v3 per the project repository and a vendor profile. The publisher has offered a hosted Phraseanet platform since 2001 and sells Phrasea as SaaS, with hosting terms set in each offer; no storage location is stated for it. The legal notice says the publisher's own website is hosted by Scaleway in Paris."
 sources:
   - url: https://www.phrasea.com/

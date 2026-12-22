@@ -12,7 +12,13 @@ open_source: full
 license: GPL-2.0
 self_hostable: true
 data_export: unknown
-notes: "Developed at McMaster University with community maintenance; deployed codebase managed by Well EMR Group, which sells it as OSCAR Pro (a separate listing). Operator is the originating institution, not the current maintainer."
+maintenance:
+  status: discontinued
+  last_update: "2026-06"
+  sources:
+    - url: https://sourceforge.net/projects/oscarmcmaster/files/
+      updated_at: 2026-12-22
+notes: "Developed at McMaster University with community maintenance; deployed codebase managed by Well EMR Group, which sells it as OSCAR Pro (a separate listing). Operator is the originating institution, not the current maintainer. The project's end-of-life announcement for OSCAR 19 says maintenance and support have been suspended and names CARLOS EMR as the replacement. OSCAR Pro is a separate product."
 dependencies: []
 sources:
   - url: https://fammed.mcmaster.ca/oscar-emr/

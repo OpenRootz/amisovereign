@@ -17,6 +17,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://headwayapp.co/lime-connect-changelog
+      updated_at: 2026-12-21
 notes: "userlike.com redirects to connect.lime-technologies.com. The Lime Connect FAQ (the brand this product now sells under) says all personal chat data is saved exclusively on the data centre provider's servers in Germany, and that chat data is processed in Germany by Hetzner Online GmbH; hosting is set to DE and Hetzner is recorded as hosting provider. The Lime sub-processor page covers Lime CRM, Lime Go and related features (mostly Sweden and EU), with no entry for Userlike/Lime Connect; it states that affiliate processing is located in the affiliate's country of registration (Lime Connect: Germany), which is processing location, not storage."
 sources:
   - url: https://faq.lime-connect.com/all-documents/how-does-lime-connect-handle-personal-data-where-are-these-stored-and-how-are-they-secured

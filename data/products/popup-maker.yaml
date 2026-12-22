@@ -14,6 +14,12 @@ open_source: open-core
 license: GPL-2.0-or-later
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-09"
+  sources:
+    - url: https://wordpress.org/plugins/popup-maker/
+      updated_at: 2026-12-21
 sources:
   - url: https://wppopupmaker.com/
     updated_at: 2026-12-14

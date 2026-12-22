@@ -12,6 +12,12 @@ open_source: full
 license: GPL-3.0
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://github.com/alextselegidis/easyappointments
+      updated_at: 2026-12-21
 notes: "No legal entity is named as operator in the cited sources. The site credits AT Software Agency as the company behind the site. The software keeps booking data in your own MySQL database."
 sources:
   - url: https://easyappointments.org/

@@ -23,6 +23,12 @@ license: GPL-3.0-or-later
 self_hostable: false
 data_export: open-format
 related: [moodle-lms]
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/moodle/moodle
+      updated_at: 2026-12-21
 notes: "Operator attribution is not confirmed on a Moodle-owned page (the Moodle Wikipedia article only links to moodlecloud.com). Moodle's support article 'MoodleCloud data hosting locations' says sites run on AWS in Ireland, Sydney or Oregon; the region is assigned automatically from the country chosen when the site is created and cannot be changed later (European sites go to Ireland). A third-party terms summary lists the same sign-up regions (AU Sydney, EU Ireland, US Oregon). The MoodleCloud FAQ and the archived moodlecloud.com home page (October 2026) and moodle.com/solutions/moodlecloud (November 2024) name no region."
 sources:
   - url: https://support.moodle.com/support/solutions/articles/80000831971-moodlecloud-data-hosting-locations

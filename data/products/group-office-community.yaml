@@ -15,6 +15,12 @@ license: AGPL-3.0
 self_hostable: true
 data_export: unknown
 related: [group-office]
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/Intermesh/groupoffice
+      updated_at: 2026-12-21
 notes: "The Community edition is open source under AGPL v3. Professional adds business modules that are sold for a one-time fee."
 sources:
   - url: https://www.group-office.com/

@@ -13,6 +13,12 @@ open_source: open-core
 license: Apache-2.0
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/tolgee/tolgee-platform
+      updated_at: 2026-12-21
 notes: "The repository LICENSE says content under the ee/ directories is licensed under the Tolgee EE License (non-commercial use only) and the rest defaults to Apache License 2.0. The terms cover both the cloud and the self-hosted version of Tolgee."
 sources:
   - url: https://github.com/tolgee/tolgee-platform

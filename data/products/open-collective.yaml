@@ -13,6 +13,12 @@ open_source: full
 license: MIT
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://github.com/opencollective/opencollective
+      updated_at: 2026-12-21
 notes: "Platform code: LICENSE in github.com/opencollective/opencollective is MIT (© 2023 Open Collective). Operator OFi Technologies LLC runs the platform under the Open Finance Consortium. Payment processors (Stripe, PayPal, Wise) take card and bank payments. Self-hosting is inferred from the MIT licence, not from a self-hosting guide. The privacy policy names only the operator and payment processors, and no sub-processor list is published. Hosting locations are not documented in public sources, so hosting is not recorded."
 sources:
   - url: https://github.com/opencollective/opencollective/blob/main/LICENSE

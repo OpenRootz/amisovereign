@@ -11,6 +11,12 @@ encryption: unknown
 open_source: full
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://gitlab.com/panoramax/server/api
+      updated_at: 2026-12-21
 notes: "Joint project of local authorities, OpenStreetMap contributors and the French mapping agency IGN, without a legal entity of its own."
 sources:
   - url: https://panoramax.fr/

@@ -11,6 +11,12 @@ open_source: full
 self_hostable: true
 data_export: unknown
 dependencies: []
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/linuxmint/cinnamon
+      updated_at: 2026-12-21
 notes: "Community project without a named company. The homepage says almost all components are open source."
 sources:
   - url: https://linuxmint.com

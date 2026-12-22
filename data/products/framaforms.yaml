@@ -18,6 +18,12 @@ dependencies:
     sources:
       - url: https://framasoft.org/fr/legals/
         updated_at: 2026-12-20
+maintenance:
+  status: active
+  last_update: "2026-07"
+  sources:
+    - url: https://framagit.org/framasoft/framaforms
+      updated_at: 2026-12-21
 notes: "The Framasoft legal notice names Hetzner as host. Framasoft says the data of its services remains on European soil, in Germany or France."
 sources:
   - url: https://framaforms.org/abc/

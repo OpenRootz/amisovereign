@@ -12,6 +12,12 @@ encryption: e2e
 open_source: full
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/deltachat/deltachat-android
+      updated_at: 2026-12-21
 notes: "The default relays are run by different people in the community, and users can run their own."
 sources:
   - url: https://delta.chat/en/privacy

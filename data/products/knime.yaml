@@ -14,6 +14,12 @@ open_source: open-core
 license: GPL-3.0
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://docs.knime.com/ap/latest/changelogs/5.12
+      updated_at: 2026-12-21
 notes: "Licensed under the GNU General Public License version 3 with additional permissions."
 sources:
   - url: https://www.knime.com/downloads/full-license

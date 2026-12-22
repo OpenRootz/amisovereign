@@ -28,6 +28,12 @@ dependencies:
     sources:
       - url: https://osmand.net/docs/legal/privacy-policy
         updated_at: 2026-12-20
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/osmandapp/OsmAnd
+      updated_at: 2026-12-21
 notes: "The privacy policy says 'On the cloud servers Scaleway and Amazon, we store the data necessary' for synchronisation and that 'your email and identification token are stored on the physical OsmAnd server'. It does not state where those servers are. Payment reseller FastSpring 'may transfer data to servers outside the EU (e.g., in the United States)'."
 sources:
   - url: https://osmand.net/docs/legal/privacy-policy

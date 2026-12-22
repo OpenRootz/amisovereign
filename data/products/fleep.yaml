@@ -20,6 +20,12 @@ dependencies:
         updated_at: 2026-12-20
       - url: https://fleep.io/terms
         updated_at: 2026-12-20
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://apps.apple.com/us/app/fleep/id678917069
+      updated_at: 2026-12-21
 notes: "The privacy policy says data is stored in servers hosted by Amazon Web Services, located in the territory of the European Union; no country is named."
 sources:
   - url: https://fleep.io/terms

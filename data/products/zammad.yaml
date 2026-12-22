@@ -13,6 +13,12 @@ open_source: full
 license: AGPL-3.0
 self_hostable: true
 data_export: open-format
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/zammad/zammad
+      updated_at: 2026-12-21
 notes: Developed by Zammad GmbH in cooperation with the Zammad Foundation, which holds the open-source project.
 sources:
   - url: https://zammad.com/en/company/imprint

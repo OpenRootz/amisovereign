@@ -568,7 +568,7 @@ input[type='radio']:disabled {
   background: var(--surface-2);
   transition: background 0.2s;
 }
-:is(.lead, .provenance, .stale-note) + .perspective {
+:is(.lead, .provenance, .stale-note, .end-note) + .perspective {
   margin-block: 1.4rem;
 }
 .perspective-row {

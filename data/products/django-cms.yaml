@@ -13,6 +13,12 @@ open_source: full
 license: BSD
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/django-cms/django-cms
+      updated_at: 2026-12-21
 notes: "django CMS was created at Divio AG of Zürich and released under a BSD licence in 2009. In July 2020 Divio handed the project over to the newly founded django CMS Association, of which it is a founding member; the project site still carries a Divio AG copyright line. Divio AG is wholly owned by Divio Technologies AB (publ), Stockholm, whose shares trade on Nasdaq First North; its largest shareholder held 9.35% at the end of 2025."
 sources:
   - url: https://www.django-cms.org/site-notice/

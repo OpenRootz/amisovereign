@@ -13,6 +13,12 @@ encryption: unknown
 open_source: open-core
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://wordpress.org/plugins/real-cookie-banner/
+      updated_at: 2026-12-21
 notes: "WordPress.org says the plugin is open source; the PRO version is sold separately. The licence is not confirmed in the cited sources."
 sources:
   - url: https://wordpress.org/plugins/real-cookie-banner/

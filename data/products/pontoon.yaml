@@ -13,6 +13,12 @@ open_source: full
 license: BSD-3-Clause
 self_hostable: true
 data_export: open-format
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/mozilla/pontoon
+      updated_at: 2026-12-21
 notes: The repository belongs to the mozilla GitHub organization; the site does not name which Mozilla entity runs the hosted instance.
 sources:
   - url: https://github.com/mozilla/pontoon

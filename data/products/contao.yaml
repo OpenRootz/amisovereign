@@ -13,6 +13,12 @@ open_source: full
 license: LGPL-3.0
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/contao/contao
+      updated_at: 2026-12-21
 notes: 'The Contao repository README says "Contao is licensed under the terms of the LGPLv3." The association''s legal notice gives a Swiss address.'
 sources:
   - url: https://github.com/contao/contao

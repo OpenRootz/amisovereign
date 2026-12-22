@@ -13,6 +13,12 @@ open_source: full
 license: Apache-2.0
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/intersoftdatalabs-in/percussioncms
+      updated_at: 2026-12-21
 notes: The Percussion Software site now centres on HCL Domino and Notes tools and lists Percussion CMS, CM1 and Rhythmyx under web content management without a hosted edition. The original Apache-2.0 repository was archived in July 2026 and points to a fork maintained by Intersoft Data Labs, which describes itself as the exclusive commercial support and maintenance provider for Percussion CMS since July 2023.
 sources:
   - url: https://percussion.com/

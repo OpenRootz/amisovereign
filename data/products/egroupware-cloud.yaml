@@ -19,6 +19,12 @@ open_source: open-core
 self_hostable: false
 data_export: unknown
 related: [egroupware]
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/EGroupware/egroupware
+      updated_at: 2026-12-21
 notes: "Runs in two IONOS data centres in Frankfurt am Main."
 sources:
   - url: https://www.egroupware.org/en/security-and-data-privacy

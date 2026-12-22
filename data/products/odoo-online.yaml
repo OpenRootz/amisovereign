@@ -31,6 +31,12 @@ license: LGPL-3.0
 self_hostable: false
 data_export: unknown
 related: [odoo]
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/odoo/odoo
+      updated_at: 2026-12-21
 notes: "Privacy policy table of hosting regions: Europe (production FR, BE; backups FR, NL, SE), Americas (US, Canada), Asia & Pacific (Singapore, Taiwan), Middle East & Southern Asia (India, Saudi Arabia), Oceania (Australia). Backups for non-European regions are in FR, NL and Canada, and customers cannot choose or restrict backup locations; EU customers on Odoo 19+ get EU-only backups, older EU customers still have an extra Canada backup until about Q4 2026. The region is assigned closest to the customer and a change can be requested, subject to availability. Customers can download manual backups, but export formats are not confirmed. Online hosting requires the Enterprise subscription."
 sources:
   - url: https://www.odoo.com/privacy

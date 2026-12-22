@@ -14,6 +14,12 @@ license: OSL-3.0
 self_hostable: true
 data_export: open-format
 related: [akeneo]
+maintenance:
+  status: active
+  last_update: "2026-10"
+  sources:
+    - url: https://github.com/akeneo/pim-community-dev
+      updated_at: 2026-12-21
 notes: The Community Edition is released under the Open Software License 3.0; the enterprise and cloud editions are proprietary.
 sources:
   - url: https://github.com/akeneo/pim-community-dev

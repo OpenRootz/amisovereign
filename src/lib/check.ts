@@ -1,4 +1,5 @@
 import { youHost } from './kind.ts';
+import { isOver } from './maintenance.ts';
 import type { Dataset, Source } from './types.ts';
 
 export interface Issue {
@@ -218,6 +219,23 @@ export function checkDataset(ds: Dataset, today = new Date()): Issue[] {
       if (a.until && a.until < today.toISOString().slice(0, 10) && !a.renewal_pending)
         warn(where, `${a.scheme} entry "${a.service}" ended on ${a.until}: look it up again`);
       checkSources(where, a.sources);
+    }
+    const m = p.maintenance;
+    if (m) {
+      if (m.status === 'active' && !m.last_update) err(where, 'maintenance: active needs last_update');
+      if (m.status === 'active' && m.end_date) err(where, 'maintenance: active cannot have an end_date');
+      if (m.status === 'ending' && !m.end_date) err(where, 'maintenance: ending needs end_date');
+      if (m.status === 'ending' && m.end_date && isOver(m.end_date, today))
+        warn(where, `maintenance: the announced end ${m.end_date} has passed: look it up again`);
+      const soonest = (date: string) => latestToday.slice(0, date.length);
+      if (m.last_update && m.last_update > soonest(m.last_update))
+        err(where, `maintenance: last_update ${m.last_update} is in the future`);
+      if (m.status === 'discontinued' && m.end_date && m.end_date > soonest(m.end_date))
+        err(where, `maintenance: end_date ${m.end_date} is in the future: use ending`);
+      if (m.successor === p.id) err(where, 'maintenance: a product cannot be its own successor');
+      else if (m.successor && !get(ds.products, m.successor))
+        err(where, `maintenance: successor "${m.successor}" does not exist`);
+      checkSources(where, m.sources);
     }
     if (p.operator === undefined && !p.notes)
       err(where, 'a product without an operator needs notes saying what is documented');

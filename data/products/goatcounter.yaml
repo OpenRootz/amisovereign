@@ -12,6 +12,12 @@ encryption: unknown
 open_source: full
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-09"
+  sources:
+    - url: https://github.com/arp242/goatcounter
+      updated_at: 2026-12-21
 notes: "The project names no legal entity."
 sources:
   - url: https://www.goatcounter.com

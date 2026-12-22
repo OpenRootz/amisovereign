@@ -15,6 +15,12 @@ license: GPL-3.0
 self_hostable: true
 data_export: open-format
 related: [matomo-cloud]
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/matomo-org/matomo
+      updated_at: 2026-12-21
 notes: "Described as free and open source by Wikipedia; the project repository states the GPL-3.0 licence. Developed by an international team; InnoCraft operates the Matomo Cloud service and is named as the operator here."
 sources:
   - url: https://matomo.org/privacy-policy/

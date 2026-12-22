@@ -13,6 +13,12 @@ open_source: full
 license: EUPL-1.2
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://gitlab.opencode.de/opentalk/web-frontend
+      updated_at: 2026-12-21
 notes: "Developer docs and the project news page say the source is published under EUPL-1.2 and can be installed and run by the user. The hosted offering by OpenTalk GmbH has no documented hosting locations, so hosting is not recorded."
 sources:
   - url: https://opentalk.eu/en/news/opentalk-now-open-source-under-eu-public-licence

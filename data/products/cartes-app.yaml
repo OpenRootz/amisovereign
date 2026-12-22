@@ -19,6 +19,12 @@ open_source: full
 license: AGPL-3.0
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://codeberg.org/cartes/web
+      updated_at: 2026-12-21
 notes: The about page says the website and server (tiles, public transport, cycling) are hosted by Scaleway in France.
 sources:
   - url: https://cartes.app/a-propos

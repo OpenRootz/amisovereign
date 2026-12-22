@@ -13,6 +13,12 @@ open_source: full
 license: AGPL-3.0
 self_hostable: true
 data_export: open-format
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/mastodon/mastodon
+      updated_at: 2026-12-21
 notes: 'Operator per the about page is Mastodon GmbH, Frankfurt, which says the project is moving to a new foundation (2025). The GitHub repository describes Mastodon as "Your self-hosted, globally interconnected microblogging community" and says it is "Licensed under GNU Affero General Public License". The hosted mastodon.social instance is not recorded here because its data location is not documented.'
 sources:
   - url: https://github.com/mastodon/mastodon

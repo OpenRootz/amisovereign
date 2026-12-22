@@ -13,6 +13,12 @@ open_source: full
 license: GPL-3.0
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/mailcow/mailcow-dockerized
+      updated_at: 2026-12-21
 notes: "The site says the managed mailcow service is run by the mailcow team and links to Servercow, which the same company operates."
 sources:
   - url: https://mailcow.email/

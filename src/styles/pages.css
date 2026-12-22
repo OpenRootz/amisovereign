@@ -93,6 +93,7 @@ main > h1:first-child {
   color: inherit;
 }
 /* Shown by the page script when the record's newest source is older than STALE_MONTHS (freshness.ts). */
+.end-note,
 .stale-note {
   font-size: 0.86rem;
   color: var(--partial);
@@ -101,11 +102,16 @@ main > h1:first-child {
   padding: 0.5rem 0.75rem;
   margin: 0.6rem 0 0;
 }
+.end-note a,
 .stale-note a {
   color: inherit;
 }
 .tag-stale {
   color: var(--partial);
+  border-color: currentColor;
+}
+.tag-ended {
+  color: var(--bad);
   border-color: currentColor;
 }
 .side-note {

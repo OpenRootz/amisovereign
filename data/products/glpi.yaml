@@ -13,6 +13,12 @@ license: GPL-3.0
 self_hostable: true
 data_export: open-format
 related: [glpi-network]
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/glpi-project/glpi
+      updated_at: 2026-12-21
 notes: "Open source. Teclib' is the developer and also runs GLPI Network."
 dependencies: []
 sources:

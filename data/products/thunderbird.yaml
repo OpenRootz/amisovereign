@@ -13,6 +13,12 @@ open_source: full
 license: MPL-2.0
 self_hostable: true
 data_export: open-format
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/mozilla/releases-comm-central
+      updated_at: 2026-12-21
 notes: "Desktop app that keeps messages, passwords and settings in a profile folder on the user's computer."
 sources:
   - url: https://www.mozilla.org/en-US/about/leadership/mzla-technologies-corp/

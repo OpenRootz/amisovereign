@@ -13,6 +13,12 @@ open_source: full
 license: GPL-2.0-or-later
 self_hostable: true
 data_export: open-format
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/LimeSurvey/LimeSurvey
+      updated_at: 2026-12-21
 notes: "The LimeSurvey repository README says LimeSurvey is licensed under GPL v2.0, with the option to use any later GPL version."
 sources:
   - url: https://www.limesurvey.org/legal-notice

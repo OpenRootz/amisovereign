@@ -12,6 +12,12 @@ open_source: full
 license: AGPL-3.0
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://git.pleroma.social/pleroma/pleroma
+      updated_at: 2026-12-21
 notes: "Open source microblogging server for the Fediverse. Individual servers are run by separate operators."
 sources:
   - url: https://pleroma.social/

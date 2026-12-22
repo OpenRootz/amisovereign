@@ -16,6 +16,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-04"
+  sources:
+    - url: https://khoros.ai/news/
+      updated_at: 2026-12-21
 notes: "Privacy policy says information may be stored in the EEA, US or any other country, and service data may be transferred to the US; no fixed hosting region named. Owned by IgniteTech since May 2025. Trust center: products are primarily hosted in AWS data centres in the US, Ireland and Australia (assignment per customer not stated)."
 sources:
   - url: "https://khoros.ai/privacy?fromcom=1&"

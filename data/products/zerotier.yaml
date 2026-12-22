@@ -31,6 +31,12 @@ open_source: open-core
 license: MPL-2.0
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-07"
+  sources:
+    - url: https://github.com/zerotier/ZeroTierOne
+      updated_at: 2026-12-21
 notes: "The trust centre lists Google Cloud Platform for backend hosting with 'United States, European Union, Asia' as its countries and AWS in the United States. These are regions of the providers, not a storage location for customers. The core node code is MPL-2.0; the network controller code is source-available under separate terms."
 sources:
   - url: https://trust.zerotier.com/

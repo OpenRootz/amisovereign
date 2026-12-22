@@ -2,20 +2,27 @@ id: ergonode
 name: Ergonode
 categories: [product-data]
 types: [product-information]
-kind: software
+kind: service
 operator: ergonode-sp-z-o-o
 website: https://www.ergonode.com
-description: Product information management system with an open-source backend.
+description: Product information management system offered as a cloud service.
 hosting: []
 dependencies: []
 encryption: unknown
-open_source: full
-license: OSL-3.0
-self_hostable: true
+open_source: none
+self_hostable: false
 data_export: unknown
-notes: The backend repository is published under the Open Software License 3.0 and is archived. No hosting statement for the vendor's cloud offer is in the cited sources.
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://www.ergonode.com/blog
+      updated_at: 2026-12-21
+notes: "The backend was published under the Open Software License 3.0 until its repository was archived; it is no longer among the vendor's public repositories. The pricing page offers hosting in a private cloud and names no version to run yourself. No storage location is stated in the cited sources."
 sources:
-  - url: https://github.com/ergonode/backend
-    updated_at: "2026-12-17"
+  - url: https://github.com/ergonode
+    updated_at: 2026-12-22
+  - url: https://www.ergonode.com/product-information-management/pricing
+    updated_at: 2026-12-22
   - url: https://www.ergonode.com/terms/privacy-policy
     updated_at: "2026-12-17"

@@ -13,6 +13,12 @@ open_source: full
 license: Apache-2.0
 self_hostable: true
 data_export: open-format
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/apache/solr
+      updated_at: 2026-12-21
 sources:
   - url: https://solr.apache.org/
     updated_at: "2026-12-17"

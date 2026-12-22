@@ -20,6 +20,12 @@ open_source: full
 license: GPL-3.0
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://wordpress.org/plugins/ewww-image-optimizer/
+      updated_at: 2026-12-21
 notes: "The readme states 'License: GPLv3'. The vendor sells the Compress API, Easy IO and SWIS Performance as separate paid services; no proprietary plugin parts are stated. With the Compress API, images are sent to the vendor's servers in the United States."
 sources:
   - url: https://ewww.io/imprint/

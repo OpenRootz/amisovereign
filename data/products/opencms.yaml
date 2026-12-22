@@ -13,6 +13,12 @@ open_source: full
 license: LGPL-2.1
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/alkacon/opencms-core
+      updated_at: 2026-12-21
 notes: "The site calls OpenCms genuine open source software without naming a specific licence."
 sources:
   - url: https://www.opencms.org/

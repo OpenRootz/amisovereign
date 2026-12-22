@@ -13,6 +13,12 @@ open_source: full
 license: MIT
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/mosparo/mosparo
+      updated_at: 2026-12-21
 notes: "Licensed under the MIT License per the project repository. The project site describes it as software installable on regular web hosting and says stored form data is deleted after 14 days."
 sources:
   - url: https://mosparo.io/

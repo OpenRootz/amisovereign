@@ -25,6 +25,12 @@ open_source: full
 self_hostable: true
 data_export: unknown
 related: [synapse]
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/element-hq/synapse
+      updated_at: 2026-12-21
 notes: "Element runs the homeserver for the Foundation, mostly in data centres of Mythic Beasts and partly at UpCloud, with some services including shared files on AWS; no countries are stated. Messages in shared rooms are copied to the other homeservers taking part, anywhere in the world."
 sources:
   - url: https://matrix.org/legal/privacy-notice/

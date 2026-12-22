@@ -20,7 +20,13 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Hosting location is not stated on the product page or in the privacy policy. The policy says personal data may go to subsidiaries or subcontractors in countries inside or outside the EU, with no named providers. It also says personal information is 'maintained on' computers outside the user's jurisdiction and that the company will 'transfer that information ... to Canada and process it there'; it names Canada for processing and Vercel US for website hosting only. Schedule 2 of the Leadfox DPA lists 25 sub-processors, including Google Cloud for storage of personal data and Cloudflare for hosting. The location columns in the DPA and the legal page table show provider seat countries (for example Google in Mountain View), not storage regions. Hosting is not recorded. Secondary sources show no activity for over a year, so the product may be declining or unmaintained. Company details come from review directories."
+maintenance:
+  status: active
+  last_update: "2026-02"
+  sources:
+    - url: https://support.leadfox.co/en/articles/417-update-4-1-february-2026
+      updated_at: 2026-12-21
+notes: "Hosting location is not stated on the product page or in the privacy policy. The policy says personal data may go to subsidiaries or subcontractors in countries inside or outside the EU, with no named providers. It also says personal information is 'maintained on' computers outside the user's jurisdiction and that the company will 'transfer that information ... to Canada and process it there'; it names Canada for processing and Vercel US for website hosting only. Schedule 2 of the Leadfox DPA lists 25 sub-processors, including Google Cloud for storage of personal data and Cloudflare for hosting. The location columns in the DPA and the legal page table show provider seat countries (for example Google in Mountain View), not storage regions. Hosting is not recorded. Company details come from review directories."
 sources:
   - url: https://leadfox.co/legal
     updated_at: 2026-12-02

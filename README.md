@@ -35,6 +35,8 @@ self-hosted Plausible, anonymously and without the perspective (`src/lib/analyti
 kept in the URL (`?view=eu`, `?trust=DE,CH`), so shared links show the same view, and in the browser's local storage.
 
 Entries in official registers of assessed or certified services are shown as facts and never change a verdict.
+The same goes for whether a tool is still maintained (`src/lib/maintenance.ts`); discontinued tools stay listed and are
+marked.
 
 What no source documents (an operator, a country, a storage location) is shown as unknown, never as good. Owners that
 sources only point to are marked as presumed and never count as fact.
@@ -46,7 +48,8 @@ sources only point to are marked as presumed and never count as fact.
   answers to common questions, such as who owns it, whether it stores data in the EU and whether it is subject to the US
   CLOUD Act (`src/lib/faq.ts`). The category filter is a tree of groups,
   categories and subcategories (`src/lib/category-filter.ts`); other filters include the providers a tool uses, or is
-  documented without, and entries in official registers.
+  documented without, entries in official registers, and whether it has ended or will
+  (`src/lib/directory-filters.ts`).
 - **Categories**: every category at a glance with its subcategories, a page for each category (`/categories/<id>/`)
   and one for each subcategory (`/categories/<id>/<type>/`), with their tools, facts in short, and figures that are the
   same from every perspective (open source, self-hostable, reach of each law), and lists of those based in the EU and in
@@ -80,7 +83,7 @@ reach. The build derives them from the git history of `data/`:
 
 - **What counts** (`src/lib/record-diff.ts`): names, operators, owners with control and certainty, countries, storage
   locations, providers with role and access, encryption, open source status and licence, self-hosting, data export,
-  sanctions and restriction listings, and what a law covers. Entries in official registers, sources and their dates,
+  an announced or past end of a tool, sanctions and restriction listings, and what a law covers. Entries in official registers, sources and their dates,
   notes, descriptions, websites, categories and types do not.
 - **When** (`src/lib/changes.ts`): the commit date on `main`. All changes to a record on one day are one entry. They say
   when the record changed, not when something happened in the world.

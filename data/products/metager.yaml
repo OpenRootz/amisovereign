@@ -19,6 +19,12 @@ open_source: full
 license: MIT
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://gitlab.metager.de/open-source/MetaGer
+      updated_at: 2026-12-21
 notes: "The privacy page says the services are operated on hardware rented from Hetzner Online GmbH, without naming data centre locations. Search partners are not named; the page says queries are transmitted to partners to obtain results."
 sources:
   - url: https://metager.org/

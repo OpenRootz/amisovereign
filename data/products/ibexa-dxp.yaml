@@ -14,6 +14,12 @@ open_source: open-core
 license: GPL-2.0
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/ibexa/core
+      updated_at: 2026-12-21
 notes: The OSS edition is released under GPL-2.0 alongside the commercial Ibexa Business Use License. The vendor site is powered by its sister CMS Cohesivo.
 sources:
   - url: https://github.com/ibexa/oss

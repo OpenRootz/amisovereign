@@ -12,7 +12,14 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Smartlook says it has joined Cisco and will wind down into Digital Experience Analytics within Splunk Observability Cloud. The subprocessors page shows a wind-down FAQ (platform to be deactivated and remaining customer data deleted) without a list. Operator recorded as Cisco; the Czech origin is not confirmed. The privacy policy names no storage location, data centre or hosting provider. The status page lists AWS eu-central-1 components, but that is not a statement about customer data storage. Hosting is not recorded."
+maintenance:
+  status: ending
+  end_date: "2027-09-30"
+  successor: splunk
+  sources:
+    - url: https://www.smartlook.com/
+      updated_at: 2026-12-22
+notes: "Smartlook says it has joined Cisco and will wind down into Digital Experience Analytics within Splunk Observability Cloud. The subprocessors page shows a wind-down FAQ (platform to be deactivated and remaining customer data deleted) without a list. Operator recorded as Cisco; the Czech origin is not confirmed. The privacy policy names no storage location, data centre or hosting provider. The status page lists AWS eu-central-1 components, but that is not a statement about customer data storage. Hosting is not recorded. Sale of new subscriptions ended on 31 May 2026 and renewals on 31 August 2026; support ends on 31 August 2027 and the platform is decommissioned on 30 September 2027."
 sources:
   - url: https://www.smartlook.com/privacy-policy/
     updated_at: 2026-12-01

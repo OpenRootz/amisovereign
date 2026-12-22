@@ -14,6 +14,12 @@ open_source: open-core
 license: AGPL-3.0
 self_hostable: true
 data_export: open-format
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/owncloud/ocis
+      updated_at: 2026-12-21
 notes: "Owned by Kiteworks (US) since the November 2023 merger, per press coverage. Enterprise extensions are proprietary. Forked as OpenCloud in 2025 (separate product)."
 sources:
   - url: https://en.wikipedia.org/wiki/OwnCloud

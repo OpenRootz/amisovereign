@@ -13,6 +13,12 @@ open_source: full
 license: BSD-3-Clause
 self_hostable: true
 data_export: open-format
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/solidusio/solidus
+      updated_at: 2026-12-21
 notes: "The GitHub page names Nebulab as main contributor and director and lists Super Good Software as an ambassador. The solidus.io privacy policy (updated August 2023) names Nebulab, Inc. (Delaware, US) as owner and data controller of the website; nebulab.com names Nebulab S.r.l. (Pescara)."
 sources:
   - url: https://solidus.io/

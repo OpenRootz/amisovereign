@@ -14,6 +14,12 @@ license: MIT (core); enterprise/ directory under its own license
 self_hostable: true
 data_export: unknown
 related: [chatwoot-cloud]
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/chatwoot/chatwoot
+      updated_at: 2026-12-21
 notes: "Core is MIT-licensed per the repository LICENSE; the enterprise/ directory is separately licensed. Operator is Chatwoot, Inc., Delaware per its handbook."
 sources:
   - url: https://github.com/chatwoot/chatwoot

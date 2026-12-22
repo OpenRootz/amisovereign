@@ -14,6 +14,12 @@ open_source: full
 license: AGPL-3.0
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/fileverse/fileverse-ddocs
+      updated_at: 2026-12-21
 notes: "Documents stay in the browser. Saving to decentralised IPFS servers for sharing and sync is optional."
 sources:
   - url: https://fileverse.io/

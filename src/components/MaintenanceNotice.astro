@@ -1,0 +1,35 @@
+---
+// Says at the top of a tool page that the tool has ended or will end. Nothing for a maintained tool.
+import { loadDataset } from '../lib/load.ts';
+import { formatDate } from '../lib/freshness.ts';
+import { maintenanceSentence } from '../lib/maintenance.ts';
+import type { Product } from '../lib/types.ts';
+
+interface Props {
+  product: Product;
+}
+const { product } = Astro.props;
+const m = product.maintenance?.status === 'active' ? undefined : product.maintenance;
+const successor = m?.successor ? loadDataset().products[m.successor] : undefined;
+---
+
+{m && (
+  <p class="end-note">
+    <strong>{maintenanceSentence(product.name, m)}</strong>
+    {successor && (
+      <>
+        {' '}
+        Its maker names <a href={`/products/${successor.id}/`}>{successor.name}</a> as the replacement.
+      </>
+    )}
+    {m.sources.map((s) => (
+      <>
+        {' '}
+        <a href={s.url} rel="noopener">
+          Source
+        </a>
+        {s.updated_at && `, checked ${formatDate(s.updated_at)}.`}
+      </>
+    ))}
+  </p>
+)}

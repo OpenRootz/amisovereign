@@ -13,6 +13,12 @@ open_source: full
 license: Apache-2.0
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://code.ametys.org/projects/AMETYS/repos/cms
+      updated_at: 2026-12-21
 notes: "The vendor also describes SaaS deployment. The cited pages name no hosting location for that offering. The company register entry of Anyware Services lists .Ametys, Ametys Campus and Ametys Territorial as its trade names."
 sources:
   - url: https://www.ametys.org

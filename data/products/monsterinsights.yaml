@@ -14,6 +14,12 @@ open_source: open-core
 license: GPL-2.0-or-later
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://wordpress.org/plugins/google-analytics-for-wordpress/
+      updated_at: 2026-12-21
 notes: "The site terms name MonsterInsights, LLC as the operator; its parent Awesome Motive is named in company sources, which is used as operator here. The free version is listed on WordPress.org; the site terms say the WordPress plugin is licensed under the GNU general public license version 2.0 or later, and the plugin page calls the free version the lite version of MonsterInsights Pro, with Pro-only features such as custom dimensions."
 sources:
   - url: https://www.monsterinsights.com/terms-of-service/

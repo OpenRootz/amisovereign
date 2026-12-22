@@ -15,6 +15,12 @@ license: AGPL-3.0
 self_hostable: true
 data_export: open-format
 related: [matrix-org]
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/element-hq/synapse
+      updated_at: 2026-12-21
 notes: "AGPL-3.0, or a commercial licence from Element Creations Ltd (README). Developed by Element; the Matrix.org Foundation is a separate body and is not listed as operator here."
 sources:
   - url: https://github.com/element-hq/synapse

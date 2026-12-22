@@ -13,7 +13,9 @@ import {
   type ToolSection,
 } from '../lib/categories.ts';
 import Cite from './Cite.astro';
-import { kindClass, kindLabel } from '../lib/kind.ts';
+import Badges from './Badges.astro';
+import { toolBadges } from '../lib/badges.ts';
+import { maintenanceMark } from '../lib/maintenance.ts';
 import { lawPath } from '../lib/laws.ts';
 
 interface Link {
@@ -177,8 +179,13 @@ const join = (extra: string) => `${filter}${filter.includes('?') ? '&' : '?'}${e
           <div class="cat-tool-name">
             <a href={`/products/${v.product.id}/`}>{v.product.name}</a>
             <span class="cat-tool-tags">
-              <span class:list={['tag', kindClass(v.product)]}>{kindLabel(v.product)}</span>
-              {v.product.open_source === 'full' && <span class="tag tag-open">Open source</span>}
+              <Badges
+                badges={toolBadges({
+                  ...v.product,
+                  open: v.product.open_source === 'full',
+                  mark: maintenanceMark(v.product.maintenance),
+                })}
+              />
             </span>
           </div>
           <p>{toolSummary(v)}</p>

@@ -13,6 +13,12 @@ open_source: open-core
 license: MIT
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/webiny/webiny-js
+      updated_at: 2026-12-21
 notes: The terms say the open source version is licensed under the MIT License; paid Business and Enterprise plans use a separate subscription licence.
 sources:
   - url: https://www.webiny.com/terms-of-service

@@ -21,6 +21,12 @@ open_source: clients
 license: MIT
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://wordpress.org/plugins/cookie-notice/
+      updated_at: 2026-12-21
 notes: "Plugin is MIT licensed (per the plugin readme); the Hu-manity.co service is not open source. Privacy policy: account and consent data processed in the EU (AWS Ireland region); non-US user data transferred to and processed in the United States. Payment card details handled by Braintree (not listed as a dependency). Plugin author on WordPress.org is 'Humanityco'."
 sources:
   - url: https://wordpress.org/plugins/cookie-notice/

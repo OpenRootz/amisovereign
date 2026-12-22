@@ -17,6 +17,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-09"
+  sources:
+    - url: https://community.bonterratech.com/product-updates/nfg-updates-color-palette-for-enhanced-accessibility-standards-4024
+      updated_at: 2026-12-21
 notes: "The Network for Good Data Security and Privacy FAQ (Intercom help centre, archived copy from 2025) states that all data, including primary and secondary databases and backups, is stored in US-based AWS availability zones and regions, and that Bonterra uses AWS as its infrastructure provider. The specific region is not stated. The donor-advised fund arm was split off as For Good. The Network for Good domain now redirects to the Bonterra privacy policy."
 sources:
   - url: https://www.bonterratech.com/blog/network-for-good

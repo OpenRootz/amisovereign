@@ -3,12 +3,14 @@
 //
 // What counts is a fact that a verdict, a law's reach or a listing can depend on:
 // - tools: name, service or software, operator or developer, storage locations and whether the customer picks them,
-//   providers with their role and access, encryption, open source and licence, self-hosting, data export
+//   providers with their role and access, encryption, open source and licence, self-hosting, data export,
+//   an announced or past end
 // - organisations: name, country, owners with control and certainty, sanctions and restriction listings
 // - laws: name, jurisdiction, what triggers them, what they cover
 // Left out: entries in official registers (they never change a verdict), sources and their dates, notes, descriptions,
 // websites and brands, how the directory sorts its tools (categories, types, related tools, add-ons), owner shares
 // (free text), and what only the sanctions screening reads.
+import { formatPartial } from './maintenance.ts';
 import type { Dependency, Law, Org, Ownership, Product, SanctionListing } from './types.ts';
 
 export type RecordKind = 'product' | 'org' | 'law';
@@ -26,6 +28,7 @@ export type Field =
   | 'licence'
   | 'self-hosting'
   | 'export'
+  | 'maintenance'
   | 'country'
   | 'owners'
   | 'listings'
@@ -188,6 +191,17 @@ const listings = (list: SanctionListing[] | undefined, names: Names) => [
 
 const places = (codes: string[], names: Names) => codes.map(names.place);
 
+/** Only an end counts: a newer date of the last update is no news. */
+function endChange(a: Product, b: Product): string[] {
+  const end = (p: Product) => {
+    const m = p.maintenance;
+    if (!m || m.status === 'active') return undefined;
+    const date = m.end_date && formatPartial(m.end_date);
+    return m.status === 'ending' ? `announced for ${date}` : `discontinued${date ? ` (${date})` : ''}`;
+  };
+  return valueChange('End of the tool', end(a), end(b));
+}
+
 function productChanges(a: Product, b: Product, names: Names): Array<[Field, string[]]> {
   const role = (p: Product) => (p.kind === 'software' ? 'Developer' : 'Operator');
   const org = (p: Product) => (p.operator === undefined ? undefined : names.org(p.operator));
@@ -224,6 +238,7 @@ function productChanges(a: Product, b: Product, names: Names): Array<[Field, str
         ? []
         : [b.self_hostable ? 'Now recorded as self-hostable' : 'No longer recorded as self-hostable'],
     ],
+    ['maintenance', endChange(a, b)],
     ['export', wordChange('Data export', EXPORT, a.data_export, b.data_export)],
   ];
 }

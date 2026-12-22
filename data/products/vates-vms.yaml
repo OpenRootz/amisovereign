@@ -13,6 +13,12 @@ encryption: unknown
 open_source: open-core
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/vatesfr/xen-orchestra
+      updated_at: 2026-12-21
 notes: "Virtualization stack made of XCP-ng and Xen Orchestra, which Vates maintains as open source projects. Support is sold as a subscription."
 sources:
   - url: https://vates.tech/en/

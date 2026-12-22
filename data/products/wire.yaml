@@ -13,6 +13,12 @@ open_source: full
 license: "AGPL-3.0 (server), GPL-3.0 (clients)"
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/wireapp/wire-server
+      updated_at: 2026-12-21
 notes: "Security page says Wire's servers are in Germany and Ireland, with hosting providers not named. Legal page only says Wire follows European privacy laws. The server can be self-hosted: the documentation covers a production installation on the customer's own virtual machines and Kubernetes, and Wire also sells an on-premises edition."
 sources:
   - url: https://wire.com/en/security/

@@ -31,6 +31,12 @@ open_source: full
 license: BSD-3-Clause
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/netbirdio/netbird
+      updated_at: 2026-12-21
 notes: "The privacy policy says 'We process your personal data in the EU/EEA' and that AWS data 'are only processed on servers in the EU/EEA'. It also lists Auth0 (owned by Okta), Cloudflare, HubSpot, Reddit and OpenAI with US locations and names no single storage region for the managed service. Repository licences are BSD-3-Clause, with the management, signal and relay directories under AGPL-3.0."
 sources:
   - url: https://netbird.io/privacy

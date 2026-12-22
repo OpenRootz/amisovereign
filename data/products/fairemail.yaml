@@ -12,6 +12,12 @@ encryption: unknown
 open_source: full
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/M66B/FairEmail
+      updated_at: 2026-12-21
 notes: "The app is provided by FairCode B.V. in Dordrecht. The copyright holder named on the site is an individual developer. The app connects to the user's own email servers and sends no data to a service of its own."
 sources:
   - url: https://email.faircode.eu/

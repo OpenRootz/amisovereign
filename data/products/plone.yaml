@@ -13,6 +13,12 @@ open_source: full
 license: GPL-2.0
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/plone/Products.CMFPlone
+      updated_at: 2026-12-21
 notes: "Licence GPL-2.0 per the Products.CMFPlone repository."
 sources:
   - url: https://plone.org/foundation
