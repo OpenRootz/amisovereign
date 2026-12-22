@@ -14,6 +14,12 @@ open_source: none
 license: Elastic-2.0
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/rudderlabs/rudder-server
+      updated_at: 2026-12-22
 notes: "Cloud has separate US and EU data-plane regions; the DPA refers to an AWS region chosen for the customer's account. The EU region country is not named in sources, so only US is listed. A third-party review says RudderStack does not store customer data, which conflicts with its terms (retention in s.6.3). The rudder-server repository says the data plane is source available under the Elastic License 2.0, which is not an open-source licence."
 sources:
   - url: https://www.rudderstack.com/master-service-agreement/2023-02-06/

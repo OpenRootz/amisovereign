@@ -13,6 +13,12 @@ open_source: none
 license: Statamic proprietary licence
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/statamic/cms
+      updated_at: 2026-12-22
 notes: "Licence file is proprietary (copyright Statamic, LLC; not for reuse). The privacy policy describes self-hosted software and says the company is located in the United States."
 sources:
   - url: https://github.com/statamic/cms/blob/6.x/LICENSE.md

@@ -15,6 +15,12 @@ license: Sustainable Use License
 self_hostable: true
 data_export: open-format
 related: [n8n-cloud]
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/n8n-io/n8n
+      updated_at: 2026-12-22
 notes: Source-available under the fair-code Sustainable Use License, not OSI open source. Restricts reselling n8n as a competing hosted service. Enterprise features are proprietary.
 sources:
   - url: https://en.wikipedia.org/wiki/N8n

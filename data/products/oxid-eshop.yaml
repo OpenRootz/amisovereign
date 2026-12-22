@@ -13,6 +13,12 @@ open_source: none
 license: OXID eShop Community Edition Lizenz 2022
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/OXID-eSales/oxideshop_ce
+      updated_at: 2026-12-22
 notes: "Source-available, not open source: the Community Edition licence (2022) provides the software 'for the purposes of evaluating, testing and proof of concepts' and is intended exclusively for non-commercial use; commercial use needs a licence from OXID eSales. Commercial editions are sold alongside. Owner Marondo Capital (majority, 2019 source)."
 sources:
   - url: https://oxid-esales.com/en/company

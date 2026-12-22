@@ -13,6 +13,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://apps.apple.com/kr/app/%EB%8B%B9%EA%B7%BC/id1018769995
+      updated_at: 2026-12-22
 notes: "Operator from the Korean App Store provider field (주식회사 당근마켓). The karrotmarket.com footer names Karrot Canada Corp. for the Canadian site only. The US privacy policy says 'Personal information of our North American users is stored in Canada' and that some providers process data in the United States; this covers North American users only, not the product as a whole, so hosting is not recorded. No sub-processor list is published. Owner not recorded."
 sources:
   - url: https://apps.apple.com/kr/app/%EB%8B%B9%EA%B7%BC/id1018769995

@@ -17,8 +17,8 @@ maintenance:
   status: active
   last_update: "2026-12"
   sources:
-    - url: https://github.com/mozilla/releases-comm-central
-      updated_at: 2026-12-21
+    - url: https://www.thunderbird.net/en-US/thunderbird/releases/
+      updated_at: 2026-12-22
 notes: "Desktop app that keeps messages, passwords and settings in a profile folder on the user's computer."
 sources:
   - url: https://www.mozilla.org/en-US/about/leadership/mzla-technologies-corp/

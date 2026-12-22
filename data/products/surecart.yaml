@@ -13,6 +13,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://wordpress.org/plugins/surecart/
+      updated_at: 2026-12-22
 notes: "Operator named in the terms of service (SureCart Inc., Delaware law). Terms state that some software components are GPL-licensed; the hosted service itself is not open source. Privacy policy says the United States is where 'our servers are primarily located' (India is named as an operating location, not a storage one), so recorded as US; the list is not exhaustive."
 sources:
   - url: https://surecart.com/terms

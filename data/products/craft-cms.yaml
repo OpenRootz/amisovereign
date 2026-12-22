@@ -14,6 +14,12 @@ license: Craft License (proprietary)
 self_hostable: true
 data_export: unknown
 related: [craft-cloud]
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/craftcms/cms
+      updated_at: 2026-12-22
 notes: "Source code is published on GitHub under the Craft License, a proprietary source-available licence rather than an OSI open-source licence. Hosted option: Craft Cloud."
 sources:
   - url: https://github.com/craftcms/cms/blob/5.x/LICENSE.md
