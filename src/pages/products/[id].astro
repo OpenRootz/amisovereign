@@ -1,34 +1,33 @@
 ---
 import Base from '../../layouts/Base.astro';
-import PerspectiveBar from '../../components/PerspectiveBar.astro';
-import Light from '../../components/Light.astro';
-import { loadDataset } from '../../lib/load.ts';
-import { reachesByLaw } from '../../lib/graph.ts';
-import { kindClass, kindLabel, youHost } from '../../lib/kind.ts';
-import { allViews } from '../../lib/views.ts';
-import { inlineJson } from '../../lib/json.ts';
-import { DIMENSIONS } from '../../lib/evaluate.ts';
-import { issueUrl, mailUrl, SITE } from '../../site.ts';
-import Cc from '../../components/Cc.astro';
-import ToolFaq from '../../components/ToolFaq.astro';
-import Badges from '../../components/Badges.astro';
-import MaintenanceNotice from '../../components/MaintenanceNotice.astro';
-import { maintenanceBadge } from '../../lib/badges.ts';
-import { formatPartial, maintenanceMark } from '../../lib/maintenance.ts';
+import Alternatives from '../../components/Alternatives.astro';
+import AtAGlance from '../../components/AtAGlance.astro';
 import Cite from '../../components/Cite.astro';
+import Dependencies from '../../components/Dependencies.astro';
+import LegalReach from '../../components/LegalReach.astro';
+import Light from '../../components/Light.astro';
+import MaintenanceNotice from '../../components/MaintenanceNotice.astro';
+import Ownership from '../../components/Ownership.astro';
+import PerspectiveBar from '../../components/PerspectiveBar.astro';
 import RecentChanges from '../../components/RecentChanges.astro';
-import { categoryUrl, subcategoryIn, subcategoryPaths, subcategoryUrl } from '../../lib/categories.ts';
-import { companyPath } from '../../lib/companies.ts';
-import { toolFeedOf } from '../../lib/feeds.ts';
-import { faqContext, inShort } from '../../lib/faq.ts';
-import { formatDate, pageSources, STALE_MONTHS } from '../../lib/freshness.ts';
-import { alternativeHtml, rankGroups } from '../../lib/alternatives.ts';
-import { levelMeter, levelScale } from '../../lib/levels.ts';
-import { alternativesOf, cardData, slimView } from '../../lib/directory-data.ts';
-import { lights } from '../../lib/card.ts';
-import { productSummary, productTitle } from '../../lib/summary.ts';
+import Registers from '../../components/Registers.astro';
+import SanctionListings from '../../components/SanctionListings.astro';
+import ToolFaq from '../../components/ToolFaq.astro';
+import ToolHead from '../../components/ToolHead.astro';
+import ToolSources from '../../components/ToolSources.astro';
 import { productJsonLd } from '../../lib/agents.ts';
+import { lights } from '../../lib/card.ts';
+import { categoryUrl, subcategoryIn, subcategoryUrl } from '../../lib/categories.ts';
+import { cardData, slimView } from '../../lib/directory-data.ts';
+import { DIMENSIONS } from '../../lib/evaluate.ts';
+import { toolFeedOf } from '../../lib/feeds.ts';
+import { formatDate, pageSources, STALE_MONTHS } from '../../lib/freshness.ts';
+import { inlineJson } from '../../lib/json.ts';
+import { loadDataset } from '../../lib/load.ts';
+import { productSummary, productTitle } from '../../lib/summary.ts';
 import type { ProductView } from '../../lib/types.ts';
+import { allViews } from '../../lib/views.ts';
+import { issueUrl } from '../../site.ts';
 
 export function getStaticPaths() {
   return Object.values(allViews()).map((view) => ({ params: { id: view.product.id }, props: { view } }));
@@ -42,77 +41,10 @@ const summary = productSummary(card, reaches, (c) => ds.countries[c] ?? ds.blocs
 const categories = product.categories.map((id) => ds.categories.find((c) => c.id === id)!);
 // Each category with the subcategory the tool is in, if that has a page.
 const trails = categories.map((c) => ({ category: c, sub: subcategoryIn(c.id, product.types) }));
-/** The subcategory page that lists the same tools as a group of alternatives. */
-const typePage = (type: string) => {
-  const found = subcategoryPaths().find((s) => s.type.id === type);
-  return found && subcategoryUrl(found.category.id, type);
-};
-const operatorPath = chain[0] && companyPath(chain[0].id);
-const country = (c?: string) => (c ? (ds.countries[c] ?? c) : 'country not documented');
-const shortUrl = (u: string) => {
-  try {
-    const x = new URL(u);
-    return (x.hostname.replace(/^www\./, '') + x.pathname).replace(/\/$/, '');
-  } catch {
-    return u;
-  }
-};
-const host = (u: string) => {
-  try {
-    return new URL(u).hostname.replace(/^www\./, '');
-  } catch {
-    return u;
-  }
-};
 const sources = pageSources(view, ds.orgs);
 const checked = view.checked;
-const OPEN = { full: 'Open source', 'open-core': 'Open core', clients: 'Open clients only', none: 'Proprietary' };
-const EXPORT = { 'open-format': 'Open formats', proprietary: 'Proprietary format', none: 'None', unknown: 'Unknown' };
-const ROLE: Record<string, string> = {
-  hosting: 'Hosting',
-  cdn: 'CDN',
-  dns: 'DNS',
-  'email-delivery': 'Email delivery',
-  payments: 'Payments',
-  analytics: 'Analytics',
-  support: 'Support',
-  ai: 'AI',
-  sync: 'Sync',
-  development: 'Development',
-  other: 'Other',
-};
-const ENCRYPTION = {
-  e2e: 'End-to-end encrypted',
-  'zero-access': 'Zero-access encryption (provider cannot read stored content)',
-  'at-rest': 'Encrypted at rest (provider holds the keys)',
-  transport: 'Encrypted in transit only',
-  unknown: 'Unknown',
-};
-const EXPOSES = { content: 'content', metadata: 'metadata only', 'software-supply': 'software updates, not your data' };
-const SCOPE = {
-  product: undefined,
-  edition: 'Covers a separate edition, not the standard product.',
-  part: 'Covers only part of what is offered under this name.',
-};
-// Register entries by scheme, so that a provider with several listed services names the scheme once.
-const registers = Object.values(ds.assuranceSchemes)
-  .map((scheme) => ({ scheme, entries: (product.assurance ?? []).filter((a) => a.scheme === scheme.id) }))
-  .filter((g) => g.entries.length > 0);
-const related = (product.related ?? []).map((id) => ds.products[id]).filter((p) => p !== undefined);
-const groups = (product.types ?? [])
-  .map((id) => ({ type: ds.toolTypes.find((t) => t.id === id)!, all: alternativesOf(id, allViews()) }))
-  .filter((g) => g.all.length > 1);
-// Already linked at the top of the page, or this tool itself.
-const notAlternatives = [product.id, ...related.map((p) => p.id)];
-const ranked = rankGroups(
-  groups.map((g) => g.all),
-  product.kind,
-  null,
-  notAlternatives,
-);
 // The platforms an add-on runs on: their verdicts are shown beside its own, never folded into them.
 const hostViews = (view.hosts ?? []).map((h) => allViews()[h.id]).filter((v) => v !== undefined);
-const altContext = { countryName: (c: string) => ds.countries[c] ?? ds.blocs[c]?.name ?? c };
 ---
 
 <Base
@@ -150,56 +82,7 @@ const altContext = { countryName: (c: string) => ds.countries[c] ?? ds.blocs[c]?
       ))}
     </nav>
 
-    <header class="product-head">
-      <div class="product-title">
-        <h1>{product.name}</h1>
-        <div class="card-badges">
-          <span class:list={['tag', kindClass(product)]}>{kindLabel(product)}</span>
-          <span class:list={['tag', product.open_source === 'full' ? 'tag-open' : 'tag-plain']}>
-            {OPEN[product.open_source]}
-            {product.license && ` · ${product.license}`}
-          </span>
-          <Badges badges={maintenanceBadge(maintenanceMark(product.maintenance))} />
-        </div>
-      </div>
-      {(view.hosts?.length ?? 0) > 0 && (
-        <p class="product-addon">
-          Add-on for{' '}
-          {view.hosts!.map((h, i) => (
-            <>
-              {i > 0 && (i === view.hosts!.length - 1 ? ' and ' : ', ')}
-              <a href={`/products/${h.id}/`}>{h.name}</a>
-            </>
-          ))}
-          : it runs inside that platform, whose own exposure applies as well.
-        </p>
-      )}
-      {product.description && <p class="lead">{product.description}</p>}
-      <p class="in-short">{inShort(view, faqContext(view, ds, allViews()))}</p>
-      <p class="product-meta">
-        <span>
-          <Cc code={chain[0]?.country} /> {product.kind === 'software' ? 'Developed by' : 'Run by'}{' '}
-          {chain[0] ? (
-            <strong>{operatorPath ? <a href={operatorPath}>{chain[0].name}</a> : chain[0].name}</strong>
-          ) : (
-            <span class="muted">not documented</span>
-          )}
-        </span>
-        <a href={product.website} rel="noopener">
-          {host(product.website)} ↗
-        </a>
-        {(product.brands?.length ?? 0) > 0 && <span class="muted">Also sold as {product.brands!.join(', ')}</span>}
-      </p>
-      {related.length > 0 && (
-        <p class="related">
-          {related.map((r) => (
-            <a class="related-link" href={`/products/${r.id}/`}>
-              <span class="muted">{r.kind === 'software' ? 'Self-host it:' : 'Hosted version:'}</span> {r.name} →
-            </a>
-          ))}
-        </p>
-      )}
-    </header>
+    <ToolHead view={view} />
 
     <p class="provenance">
       Based on{' '}
@@ -247,315 +130,11 @@ const altContext = { countryName: (c: string) => ds.countries[c] ?? ds.blocs[c]?
 
     <div class="product-grid">
       <div class="product-main">
-        <section aria-labelledby="reach" class="block">
-          <h2 id="reach">Who can compel access</h2>
-          {reaches.length === 0 && (
-            <p class="muted">
-              {chain.length === 0 || chain.some((o) => !o.country)
-                ? 'Unknown: without a documented operator and country, legal reach cannot be assessed.'
-                : !youHost(product) && product.hosting.length === 0
-                  ? 'No documented law reaches this product, but where it stores data is not documented.'
-                  : 'No documented law reaches this product.'}
-            </p>
-          )}
-          <ul class="reaches">
-            {reachesByLaw(reaches).map((l) => (
-              <li data-reach-jurisdiction={l.jurisdiction} class:list={['reach', { presumed: l.presumed }]}>
-                <div class="reach-head">
-                  <a class="reach-law" href={`/laws/${l.law}/`}>
-                    {l.lawShort}
-                  </a>
-                  <span class="trust-tag" />
-                </div>
-                <p class="reach-meta">
-                  {l.presumed ? 'Would expose' : 'Exposes'} {EXPOSES[l.exposes]}
-                  {l.ways.length > 1 && <> · {l.ways.length} paths</>}
-                </p>
-                <ul class="reach-ways">
-                  {l.ways.map((r) => (
-                    <li>
-                      <ol class="path">
-                        {r.path
-                          .filter((s) => s.kind !== 'product' && s.kind !== 'law')
-                          .map((s) => (
-                            <li>
-                              <span class="rel">
-                                {s.rel
-                                  ?.replace(/^(cdn|dns|ai)\b/, (m) => m.toUpperCase())
-                                  .replace(/^other by/, 'other service by')}
-                              </span>
-                              <span class={`step step-${s.kind}`}>{s.label}</span>
-                            </li>
-                          ))}
-                      </ol>
-                      {(r.exposes !== l.exposes || r.presumed) && (
-                        <span class="way-meta">
-                          {r.exposes !== l.exposes && EXPOSES[r.exposes]}
-                          {r.exposes !== l.exposes && r.presumed && ' · '}
-                          {r.presumed && (
-                            <span class="presumed-tag">possible: relies on a presumed, unconfirmed owner</span>
-                          )}
-                        </span>
-                      )}
-                    </li>
-                  ))}
-                </ul>
-              </li>
-            ))}
-          </ul>
-        </section>
-
-        {sanctions.length > 0 && (
-          <section aria-labelledby="sanctions" class="block">
-            <h2 id="sanctions">
-              {sanctions.some((h) => h.kind === 'restriction')
-                ? sanctions.some((h) => h.kind !== 'restriction')
-                  ? 'Sanctions and restrictions'
-                  : 'Restrictions'
-                : 'Sanctions'}
-            </h2>
-            <ul class="reaches">
-              {sanctions.map((h) => (
-                <li
-                  class="reach"
-                  data-reach-jurisdiction={h.global ? 'UN' : h.jurisdiction}
-                  data-global={h.global ? 'true' : undefined}
-                  data-kind={h.kind === 'restriction' ? 'restriction' : 'sanction'}
-                >
-                  <div class="reach-head">
-                    <a class="reach-law" href={`/sanctions/#${h.regime}`}>
-                      {h.regimeName}
-                    </a>
-                    <span class="trust-tag" />
-                  </div>
-                  <p class="reach-meta">
-                    <Cc code={h.org.country} /> {h.org.name} ·{' '}
-                    {h.presumed ? `presumed ${h.role} (not confirmed)` : h.role}
-                    {h.since && <> · since {h.since}</>}
-                  </p>
-                  {h.program && <p class="muted small">{h.program}</p>}
-                </li>
-              ))}
-            </ul>
-          </section>
-        )}
-
-        {registers.length > 0 && (
-          <section aria-labelledby="registers" class="block">
-            <h2 id="registers">Official registers</h2>
-            <p class="muted small">
-              Entries in public registers of assessed or certified services. They do not change the verdicts: most such
-              schemes check security, not who controls a service. Levels can be compared only within one register. A
-              scheme without a register says so in its entry.
-            </p>
-            <ul class="registers" id="register-list">
-              {registers.map(({ scheme, entries }) => (
-                <li data-jurisdiction={scheme.jurisdiction}>
-                  <details>
-                    <summary>
-                      <Cc code={scheme.jurisdiction} />
-                      <strong>{scheme.name}</strong>{' '}
-                      <span class="muted small">
-                        {entries.length} {entries.length === 1 ? 'entry' : 'entries'}
-                      </span>{' '}
-                      <Fragment
-                        set:html={levelMeter(
-                          entries.flatMap((a) => a.level ?? []),
-                          scheme,
-                        )}
-                      />
-                      {scheme.status && <span class="level-meter">· {scheme.status}</span>}
-                      {scheme.ranked === false && entries.some((a) => a.level) && (
-                        <span class="level-meter">
-                          · {[...new Set(entries.flatMap((a) => a.level ?? []))].join(', ')}
-                        </span>
-                      )}
-                    </summary>
-                    <p>{scheme.means}</p>
-                    {scheme.no_register && <p class="small">{scheme.no_register}</p>}
-                    <p class="muted small">
-                      {scheme.issuer}
-                      {scheme.levels ? `. ${levelScale(scheme)}` : '. No levels: a service is listed or not.'}
-                    </p>
-                    <ul class="register-entries">
-                      {entries.map((a) => (
-                        <li>
-                          <p class="register-service">
-                            {a.service}
-                            {a.level && (
-                              <>
-                                {` · ${a.level} `}
-                                <Fragment set:html={levelMeter([a.level], scheme)} />
-                              </>
-                            )}
-                            {!a.level && scheme.levels && ' · type not stated'}
-                          </p>
-                          {SCOPE[a.scope] && <p class="small">{SCOPE[a.scope]}</p>}
-                          {a.audited && (
-                            <p class="small">
-                              {a.audited.from ? (
-                                <>
-                                  Audited period <time datetime={a.audited.from}>{formatDate(a.audited.from)}</time> to{' '}
-                                  <time datetime={a.audited.to}>{formatDate(a.audited.to)}</time>
-                                </>
-                              ) : (
-                                <>
-                                  Audited on <time datetime={a.audited.to}>{formatDate(a.audited.to)}</time>
-                                </>
-                              )}
-                              {a.audited.report && (
-                                <>
-                                  , report of <time datetime={a.audited.report}>{formatDate(a.audited.report)}</time>
-                                </>
-                              )}
-                              .
-                            </p>
-                          )}
-                          {!a.audited && scheme.no_register && <p class="small">Audited period not stated.</p>}
-                          <p class="muted small">
-                            {a.since && (
-                              <>
-                                From <time datetime={a.since}>{formatDate(a.since)}</time>{' '}
-                              </>
-                            )}
-                            {a.until && (
-                              <>
-                                {a.since ? 'to' : 'Until'} <time datetime={a.until}>{formatDate(a.until)}</time>
-                                {a.renewal_pending ? (
-                                  ', valid beyond that while a renewal is decided'
-                                ) : (
-                                  <strong class="register-ended" data-until={a.until} hidden>
-                                    {' '}
-                                    (this date has passed)
-                                  </strong>
-                                )}{' '}
-                              </>
-                            )}
-                            {(a.since || a.until) && '· '}
-                            {a.sources.map((src, i) => (
-                              <>
-                                {i > 0 && ' · '}
-                                <a href={src.url} rel="noopener">
-                                  Source
-                                </a>
-                                {a.reference && `, no. ${a.reference}`}
-                                {src.updated_at && (
-                                  <>
-                                    , checked <time datetime={src.updated_at}>{formatDate(src.updated_at)}</time>
-                                  </>
-                                )}
-                              </>
-                            ))}
-                          </p>
-                        </li>
-                      ))}
-                    </ul>
-                  </details>
-                </li>
-              ))}
-            </ul>
-            <p class="registers-other muted small" data-md="skip" hidden>
-              <span></span> <button type="button" aria-controls="register-list"></button>
-            </p>
-          </section>
-        )}
-
-        {registers.length === 0 && product.kind === 'service' && (
-          <p class="muted small">
-            No entry recorded in <a href="/about/#registers">official registers</a> of assessed or certified services.
-          </p>
-        )}
-
-        <section aria-labelledby="ownership" class="block">
-          <h2 id="ownership">Ownership</h2>
-          {chain.length === 0 && <p class="muted">No source names a company or organisation behind this tool.</p>}
-          <ol class="owner-tree">
-            {chain.map((o, i) => (
-              <li
-                class:list={[
-                  'owner',
-                  { 'owner-top': (o.owners ?? []).filter((l) => l.control !== false).length === 0 },
-                ]}
-              >
-                <div class="owner-card">
-                  <Cc code={o.country} size="lg" />
-                  <div>
-                    <strong>{companyPath(o.id) ? <a href={companyPath(o.id)}>{o.name}</a> : o.name}</strong>
-                    <span class="muted small">
-                      {country(o.country)}
-                      {o.kind && <> · {o.kind}</>}
-                      {i === 0 && <> · {product.kind === 'software' ? 'developer' : 'operator'}</>}
-                    </span>
-                  </div>
-                </div>
-                {o.notes && <p class="muted small owner-notes">{o.notes}</p>}
-                {(o.owners ?? []).length > 0 && (
-                  <ul class="owner-links">
-                    {(o.owners ?? []).map((link) => (
-                      <li class:list={{ minority: link.control === false, presumed: link.certainty === 'presumed' }}>
-                        <span class="rel">
-                          {link.control === false
-                            ? 'minority stake'
-                            : link.certainty === 'presumed'
-                              ? 'presumably controlled by'
-                              : 'controlled by'}
-                        </span>
-                        <Cc code={ds.orgs[link.org]?.country} /> {ds.orgs[link.org]?.name ?? link.org}
-                        {link.share && <span class="muted small"> · {link.share}</span>}
-                        {link.certainty === 'presumed' && (
-                          <span class="presumed-tag small">
-                            {' '}
-                            · not confirmed
-                            {(link.sources ?? []).map((src, k) => (
-                              <>
-                                {' '}
-                                <a href={src.url} rel="noopener nofollow">
-                                  [{k + 1}]
-                                </a>
-                              </>
-                            ))}
-                          </span>
-                        )}
-                      </li>
-                    ))}
-                  </ul>
-                )}
-              </li>
-            ))}
-          </ol>
-          {chain.at(-1) && (chain.at(-1)!.owners ?? []).length === 0 && (
-            <p class="muted small">No company that controls it is documented.</p>
-          )}
-        </section>
-
-        <section aria-labelledby="deps" class="block">
-          <h2 id="deps">Infrastructure &amp; sub-processors</h2>
-          {product.dependencies.length === 0 && <p class="muted">None documented.</p>}
-          {product.dependencies.length > 0 && (
-            <ul class="deps">
-              {product.dependencies.map((d) => {
-                const o = ds.orgs[d.org];
-                return (
-                  <li>
-                    <span class="dep-role">{ROLE[d.role] ?? d.role}</span>
-                    <span class="dep-org">
-                      <Cc code={o?.country} /> {o && !companyPath(o.id) && o.name}
-                      {o && companyPath(o.id) && (
-                        <a href={companyPath(o.id)} title={`All tools that use ${o.name}`}>
-                          {o.name}
-                        </a>
-                      )}
-                    </span>
-                    <span class:list={['dep-data', `dep-${d.data}`]}>
-                      {d.data === 'none' ? 'no data access' : `access: ${d.data}`}
-                    </span>
-                    {d.notes && <p class="muted small dep-notes">{d.notes}</p>}
-                  </li>
-                );
-              })}
-            </ul>
-          )}
-        </section>
+        <LegalReach view={view} />
+        <SanctionListings sanctions={sanctions} />
+        <Registers product={product} />
+        <Ownership view={view} />
+        <Dependencies product={product} />
 
         {product.notes && (
           <section aria-labelledby="notes" class="block">
@@ -566,141 +145,13 @@ const altContext = { countryName: (c: string) => ds.countries[c] ?? ds.blocs[c]?
       </div>
 
       <aside class="product-side">
-        <section class="side-card" aria-labelledby="glance">
-          <h2 id="glance">At a glance</h2>
-          <dl class="glance">
-            <dt>Data stored in</dt>
-            <dd>
-              {youHost(product) ? (
-                'Wherever you host it'
-              ) : product.hosting.length ? (
-                <>
-                  {product.hosting_mode === 'customer-choice' && <span class="muted small">You choose from:</span>}
-                  <span class="flag-list">
-                    {product.hosting.map((c) => (
-                      <Cc code={c} label />
-                    ))}
-                  </span>
-                </>
-              ) : (
-                <span class="muted">Not documented</span>
-              )}
-            </dd>
-            <dt>Encryption</dt>
-            <dd>{ENCRYPTION[product.encryption]}</dd>
-            <dt>Self-hostable</dt>
-            <dd>{product.self_hostable ? 'Yes' : 'No'}</dd>
-            <dt>Data export</dt>
-            <dd>{EXPORT[product.data_export]}</dd>
-            <dt>Licence</dt>
-            <dd>
-              {OPEN[product.open_source]}
-              {product.license && ` (${product.license})`}
-            </dd>
-            {product.maintenance?.last_update && (
-              <>
-                <dt>Last known update</dt>
-                <dd>
-                  {formatPartial(product.maintenance.last_update)}
-                  {product.maintenance.status === 'active' &&
-                    product.maintenance.sources.map((s) => (
-                      <>
-                        {' '}
-                        <a class="small" href={s.url} rel="noopener">
-                          Source
-                        </a>
-                        {s.updated_at && <span class="muted small">, checked {formatDate(s.updated_at)}</span>}
-                      </>
-                    ))}
-                </dd>
-              </>
-            )}
-          </dl>
-        </section>
-
-        <section class="side-card" aria-labelledby="sources">
-          <h2 id="sources">
-            Sources <span class="muted small">{sources.length}</span>
-          </h2>
-          <p class="muted small side-note">
-            Facts on this page come from these sources, each as of the date shown. Ownership and hosting change; if
-            something is out of date, please report it.
-          </p>
-          <ul class="sources">
-            {sources.map((s) => (
-              <li>
-                <a href={s.url} rel="noopener" title={s.url}>
-                  {shortUrl(s.url)}
-                </a>
-                <span class="src-state">
-                  {s.updated_at ? (
-                    <>
-                      Checked <time datetime={s.updated_at}>{formatDate(s.updated_at)}</time>
-                    </>
-                  ) : (
-                    'Date unknown'
-                  )}
-                </span>
-                {s.note && <span class="muted small src-note">{s.note}</span>}
-              </li>
-            ))}
-          </ul>
-          <a class="btn btn-small btn-block" href={issueUrl('correction.yml', `Correction: ${product.name}`)}>
-            Report an error on GitHub
-          </a>
-          <p class="muted small report-mail">
-            No GitHub account? Email <a href={mailUrl(`Correction: ${product.name}`)}>{SITE.email}</a>.
-          </p>
-        </section>
-
+        <AtAGlance product={product} />
+        <ToolSources product={product} sources={sources} />
         <RecentChanges id={product.id} />
       </aside>
     </div>
 
-    {ranked.some((r) => r.length > 0) && (
-      <section
-        aria-labelledby="alternatives"
-        class="block"
-        data-alternatives={JSON.stringify(notAlternatives)}
-        data-kind={product.kind}
-      >
-        <div class="block-head">
-          <h2 id="alternatives">Alternatives</h2>
-          <p class="muted alt-note" data-md="skip">
-            Pick a perspective above to see what fits you best. Until then, open and exportable tools are shown.
-          </p>
-        </div>
-        {groups.map((g, i) => (
-          <div class="alt-group" hidden={!ranked[i]?.length}>
-            <h3 class="alt-cat">
-              {typePage(g.type.id) ? <a href={typePage(g.type.id)}>{g.type.name}</a> : g.type.name}
-            </h3>
-            <ul
-              class="alt-list"
-              data-type={g.type.id}
-              set:html={(ranked[i] ?? []).map((r) => alternativeHtml(r.alt, altContext)).join('')}
-            />
-            {g.all.length - 1 > (ranked[i]?.length ?? 0) && (
-              <p class="alt-more">
-                {typePage(g.type.id) && (
-                  <>
-                    <a href={typePage(g.type.id)}>
-                      See all {g.all.length}
-                      <span class="sr-only"> in {g.type.name}</span>
-                    </a>{' '}
-                    ·{' '}
-                  </>
-                )}
-                <a href={`/?type=${g.type.id}&sort=fit`}>
-                  {typePage(g.type.id) ? 'Rank them by your perspective' : `See all ${g.all.length}`}
-                  <span class="sr-only">: {g.type.name}</span>
-                </a>
-              </p>
-            )}
-          </div>
-        ))}
-      </section>
-    )}
+    <Alternatives product={product} />
 
     <ToolFaq view={view} />
     <Cite title={productTitle(card)} checked={checked} />
@@ -717,42 +168,11 @@ const altContext = { countryName: (c: string) => ds.countries[c] ?? ds.blocs[c]?
 </Base>
 
 <script>
-  import cfg from 'virtual:site-config';
   import { initAlternatives } from '../../lib/alternatives-client.ts';
-  import { expandTrust, isOwnAuthority } from '../../lib/evaluate.ts';
   import { isStale } from '../../lib/freshness.ts';
+  import { initRegisters } from '../../lib/registers-client.ts';
   initAlternatives();
   // Stale against today, not the build date: a page that is not rebuilt still ages.
   for (const el of document.querySelectorAll<HTMLElement>('.stale-note')) el.hidden = !isStale(el.dataset.checked);
-  const today = new Date().toISOString().slice(0, 10);
-  for (const el of document.querySelectorAll<HTMLElement>('.register-ended')) el.hidden = el.dataset.until! >= today;
-
-  // Only registers run by authorities within the visitor's trust, the others on request. All without a perspective.
-  const registers = [...document.querySelectorAll<HTMLElement>('.registers > li')];
-  const note = document.querySelector<HTMLElement>('.registers-other');
-  if (note) {
-    const text = note.querySelector('span')!;
-    const button = note.querySelector('button')!;
-    let showAll = false;
-    const filterRegisters = () => {
-      const { trust } = document.body.dataset;
-      const own = trust ? expandTrust(trust.split(' '), cfg.blocs) : null;
-      const other = registers.filter((li) => own && !isOwnAuthority(li.dataset.jurisdiction!, own));
-      for (const li of registers) li.hidden = !showAll && other.includes(li);
-      note.hidden = other.length === 0;
-      const count = `${other.length} ${other.length === 1 ? 'register' : 'registers'}`;
-      text.textContent =
-        other.length === registers.length
-          ? `No entry in a register from your chosen location. Listed in ${count} from elsewhere.`
-          : `Also listed in ${count} from outside your chosen location.`;
-      button.textContent = showAll ? 'Hide' : 'Show';
-      button.setAttribute('aria-expanded', String(showAll));
-    };
-    button.addEventListener('click', () => {
-      showAll = !showAll;
-      filterRegisters();
-    });
-    filterRegisters();
-    document.addEventListener('verdicts', filterRegisters);
-  }
+  initRegisters();
 </script>

@@ -1,0 +1,75 @@
+---
+// Tools of the same types, ranked without a perspective; src/lib/alternatives-client.ts ranks them for the visitor's.
+import { alternativeHtml, rankGroups } from '../lib/alternatives.ts';
+import { subcategoryPaths, subcategoryUrl } from '../lib/categories.ts';
+import { alternativesOf } from '../lib/directory-data.ts';
+import { loadDataset } from '../lib/load.ts';
+import type { Product } from '../lib/types.ts';
+import { allViews } from '../lib/views.ts';
+
+interface Props {
+  product: Product;
+}
+const { product } = Astro.props;
+const ds = loadDataset();
+/** The subcategory page that lists the same tools as a group of alternatives. */
+const typePage = (type: string) => {
+  const found = subcategoryPaths().find((s) => s.type.id === type);
+  return found && subcategoryUrl(found.category.id, type);
+};
+const groups = (product.types ?? [])
+  .map((id) => ({ type: ds.toolTypes.find((t) => t.id === id)!, all: alternativesOf(id, allViews()) }))
+  .filter((g) => g.all.length > 1);
+// Already linked at the top of the page, or this tool itself.
+const notAlternatives = [product.id, ...(product.related ?? []).filter((id) => ds.products[id])];
+const ranked = rankGroups(
+  groups.map((g) => g.all),
+  product.kind,
+  null,
+  notAlternatives,
+);
+const altContext = { countryName: (c: string) => ds.countries[c] ?? ds.blocs[c]?.name ?? c };
+---
+
+{ranked.some((r) => r.length > 0) && (
+  <section
+    aria-labelledby="alternatives"
+    class="block"
+    data-alternatives={JSON.stringify(notAlternatives)}
+    data-kind={product.kind}
+  >
+    <div class="block-head">
+      <h2 id="alternatives">Alternatives</h2>
+      <p class="muted alt-note" data-md="skip">
+        Pick a perspective above to see what fits you best. Until then, open and exportable tools are shown.
+      </p>
+    </div>
+    {groups.map((g, i) => (
+      <div class="alt-group" hidden={!ranked[i]?.length}>
+        <h3 class="alt-cat">{typePage(g.type.id) ? <a href={typePage(g.type.id)}>{g.type.name}</a> : g.type.name}</h3>
+        <ul
+          class="alt-list"
+          data-type={g.type.id}
+          set:html={(ranked[i] ?? []).map((r) => alternativeHtml(r.alt, altContext)).join('')}
+        />
+        {g.all.length - 1 > (ranked[i]?.length ?? 0) && (
+          <p class="alt-more">
+            {typePage(g.type.id) && (
+              <>
+                <a href={typePage(g.type.id)}>
+                  See all {g.all.length}
+                  <span class="sr-only"> in {g.type.name}</span>
+                </a>{' '}
+                ·{' '}
+              </>
+            )}
+            <a href={`/?type=${g.type.id}&sort=fit`}>
+              {typePage(g.type.id) ? 'Rank them by your perspective' : `See all ${g.all.length}`}
+              <span class="sr-only">: {g.type.name}</span>
+            </a>
+          </p>
+        )}
+      </div>
+    ))}
+  </section>
+)}

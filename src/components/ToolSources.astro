@@ -1,0 +1,55 @@
+---
+// Every source behind a tool page with the day it was checked, and how to report an error.
+import { formatDate } from '../lib/freshness.ts';
+import type { Product, Source } from '../lib/types.ts';
+import { issueUrl, mailUrl, SITE } from '../site.ts';
+
+interface Props {
+  product: Product;
+  sources: Source[];
+}
+const { product, sources } = Astro.props;
+const shortUrl = (u: string) => {
+  try {
+    const x = new URL(u);
+    return (x.hostname.replace(/^www\./, '') + x.pathname).replace(/\/$/, '');
+  } catch {
+    return u;
+  }
+};
+---
+
+<section class="side-card" aria-labelledby="sources">
+  <h2 id="sources">
+    Sources <span class="muted small">{sources.length}</span>
+  </h2>
+  <p class="muted small side-note">
+    Facts on this page come from these sources, each as of the date shown. Ownership and hosting change; if something is
+    out of date, please report it.
+  </p>
+  <ul class="sources">
+    {sources.map((s) => (
+      <li>
+        <a href={s.url} rel="noopener" title={s.url}>
+          {shortUrl(s.url)}
+        </a>
+        <span class="src-state">
+          {s.updated_at ? (
+            <>
+              Checked <time datetime={s.updated_at}>{formatDate(s.updated_at)}</time>
+            </>
+          ) : (
+            'Date unknown'
+          )}
+        </span>
+        {s.note && <span class="muted small src-note">{s.note}</span>}
+      </li>
+    ))}
+  </ul>
+  <a class="btn btn-small btn-block" href={issueUrl('correction.yml', `Correction: ${product.name}`)}>
+    Report an error on GitHub
+  </a>
+  <p class="muted small report-mail">
+    No GitHub account? Email <a href={mailUrl(`Correction: ${product.name}`)}>{SITE.email}</a>.
+  </p>
+</section>

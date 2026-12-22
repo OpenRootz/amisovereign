@@ -1,0 +1,80 @@
+---
+// Top of a tool page: name, badges, the answer in short, who runs it and its hosted or self-hosted counterpart.
+import { maintenanceBadge } from '../lib/badges.ts';
+import { companyPath } from '../lib/companies.ts';
+import { faqContext, inShort } from '../lib/faq.ts';
+import { kindClass, kindLabel, OPEN_SOURCE_LABELS } from '../lib/kind.ts';
+import { loadDataset } from '../lib/load.ts';
+import { maintenanceMark } from '../lib/maintenance.ts';
+import type { ProductView } from '../lib/types.ts';
+import { allViews } from '../lib/views.ts';
+import Badges from './Badges.astro';
+import Cc from './Cc.astro';
+
+interface Props {
+  view: ProductView;
+}
+const { view } = Astro.props;
+const { product, chain } = view;
+const ds = loadDataset();
+const operatorPath = chain[0] && companyPath(chain[0].id);
+const host = (u: string) => {
+  try {
+    return new URL(u).hostname.replace(/^www\./, '');
+  } catch {
+    return u;
+  }
+};
+const related = (product.related ?? []).map((id) => ds.products[id]).filter((p) => p !== undefined);
+---
+
+<header class="product-head">
+  <div class="product-title">
+    <h1>{product.name}</h1>
+    <div class="card-badges">
+      <span class:list={['tag', kindClass(product)]}>{kindLabel(product)}</span>
+      <span class:list={['tag', product.open_source === 'full' ? 'tag-open' : 'tag-plain']}>
+        {OPEN_SOURCE_LABELS[product.open_source]}
+        {product.license && ` · ${product.license}`}
+      </span>
+      <Badges badges={maintenanceBadge(maintenanceMark(product.maintenance))} />
+    </div>
+  </div>
+  {(view.hosts?.length ?? 0) > 0 && (
+    <p class="product-addon">
+      Add-on for{' '}
+      {view.hosts!.map((h, i) => (
+        <>
+          {i > 0 && (i === view.hosts!.length - 1 ? ' and ' : ', ')}
+          <a href={`/products/${h.id}/`}>{h.name}</a>
+        </>
+      ))}
+      : it runs inside that platform, whose own exposure applies as well.
+    </p>
+  )}
+  {product.description && <p class="lead">{product.description}</p>}
+  <p class="in-short">{inShort(view, faqContext(view, ds, allViews()))}</p>
+  <p class="product-meta">
+    <span>
+      <Cc code={chain[0]?.country} /> {product.kind === 'software' ? 'Developed by' : 'Run by'}{' '}
+      {chain[0] ? (
+        <strong>{operatorPath ? <a href={operatorPath}>{chain[0].name}</a> : chain[0].name}</strong>
+      ) : (
+        <span class="muted">not documented</span>
+      )}
+    </span>
+    <a href={product.website} rel="noopener">
+      {host(product.website)} ↗
+    </a>
+    {(product.brands?.length ?? 0) > 0 && <span class="muted">Also sold as {product.brands!.join(', ')}</span>}
+  </p>
+  {related.length > 0 && (
+    <p class="related">
+      {related.map((r) => (
+        <a class="related-link" href={`/products/${r.id}/`}>
+          <span class="muted">{r.kind === 'software' ? 'Self-host it:' : 'Hosted version:'}</span> {r.name} →
+        </a>
+      ))}
+    </p>
+  )}
+</header>

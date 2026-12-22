@@ -1,0 +1,69 @@
+---
+// "Who can compel access": every law that reaches the tool, with the paths it takes.
+import { reachesByLaw } from '../lib/graph.ts';
+import { youHost } from '../lib/kind.ts';
+import type { ProductView } from '../lib/types.ts';
+
+interface Props {
+  view: ProductView;
+}
+const { view } = Astro.props;
+const { product, chain, reaches } = view;
+const EXPOSES = { content: 'content', metadata: 'metadata only', 'software-supply': 'software updates, not your data' };
+---
+
+<section aria-labelledby="reach" class="block">
+  <h2 id="reach">Who can compel access</h2>
+  {reaches.length === 0 && (
+    <p class="muted">
+      {chain.length === 0 || chain.some((o) => !o.country)
+        ? 'Unknown: without a documented operator and country, legal reach cannot be assessed.'
+        : !youHost(product) && product.hosting.length === 0
+          ? 'No documented law reaches this product, but where it stores data is not documented.'
+          : 'No documented law reaches this product.'}
+    </p>
+  )}
+  <ul class="reaches">
+    {reachesByLaw(reaches).map((l) => (
+      <li data-reach-jurisdiction={l.jurisdiction} class:list={['reach', { presumed: l.presumed }]}>
+        <div class="reach-head">
+          <a class="reach-law" href={`/laws/${l.law}/`}>
+            {l.lawShort}
+          </a>
+          <span class="trust-tag" />
+        </div>
+        <p class="reach-meta">
+          {l.presumed ? 'Would expose' : 'Exposes'} {EXPOSES[l.exposes]}
+          {l.ways.length > 1 && <> · {l.ways.length} paths</>}
+        </p>
+        <ul class="reach-ways">
+          {l.ways.map((r) => (
+            <li>
+              <ol class="path">
+                {r.path
+                  .filter((s) => s.kind !== 'product' && s.kind !== 'law')
+                  .map((s) => (
+                    <li>
+                      <span class="rel">
+                        {s.rel
+                          ?.replace(/^(cdn|dns|ai)\b/, (m) => m.toUpperCase())
+                          .replace(/^other by/, 'other service by')}
+                      </span>
+                      <span class={`step step-${s.kind}`}>{s.label}</span>
+                    </li>
+                  ))}
+              </ol>
+              {(r.exposes !== l.exposes || r.presumed) && (
+                <span class="way-meta">
+                  {r.exposes !== l.exposes && EXPOSES[r.exposes]}
+                  {r.exposes !== l.exposes && r.presumed && ' · '}
+                  {r.presumed && <span class="presumed-tag">possible: relies on a presumed, unconfirmed owner</span>}
+                </span>
+              )}
+            </li>
+          ))}
+        </ul>
+      </li>
+    ))}
+  </ul>
+</section>

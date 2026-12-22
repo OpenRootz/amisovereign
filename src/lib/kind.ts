@@ -10,3 +10,10 @@ export const kindLabel = (p: Offer) =>
   p.kind === 'service' ? 'Service' : youHost(p) ? 'Self-hosted' : 'Installed app';
 
 export const kindClass = (p: Offer) => (p.kind === 'software' ? 'tag-software' : 'tag-service');
+
+export const OPEN_SOURCE_LABELS: Record<Product['open_source'], string> = {
+  full: 'Open source',
+  'open-core': 'Open core',
+  clients: 'Open clients only',
+  none: 'Proprietary',
+};
