@@ -2,8 +2,14 @@ id: vend-marketplaces-as
 name: "Vend Marketplaces AS"
 country: "NO"
 kind: company
+owners:
+  - org: vend-marketplaces-asa
+    share: "100%"
+    sources:
+      - url: "https://assets.ctfassets.net/9qowtvvo5be7/1dHDlR7QAES3lPvAZnlYCj/d617cc60b99cea5024b49aefaf207018/Annual_Report_2025.pdf"
+        updated_at: 2026-12-23
 website: https://www.vend.com
-notes: "Named as parent of Vend Marketplaces Oy in the Tori.fi user terms, with an address in Oslo. Part of the Vend group (Vend Marketplaces ASA, formerly Schibsted)."
+notes: "Named as parent of Vend Marketplaces Oy in the Tori.fi user terms, with an address in Oslo. Formerly Finn.no AS, per the 2025 annual report of Vend Marketplaces ASA."
 sources:
   - url: https://www.tori.fi/ehdot/kayttoehdot-yksityinen/torin-kayttoehdot
     updated_at: 2026-12-20

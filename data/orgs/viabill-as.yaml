@@ -2,10 +2,16 @@ id: viabill-as
 name: ViaBill A/S
 country: DK
 kind: company
+owners:
+  - org: the-holding-co
+    share: "majority (stake not stated; direct and ultimate parent in the LEI record)"
+    sources:
+      - url: "https://search.gleif.org/#/record/9845008FF794371C8523"
+        updated_at: 2026-12-23
 website: https://www.viabill.com
-notes: "CVR 33245564, registered at Gronnegade 10, Copenhagen (estatistik.dk). Proff lists The Holding Co. A/S as parent company, but the parent's ownership was not confirmed and the claim is not confirmed by a primary source, so no owner is recorded."
+notes: "CVR 33245564, registered at Gronnegade 10, Copenhagen (estatistik.dk). Proff, citing the Danish business register, also names The Holding Co. A/S as parent company."
 sources:
   - url: https://estatistik.dk/virksomhed/viabill-as/33245564
     updated_at: 2026-12-01
   - url: https://www.proff.dk/firma/viabill-as/-/-/33245564
-    updated_at: 2026-12-01
+    updated_at: 2026-12-23

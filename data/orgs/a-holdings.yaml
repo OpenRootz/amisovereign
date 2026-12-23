@@ -3,23 +3,14 @@ name: A Holdings Corporation
 country: JP
 kind: company
 owners:
-  - org: softbank-group
-    share: "presumed 50% (joint venture per Wikipedia; equal split and LY-side ownership statement not stated)"
-    certainty: presumed
+  - org: softbank-corp
+    share: "50%"
     sources:
-      - url: https://en.wikipedia.org/wiki/LY_Corporation
-        updated_at: 2026-12-01
-      - url: https://www.softbank.jp/en/corp/news/press/sbkk/2021/20210224_01
-        updated_at: 2026-12-17
+      - url: "https://www.lycorp.co.jp/en/ir/library/report/main/01117/teaserItems2/01111/linkList/0/link/integrated_report_2026_en.pdf"
+        updated_at: 2026-12-23
   - org: naver-corp
-    share: "presumed 50% (joint venture per Wikipedia; equal split and LY-side ownership statement not stated)"
-    certainty: presumed
-    sources:
-      - url: https://en.wikipedia.org/wiki/LY_Corporation
-        updated_at: 2026-12-01
-      - url: https://www.softbank.jp/en/corp/news/press/sbkk/2021/20210224_01
-        updated_at: 2026-12-17
-notes: "Name that LINE Corporation was to take (planned 28 February 2021) as strategic holding company of the SoftBank and Naver integration with Z Holdings. SoftBank and NAVER were each to own 50 percent of its shares, and it was expected to own 65.3 percent of the integrated Z Holdings (now LY Corporation). Registry entry not confirmed."
+    share: "50%"
+notes: "Holding company of LY Corporation, owned in equal parts by SoftBank Corp. and NAVER Corporation (31 March 2026). LINE Corporation took this name in 2021, when LINE and Z Holdings were integrated."
 sources:
   - url: https://www.softbank.jp/en/corp/news/press/sbkk/2021/20210224_01
     updated_at: 2026-12-17

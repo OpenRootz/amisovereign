@@ -2,8 +2,14 @@ id: questrade-inc
 name: "Questrade, Inc."
 country: CA
 kind: company
+owners:
+  - org: questrade-financial-group
+    share: "100%"
+    sources:
+      - url: "https://www.capitalmarketstribunal.ca/en/proceedings/questrade-wealth-management-inc-re/statement-allegations-matter-questrade-wealth-management-inc"
+        updated_at: 2026-12-23
 website: https://www.questrade.com
-notes: "Registered investment dealer (CIRO member). Wholly owned by Questrade Financial Group Inc.; that parent's country and controlling owner were not confirmed, so no owners are recorded here."
+notes: "Registered investment dealer (CIRO member). An Ontario regulator document of 2018 calls it a wholly owned subsidiary of Questrade Financial Group Inc.; no later sale is documented."
 sources:
   - url: https://www.questrade.com/privacy
     updated_at: 2026-11-25

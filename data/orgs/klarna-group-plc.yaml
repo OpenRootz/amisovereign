@@ -1,0 +1,18 @@
+id: klarna-group-plc
+name: "Klarna Group plc"
+country: GB
+kind: company
+owners:
+  - org: sequoia-capital
+    share: "about 20% of ordinary shares and 23% of votes at the end of 2025, per a secondary report of the annual report"
+    control: false
+    sources:
+      - url: "https://eco.com/support/en/articles/17221616-who-owns-klarna-founders-investors-and-voting-control"
+        updated_at: 2026-12-23
+      - url: "https://www.sec.gov/Archives/edgar/data/2003292/000162828025012824/klarnagroupplcf-1.htm"
+        updated_at: 2026-12-17
+website: https://www.klarna.com
+notes: "Top company of the Klarna group, incorporated in England and Wales (company number 14467769) and listed on the NYSE (KLAR) since September 2025. No controlling shareholder: the largest holder, Sequoia Capital, has a minority. Heartland A/S holds about 8% of the ordinary shares per a secondary source."
+sources:
+  - url: "https://s205.q4cdn.com/644747736/files/doc_downloads/2026/05/27/Klarna-Group-plc-2026-AGM-Notice.pdf"
+    updated_at: 2026-12-23

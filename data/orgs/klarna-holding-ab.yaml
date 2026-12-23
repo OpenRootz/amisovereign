@@ -1,0 +1,12 @@
+id: klarna-holding-ab
+name: "Klarna Holding AB (publ)"
+country: SE
+kind: company
+owners:
+  - org: klarna-group-holdco-ltd
+    share: "99.92%"
+website: https://www.klarna.com
+notes: "Parent company of Klarna Bank AB. Its 2025 annual report names Klarna Group Holdco Ltd (Jersey) as direct parent and Klarna Group plc as ultimate parent."
+sources:
+  - url: "https://s205.q4cdn.com/644747736/files/doc_financials/2025/q4/Klarna-KHAB-Annual-Report-2025-ENG.pdf"
+    updated_at: 2026-12-23

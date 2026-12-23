@@ -2,8 +2,14 @@ id: heylight-ag
 name: HeyLight AG
 country: CH
 kind: company
+owners:
+  - org: compass-banca
+    share: "100%"
+    sources:
+      - url: "https://www.mediobanca.com/static/upload_new/med/0002/mediobanca-bilancio-2026-eng.pdf"
+        updated_at: 2026-12-23
 website: https://www.heylight.ch
-notes: "Swiss company (CHE-156.079.103) with its seat at Seefeldstrasse 18, 8008 Zurich, per the HeyLight transparency disclosure. The same page says HeyLight is a registered trademark of Compass Banca S.p.A., whose sole shareholder is Mediobanca S.p.A. It does not state who owns HeyLight AG itself, so no owner is recorded."
+notes: "Swiss company (CHE-156.079.103) with its seat at Seefeldstrasse 18, 8008 Zurich, per the HeyLight transparency disclosure. The same page says HeyLight is a registered trademark of Compass Banca S.p.A. The Mediobanca accounts at 31 December 2025 list it under its French name HeyLight SA as a wholly owned subsidiary of Compass Banca."
 sources:
   - url: https://www.heylight.ch
-    updated_at: 2026-12-01
+    updated_at: 2026-12-23

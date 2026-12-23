@@ -2,8 +2,14 @@ id: buckaroo-bv
 name: Buckaroo B.V.
 country: NL
 kind: company
+owners:
+  - org: blue-bidco-bv
+    share: "majority (stake not stated; direct parent in the LEI record)"
+    sources:
+      - url: "https://search.gleif.org/#/record/7245008F10KM2UTPVD13"
+        updated_at: 2026-12-23
 website: https://www.buckaroo.eu
-notes: "Chamber of Commerce 04060983, Zonnebaan 9, Utrecht (site footer; privacy statement names Buckaroo B.V. and Stichting Derdengelden Buckaroo as controller). A law firm news item reports Keensight Capital acquiring a majority stake from BlackFin Capital (December 2021). Keensight's legal seat was not confirmed on its site, so no owner is recorded."
+notes: "Chamber of Commerce 04060983, Zonnebaan 9, Utrecht (site footer; privacy statement names Buckaroo B.V. and Stichting Derdengelden Buckaroo as controller). Keensight Capital acquired a majority stake from BlackFin Capital, announced in December 2021; Buckaroo has since called Keensight its majority shareholder."
 sources:
   - url: https://www.buckaroo.eu/disclaimer
     updated_at: 2026-12-01

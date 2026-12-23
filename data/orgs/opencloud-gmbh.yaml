@@ -2,8 +2,15 @@ id: opencloud-gmbh
 name: OpenCloud GmbH
 country: DE
 kind: company
+owners:
+  - org: heinlein-support-gmbh
+    share: "presumed majority (called the parent company of the group; direct shareholder not stated)"
+    certainty: presumed
+    sources:
+      - url: "https://opencloud.eu/en/about-us/company"
+        updated_at: 2026-12-23
 website: https://opencloud.eu
-notes: "Forked from ownCloud Infinite Scale in early 2025. Reported by heise as a new subsidiary of the Heinlein Group; the Heinlein Group entity and its stake were not confirmed, so no owner is stated."
+notes: "Forked from ownCloud Infinite Scale in early 2025. OpenCloud says it is part of the Heinlein Group and calls Heinlein Support the parent company; the legal notice of the group lists both among its companies. Which company holds the shares of OpenCloud GmbH is not stated."
 sources:
   - url: https://opencloud.eu/en/opencloud-community
     updated_at: 2026-11-30

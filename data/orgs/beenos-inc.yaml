@@ -1,0 +1,18 @@
+id: beenos-inc
+name: "BEENOS Inc."
+aliases: ["BEENOS株式会社"]
+country: JP
+kind: company
+owners:
+  - org: ly-corporation
+    share: "100% apart from fractional shares"
+    sources:
+      - url: "https://beenos.com/file/ir/7262/20250901_%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B_%E6%A0%AA%E5%BC%8F%E3%81%AE%E4%BD%B5%E5%90%88%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E4%BA%8B%E5%BE%8C%E9%96%8B%E7%A4%BA%E6%9B%B8%E9%9D%A2.pdf"
+        updated_at: 2026-12-23
+website: https://beenos.com
+notes: "E-commerce group based in Tokyo. LY Corporation took it over in 2025; the shares were delisted from the Tokyo Stock Exchange on 28 August 2025."
+sources:
+  - url: "https://search.gleif.org/#/record/254900911WYN66CHHF52"
+    updated_at: 2026-12-23
+  - url: "https://beenos.com/en/corporate-information/company-profile/"
+    updated_at: 2026-12-23

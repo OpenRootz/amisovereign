@@ -1,0 +1,11 @@
+id: cyber-us-intermediate-holdco-llc
+name: "Cyber US Intermediate Holdco LLC"
+country: US
+kind: company
+owners:
+  - org: px3-partners-fund-i-lp
+    share: "ultimate controlling party (stake not stated)"
+notes: "Delaware holding company that has owned Cyber Midco Limited, the UK parent of Com Laude, since 1 January 2026. The accounts of Cyber Midco Limited name PX3 Partners Fund I LP as ultimate controlling party; companies in between are not named."
+sources:
+  - url: "https://find-and-update.company-information.service.gov.uk/company/15471294/filing-history"
+    updated_at: 2026-12-23

@@ -1,0 +1,10 @@
+id: gfm-holdings
+name: "GFM Holdings Limited"
+country: MU
+kind: company
+notes: "Majority shareholder of Weaver Fintech Ltd. The 2025 financial statements name the Maynard Trust as ultimate controlling party. The country comes from the LEI record of GFM HOLDINGS LTD (Mauritius), matched by name."
+sources:
+  - url: "https://search.gleif.org/#/record/549300QTQGR8G3XICD48"
+    updated_at: 2026-12-23
+  - url: "https://www.weaverfintech.com/wp-content/uploads/2026/06/WVR-AFS-2025.pdf"
+    updated_at: 2026-12-23

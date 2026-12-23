@@ -12,7 +12,7 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Operator named in the PayJustNow terms. Press reports say Weaver Fintech bought an 85% stake in 2022, but the owner chain above the operator is not recorded because Weaver's country and ownership are not confirmed. The PCI DSS policy names Peach Payments and/or Stripe as card processors without any storage location, and no sub-processor list is published. The privacy policy, terms and FAQ state no storage location; the terms contain only a residence clause (South Africa residents). Hosting is not recorded."
+notes: "Operator named in the PayJustNow terms. The Weaver Fintech group has owned all of it since October 2025. The PCI DSS policy names Peach Payments and/or Stripe as card processors without any storage location, and no sub-processor list is published. The privacy policy, terms and FAQ state no storage location; the terms contain only a residence clause (South Africa residents). Hosting is not recorded."
 sources:
   - url: https://www.payjustnow.com/terms
     updated_at: 2026-12-01

@@ -3,24 +3,17 @@ name: Klarna Bank AB (publ)
 country: SE
 kind: company
 owners:
-  - org: sequoia-capital
-    share: "largest shareholder of Klarna Group plc; roughly 20% of shares and 23% of votes per secondary reports (no majority holder)"
-    control: false
+  - org: klarna-holding-ab
+    share: "100%"
     sources:
-      - url: https://www.sec.gov/Archives/edgar/data/2003292/000162828025012824/klarnagroupplcf-1.htm
-        updated_at: 2026-12-17
-      - url: https://eco.com/support/en/articles/17221616-who-owns-klarna-founders-investors-and-voting-control
-        updated_at: 2026-11-26
+      - url: "https://s205.q4cdn.com/644747736/files/doc_financials/2025/q4/Klarna-KHAB-Annual-Report-2025-ENG.pdf"
+        updated_at: 2026-12-23
 website: https://www.klarna.com
-notes: "Parent holding company is Klarna Group plc (England and Wales). Listed on NYSE (KLAR) since September 2025; no controlling shareholder. Sequoia Capital funds are the largest holder (minority only); other large holders include Heartland A/S and Commonwealth Bank of Australia."
+notes: "Swedish bank of the Klarna group. The top company is Klarna Group plc (England and Wales), listed on the NYSE (KLAR) since September 2025, which has no controlling shareholder."
 sources:
   - url: https://en.wikipedia.org/wiki/Klarna
     updated_at: 2026-11-25
   - url: https://www.klarna.com/international/privacy-policy/
     updated_at: 2026-11-25
-  - url: https://www.sec.gov/Archives/edgar/data/2003292/000162828025012824/klarnagroupplcf-1.htm
-    updated_at: 2026-12-17
-  - url: https://eco.com/support/en/articles/17221616-who-owns-klarna-founders-investors-and-voting-control
-    updated_at: 2026-11-26
   - url: https://cdn.klarna.com/1.0/shared/content/legal/terms/en-GB/privacy
     updated_at: 2026-12-18

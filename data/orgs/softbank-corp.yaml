@@ -2,8 +2,16 @@ id: softbank-corp
 name: SoftBank Corp.
 country: "JP"
 kind: company
+owners:
+  - org: softbank-group
+    share: "39.92% (30 September 2026; through SoftBank Group Japan Corporation)"
+    sources:
+      - url: "https://www.softbank.jp/en/corp/ir/stock/info/"
+        updated_at: 2026-12-23
+      - url: "https://www.lycorp.co.jp/ja/ir/news/auto_20241219541161/pdfFile.pdf"
+        updated_at: 2026-12-23
 website: https://www.softbank.jp/en/
-notes: "Telecom operator headquartered in Minato-ku, Tokyo. Ownership stake not confirmed, so no owner is recorded."
+notes: "Telecom operator headquartered in Minato-ku, Tokyo. A 2024 tender offer document of LY Corporation names SoftBank Group Corp. as its parent, through the wholly owned SoftBank Group Japan Corporation."
 sources:
   - url: https://www.softbank.jp/en/corp/aboutus/profile/
     updated_at: 2026-12-17

@@ -2,8 +2,16 @@ id: quable-sas
 name: "Quable SAS"
 country: FR
 kind: company
+owners:
+  - org: ibexa-as
+    share: "majority (stake not stated)"
+    sources:
+      - url: "https://quable.com/en/blog/ibexa-quable-a-partnership-to-rethink-the-digital-experience"
+        updated_at: 2026-12-23
+      - url: "https://quable.com/en/blog/quable-is-now-part-of-the-ibexa-orchestration-platform"
+        updated_at: 2026-12-23
 website: https://www.quable.com
-notes: "Registered address in Paris. Ibexa took a majority stake, announced in December 2024, per press coverage; Ibexa is described as part of the QNTM group. No owner entity recorded here."
+notes: 'Registered address in Paris. Ibexa became majority shareholder in a deal announced in December 2024; Quable says it joined Ibexa in 2025. The cited pages say only "Ibexa"; Ibexa AS is the company named in the Ibexa privacy policy.'
 sources:
   - url: https://quable.com/fr/mentions-legales/politique-de-confidentialite
     updated_at: 2026-12-17

@@ -1,0 +1,9 @@
+id: elastic-nv
+name: "Elastic N.V."
+country: NL
+kind: company
+website: https://www.elastic.co
+notes: "Listed parent company of the Elastic group (NYSE: ESTC), registered in Amsterdam. No parent company is reported in its LEI record."
+sources:
+  - url: "https://search.gleif.org/#/record/2549003I48WHHH937I59"
+    updated_at: 2026-12-23

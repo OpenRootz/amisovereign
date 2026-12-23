@@ -1,0 +1,16 @@
+id: blue-bidco-bv
+name: "Blue Bidco B.V."
+country: NL
+kind: company
+owners:
+  - org: keensight-capital
+    share: "majority of Buckaroo (stake not stated; companies in between not named)"
+    sources:
+      - url: "https://www.buckaroo.eu/press-releases/buckaroo-acquires-payment-service-provider-sepay-with-the-support-of-keensight-capital"
+        updated_at: 2026-12-23
+      - url: "https://keensight.com/ks/buckaroo/"
+        updated_at: 2026-12-23
+notes: "Holding company at the address of Buckaroo in Utrecht and its direct parent per the LEI record. No cited source names its shareholder; Keensight is recorded because Buckaroo calls it its majority shareholder."
+sources:
+  - url: "https://search.gleif.org/#/record/724500GOTAUYJGDE2S04"
+    updated_at: 2026-12-23

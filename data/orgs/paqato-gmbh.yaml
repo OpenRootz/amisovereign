@@ -2,10 +2,19 @@ id: paqato-gmbh
 name: PAQATO GmbH
 country: "DE"
 kind: company
+owners:
+  - org: easybill-gmbh
+    share: "presumed majority (named as buyer in 2024; a new holding company over both was announced)"
+    certainty: presumed
+    sources:
+      - url: "https://cms.law/de/deu/news-information/cms-beraet-easybill-beim-erwerb-des-after-sales-spezialisten-paqato"
+        updated_at: 2026-12-23
+      - url: "https://financefwd.com/de/easybill-uebernahme-paqato/"
+        updated_at: 2026-12-23
 website: https://www.paqato.com
-notes: "Address Wienburgstrasse 207, 48159 Muenster. The site says PAQATO is part of the easybill group; the easybill entity and its shareholders were not confirmed, so no owner entered."
+notes: "Address Wienburgstrasse 207, 48159 Muenster. The site says PAQATO is part of the easybill group. The law firm on the deal names easybill GmbH as the buyer (December 2024), while press reports say both companies would be led in a new holding company, which is not named."
 sources:
   - url: https://www.paqato.com/
-    updated_at: 2026-12-01
+    updated_at: 2026-12-23
   - url: https://www.paqato.com/impressum/
     updated_at: "2026-12-18"

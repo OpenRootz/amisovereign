@@ -1,0 +1,17 @@
+id: levelblue-llc
+name: "LevelBlue, LLC"
+kind: company
+owners:
+  - org: willjam-ventures-llc
+    share: "presumed control (called a portfolio company; stake not stated)"
+    certainty: presumed
+    sources:
+      - url: "https://www.willjamventures.com/select-investments"
+        updated_at: 2026-12-23
+website: https://www.levelblue.com
+notes: "Managed security provider based in Dallas, Texas, started as a joint venture with AT&T, which kept a minority stake. The terms of use name LevelBlue, LLC and choose Delaware law, but do not state where the company is incorporated. WillJam Ventures calls LevelBlue a portfolio company; its current stake is not stated."
+sources:
+  - url: "https://www.levelblue.com/legal/website-terms-of-use"
+    updated_at: 2026-12-23
+  - url: "https://www.silicon.co.uk/press-release/levelblue-launches-at-rsa-conference-bolstering-organizations-cyber-resilience-while-eliminating-complexity"
+    updated_at: 2026-12-23

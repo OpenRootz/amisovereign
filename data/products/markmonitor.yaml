@@ -5,14 +5,14 @@ types: [corporate-domains]
 kind: service
 operator: markmonitor-inc
 website: https://www.markmonitor.com
-description: Domain management and brand protection service, now owned by Com Laude according to Wikipedia.
+description: Domain management and brand protection service, sister company of Com Laude.
 hosting: []
 dependencies: []
 encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Sold by Newfold Digital to Com Laude (Wikipedia; completion reported 12 January 2026). Operator is recorded as MarkMonitor, Inc. as the trading entity; the Com Laude legal entity is not confirmed. Storage locations are not documented in public sources. No MarkMonitor sub-processor list is published; the Newfold third-party list is for another vendor."
+notes: "Sold by Newfold Digital to the owners of Com Laude (completion announced 12 January 2026). The operator is MarkMonitor, Inc., the trading entity. Storage locations are not documented in public sources. No MarkMonitor sub-processor list is published; the Newfold third-party list is for another vendor."
 sources:
   - url: https://en.wikipedia.org/wiki/MarkMonitor
     updated_at: 2026-12-01
