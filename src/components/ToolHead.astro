@@ -3,7 +3,7 @@
 import { maintenanceBadge } from '../lib/badges.ts';
 import { companyPath } from '../lib/companies.ts';
 import { faqContext, inShort } from '../lib/faq.ts';
-import { kindClass, kindLabel, OPEN_SOURCE_LABELS } from '../lib/kind.ts';
+import { kindClass, kindLabel, OPEN_SOURCE_LABELS, relatedLabel } from '../lib/kind.ts';
 import { loadDataset } from '../lib/load.ts';
 import { maintenanceMark } from '../lib/maintenance.ts';
 import type { ProductView } from '../lib/types.ts';
@@ -72,7 +72,7 @@ const related = (product.related ?? []).map((id) => ds.products[id]).filter((p) 
     <p class="related">
       {related.map((r) => (
         <a class="related-link" href={`/products/${r.id}/`}>
-          <span class="muted">{r.kind === 'software' ? 'Self-host it:' : 'Hosted version:'}</span> {r.name} →
+          <span class="muted">{relatedLabel(r)}</span> {r.name} →
         </a>
       ))}
     </p>

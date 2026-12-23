@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { buildView, controlGraph } from '../src/lib/graph.ts';
+import { buildView, controlGraph, withoutController } from '../src/lib/graph.ts';
 import { contentOutOfReach, evaluate, expandTrust, sortScore } from '../src/lib/evaluate.ts';
 import { checkDataset } from '../src/lib/check.ts';
 import { addonLabel, cardHtml } from '../src/lib/card.ts';
@@ -165,6 +165,24 @@ describe('joint and minority ownership', () => {
     expect(ownership.reason).toBe(
       'Operator outside your trust: op (CH); Intermediate owner outside your trust: mid (US)',
     );
+  });
+
+  it('names the companies at the top without a documented controller, unless an owner is presumed', () => {
+    const tops = (owners: Org['owners'], fund = org('fund', 'US')) => {
+      const ds = dataset([{ ...org('op', 'DE'), owners }, fund, org('vc', 'US')]);
+      return withoutController(buildView(product({}), ds)).map((o) => o.id);
+    };
+    const minority = { org: 'vc', control: false };
+    const presumed = { certainty: 'presumed' as const, sources: src };
+    expect(tops(undefined)).toEqual(['op']);
+    expect(tops([minority])).toEqual(['op']);
+    expect(tops([{ ...minority, ...presumed }])).toEqual(['op']);
+    expect(tops([{ org: 'fund' }])).toEqual(['fund']);
+    expect(tops([{ org: 'fund' }], { ...org('fund', 'US'), owners: [minority] })).toEqual(['fund']);
+    expect(tops([{ org: 'fund' }, { org: 'vc' }])).toEqual(['fund', 'vc']);
+    expect(tops([{ org: 'fund', ...presumed }])).toEqual([]);
+    expect(tops([minority, { org: 'fund', ...presumed }])).toEqual([]);
+    expect(withoutController({ ultimate: [], presumed: [] })).toEqual([]);
   });
 
   it('marks a minority stake that is not confirmed', () => {
