@@ -13,7 +13,21 @@ dependencies:
     role: hosting
     data: content
     notes: Wingify privacy policy says customer account data is stored centrally on Google Cloud Platform in North Virginia, US.
-    sources: [{ url: https://www.wingify.com/privacy-policy, updated_at: 2026-12-01 }]
+    sources:
+      - url: https://www.wingify.com/privacy-policy
+        updated_at: 2026-12-01
+      - url: https://wingify.com/compliance/subprocessors/
+        updated_at: 2026-12-23
+  - org: aws
+    role: hosting
+    data: content
+    notes: The sub-processor list names Amazon Web Services for cloud hosting, as storage for personalization and targeting.
+    sources: [{ url: https://wingify.com/compliance/subprocessors/, updated_at: 2026-12-23 }]
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    notes: The sub-processor list names Cloudflare for content distribution, security and DNS, with access to URL interactions and IP addresses.
+    sources: [{ url: https://wingify.com/compliance/subprocessors/, updated_at: 2026-12-23 }]
 encryption: unknown
 open_source: none
 self_hostable: false
@@ -24,7 +38,7 @@ maintenance:
   sources:
     - url: https://wingify.com/product-updates/
       updated_at: 2026-12-23
-notes: "Privacy policy: customer account data stored on Google Cloud (North Virginia); visitor data stored in the US and other countries not named. Wingify may change data centre locations. No EU-specific data centre named. Sub-processor list not linked; the DPA PDF may list them. VWO and AB Tasty merged in 2026 under Everstone and took the shared brand Wingify; the VWO products were renamed Wingify, and the application moved to app.wingify.com in June 2026. The AB Tasty platform still runs separately and has its own entry."
+notes: "Privacy policy: customer account data stored on Google Cloud (North Virginia); visitor data stored in the US and other countries not named. Wingify may change data centre locations. No EU-specific data centre named. Section A of the sub-processor list covers the Wingify products formerly sold as VWO and names Google Cloud (processing in the EU, USA and India), AWS and Cloudflare (both global); it gives processing locations, not storage locations. Customers who signed or renewed on or after 1 June 2026 may also be subject to Section B, which covers AB Tasty and the combined portfolio and adds ClickHouse, Snowflake and Meilisearch. VWO and AB Tasty merged in 2026 under Everstone and took the shared brand Wingify; the VWO products were renamed Wingify, and the application moved to app.wingify.com in June 2026. The AB Tasty platform still runs separately and has its own entry."
 sources:
   - url: https://www.wingify.com/privacy-policy
     updated_at: 2026-12-01
@@ -37,4 +51,6 @@ sources:
   - url: https://wingify.com/news/vwo-and-ab-tasty-unite-as-wingify/
     updated_at: 2026-12-23
   - url: https://wingify.com/blog/inside-wingify-digital-experience-optimization/
+    updated_at: 2026-12-23
+  - url: https://wingify.com/compliance/subprocessors/
     updated_at: 2026-12-23

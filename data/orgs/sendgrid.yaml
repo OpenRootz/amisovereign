@@ -4,14 +4,14 @@ country: US
 kind: company
 owners:
   - { org: twilio, share: "100%" }
-website: https://sendgrid.com
+website: https://www.twilio.com/en-us/sendgrid
 notes: "Headquartered in Denver, Colorado (Wikipedia). Twilio completed its acquisition of SendGrid on 1 February 2019 (Wikipedia). loader.io footer reads '© 2026 SendGrid, Inc.'"
 sources:
   - url: https://en.wikipedia.org/wiki/SendGrid
     updated_at: 2026-12-02
   - url: https://loader.io/
-    updated_at: 2026-12-02
+    updated_at: 2026-12-23
   - url: https://www.twilio.com/en-us/sendgrid
-    updated_at: 2026-12-02
+    updated_at: 2026-12-23
   - url: https://search.gleif.org/#/record/549300PAZSY4OW33YX23
     updated_at: 2026-12-18

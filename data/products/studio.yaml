@@ -4,9 +4,9 @@ categories: [site-builders]
 types: [site-builder]
 kind: service
 operator: studio-inc
-website: https://studio.inc
+website: https://studio.design/ja
 description: No-code website builder with design, publishing and hosting in one tool, from Tokyo.
-hosting: []
+hosting: [US]
 dependencies: []
 encryption: unknown
 open_source: none
@@ -18,9 +18,11 @@ maintenance:
   sources:
     - url: https://studio.design/ja/whats-new/new-fonts-morisawa-2026
       updated_at: 2026-12-23
-notes: "Formerly studio.design. The studio.inc homepage and privacy page name no storage or hosting location, and no sub-processor list is published (lists exist only for other products such as Nebius Studio and Synthesia STUDIO), so hosting is not recorded."
+notes: "The product site is studio.design; studio.inc is the website of the company. The Studio privacy policy (version of 8 January 2027, already published) names the United States as the country of the servers on which Studio stores personal data, so hosting is US. It does not name the hosting provider. The AI providers it lists may process or briefly store what users enter in other countries."
 sources:
   - url: https://prtimes.jp/main/html/rd/p/000000072.000025503.html
     updated_at: 2026-12-01
   - url: https://studio.inc/privacy
     updated_at: 2026-12-02
+  - url: https://studio.design/ja/terms
+    updated_at: 2026-12-23

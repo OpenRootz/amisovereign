@@ -5,7 +5,7 @@ categories: [cms]
 types: [enterprise-cms]
 kind: service
 operator: salesforce
-website: https://www.salesforce.com/products/experience-cloud/overview/
+website: "https://help.salesforce.com/s/products/experience?language=en_US"
 description: Salesforce service for building branded websites, portals and communities for customers and partners.
 hosting: [SE, NL, US, JP, AU, BR, CA, FR, DE, IN, ID, IL, IT, SG, ZA, KR, CH, AE, GB]
 hosting_mode: customer-choice
@@ -72,3 +72,5 @@ sources:
     updated_at: 2026-12-02
   - url: https://www.salesforce.com/company/legal/trust-and-compliance-documentation/
     updated_at: 2026-12-02
+  - url: "https://help.salesforce.com/s/products/experience?language=en_US"
+    updated_at: 2026-12-23
