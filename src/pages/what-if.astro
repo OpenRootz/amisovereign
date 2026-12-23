@@ -1,0 +1,226 @@
+---
+// What-if scenarios: pick an event and see the tools it affects. Everything runs in the browser (what-if-client.ts).
+import '../styles/check.css';
+import '../styles/what-if.css';
+import Base from '../layouts/Base.astro';
+import PerspectiveBar from '../components/PerspectiveBar.astro';
+import { directoryEntries } from '../lib/directory-data.ts';
+import { inlineJson } from '../lib/json.ts';
+import { loadDataset } from '../lib/load.ts';
+import { PAGES } from '../lib/page-meta.ts';
+import { allViews } from '../lib/views.ts';
+import { whatIfData } from '../lib/what-if-data.ts';
+
+const ds = loadDataset();
+const data = whatIfData(ds, directoryEntries(allViews()));
+const recorded = new Set([
+  ...Object.values(ds.orgs).flatMap((o) => o.country ?? []),
+  ...Object.values(ds.products).flatMap((p) => p.hosting),
+]);
+const byName = (a: [string, string], b: [string, string]) => a[1].localeCompare(b[1], 'en');
+const all = Object.entries(ds.countries).sort(byName);
+/** Only these can have an effect; a buyer can come from anywhere. */
+const countries = all.filter(([code]) => recorded.has(code));
+const total = Object.keys(ds.products).length;
+---
+
+<Base title={PAGES.whatIf.title} description={PAGES.whatIf.description}>
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="/">Directory</a>
+    <span aria-hidden="true">/</span>
+    <a href="/check/">Check my tools</a>
+    <span aria-hidden="true">/</span>
+    <span aria-current="page">What-if scenarios</span>
+  </nav>
+  <h1>What-if scenarios</h1>
+  <p class="lead">
+    Pick an event and see which tools it would affect: those in your saved list, or all in the directory. The result
+    follows from what is recorded here. It does not say how likely the event is.
+  </p>
+
+  <noscript>
+    <p>The scenarios are worked out in your browser and need JavaScript.</p>
+  </noscript>
+
+  <div id="what-if" data-md="skip">
+    <form class="check-entry" id="wi-form" aria-label="Scenario">
+      <div class="wi-choices">
+        <fieldset>
+          <legend>What happens?</legend>
+          <label>
+            <input type="radio" name="event" value="provider" autocomplete="off" checked /> A provider becomes
+            unavailable
+          </label>
+          <label>
+            <input type="radio" name="event" value="country" autocomplete="off" /> A country cuts off access
+          </label>
+          <label>
+            <input type="radio" name="event" value="takeover" autocomplete="off" /> A vendor is bought by a company from
+            another country
+          </label>
+        </fieldset>
+        <fieldset>
+          <legend>For which tools?</legend>
+          <label id="wi-linked" hidden>
+            <input type="radio" name="tools" value="link" autocomplete="off" /> <span></span>
+          </label>
+          <label>
+            <input type="radio" name="tools" value="saved" autocomplete="off" disabled />
+            <span id="wi-saved">My saved list</span>
+          </label>
+          <label>
+            <input type="radio" name="tools" value="all" autocomplete="off" checked /> The whole directory (
+            {total.toLocaleString('en')} tools)
+          </label>
+          <p id="wi-no-list" class="small muted" hidden>
+            To simulate with your own tools, save a list on <a href="/check/">Check my tools</a>.
+          </p>
+        </fieldset>
+      </div>
+
+      <div id="wi-org">
+        <label for="wi-search" id="wi-search-label">
+          Which provider?
+        </label>
+        <p id="wi-picked" class="wi-picked" hidden></p>
+        <input
+          id="wi-search"
+          type="search"
+          placeholder="Company or tool"
+          autocomplete="off"
+          autocapitalize="off"
+          spellcheck="false"
+          aria-describedby="wi-found"
+          disabled
+        />
+        <p id="wi-found" class="small muted" aria-live="polite"></p>
+        <ul id="wi-results" class="pick-results"></ul>
+        <div id="wi-common" class="wi-common" role="group" aria-label="Large hosting providers"></div>
+      </div>
+      <div id="wi-country" hidden>
+        <label for="wi-country-select">Which country?</label>
+        <div class="select-wrap">
+          <select id="wi-country-select" autocomplete="off" aria-describedby="wi-country-note">
+            <option value="">Choose one…</option>
+            {countries.map(([code, name]) => (
+              <option value={code}>{name}</option>
+            ))}
+          </select>
+        </div>
+        <p id="wi-country-note" class="small muted">
+          In brackets: tools with a confirmed link to the country, out of those chosen above.
+        </p>
+      </div>
+      <div id="wi-buyer" hidden>
+        <label for="wi-buyer-select">Where is the buyer based?</label>
+        <div class="select-wrap">
+          <select id="wi-buyer-select" autocomplete="off">
+            {all.map(([code, name]) => (
+              <option value={code} selected={code === 'US'}>
+                {name}
+              </option>
+            ))}
+          </select>
+        </div>
+      </div>
+      <p class="small muted wi-private">
+        Your tools and the event you pick stay in your browser: they are not sent to us or anyone else.
+      </p>
+      <div id="wi-load-error" class="load-error" role="alert" hidden>
+        <p>The directory could not be loaded, so no scenario can be worked out.</p>
+        <button type="button" class="btn">
+          Try again
+        </button>
+      </div>
+    </form>
+
+    <div id="wi-perspective" hidden>
+      <PerspectiveBar />
+    </div>
+
+    <p id="wi-status" class="sr-only" role="status"></p>
+    <div id="wi-result" hidden>
+      <h2 id="wi-title" tabindex="-1"></h2>
+      <ul id="wi-tiles" class="wi-tiles"></ul>
+      <p id="wi-sum" class="small muted"></p>
+      <p id="wi-assumed" class="small muted"></p>
+      <div class="check-actions wi-actions">
+        <button type="button" class="btn btn-small" data-copy="scenario">
+          Copy link to this scenario
+        </button>
+        <button type="button" class="btn btn-small" data-copy="tools" hidden>
+          Copy link with these tools
+        </button>
+        <span id="wi-copied" class="small" role="status"></span>
+      </div>
+      <div id="wi-laws"></div>
+      <div id="wi-groups"></div>
+    </div>
+  </div>
+
+  <section class="sx-section check-method" aria-labelledby="method">
+    <h2 id="method">How the scenarios work</h2>
+    <p>
+      Each scenario takes one event as given and follows the links recorded in this directory: who runs and owns a tool,
+      where it stores data and which providers it uses. Contracts, backups, second suppliers and how a vendor would
+      react are not recorded, so they do not count. See <a href="/about/">How it works</a> for the facts behind it.
+    </p>
+    <h3>A provider becomes unavailable</h3>
+    <p>
+      The provider stops its own services. A tool is affected if the provider runs it, or is recorded among the tool's
+      providers. Ownership does not count here: a company that belongs to the same group usually has its own servers. If
+      it does run on them, that counts only where it is recorded.
+    </p>
+    <h3>A country cuts off access</h3>
+    <p>
+      Organisations based in the country, or controlled by an owner based there, stop serving you, and data stored there
+      is out of reach. A tool is affected through its operator or owners, its storage location or its providers.
+    </p>
+    <h3>A vendor is bought</h3>
+    <p>
+      The buyer takes full control and replaces the recorded owners. The tools are then judged again with the same rules
+      as on their pages: you see which laws newly reach them or no longer do, and, with a perspective chosen, which
+      verdicts change. The buyer has no name here, so sanctions against a particular buyer are not considered. The
+      verdicts on all other pages stay as they are.
+    </p>
+    <h3>Directly or through a provider</h3>
+    <p>
+      Each tool is listed once, by its closest link; further links are named next to it. “Run on” covers hosting, CDN,
+      DNS, email delivery, AI, sync and payments. Support desks, analytics, development and other services of the vendor
+      are listed apart. Software you run yourself is listed apart too, because it does not stop with its developer.
+    </p>
+    <h3>What fails</h3>
+    <p>
+      The label next to a tool names what it loses, by the recorded role of the provider. Without its hosting, a tool is
+      counted as down unless another host is recorded. Whether that host could take over is not known.
+    </p>
+    <h3>Possibly affected</h3>
+    <p>
+      These links are recorded but not certain: an owner the sources do not confirm, a storage region you may or may not
+      have picked, a location given only as the EU, or a provider whose own service runs on the affected company. That
+      last step is followed once, and only if the service is in this directory. The tool may use another service of that
+      provider.
+    </p>
+    <h3>Unknown</h3>
+    <p>
+      A tool without a recorded link counts as unknown if its operator, its hosting provider or its storage location is
+      not documented. In the country and takeover scenarios, an owner that is only presumed counts as well, and in the
+      country scenario an undocumented country of a company behind the tool. All other tools are listed as “No link
+      recorded”, or as “Depends on where you run it” if you run them yourself. Neither is an all-clear: vendors often
+      publish incomplete lists of providers, and a company without a recorded owner can have one that no source names.
+    </p>
+    <h3>Links</h3>
+    <p>
+      A link to a scenario holds the event after the # sign, the part of an address that browsers do not send to the
+      server. Your tools are added only if you press “Copy link with these tools”. Anyone who has that link can read
+      them.
+    </p>
+  </section>
+
+  <script is:inline type="application/json" id="what-if-data" set:html={inlineJson(data)} slot="data" />
+</Base>
+
+<script>
+  import { initWhatIf } from '../lib/what-if-client.ts';
+  initWhatIf();
+</script>

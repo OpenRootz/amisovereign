@@ -74,4 +74,10 @@ export const PAGES = {
       'Which tool operators, owners and infrastructure providers are on a sanctions or restriction list, which tools ' +
       'that touches, and what it means.',
   },
+  whatIf: {
+    title: 'What-if scenarios',
+    description:
+      'See which digital tools are affected if a provider fails, a country cuts off access or a vendor is bought from ' +
+      'abroad. Runs in your browser.',
+  },
 } as const;

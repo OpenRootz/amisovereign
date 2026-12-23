@@ -272,6 +272,8 @@ location and legal reach in short
 
 - [How it works](${page('/about.md')}): facts, perspectives, the six verdicts, accuracy and limits
 - [Check my tools](${page('/check.md')}): how the report on all the tools a visitor uses works; it runs in the browser
+- [What-if scenarios](${page('/what-if.md')}): which tools are affected if a provider fails, a country cuts off access or a \
+vendor is bought, and what counts as affected; it runs in the browser
 - [Companies](${page('/companies.md')}): organisations behind several tools, with what they run and own and the tools \
 that use them
 - [Laws](${page('/laws.md')}): ${counts.laws} laws that let governments compel access, what triggers them, and the tools each one can reach

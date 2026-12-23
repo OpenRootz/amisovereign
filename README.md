@@ -66,6 +66,13 @@ sources only point to are marked as presumed and never count as fact.
 - **Check my tools**: one report on all the tools you use, put together in the browser. The list of tools is never
   sent anywhere; it can be saved in the browser or shared as a link. A saved list shows which records changed since your
   last visit (`src/lib/last-visit.ts`).
+- **What-if scenarios** (`/what-if/`, linked from "Check my tools"): which tools, in the saved list or in the whole
+  directory, are affected if a provider becomes unavailable, a country cuts off access or a vendor is bought from another
+  country. Direct links (operator, owner) are kept apart from those through a provider; ownership does not count for an
+  outage. Tools with missing facts are listed as unknown. For a takeover, the tools are judged again with the changed
+  owner (`src/lib/what-if.ts`). Everything
+  runs in the browser on `/directory.json`; the event stands after the `#` of the address, the tools never do unless the
+  visitor copies a link with them.
 - **About**: how the verdicts work, their limits and the site's own providers.
 
 For AI agents and other tools that read text, every page also exists as markdown, with the facts and, on tool

@@ -40,7 +40,9 @@ const canonical = new URL(path, SITE.url).href;
 const socialImage = new URL(preview ? previewImage(preview) : '/social.png', SITE.url).href;
 const socialAlt = preview ? `${preview.heading}: ${preview.facts}. ${SITE.name}` : `${SITE.name} ${SITE.tagline}`;
 const current = (href: string) =>
-  href === '/' ? path === '/' || path.startsWith('/products/') : path.startsWith(href);
+  href === '/'
+    ? path === '/' || path.startsWith('/products/')
+    : path.startsWith(href) || (href === '/check/' && path === '/what-if/');
 ---
 
 <!doctype html>
