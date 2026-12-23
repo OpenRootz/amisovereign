@@ -16,6 +16,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-10"
+  sources:
+    - url: https://www.heap.io/blog/introducing-heap-mcp
+      updated_at: 2026-12-23
 notes: "Acquired by Contentsquare (2023 per Contentsquare's about page). Heap's own legal entity is not stated in the cited sources. The trust center says Heap is hosted on AWS us-east-1 (N. Virginia, USA) in a US-based data centre. The sub-processor list (last updated February 2025) says AWS hosts the Services, Customer Data and backups in the USA (Virginia primary, Oregon backup) and in Europe (Ireland, AWS-EU-West-1); it does not say how customers are assigned to a region. Heap AI (opt-in) is hosted in the USA only."
 sources:
   - url: "https://contentsquare.com/about-us/"

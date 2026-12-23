@@ -21,6 +21,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-09"
+  sources:
+    - url: https://www.onboardmeetings.com/ai-assist-press-release/
+      updated_at: 2026-12-23
 notes: "The security page says the platform is hosted on Microsoft Azure infrastructure. The AI security document says data is processed in the Azure region the customer or its platform provider selects. Storage countries are not stated in the cited sources. Parent company Passageways, Inc. Acquired eSCRIBE (2021) and Govenda (2024). Encryption at rest is not confirmed."
 sources:
   - url: https://www.onboardmeetings.com/onboard-acquires-govenda/

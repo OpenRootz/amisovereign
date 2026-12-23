@@ -25,6 +25,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-10"
+  sources:
+    - url: https://galaxy.maropost.com/kb/articles/2483-marketing-cloud-release-notes-22-oct-2026
+      updated_at: 2026-12-23
 notes: "Toronto-based company per press coverage. Hosting, sub-processors and owner are not confirmed from primary pages. Neto was acquired in 2021 and is kept as a brand, not a separate product. The Neto privacy policy (dated 2021) says infrastructure is hosted in Australia and USA; it covers Neto only. The Maropost privacy policy says 'Currently we host infrastructure in Australia and USA', but the trust centre says 'With co-locations across the United States, Asia, and Europe, data is stored in state-of-the-art data centers' and the terms leave the region to the order form. The current sub-processor list names Google Cloud (Marketing Cloud hosting), Rackspace and Bandwidth (email hosting and sending), and Salesforce, HubSpot and NetSuite (CRM, support and billing); it gives only the providers' company addresses as locations and says data may shift among data centers within a region. The sources conflict, so hosting is not recorded for the Maropost platform as a whole."
 sources:
   - url: https://www.maropost.com/subprocessors/

@@ -17,6 +17,12 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://www.osano.com/updates/whats-new-in-osano-fall-2026-updates
+      updated_at: 2026-12-23
 notes: "Visitor and consent data is stored in a Dublin, Ireland data centre, and Osano states it does not transfer personal data outside the EEA. Administrator account data is in a Virginia, USA data centre. Berlin and Frankfurt appear only as failover routing, so they are not counted as storage. Encryption is per-customer key and salted SHA-512 hashing, which is not end-to-end. No data-export statement documented on the FAQ; the DPA sub-processor list (osano.trusthub.com) was not confirmed. Acquired WireWheel (2023)."
 sources:
   - url: https://www.osano.com/pr/osano-acquires-wirewheel

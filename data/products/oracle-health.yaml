@@ -56,6 +56,12 @@ assurance:
     sources:
       - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
         updated_at: 2026-12-20
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://www.oracle.com/news/announcement/oracle-health-launches-ai-clinical-capabilities-in-the-uae-2026-12-10/
+      updated_at: 2026-12-23
 notes: "Oracle acquired Cerner for about USD 28.3 billion; closed June 2022. Oracle's sovereign-cloud material says data stays in regional Oracle Cloud Infrastructure data centres or in-country sovereign setups, and the Oracle Health security programme says OCI hosting is offered around the globe, but no per-country list for Oracle Health tenants is published. The Oracle OCI region list is generic and does not name Oracle Health tenant data; the supplier DPA and HDS hosting pages give no per-country tenant list. Oracle's HDS documentation says remote support access can come from the US, India and other non-EEA countries; that concerns access, not storage, and is not recorded. Hosting is not recorded."
 encryption: unknown
 open_source: none

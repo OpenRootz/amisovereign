@@ -13,6 +13,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://www.st.inc/news/2026-12-01-ec-lottery
+      updated_at: 2026-12-23
 notes: "Operator per the STORES corporate company page (st.inc/company): STORES 株式会社, formerly hey Inc., which absorbed Stores.jp Inc. (the original STORES.jp operator, founded as 株式会社ブラケット). No STORES storage statement or sub-processor list is published (STORIS is a different company), so hosting is not recorded."
 sources:
   - url: https://st.inc/company

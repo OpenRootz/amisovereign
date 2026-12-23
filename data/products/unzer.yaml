@@ -13,6 +13,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://docs.unzer.com/news/articles/documentation-updates-nov-20-2026/
+      updated_at: 2026-12-23
 notes: "Formerly heidelpay. Ownership is conflicting in sources: KKR's majority was reported to be handed to creditors in 2023, with completion unconfirmed. No owner is recorded. unzer.com/de/datenschutz/ names no storage locations, data centres, hosting providers or sub-processors. The payolution end-customer privacy notice ('Ihre personenbezogenen Daten können auf US-Servern von US-Dienstleistern verarbeitet werden') concerns a different product and only a possibility, and the website-tools notice ('may be transferred to the US servers') is a transfer statement; neither settles hosting. The trust centre subprocessor and FAQ pages show 'No subprocessors found' and 'No matching questions found'. Hosting is not recorded."
 sources:
   - url: https://news.bloomberglaw.com/mergers-and-acquisitions/kkr-said-to-hand-embattled-payments-firm-unzer-to-creditors

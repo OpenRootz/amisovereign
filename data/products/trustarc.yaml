@@ -20,6 +20,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://trustarc.com/press/q4-2026-privacy-updates-year-in-review-arc-intelligence/
+      updated_at: 2026-12-23
 notes: Acquired October 2025 by Main Capital Partners; stake size not stated. HQ Walnut Creek, CA. Hosting is Dublin or Mumbai per the sub-processor page; whether customers can choose is unconfirmed, so no customer choice is recorded. Other TrustArc sub-processors (Mailjet, Salesforce, Microsoft, Google, AI vendors) are not listed because they do not host the consent manager.
 sources:
   - url: https://trustarc.com/privacy-policy/

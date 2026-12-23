@@ -26,6 +26,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: open-format
+maintenance:
+  status: active
+  last_update: "2026-10"
+  sources:
+    - url: https://optro.ai/blog/optro-launches-domain-trained-agents-for-audit-compliance-third-party-risk-and-ai-governance
+      updated_at: 2026-12-23
 notes: "Security page says Optro is hosted on AWS (FedRAMP moderate-impact) and that servers are replicated across data centres and regions, with daily encrypted backups in AWS S3. It also says all data and files can be exported as CSV or JSON, so export is in open formats. The AWS Marketplace listing says Deployed on AWS with no region. The privacy notice names no hosting provider or storage location. The Optro sub-processor page lists service hosting of the Optro Platform by AWS and Microsoft in US, Canada, UK, EU and Singapore, and says EU-provisioned accounts use EU infrastructure subprocessors; the region is set per account when it is provisioned, so this is recorded as customer choice. Hg agreed to acquire AuditBoard in 2024."
 sources:
   - url: https://optro.ai/subprocessors

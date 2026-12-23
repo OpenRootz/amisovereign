@@ -13,6 +13,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://whatsnew.plentyone.com/en/product-updates/ship-food-with-dpd-food
+      updated_at: 2026-12-23
 notes: "Operator from the PlentyONE legal disclosure page. The product was formerly named plentymarkets. The register extract for plentymarkets GmbH (Kassel HRB 14064) is marked as deleted. Privacy policy section '§ 8a Hosting' names no provider or location. The Mixpanel analytics section says 'Data processing takes place by default on servers located in the Netherlands (EU)' under its EU residency programme; this concerns an analytics tool, not PlentyONE customer data, so it is not recorded as hosting. The March 2025 privacy policy PDF shows no sub-processor section. Hosting is not recorded."
 sources:
   - url: https://www.plentyone.com/legal-disclosure

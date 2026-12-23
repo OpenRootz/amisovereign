@@ -40,6 +40,12 @@ assurance:
     sources:
       - url: https://www.fedramp.gov/marketplace/products/FR1805751477/
         updated_at: 2026-12-20
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://docs.cloud.google.com/data-studio/release-notes
+      updated_at: 2026-12-23
 notes: "Formerly Google Data Studio. Data location is not documented in public sources, so hosting is not recorded. The only Google sub-processor list is for Looker (original), a different product."
 dependencies: []
 sources:

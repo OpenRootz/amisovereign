@@ -13,6 +13,12 @@ encryption: unknown
 open_source: none
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://rpmglobal.com/legal/rpmglobal-software-3rd-party-products-and-eula/
+      updated_at: 2026-12-23
 notes: "Acquired by Caterpillar (completion stated on the vendor site; reported February 2026). The AMT hardware guide of November 2026 sets out the Windows and SQL Server machines customers need to run AMT themselves. For XERAS Enterprise, the administration guide makes the customer responsible for technical administration unless it is used as SaaS."
 sources:
   - url: https://www.rpmglobal.com/

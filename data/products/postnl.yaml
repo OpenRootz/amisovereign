@@ -13,6 +13,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-09"
+  sources:
+    - url: https://newsroom.postnl.nl/nl-BE/272006-postnl-bezorgt-en-verzendt-pakjes-via-eerste-belgische-pakjesautomaat/
+      updated_at: 2026-12-23
 notes: "Formerly TNT N.V.; TNT Express was separated in 2011. No shareholder data is stated, so no owners are recorded. The privacy statement says personal data is mainly processed within the EEA, which is processing wording without a storage location, so hosting is not recorded. No PostNL sub-processor list is published; only privacy statements about group companies exist."
 sources:
   - url: https://www.postnl.nl/en/privacy-statement/

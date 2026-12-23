@@ -24,6 +24,12 @@ assurance:
     sources:
       - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/3c2e5ede-7eb3-4375-9715-59843cdbf7a7/download
         updated_at: 2026-12-20
+maintenance:
+  status: active
+  last_update: "2026-05"
+  sources:
+    - url: https://community.ibm.com/community/user/blogs/claire-odonovan/2026/05/29/dns-insights
+      updated_at: 2026-12-23
 notes: "NS1 was acquired by IBM in early 2023 (completed Q1 2023). The IBM NS1 Connect product page cites 26+ points of presence on six continents without listing locations, so hosting is not recorded. The NS1 privacy URL redirects to the IBM product page, which names no storage regions, and the IBM legal index names no storage location. No sub-processor list is published. NetBox Labs was separated from NS1 in the deal."
 sources:
   - url: https://www.ibm.com/products/ns1-connect

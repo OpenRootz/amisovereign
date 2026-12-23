@@ -12,6 +12,15 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: ending
+  end_date: "2027-12-31"
+  successor: wero
+  sources:
+    - url: https://epicompany.eu/media-insights/successful-first-phase-marks-major-next-steps-in-ideal-to-wero-migration/
+      updated_at: 2026-12-23
+    - url: https://wero-wallet.eu/lu-en/ideal-naar-wero
+      updated_at: 2026-12-23
 notes: "Operated by Currence iDEAL B.V., acquired by EPI Company SE in October 2023, so the operator is recorded as EPI Company SE. This comes from secondary sources, not a primary page. No iDEAL sub-processor list is published and hosting is not documented."
 sources:
   - url: https://epicompany.eu/

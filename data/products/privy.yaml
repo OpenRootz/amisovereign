@@ -13,6 +13,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://help.privy.com/docs/api-reference/changelog
+      updated_at: 2026-12-23
 notes: "Privacy policy: data may be transferred to and hosted on servers in the United States ('the Services may be viewed and hosted anywhere in the world'). Acquired by Attentive in 2021, spun out in 2023; current owner not identified. Acquired Emotive (2025) and Sendlane."
 sources:
   - url: https://www.privy.com/privacy-policy

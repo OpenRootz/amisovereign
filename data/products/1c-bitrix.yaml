@@ -12,6 +12,12 @@ open_source: none
 self_hostable: true
 data_export: unknown
 dependencies: []
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://dev.1c-bitrix.ru/docs/versions.php
+      updated_at: 2026-12-23
 notes: Licensed commercially per editions; a Bitrix24 on-premise product also exists. Vendor is a Russian company; sanctions listings exist for the company and its director. Ownership unresolved.
 sources:
   - url: https://www.1c-bitrix.ru/download/law/eula_bus.pdf

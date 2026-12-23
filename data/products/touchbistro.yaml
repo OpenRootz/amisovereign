@@ -12,6 +12,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-08"
+  sources:
+    - url: https://www.touchbistro.com/press-releases/touchbistro-launches-touchbistro-one-all-in-one-handheld-device-built-to-streamline-restaurants/
+      updated_at: 2026-12-23
 notes: "The privacy notice says the company is headquartered in Canada and 'we and our service providers operate across North America'; personal information 'may be transferred or disclosed across Canada, the United States, and other jurisdictions'. Storage locations and hosting provider are not stated; the service-provider list is available on request. The EU/UK addendum says data 'may be stored or transferred to countries outside the EEA and the UK'. A third-party review site claims AWS use; this is not recorded. An archived 2017 privacy policy is outdated. Acquired by Harris Computer (Constellation Software) in July 2026 per BetaKit. Hosting is not recorded."
 sources:
   - url: https://www.touchbistro.com/privacy-policy/

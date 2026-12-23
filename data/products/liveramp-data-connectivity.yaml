@@ -21,6 +21,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-03"
+  sources:
+    - url: https://liveramp.com/news/liveramp-launches-agentic-ai-upgrades-to-power-smarter-growth-planning-and-measurement
+      updated_at: 2026-12-23
 notes: "Publicis Groupe agreed in May 2026 to acquire LiveRamp and has since closed the deal. The privacy page gives no storage country or region and names AWS, Google Cloud and Snowflake as partners, not as hosts of customer data. The GDPR sub-processor page (marked archived, last updated July 2026) names Google Cloud Platform, AWS EMEA SARL and Google Ireland as private cloud environment providers, and AWS (USA) and Azure for Clean Room only, with no storage region. Google Cloud and AWS are listed as hosting dependencies (weak). Status-page region labels (EU, US, AU) are not a storage statement. The affiliates page lists no sub-processors. Hosting is not recorded."
 sources:
   - url: https://liveramp.com/uk/legal/gdpr-subprocessors

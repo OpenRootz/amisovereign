@@ -39,6 +39,12 @@ assurance:
     sources:
       - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/6ad4897c-1cfc-432f-b8b3-fe08653c4aff/download
         updated_at: 2026-12-20
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://www.islonline.com/whats-new/
+      updated_at: 2026-12-23
 notes: "Session data is end-to-end encrypted. PDQ acquired ISL Online in 2025. The privacy policy says the master servers holding controller data are located within the European Union; session metadata is replicated across servers worldwide."
 sources:
   - url: https://www.islonline.com/legal/privacy-policy
