@@ -1,7 +1,7 @@
 ---
 // The operator or developer and everyone who owns it, each with its direct owners.
 import { companyPath } from '../lib/companies.ts';
-import { withoutController } from '../lib/graph.ts';
+import { noControllerNote } from '../lib/graph.ts';
 import { loadDataset } from '../lib/load.ts';
 import type { ProductView } from '../lib/types.ts';
 import Cc from './Cc.astro';
@@ -12,7 +12,7 @@ interface Props {
 const { view } = Astro.props;
 const { product, chain } = view;
 const ds = loadDataset();
-const uncontrolled = withoutController(view).map((o) => o.name);
+const uncontrolled = noControllerNote(view);
 const country = (c?: string) => (c ? (ds.countries[c] ?? c) : 'country not documented');
 ---
 
@@ -68,9 +68,5 @@ const country = (c?: string) => (c ? (ds.countries[c] ?? c) : 'country not docum
       </li>
     ))}
   </ol>
-  {uncontrolled.length > 0 && (
-    <p class="muted small">
-      No company that controls {new Intl.ListFormat('en', { type: 'disjunction' }).format(uncontrolled)} is documented.
-    </p>
-  )}
+  {uncontrolled && <p class="muted small">{uncontrolled}</p>}
 </section>
