@@ -4,7 +4,7 @@ categories: [developer-apis, newsletters]
 types: [transactional-email, newsletter]
 kind: service
 operator: twilio
-website: https://sendgrid.com
+website: https://www.twilio.com/en-us/sendgrid
 description: Transactional and marketing email delivery API owned by Twilio.
 hosting: [US, DE, IE, NL]
 hosting_mode: customer-choice

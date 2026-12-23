@@ -1,12 +1,12 @@
 id: insider
-name: Insider
-brands: [Insider One]
+name: Insider One
+brands: [Insider]
 categories: [marketing]
 types: [customer-engagement]
 kind: service
 operator: sosyo-plus
-website: https://useinsider.com
-description: Customer experience and marketing platform for personalization, messaging and recommendations.
+website: https://insiderone.com
+description: Customer experience and marketing platform for personalization, messaging and recommendations; formerly Insider.
 hosting: [IE, US, ID, AE, KR, HK, AU, BR, IN, TR, SG, MY]
 hosting_mode: customer-choice
 dependencies:
@@ -36,9 +36,11 @@ maintenance:
   sources:
     - url: https://insiderone.com/news/agent-one-autonomous-customer-engagment/
       updated_at: 2026-12-23
-notes: "Operated under the Insider One brand by Sosyo Plus, Istanbul (Turkey), according to the Insider One privacy policy. The policy lists Turkey as a transfer destination but names no hosting location. Member firms of Insider One are separate legal entities. The current sub-processor page names AWS as hosting provider with a default processing location of Ireland and deployment regions in the USA, Indonesia, UAE, South Korea, Hong Kong, Australia, Brazil, India, Turkey, Singapore and Malaysia; ClickHouse uses the same options. Google, Twilio, Anthropic and Huawei Cloud (Turkey only) are also named; the Insider group affiliates are given by registered address only."
+notes: "Insider was renamed Insider One in December 2025. Operated under the Insider One brand by Sosyo Plus, Istanbul (Turkey), according to the Insider One privacy policy. The policy lists Turkey as a transfer destination but names no hosting location. Member firms of Insider One are separate legal entities. The current sub-processor page names AWS as hosting provider with a default processing location of Ireland and deployment regions in the USA, Indonesia, UAE, South Korea, Hong Kong, Australia, Brazil, India, Turkey, Singapore and Malaysia; ClickHouse uses the same options. Google, Twilio, Anthropic and Huawei Cloud (Turkey only) are also named; the Insider group affiliates are given by registered address only."
 sources:
   - url: https://insiderone.com/privacy-policy/
     updated_at: 2026-12-01
   - url: https://insiderone.com/legal/subprocessors
     updated_at: 2026-12-02
+  - url: https://insiderone.com/news/insider-becomes-insider-one/
+    updated_at: 2026-12-23
