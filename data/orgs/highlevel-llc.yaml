@@ -2,8 +2,11 @@ id: highlevel-llc
 name: HighLevel LLC
 country: US
 kind: company
+owners:
+  - org: gohighlevel-inc
+    share: "majority (subsidiary per the privacy policy; stake not stated)"
 website: https://www.gohighlevel.com
-notes: "Privacy policy says HighLevel LLC is a subsidiary of GoHighLevel Inc. and that HighLevel is headquartered in the United States. Owners of GoHighLevel Inc. not identified in the cited sources."
+notes: "The privacy policy says HighLevel LLC is a subsidiary of GoHighLevel Inc. and gives an address in Dallas, Texas."
 sources:
   - url: https://www.gohighlevel.com/privacy-policy
-    updated_at: 2026-12-01
+    updated_at: 2026-12-23

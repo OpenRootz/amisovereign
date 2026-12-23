@@ -1,0 +1,14 @@
+id: cyber-us-bidco-llc
+name: "Cyber US Bidco LLC"
+country: US
+kind: company
+owners:
+  - org: cyber-us-intermediate-holdco-llc
+    share: "100%"
+    sources:
+      - url: "https://find-and-update.company-information.service.gov.uk/company/15471294/filing-history"
+        updated_at: 2026-12-23
+notes: "Delaware holding company of the US part of the Markmonitor and Com Laude group."
+sources:
+  - url: "https://search.gleif.org/#/record/2549002RYJNU07M9IM55"
+    updated_at: 2026-12-23

@@ -2,8 +2,11 @@ id: nazwa-pl-sp-z-o-o
 name: nazwa.pl sp. z o.o.
 country: PL
 kind: company
+owners:
+  - org: nowak-holding-ag
+    share: "100%"
 website: https://www.nazwa.pl
 notes: "Registered in Kraków, KRS 0000594747. The company register lists a single shareholder holding all shares, Nowak Holding AG."
 sources:
   - url: https://wyszukiwarka-krs.ms.gov.pl
-    updated_at: 2026-12-20
+    updated_at: 2026-12-23

@@ -1,0 +1,12 @@
+id: yamato-holdings
+name: "Yamato Holdings Co., Ltd."
+aliases: ["ヤマトホールディングス株式会社"]
+country: JP
+kind: company
+website: https://www.yamato-hd.co.jp
+notes: "Listed on the Tokyo Stock Exchange (9064), headquartered in Tokyo. No controlling shareholder: the largest holders are a trust bank account (15.18%) and the employee shareholding association (9.73%)."
+sources:
+  - url: "https://www.yamato-hd.co.jp/english/company/information.html"
+    updated_at: 2026-12-23
+  - url: "https://www.yamato-hd.co.jp/investors/stock/information.html"
+    updated_at: 2026-12-23

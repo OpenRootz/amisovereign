@@ -2,8 +2,14 @@ id: tenso-inc
 name: "tenso株式会社 (tenso, Inc.)"
 country: JP
 kind: company
+owners:
+  - org: beenos-inc
+    share: "subsidiary (stake not stated)"
+    sources:
+      - url: "https://www.lycorp.co.jp/ja/ir/news/auto_20241219541161/pdfFile.pdf"
+        updated_at: 2026-12-23
 website: https://www.tenso.com
-notes: "Company page names tenso株式会社 as the operator of the forwarding service, with Tenso UK Ltd. and tenso Hong Kong Limited as partner entities; the Hong Kong entity is a 100% subsidiary of tenso株式会社. The same page lists BEENOS株式会社 under '主要株主' (major shareholder) without a stake figure, so no owner is recorded. The company page names BEENOS Asia Pte. Ltd. as a 100% subsidiary of BEENOS Inc."
+notes: "Company page names tenso株式会社 as the operator of the forwarding service, with Tenso UK Ltd. and tenso Hong Kong Limited as partner entities; the Hong Kong entity is a 100% subsidiary of tenso株式会社. The same page lists BEENOS株式会社 as the only major shareholder (主要株主), without a stake figure."
 sources:
   - url: https://www.tenso.com/jp/static/company
-    updated_at: 2026-12-02
+    updated_at: 2026-12-23

@@ -1,0 +1,16 @@
+id: giesecke-devrient
+name: "Giesecke+Devrient GmbH"
+aliases: ["G+D", "Giesecke+Devrient Gesellschaft mit beschränkter Haftung"]
+country: DE
+kind: company
+owners:
+  - org: mc-familiengesellschaft
+    share: "parent company since 2012 (stake not stated)"
+    sources:
+      - url: "https://www.lobbyregister.bundestag.de/media/41/56/745575/G-D-Jahresbericht-2025_D.pdf"
+        updated_at: 2026-12-23
+website: https://www.gi-de.com
+notes: "Security technology group based in Munich (Munich District Court, HRB 4619). Part of a family-owned group."
+sources:
+  - url: "https://www.gi-de.com/en/imprint"
+    updated_at: 2026-12-23

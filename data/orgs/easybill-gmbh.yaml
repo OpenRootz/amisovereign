@@ -1,0 +1,15 @@
+id: easybill-gmbh
+name: "easybill GmbH"
+country: DE
+kind: company
+owners:
+  - org: lea-partners
+    share: "majority (stake not stated)"
+    sources:
+      - url: "https://financefwd.com/de/easybill-uebernahme-paqato/"
+        updated_at: 2026-12-23
+website: https://www.easybill.de
+notes: "Invoicing software company in Kaarst (Neuss District Court, HRB 14336)."
+sources:
+  - url: "https://www.easybill.de/impressum/"
+    updated_at: 2026-12-23

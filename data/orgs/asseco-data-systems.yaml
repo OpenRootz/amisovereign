@@ -2,8 +2,14 @@ id: asseco-data-systems
 name: Asseco Data Systems S.A.
 country: PL
 kind: company
+owners:
+  - org: asseco-poland
+    share: "100% (30 September 2026)"
+    sources:
+      - url: "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_report_for_Q1-Q3_2026.pdf"
+        updated_at: 2026-12-23
 website: https://www.certum.eu/en/
-notes: "Operator of Certum. Subsidiary of the Asseco group (Asseco Poland); the parent's stake was not confirmed from a primary source, so no owner is recorded."
+notes: "Operator of Certum. Wholly owned subsidiary of Asseco Poland."
 sources:
   - url: https://www.certum.eu/en/
     updated_at: 2026-12-01

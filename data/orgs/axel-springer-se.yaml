@@ -1,0 +1,15 @@
+id: axel-springer-se
+name: "Axel Springer SE"
+country: DE
+kind: company
+owners:
+  - org: axel-springer-gesellschaft-fuer-publizistik
+    share: "direct majority (stake not stated)"
+    sources:
+      - url: "https://www.lobbyregister.bundestag.de/media/ae/eb/869330/2025_Axel_Springer_SE_Einzelabschluss.pdf"
+        updated_at: 2026-12-23
+website: https://www.axelspringer.com
+notes: "Media company with its seat in Berlin. KKR and CPP Investments left as shareholders with the split completed in April 2025. The 2025 consolidated accounts say Mathias Döpfner controls the company through a voting agreement among the shareholders (an individual, so not recorded as owner)."
+sources:
+  - url: "https://www.lobbyregister.bundestag.de/media/b7/2e/873425/2025_Axel_Springer_SE_Konzernabschluss.pdf"
+    updated_at: 2026-12-23

@@ -1,0 +1,15 @@
+id: compass-banca
+name: "Compass Banca S.p.A."
+country: IT
+kind: company
+owners:
+  - org: mediobanca
+    share: "100%"
+    sources:
+      - url: "https://www.mediobanca.com/static/upload_new/med/0002/mediobanca-bilancio-2026-eng.pdf"
+        updated_at: 2026-12-23
+website: https://www.compass.it
+notes: "Consumer credit bank of the Mediobanca group, registered in Milan. Holds the HeyLight trademark."
+sources:
+  - url: "https://search.gleif.org/#/record/549300BDK2FS7ZK39197"
+    updated_at: 2026-12-23

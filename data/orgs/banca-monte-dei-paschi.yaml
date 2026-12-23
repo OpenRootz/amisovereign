@@ -1,0 +1,12 @@
+id: banca-monte-dei-paschi
+name: "Banca Monte dei Paschi di Siena S.p.A."
+aliases: ["MPS", "BMPS"]
+country: IT
+kind: company
+website: https://www.gruppomps.it
+notes: "Listed Italian bank and parent of the Mediobanca group. A joint release of March 2026 states that no person or company controls it. Intesa Sanpaolo has made a public offer for its shares, open until 22 January 2027."
+sources:
+  - url: "https://www.mediobanca.com/static/upload_new/cs_/cs_progetto_di_fusione_rq---definitivo.pdf"
+    updated_at: 2026-12-23
+  - url: "https://group.intesasanpaolo.com/en/newsroom/press-releases"
+    updated_at: 2026-12-23

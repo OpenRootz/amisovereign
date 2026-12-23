@@ -1,0 +1,12 @@
+id: klarna-group-holdco-ltd
+name: "Klarna Group Holdco Ltd"
+country: JE
+kind: company
+owners:
+  - org: klarna-group-plc
+    share: "majority (stake not stated; the plc is the ultimate parent)"
+website: https://www.klarna.com
+notes: "Incorporated in Jersey and resident in the UK for tax, per the 2025 annual report of Klarna Holding AB. The same report gives Klarna Group plc an indirect 99.91% of Klarna Holding AB; no company between Holdco and the plc is mentioned."
+sources:
+  - url: "https://s205.q4cdn.com/644747736/files/doc_financials/2025/q4/Klarna-KHAB-Annual-Report-2025-ENG.pdf"
+    updated_at: 2026-12-23

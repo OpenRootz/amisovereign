@@ -1,0 +1,11 @@
+id: questrade-financial-group
+name: "Questrade Financial Group Inc."
+country: CA
+kind: company
+website: https://www.questrade.com
+notes: "Existing under the laws of the Province of Ontario, per a 2019 notice in the Canada Gazette. A US regulator report on a sister company lists Edward Kholodenko as holder of 75% or more (an individual, so no owner is recorded)."
+sources:
+  - url: "https://gazette.gc.ca/rp-pr/p1/2019/2019-11-16/html/misc-divers-eng.html"
+    updated_at: 2026-12-23
+  - url: "https://files.brokercheck.finra.org/firm/firm_147370.pdf"
+    updated_at: 2026-12-23

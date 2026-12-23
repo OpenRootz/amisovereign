@@ -2,8 +2,14 @@ id: secunet
 name: secunet Security Networks AG
 country: DE
 kind: company
+owners:
+  - org: giesecke-devrient
+    share: "75.12%"
+    sources:
+      - url: "https://www.secunet.com/en/about-us/investors/aktie"
+        updated_at: 2026-12-23
 website: https://www.secunet.com
-notes: "German IT-security company listed in Frankfurt (Essen headquarters). A majority shareholder (Giesecke+Devrient) is widely reported but not sourced here, so no owner is recorded."
+notes: "German IT-security company listed in Frankfurt (Essen headquarters). 24.41% of the shares are in free float."
 sources:
   - url: https://www.tyme-group.com/en/security
     updated_at: 2026-11-30

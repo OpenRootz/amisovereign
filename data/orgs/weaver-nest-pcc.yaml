@@ -1,0 +1,12 @@
+id: weaver-nest-pcc
+name: "Weaver Nest PCC"
+aliases: ["Weaver Fintech PCC"]
+country: MU
+kind: company
+owners:
+  - org: weaver-fintech-ltd
+    share: "100%"
+notes: "Incorporated in Mauritius and formerly named Weaver Fintech PCC, per the 2025 financial statements of its parent."
+sources:
+  - url: "https://www.weaverfintech.com/wp-content/uploads/2026/06/WVR-AFS-2025.pdf"
+    updated_at: 2026-12-23

@@ -2,8 +2,14 @@ id: kt-cloud-corp
 name: 주식회사 케이티클라우드 (kt cloud corp.)
 country: KR
 kind: company
+owners:
+  - org: kt-corporation
+    share: "92.6% (31 December 2025)"
+    sources:
+      - url: "https://corp.kt.com/eng/attach/report/2025/%EC%A3%BC%EC%8B%9D%ED%9A%8C%EC%82%AC%20%EC%BC%80%EC%9D%B4%ED%8B%B0%282025%EB%85%84%29-%EC%98%81%EB%AC%B8%EB%B3%84%EB%8F%84%EB%82%B4%EC%A7%80PDF%28%EB%8B%A8%EB%A9%B4%29%20%281%29.pdf"
+        updated_at: 2026-12-23
 website: https://www.ktcloud.com
-notes: "Subsidiary of KT Corporation per secondary sources; a wiki entry gives the Korean name 주식회사 케이티클라우드 (kt cloud corp.) and the headquarters 343 Hakdong-ro, Gangnam-gu, Seoul (established 1 April 2022, Seoul headquarters). The ktcloud.com footer names 주식회사 케이티클라우드 at 343 Hakdong-ro, Gangnam-gu, Seoul; it gives no shareholder data. KT's shareholder structure was not confirmed, so no owner is recorded."
+notes: "Subsidiary of KT Corporation, established on 1 April 2022. The ktcloud.com footer names 주식회사 케이티클라우드 at 343 Hakdong-ro, Gangnam-gu, Seoul."
 sources:
   - url: https://www.ktcloud.com/
     updated_at: 2026-12-19

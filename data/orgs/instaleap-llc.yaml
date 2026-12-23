@@ -1,8 +1,14 @@
 id: instaleap-llc
 name: "Instaleap LLC"
 kind: company
+owners:
+  - org: maplebear-inc
+    share: "100%"
+    sources:
+      - url: "https://company.instacart.eu/pressreleases/instacart-acquires-instaleap-to-accelerate-global-expansion-of-its-enterprise-platform"
+        updated_at: 2026-12-23
 website: https://instaleap.io
-notes: 'The sources name the company but not its country of incorporation. The site presents the product as "Instaleap by Instacart"; the parent company is not recorded because no page cited names it.'
+notes: "The cited sources name the company but not its country of incorporation. Instacart announced the acquisition in April 2026 and said Instaleap would operate as a wholly owned subsidiary."
 sources:
   - url: https://instaleap.io/privacy-policy/
     updated_at: 2026-12-14

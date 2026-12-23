@@ -2,9 +2,17 @@ id: markmonitor-inc
 name: MarkMonitor, Inc.
 country: US
 kind: company
+owners:
+  - org: cyber-us-bidco-llc
+    share: "100%"
+    sources:
+      - url: "https://find-and-update.company-information.service.gov.uk/company/15471294/filing-history"
+        updated_at: 2026-12-23
 website: https://www.markmonitor.com
-notes: "Headquartered in Boise, Idaho (Wikipedia). Acquired by Newfold Digital in November 2022, then sold to Com Laude (owned by PX3 Partners per Wikipedia); Wikipedia reports the Com Laude deal completed 12 January 2026. Com Laude's legal entity and country are not confirmed."
+notes: "Headquartered in Boise, Idaho (Wikipedia). Sold by Newfold Digital to the owners of Com Laude, PX3 Partners; completion was announced on 12 January 2026. Press releases name Com Laude as the buyer; per the accounts of Cyber Midco Limited, the parent of Com Laude, the US company went to its affiliate Cyber US Bidco LLC. The LEI record still names Newfold Digital as parent."
 sources:
+  - url: "https://www.markmonitor.com/news/com-laude-acquires-markmonitor-corporate-domain-registrar/"
+    updated_at: 2026-12-23
   - url: https://en.wikipedia.org/wiki/MarkMonitor
     updated_at: 2026-12-01
   - url: https://search.gleif.org/#/record/254900SRMGZ2ZWJNVH03

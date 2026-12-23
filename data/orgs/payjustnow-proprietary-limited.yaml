@@ -2,8 +2,14 @@ id: payjustnow-proprietary-limited
 name: PayJustNow Proprietary Limited
 country: ZA
 kind: company
+owners:
+  - org: weaver-nest-pcc
+    share: "100% (since 1 October 2025)"
+    sources:
+      - url: "https://www.weaverfintech.com/wp-content/uploads/2026/06/WVR-AFS-2025.pdf"
+        updated_at: 2026-12-23
 website: https://www.payjustnow.com
-notes: "Registration number 2019/164250/07 per the PayJustNow terms. Press reports say Weaver Fintech bought an 85% stake in 2022 (Weaver is part of HiL, a Mauritius-incorporated, JSE-listed holding company). Country and ownership of Weaver Fintech itself were not confirmed, so no owner is recorded here."
+notes: "Registration number 2019/164250/07 per the PayJustNow terms. Weaver Nest PCC bought 85% in 2021 and the remaining 15% on 1 October 2025, per the financial statements of the group. Its parent Weaver Fintech Ltd was named HomeChoice International plc (HiL) until 2025."
 sources:
   - url: https://www.payjustnow.com/terms
     updated_at: 2026-12-01

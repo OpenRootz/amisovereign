@@ -1,0 +1,12 @@
+id: kt-corporation
+name: "KT Corporation"
+aliases: ["주식회사 케이티"]
+country: KR
+kind: company
+website: https://corp.kt.com
+notes: "Listed South Korean telecoms company with its registered office in Seongnam. Its shareholder page names no controlling holder: foreign investors hold 49.00%, the National Pension Service 7.09% (end of 2025)."
+sources:
+  - url: "https://search.gleif.org/#/record/9884005ACF8449EANY26"
+    updated_at: 2026-12-23
+  - url: "https://corp.kt.com/eng/html/investors/stocks/construction.html"
+    updated_at: 2026-12-23

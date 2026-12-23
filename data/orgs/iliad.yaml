@@ -2,7 +2,15 @@ id: iliad
 name: Iliad SA
 country: FR
 kind: company
-notes: "Privately held since its 2021 delisting from Euronext Paris. Iliad Holding held 98.88% of capital at end of 2025 per cited source; the holding chain is Maya (Niel family holding), controlled by founder Xavier Niel."
+owners:
+  - org: iliad-holding
+    share: "99% (31 March 2026)"
+    sources:
+      - url: "https://www.iliad.fr/en/investisseurs/groupe/structure-du-groupe"
+        updated_at: 2026-12-23
+      - url: "https://www.iliad.fr/media/iliad_holding_H12026_financial_report_6c7cd4668a.pdf"
+        updated_at: 2026-12-23
+notes: "Privately held since its 2021 delisting from Euronext Paris. Held through iliad Holding by the family group of founder Xavier Niel."
 sources:
   - url: https://en.wikipedia.org/wiki/Iliad_(company)
     updated_at: 2026-11-25

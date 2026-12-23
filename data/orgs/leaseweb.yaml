@@ -2,8 +2,16 @@ id: leaseweb
 name: Leaseweb Netherlands B.V.
 country: NL
 kind: company
+owners:
+  - org: ocom
+    share: "majority (stake not stated; ultimate parent in the LEI record)"
+    sources:
+      - url: "https://search.gleif.org/#/record/72450035HURHH68XLR23"
+        updated_at: 2026-12-23
+      - url: "https://www.leaseweb.com/en/press/releases/senior-leadership-transition"
+        updated_at: 2026-12-23
 website: https://www.leaseweb.com
-notes: "Dutch hosting and data-centre provider (Amsterdam). Named as production infrastructure provider in Digital Samba's security white paper. Ownership not confirmed, so no owner is recorded. The LEI record lists LeaseWeb Netherlands B.V. (besloten vennootschap) with registered address Hessenbergweg 95, Amsterdam."
+notes: "Dutch hosting and data-centre provider (Amsterdam). Named as production infrastructure provider in Digital Samba's security white paper. A company between it and Ocom B.V. is reported in the LEI record without a name. The LEI record gives the registered address Hessenbergweg 95, Amsterdam."
 sources:
   - url: "https://www.digitalsamba.com/hubfs/legal-and-compliance/Digital-Samba-Security-White-Paper.pdf"
     updated_at: 2026-12-01

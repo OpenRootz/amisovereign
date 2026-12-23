@@ -1,0 +1,15 @@
+id: iliad-holding
+name: "iliad Holding S.A.S."
+country: FR
+kind: company
+owners:
+  - org: maya
+    share: "majority (stake not stated; direct and ultimate parent in the LEI record)"
+    sources:
+      - url: "https://search.gleif.org/#/record/9695009BGMXB527HV965"
+        updated_at: 2026-12-23
+website: https://www.iliad.fr
+notes: "Holding company registered in Paris (no. 844 857 268) that directly holds the shares of iliad SA. Its report for the first half of 2026 says it is almost 98% owned by the Xavier Niel family group."
+sources:
+  - url: "https://www.iliad.fr/media/iliad_holding_H12026_financial_report_6c7cd4668a.pdf"
+    updated_at: 2026-12-23

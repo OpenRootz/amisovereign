@@ -1,0 +1,16 @@
+id: mediobanca
+name: "Mediobanca - Banca di Credito Finanziario S.p.A."
+aliases: ["Mediobanca"]
+country: IT
+kind: company
+owners:
+  - org: banca-monte-dei-paschi
+    share: "86.35%"
+    sources:
+      - url: "https://www.mediobanca.com/en/corporate-governance/shareholders.html"
+        updated_at: 2026-12-23
+website: https://www.mediobanca.com
+notes: "Italian bank. Part of the Banca Monte dei Paschi di Siena group since the exchange offer completed in September 2025. A merger into its parent was announced for the end of 2026; its completion is not documented in the cited sources."
+sources:
+  - url: "https://www.mediobanca.com/static/upload_new/cs_/cs_progetto_di_fusione_rq---definitivo.pdf"
+    updated_at: 2026-12-23

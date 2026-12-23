@@ -1,0 +1,14 @@
+id: vend-marketplaces-asa
+name: "Vend Marketplaces ASA"
+aliases: ["Schibsted ASA"]
+country: "NO"
+kind: company
+website: https://vend.com
+notes: "Formerly Schibsted ASA, listed in Oslo. No controlling shareholder: the largest, Blommenholm Industrier AS (Tinius Trust), holds about 20.47% of shares and votes (November 2026), and the articles of association limit every shareholder to 30%."
+sources:
+  - url: "https://search.gleif.org/#/record/5967007LIEEXZXHT0O36"
+    updated_at: 2026-12-23
+  - url: "https://www.inderes.dk/en/releases/vend-marketplaces-asa-disclosure-of-voting-proxy-for-extraordinary-general-meeting-and-agreement-with-blommenholm-industrier-as-1"
+    updated_at: 2026-12-23
+  - url: "https://vend.com/ir/articles-of-association"
+    updated_at: 2026-12-23

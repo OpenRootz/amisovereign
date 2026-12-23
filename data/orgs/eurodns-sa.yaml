@@ -2,10 +2,16 @@ id: eurodns-sa
 name: EuroDNS S.A.
 country: LU
 kind: company
+owners:
+  - org: namespace-holdings-sa
+    share: "majority (stake not stated)"
+    sources:
+      - url: "https://www.eurodns.com/careers"
+        updated_at: 2026-12-23
 website: https://www.eurodns.com
-notes: "Headquartered in Luxembourg (EuroDNS about page). The about page says it is part of the Namespace group; that group's legal seat and ownership were not confirmed, so no owner is recorded."
+notes: "Headquartered in Luxembourg. The about page says it is part of the Namespace group, and the careers page calls Namespace its parent company; a 2022 release gives the full name Namespace Holdings S.A."
 sources:
   - url: https://www.eurodns.com/about
-    updated_at: 2026-12-01
+    updated_at: 2026-12-23
   - url: https://www.eurodns.com/terms-and-conditions
-    updated_at: 2026-12-01
+    updated_at: 2026-12-23

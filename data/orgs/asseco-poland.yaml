@@ -1,0 +1,13 @@
+id: asseco-poland
+name: "Asseco Poland S.A."
+country: PL
+kind: company
+website: https://asseco.com
+notes: "Listed on the Warsaw Stock Exchange, registered in Rzeszów. TSS Europe B.V. holds 23.14% and votes together with the Góral family foundation (10.96%); the 2025 accounts describe the stake of TSS as significant influence, not control."
+sources:
+  - url: "https://inwestor.asseco.com/en/about-asseco/general-information/"
+    updated_at: 2026-12-23
+  - url: "https://inwestor.asseco.com/en/about-asseco/shareholders/"
+    updated_at: 2026-12-23
+  - url: "https://inwestor.asseco.com/files/investor/uploads/Consolidated_financial_statements_of_Asseco_Group_2025.pdf"
+    updated_at: 2026-12-23

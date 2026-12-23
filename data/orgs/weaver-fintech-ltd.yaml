@@ -1,0 +1,16 @@
+id: weaver-fintech-ltd
+name: "Weaver Fintech Ltd"
+aliases: ["HomeChoice International plc"]
+country: MU
+kind: company
+owners:
+  - org: gfm-holdings
+    share: "70.2%"
+    sources:
+      - url: "https://www.weaverfintech.com/wp-content/uploads/2026/06/WVR-AFS-2025.pdf"
+        updated_at: 2026-12-23
+website: https://www.weaverfintech.com
+notes: "Listed in Johannesburg (WVR) and incorporated in Mauritius (registration number C171926); formerly HomeChoice International plc."
+sources:
+  - url: "https://sharedata.co.za/v2/scripts/SENS.aspx?id=541390"
+    updated_at: 2026-12-23

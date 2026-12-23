@@ -2,10 +2,16 @@ id: consentmanager-gmbh
 name: consentmanager GmbH
 country: DE
 kind: company
+owners:
+  - org: iubenda-srl
+    share: "subsidiary (stake not stated)"
+    sources:
+      - url: "https://www.iubenda.com/en/"
+        updated_at: 2026-12-23
 website: https://www.consentmanager.net
-notes: Hamburg. Brand also operates via consentmanager AB (Sweden) and consentmanager SAS (France) for other territories. Parent or owners not stated in the cited sources.
+notes: "Hamburg. Brand also operates via consentmanager AB (Sweden) and consentmanager SAS (France) for other territories. The imprint lists all three companies and calls consentmanager a subsidiary of iubenda Srl; it does not say whether the German company is held directly or through the Swedish one."
 sources:
   - url: https://www.consentmanager.net/en/
     updated_at: 2026-11-25
   - url: https://www.consentmanager.net/en/imprint/
-    updated_at: 2026-12-18
+    updated_at: 2026-12-23

@@ -1,0 +1,12 @@
+id: maplebear-inc
+name: "Maplebear Inc."
+aliases: ["Instacart"]
+country: US
+kind: company
+website: https://www.instacart.com
+notes: "Delaware corporation doing business as Instacart, listed on Nasdaq (CART). No controlling shareholder: the largest holder in the April 2026 proxy statement, Sequoia Capital, has 12%, per a copy of the filing."
+sources:
+  - url: "https://www.instacart.com/terms"
+    updated_at: 2026-12-23
+  - url: "https://www.boardroomalpha.com/sec/cart-def-14a-2026-04-09-0001579091-26-000024"
+    updated_at: 2026-12-23

@@ -2,8 +2,14 @@ id: trustwave-holdings
 name: Trustwave Holdings, Inc.
 country: US
 kind: company
+owners:
+  - org: levelblue-llc
+    share: "full acquisition completed in August 2025 (stake not stated)"
+    sources:
+      - url: "https://levelblue.com/newsroom/press-releases/levelblue-completes-acquisition-of-trustwave"
+        updated_at: 2026-12-23
 website: https://www.trustwave.com
-notes: "Chicago-based cybersecurity company; Wikipedia: 'an American cybersecurity subsidiary of LevelBlue' (acquired from The Chertoff Group, completed 19 August 2025; earlier owned by Singtel 2015-2024). LevelBlue's own ownership was not confirmed, so no owner is recorded."
+notes: "Chicago-based cybersecurity company, acquired by LevelBlue from The Chertoff Group; the deal was completed on 19 August 2025. Earlier owned by Singtel (2015-2024)."
 sources:
   - url: https://en.wikipedia.org/wiki/Trustwave
     updated_at: 2026-12-02

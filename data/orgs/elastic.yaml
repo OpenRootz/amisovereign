@@ -2,8 +2,14 @@ id: elastic
 name: Elasticsearch B.V.
 country: NL
 kind: company
+owners:
+  - org: elastic-nv
+    share: "majority (stake not stated; direct and ultimate parent in the LEI record)"
+    sources:
+      - url: "https://search.gleif.org/#/record/254900TIKDUGXLVDW894"
+        updated_at: 2026-12-23
 website: https://www.elastic.co
-notes: "Operating subsidiary of Elastic N.V. (NYSE ESTC), which has no controlling owner. The terms of use name Elasticsearch B.V. and say the site is operated from offices in Amsterdam, The Netherlands and Mountain View, California."
+notes: "Operating subsidiary of Elastic N.V. (NYSE: ESTC). The terms of use name Elasticsearch B.V. and say the site is operated from offices in Amsterdam, The Netherlands and Mountain View, California."
 sources:
   - url: https://www.elastic.co/agreements/external_subprocessors
     updated_at: 2026-11-25
