@@ -13,6 +13,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-09"
+  sources:
+    - url: https://portal.advancedhosting.com/index.php?rp=/announcements/2/Public-Cloud-powered-by-OpenStack.html
+      updated_at: 2026-12-23
 notes: "NL comes from the dedicated server product pages (Netherlands, Amsterdam). Other server locations claimed in third-party summaries (US, Asia) were not confirmed on the vendor pages. UK partner Dataweb Global LP is named on the contacts page, not as a documented sub-processor."
 sources:
   - url: https://advancedhosting.com/contacts

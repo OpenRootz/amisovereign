@@ -11,6 +11,12 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://alayacare.com/platform/overview/whats-new/
+      updated_at: 2026-12-23
 notes: "The privacy policy says each customer's production database is hosted in that customer's country of residence, so the country list depends on the customer (not enumerated in sources). No data centre or cloud provider is named. AlayaCare may provide some support from its Canadian headquarters. The trust centre subprocessor list says each subprocessor is in 'Same region as customer region (USA, Canada, Australia)', so hosting follows the customer's region. The security page says client records are AES-256 at rest and 'hosted in your region'."
 dependencies:
   - org: aws

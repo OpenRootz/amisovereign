@@ -18,6 +18,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://help.alchemer.com/help/alchemer-release-notes-november-and-december-2026
+      updated_at: 2026-12-23
 notes: Surveys created on the alchemer.eu site are stored in an EU AWS data centre in Frankfurt, Germany. Other sites are not stated to store in a specific region, and the policy says personal data is transferred from the EU, UK and Switzerland to the United States.
 sources:
   - url: https://www.alchemer.com/privacy/

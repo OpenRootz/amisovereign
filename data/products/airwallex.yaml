@@ -12,6 +12,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://www.airwallex.com/global/blog/new-at-airwallex-december-edition-2026
+      updated_at: 2026-12-23
 notes: "Privacy policy section 5 says Airwallex hosts personal information in Singapore, Hong Kong, the Netherlands, Japan, Australia, Malaysia, Mexico, the United Arab Emirates and the United States, depending on the customer's location. The introduction of the policy lists Singapore, the Netherlands, Japan, Malaysia, Mexico, the United Arab Emirates and the United States."
 sources:
   - url: https://www.airwallex.com/legal/privacy-policy

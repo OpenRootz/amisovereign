@@ -13,6 +13,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-09"
+  sources:
+    - url: https://www.apollo.io/newsroom/announcements/apollo-reveals-the-ai-gtm-system-bringing-data-intelligence-and-execution-into-a-single-engine-ushering-in-the-future-of-go-to-market
+      updated_at: 2026-12-23
 notes: "The privacy policy says data may be processed and stored in the United States and other countries and does not name providers. The data processing addendum (Exhibit 2) says Apollo hosts its Service with outsourced US-based data center providers, so hosting is US. The named providers are on trust.apollo.io. Not the same company as Apollo Global Management."
 sources:
   - url: https://www.apollo.io/privacy-policy

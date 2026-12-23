@@ -12,6 +12,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-10"
+  sources:
+    - url: https://aivie.ch/en/critical-php-security-vulnerabilities-aivie-is-safely-accessible-again/
+      updated_at: 2026-12-23
 notes: "Privacy policy says the Aivie system runs on the company's own servers in Switzerland and Europe; the trackers and tools named there are not hosting."
 sources:
   - url: https://aivie.ch/en/imprint/

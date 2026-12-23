@@ -13,6 +13,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: none
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://blog.adobe.com/jp/publish/2026/11/13/cc-design-adobefonts-2611
+      updated_at: 2026-12-23
 notes: "Adobe's contracting entity depends on the customer: Adobe Inc. (US) in North America, Adobe KK (Japan) in Japan, and Adobe Systems Software Ireland Limited elsewhere (per Adobe's terms). Operator is recorded as the parent. Neither the fonts site nor Adobe's terms give a storage location, and Adobe's sub-processor page has no entry naming Adobe Fonts, so hosting is not recorded."
 sources:
   - url: https://www.adobe.com/legal/terms.html

@@ -13,6 +13,12 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://www.addsearch.com/product/updates/
+      updated_at: 2026-12-23
 notes: The security page says the company has servers in the EU and the US and that customers can choose where to store data, and that customer data is currently stored in the US.
 sources:
   - url: https://www.addsearch.com/product/security/

@@ -80,6 +80,12 @@ assurance:
     sources:
       - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/e5d6c10d-78b5-47cb-af30-64a0c4d01226/download
         updated_at: 2026-12-20
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/release-notes/release-notes/release-notes-current
+      updated_at: 2026-12-23
 notes: "The Adobe Trust Center hosting page shows AEM hosting locations only as a map image and says locations are provisioned at contract signing. Adobe's sub-processor list names Azure and AWS for Adobe Cloud Services, with processing locations (USA, EU, UK, Canada, India, Australia, Singapore, Japan), and in the generic Cloud Services sections Microsoft Azure, Fastly, MongoDB and New Relic; none of this is an AEM region list or an AEM-specific storage country. Hosting is not recorded. Fastly is recorded as CDN. On-premise AEM exists, so self-hosting is possible."
 sources:
   - url: https://www.adobe.com/trust/experience-cloud-hosting-locations

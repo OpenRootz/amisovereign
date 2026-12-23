@@ -20,6 +20,12 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://airlabs.canny.io/announcements
+      updated_at: 2026-12-23
 notes: "The help centre says Air data is stored in AWS data centres in us-east-1 (Northern Virginia), and that enterprise customers with data residency requirements may have custom storage options. The security page says Air runs on Amazon Web Services, stores media in Amazon S3 and encrypts uploads at rest with AES-256. The homepage footer names Air Inc., while the privacy policy names Air Labs, Inc."
 sources:
   - url: https://air.inc/

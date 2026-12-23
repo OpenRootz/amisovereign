@@ -15,6 +15,12 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-06"
+  sources:
+    - url: https://agicap.com/en-us/article/agicap-mcp-claude/
+      updated_at: 2026-12-23
 notes: "Security page says customer data is hosted exclusively in Google Cloud Platform data centres in Belgium."
 sources:
   - url: https://www.agicap.com/en/security

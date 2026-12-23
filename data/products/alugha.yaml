@@ -12,6 +12,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://alugha.com/cms/alugha-2026-year-in-review/
+      updated_at: 2026-12-23
 notes: "The site says the platform is hosted in the EU, without naming a country, data centre or hosting provider. The privacy policy names no video or storage hosting provider; it names Google and Apple only as sign-in services."
 sources:
   - url: https://alugha.com/

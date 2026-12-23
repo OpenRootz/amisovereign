@@ -24,6 +24,12 @@ assurance:
     sources:
       - url: https://isms-p.or.kr/sttus/vrtl/selectVrtlCrtfctList.do
         updated_at: 2026-12-21
+maintenance:
+  status: active
+  last_update: "2026-07"
+  sources:
+    - url: https://www.monitorapp.com/en/company/press/406
+      updated_at: 2026-12-23
 notes: "The product page refers to a global edge infrastructure but names no data centre or storage locations, so hosting is not recorded. The register entry lists the company as 모니터랩."
 sources:
   - url: https://www.monitorapp.com/en/products/aioncloud

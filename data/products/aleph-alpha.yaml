@@ -13,6 +13,12 @@ open_source: none
 self_hostable: false
 data_export: unknown
 related: [pharia]
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://aleph-alpha.com/en/news/bienenelfe-1-1-release/
+      updated_at: 2026-12-23
 notes: "The cited sources do not say where customer data is stored."
 sources:
   - url: https://aleph-alpha.com/impressum/

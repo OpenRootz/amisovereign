@@ -14,6 +14,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://techdocs.akamai.com/linode-api/changelog
+      updated_at: 2026-12-23
 notes: "Customers pick a core compute region when deploying. Countries are from Akamai's global infrastructure availability page, which lists core compute regions including Atlanta, Chicago, Dallas, Fremont, Los Angeles, Miami, Newark, Seattle, Washington DC, Toronto, Stockholm, Amsterdam, Milan, London, Paris, Madrid, Frankfurt, Singapore, Osaka, Tokyo, Chennai, Mumbai, Jakarta, Sao Paulo, Melbourne and Sydney. That page says new resources are disabled for new customers in Jakarta, London (eu-west) and Washington DC. Edge network sites are not hosting locations."
 sources:
   - url: https://www.akamai.com/why-akamai/global-infrastructure/availability

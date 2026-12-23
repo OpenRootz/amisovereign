@@ -94,6 +94,12 @@ assurance:
     sources:
       - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
         updated_at: 2026-12-20
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/
+      updated_at: 2026-12-23
 notes: Country list is approximate, taken from the countries with SES regional endpoints (AWS documents about 39 regions). Mainland China regions are operated separately by AWS China (Sinnet/NWCD) and are not included. AWS's sub-processor page names AMCS LLC (USA) as seller and provider of AWS services for all customers except those in Singapore (AMCS SG Private Limited). This may matter for the contracting entity and is not covered here.
 sources:
   - url: https://aws.amazon.com/compliance/sub-processors/

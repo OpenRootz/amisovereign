@@ -33,6 +33,12 @@ assurance:
     sources:
       - url: https://www.fedramp.gov/marketplace/products/FR1820435960/
         updated_at: 2026-12-20
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://blog.adobe.com/en/publish/2026/11/10/explore-new-ways-create-across-creative-cloud-adobe-firefly-while-advancing-craft-precision-choice-control
+      updated_at: 2026-12-23
 notes: "Adobe's privacy policy names the US and India as the main locations where it processes personal information. Storage regions are not specified there. The sub-processor list gives Azure and AWS as hosting providers with processing locations (USA, EU, UK, Canada, India, Australia, Singapore, Japan), but these are processing locations shared across Adobe Cloud Services, not a storage country list for Creative Cloud. The Adobe Creative Cloud hosting-locations page (vendor trust page) says content is stored in multiple locations including North America, Europe and Japan, and that US-created content is always stored in the US data centre. Exact North American and European countries are not listed, so only US, EU and JP are recorded."
 sources:
   - url: https://www.adobe.com/privacy/policy.html

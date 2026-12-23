@@ -43,6 +43,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://amplience.com/developers/docs/release-notes/
+      updated_at: 2026-12-23
 notes: "Operator is Amplience UK Limited per the legal page; Amplience Inc. (Delaware) is the contracting entity for the Americas. Owner is not stated: the about and legal pages name no investor, and board affiliations on the about page are not stated as ownership. The sub-processor list (effective 10 September 2025) names AWS for 'Cloud Hosting' in Ireland and Germany, MongoDB Atlas and IBM DataStax Astra DB for 'Cloud Database Hosting' in Ireland, and Akamai, Cloudflare and Fastly for global content delivery."
 sources:
   - url: https://www.amplience.com/legal

@@ -19,6 +19,12 @@ open_source: none
 self_hostable: false
 data_export: unknown
 related: [akeneo-pim-community]
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://help.akeneo.com/en_US/2026/november-2026-serenity-updates
+      updated_at: 2026-12-23
 notes: The security page says production environments are hosted on Google Cloud Platform and backups are replicated across multiple regions, without naming them. The privacy policy says user personal data
   is processed within the EEA whenever possible.
 sources:

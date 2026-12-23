@@ -33,6 +33,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://changelog.algolia.com/rules-for-trending-items-and-looking-similar-are-now-available-3uK7sc
+      updated_at: 2026-12-23
 notes: "The privacy policy says data may be moved, processed and stored in the United States and any other country where Algolia operates. The infrastructure page lists AWS, Google, Microsoft, OVH and Cloudflare as providers with only their headquarters countries, and algolia.com/subprocessors (updated January 2026) lists AWS, Google, Microsoft and server providers with corporate locations only, so these give no customer data region. EEA data stays in region only under DPA conditions. The documentation page 'Servers and clusters' says the app is hosted in the region chosen when it was created, and lists the cluster regions (US, France, Germany, UK, Canada, Singapore, Brazil, Japan, Australia, India, Hong Kong, South Africa); the Netherlands and Middle East entries are DSN-only and not listed. Hosting is set as customer-choice; free and pay-as-you-go plans have region restrictions. The operator entity is not confirmed."
 sources:
   - url: https://www.algolia.com/policies/privacy/

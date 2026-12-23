@@ -18,6 +18,12 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://cdn3.actito.com/fe/actito-documentation/whats-new-in-actito
+      updated_at: 2026-12-23
 notes: The security page says datacenters are located within the EU. Client data in the application is stored with AES-256 encryption at rest.
 sources:
   - url: https://actito.com/en/platform/security-compliance

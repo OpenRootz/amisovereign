@@ -12,6 +12,12 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-07"
+  sources:
+    - url: https://mediacenter.adp.com/adp-announces-hr-it-management-integration-for-midsized-businsesses
+      updated_at: 2026-12-23
 notes: "Hosting locations are not documented in public sources. No sub-processor list for Workforce Now is published (the ADP marketplace and insurance lists cover other products). The regional API host name api.eu.adp.com is not a storage statement. Hosting is not recorded."
 sources:
   - url: https://www.adp.com/privacy

@@ -13,6 +13,12 @@ encryption: at-rest
 open_source: none
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://help.across.net/de/v9/als-user/index.html#data/releasenotesv9.html
+      updated_at: 2026-12-23
 notes: "Customers can install it on their own application and database servers per the vendor's system requirements. Across also offers a hosted edition, run by Across in data centres in Germany."
 sources:
   - url: https://across.net/en/imprint/

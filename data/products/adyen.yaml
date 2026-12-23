@@ -29,6 +29,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://docs.adyen.com/release-notes/platforms-and-financial-products
+      updated_at: 2026-12-23
 notes: "The sub-processor list names AWS, Google, Microsoft and Oracle for cloud infrastructure but no regions or countries, so hosting is not recorded (an Adyen FAQ reportedly says the update does not change processing locations). adyen.com/infrastructure says 'All payments processed are stored in Europe and our isolated India environment'; main systems also run in the US, Singapore, Japan and Australia (not recorded as storage)."
 sources:
   - url: https://en.wikipedia.org/wiki/Adyen
