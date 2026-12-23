@@ -12,6 +12,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://docs.gocardless.com/docs/api-reference/changelog
+      updated_at: 2026-12-23
 notes: 'Operated as "GoCardless, a Mollie company" since the acquisition completed on 1 September 2026. The privacy page says processing is centred in the UK (GoCardless Ltd) and that service providers in other countries, including the US, may store and access personal data, but names no hosting provider, region or sub-processor. A GoCardless supplier list dated 11 May 2022 is said to name Google Cloud in the Netherlands and AWS EU-West; it is dated and not confirmed, so hosting is not recorded. The vendor''s own UK G-Cloud 15 listing (GoCardless Payments, not a reseller) answers ''Data storage and processing locations: United Kingdom, European Economic Area (EEA)''. This is a weak basis and possibly incomplete, as G-Cloud only offers UK/EEA/other checkboxes and describes the offering for UK public-sector buyers.'
 sources:
   - url: https://www.applytosupply.digitalmarketplace.service.gov.uk/g-cloud/services/240350258254744

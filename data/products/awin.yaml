@@ -21,6 +21,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-10"
+  sources:
+    - url: https://www.awin.com/us/news-and-events/post/card-linked-offers-api
+      updated_at: 2026-12-23
 notes: "affilinet was merged into Awin under an announced 2017 plan; the later status is not confirmed. Ownership is unclear. The GDPR Q&A says 'Where do you physically store this data? Within the United Kingdom.' and, for hosting the application and data, 'Equinix (London/Slough)' plus 'Cloud providers: AWS (Ireland, Germany, US West, and Brazil) and Azure (Netherlands)'. Hosting is GB, IE, DE, US, BR and NL, with AWS and Microsoft (Azure) as hosting providers. The GB privacy policy says data goes to subcontractors 'both in and out of the EU' and names only Salesforce, Google and Greenhouse."
 sources:
   - url: https://www.awin.com/gb/about-us

@@ -12,6 +12,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://searchanise.io/blog/whats-new/
+      updated_at: 2026-12-23
 notes: "The sub-processor list names phoenixNAP (Phoenix, Arizona), Amazon Web Services, Google, Microsoft, Cloudflare, IBM (admin panel) and an affiliate in Tashkent, Uzbekistan, each with its own address and without purposes; neither it nor the privacy policy states a data storage location."
 sources:
   - url: https://searchanise.io/privacy-policy/

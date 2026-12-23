@@ -13,6 +13,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-04"
+  sources:
+    - url: https://experienceleague.adobe.com/en/docs/experience-platform/release-notes/2026/april-2026
+      updated_at: 2026-12-23
 notes: "Hosting is not stated per tag product; Adobe's Experience Cloud hosting page gives locations only on a map, provisioned at contract. The product was renamed from Adobe Launch; the website URL is not confirmed. Adobe's sub-processor page has no entry naming Adobe Experience Platform Tags (only Real-Time CDP storage entries), so no hosting or dependency is recorded."
 sources:
   - url: https://www.adobe.com/trust/experience-cloud-hosting-locations

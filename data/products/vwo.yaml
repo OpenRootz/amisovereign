@@ -18,6 +18,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://wingify.com/product-updates/
+      updated_at: 2026-12-23
 notes: "Privacy policy: customer account data stored on Google Cloud (North Virginia); visitor data stored in the US and other countries not named. Wingify may change data centre locations. No EU-specific data centre named. Sub-processor list not linked; the DPA PDF may list them. January 2026 report of a merger with AB Tasty under Everstone."
 sources:
   - url: https://www.wingify.com/privacy-policy

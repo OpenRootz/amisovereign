@@ -12,6 +12,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://blog.shoptet.cz/agentni-nakupovani/
+      updated_at: 2026-12-23
 notes: "Ownership changed to team.blue in 2025. The contact page and privacy references state no hosting location. The English Shoptet PDF names no sub-processors or storage location. Hosting is not recorded."
 sources:
   - url: https://www.shoptet.com/

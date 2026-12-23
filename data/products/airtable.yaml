@@ -17,6 +17,12 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: open-format
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://www.airtable.com/newsroom/sign-in-with-claude
+      updated_at: 2026-12-23
 notes: US or EU hosting chosen per organization (EU residency on Enterprise Scale plan, Frankfurt with backups in Dublin). Australia residency is referenced in the subprocessor list. Airtable was acquired by Bending Spoons (completion reported September 2026). AI providers listed by Airtable may process data when AI features are used.
 sources:
   - url: https://www.airtable.com/company/subprocessors

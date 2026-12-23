@@ -12,6 +12,12 @@ encryption: unknown
 open_source: none
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026"
+  sources:
+    - url: https://help.syspro.com/syspro-8-2026-r2/e-home-links/home-page-links-news-product-themes-2026.htm
+      updated_at: 2026-12-23
 notes: "Installed on the customer's own application server with Microsoft SQL Server; the SYSPRO Deployment Service needs internet access to install, update and apply hotfixes. Advent International majority owner since 2024."
 sources:
   - url: https://itweb.africa/office/syspro/about

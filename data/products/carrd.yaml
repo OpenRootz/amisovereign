@@ -12,6 +12,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://carrd.com/docs/general/changelog
+      updated_at: 2026-12-23
 notes: "The privacy policy says the service is operated from the United States and personal information is processed there. It names no storage location and no sub-processors."
 sources:
   - url: https://carrd.com/privacy

@@ -25,6 +25,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-07"
+  sources:
+    - url: https://www.angellist.com/blog/introducing-angellist-link
+      updated_at: 2026-12-23
 notes: "Security page says AngelList runs on Google Cloud Platform using servers in Iowa and other US regions. AWS is also named as a hosting subprocessor on the Trust Center. AngelList Venture was renamed AngelList in 2022. The job-board side was split off as Wellfound and is not covered here."
 sources:
   - url: https://venture.angellist.com/terms

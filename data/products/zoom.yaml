@@ -70,6 +70,12 @@ assurance:
     sources:
       - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
         updated_at: 2026-12-20
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://www.zoom.com/en/products/whats-new/
+      updated_at: 2026-12-23
 notes: Zoom Regional Infrastructure (May 2026 fact sheet) lets Education and Enterprise customers be hosted in Australia, Canada, the European Union, India, Saudi Arabia, Singapore or the United Kingdom; the EU entry names no member state, so it is recorded as EU. Other customers are hosted in Zoom's global infrastructure (US assumed as default region, not stated per country). Regional hosting has exceptions (safety and security, support, analytics, billing, global platform operations). The sub-processor page says Zoom owns or controls the rest of the hosting infrastructure. Cloud recordings can be downloaded as MP4/M4A and meeting lists exported as CSV (university help pages). Content encrypted at rest with AES-256 per Zoom documentation.
 sources:
   - url: https://media.zoom.com/download/assets/zoom-regional-infrastructure-fact-sheet.pdf/3677a57a63ef11f1a9c5ea4a884c415f

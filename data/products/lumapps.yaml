@@ -33,6 +33,12 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-06"
+  sources:
+    - url: https://www.lumapps.com/insights/press-releases/lumapps-launches-the-ai-employee-hub-to-accelerate-ai-adoption
+      updated_at: 2026-12-23
 notes: "Customers choose Google Cloud (EU or US) or Microsoft Azure (EU). Beekeeper frontline customers: data centres in the EU, US or Switzerland. LumApps and Beekeeper announced an agreement to combine in July 2025."
 sources:
   - url: https://legal.lumapps.com/legal/lumapps-subcontractors-and-sub-processors?lang=en

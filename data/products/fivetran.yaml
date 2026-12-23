@@ -33,6 +33,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://fivetran.com/docs/changelog
+      updated_at: 2026-12-23
 notes: "Merged with dbt Labs (closed 1 June 2026). The docs say data connections run on servers in the US, Canada and the EU, with GCP, AWS and Azure as providers, and the customer selects the processing location when configuring a destination (Enterprise and Business Critical plans can choose provider and region). Hosting lists the US, Canada and the EU locations named in the regional table. The privacy page table of supported GCP, AWS and Azure regions: US, UK (London), EU (Frankfurt, Dublin, Stockholm, Paris, Netherlands), Canada (Montréal, Toronto), Australia (Sydney), Singapore, India (Mumbai, Pune), Japan (Tokyo), South Korea (Seoul), Indonesia (Jakarta), Middle East (Dammam in Saudi Arabia, Dubai in the UAE) and Switzerland (Zurich); it is a table of supported processing regions, so the non-EU entries beyond Canada are not recorded as hosting. Sub-processors are listed by name with locations on the privacy page. Data export is not described in the cited sources. Trust Center sub-processor list is not covered by the cited sources."
 sources:
   - url: https://www.fivetran.com/trust

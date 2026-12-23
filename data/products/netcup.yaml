@@ -13,6 +13,12 @@ open_source: none
 self_hostable: false
 data_export: unknown
 dependencies: []
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://www.netcup.com/en/blog/news/auto-pay-wiederkehrende-zahlungen
+      updated_at: 2026-12-23
 notes: "Part of the Anexia group (Austria). The netcup server-locations page (netcup.com/en/about-netcup/server-locations) says 'netcup offers you the choice of ... data center locations' and lists Nuremberg (Germany), Vienna (Austria), Amsterdam (Netherlands), Manassas (USA) and Singapore. Hosting is set to DE, AT, NL, US, SG with customer choice; the page's text says 'four' but lists five locations. The netcup DPA help page names no sub-processor and no data-centre location."
 sources:
   - url: https://netcup.com/en/about-netcup

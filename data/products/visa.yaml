@@ -13,6 +13,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-10"
+  sources:
+    - url: https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22866.html
+      updated_at: 2026-12-23
 notes: "Hosting is not stated. The Visa privacy page (visa.de legal page) only names the Visa International Service Association as site operator and points to a privacy centre. The Visa US privacy policy (visa.com/en-us/legal/privacy-policy) and the Global Privacy Notice name no storage countries, data centres or providers. CyberSource, Authorize.net and CardinalCommerce are Visa-owned brands recorded here rather than as separate products. No public Visa sub-processor list exists, so no dependency is recorded."
 sources:
   - url: https://www.visa.de/legal.html

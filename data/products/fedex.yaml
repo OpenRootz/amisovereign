@@ -13,6 +13,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-09"
+  sources:
+    - url: https://newsroom.fedex.com/newsroom/global-english/fedex-introduces-global-trade-navigator-to-simplify-international-shipping
+      updated_at: 2026-12-23
 notes: "TNT Express is listed as a brand; its acquisition by FedEx is not stated in the cited sources. The FedEx privacy pages state no storage location, and no sub-processor list is published. Hosting is not recorded."
 sources:
   - url: https://en.wikipedia.org/wiki/FedEx

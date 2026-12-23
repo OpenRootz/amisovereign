@@ -30,6 +30,12 @@ assurance:
     sources:
       - url: https://www.fedramp.gov/marketplace/products/FR2226322745/
         updated_at: 2026-12-20
+maintenance:
+  status: active
+  last_update: "2026-09"
+  sources:
+    - url: https://adsknews.autodesk.com/en/news/autodesk-forma-ai-aec-connected-workflows-2026/
+      updated_at: 2026-12-23
 notes: "Regional storage options (US, EU, Australia, UK, Germany, Canada, India, Japan; some products fewer). Personal and identity data stay in the US. PlanGrid was acquired by Autodesk in 2018 and sold as Autodesk Build."
 sources:
   - url: https://help.autodesk.com/cloudhelp/ENG/Docs-About-ACC/files/Regional_Data_Storage.html

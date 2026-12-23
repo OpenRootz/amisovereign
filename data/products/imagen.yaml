@@ -19,6 +19,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-09"
+  sources:
+    - url: https://imagen.io/resources/news/reuters-imagen-launches-new-platform-offering
+      updated_at: 2026-12-23
 notes: "The website terms say Imagen is owned by Reuters; Thomson Reuters signed an agreement to acquire Imagen Ltd in June 2023, and Companies House lists Imagen Ltd (03155233) as dissolved on 27 May 2025. The Thomson Reuters entity that contracts with customers is not stated in the cited sources. The privacy policy (dated 2023, still issued by Imagen Ltd) refers readers to the Thomson Reuters privacy statement and states no storage location. Imagen joined the AWS Partner Network in 2022 and runs on the AWS Cloud; the AWS Marketplace listing is sold by Reuters. No AWS region is named in the cited sources."
 sources:
   - url: https://imagen.io/privacy-policy

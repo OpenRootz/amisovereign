@@ -30,6 +30,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-09"
+  sources:
+    - url: https://insiderone.com/news/agent-one-autonomous-customer-engagment/
+      updated_at: 2026-12-23
 notes: "Operated under the Insider One brand by Sosyo Plus, Istanbul (Turkey), according to the Insider One privacy policy. The policy lists Turkey as a transfer destination but names no hosting location. Member firms of Insider One are separate legal entities. The current sub-processor page names AWS as hosting provider with a default processing location of Ireland and deployment regions in the USA, Indonesia, UAE, South Korea, Hong Kong, Australia, Brazil, India, Turkey, Singapore and Malaysia; ClickHouse uses the same options. Google, Twilio, Anthropic and Huawei Cloud (Turkey only) are also named; the Insider group affiliates are given by registered address only."
 sources:
   - url: https://insiderone.com/privacy-policy/

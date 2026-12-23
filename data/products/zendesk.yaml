@@ -50,6 +50,12 @@ assurance:
     sources:
       - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
         updated_at: 2026-12-20
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://support.zendesk.com/hc/en-us/articles/11560419101466-What-s-new-in-Zendesk-December-2026
+      updated_at: 2026-12-23
 notes: Data residency options are US, Australia, Japan and the EEA (EEA not listed as a country code), selectable through the Data Center Location add-on or plan. Some AI/QA features may run on Google Cloud in the US/Europe. Owned by Permira and Hellman & Friedman since 2022.
 sources:
   - url: https://www.zendesk.de/company/privacy-and-data-protection/

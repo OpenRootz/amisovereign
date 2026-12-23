@@ -17,6 +17,12 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://www.donorperfect.com/clients/release-notes/
+      updated_at: 2026-12-23
 notes: "The security page says data is encrypted and backed up nightly, but names no data-centre location. The 2016 AWS reference is the only hosting provider named, and it is weak evidence for current infrastructure. In January 2026 SofterWare acquired Givecloud, a donation-forms platform. A third-party review summary says Canadian customers are hosted in AWS Quebec, but this is a reseller-type claim and is not recorded. No sub-processor list is published, so hosting is not recorded."
 sources:
   - url: https://www.donorperfect.com/security/

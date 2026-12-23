@@ -25,6 +25,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://releases.jwplayer.com/
+      updated_at: 2026-12-23
 notes: "Operator is the merged company, with a New York headquarters per the announcement; the legal seat is not confirmed. The JW Player privacy notice (jwx.com/legal/privacy/) says data may be stored and processed in the United States and other countries without a named location. The sub-processor table (jwx.com/legal/subprocessors/) has the column 'Entity Locations'; AWS server hosting lists Seattle, Ohio, Oregon, Ireland and Luxembourg there, and Snowflake 'Data storage' lists Bozeman, MT. Those are entity locations of the sub-processors, not a statement of where product data is stored. AWS and Cloudflare are dependencies; hosting is not recorded."
 sources:
   - url: https://jwx.com/legal/subprocessors/

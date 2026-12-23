@@ -28,6 +28,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-09"
+  sources:
+    - url: https://uptimerobot.com/blog/introducing-third-party-monitoring/
+      updated_at: 2026-12-23
 notes: "The DPA gives the primary location as the European Union and the secondary location as the United States, with data centres operated by the sub-processors AWS, Digital Ocean, Hetzner and Limestone Networks."
 sources:
   - url: https://uptimerobot.com/dpa/

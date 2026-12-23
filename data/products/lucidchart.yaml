@@ -23,6 +23,12 @@ assurance:
     sources:
       - url: https://www.fedramp.gov/marketplace/products/FR2218073444/
         updated_at: 2026-12-20
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://community.lucid.co/product-updates/lucid-suite-release-notes-november-2026-14401
+      updated_at: 2026-12-23
 notes: "Lucid's global data residency (Enterprise plans only) stores content at rest in one selected region. US is the default (stored in Virginia, backups Ohio or Oregon); EU is stored in Germany with backups in Ireland; AUS is stored in Sydney with backups in Melbourne. The help centre names no cloud provider or sub-processors. Region changes need sales contact."
 sources:
   - url: https://help.lucid.co/hc/en-us/articles/21413220876948
