@@ -111,3 +111,20 @@ export function owners(ds: Dataset): Owner[] {
   }
   return [...by.values()].sort((a, b) => b.tools.size - a.tools.size || a.org.name.localeCompare(b.org.name));
 }
+
+/** Roles in the order they are named. */
+const ROLE_TEXT: Record<Dependency['role'], string> = {
+  hosting: 'Hosting',
+  cdn: 'CDN',
+  dns: 'DNS',
+  'email-delivery': 'Email delivery',
+  payments: 'Payments',
+  analytics: 'Analytics',
+  support: 'Support',
+  ai: 'AI',
+  sync: 'Sync',
+  development: 'Development',
+  other: 'Other services',
+};
+export const ROLES = Object.keys(ROLE_TEXT) as Dependency['role'][];
+export const rolesText = (roles: Dependency['role'][]) => roles.map((r) => ROLE_TEXT[r]).join(', ');

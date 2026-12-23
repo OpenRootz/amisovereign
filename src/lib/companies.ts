@@ -3,13 +3,14 @@
 // every visitor. Owners that sources do not confirm are named as such and never counted.
 import { pageGraph } from './agents.ts';
 import { citation } from './cite.ts';
-import { article } from './faq.ts';
+import { ROLES, rolesText } from './concentration.ts';
 import { newestCheck, checkedDate } from './freshness.ts';
 import { controlGraph, inJurisdiction } from './graph.ts';
 import { jurisdictionName } from './laws.ts';
 import { loadDataset } from './load.ts';
 import { markdownFooter, markdownPath, md } from './markdown.ts';
 import { PAGES } from './page-meta.ts';
+import { article } from './text.ts';
 import type { Dataset, Dependency, Law, Org, ProductView, Source } from './types.ts';
 import { allViews } from './views.ts';
 import { SITE } from '../site.ts';
@@ -40,27 +41,13 @@ export interface Company {
   checked?: string;
 }
 
-const ROLE_TEXT: Record<Dependency['role'], string> = {
-  hosting: 'Hosting',
-  cdn: 'CDN',
-  dns: 'DNS',
-  'email-delivery': 'Email delivery',
-  payments: 'Payments',
-  analytics: 'Analytics',
-  support: 'Support',
-  ai: 'AI',
-  sync: 'Sync',
-  development: 'Development',
-  other: 'Other services',
-};
-const ROLES = Object.keys(ROLE_TEXT) as Dependency['role'][];
 const ACCESS: Dependency['data'][] = ['content', 'metadata', 'none'];
 export const ACCESS_TEXT: Record<Dependency['data'], string> = {
   content: 'Content',
   metadata: 'Metadata',
   none: 'No data access',
 };
-export const rolesText = (roles: Dependency['role'][]) => roles.map((r) => ROLE_TEXT[r]).join(', ');
+export { rolesText };
 
 /** Every organisation behind COMPANY_MIN_TOOLS tools or more, most tools first. Natural persons get no page. */
 export function findCompanies(ds: Dataset, views: ProductView[]): Company[] {

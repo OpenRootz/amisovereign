@@ -6,6 +6,7 @@ import { basedInside, basedInsideRule, evaluate, expandTrust } from './evaluate.
 import { formatDate } from './freshness.ts';
 import { confirmedUltimate, noControllerNote } from './graph.ts';
 import { youHost } from './kind.ts';
+import { article } from './text.ts';
 import type { Bloc, Code, Dataset, Org, Product, ProductView, Reach } from './types.ts';
 
 /** Plain text, or a link to another page of this site. */
@@ -53,12 +54,6 @@ const names = (all: string[], max = MAX_NAMED) => {
   const unique = [...new Set(all)];
   return and.format(unique.length > max ? [...unique.slice(0, max), `${unique.length - max} more`] : unique);
 };
-export const article = (name: string) =>
-  /^(United|European|Netherlands|Philippines|Czech Republic|Russian|Five Eyes|Bahamas|Isle of|Virgin Islands|[A-Z][a-z]+ Islands)/.test(
-    name,
-  )
-    ? `the ${name}`
-    : name;
 /** Joins the sentences that apply; a name ending in a full stop ("Inc.") does not get a second one. */
 const sentences = (parts: Array<string | false | undefined>) =>
   parts
