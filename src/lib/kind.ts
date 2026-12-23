@@ -9,6 +9,10 @@ export const youHost = (p: Offer) => p.kind === 'software' && p.self_hostable;
 export const kindLabel = (p: Offer) =>
   p.kind === 'service' ? 'Service' : youHost(p) ? 'Self-hosted' : 'Installed app';
 
+/** What a link to a related tool (product.related) offers. */
+export const relatedLabel = (p: Offer) =>
+  p.kind === 'service' ? 'Hosted version:' : youHost(p) ? 'Self-host it:' : 'Installed app:';
+
 export const kindClass = (p: Offer) => (p.kind === 'software' ? 'tag-software' : 'tag-service');
 
 export const OPEN_SOURCE_LABELS: Record<Product['open_source'], string> = {

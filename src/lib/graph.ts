@@ -79,6 +79,13 @@ export function confirmedUltimate(chain: Org[], presumed: string[] = []): Org[] 
 
 export const isUltimate = (org: Org, orgs: Record<string, Org>) => !controllingOwners(org).some((o) => orgs[o.org]);
 
+/**
+ * The companies at the top of the ownership chain when no company is documented to control them. Minority stakes are
+ * not control. Empty if any owner is only presumed: sources then name a controller, without confirming it.
+ */
+export const withoutController = ({ ultimate, presumed }: Pick<ProductView, 'ultimate' | 'presumed'>): Org[] =>
+  presumed.length > 0 ? [] : ultimate;
+
 const orgStep = (org: Org, rel: string): Step => ({
   kind: 'org',
   id: org.id,

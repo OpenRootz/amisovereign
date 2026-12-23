@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { perType, rankAlternatives, rankGroups } from '../src/lib/alternatives.ts';
+import { alternativeHtml, perType, rankAlternatives, rankGroups } from '../src/lib/alternatives.ts';
 import { alternativesOf } from '../src/lib/directory-data.ts';
 import { evaluate, expandTrust, sortScore } from '../src/lib/evaluate.ts';
 import { loadDataset } from '../src/lib/load.ts';
@@ -49,6 +49,18 @@ describe('alternatives', () => {
 
   it('gives no verdicts without a perspective', () => {
     expect(rankAlternatives(largest, 'service', null, new Set(), 6).every((r) => r.result === null)).toBe(true);
+  });
+
+  it('calls only software you host self-hosted', () => {
+    const label = (kind: 'service' | 'software', self_hostable: boolean) => {
+      const alt = largest[0]!;
+      const product = { ...alt.view.product, kind, self_hostable };
+      const html = alternativeHtml({ ...alt, kind, view: { ...alt.view, product } }, { countryName: (c) => c });
+      return /<span class="muted small">([^<]*)<\/span>/.exec(html)?.[1];
+    };
+    expect(label('software', true)).toBe('self-hosted');
+    expect(label('software', false)).toBe('installed app');
+    expect(label('service', false)).toBe('service');
   });
 
   it('leaves out the tool itself and never lists a tool twice', () => {

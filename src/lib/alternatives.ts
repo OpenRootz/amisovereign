@@ -2,6 +2,7 @@
 // Rendered on the server without a perspective, then ranked in the browser from /alternatives/<type>.json.
 import { esc, flag, lights, type CardContext } from './card.ts';
 import { evaluate, sortScore, type Evaluation, type Trust } from './evaluate.ts';
+import { kindLabel } from './kind.ts';
 import type { Code, ProductView } from './types.ts';
 
 export interface Alternative {
@@ -75,4 +76,4 @@ export function rankGroups(
 
 export const alternativeHtml = (a: Alternative, ctx: Pick<CardContext, 'countryName'>) =>
   `<li class="alt"><div class="alt-head">${flag(a.country, ctx)}<a href="/products/${esc(a.id)}/">${esc(a.name)}</a>` +
-  `<span class="muted small">${a.kind === 'software' ? 'self-hosted' : 'service'}</span></div>${lights()}</li>`;
+  `<span class="muted small">${kindLabel(a.view.product).toLowerCase()}</span></div>${lights()}</li>`;
