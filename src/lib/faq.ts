@@ -4,7 +4,7 @@ import { rankAlternatives, type Alternative } from './alternatives.ts';
 import { alternativesOf } from './directory-data.ts';
 import { basedInside, basedInsideRule, evaluate, expandTrust } from './evaluate.ts';
 import { formatDate } from './freshness.ts';
-import { confirmedUltimate } from './graph.ts';
+import { confirmedUltimate, noControllerNote } from './graph.ts';
 import { youHost } from './kind.ts';
 import type { Bloc, Code, Dataset, Org, Product, ProductView, Reach } from './types.ts';
 
@@ -169,7 +169,7 @@ function owner(view: ProductView, ctx: FaqContext): FaqItem {
     details: [
       sentences([
         control(view, ctx),
-        owners.length === 0 && presumed.length === 0 && 'No company that controls it is documented.',
+        owners.length === 0 && noControllerNote(view),
         stakes(false).length > 0 && `Minority stakes: ${names(stakes(false))}.`,
         stakes(true).length > 0 && `Sources point to minority stakes but do not confirm them: ${names(stakes(true))}.`,
       ]),

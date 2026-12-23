@@ -22,6 +22,7 @@ const orgs = [
   org('nowhere', 'Ghost Ltd.'),
   org('de-of-us', 'Tochter GmbH', 'DE', [{ org: 'us' }]),
   org('de-maybe-us', 'Vielleicht GmbH', 'DE', [{ org: 'us', certainty: 'presumed', sources: src }]),
+  org('de-minority-us', 'Anteil GmbH', 'DE', [{ org: 'us', control: false }]),
   org('de-host', 'Host GmbH', 'DE'),
 ];
 const ds: Dataset = { ...real, orgs: Object.fromEntries(orgs.map((o) => [o.id, o])), products: {} };
@@ -207,6 +208,15 @@ describe('owner', () => {
     const maybe = ask({ operator: 'de-maybe-us' });
     expect(maybe.lead).toBe('Not confirmed.');
     expect(maybe.text).toContain('do not confirm it');
+  });
+
+  it('names the company without a documented controller, only if no owner is confirmed or presumed', () => {
+    expect(ask({}).text).toContain('No company that controls Acme GmbH is documented.');
+    const minority = ask({ operator: 'de-minority-us' }).text;
+    expect(minority).toContain('No company that controls Anteil GmbH is documented.');
+    expect(minority).toContain('Minority stakes: Big Inc.');
+    for (const operator of ['de-of-us', 'de-maybe-us'])
+      expect(ask({ operator }).text).not.toContain('No company that controls');
   });
 });
 

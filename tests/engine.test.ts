@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { buildView, controlGraph, withoutController } from '../src/lib/graph.ts';
+import { buildView, controlGraph, noControllerNote, withoutController } from '../src/lib/graph.ts';
 import { contentOutOfReach, evaluate, expandTrust, sortScore } from '../src/lib/evaluate.ts';
 import { checkDataset } from '../src/lib/check.ts';
 import { addonLabel, cardHtml } from '../src/lib/card.ts';
@@ -183,6 +183,13 @@ describe('joint and minority ownership', () => {
     expect(tops([{ org: 'fund', ...presumed }])).toEqual([]);
     expect(tops([minority, { org: 'fund', ...presumed }])).toEqual([]);
     expect(withoutController({ ultimate: [], presumed: [] })).toEqual([]);
+  });
+
+  it('words the missing controller with every name, and says nothing without a company to name', () => {
+    const ultimate = [org('fund', 'US'), org('vc', 'US')];
+    expect(noControllerNote({ ultimate, presumed: [] })).toBe('No company that controls fund or vc is documented.');
+    expect(noControllerNote({ ultimate, presumed: ['vc'] })).toBeUndefined();
+    expect(noControllerNote({ ultimate: [], presumed: [] })).toBeUndefined();
   });
 
   it('marks a minority stake that is not confirmed', () => {

@@ -86,6 +86,14 @@ export const isUltimate = (org: Org, orgs: Record<string, Org>) => !controllingO
 export const withoutController = ({ ultimate, presumed }: Pick<ProductView, 'ultimate' | 'presumed'>): Org[] =>
   presumed.length > 0 ? [] : ultimate;
 
+const or = new Intl.ListFormat('en', { type: 'disjunction' });
+
+/** Says that no company is documented to control those of `withoutController`, by name. Undefined if there are none. */
+export const noControllerNote = (view: Pick<ProductView, 'ultimate' | 'presumed'>): string | undefined => {
+  const names = withoutController(view).map((o) => o.name);
+  return names.length > 0 ? `No company that controls ${or.format(names)} is documented.` : undefined;
+};
+
 const orgStep = (org: Org, rel: string): Step => ({
   kind: 'org',
   id: org.id,
