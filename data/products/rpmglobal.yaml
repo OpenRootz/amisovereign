@@ -11,11 +11,15 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: none
-self_hostable: false
+self_hostable: true
 data_export: unknown
-notes: "Acquired by Caterpillar (completion stated on the vendor site; reported February 2026). Not stated in the cited sources whether the software can be run on the customer's own infrastructure."
+notes: "Acquired by Caterpillar (completion stated on the vendor site; reported February 2026). The AMT hardware guide of November 2026 sets out the Windows and SQL Server machines customers need to run AMT themselves. For XERAS Enterprise, the administration guide makes the customer responsible for technical administration unless it is used as SaaS."
 sources:
   - url: https://www.rpmglobal.com/
     updated_at: 2026-11-25
   - url: https://finance.yahoo.com/news/caterpillar-acquires-mining-software-company-132911009.html
     updated_at: 2026-11-25
+  - url: https://rpmglobal.com/wp-content/uploads/product/technical-documents/en/AMTHardwareRequirements.pdf
+    updated_at: 2026-12-23
+  - url: https://rpmglobal.com/wp-content/uploads/product/technical-documents/en/XERASEnterpriseAdminGuide.pdf
+    updated_at: 2026-12-23

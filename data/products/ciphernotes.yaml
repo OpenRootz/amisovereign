@@ -10,7 +10,7 @@ dependencies: []
 encryption: unknown
 open_source: full
 license: MIT
-self_hostable: false
+self_hostable: true
 data_export: unknown
 maintenance:
   status: active
@@ -21,4 +21,4 @@ maintenance:
 notes: "The project names no legal entity. Notes stay on the device; the app has no internet permission."
 sources:
   - url: https://cipherapps.github.io/
-    updated_at: 2026-12-20
+    updated_at: 2026-12-23

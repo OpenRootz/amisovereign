@@ -9,10 +9,15 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: none
-self_hostable: false
+self_hostable: true
 data_export: unknown
+notes: "The filter runs on the user's Mac and is unlocked with a licence key. Update checks are optional, and the Research Assistant sends connection details to Objective Development only when the user asks."
 sources:
   - url: https://obdev.at/
     updated_at: 2026-12-20
   - url: https://obdev.at/about.html
     updated_at: 2026-12-20
+  - url: https://obdev.at/products/littlesnitch/index.html
+    updated_at: 2026-12-23
+  - url: https://obdev.at/privacy/index.html
+    updated_at: 2026-12-23

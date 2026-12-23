@@ -11,11 +11,13 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: none
-self_hostable: false
+self_hostable: true
 data_export: unknown
-notes: "Product line name is HxGN MinePlan; the Mining division is part of Hexagon AB. Deployment model is not documented, so it is not recorded as self-hostable."
+notes: "Product line name is HxGN MinePlan; the Mining division is part of Hexagon AB. The system requirements of 2022 describe software installed on the customer's Windows workstations with the customer's own Microsoft SQL Server, licensed by USB security key or over the network."
 sources:
   - url: https://web.archive.org/web/20240416233112/https://hexagon.com/products/hxgn-mineplan-quarry-pro
     updated_at: 2024-04-16
   - url: https://web.archive.org/web/20261030150333/https://hexagon.com/products/product-groups/hxgn-mineplan
     updated_at: 2026-10-30
+  - url: https://web.archive.org/web/20220927175228/https://hexagonmining.com/services-and-support/planning/system-requirements
+    updated_at: 2022-09-27

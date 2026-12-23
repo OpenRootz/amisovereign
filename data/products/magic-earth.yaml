@@ -10,9 +10,9 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: none
-self_hostable: false
+self_hostable: true
 data_export: unknown
-notes: "The terms and privacy page state that the collected information is kept for a limited period and is not sold or rented."
+notes: "The terms and privacy page state that the collected information is kept for a limited period and is not sold or rented. Navigation works offline with downloaded maps and without an account. Offline maps need a Premium licence or subscription; activating a licence key needs an internet connection. Live traffic, public transport routes and online maps use online services."
 sources:
   - url: https://www.magicearth.com/contact
     updated_at: 2026-12-20
@@ -20,3 +20,5 @@ sources:
     updated_at: 2026-12-20
   - url: "https://play.google.com/store/apps/details?id=com.generalmagic.magicearth"
     updated_at: 2026-12-20
+  - url: https://www.magicearth.com/faq/en
+    updated_at: 2026-12-23

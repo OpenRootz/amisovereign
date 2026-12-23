@@ -8,12 +8,25 @@ operator: avast-software-sro
 website: https://www.avast.com
 description: Antivirus and security software for consumers, published by Avast Software s.r.o.
 hosting: []
-dependencies: []
+dependencies:
+  - org: avast-software-sro
+    role: other
+    data: content
+    notes: "CyberCapture, on by default, uploads suspicious files that Avast has not seen before to the Avast Threat Labs for analysis. It can be turned off."
+    sources:
+      - url: https://support.avast.com/en-us/article/antivirus-cybercapture-faq/
+        updated_at: 2026-12-23
 encryption: unknown
 open_source: none
-self_hostable: false
+self_hostable: true
 data_export: unknown
-notes: "Avast Software s.r.o. is the controller for the European Economic Area. Avast is part of Gen Digital."
+notes: "Avast Software s.r.o. is the controller for the European Economic Area. Avast is part of Gen Digital. Avast Free Antivirus activates itself after installation, and virus definitions can be installed from a file on a computer without an internet connection. Automatic updates and the cloud analysis of suspicious files (CyberCapture) use Avast's servers."
 sources:
   - url: https://www.avast.com/privacy-policy
     updated_at: 2026-12-20
+  - url: https://www.avast.com/download-update
+    updated_at: 2026-12-23
+  - url: https://support.avast.com/en-ww/article/antivirus-faq/
+    updated_at: 2026-12-23
+  - url: https://support.avast.com/en-us/article/antivirus-cybercapture-faq/
+    updated_at: 2026-12-23
