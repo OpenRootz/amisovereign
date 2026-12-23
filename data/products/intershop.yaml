@@ -12,14 +12,16 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Customer data hosting is not stated in the public pages. No controlling owner or listing is stated. Intershop Holding AG (Switzerland) is not affiliated, per the legal notice. Intershop's deployment guidelines for current versions (ICM 11 to 14) say production deployments are carried out by Intershop operations; partners deploy only to test and integration environments. Docker images are offered to authorised users for development and testing. Intershop Order Management has published Kubernetes and Helm requirements."
+notes: "Customer data hosting is not stated in the public pages. No controlling owner or listing is stated. Intershop Holding AG (Switzerland) is not affiliated, per the legal notice. Intershop's deployment guidelines for the Intershop Commerce Platform (ICM 11 to 14) let the customer and its developers choose who deploys to production: Intershop operations or the developers themselves, within set times and after a test on a non-production environment. Deployments that need certain database operations are carried out by Intershop. Both ways deploy to the platform that Intershop runs. Docker images are offered to authorised users for development and testing. Intershop Order Management has published Kubernetes and Helm requirements."
 sources:
   - url: https://www.intershop.com/
     updated_at: 2026-12-01
   - url: https://www.intershop.com/en/legal-notice/
     updated_at: 2026-12-01
   - url: https://knowledge.intershop.com/kb/index.php/Display/31Y455
-    updated_at: 2026-12-18
+    updated_at: 2026-12-23
+  - url: https://knowledge.intershop.com/kb/index.php/Display/3145B6
+    updated_at: 2026-12-23
   - url: https://knowledge.intershop.com/kb/index.php/Display/30669A
     updated_at: 2026-12-18
   - url: https://knowledge.intershop.com/kb/index.php/Display/N48426

@@ -1,11 +1,12 @@
 id: emarsys
-name: Emarsys
+name: SAP Engagement Cloud
+brands: [Emarsys, SAP Emarsys]
 categories: [marketing]
 types: [customer-engagement]
 kind: service
 operator: sap
-website: https://www.emarsys.com
-description: Omnichannel customer engagement and email marketing platform owned by SAP.
+website: https://www.sap.com/products/crm/engagement-cloud.html
+description: Omnichannel customer engagement and email marketing platform from SAP; formerly SAP Emarsys.
 hosting: [AT, BE, DE, IE, SG, US]
 dependencies:
   - org: google
@@ -28,7 +29,7 @@ maintenance:
   sources:
     - url: https://news.sap.com/2026/02/sap-engagement-cloud-advances-enterprise-engagement-strategy/
       updated_at: 2026-12-23
-notes: "SAP acquired Emarsys in 2020 (Vienna origin). A 2026 SAP investor document covers a merger agreement with emarsys interactive services GmbH (Berlin), apparently an internal restructuring. Hosting is set from SAP's Emarsys SOC 2 report (2024 H1), which lists data centres in Vienna (owned), Ashburn and Philadelphia (co-location), and Google Cloud and AWS sites in Dublin, Brussels, Frankfurt, Northern Virginia and Singapore. The privacy policy names no location."
+notes: "SAP renamed SAP Emarsys to SAP Engagement Cloud in February 2026. SAP acquired Emarsys in 2020 (Vienna origin). A 2026 SAP investor document covers a merger agreement with emarsys interactive services GmbH (Berlin), apparently an internal restructuring. Hosting is set from SAP's Emarsys SOC 2 report (2024 H1), which lists data centres in Vienna (owned), Ashburn and Philadelphia (co-location), and Google Cloud and AWS sites in Dublin, Brussels, Frankfurt, Northern Virginia and Singapore. The privacy policy names no location."
 sources:
   - url: https://news.sap.com/france/2020/11/finalisation-acquisition-emarsys/
     updated_at: 2026-12-01
@@ -38,3 +39,5 @@ sources:
     updated_at: 2026-12-17
   - url: https://web.archive.org/web/20260123062515/https://www.sap.com/about/trust-center/certification-compliance/sap-emarsys-soc-2-2024-h1.html
     updated_at: 2026-01-23
+  - url: https://news.sap.com/2026/02/sap-engagement-cloud-advances-enterprise-engagement-strategy/
+    updated_at: 2026-12-23

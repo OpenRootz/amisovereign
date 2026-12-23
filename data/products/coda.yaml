@@ -1,11 +1,12 @@
 id: coda
-name: Coda
+name: Superhuman Docs
+brands: [Coda]
 categories: [knowledge, project-management]
 types: [wiki, nocode-database]
 kind: service
 operator: grammarly
-website: https://coda.io
-description: Document platform that combines docs, tables and automations; now part of Superhuman (formerly Grammarly).
+website: https://superhuman.com/docs
+description: Document platform that combines docs, tables and automations; formerly Coda, now part of Superhuman (formerly Grammarly).
 hosting: []
 dependencies:
   - org: aws
@@ -22,7 +23,7 @@ maintenance:
   sources:
     - url: https://superhuman.com/products/whats-new?filter%5Bproduct%5D=docs
       updated_at: 2026-12-23
-notes: "Acquired by Grammarly in December 2024; Grammarly rebranded as Superhuman in October 2025. The Superhuman sub-processor page lists Coda Project, LLC (USA) as a group entity. The Coda Security Annex (last modified May 2024) and coda.io/trust/security say the platform is hosted on AWS, with production data replicated across AZs and to a second geographical location, but name no AWS region or country, so hosting is not recorded. The Superhuman sub-processor table lists AWS with a USA location column, which is the provider's location, not a storage statement. The coda.io sub-processor URL redirects to the Superhuman sub-processor page, which covers a different product set. Status-page component names reference AWS us-west-2 but are not a storage statement. No per-doc region choice is documented."
+notes: "Coda was renamed Superhuman Docs in July 2026; existing Coda docs became Superhuman Docs. Coda was acquired by Grammarly in December 2024; Grammarly rebranded as Superhuman in October 2025. The Superhuman sub-processor page lists Coda Project, LLC (USA) as a group entity. The Coda Security Annex (last modified May 2024) and coda.io/trust/security say the platform is hosted on AWS, with production data replicated across AZs and to a second geographical location, but name no AWS region or country, so hosting is not recorded. The Superhuman sub-processor table lists AWS with a USA location column, which is the provider's location, not a storage statement. The coda.io sub-processor URL redirects to the Superhuman sub-processor page, which covers a different product set. Status-page component names reference AWS us-west-2 but are not a storage statement. No per-doc region choice is documented."
 sources:
   - url: https://en.wikipedia.org/wiki/Coda_(document_editor)
     updated_at: 2026-11-25
@@ -32,3 +33,5 @@ sources:
     updated_at: 2026-11-26
   - url: https://coda.io/trust/securityannex
     updated_at: 2026-11-26
+  - url: https://blog.superhuman.com/introducing-superhuman-docs/
+    updated_at: 2026-12-23

@@ -5,7 +5,7 @@ categories: [analytics]
 types: [web-analytics, behaviour-analytics]
 kind: service
 operator: yandex-llc
-website: https://metrica.yandex.com
+website: https://metrika.yandex.ru
 description: Web and app traffic analytics service from Yandex, used on sites and in mobile apps.
 hosting: [RU]
 dependencies: []

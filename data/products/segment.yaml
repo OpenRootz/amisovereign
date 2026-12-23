@@ -5,7 +5,7 @@ categories: [analytics]
 types: [customer-data]
 kind: service
 operator: twilio
-website: https://segment.com
+website: https://www.twilio.com/en-us/segment
 description: Customer data platform that collects user events and routes them to analytics and marketing tools.
 hosting: [US, EU]
 hosting_mode: customer-choice

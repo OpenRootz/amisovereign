@@ -1,12 +1,12 @@
 id: autodesk-construction-cloud
-name: Autodesk Construction Cloud
-brands: [Autodesk Docs, Autodesk Build, PlanGrid]
+name: Autodesk Forma
+brands: [Autodesk Construction Cloud, Forma Data Management, Forma Build, Autodesk Docs, Autodesk Build, PlanGrid]
 categories: [construction]
 types: [construction-management]
 kind: service
 operator: autodesk
-website: https://www.autodesk.com/construction-cloud
-description: Autodesk's cloud platform for construction project documents, field management (Build, formerly PlanGrid) and BIM collaboration.
+website: https://construction.autodesk.com
+description: Autodesk's cloud platform for construction project documents, field management (Forma Build, formerly PlanGrid) and BIM collaboration; formerly Autodesk Construction Cloud.
 hosting: [US, AU, CA, DE, GB, IN, JP]
 hosting_mode: customer-choice
 dependencies:
@@ -36,7 +36,7 @@ maintenance:
   sources:
     - url: https://adsknews.autodesk.com/en/news/autodesk-forma-ai-aec-connected-workflows-2026/
       updated_at: 2026-12-23
-notes: "Regional storage options (US, EU, Australia, UK, Germany, Canada, India, Japan; some products fewer). Personal and identity data stay in the US. PlanGrid was acquired by Autodesk in 2018 and sold as Autodesk Build."
+notes: "Autodesk Construction Cloud became part of Autodesk Forma on 24 March 2026 and took its name: Autodesk Docs is now Forma Data Management, Autodesk Build is Forma Build. The earlier Autodesk Forma, a design tool, is now Forma Site Design. Regional storage options (US, EU, Australia, UK, Germany, Canada, India, Japan; some products fewer). Personal and identity data stay in the US. PlanGrid was acquired by Autodesk in 2018 and then sold as Autodesk Build."
 sources:
   - url: https://help.autodesk.com/cloudhelp/ENG/Docs-About-ACC/files/Regional_Data_Storage.html
     updated_at: 2026-12-19
@@ -44,3 +44,7 @@ sources:
     updated_at: 2026-12-19
   - url: "https://en.wikipedia.org/wiki/Autodesk"
     updated_at: 2026-12-19
+  - url: https://adsknews.autodesk.com/en/news/autodesk-construction-cloud-is-now-autodesk-forma/
+    updated_at: 2026-12-23
+  - url: https://aps.autodesk.com/blog/get-know-new-autodesk-forma-industry-cloud
+    updated_at: 2026-12-23
