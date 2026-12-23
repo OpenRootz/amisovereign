@@ -56,7 +56,7 @@ export function cardData(view: ProductView): CardData {
 }
 
 /** An org reduced to what evaluate() and confirmedUltimate() read. */
-const slimOrg = (o: Org): Org =>
+export const slimOrg = (o: Org): Org =>
   ({
     id: o.id,
     name: o.name,

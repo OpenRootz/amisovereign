@@ -51,7 +51,7 @@
   margin: 0;
   padding: 0;
 }
-#check-results button {
+:is(#check-results, .pick-results) button {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -67,18 +67,18 @@
   text-align: left;
   cursor: pointer;
 }
-#check-results button:hover {
+:is(#check-results, .pick-results) button:hover {
   background: var(--bg-soft);
 }
-#check-results button > span:last-child {
+:is(#check-results, .pick-results) button > span:last-child {
   flex: none;
   color: var(--accent);
   font-weight: 600;
 }
-#check-results button[aria-disabled='true'] {
+:is(#check-results, .pick-results) button[aria-disabled='true'] {
   cursor: default;
 }
-#check-results button[aria-disabled='true'] > span:last-child {
+:is(#check-results, .pick-results) button[aria-disabled='true'] > span:last-child {
   color: var(--muted);
 }
 .check-status {
@@ -181,6 +181,30 @@
   font: inherit;
   text-decoration: underline;
   cursor: pointer;
+}
+
+/* Link to the what-if scenarios */
+.check-what-if {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem 1.6rem;
+  margin-top: 1rem;
+  padding: 1rem 1.2rem;
+  border: 1px solid var(--accent);
+  border-radius: var(--radius);
+  background: var(--accent-soft);
+}
+.check-what-if > div {
+  flex: 1 1 18rem;
+}
+.check-what-if h2 {
+  margin: 0 0 0.2rem;
+  font-size: 1.1rem;
+}
+.check-what-if p {
+  margin: 0;
 }
 
 /* Changed since the last visit */

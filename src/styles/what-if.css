@@ -1,0 +1,226 @@
+/* What-if scenarios. The form and the buttons share the styles of "Check my tools" (check.css). */
+:root:not([data-js]) #what-if {
+  display: none;
+}
+#wi-form fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.wi-choices {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.2rem 2rem;
+}
+#wi-form legend,
+:is(#wi-org, #wi-country, #wi-buyer) > label {
+  display: block;
+  margin-bottom: 0.35rem;
+  padding: 0;
+  font-weight: 600;
+}
+.wi-choices label {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 44px;
+  cursor: pointer;
+}
+.wi-choices label[hidden] {
+  display: none;
+}
+.wi-choices input {
+  flex: none;
+}
+.wi-choices label:has(:disabled) {
+  color: var(--muted);
+  cursor: default;
+}
+.wi-choices p {
+  margin: 0;
+}
+:is(#wi-org, #wi-country, #wi-buyer) {
+  max-width: 34rem;
+  margin-top: 1.2rem;
+}
+#wi-search,
+#wi-form select {
+  width: 100%;
+  /* iOS zooms into fields with smaller text. */
+  font-size: 1rem;
+}
+#wi-form .select-wrap {
+  width: 100%;
+}
+.wi-picked {
+  margin: 0 0 0.5rem;
+  overflow-wrap: anywhere;
+}
+#wi-found,
+#wi-country-note {
+  margin: 0.4rem 0;
+}
+.pick-results {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.wi-common {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.wi-common .btn {
+  min-height: 44px;
+}
+.wi-common [aria-pressed='true'] {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+.wi-private {
+  margin: 1.2rem 0 0;
+}
+#wi-perspective .perspective {
+  margin-block: 1.4rem 0;
+}
+
+/* Result */
+#wi-result > h2 {
+  margin-top: 2rem;
+  overflow-wrap: anywhere;
+}
+:is(#wi-assumed, #wi-sum) {
+  max-width: 46rem;
+  margin: 0 0 0.6rem;
+}
+/* The totals: what fails stands out first. */
+.wi-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: 0.7rem;
+  margin: 1rem 0;
+  padding: 0;
+  list-style: none;
+}
+.wi-tiles li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 0.8rem 1rem;
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--state);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+.wi-tiles [data-light='bad'] {
+  background: var(--bad-bg);
+}
+.wi-tiles [data-light='partial'] {
+  background: var(--partial-bg);
+}
+.wi-tiles strong {
+  color: var(--state);
+  font-size: 2.1rem;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+#what-if [data-light='self'] {
+  --state: var(--neutral);
+}
+.wi-actions {
+  align-items: center;
+  margin: 1rem 0 0;
+}
+#wi-laws ul {
+  margin: 0.3rem 0 0;
+  padding-left: 1.2rem;
+}
+#wi-laws h3 {
+  margin: 1.4rem 0 0;
+}
+.wi-group {
+  margin-top: 2rem;
+}
+.wi-group h3 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3rem 0.5rem;
+  margin: 0 0 0.3rem;
+}
+.wi-group > p {
+  max-width: 46rem;
+  margin: 0 0 0.6rem;
+  color: var(--text-2);
+  font-size: 0.95rem;
+}
+.wi-tools {
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
+  list-style: none;
+}
+.wi-tools > li {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 4fr) minmax(0, 6fr);
+  align-items: baseline;
+  gap: 0.1rem 1.2rem;
+  padding: 0.6rem 0 0.6rem 0.8rem;
+  border-left: 4px solid var(--state, transparent);
+  border-bottom: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+.wi-tools a {
+  font-weight: 550;
+}
+.wi-company {
+  display: block;
+  line-height: 1.35;
+}
+.wi-effect {
+  display: flex;
+  align-items: baseline;
+  gap: 0.45rem;
+  color: var(--state);
+  font-weight: 600;
+}
+.wi-tools > li:not([data-light]) > ul {
+  grid-column: 2 / -1;
+}
+details.wi-group summary {
+  padding: 0.4rem 0;
+  cursor: pointer;
+}
+details.wi-group summary h3 {
+  display: inline-flex;
+}
+.wi-tools ul {
+  display: grid;
+  gap: 0.15rem;
+  margin: 0;
+  padding: 0;
+  color: var(--text-2);
+  font-size: 0.9rem;
+  list-style: none;
+}
+.wi-tools .icon {
+  vertical-align: text-bottom;
+}
+.wi-group .btn {
+  margin-top: 0.9rem;
+}
+@media (max-width: 46rem) {
+  .wi-choices,
+  .wi-tools > li {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .wi-tools > li:not([data-light]) > ul {
+    grid-column: auto;
+  }
+  .wi-tools a {
+    display: inline-block;
+    padding: 0.15rem 0;
+  }
+}

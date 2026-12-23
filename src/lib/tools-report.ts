@@ -7,7 +7,7 @@ import { isStale, STALE_MONTHS } from './freshness.ts';
 import { reachesByLaw } from './graph.ts';
 import { youHost } from './kind.ts';
 import { formatPartial, markOn } from './maintenance.ts';
-import type { AssuranceScheme, Code, Dataset, Org, SanctionHit } from './types.ts';
+import type { AssuranceScheme, Code, Dataset, Org, ProductView, SanctionHit } from './types.ts';
 
 /** Ids of tools in the list. */
 type Tools = string[];
@@ -116,8 +116,13 @@ const shared = (list: Array<{ org: Org; tools: Set<string> }>): Shared[] =>
       tools: [...x.tools],
     }));
 
-function unknownFacts({ view, roles = [] }: DirectoryEntry): UnknownFact[] {
-  const { product, chain, presumed } = view;
+/** The facts about a tool that no source states. `roles`: those of its dependencies. */
+export function unknownFacts({
+  product,
+  chain,
+  presumed,
+  roles = [],
+}: Pick<ProductView, 'product' | 'chain' | 'presumed'> & Pick<DirectoryEntry, 'roles'>): UnknownFact[] {
   // Installed software that is not self-hostable depends on its vendor like a service.
   const service = !youHost(product);
   const checks: Array<[UnknownFact, boolean]> = [
@@ -137,7 +142,7 @@ export function toolsReport(entries: DirectoryEntry[], trust: Trust | null, now 
     result: trust ? evaluate(entry.view, trust) : null,
     runsOn: providersOf(entry, PRODUCT_ROLES),
     uses: providersOf(entry, BACK_OFFICE_ROLES),
-    missing: unknownFacts(entry),
+    missing: unknownFacts({ ...entry.view, roles: entry.roles }),
     stale: isStale(entry.card.checked, now),
   }));
   const ids = (list: DirectoryEntry[]) => list.map((e) => e.card.id);
