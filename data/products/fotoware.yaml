@@ -24,6 +24,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-09"
+  sources:
+    - url: https://www.fotoware.com/blog/content-authenticity-c2pa-support-in-fotoware-dam
+      updated_at: 2026-12-23
 notes: "Picturepark was acquired by FotoWare in 2022 and its website was merged into fotoware.com. The sub-processor page says customers choose a Microsoft Azure data center in Europe West (the Azure region in the Netherlands), US East, Germany or Australia East, with EU customers placed in Europe West by default. The DPA for Fotoware Alto says 'The only available data center is currently in Switzerland' and that personal data can be stored in the data center region chosen by the customer."
 sources:
   - url: https://www.fotoware.com/privacy

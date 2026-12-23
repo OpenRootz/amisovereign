@@ -34,6 +34,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://www.twilio.com/en-us/changelog/segment-profile-sync-deletions-and-null-trait-propagation-is-ga
+      updated_at: 2026-12-23
 notes: "Default workspaces use US infrastructure based in Oregon (per Segment's regional guide). EU workspaces store data in the EU (Segment says EU workspaces store, not only process, data; ingestion endpoint is Dublin; the exact EU storage country is not named). Regional Segment needs a Business-tier plan and must be enabled by the account executive; the region is fixed at workspace creation and existing US workspaces cannot be moved in place. The EU country is not stated, so EU is recorded as the bloc code. Twilio's sub-processor list names AWS (USA, EU, AU) and Google as above. Twilio's DPA refers to Segment's account-deletion docs for retention."
 sources:
   - url: https://www.twilio.com/en-us/legal/data-protection-addendum

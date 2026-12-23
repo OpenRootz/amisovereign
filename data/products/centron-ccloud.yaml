@@ -30,6 +30,12 @@ assurance:
     sources:
       - url: https://www.centron.de/en/road-to-c5-type-2
         updated_at: 2026-12-20
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://www.centron.de/en/ressourcen/news/s3-object-storage-cold-storage
+      updated_at: 2026-12-23
 notes: "The site says everything runs in its own data centre in Hallstadt and that data stays in Germany. It states a BSI C5:2020 Type 2 attestation for ccloud³ and Managed Cloud, issued on 8 December 2026 by ADVANTA, but names no audited period."
 sources:
   - url: https://www.centron.de/en/

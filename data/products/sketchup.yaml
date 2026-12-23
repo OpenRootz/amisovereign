@@ -13,6 +13,12 @@ encryption: unknown
 open_source: none
 self_hostable: true
 data_export: open-format
+maintenance:
+  status: active
+  last_update: "2026-10"
+  sources:
+    - url: https://help.sketchup.com/en/release-notes/sketchup-desktop-202701
+      updated_at: 2026-12-23
 notes: "SketchUp Pro is desktop software; signing in with a Trimble ID validates the licence, which needs a connection. Owned by Trimble since 2012."
 sources:
   - url: https://en.wikipedia.org/wiki/Trimble_Inc.

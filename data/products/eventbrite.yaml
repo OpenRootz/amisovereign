@@ -16,6 +16,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://www.eventbrite.com/product-updates/
+      updated_at: 2026-12-23
 notes: "Hosting locations and sub-processors are not documented. Operator acquired by Bending Spoons, closed 2026-03-10. Privacy policy: data is sent to the United States where Eventbrite's servers are located; the security guide says production runs on Amazon EC2."
 sources:
   - url: "https://www.sec.gov/Archives/edgar/data/1475115/000147511526000005/eb-20251231.htm"

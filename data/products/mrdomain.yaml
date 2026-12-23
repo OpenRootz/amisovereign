@@ -13,6 +13,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-03"
+  sources:
+    - url: https://dondominio.blog/novedades/accede-a-dondominio-mas-rapido-y-de-forma-mas-segura/
+      updated_at: 2026-12-23
 notes: "mrdomain.com redirects to dondominio.com. The DonDominio footer names Soluciones Corporativas IP, SL, and the API terms name the same company for DonDominio and MrDomain. No storage location or sub-processor list is documented for MrDomain. The DonDominio hosting page says its servers are in Spain, but that describes the web hosting plans DonDominio sells, not domain registration data. Hosting is not recorded."
 sources:
   - url: https://www.dondominio.com/

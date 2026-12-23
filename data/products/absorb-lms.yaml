@@ -21,6 +21,12 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-05"
+  sources:
+    - url: https://www.absorbai.com/company/newsroom/absorb-software-launches-absorb-aura
+      updated_at: 2026-12-23
 notes: "The Absorb help centre says the LMS runs on AWS and clients pick a region at onboarding: Canada Central (Montreal), US East (N. Virginia), Ireland (Dublin) or Australia (Sydney). The same article also mentions AWS China as a fifth region. It is not hosted in GovCloud. The tech-specs page says the AWS environments are located in the United States, Canada, Ireland, China and Australia."
 sources:
   - url: "https://prnewswire.com/news-releases/welsh-carson-anderson--stowe-completes-acquisition-of-absorb-software-301302081.html"

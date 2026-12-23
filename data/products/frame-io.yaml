@@ -16,6 +16,12 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-09"
+  sources:
+    - url: https://blog.frame.io/2026/09/08/new-in-frame-io-indesign-previews-spacebar-quicklook-and-ibc-2026/
+      updated_at: 2026-12-23
 notes: "The security page says Frame.io is hosted on Amazon Web Services; the site footer names Adobe Inc. Help articles say files are stored in Frame.io-managed Amazon S3 in the US. New accounts bought with a European country of operation store uploaded media at rest in Europe (no country named); their metadata and comments are still stored in the US. Existing accounts stay in the US. Enterprise customers can instead use their own S3 bucket in us-east-1."
 sources:
   - url: https://frame.io/security

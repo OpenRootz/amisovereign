@@ -12,6 +12,12 @@ encryption: at-rest
 open_source: none
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-09"
+  sources:
+    - url: https://news.adobe.com/news/2026/09/adobe-productivity-agent-in-acrobat-now-transforms-complex-documents
+      updated_at: 2026-12-23
 notes: "Desktop app that runs locally; activation, periodic licence checks and some features (cloud storage, sharing, Send for Signature) use Adobe's servers. Storage locations for cloud features are not specified in the privacy policy."
 sources:
   - url: https://www.adobe.com/privacy/policy.html

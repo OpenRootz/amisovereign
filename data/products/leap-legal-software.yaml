@@ -23,6 +23,12 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-06"
+  sources:
+    - url: https://www.leaplegalsoftware.com/uk/innovations/
+      updated_at: 2026-12-23
 notes: "Security page says client data is primarily hosted in the firm's selected region. AU and NZ firms are on AWS Asia-Pacific (Sydney). The UK, Ireland, US and Canada each have dedicated regional infrastructure, listed as AWS Europe (Dublin/London), AWS Europe (Dublin), AWS US regions and AWS Canada (Central). The UK data-security page says UK customer data is stored in Dublin, which differs slightly from the London option. Some AI features (Matter AI) may send limited client data to the US for processing by AI providers. Those providers are not named, so they are not listed as dependencies."
 sources:
   - url: https://www.leaplegalsoftware.com/security/

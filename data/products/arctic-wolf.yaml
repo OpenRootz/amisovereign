@@ -18,6 +18,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-09"
+  sources:
+    - url: https://arcticwolf.com/resources/press-releases/arctic-wolf-launches-aurora-mdr-connect/
+      updated_at: 2026-12-23
 notes: "The Arctic Wolf sub-processor list (arcticwolf.com/?p=14021) states AWS hosting for MDR in USA, Canada, Germany and Australia, so AU is included. The storage matrix covers Aurora Endpoint Security only; MDR defers to the Order Form Platform location. Arctic Wolf acquired Cylance from BlackBerry (completed February 2025 per Wikipedia), which is a separate product. An Arctic Wolf press release (copyright 2021, may be dated) says customers can choose the United States, Germany or Canada for Security Operations Cloud data. The data storage location matrix (updated 2026-10-19) defers MDR locations to the supplemental product terms; Aurora Endpoint Security offers US, Frankfurt, ANZ, Canada, South America and Japan storage regions."
 sources:
   - url: "https://en.wikipedia.org/wiki/Arctic_Wolf_Networks"

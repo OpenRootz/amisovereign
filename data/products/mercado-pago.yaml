@@ -12,6 +12,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-10"
+  sources:
+    - url: https://www.mercadopago.com.ar/developers/es/news
+      updated_at: 2026-12-23
 notes: "Operator is MercadoLibre (Delaware, HQ Montevideo) per Wikipedia. The local operating entity per country is not recorded. Hosting is not stated in public sources; no Mercado Pago sub-processor list is published, and integrations such as dLocal and Ebanx are not hosting."
 sources:
   - url: https://en.wikipedia.org/wiki/MercadoLibre

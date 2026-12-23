@@ -14,6 +14,12 @@ open_source: none
 self_hostable: false
 data_export: unknown
 related: [volcengine-ark]
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://apps.apple.com/cn/app/id6459478672
+      updated_at: 2026-12-23
 notes: "The user agreement defines Doubao as provided by Beijing Chuntian Zhiyun Technology Co., Ltd. and/or its affiliates. The privacy policy says personal information collected and generated in operations within China is stored within the People's Republic of China and is currently not transferred abroad (4.1). The privacy policy lists third-party SDKs (push services of phone makers, map, one-click login of the mobile carriers, WeChat, QQ, Alipay) and affiliate SDKs of Douyin and Feishu; none is stated to receive chat content. The international assistant app Dola (formerly Cici) is provided by SPRING (SG) PTE. LTD. under separate terms."
 sources:
   - url: https://www.doubao.com/legal/terms

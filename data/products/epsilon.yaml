@@ -12,6 +12,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-02"
+  sources:
+    - url: https://www.epsilon.com/us/about-us/pressroom/epsilon-launches-predictive-lift-for-cpg-campaigns
+      updated_at: 2026-12-23
 notes: "Publicis Groupe acquired Epsilon in 2019. Conversant and Dotomi are not confirmed as Epsilon brands. The US privacy policy names no storage location or hosting provider, and no sub-processor list is published. The EU Epsilon services privacy policy says in its international transfers section 'our servers are located in Ireland, Netherlands, Singapore and the United States'; the APAC and LATAM policies list the same or a subset. Hosting is set to these four countries. This is uncertain because the statement sits in regional policies rather than one global page."
 sources:
   - url: https://www.epsilon.com/us/about-us/pressroom/lotame-acquisition

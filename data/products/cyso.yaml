@@ -12,6 +12,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-10"
+  sources:
+    - url: https://cysocloud.canny.io/changelog
+      updated_at: 2026-12-23
 notes: "The site says 'We own and operate our own networks and Cyso Cloud platform from datacenters in Amsterdam and Frankfurt'. The cited pages name no sub-processors."
 sources:
   - url: https://cyso.com/

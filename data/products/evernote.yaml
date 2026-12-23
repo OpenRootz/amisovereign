@@ -17,6 +17,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: open-format
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://evernote.com/whats-new
+      updated_at: 2026-12-23
 notes: "Acquired by Bending Spoons (announced November 2022). Privacy page names Bending Spoons US Inc. as the entity. Hosting US is taken only from the Enterprise sub-processor list (vendors page), where the infrastructure providers Google Cloud, Fastly, Bird and hCaptcha are listed with United States location. Evernote's own privacy pages name no storage country, and the 2016 Google Cloud move is the only other storage statement, so the US hosting value is unconfirmed. Data export format is open-format."
 sources:
   - url: https://evernote.com/legal/privacy

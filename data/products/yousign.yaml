@@ -25,6 +25,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://developers.youtrust.com/changelog
+      updated_at: 2026-12-23
 notes: "Sub-processor list (latest update 2 July 2026) names AWS, Microsoft Azure and OVH for cloud infrastructure and storage of personal data and documents, each with service hosting in France. Legal notice of youtrust.com names Youtrust SAS and says the site is hosted by AWS EMEA SARL."
 sources:
   - url: https://youtrust.com/legal-notice

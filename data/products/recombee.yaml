@@ -13,6 +13,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-08"
+  sources:
+    - url: https://www.recombee.com/blog/new-feature-ab-testing
+      updated_at: 2026-12-23
 notes: The API documentation lists separate server clusters in the US West Coast, Canada East Coast, Europe and Australia, and the customer picks one when creating a database. The GDPR page says the servers holding processed data are in the European Union. The privacy policy says personal data may be processed in the European Union, the United Kingdom and the United States and names no hosting providers.
 sources:
   - url: https://docs.recombee.com/regions
