@@ -10,11 +10,15 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: none
-self_hostable: false
+self_hostable: true
 data_export: unknown
-notes: The privacy policy names third-party services such as Host Europe GmbH, DigitalOcean Inc. and Google but gives no storage location for account data.
+notes: "The privacy policy names third-party services such as Host Europe GmbH, DigitalOcean Inc. and Google but gives no storage location for account data. Offline maps and offline routing work on the device. A Locus account is needed for Premium features, downloads from the Locus Store and live tracking; free offline routing uses the separate BRouter app."
 sources:
   - url: https://www.locusmap.app/privacy/
     updated_at: "2026-12-20"
   - url: https://www.locusmap.app/impressum/
     updated_at: "2026-12-20"
+  - url: https://docs.locusmap.app/doku.php/manual:user_guide:locus_store:user_profile
+    updated_at: 2026-12-23
+  - url: https://docs.locusmap.app/doku.php/manual:faq:how_to_navigate_offline
+    updated_at: 2026-12-23

@@ -7,12 +7,23 @@ operator: g-data-cyberdefense
 website: https://www.gdata.de/en/consumer/total-security
 description: Consumer security suite from G DATA with antivirus, firewall and backup features.
 hosting: []
-dependencies: []
+dependencies:
+  - org: g-data-cyberdefense
+    role: other
+    data: content
+    notes: "Suspicious files or their characteristics, such as checksums and file paths, are sent to G DATA's servers in some cases. The optional web protection sends visited addresses."
+    sources:
+      - url: https://www.gdata.de/en/privacy/windows
+        updated_at: 2026-12-23
 encryption: unknown
 open_source: none
-self_hostable: false
+self_hostable: true
 data_export: unknown
-notes: "The consumer privacy policy states that data transfers to third countries are not intended in the context of the antivirus software. It names no data centre or storage country and no third-party service provider; files sent for security checks go to G DATA servers."
+notes: "The consumer privacy policy states that data transfers to third countries are not intended in the context of the antivirus software. It names no data centre or storage country and no third-party service provider; files sent for security checks go to G DATA servers. G DATA's consumer manual of 2017 describes importing virus signatures from a storage medium on computers without an internet connection. Installation, licence activation and regular updates need a connection; web protection sends visited addresses to G DATA's servers."
 sources:
   - url: https://www.gdata.de/en/privacy/windows
-    updated_at: 2026-12-20
+    updated_at: 2026-12-23
+  - url: https://www.gdata.de/en/consumer/total-security
+    updated_at: 2026-12-23
+  - url: https://www.gdata-software.com/fileadmin/web/en/documents/manuals/G_DATA_Manual_B2C_AV_IS_TS_English.pdf
+    updated_at: 2026-12-23

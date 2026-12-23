@@ -6,14 +6,23 @@ operator: adguard-software
 website: https://adguard.com
 description: "Ad blocking and DNS filtering software from AdGuard Software Ltd."
 hosting: []
-dependencies: []
+dependencies:
+  - org: adguard-software
+    role: other
+    data: metadata
+    notes: "Licence checks send identifiers of the app and the computer to AdGuard's servers. Usage data and crash reports are sent only if the user agrees. Stated for AdGuard for Windows."
+    sources:
+      - url: https://adguard.com/en/privacy/windows.html
+        updated_at: 2026-12-23
 encryption: unknown
 open_source: none
-self_hostable: false
+self_hostable: true
 data_export: unknown
-notes: "The privacy policy says personal data is stored in an operator-owned data centre in Frankfurt, Germany."
+notes: "The privacy policy says personal data is stored in an operator-owned data centre in Frankfurt, Germany. The apps filter traffic on the user's device. They connect to AdGuard's servers for filter updates and licence checks; a licence can be activated with a code instead of an account."
 sources:
   - url: https://adguard.com/en/privacy.html
-    updated_at: 2026-12-20
+    updated_at: 2026-12-23
   - url: https://adguard.com/en/about-us.html
     updated_at: 2026-12-20
+  - url: https://adguard.com/kb/general/license/activation/
+    updated_at: 2026-12-23

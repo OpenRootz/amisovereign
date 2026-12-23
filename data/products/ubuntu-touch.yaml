@@ -10,7 +10,7 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: full
-self_hostable: false
+self_hostable: true
 data_export: unknown
 maintenance:
   status: active
@@ -18,6 +18,7 @@ maintenance:
   sources:
     - url: https://gitlab.com/ubports/development/core/lomiri
       updated_at: 2026-12-21
+notes: "The system is installed on the user's own phone or tablet with the UBports Installer."
 sources:
   - url: https://ubports.com/
     updated_at: 2026-12-20
@@ -25,3 +26,5 @@ sources:
     updated_at: 2026-12-20
   - url: https://ubuntu-touch.io/
     updated_at: 2026-12-20
+  - url: https://docs.ubports.com/en/latest/userguide/install.html
+    updated_at: 2026-12-23

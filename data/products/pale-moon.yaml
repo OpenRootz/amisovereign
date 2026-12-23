@@ -10,7 +10,7 @@ dependencies: []
 encryption: unknown
 open_source: full
 license: MPL-2.0
-self_hostable: false
+self_hostable: true
 data_export: unknown
 maintenance:
   status: active
@@ -18,9 +18,9 @@ maintenance:
   sources:
     - url: https://repo.palemoon.org/MoonchildProductions/Pale-Moon
       updated_at: 2026-12-21
-notes: "Released by Moonchild Productions, without a company registration. The source is mostly under MPL 2.0."
+notes: "Released by Moonchild Productions, without a company registration. The source is mostly under MPL 2.0. The browser runs without an account. Program, add-on and blocklist updates come from Pale Moon's servers and can be turned off; Pale Moon Sync is optional."
 sources:
   - url: https://www.palemoon.org/legal.shtml
     updated_at: 2026-12-20
   - url: https://www.palemoon.org/policies/privacy.shtml
-    updated_at: 2026-12-20
+    updated_at: 2026-12-23

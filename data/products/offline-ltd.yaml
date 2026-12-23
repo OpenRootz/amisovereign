@@ -9,11 +9,11 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: none
-self_hostable: false
+self_hostable: true
 data_export: unknown
 notes: "Runs entirely in the browser without network calls. Sold through Paddle."
 sources:
   - url: https://www.offline.ltd/privacy
-    updated_at: 2026-12-20
+    updated_at: 2026-12-23
   - url: https://www.offline.ltd/terms
     updated_at: 2026-12-20

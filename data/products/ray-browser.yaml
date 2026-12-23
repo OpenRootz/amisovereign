@@ -11,11 +11,13 @@ hosting: []
 dependencies: []
 encryption: unknown
 open_source: none
-self_hostable: false
+self_hostable: true
 data_export: unknown
-notes: "The privacy policy says service providers may be located outside the European Economic Area."
+notes: "The privacy policy says service providers may be located outside the European Economic Area. The browser can be used without signing up. The AI creation features need a free account."
 sources:
   - url: https://www.raybrowser.com/privacy
     updated_at: 2026-12-20
   - url: https://raybrowser.com/
     updated_at: 2026-12-20
+  - url: https://raybrowser.com/next-steps
+    updated_at: 2026-12-23
