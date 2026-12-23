@@ -13,6 +13,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-10"
+  sources:
+    - url: https://developer.payments.jpmorgan.com/api/commerce/online-payments/checkout/changelog
+      updated_at: 2026-12-23
 notes: "Operator is the US national bank named in the page footer. Regional merchant-acquiring entities may differ by country. The privacy pages give no sub-processor list and no storage location for Payments, so hosting is not recorded."
 sources:
   - url: https://www.jpmorgan.com/payments

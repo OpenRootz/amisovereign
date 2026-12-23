@@ -13,6 +13,12 @@ open_source: none
 self_hostable: true
 data_export: unknown
 related: []
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://docs.plesk.com/en/release-notes/
+      updated_at: 2026-12-23
 notes: "Operated by WebPros International GmbH (formerly Plesk International GmbH). Sold in a hosting-provider edition too; the vendor runs no hosted Plesk service on the customer's data."
 sources:
   - url: https://www.plesk.com/legal/

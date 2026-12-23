@@ -36,6 +36,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-09"
+  sources:
+    - url: https://lofty.com/news/lofty-launches-mcp-server-to-give-brokerages-an-open-foundation-for-their-ai-strategy
+      updated_at: 2026-12-23
 notes: "The EU data-protection page lists sub-processors with the service provider's location as USA for AWS, Google Cloud, OpenAI, Vonage, Bandwidth and Lob. The security page says services are hosted on AWS. No storage region is named and the location column is not stated to be the storage location. The privacy terms page says 'Such information collected by us is stored and processed in the United States', but that sentence sits in the section on automatically collected information and covers one data category only, so hosting is not recorded. An unofficial blog claims AWS Frankfurt; this conflicts with the DPA. Formerly Chime Technologies. Not to be confused with Loftware, a different company."
 sources:
   - url: https://lofty.com/news/chime-is-now-lofty

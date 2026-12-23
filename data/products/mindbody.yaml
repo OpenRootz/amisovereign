@@ -17,6 +17,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://www.mindbodyonline.com/business/education/blog/mindbody-2026-product-updates
+      updated_at: 2026-12-23
 notes: "The AWS case study 'Migrating over 60,000 SQL Server databases to AWS with Mindbody' says the databases moved from Los Angeles to an AWS Local Zone in Los Angeles, and that a later AWS assessment looked at moving to US West (Oregon) for cost. US West (Oregon) is therefore only a planned or optional region in that case study, not a confirmed current region. Hosting US rests on this one undated case study, not on a current statement, so it is weak. The privacy policy names no hosting location. ClassPass was acquired by Mindbody in 2021 and is recorded here as a brand, not as a separate product."
 sources:
   - url: https://co.mindbodyonline.com/vista-equity-partners

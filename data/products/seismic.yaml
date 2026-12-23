@@ -18,6 +18,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-06"
+  sources:
+    - url: https://www.seismic.com/newsroom/press-releases/seismic-aura-agents-across-gtm-workflows/
+      updated_at: 2026-12-23
 notes: "Hosting regions and sub-processors are not documented in a privacy page. Highspot merged into Seismic on 2026-08-18; the Highspot product is listed under Seismic brands. Ownership by Permira-advised funds per GeekWire. Security whitepaper (2023): the service is hosted on Microsoft Azure regions in the US, Canada, Western Europe (Azure West Europe, Netherlands), Germany West Central, Switzerland North, the UK and Australia, customers choose their tenant location at onboarding and can store data in their preferred region; IBM Cloud (US East, Tokyo) and Google Cloud (US West) regions are also listed."
 sources:
   - url: "https://web.archive.org/web/20261206211028/https://www.geekwire.com/2026/seismic-completes-highspot-merger-says-seattle-will-remain-an-rd-location/"

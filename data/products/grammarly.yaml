@@ -17,6 +17,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-06"
+  sources:
+    - url: https://www.grammarly.com/blog/product/say-it-then-send-it-with-speech-to-text/
+      updated_at: 2026-12-23
 notes: "Grammarly's privacy and security FAQ (help centre article) states data hosting in Amazon Web Services data centers in the US East region, and the same FAQ says all data is stored on AWS servers in the United States; the security page repeats the US East statement. The privacy policy is now issued by Superhuman Platform Inc. (formerly Grammarly), San Francisco, and names no storage countries. The Superhuman sub-processor page names AWS, Google and Azure plus group entities in Germany, Poland, Ukraine and Canada, but does not say which store customer data. Access requests are answered in a portable format; no self-service export is documented."
 sources:
   - url: https://superhuman.com/legal/privacy-policy

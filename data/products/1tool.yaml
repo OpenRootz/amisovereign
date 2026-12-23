@@ -12,6 +12,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://www.1tool.com/blog/lager-in-3d-automatisch/
+      updated_at: 2026-12-23
 notes: "The privacy policy places the servers in the eww ITandTel data centre in Austria."
 sources:
   - url: https://www.1tool.com/kontakt/datenschutzerklaerung/

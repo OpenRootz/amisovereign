@@ -22,6 +22,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-10"
+  sources:
+    - url: https://www.lever.co/blog/less-busywork-better-hiring-what-s-new-in-lever
+      updated_at: 2026-12-23
 notes: "Acquired by Employ Inc. in August 2022; Lever is part of Employ, which also operates Lever's sub-processor list. Hosting is US per that list's location column (AWS and Google Cloud both USA). No specific region is named. Textkernel (resume parsing) is listed with location Netherlands and is not listed as a dependency. Encryption and data export are not documented."
 sources:
   - url: https://en.wikipedia.org/wiki/Lever_(company)

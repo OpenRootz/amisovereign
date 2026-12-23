@@ -12,6 +12,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://surfshark.com/blog/dausos-for-windows
+      updated_at: 2026-12-23
 notes: "The privacy policy lists Google BigQuery in the United States for storage, and says data may be stored in any country where the company has facilities. Surfshark and Nord Security merged under one holding company in 2022."
 sources:
   - url: https://surfshark.com/privacy

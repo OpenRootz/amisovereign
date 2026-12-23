@@ -17,6 +17,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://www.intellistack.com/product-updates/help-patients-find-their-clinic-after-registration-with-pages
+      updated_at: 2026-12-23
 notes: "Formstack's data-security page says it uses AWS in the United States, with S3 data replicated from US-East to US-West, and names no EU residency option. A storage policy quoted on a third-party listing (not confirmed on an official page) says customer data is kept in US data centers unless contracted otherwise. Formstack rebranded as Intellistack in June 2025 per Wikipedia. The Intellistack Trust Center and legal pages have no hosting content."
 sources:
   - url: https://www.intellistack.com/legal

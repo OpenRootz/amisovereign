@@ -13,6 +13,12 @@ open_source: none
 self_hostable: true
 data_export: unknown
 related: [splunk]
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/release-notes/10.9/whats-new/welcome-to-splunk-enterprise-10.9
+      updated_at: 2026-12-23
 notes: "Splunk's product page describes Splunk Enterprise as a 'Data platform deployed on-prem, in a private cloud, or hybrid' and offers a 60-day free trial. Splunk's pricing FAQ says Enterprise can be deployed on-prem and is licensed by data ingest or workload for unlimited users. Acquired by Cisco in March 2024. Not stated in the cited sources: activation checks."
 sources:
   - url: https://www.splunk.com/en_us/products/splunk-enterprise.html

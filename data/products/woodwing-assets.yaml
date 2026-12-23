@@ -20,6 +20,12 @@ encryption: at-rest
 open_source: none
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026"
+  sources:
+    - url: https://www.woodwing.com/inspiration/events-webinars/on-demand/woodwing-2026-mid-year-product-update
+      updated_at: 2026-12-23
 notes: "WoodWing bought Elvis DAM in 2012; it is now called WoodWing Assets. WoodWing Cloud customers choose one region at the start of the subscription: Frankfurt (Germany), Northern Virginia (United States) or Sydney (Australia); backups are duplicated to a separate disaster recovery region unless non-replicated storage is chosen. For Assets 10, files are stored on Amazon S3 in Ireland, the United States, the United Kingdom, Singapore or Sydney, depending on the location at sign-up. The Cloud security article names AES-256 encryption at rest."
 sources:
   - url: https://woodwing.com/company/about-woodwing

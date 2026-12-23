@@ -12,6 +12,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://blog.twitch.tv/en/2026/12/09/legendary-emotes-support-streamers-collect-iconic-rewards/
+      updated_at: 2026-12-23
 notes: "Ownership by Amazon per Wikipedia (acquired 2014). The Twitch privacy notice (twitch.tv redirects to legal.twitch.com) and the Twitch DPA page name no storage location or hosting provider, and Twitch publishes no sub-processor list, so hosting is not recorded."
 sources:
   - url: https://legal.twitch.com/en/legal/msa/dpa

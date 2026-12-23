@@ -13,6 +13,12 @@ encryption: unknown
 open_source: none
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-10"
+  sources:
+    - url: https://www.micromine.com/geobank-now/
+      updated_at: 2026-12-23
 notes: "Acquired by Weir Group (completed April 2025). Product names are as listed on the vendor site; the deployment model is not recorded."
 sources:
   - url: https://www.micromine.com/

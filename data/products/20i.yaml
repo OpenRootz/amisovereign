@@ -12,6 +12,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://www.20i.com/blog/meet-the-brand-new-app-manager/
+      updated_at: 2026-12-23
 notes: "Customers choose from more than 60 data centres, but their countries appear only on a map image. The 20i Ltd privacy policy says personal data is primarily stored on its own servers in the United Kingdom and that hosted website data is stored in the location the customer chooses. Only GB is recorded as hosting."
 sources:
   - url: https://www.20i.com/

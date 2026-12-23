@@ -17,6 +17,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://success.15five.com/hc/en-us/articles/50989471559067-What-s-new-in-15Five-Product-releases
+      updated_at: 2026-12-23
 notes: "The privacy policy says personal information may be stored in countries outside the user's residence, including the US and UK, and names no hosting provider. The vendor's /security page (not the privacy policy) says 'We store all your data in ISO 27001 compliant data centers in the United States'. The trust centre lists AWS under infrastructure. Payment vendor Zuora is not listed as a dependency because it does not see content."
 sources:
   - url: https://www.15five.com/privacy

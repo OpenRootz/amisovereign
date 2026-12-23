@@ -13,6 +13,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://www.linnworks.com/news/linnworks-q4-2026-product-updates/
+      updated_at: 2026-12-23
 notes: "Hosting location and sub-processors are not stated in public pages; the legal entity name is from a third-party register mirror. SkuVault (warehouse software) was acquired in 2022. The privacy page names only sub-processor categories ('a cloud hosting provider', unnamed) and no storage location. The security page says 'Customers' personal data is stored and protected in compliance with the EU General Data Protection Regulation (GDPR)', which names a legal standard, not a storage location. Hosting is not recorded."
 sources:
   - url: https://www.linnworks.com/news/linnworks-investment-marlin-equity-partners/

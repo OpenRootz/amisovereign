@@ -13,6 +13,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-09"
+  sources:
+    - url: https://www.hivelocity.net/blog/hivelocity-brings-gpu-accelerated-local-ai-capabilities-to-its-bare-metal-bundles/
+      updated_at: 2026-12-23
 notes: "Data centre list from the site: US (Albany, Ashburn, Atlanta, Chicago, Colorado Springs, Dallas, Los Angeles, Miami, New York, San Jose, Seattle, Tampa), Toronto and Vancouver, Amsterdam, Frankfurt, London, Hong Kong, Mumbai, Singapore, Sydney and Tokyo. Owned by Colohouse since April 2024; Digital Realty bought part of its colocation business."
 sources:
   - url: https://www.hivelocity.net/

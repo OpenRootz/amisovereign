@@ -13,6 +13,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://www.sectigo.com/resource-library/december-14-update-deprecation-of-ecc-p-256-issuing-cas
+      updated_at: 2026-12-23
 notes: "Acquired Entrust's public certificate business in Jan 2025; Entrust customers migrated by Sept 2025. The privacy policy says data 'may be accessed by or transferred to servers located outside of Europe' in the UK, US, Canada and India. This uses 'may' wording and is not a stated storage location, so hosting is not recorded. No Sectigo sub-processor list is published."
 sources:
   - url: https://www.sectigo.com/privacy-policy
