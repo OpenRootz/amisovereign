@@ -1,6 +1,6 @@
 id: acalog
 name: Acalog
-brands: [Acalog ACMS, Modern Campus Acalog]
+brands: [Modern Campus Catalog, Acalog ACMS, Modern Campus Acalog]
 categories: [education]
 kind: service
 operator: modern-campus
@@ -12,7 +12,9 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
-notes: "Came to Modern Campus via the 2021 Digarc purchase. Curriculog is a separate Modern Campus product. The Modern Campus privacy policy names no storage location, and no Acalog sub-processor list is published. The Modern Campus data policy names AWS (USA) only for the Personalization feature and its Matomo analytics, a single feature rather than Acalog's data, so hosting is not recorded. Not to be confused with ACA Global, a different company."
+notes: "Sold as Modern Campus Catalog, formerly Acalog. Came to Modern Campus via the 2021 Digarc purchase. Curriculog is a separate Modern Campus product. The Modern Campus privacy policy names no storage location, and no Acalog sub-processor list is published. The Modern Campus data policy names AWS (USA) only for the Personalization feature and its Matomo analytics, a single feature rather than Acalog's data, so hosting is not recorded. Not to be confused with ACA Global, a different company."
 sources:
+  - url: https://moderncampus.com/products/catalog-management
+    updated_at: 2026-12-23
   - url: https://moderncampus.com/about/newsroom/modern-campus-acquires-digarc.html
     updated_at: 2026-12-19

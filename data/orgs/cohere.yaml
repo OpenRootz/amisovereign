@@ -3,8 +3,10 @@ name: Cohere Inc.
 country: CA
 kind: company
 website: https://cohere.com
-notes: "Privately held, Toronto. Investors include Radical Ventures, Inovia, Index, Tiger Global, Oracle, Salesforce, Nvidia, Cisco, AMD and Schwarz Group. Cohere and Aleph Alpha signed a definitive combination agreement on 16 September 2026 (combined company to operate as Cohere, dual HQ Toronto and Berlin, Schwarz Group investing EUR 500 million); not closed as of December 2026, pending regulatory approval. Canadian government funding. No controlling owner."
+notes: "Privately held, Toronto. Investors include Radical Ventures, Inovia, Index, Tiger Global, Oracle, Salesforce, Nvidia, Cisco, AMD and Schwarz Group. Cohere and Aleph Alpha signed a definitive combination agreement on 16 September 2026 (dual HQ Toronto and Berlin, Schwarz Group investing EUR 500 million); its completion was announced on 23 December 2026, and the combined company operates under the Cohere brand. Canadian government funding. No controlling owner."
 sources:
+  - url: https://aleph-alpha.com/en/blog/cohere-and-aleph-alpha-complete-business-combination/
+    updated_at: 2026-12-23
   - url: https://en.wikipedia.org/wiki/Cohere
     updated_at: 2026-11-25
   - url: https://cohere.com/privacy
