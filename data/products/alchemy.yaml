@@ -27,6 +27,12 @@ encryption: transport
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://www.alchemy.com/docs/changelog/2026/12/17
+      updated_at: 2026-12-23
 notes: "Operator is Alchemy Insights, Inc., a Delaware corporation per its terms. The security page names AWS, Google Cloud and Cloudflare as providers without a data region. The sub-processor list names AWS, Google Cloud, OVHcloud and others; its location column is each company's address, not storage. OVHcloud is recorded as hosting provider. The legal centre says 'All information processed by us may be transferred, processed, and stored anywhere in the world', which names no region. Hosting is not recorded."
 sources:
   - url: https://legal.alchemy.com/

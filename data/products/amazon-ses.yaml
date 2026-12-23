@@ -55,6 +55,12 @@ assurance:
     sources:
       - url: https://www.fedramp.gov/marketplace/products/AGENCYAMAZONEW/
         updated_at: 2026-12-20
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://docs.aws.amazon.com/ses/latest/dg/doc-history.html
+      updated_at: 2026-12-23
 notes: Country list is based on the SES regional endpoints table (GovCloud excluded). The customer picks the sending region, and the data location follows that choice.
 sources:
   - url: https://docs.aws.amazon.com/general/latest/gr/ses.html

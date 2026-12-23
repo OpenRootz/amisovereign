@@ -12,6 +12,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://www.activetrail.com/release-notes/
+      updated_at: 2026-12-23
 notes: "Privacy policy says data is stored on a private server farm and cloud services located within the EU, with no country named (EU recorded as in rapidmail). Processing also happens at offices in Israel. Cloud providers not named."
 sources:
   - url: https://www.activetrail.com/privacy-policy/

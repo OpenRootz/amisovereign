@@ -16,6 +16,12 @@ encryption: transport
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-09"
+  sources:
+    - url: https://www.appfolio.com/newsroom/appfolio-introduces-the-new-realm-x
+      updated_at: 2026-12-23
 notes: "The privacy notice mentions encryption in transit and names no sub-processors or hosting locations. Encryption at rest is not stated. AppFolio named AWS its preferred cloud provider (August 2026), and the Performance Platform runs on AWS. No storage region is stated in the help page, security section, newsroom release or AWS press release, so AWS is recorded as a dependency only and hosting is not recorded."
 sources:
   - url: "https://www.appfolio.com/privacy-policy"

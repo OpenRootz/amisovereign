@@ -12,6 +12,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://docs.alokai.com/alokai-versions/2.8
+      updated_at: 2026-12-23
 notes: "Operator is taken from the Alokai privacy policy. The policy names no hosting provider or region for the platform. It names Netlify (website hosting) and Microsoft Clarity (analytics; data may be stored in the USA), and the console privacy page says the company may store data in the United States. None of these is a hosting statement for the platform, so hosting is not recorded. No sub-processor list is published."
 sources:
   - url: https://alokai.com/privacy-policy

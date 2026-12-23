@@ -12,6 +12,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://www.americanexpress.com/en-us/newsroom/amex-for-business/business-travel-account-expansion/
+      updated_at: 2026-12-23
 notes: "Privacy pages redirect to the Amex privacy centre, which gives no storage location. No sub-processor list is published. Hosting is not recorded."
 sources:
   - url: https://en.wikipedia.org/wiki/American_Express

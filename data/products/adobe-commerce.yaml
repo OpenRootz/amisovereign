@@ -31,6 +31,12 @@ open_source: none
 self_hostable: true
 data_export: unknown
 related: [magento-open-source]
+maintenance:
+  status: active
+  last_update: "2026-10"
+  sources:
+    - url: https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/release-notes/cloud-patches
+      updated_at: 2026-12-23
 notes: "Cloud regions are on AWS or Azure, selectable by the customer. The Commerce regions page names AWS and Azure, but its region maps are images, so no country list is available; the requirement that integration environments use US regions is not a storage statement. Not available in China or Russia (on-premise only there). An on-premise licence exists under Adobe PSLT. Adobe's sub-processor list names Platform.sh (hosts Commerce) and MongoDB Atlas (stores structured content for Commerce customers); these are not recorded as dependencies. It also has Commerce storage entries (Microsoft Azure, MongoDB, Platform.sh, Fastly, SendGrid) under the generic Cloud Services sections with processing locations that are not Commerce-specific, so no hosting country is recorded. Fastly is recorded as CDN. The Adobe Experience League privacy pages describe CCPA and tracking storage only. Hosting is not recorded."
 sources:
   - url: https://experienceleague.adobe.com/docs/commerce-operations/implementation-playbook/infrastructure/cloud/overview.html?lang=en

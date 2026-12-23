@@ -50,6 +50,12 @@ assurance:
     sources:
       - url: https://gobernanza.ccn-cert.cni.es/amparo/API/public/certificaciones/23c75306-bb14-47d5-8c72-d75639c4c9a8/download
         updated_at: 2026-12-20
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://techdocs.akamai.com/property-mgr/changelog
+      updated_at: 2026-12-23
 notes: "Akamai acts as processor for customer content according to its data-protection overview. The Trust Center links a list of sub-processors for service provisioning and a list of countries with server points of presence; neither list is covered by the cited sources and no storage location is stated, so no hosting countries or sub-processors are recorded. The Linode sub-processor list does not cover the CDN."
 sources:
   - url: https://www.akamai.com/site/en/documents/akamai/overview-of-akamai-personal-data-processing-activities-and-role.pdf

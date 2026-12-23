@@ -17,6 +17,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://help.aikido.dev/changelog
+      updated_at: 2026-12-23
 notes: "The help centre says the servers are located in AWS, with customer data stored in the EU region for app.aikido.dev, in the US region for app.us.aikido.dev, in a US Gov region and in the AU region for app.au.aikido.dev."
 sources:
   - url: https://www.aikido.dev/privacy-policy

@@ -18,6 +18,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: open-format
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://amplitude.com/releases/weekly-slack-notifications-for-data-assistant
+      updated_at: 2026-12-23
 notes: "Customers pick the US or the EU (Frankfurt) data centre; the EU centre is physically isolated and supports Analytics and Experiment (2021 press release, may be outdated). Details come from the Amplitude blog, press release and community posts. The privacy notice says data may be transferred to the US or other countries. Named service providers (Datadog, Sentry, Intercom, Cheq, Stripe) are cookie or service providers, not confirmed sub-processors. The Export API returns a ZIP of gzipped JSON event files."
 sources:
   - url: https://amplitude.com/privacy

@@ -14,6 +14,12 @@ open_source: none
 self_hostable: false
 data_export: unknown
 related: [amnezia-vpn-client]
+maintenance:
+  status: active
+  last_update: "2026"
+  sources:
+    - url: https://amnezia.org/blog/amnezia-vpn-wrapped-2026
+      updated_at: 2026-12-23
 notes: "EUPHORIATECH LIMITED (Cyprus) is the contracting party in the payment terms. The privacy policy names ANARCHY LAB S.R.L. (Romania) as data controller."
 sources:
   - url: https://amnezia.org/policy

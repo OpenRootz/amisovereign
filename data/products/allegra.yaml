@@ -18,6 +18,12 @@ encryption: unknown
 open_source: none
 self_hostable: true
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://alltena.com/de/ressourcen/release-notes/release-notes-fuer-release-9-1-0/
+      updated_at: 2026-12-23
 notes: "The cloud offering runs on servers located in Germany. Backups are kept in data centres in Germany. The AI model is provided by IONOS."
 sources:
   - url: https://alltena.com/en/prices/

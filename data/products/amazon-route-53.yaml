@@ -61,6 +61,12 @@ assurance:
     sources:
       - url: https://www.fedramp.gov/marketplace/products/AGENCYAMAZONEW/
         updated_at: 2026-12-20
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/History.html
+      updated_at: 2026-12-23
 notes: "Route 53 is a global service without a customer-selectable region for DNS zone data. The Route 53 FAQ says DNS and domain services are global and names no storage location for hosted zone data. The AWS sub-processor page lists Key-Systems GmbH (Germany) for Route 53 domain registration, which is a registrar, not a storage location. Its 'AWS Region' rows give processing regions for AWS entities across services, not a Route 53 zone location. AWS and Key-Systems are recorded as dependencies. Hosting is not recorded."
 sources:
   - url: https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/Welcome.html

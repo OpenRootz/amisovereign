@@ -17,6 +17,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://agilitycms.com/docs/changelog
+      updated_at: 2026-12-23
 notes: GDPR page names Azure Canada Central and US North Central regions; does not say which customers go where, and no customer-selectable residency is mentioned.
 sources:
   - url: https://agilitycms.com/gdpr

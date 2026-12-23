@@ -21,6 +21,12 @@ assurance:
     sources:
       - url: https://esante.gouv.fr/produits-services/cybersecurite/hds/liste-des-hebergeurs-certifies
         updated_at: 2026-12-20
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://www.alibabacloud.com/help/en/oss/release-notes
+      updated_at: 2026-12-23
 notes: "Operating entity for international customers is Alibaba Cloud (Singapore) Private Limited, with the parent chain Alibaba Cloud Computing Co. Ltd. in China and Alibaba Group Holding Limited (Cayman Islands). Mainland China customers contract with a different entity (Alibaba Cloud Computing Co. Ltd.), which is not covered here. The cited region list is not complete; China is included although the cited sources do not state it. Alibaba Group describes Alibaba Cloud as a subsidiary; a spin-off was announced in 2023 and its current status is not confirmed. Governing law for international terms is Singapore."
 sources:
   - url: https://en.wikipedia.org/wiki/Alibaba_Cloud

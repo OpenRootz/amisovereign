@@ -19,6 +19,12 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://www.advancedmd.com/company/press-releases/advancedmd-announces-multiple-product-updates-to-help-practice-leaders-remove-everyday-friction-from-operational-workflows/
+      updated_at: 2026-12-23
 notes: "The privacy notice says data is stored 'encrypted completely in the cloud' in the US or elsewhere; no provider or region is named. HIPAA-governed data follows a separate statement that is not covered here. An AdvancedMD security page and marketing sheet describe a managed cloud and ISO 27001-aligned practices but name no region. An archived 2023 vendor page says the service is 'Powered by AWS', and the existing AWS dependency is kept as a cloud dependency only. No sub-processor list is published. Hosting is not recorded."
 sources:
   - url: https://www.advancedmd.com/privacy-policy/

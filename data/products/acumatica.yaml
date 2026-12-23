@@ -17,6 +17,12 @@ encryption: at-rest
 open_source: none
 self_hostable: true
 data_export: proprietary
+maintenance:
+  status: active
+  last_update: "2026-10"
+  sources:
+    - url: https://www.acumatica.com/cloud-erp-software/acumatica-release-news/
+      updated_at: 2026-12-23
 notes: "Acumatica SaaS runs on AWS per its SaaS FAQ, which publishes no region list. Canadian customers can be hosted in an AWS facility in Canada (PIPEDA). Private-cloud data location is chosen by the customer (private cloud datasheet). The privacy policy says service data is hosted in the US, Canada and the UK, with backups in other locations (not named); whether customers choose the country is not stated. No complete country list is published, so hosting is not recorded. Export: backups restore to a SQL Server database, copies are provided for a fee, and backup access is via SFTP (proprietary backup formats)."
 sources:
   - url: "https://www.acumatica.com/faq/"

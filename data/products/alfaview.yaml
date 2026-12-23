@@ -24,6 +24,12 @@ encryption: at-rest
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://support.alfaview.com/en/release-notes/
+      updated_at: 2026-12-23
 notes: "Data processing annex (section 1, para 6) says processing takes place only in an EU member state or another contracting state. Annex 2 lists German data centres (SysEleven, noris network, Hetzner, OVHcloud, IONOS) and Open Telekom Cloud for file uploads. Other sub-processors include Sweego (France, transactional email) and sipgate (optional dial-in, Germany). Sub-processors are taken from the new-customer version of the list; DeepL dropped from it from 01.12.2026."
 sources:
   - url: https://www.alfaview.com/de/dpa-tom

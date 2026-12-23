@@ -12,6 +12,12 @@ encryption: unknown
 open_source: none
 self_hostable: false
 data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-08"
+  sources:
+    - url: https://accessibe.com/blog/introducing-accesswidgets-ai-accessibility-assistant
+      updated_at: 2026-12-23
 notes: "Privacy notice says data is stored and processed in the United States, European Union, United Kingdom and Australia; 'EU' is not a country code, so only the explicit countries are listed. Also says data may be stored at additional sites. Operator legal seat not confirmed on a registry."
 sources:
   - url: https://accessibe.com/privacy-policy
