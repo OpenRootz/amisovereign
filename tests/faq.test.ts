@@ -233,6 +233,13 @@ describe('storage in the EU', () => {
     expect(ask({ hosting: [] })).toBe('Not documented.');
     expect(ask(software)).toBe('You host it, so you decide.');
   });
+
+  it('keeps the lead, but caveats software that still sends data out', () => {
+    const sends = { ...software, dependencies: [{ org: 'de', role: 'other' as const, data: 'content' as const }] };
+    expect(ask(sends)).toBe('You host it, so you decide.');
+    expect(faq(sends)['eu-storage']!.text).toContain('It also sends data to the servers of Acme GmbH.');
+    expect(faq({ ...software })['eu-storage']!.text).not.toContain('sends data to the servers of');
+  });
 });
 
 describe('US CLOUD Act', () => {
@@ -272,7 +279,9 @@ describe('storage country and self-hosting', () => {
     expect(country({}).lead).toBe('No choice is documented.');
     expect(country({ hosting: [] }).lead).toBe('Not documented.');
     expect(country({ ...software }).lead).toBe('You host it, so you decide.');
-    expect(country({ ...software, dependencies: [host('us')] }).text).toContain('also sends data to Big Inc., which');
+    expect(country({ ...software, dependencies: [host('us')] }).text).toContain(
+      'also sends data to the servers of Big Inc.',
+    );
   });
 
   it('answers self-hosting by licence, and never says it is impossible', () => {
@@ -320,6 +329,23 @@ describe('alternatives based in the EU / the US', () => {
   it('says none is documented, not that there is none', () => {
     expect(faq({}, { peers: [peer('a', { hosting: [] })] })['eu-alternatives']!.lead).toBe('None documented here.');
     expect(faq({})['eu-alternatives']!.lead).toBe('None recorded here.');
+  });
+});
+
+describe('the summary in short', () => {
+  const short = (over: Partial<Product>) => inShort(buildView(product(over), ds), context());
+
+  it('caveats the "you decide" sentence exactly when the software sends data out', () => {
+    const plain = short({ ...software });
+    expect(plain).toContain('You host it yourself, so you decide where its data is.');
+    expect(plain).not.toContain('sends data to the servers of');
+    const sends = short({ ...software, dependencies: [{ org: 'de', role: 'other', data: 'content' }] });
+    expect(sends).toContain('You host it yourself, so you decide where its data is.');
+    expect(sends).toContain('It also sends data to the servers of Acme GmbH.');
+  });
+
+  it('never caveats a service', () => {
+    expect(short({ dependencies: [host('us')] })).not.toContain('sends data to the servers of');
   });
 });
 
@@ -383,6 +409,22 @@ describe('every tool in the directory', () => {
         ).toBe(false);
       if (hosting.length === 0) expect(lead).toMatch(/^(Not documented|You host it)/);
       if (hosting_mode === 'customer-choice') expect(lead).not.toBe('Yes, as far as documented.');
+    }
+  });
+
+  it('caveats "you decide" exactly where a self-hosted tool sends data out', () => {
+    for (const { view, items } of all) {
+      const p = view.product;
+      const own = p.kind === 'software' && p.self_hostable;
+      const sends = p.dependencies.some((d) => d.data !== 'none');
+      const eu = answerText(items.find((i) => i.id === 'eu-storage')!);
+      // inShort only where the caveat must appear: it is too slow to run for every tool here.
+      if (own && sends) {
+        expect(eu, p.id).toContain('sends data to the servers of');
+        expect(inShort(view, context()), p.id).toContain('sends data to the servers of');
+      } else {
+        expect(eu, p.id).not.toContain('sends data to the servers of');
+      }
     }
   });
 

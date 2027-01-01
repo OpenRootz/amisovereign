@@ -63,6 +63,21 @@ const sentences = (parts: Array<string | false | undefined>) =>
 
 const makerOf = (p: Product) => (p.kind === 'software' ? 'developer' : 'operator');
 
+/**
+ * The fixed caveat for software you host that still sends data to someone else: that data goes to the
+ * recipient's servers. Same sentence everywhere the unqualified "you decide" claim would otherwise stand.
+ * Goes through `sentences` so a name ending in a full stop ("s.r.o.") does not get a second one.
+ */
+export const sentToSentence = (to: string[]): string =>
+  sentences([`It also sends data to the servers of ${names(to)}.`]);
+
+function sentToNote(view: ProductView): string | undefined {
+  const { product: p } = view;
+  if (!youHost(p)) return undefined;
+  const to = view.dependencyChains.filter((_, i) => p.dependencies[i]!.data !== 'none').map((c) => c[0]!.name);
+  return to.length > 0 ? sentToSentence(to) : undefined;
+}
+
 const NO_LOCATION = 'Where it stores data is not documented.';
 const NO_HOST = 'No hosting provider is documented.';
 
@@ -343,14 +358,21 @@ function authorities(view: ProductView, ctx: FaqContext): FaqItem {
 }
 
 /** "Does X store data in the EU?": the location only, whoever runs the tool. */
-function storedInEu({ product: p }: ProductView, ctx: FaqContext): FaqItem {
+function storedInEu(view: ProductView, ctx: FaqContext): FaqItem {
+  const { product: p } = view;
   const item = { id: 'eu-storage', question: `Does ${p.name} store data in the EU?` };
-  if (youHost(p))
+  if (youHost(p)) {
     return {
       ...item,
       lead: 'You host it, so you decide.',
-      details: ['Its data is where you run it, on your own hardware or with a provider you pick.'],
+      details: [
+        sentences([
+          'Its data is where you run it, on your own hardware or with a provider you pick.',
+          sentToNote(view),
+        ]),
+      ],
     };
+  }
   if (p.hosting.length === 0) return { ...item, lead: 'Not documented.', details: [NO_LOCATION] };
   const trust = expandTrust(['EU'], ctx.blocs);
   const named = (codes: Code[]) =>
@@ -479,6 +501,7 @@ export function inShort(view: ProductView, ctx: FaqContext): string {
         : p.hosting_mode === 'customer-choice'
           ? `Customers choose where data is stored; documented regions: ${places}.`
           : `Its data is stored in ${places}.`,
+    sentToNote(view),
     hosts.length > 0 && `Documented hosting: ${names(hosts)}.`,
     content.length > 0
       ? `Laws that can reach its content: ${laws(content)}.`
@@ -493,20 +516,17 @@ export function inShort(view: ProductView, ctx: FaqContext): string {
   ]);
 }
 
-function storageCountry({ product: p, dependencyChains }: ProductView, ctx: FaqContext): FaqItem {
+function storageCountry(view: ProductView, ctx: FaqContext): FaqItem {
+  const { product: p } = view;
   const where = names(
     p.hosting.map((c) => article(ctx.countryName(c))),
     MAX_ALTERNATIVES,
   );
-  const recipients = dependencyChains.filter((_, i) => p.dependencies[i]!.data !== 'none').map((c) => c[0]!.name);
   let lead = 'Not documented.';
   let details = 'Neither a storage location nor a choice of region is documented.';
   if (youHost(p)) {
     lead = 'You host it, so you decide.';
-    details =
-      recipients.length > 0
-        ? `It also sends data to ${names(recipients)}, which your choice of location does not cover.`
-        : 'Its data is where you run it, on your own hardware or with a provider you pick.';
+    details = sentToNote(view) ?? 'Its data is where you run it, on your own hardware or with a provider you pick.';
   } else if (p.hosting_mode === 'customer-choice' && p.hosting.length > 0) {
     const single = p.hosting.length === 1 && !ctx.blocs[p.hosting[0]!];
     lead = single ? 'You can choose a region, but only one country is documented.' : 'Yes.';

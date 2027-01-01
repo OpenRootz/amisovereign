@@ -1,7 +1,9 @@
 ---
 // "At a glance" beside a tool page: data location, encryption, export, licence and last known update.
 import { formatDate } from '../lib/freshness.ts';
+import { sentToSentence } from '../lib/faq.ts';
 import { OPEN_SOURCE_LABELS, youHost } from '../lib/kind.ts';
+import { loadDataset } from '../lib/load.ts';
 import { formatPartial } from '../lib/maintenance.ts';
 import type { Product } from '../lib/types.ts';
 import Cc from './Cc.astro';
@@ -10,6 +12,15 @@ interface Props {
   product: Product;
 }
 const { product } = Astro.props;
+const ds = loadDataset();
+// Software you host that still sends data to someone: that data goes to the recipient's servers.
+// Same caveat as the FAQ answers on the page.
+const sentTo = youHost(product)
+  ? [...new Set(product.dependencies.filter((d) => d.data !== 'none').map((d) => ds.orgs[d.org]?.name))].filter(
+      (n): n is string => !!n,
+    )
+  : [];
+const sentToNote = sentTo.length > 0 ? sentToSentence(sentTo) : '';
 const EXPORT = { 'open-format': 'Open formats', proprietary: 'Proprietary format', none: 'None', unknown: 'Unknown' };
 const ENCRYPTION = {
   e2e: 'End-to-end encrypted',
@@ -26,7 +37,10 @@ const ENCRYPTION = {
     <dt>Data stored in</dt>
     <dd>
       {youHost(product) ? (
-        'Wherever you host it'
+        <>
+          Wherever you host it
+          {sentToNote && <span class="muted small"> {sentToNote}</span>}
+        </>
       ) : product.hosting.length ? (
         <>
           {product.hosting_mode === 'customer-choice' && <span class="muted small">You choose from:</span>}
