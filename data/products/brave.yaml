@@ -1,0 +1,43 @@
+id: brave
+name: Brave
+categories: [devices]
+types: [web-browser]
+kind: software
+operator: brave-software
+website: https://brave.com/
+description: Web browser built on Chromium with built-in ad and tracker blocking; optional Rewards, Sync and VPN features.
+hosting: []
+dependencies:
+  - org: google
+    role: other
+    data: metadata
+    notes: "Google Safe Browsing receives a partial URL hash of potentially unsafe sites; on desktop Brave proxies the request so the IP address is not shared with Google, on Android the device IP address is exposed to Google."
+    sources:
+      - url: https://brave.com/privacy/browser/
+        updated_at: 2027-01-01
+  - org: aws
+    role: sync
+    data: metadata
+    notes: "If Sync is enabled, bookmarks, passwords and other data are saved as an encrypted file on AWS; the decryption key is stored only on the user's devices."
+    sources:
+      - url: https://brave.com/privacy/browser/
+        updated_at: 2027-01-01
+encryption: unknown
+open_source: full
+license: MPL-2.0
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2027-01"
+  sources:
+    - url: https://github.com/brave/brave-browser
+      updated_at: 2027-01-01
+notes: "Sync and Brave Rewards are opt-in features. The privacy policy states that Rewards identifiers are recorded on servers located in the United States. On iOS, Safe Browsing requests go through Apple to Google and Tencent services. Brave Firewall + VPN is a separate subscription service powered by Guardian. The brave-browser repository is licensed MPL-2.0 and the browser is built on Chromium."
+sources:
+  - url: https://brave.com/privacy/browser/
+    updated_at: 2027-01-01
+  - url: https://brave.com/terms-of-use/
+    updated_at: 2027-01-01
+  - url: https://github.com/brave/brave-browser/releases
+    updated_at: 2027-01-01

@@ -1,0 +1,52 @@
+id: adobe-firefly
+name: Adobe Firefly
+categories: [ai]
+types: [ai-media]
+kind: service
+operator: adobe
+website: https://firefly.adobe.com/
+description: "Generative AI web application that turns text prompts and reference content into images, videos, audio and designs."
+hosting: [US, EU, JP]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Adobe's Creative Cloud hosting-locations page names AWS as the host for Creative Cloud for enterprise applications, including Adobe Firefly, with data centers in North America, Europe and Japan; the Firefly security fact sheet shows the Firefly service architecture on AWS (encrypted S3, AWS KMS, DynamoDB)."
+    sources:
+      - url: https://www.adobe.com/trust/creative-cloud-hosting-locations.html
+        updated_at: 2027-01-01
+      - url: https://www.adobe.com/cc-shared/assets/pdf/trust-center/ungated/whitepapers/creative-cloud/adobe-firefly-fact-sheet.pdf
+        updated_at: 2027-01-01
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: "Adobe's sub-processor list names Microsoft Azure as a cloud hosting provider for Adobe Creative Cloud, the cloud that includes Adobe Firefly."
+    sources:
+      - url: https://www.adobe.com/privacy/sub-processors.html
+        updated_at: 2027-01-01
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://helpx.adobe.com/firefly/using/whats-new.html
+      updated_at: 2027-01-01
+notes: "Standalone web application at firefly.adobe.com that requires an Adobe ID and an internet connection; prompt text and any reference content are uploaded to Adobe's servers for generation. Adobe's Firefly security fact sheet for the core and web app states that prompt text, configuration settings and reference content are stored, that generated outputs are kept with the prompt as Generation History in the user's enterprise storage, that data is encrypted in transit (TLS 1.2 or greater) and at rest (AES-256), and that enterprise user content is not included in the datasets used to train Firefly foundation models. The Firefly FAQ states that Adobe does not train Firefly models on Creative Cloud subscribers' personal content and that Firefly is not available in Russia, Belarus and China. The Creative Cloud hosting-locations page names Adobe Firefly among the Creative Cloud for enterprise applications hosted on AWS with data centers in North America, Europe and Japan, content being stored in the regional data store assigned at provisioning; exact countries within those regions are not listed. A separate Adobe fact sheet on partner models states that Firefly input content is processed, cached and potentially stored in AWS data centers in the US-East and US-West regions regardless of the user's location. Adobe's privacy policy names the US and India as the main locations where it processes personal information."
+sources:
+  - url: https://helpx.adobe.com/firefly/web/get-started/learn-the-basics/adobe-firefly-faq.html
+    updated_at: 2027-01-01
+  - url: https://helpx.adobe.com/firefly/using/whats-new.html
+    updated_at: 2027-01-01
+  - url: https://www.adobe.com/cc-shared/assets/pdf/trust-center/ungated/whitepapers/creative-cloud/adobe-firefly-fact-sheet.pdf
+    updated_at: 2027-01-01
+  - url: https://www.adobe.com/cc-shared/assets/pdf/trust-center/ungated/whitepapers/creative-cloud/adobe-partner-models-security-fact-sheet.pdf
+    updated_at: 2027-01-01
+  - url: https://www.adobe.com/trust/creative-cloud-hosting-locations.html
+    updated_at: 2027-01-01
+  - url: https://www.adobe.com/privacy/policy.html
+    updated_at: 2027-01-01
+  - url: https://www.adobe.com/privacy/sub-processors.html
+    updated_at: 2027-01-01

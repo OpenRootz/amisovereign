@@ -1,0 +1,28 @@
+id: aureus-erp-cloud
+name: Aureus ERP Cloud
+categories: [erp]
+types: [erp]
+kind: service
+operator: webkul-software
+website: https://aureuserp.com/cloud-hosting/
+description: Aureus ERP hosted as a fully managed cloud service by Webkul.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: open-core
+license: MIT
+self_hostable: false
+data_export: unknown
+related: [aureus-erp]
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/aureuserp/aureuserp/releases
+      updated_at: 2027-01-01
+notes: "The cloud hosting page promises encryption, automated backups and a 99.5% (Starter) / 99.9% (Pro) uptime SLA, but names no data-center country or hosting provider, so the storage location is not stated in the cited sources. A self-hosted edition is also offered."
+sources:
+  - url: https://aureuserp.com/cloud-hosting/
+    updated_at: 2027-01-01
+  - url: https://aureuserp.com/
+    updated_at: 2027-01-01

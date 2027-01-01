@@ -1,0 +1,31 @@
+id: artcraft-cadcraft
+name: CADCraft
+categories: [construction]
+types: [cad]
+kind: software
+operator: learning-machines
+website: https://getartcraft.com/apps/cadcraft
+description: Open-source computer-aided design and drafting app written in pure Rust that reads and writes DXF drawings, opens DWG files and exports PDF, SVG and PNG.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: "MIT OR Apache-2.0"
+self_hostable: true
+data_export: open-format
+maintenance:
+  status: active
+  last_update: "2027-01"
+  sources:
+    - url: https://github.com/storytold/cadcraft/releases/tag/v0.22.1-nightly.20270101.53064511028.1.g24bb8448f15d
+      updated_at: 2027-01-01
+notes: "The apps page states that every Crafting App runs locally on the user's own files with no cloud round-trips. The app page offers standalone installers for macOS, Windows and Linux and a WebAssembly web build to host yourself. The repository README states CADCraft is dual-licensed under MIT or Apache-2.0 at your option, requires no account, reads and writes DXF (ASCII and binary, R12-2018), opens DWG (R13-2018) and exports to PDF, SVG and PNG."
+sources:
+  - url: https://getartcraft.com/apps/cadcraft
+    updated_at: 2027-01-01
+  - url: https://getartcraft.com/apps
+    updated_at: 2027-01-01
+  - url: https://github.com/storytold/cadcraft
+    updated_at: 2027-01-01
+  - url: https://github.com/storytold/cadcraft/releases/tag/v0.22.1
+    updated_at: 2027-01-01

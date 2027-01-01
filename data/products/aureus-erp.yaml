@@ -1,0 +1,32 @@
+id: aureus-erp
+name: Aureus ERP
+categories: [erp]
+types: [erp]
+kind: software
+operator: webkul-software
+website: https://aureuserp.com
+description: Open-source ERP built on Laravel, installed and run by the customer; also offered as a hosted cloud service.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: MIT
+self_hostable: true
+data_export: unknown
+related: [aureus-erp-cloud]
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/aureuserp/aureuserp/releases
+      updated_at: 2027-01-01
+notes: "The GitHub core repository is MIT-licensed and free to download via Composer; the site additionally sells a paid Multi Tenant ERP System module. The footer calls Aureus ERP an open source initiative by Webkul, and the homepage states it is ideal for small to mid-sized businesses. A hosted cloud edition is also offered."
+sources:
+  - url: https://aureuserp.com/
+    updated_at: 2027-01-01
+  - url: https://aureuserp.com/download/
+    updated_at: 2027-01-01
+  - url: https://aureuserp.com/multi-tenant-erp/
+    updated_at: 2027-01-01
+  - url: https://github.com/aureuserp/aureuserp
+    updated_at: 2027-01-01

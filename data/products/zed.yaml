@@ -1,0 +1,75 @@
+id: zed
+name: Zed
+categories: [developer]
+types: [code-editor]
+kind: software
+operator: zed-industries
+website: https://zed.dev
+description: Open-source code editor for macOS, Linux and Windows, with optional cloud collaboration and AI features.
+hosting: []
+dependencies:
+  - org: cloudflare
+    role: hosting
+    data: content
+    notes: "Network services, hosting and data storage for Zed's cloud services; data location listed as Global on the subprocessor list."
+    sources:
+      - { url: https://zed.dev/subprocessors, updated_at: 2027-01-01 }
+  - org: aws
+    role: analytics
+    data: metadata
+    notes: "Telemetry ingestion and storage, United States."
+    sources:
+      - { url: https://zed.dev/subprocessors, updated_at: 2027-01-01 }
+  - org: digitalocean
+    role: hosting
+    data: content
+    notes: "Application database hosting, United States."
+    sources:
+      - { url: https://zed.dev/subprocessors, updated_at: 2027-01-01 }
+  - org: livekit
+    role: other
+    data: content
+    notes: "Real-time audio/video and collaborative session infrastructure for Zed's collaboration features, United States; Zed states that call audio, video and screenshare are processed but not stored."
+    sources:
+      - { url: https://zed.dev/subprocessors, updated_at: 2027-01-01 }
+      - { url: https://zed.dev/privacy-policy, updated_at: 2027-01-01 }
+  - org: anthropic
+    role: ai
+    data: content
+    notes: "Provider for Zed-hosted AI models, alongside Google, OpenAI and xAI; Zed states zero-retention agreements with these providers except provider-designated models with short-term safety retention."
+    sources:
+      - { url: https://zed.dev/subprocessors, updated_at: 2027-01-01 }
+      - { url: https://zed.dev/privacy, updated_at: 2027-01-01 }
+encryption: unknown
+open_source: full
+license: GPL-3.0
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://zed.dev/releases/stable
+      updated_at: 2027-01-01
+notes: "Runs locally and sign-in is optional. Client-side telemetry (usage metrics, crash reports) can be disabled in Settings; server-side telemetry is collected when using hosted services such as AI or collaboration. Optional collaboration and AI features use Zed Industries cloud services, which the privacy policy says are hosted in the United States with encryption in transit and at rest. Most source code is under the GNU General Public License v3.0; reusable components such as GPUI are under Apache License 2.0 (zed.dev/software-overview). Some AI features require a paid plan (Wikipedia)."
+sources:
+  - url: https://zed.dev
+    updated_at: 2027-01-01
+  - url: https://zed.dev/software-overview
+    updated_at: 2027-01-01
+  - url: https://zed.dev/privacy
+    updated_at: 2027-01-01
+  - url: https://zed.dev/privacy-policy
+    updated_at: 2027-01-01
+  - url: https://zed.dev/subprocessors
+    updated_at: 2027-01-01
+  - url: https://zed.dev/terms/zed
+    updated_at: 2027-01-01
+  - url: https://zed.dev/docs/telemetry
+    updated_at: 2027-01-01
+  - url: https://github.com/zed-industries/zed
+    updated_at: 2027-01-01
+  - url: https://zed.dev/releases/stable
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/Zed_(text_editor)
+    updated_at: 2027-01-01

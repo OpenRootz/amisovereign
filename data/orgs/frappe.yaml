@@ -1,0 +1,15 @@
+id: frappe
+name: Frappe Technologies Pvt. Ltd.
+country: IN
+kind: company
+website: https://frappe.io
+notes: "Developer of ERPNext and operator of Frappe Cloud. The privacy policy names Frappe Technologies Pvt. Ltd. and states that Frappe is located in India; the GitHub organisation profile gives its location as India. Owner not stated in the cited sources."
+sources:
+  - url: https://docs.frappe.io/legal/policies/privacy-policy
+    updated_at: 2027-01-01
+  - url: https://docs.frappe.io/legal/terms/frappe-cloud-terms
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/ERPNext
+    updated_at: 2027-01-01
+  - url: https://github.com/frappe
+    updated_at: 2027-01-01

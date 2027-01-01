@@ -1,0 +1,27 @@
+id: fedora
+name: Fedora Linux
+brands: [Fedora Workstation]
+categories: [devices]
+types: [desktop-os]
+kind: software
+operator: red-hat
+website: https://fedoraproject.org/
+description: Community-developed Linux distribution sponsored by Red Hat; the Workstation edition features the GNOME desktop.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://fedoramagazine.org/announcing-fedora-linux-45
+      updated_at: 2027-01-01
+notes: "The Fedora Project names no separate legal entity; fedoraproject.org states that Fedora is sponsored by Red Hat, and the site's structured data names Red Hat, LLC as sponsor."
+sources:
+  - url: https://fedoraproject.org/
+    updated_at: 2027-01-01
+  - url: https://fedoraproject.org/legal/
+    updated_at: 2027-01-01

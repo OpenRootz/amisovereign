@@ -1,0 +1,20 @@
+id: seven-senders-gmbh
+name: Seven Senders GmbH
+country: DE
+kind: company
+website: https://sevensenders.com
+owners:
+  - org: oesterreichische-post-ag
+    share: "presumed majority (90 per cent stake agreed on 10 December 2026; closing scheduled for the first quarter of 2027 subject to regulatory approvals)"
+    certainty: presumed
+    sources:
+      - url: https://www.finanzwire.com/press-release/asterreichische-post-ag-etr-eqs-adhoc-osterreichische-post-ag-austrian-post-acquires-90-per-cent-stake-in-seven-senders-majority-acquisition-strengthens-european-cross-border-e-commerce-network-YlOdXlj7rR6
+        updated_at: 2027-01-01
+      - url: https://www.trendingtopics.eu/post-seven-senders-100-million-euros/
+        updated_at: 2027-01-01
+notes: "Founded in Berlin in 2015; its two founders remain managing directors and retain a combined 10 per cent stake."
+sources:
+  - url: https://sevensenders.com/imprint
+    updated_at: 2027-01-01
+  - url: https://sevensenders.com/about-us/
+    updated_at: 2027-01-01

@@ -1,0 +1,31 @@
+id: artcraft-deckcraft
+name: DeckCraft
+categories: [design]
+types: [presentations]
+kind: software
+operator: learning-machines
+website: https://getartcraft.com/apps/deckcraft
+description: Open-source presentation app written in pure Rust that opens and saves .pptx files, with slide masters, themes, vector shapes, transitions, animations and presenter view.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: "MIT OR Apache-2.0"
+self_hostable: true
+data_export: open-format
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/storytold/deckcraft/releases/tag/v0.21.0-nightly.20261230.52651157103.1.g3ca720e0d327
+      updated_at: 2027-01-01
+notes: "The app page describes a native app with no cloud, and the apps page states that every Crafting App runs locally on the user's own files with no cloud round-trips. The app page offers standalone installers for macOS, Windows and Linux and a WebAssembly web build to host yourself. The repository README states DeckCraft is dual-licensed under MIT or Apache-2.0 at your option and describes update behaviour per package type: the AppImage updates itself, while Flatpak builds do not self-update and are updated through the external software manager."
+sources:
+  - url: https://getartcraft.com/apps/deckcraft
+    updated_at: 2027-01-01
+  - url: https://getartcraft.com/apps
+    updated_at: 2027-01-01
+  - url: https://github.com/storytold/deckcraft
+    updated_at: 2027-01-01
+  - url: https://github.com/storytold/deckcraft/releases/tag/v0.21.0
+    updated_at: 2027-01-01

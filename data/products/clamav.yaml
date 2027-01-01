@@ -1,0 +1,30 @@
+id: clamav
+name: ClamAV
+categories: [security]
+kind: software
+operator: cisco
+website: https://www.clamav.net/
+description: Open-source antivirus engine and toolkit developed by Cisco Talos, used mainly for mail gateway and web scanning.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: GPL-2.0
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://github.com/cisco-talos/clamav/releases
+      updated_at: 2027-01-01
+notes: "The documentation describes ClamAV as an anti-virus toolkit designed especially for e-mail scanning on mail gateways. Files submitted through the ClamAV web forms or the clamsubmit tool are processed internally by Cisco Talos. The documentation states that ClamAV is brought to you by Cisco Systems, Inc. and is licensed under the GNU General Public License version 2."
+sources:
+  - url: https://www.clamav.net/
+    updated_at: 2027-01-01
+  - url: https://www.clamav.net/about.html
+    updated_at: 2027-01-01
+  - url: https://docs.clamav.net/
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/ClamAV
+    updated_at: 2027-01-01

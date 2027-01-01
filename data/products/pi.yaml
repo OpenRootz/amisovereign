@@ -1,0 +1,41 @@
+id: pi
+name: Pi
+brands: [Pi CLI]
+categories: [developer]
+types: [ai-coding-agent]
+kind: software
+operator: earendil
+website: https://pi.dev/
+description: Minimal open-source coding agent and agent harness for the terminal, extensible with extensions, skills and packages, working with 40+ model providers.
+hosting: []
+dependencies:
+  - org: earendil
+    role: other
+    data: metadata
+    notes: "Pi contacts Earendil's online services to fetch the latest version number, the release manifest and the model list, sending the app and version, operating system, runtime, CPU architecture and IP address; the privacy policy says raw IP addresses are never stored."
+    sources:
+      - url: https://pi.dev/privacy
+        updated_at: 2027-01-01
+encryption: transport
+open_source: full
+license: MIT
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://pi.dev/changelog
+      updated_at: 2027-01-01
+notes: "Developed by Earendil Inc.; its subsidiary Earendil Works Co. helps develop Pi and operates certain services and integrations (pi.dev privacy policy). Licensed under the MIT License (pi.dev terms; github.com/earendil-works/pi). By default Pi stores sessions, files and credentials on the user's device and sends requests directly to the model provider the user chooses; it sends no telemetry and does not receive prompts, responses, code or files unless the user shares them, for example in a bug report. Connections to built-in remote model providers and to Earendil's online services are encrypted with HTTPS/TLS, and sign-in with a provider happens between the user and that provider. pi.dev also offers Pi Roam and Pi Durable, built on the same harness. The changelog documents release 1.12.0 (December 25, 2026)."
+sources:
+  - url: https://pi.dev/
+    updated_at: 2027-01-01
+  - url: https://pi.dev/privacy
+    updated_at: 2027-01-01
+  - url: https://pi.dev/terms
+    updated_at: 2027-01-01
+  - url: https://github.com/earendil-works/pi
+    updated_at: 2027-01-01
+  - url: https://pi.dev/changelog
+    updated_at: 2027-01-01

@@ -1,0 +1,29 @@
+id: adobe-animate
+name: Adobe Animate
+brands: [Adobe Flash Professional, Macromedia Flash]
+categories: [design]
+types: [graphic-design]
+kind: software
+operator: adobe
+website: https://www.adobe.com/products/animate.html
+description: 2D animation and multimedia authoring tool, formerly Adobe Flash Professional, for interactive web and mobile content publishing to HTML5 Canvas, WebGL, SVG and video.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://helpx.adobe.com/animate/release-notes.html
+      updated_at: 2027-01-01
+notes: "Desktop app; animation projects are authored as local files and published to formats including HTML5 Canvas, WebGL, Flash/Adobe AIR and SVG. Formerly Adobe Flash Professional and Macromedia Flash."
+sources:
+  - url: https://www.adobe.com/products/animate.html
+    updated_at: 2027-01-01
+  - url: https://helpx.adobe.com/animate/release-notes.html
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/Adobe_Animate
+    updated_at: 2027-01-01

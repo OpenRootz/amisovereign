@@ -1,0 +1,33 @@
+id: keepassxc
+name: KeePassXC
+categories: [passwords]
+types: [password-manager]
+kind: software
+website: https://keepassxc.org/
+description: Cross-platform community-developed password manager, a port of KeePass, that stores passwords in an offline encrypted file.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: GPL-2.0-or-later
+self_hostable: true
+data_export: unknown
+related: [keepass]
+maintenance:
+  status: active
+  last_update: "2026-10"
+  sources:
+    - url: https://keepassxc.org/blog/2026-10-21-2.8.0-released/
+      updated_at: 2027-01-01
+notes: "Run by the KeePassXC Team, which names no company or other legal entity; the imprint on keepassxc.org names a private individual in Germany as the legal contact. No data is stored on remote servers. KeePassXC 2.7.9 was awarded a security visa by the French cybersecurity agency ANSSI (first-level CSPN certification). The website describes the licence as GPLv3; the COPYING file in the source repository grants GPL version 2 or, at the recipient's option, version 3."
+sources:
+  - url: https://keepassxc.org/
+    updated_at: 2027-01-01
+  - url: https://keepassxc.org/team/
+    updated_at: 2027-01-01
+  - url: https://keepassxc.org/download/
+    updated_at: 2027-01-01
+  - url: https://github.com/keepassxreboot/keepassxc
+    updated_at: 2027-01-01
+  - url: https://github.com/keepassxreboot/keepassxc/blob/develop/COPYING
+    updated_at: 2027-01-01

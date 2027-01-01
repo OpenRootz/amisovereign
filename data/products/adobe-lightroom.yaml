@@ -1,0 +1,48 @@
+id: adobe-lightroom
+name: Adobe Lightroom
+categories: [design]
+types: [graphic-design]
+kind: service
+operator: adobe
+website: https://www.adobe.com/products/photoshop-lightroom.html
+description: Cloud-centric photo editing service that stores full-resolution originals in Adobe's cloud and syncs them across desktop, mobile and web apps.
+hosting: [US, EU, JP]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Adobe's sub-processor list names AWS as a cloud hosting provider for Adobe Cloud Services including Creative Cloud; Lightroom stores photo originals in Adobe's cloud.
+    sources: [{ url: "https://www.adobe.com/privacy/sub-processors.html", updated_at: 2027-01-01 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: Adobe's sub-processor list names Microsoft Azure as a cloud hosting provider for Adobe Cloud Services including Creative Cloud; Lightroom stores photo originals in Adobe's cloud.
+    sources: [{ url: "https://www.adobe.com/privacy/sub-processors.html", updated_at: 2027-01-01 }]
+  - org: google
+    role: ai
+    data: content
+    notes: Adobe's sub-processor list names Google (Alphabet) for Lightroom; Google's Gemini and Veo models are available within Adobe Firefly.
+    sources: [{ url: "https://www.adobe.com/privacy/sub-processors.html", updated_at: 2027-01-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [adobe-lightroom-classic]
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://helpx.adobe.com/lightroom-cc/using/whats-new.html
+      updated_at: 2027-01-01
+notes: "Cloud counterpart of Lightroom Classic: Adobe's product page states that Lightroom works on desktop, mobile and web with originals located in the cloud and automatic backup, while Lightroom Classic is desktop-only with originals on the local hard drive. The Lightroom FAQ states that all full-resolution originals are uploaded to Adobe's cloud, that the Adobe ID is the key to the photos stored in the photo cloud, and that the amount of cloud storage depends on the Creative Cloud membership; originals can additionally be stored locally. Adobe's Creative Cloud hosting-locations page states that content created in Creative Cloud applications is stored in regional data stores in North America, Europe and Japan and that content created by a US user is always stored in the US data center; the page describes Creative Cloud for enterprise, names no exact countries, and no Lightroom-specific storage countries are stated in the cited sources. Adobe's sub-processor list names Google models for Lightroom and Topaz Labs models for generative upscale and sharpening in Photoshop and Lightroom."
+sources:
+  - url: https://www.adobe.com/products/photoshop-lightroom.html
+    updated_at: 2027-01-01
+  - url: https://www.adobe.com/products/photoshop-lightroom-classic.html
+    updated_at: 2027-01-01
+  - url: https://helpx.adobe.com/lightroom-cc/faq.html
+    updated_at: 2027-01-01
+  - url: https://www.adobe.com/trust/creative-cloud-hosting-locations.html
+    updated_at: 2027-01-01
+  - url: https://www.adobe.com/privacy/sub-processors.html
+    updated_at: 2027-01-01

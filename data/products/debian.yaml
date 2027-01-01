@@ -1,0 +1,29 @@
+id: debian
+name: Debian
+categories: [devices]
+types: [desktop-os]
+kind: software
+website: https://www.debian.org/
+description: Free operating system developed by the Debian Project community; the current stable release is Debian 13 (trixie).
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://www.debian.org/News/2026/20261121
+      updated_at: 2027-01-01
+notes: "Developed by the Debian Project, which names no separate legal entity as operator. debian.org states that Software in the Public Interest, Inc., a tax-exempt non-profit corporation based in the United States, holds assets in trust for Debian, receives donations on its behalf and owns the Debian trademark."
+sources:
+  - url: https://www.debian.org/
+    updated_at: 2027-01-01
+  - url: https://www.debian.org/donations
+    updated_at: 2027-01-01
+  - url: https://www.debian.org/social_contract
+    updated_at: 2027-01-01
+  - url: https://www.debian.org/intro/organization
+    updated_at: 2027-01-01

@@ -1,0 +1,31 @@
+id: artcraft-soundcraft
+name: SoundCraft
+categories: [media-software]
+types: [audio-editor]
+kind: software
+operator: learning-machines
+website: https://getartcraft.com/apps/soundcraft
+description: Open-source digital audio workstation written in pure Rust, with multitrack editing, a full mixing console, MIDI, plugin support and surround mixing.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: "MIT OR Apache-2.0"
+self_hostable: true
+data_export: open-format
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/storytold/soundcraft/releases/tag/v0.21.0-nightly.20261228.52232409745.1.g9a2368189d16
+      updated_at: 2027-01-01
+notes: "The apps page states that every Crafting App runs locally on the user's own files with no cloud round-trips. The app page offers standalone installers for macOS, Windows and Linux and a WebAssembly web build to host yourself. The repository README states SoundCraft is dual-licensed under MIT or Apache-2.0 at your option and runs natively on macOS, Windows, Linux and FreeBSD as well as in the browser. Session interchange includes Standard MIDI File import and export, MusicXML export, AAF export and OMF import; the README lists broader session interchange as still on the alpha checklist."
+sources:
+  - url: https://getartcraft.com/apps/soundcraft
+    updated_at: 2027-01-01
+  - url: https://getartcraft.com/apps
+    updated_at: 2027-01-01
+  - url: https://github.com/storytold/soundcraft
+    updated_at: 2027-01-01
+  - url: https://github.com/storytold/soundcraft/releases/tag/v0.21.0
+    updated_at: 2027-01-01

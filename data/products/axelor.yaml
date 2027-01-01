@@ -1,0 +1,33 @@
+id: axelor
+name: Axelor
+brands: [Axelor Open Suite, Axelor Business Suite]
+categories: [erp, crm]
+types: [erp, crm]
+kind: software
+operator: axelor
+website: https://axelor.com
+description: Open-core ERP/CRM and business application suite from France, installed and run by the customer; also offered as a hosted service.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: AGPL-3.0
+self_hostable: true
+data_export: unknown
+related: [axelor-cloud]
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/axelor/axelor-business-suite/releases
+      updated_at: 2027-01-01
+notes: "Axelor Open Suite is published under AGPLv3; the version 8.5 release notes state that some new features are exclusive to the commercial Axelor Business Suite sold as Pro and Enterprise plans with a commercial license. The pricing FAQ states Axelor can be deployed online, in a private cloud or entirely on the customer's own infrastructure. The homepage states users range from SMEs to large enterprises and lists CRM among the native applications. A hosted edition is also offered."
+sources:
+  - url: https://axelor.com/
+    updated_at: 2027-01-01
+  - url: https://axelor.com/licence-agpl/
+    updated_at: 2027-01-01
+  - url: https://axelor.com/pricing/
+    updated_at: 2027-01-01
+  - url: https://axelor.com/release-of-the-new-version-8-5-of-axelor-open-suite/
+    updated_at: 2027-01-01

@@ -1,0 +1,24 @@
+id: home-assistant-link
+name: Home Assistant Link
+brands: [Home Assistant Cloud]
+categories: [smart-home]
+types: [smart-home-platform]
+kind: service
+operator: nabu-casa
+website: https://www.nabucasa.com/link/
+description: Paid subscription from Nabu Casa, formerly Home Assistant Cloud, that adds remote access, offsite backups and voice control to a self-hosted Home Assistant.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [home-assistant]
+notes: "Subscription service by Nabu Casa, Inc.; its page states that Home Assistant Cloud is now called Link, same service. Listed benefits: remote access, offsite backups, voice control with Alexa and Google Home, voice processing (STT/TTS), better media streaming and dedicated support. The privacy policy says personal information is not stored on Nabu Casa servers unless required for the ongoing operation of a service, and names no storage location and no sub-processors."
+sources:
+  - url: https://www.nabucasa.com/link/
+    updated_at: 2027-01-01
+  - url: https://www.nabucasa.com/privacy-policy/
+    updated_at: 2027-01-01
+  - url: https://www.nabucasa.com/terms-of-service/
+    updated_at: 2027-01-01

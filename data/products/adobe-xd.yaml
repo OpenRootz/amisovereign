@@ -1,0 +1,32 @@
+id: adobe-xd
+name: Adobe XD
+categories: [design]
+types: [ui-design]
+kind: software
+operator: adobe
+website: https://www.adobe.com/products/xd.html
+description: Vector-based interface design and prototyping tool for web and mobile apps, with cloud documents, coediting and shareable prototype links.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-05"
+  sources:
+    - url: https://helpx.adobe.com/xd/desktop/introduction/whats-new.html
+      updated_at: 2027-01-01
+    - url: https://helpx.adobe.com/xd/desktop/introduction/faq.html
+      updated_at: 2027-01-01
+notes: "Desktop app; Adobe's FAQ states that an internet connection and Adobe ID may be required to activate and use the product. Cloud documents, coediting and shareable prototype links use Adobe's cloud services; Adobe's privacy policy names the US and India as the main locations where it processes personal information, and storage countries for XD cloud documents are not stated per app. Adobe's FAQ states that XD continues to be in maintenance mode: Adobe is not investing in ongoing development or shipping new features, but continues to support existing customers by addressing bugs and security or privacy needs, and will give significant notice before ending support. The newest documented update is May 2026 (version 61, bug fixes and minor workflow improvements); the last feature release listed is June 2023 (version 57). Adobe's XD product page now redirects to the XD help center."
+sources:
+  - url: https://helpx.adobe.com/xd/desktop/introduction/whats-new.html
+    updated_at: 2027-01-01
+  - url: https://helpx.adobe.com/xd/desktop/introduction/faq.html
+    updated_at: 2027-01-01
+  - url: https://helpx.adobe.com/xd/desktop.html
+    updated_at: 2027-01-01
+  - url: https://www.adobe.com/privacy/policy.html
+    updated_at: 2027-01-01

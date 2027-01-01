@@ -1,0 +1,31 @@
+id: vlc
+name: VLC media player
+categories: [media-software]
+types: [media-player]
+kind: software
+operator: videolan
+website: https://www.videolan.org/vlc/
+description: Free and open source cross-platform media player and framework that plays most multimedia files, discs and streaming protocols.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: GPL-2.0-or-later
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-09"
+  sources:
+    - url: https://www.videolan.org/vlc/releases/3.0.24.html
+      updated_at: 2027-01-01
+    - url: https://www.videolan.org/news.html
+      updated_at: 2027-01-01
+notes: "The VideoLAN legal page states VideoLAN is a non-profit association governed by the French law of 1 July 1901 and domiciled in France. The VLC page states the player is completely free, with no spyware, no ads and no user tracking. The application is licensed under the GNU GPL version 2 or later; some libraries are under LGPL-2.1-or-later (per Wikipedia)."
+sources:
+  - url: https://www.videolan.org/vlc/
+    updated_at: 2027-01-01
+  - url: https://www.videolan.org/legal.html
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/VLC_media_player
+    updated_at: 2027-01-01

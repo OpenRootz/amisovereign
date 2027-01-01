@@ -1,0 +1,31 @@
+id: artcraft-photocraft
+name: PhotoCraft
+categories: [design]
+types: [graphic-design]
+kind: software
+operator: learning-machines
+website: https://getartcraft.com/apps/photocraft
+description: Open-source native image editor written in Rust, with layers, masks, adjustment layers, layer styles and PSD/PSB document support, running fully on the user's device.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT OR Apache-2.0
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/storytold/photocraft/releases/tag/v0.25.0
+      updated_at: 2027-01-01
+notes: "Native app written in Rust for macOS, Windows and Linux, with a WebAssembly web build offered to host yourself; the app page describes it as open source, offline and early alpha. Layered PSD and PSB documents open and save locally, and selection tools run on the user's machine. Distributed via the ArtCraft Launcher, which installs and updates the apps, or as standalone installers; release artifacts are published on the GitHub repository, which states the licence as MIT OR Apache-2.0."
+sources:
+  - url: https://getartcraft.com/apps/photocraft
+    updated_at: 2027-01-01
+  - url: https://getartcraft.com/apps
+    updated_at: 2027-01-01
+  - url: https://github.com/storytold/photocraft
+    updated_at: 2027-01-01
+  - url: https://github.com/storytold/photocraft/releases/tag/v0.25.0
+    updated_at: 2027-01-01

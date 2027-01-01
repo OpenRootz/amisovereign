@@ -1,0 +1,33 @@
+id: artcraft-vectorcraft
+name: VectorCraft
+categories: [design]
+types: [graphic-design]
+kind: software
+operator: learning-machines
+website: https://getartcraft.com/apps/vectorcraft
+description: Open-source native vector illustration app written in Rust, with pen and shape tools, curve booleans, live editable effects and image tracing, plus an MCP server that exposes every command to an AI agent.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT OR Apache-2.0
+self_hostable: true
+data_export: open-format
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/storytold/vectorcraft/releases/tag/v0.27.0-nightly.20261231.52917714754.1.gcdb62f3b4cd0
+      updated_at: 2027-01-01
+    - url: https://github.com/storytold/vectorcraft/releases/tag/v0.27.0
+      updated_at: 2027-01-01
+notes: "Native app written in Rust for macOS, Windows and Linux, with a WebAssembly web build offered to host yourself; the app page lists it as in development. Documents use a native JSON format with SVG and PDF import and export and PNG, JPEG and WebP output. Every menu item, tool, panel and dialog is a command exposed through a CLI, a JSON control channel and an MCP server that hands them to the user's own AI agent; no ArtCraft server is involved. Distributed via the ArtCraft Launcher or standalone installers; the GitHub repository states the licence as MIT OR Apache-2.0. The newest tagged build is a nightly pre-release from 2026-12-31; the newest stable release is v0.27.0 from 2026-12-21."
+sources:
+  - url: https://getartcraft.com/apps/vectorcraft
+    updated_at: 2027-01-01
+  - url: https://getartcraft.com/apps
+    updated_at: 2027-01-01
+  - url: https://github.com/storytold/vectorcraft
+    updated_at: 2027-01-01
+  - url: https://github.com/storytold/vectorcraft/releases/tag/v0.27.0
+    updated_at: 2027-01-01

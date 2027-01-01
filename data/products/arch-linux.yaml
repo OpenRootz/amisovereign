@@ -1,0 +1,31 @@
+id: arch-linux
+name: Arch Linux
+categories: [devices]
+types: [desktop-os]
+kind: software
+website: https://archlinux.org/
+description: Independently developed rolling-release Linux distribution for x86-64 built around the Pacman package manager.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2027-01"
+  sources:
+    - url: https://archlinux.org/download/
+      updated_at: 2027-01-01
+notes: "Developed by the Arch Linux Team, which the terms of service and privacy policy name as the operator of the archlinux.org website without naming a legal entity. The donate page states that Arch Linux is a member project of Software in the Public Interest, Inc., a non-profit corporation that accepts donations on its behalf."
+sources:
+  - url: https://archlinux.org/
+    updated_at: 2027-01-01
+  - url: https://archlinux.org/about/
+    updated_at: 2027-01-01
+  - url: https://archlinux.org/donate/
+    updated_at: 2027-01-01
+  - url: https://terms.archlinux.org/docs/terms-of-service/
+    updated_at: 2027-01-01
+  - url: https://terms.archlinux.org/docs/privacy-policy/
+    updated_at: 2027-01-01

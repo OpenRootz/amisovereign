@@ -1,0 +1,34 @@
+id: home-assistant
+name: Home Assistant
+categories: [smart-home]
+types: [smart-home-platform]
+kind: software
+operator: open-home-foundation
+website: https://www.home-assistant.io/
+description: Open-source home automation hub that runs locally on the user's own hardware.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: Apache-2.0
+self_hostable: true
+data_export: unknown
+related: [home-assistant-link]
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://www.home-assistant.io/
+      updated_at: 2027-01-01
+    - url: https://github.com/home-assistant/core
+      updated_at: 2027-01-01
+notes: "Runs locally on the user's own hardware; the homepage describes open source home automation that puts local control and privacy first, with monthly releases (2026.12 on December 2, 2026). The project is owned by the Open Home Foundation, a Swiss non-profit foundation; Nabu Casa, Inc. (US) is the official provider of Home Assistant products and services and funds development with the majority of its profits. The core repository is licensed Apache-2.0."
+sources:
+  - url: https://www.home-assistant.io/
+    updated_at: 2027-01-01
+  - url: https://github.com/home-assistant/core
+    updated_at: 2027-01-01
+  - url: https://www.nabucasa.com/about-us/
+    updated_at: 2027-01-01
+  - url: https://www.openhomefoundation.org/
+    updated_at: 2027-01-01

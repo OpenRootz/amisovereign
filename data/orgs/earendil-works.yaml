@@ -1,0 +1,22 @@
+id: earendil-works
+name: Earendil Works GmbH
+aliases: [Earendil Works Co.]
+country: AT
+kind: company
+owners:
+  - org: earendil
+    share: "100%"
+    sources:
+      - url: https://www.evi.gv.at/f/664441w
+        updated_at: 2027-01-01
+website: https://github.com/earendil-works
+notes: "Austrian GmbH registered in the Firmenbuch (FN 664441w, seat Vienna, registered 2025-10-25, share capital EUR 10,000) for the development and distribution of software; sole shareholder Earendil Inc. Named in the pi.dev privacy policy (as 'Earendil Works Co.') as the Earendil Inc. subsidiary that helps develop Pi and operates certain services and integrations. The GitHub organization earendil-works publishes the Pi source code, and the npm packages are published under the @earendil-works scope."
+sources:
+  - url: https://www.evi.gv.at/f/664441w
+    updated_at: 2027-01-01
+  - url: https://pi.dev/privacy
+    updated_at: 2027-01-01
+  - url: https://github.com/earendil-works
+    updated_at: 2027-01-01
+  - url: https://pi.dev/changelog/2026/5/7/pi-has-a-new-home
+    updated_at: 2027-01-01

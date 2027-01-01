@@ -1,0 +1,83 @@
+id: artcraft-studio
+name: ArtCraft Studio
+categories: [ai]
+types: [ai-media]
+kind: service
+operator: learning-machines
+website: https://getartcraft.com/studio
+description: "Generative AI app for images, video, audio and 3D that renders scenes the user composes on a 2D canvas or 3D stage with third-party models; offered as a desktop app for Windows, macOS and Linux and as a web app."
+hosting: []
+dependencies:
+  - org: google
+    role: ai
+    data: content
+    notes: "Nano Banana image and Veo video models are offered through the ArtCraft account, and sign-in can use a Google account."
+    sources:
+      - url: https://craft.wiki/apps/artcraft-studio/overview/
+        updated_at: 2027-01-01
+      - url: https://craft.wiki/apps/artcraft-studio/getting-started/
+        updated_at: 2027-01-01
+  - org: openai
+    role: ai
+    data: content
+    notes: "GPT Image and Sora models are offered through the ArtCraft account."
+    sources:
+      - url: https://craft.wiki/apps/artcraft-studio/overview/
+        updated_at: 2027-01-01
+      - url: https://getartcraft.com/faq/models-supported
+        updated_at: 2027-01-01
+  - org: bytedance
+    role: ai
+    data: content
+    notes: "Seedream image and Seedance video models are offered through the ArtCraft account."
+    sources:
+      - url: https://craft.wiki/apps/artcraft-studio/overview/
+        updated_at: 2027-01-01
+  - org: kuaishou
+    role: ai
+    data: content
+    notes: "Kling video models are offered through the ArtCraft account."
+    sources:
+      - url: https://craft.wiki/apps/artcraft-studio/overview/
+        updated_at: 2027-01-01
+  - org: cloudflare
+    role: hosting
+    data: content
+    notes: "The services README names S3-compatible storage / R2 for uploaded media and generated assets, and CDN URLs for delivering media to clients."
+    sources:
+      - url: https://github.com/storytold/artcraft-services
+        updated_at: 2027-01-01
+encryption: unknown
+open_source: clients
+self_hostable: false
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://github.com/storytold/artcraft/releases/tag/artcraft-v0.41.1
+      updated_at: 2027-01-01
+notes: "One product offered two ways: a desktop app for Windows, macOS and Linux and a web app at app.getartcraft.com, both using the same ArtCraft account. The official documentation states that it needs an internet connection and an ArtCraft account, that the AI models run online rather than on the user's computer, and that everything generated or uploaded is kept in My Library; the troubleshooting guide states the app cannot do anything without an internet connection. Generation requests go through the hosted API at api.storyteller.ai to third-party generation providers, with accounts, media metadata and jobs in MySQL and uploaded media and generated assets in S3-compatible/R2 object storage; no storage region or country is named in the cited sources. The desktop and web client code is on GitHub under MIT OR Apache-2.0; the backend repository is under a separate custom source-available licence, marked as work in progress, that restricts commercial use and competing products. The backend repository documents a Docker Compose setup that runs only the HTTP API together with MySQL, Redis, Elasticsearch and S3-compatible storage; its stated limitations are that background workers are not started and that features calling a third-party provider work only after a real key for that provider is added, so a complete self-hosted Studio is not documented. The documentation also names FLUX, Suno and Hunyuan 3D models, direct integrations with Fal, Grok, Midjourney, Sora and WorldLabs, and the option to connect your own Grok and Midjourney accounts."
+sources:
+  - url: https://getartcraft.com/studio
+    updated_at: 2027-01-01
+  - url: https://getartcraft.com/download
+    updated_at: 2027-01-01
+  - url: https://craft.wiki/apps/artcraft-studio/overview/
+    updated_at: 2027-01-01
+  - url: https://craft.wiki/apps/artcraft-studio/troubleshooting/
+    updated_at: 2027-01-01
+  - url: https://github.com/storytold/artcraft/blob/main/NOTICE
+    updated_at: 2027-01-01
+  - url: https://github.com/storytold/artcraft-services
+    updated_at: 2027-01-01
+  - url: https://github.com/storytold/artcraft-services/blob/main/LICENSE.md
+    updated_at: 2027-01-01
+  - url: https://github.com/storytold/artcraft-services/tree/main/build/selfhost
+    updated_at: 2027-01-01
+  - url: https://github.com/storytold/artcraft/blob/main/packaging/linux/ai.artcraft.app.metainfo.xml
+    updated_at: 2027-01-01
+  - url: https://getartcraft.com/faq/models-supported
+    updated_at: 2027-01-01
+  - url: https://github.com/storytold/artcraft/releases/tag/artcraft-v0.41.1
+    updated_at: 2027-01-01

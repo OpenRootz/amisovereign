@@ -1,0 +1,28 @@
+id: adobe-fresco
+name: Adobe Fresco
+categories: [design]
+types: [graphic-design]
+kind: software
+operator: adobe
+website: https://www.adobe.com/products/fresco.html
+description: Drawing and painting app with thousands of raster, vector and live brushes for iPad, iPhone and Windows.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://helpx.adobe.com/fresco/release-notes.html
+      updated_at: 2027-01-01
+notes: "Installed app for iPad, iPhone and Windows. Documents sync automatically through Creative Cloud and brushes can be saved to Creative Cloud libraries, so synced content is stored on Adobe's servers. Adobe's privacy policy names the US and India as the main locations where it processes personal information; storage countries for this app's synced content are not stated per app."
+sources:
+  - url: https://www.adobe.com/products/fresco.html
+    updated_at: 2027-01-01
+  - url: https://helpx.adobe.com/fresco/release-notes.html
+    updated_at: 2027-01-01
+  - url: https://www.adobe.com/privacy/policy.html
+    updated_at: 2027-01-01

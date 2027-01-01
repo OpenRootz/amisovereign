@@ -1,0 +1,27 @@
+id: adobe-media-encoder
+name: Adobe Media Encoder
+categories: [media-software]
+kind: software
+operator: adobe
+website: https://www.adobe.com/products/media-encoder.html
+description: Desktop encoding and transcoding companion application for ingesting, transcoding and exporting video and audio files.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://helpx.adobe.com/media-encoder/using/whats-new.html
+      updated_at: 2027-01-01
+notes: "Desktop application for Windows and macOS; the system requirements page states that an internet connection, Adobe ID and acceptance of the licence agreement are required to activate and use it. The product page describes it as a companion application for ingest, transcoding, proxy creation, watch folders and destination publishing, with tight integration with Adobe Premiere and After Effects; these encoding workflows run on the user's machine. No cloud storage locations are stated for this app in the cited sources."
+sources:
+  - url: https://www.adobe.com/products/media-encoder.html
+    updated_at: 2027-01-01
+  - url: https://helpx.adobe.com/media-encoder/system-requirements.html
+    updated_at: 2027-01-01
+  - url: https://www.adobe.com/privacy/policy.html
+    updated_at: 2027-01-01

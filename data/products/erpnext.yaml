@@ -1,0 +1,30 @@
+id: erpnext
+name: ERPNext
+categories: [erp, crm, ecommerce]
+types: [erp, crm, online-shop]
+kind: software
+operator: frappe
+website: https://erpnext.com
+description: Open-source ERP with accounting, CRM, sales, purchasing, inventory, manufacturing and e-commerce modules, built on the Frappe framework.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: GPL-3.0
+self_hostable: true
+data_export: unknown
+related: [frappe-cloud]
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/frappe/erpnext/releases
+      updated_at: 2027-01-01
+notes: "Released under the GNU General Public License v3.0; the GitHub repository detects the GNU General Public License v3.0. Developed by Frappe Technologies Pvt. Ltd. (India). Also offered as a hosted service on Frappe Cloud."
+sources:
+  - url: https://en.wikipedia.org/wiki/ERPNext
+    updated_at: 2027-01-01
+  - url: https://github.com/frappe/erpnext
+    updated_at: 2027-01-01
+  - url: https://docs.frappe.io/legal/policies/privacy-policy
+    updated_at: 2027-01-01

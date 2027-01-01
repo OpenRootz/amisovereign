@@ -1,0 +1,28 @@
+id: adobe-indesign
+name: Adobe InDesign
+categories: [design]
+types: [graphic-design]
+kind: software
+operator: adobe
+website: https://www.adobe.com/products/indesign.html
+description: Desktop publishing and layout application for printed and digital documents such as books, brochures, magazines and flyers.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://community.adobe.com/announcements-670/indesign-22-0-is-here-ai-assistant-check-document-flex-layout-upgrades-and-native-windows-arm-1646117
+      updated_at: 2027-01-01
+    - url: https://blog.adobe.com/en/publish/2026/11/10/explore-new-ways-create-across-creative-cloud-adobe-firefly-while-advancing-craft-precision-choice-control
+      updated_at: 2027-01-01
+notes: "Desktop application that runs locally after sign-in with an Adobe account; Adobe's General Terms of Use state that the software is licensed, not sold. Optional cloud features use Adobe's servers: co-editing (public beta) lets multiple designers work on the same layout in real time, and an AI Assistant (beta) executes multi-step tasks in the app. InDesign 22.0 was released as part of the MAX 2026 release. Storage locations for these cloud features are not specified per app in the cited sources."
+sources:
+  - url: https://www.adobe.com/products/indesign.html
+    updated_at: 2027-01-01
+  - url: https://www.adobe.com/legal/terms.html
+    updated_at: 2027-01-01

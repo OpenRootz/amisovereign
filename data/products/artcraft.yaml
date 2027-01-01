@@ -1,0 +1,24 @@
+id: artcraft
+name: ArtCraft
+brands: [Crafting Apps, Craft Apps]
+categories: [design, office, media-software, construction, developer]
+kind: software
+operator: learning-machines
+website: https://getartcraft.com
+description: "Collection of eighteen open-source native desktop apps (the Crafting Apps) written in Rust for macOS, Windows and Linux, spanning image editing, vector illustration, video, audio, PDFs, page layout, presentations, spreadsheets, CAD and more."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+self_hostable: true
+data_export: unknown
+notes: "The official site describes the Crafting Apps as native Rust apps for macOS, Windows and Linux that run locally on the user's own files with no cloud round-trips, several also compiled to WebAssembly to run in a browser, and states that every line is on GitHub under permissive licenses. They are distributed through the ArtCraft Launcher, which installs and updates the Crafting Apps but not ArtCraft Studio, or as standalone installers on each app page. The same team also offers ArtCraft Studio, a separate account-based generative AI app whose models run online."
+sources:
+  - url: https://getartcraft.com/
+    updated_at: 2027-01-01
+  - url: https://getartcraft.com/apps
+    updated_at: 2027-01-01
+  - url: https://getartcraft.com/studio
+    updated_at: 2027-01-01
+  - url: https://craft.wiki/apps/artcraft-studio/install-update/
+    updated_at: 2027-01-01

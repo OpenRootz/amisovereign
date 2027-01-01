@@ -1,0 +1,33 @@
+id: erp5
+name: ERP5
+categories: [erp]
+types: [erp-enterprise]
+kind: software
+operator: nexedi
+website: https://www.erp5.com
+description: Open-source ERP developed by Nexedi.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: GPL-3.0-or-later
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://lab.nexedi.com/nexedi/erp5
+      updated_at: 2027-01-01
+notes: "The homepage states ERP5 is adopted worldwide by banks, governments and corporations for scalable mission-critical applications. The Nexedi Stack licence is GPLv3 or later with an additional permission to link and combine it with other free or open-source software; the ERP5 legal page states ERP5 programmes are licensed under the GPL. The release page lists ERP5 5.5 (2014) as the latest stable download, while development continues on the master branch of the GitLab repository."
+sources:
+  - url: https://www.erp5.com/
+    updated_at: 2027-01-01
+  - url: https://www.erp5.com/NXD-License.FreeSoftware
+    updated_at: 2027-01-01
+  - url: https://www.erp5.com/erp5-legal
+    updated_at: 2027-01-01
+  - url: https://www.erp5.com/release
+    updated_at: 2027-01-01
+  - url: https://www.nexedi.com/licensing
+    updated_at: 2027-01-01

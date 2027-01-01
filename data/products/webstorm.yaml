@@ -1,0 +1,36 @@
+id: webstorm
+name: WebStorm
+categories: [developer]
+types: [code-editor]
+kind: software
+operator: jetbrains
+website: https://www.jetbrains.com/webstorm/
+description: JavaScript and TypeScript IDE by JetBrains with built-in support for AI coding agents.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://www.jetbrains.com/webstorm/download/
+      updated_at: 2027-01-01
+notes: "Commercial IDE; no open-source edition of WebStorm is offered. JetBrains IDEs are built on the IntelliJ Platform, whose core JetBrains released under Apache License 2.0. Runs locally on Windows, macOS and Linux; activation via JetBrains Account, activation code (offline activation) or Floating License Server, with a free non-commercial licence and a 30-day trial. Data sharing is disabled by default in release builds except automatic error reporting; EAP builds share data by default, and non-commercial licences carry a mandatory, non-configurable data-sharing consent. AI agent features can send code to the configured agent or provider."
+sources:
+  - url: https://www.jetbrains.com/webstorm/
+    updated_at: 2027-01-01
+  - url: https://www.jetbrains.com/webstorm/download/
+    updated_at: 2027-01-01
+  - url: https://www.jetbrains.com/help/webstorm/register.html
+    updated_at: 2027-01-01
+  - url: https://www.jetbrains.com/help/webstorm/settings-usage-statistics.html
+    updated_at: 2027-01-01
+  - url: https://www.jetbrains.com/legal/docs/terms/product_data_collection/
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/JetBrains
+    updated_at: 2027-01-01
+  - url: https://github.com/JetBrains/intellij-community
+    updated_at: 2027-01-01

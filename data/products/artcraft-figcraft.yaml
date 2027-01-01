@@ -1,0 +1,33 @@
+id: artcraft-figcraft
+name: FigCraft
+categories: [design]
+types: [ui-design]
+kind: software
+operator: learning-machines
+website: https://getartcraft.com/apps/figcraft
+description: Open-source interface design and prototyping app written in Rust, with auto layout, components and variants, vector networks, styles, variables and prototypes, running offline on the user's device.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT OR Apache-2.0
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2027-01"
+  sources:
+    - url: https://github.com/storytold/figcraft/releases/tag/v0.21.0-nightly.20270101.53076743110.1.gef4bc8ec0715
+      updated_at: 2027-01-01
+    - url: https://github.com/storytold/figcraft/releases/tag/v0.21.0
+      updated_at: 2027-01-01
+notes: "Native app written in Rust for macOS, Windows and Linux, with a WebAssembly web build offered to host yourself; the app page lists it as early alpha and states no account and no telemetry, and that it works offline. Optional live collaboration lets a user host the open file from the app or from a server of their own and share an invite link, with changes syncing live between participants; no ArtCraft collaboration server is described. Every menu item, tool and gesture runs one of 400+ commands exposed via a CLI, a JSON control channel and an MCP server. Distributed via the ArtCraft Launcher or standalone installers; the GitHub repository states the licence as MIT OR Apache-2.0. The newest tagged build is a nightly pre-release from 2027-01-01; the newest stable release is v0.21.0 from 2026-12-16."
+sources:
+  - url: https://getartcraft.com/apps/figcraft
+    updated_at: 2027-01-01
+  - url: https://getartcraft.com/apps
+    updated_at: 2027-01-01
+  - url: https://github.com/storytold/figcraft
+    updated_at: 2027-01-01
+  - url: https://github.com/storytold/figcraft/releases/tag/v0.21.0
+    updated_at: 2027-01-01

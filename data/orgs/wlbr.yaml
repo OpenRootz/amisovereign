@@ -1,0 +1,11 @@
+id: wlbr
+name: WLBR
+country: FR
+kind: nonprofit
+website: https://www.gimp.org
+notes: "French non-profit association (association loi 1901, RNA W262008434) announced by the GIMP team on 2026-12-22 as its own non-profit organization; the GIMP About page calls it the project's main organization, specially dedicated to GIMP. The GNOME Foundation (US 501(c)(3)) remains a second fiscal host for donations."
+sources:
+  - url: https://www.gimp.org/about/
+    updated_at: 2027-01-01
+  - url: https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/
+    updated_at: 2027-01-01

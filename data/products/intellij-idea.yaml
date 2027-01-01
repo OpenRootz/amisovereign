@@ -1,0 +1,37 @@
+id: intellij-idea
+name: IntelliJ IDEA
+categories: [developer]
+types: [code-editor]
+kind: software
+operator: jetbrains
+website: https://www.jetbrains.com/idea/
+description: Java and Kotlin IDE by JetBrains; the core feature set is free and advanced functionality is unlocked by an Ultimate subscription.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: Apache-2.0
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://www.jetbrains.com/idea/download/
+      updated_at: 2027-01-01
+notes: "Open-core: the download page describes a single unified installer that replaces the separate Community Edition and Ultimate downloads; core Java and Kotlin features are free and advanced functionality is unlocked through an Ultimate subscription. The Community Edition code and the IntelliJ Platform core are open source under Apache License 2.0, with some bundled plugins under proprietary licences (Wikipedia). Runs locally on Windows, macOS and Linux; activation via JetBrains Account, activation code or license server, and after the 30-day Ultimate trial the free feature set remains. Data sharing is disabled by default in release builds except automatic error reporting, and data collection cannot be enabled without an Ultimate subscription."
+sources:
+  - url: https://www.jetbrains.com/idea/
+    updated_at: 2027-01-01
+  - url: https://www.jetbrains.com/idea/download/
+    updated_at: 2027-01-01
+  - url: https://www.jetbrains.com/help/idea/register.html
+    updated_at: 2027-01-01
+  - url: https://www.jetbrains.com/help/idea/settings-usage-statistics.html
+    updated_at: 2027-01-01
+  - url: https://www.jetbrains.com/legal/docs/terms/product_data_collection/
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/IntelliJ_IDEA
+    updated_at: 2027-01-01
+  - url: https://github.com/JetBrains/intellij-community
+    updated_at: 2027-01-01

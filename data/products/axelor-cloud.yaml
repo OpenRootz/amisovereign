@@ -1,0 +1,52 @@
+id: axelor-cloud
+name: Axelor Cloud
+brands: [Axelor Open Suite, Axelor Business Suite]
+categories: [erp, crm]
+types: [erp, crm]
+kind: service
+operator: axelor
+website: https://axelor.com
+description: Axelor's hosted SaaS offering, sold as the Pro and Enterprise subscription plans and run by Axelor SAS on AWS and OVHcloud infrastructure in Europe.
+hosting: [FR, EU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Hosted cloud services are located within the AWS Europe Region (country not named); Amazon Aurora databases with AWS Backup snapshots retained up to twelve months."
+    sources:
+      - url: https://axelor.com/data-security-and-processing-policy/
+        updated_at: 2027-01-01
+  - org: ovhcloud
+    role: hosting
+    data: content
+    notes: "Dedicated server infrastructure in OVHcloud data centers in France (Gravelines, Roubaix, Strasbourg); backups stored on an isolated server in a geographically separate data center."
+    sources:
+      - url: https://axelor.com/data-security-and-processing-policy/
+        updated_at: 2027-01-01
+  - org: datadog
+    role: other
+    data: metadata
+    notes: "Named for real-time monitoring telemetry of servers and applications."
+    sources:
+      - url: https://axelor.com/data-security-and-processing-policy/
+        updated_at: 2027-01-01
+encryption: at-rest
+open_source: open-core
+license: AGPL-3.0
+self_hostable: false
+data_export: unknown
+related: [axelor]
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/axelor/axelor-business-suite/releases
+      updated_at: 2027-01-01
+notes: "The data security and processing policy states that SaaS hosting runs on AWS (Europe Region, country not named) and on OVHcloud data centers in France (Gravelines, Roubaix, Strasbourg). The privacy policy says that for customers who subscribe to a hosting offer Axelor acts as data processor. The site gives the hosted offering no separate brand name; it is sold as the Pro and Enterprise subscription plans."
+sources:
+  - url: https://axelor.com/data-security-and-processing-policy/
+    updated_at: 2027-01-01
+  - url: https://axelor.com/privacy-policy/
+    updated_at: 2027-01-01
+  - url: https://axelor.com/pricing/
+    updated_at: 2027-01-01

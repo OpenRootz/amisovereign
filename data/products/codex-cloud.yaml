@@ -1,0 +1,35 @@
+id: codex-cloud
+name: Codex Cloud
+categories: [developer]
+types: [ai-coding-agent]
+kind: service
+operator: openai
+website: https://openai.com/codex/
+description: "Hosted Codex tasks: OpenAI runs coding agents in cloud environments connected to the user's repositories, and tasks keep running while the user's computer is off."
+hosting: [US]
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [codex]
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://learn.chatgpt.com/docs/changelog
+      updated_at: 2027-01-01
+notes: "Codex Cloud requires signing in with a ChatGPT account; each task gets its own cloud workspace and can check out repositories available through the connected GitHub or GitLab account. OpenAI's docs list Codex Cloud as not open source. The privacy policy says personal data is processed and stored in OpenAI's facilities and servers in the United States, or in countries or territories where its affiliates, partners, vendors and service providers are located (no other country is named), and offers data controls: choosing whether Content is used to train models, exporting data, and deleting chats or the account. The security page says content is encrypted at rest and in transit, and that OpenAI does not train its models on business customers' data by default. Codex is included in the ChatGPT Plus, Pro and Business plans."
+sources:
+  - url: https://openai.com/codex/
+    updated_at: 2027-01-01
+  - url: https://learn.chatgpt.com/docs/cloud
+    updated_at: 2027-01-01
+  - url: https://learn.chatgpt.com/docs/auth
+    updated_at: 2027-01-01
+  - url: https://learn.chatgpt.com/docs/open-source
+    updated_at: 2027-01-01
+  - url: https://openai.com/policies/privacy-policy/
+    updated_at: 2027-01-01
+  - url: https://openai.com/security-and-privacy/
+    updated_at: 2027-01-01

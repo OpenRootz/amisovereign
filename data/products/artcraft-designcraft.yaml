@@ -1,0 +1,33 @@
+id: artcraft-designcraft
+name: DesignCraft
+categories: [design]
+types: [graphic-design]
+kind: software
+operator: learning-machines
+website: https://getartcraft.com/apps/designcraft
+description: Open-source page layout and publishing app written in Rust, with spreads, threaded text stories, a Knuth-Plass paragraph composer and print-ready PDF output with CMYK, spot colors and PDF/A.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT OR Apache-2.0
+self_hostable: true
+data_export: open-format
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/storytold/designcraft/releases/tag/v0.23.0-nightly.20261227.52039149423.1.gcde67fbbbfc2
+      updated_at: 2027-01-01
+    - url: https://github.com/storytold/designcraft/releases/tag/v0.23.0
+      updated_at: 2027-01-01
+notes: "Native app written in Rust for macOS, Windows and Linux, with a WebAssembly web build offered to host yourself; the app page lists it as in development and states no licence server and no telemetry. Layout and PDF export run locally; formats include a documented native format, PNG export, layout interchange import and export, and print-ready PDF. Every menu item, tool, panel and dialog can be driven over a JSON control channel and an MCP server for the user's own AI agent. Distributed via the ArtCraft Launcher or standalone installers; the GitHub repository states the licence as MIT OR Apache-2.0. The newest tagged build is a nightly pre-release from 2026-12-27; the newest stable release is v0.23.0 from 2026-12-20."
+sources:
+  - url: https://getartcraft.com/apps/designcraft
+    updated_at: 2027-01-01
+  - url: https://getartcraft.com/apps
+    updated_at: 2027-01-01
+  - url: https://github.com/storytold/designcraft
+    updated_at: 2027-01-01
+  - url: https://github.com/storytold/designcraft/releases/tag/v0.23.0
+    updated_at: 2027-01-01
