@@ -1,0 +1,45 @@
+id: fillout
+name: Fillout
+categories: [forms]
+types: [form-builder]
+kind: service
+operator: fillout
+website: https://www.fillout.com
+description: No-code online form builder with logic, scheduling and integrations.
+hosting: [US, EU]
+hosting_mode: customer-choice
+dependencies:
+  - org: render
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.fillout.com/help/subprocessors", updated_at: 2027-01-01 }]
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.fillout.com/help/subprocessors", updated_at: 2027-01-01 }]
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources: [{ url: "https://www.fillout.com/help/subprocessors", updated_at: 2027-01-01 }]
+  - org: postmark
+    role: email-delivery
+    data: content
+    sources: [{ url: "https://www.fillout.com/help/subprocessors", updated_at: 2027-01-01 }]
+  - org: openai
+    role: ai
+    data: content
+    sources: [{ url: "https://www.fillout.com/help/subprocessors", updated_at: 2027-01-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Data is stored in the United States; EU hosting is available on request or with enterprise plans. The maker also trades as Zite."
+sources:
+  - url: https://www.fillout.com/terms
+    updated_at: 2027-01-01
+  - url: https://www.fillout.com/privacy
+    updated_at: 2027-01-01
+  - url: https://www.fillout.com/help/security
+    updated_at: 2027-01-01
+  - url: https://www.fillout.com/help/subprocessors
+    updated_at: 2027-01-01

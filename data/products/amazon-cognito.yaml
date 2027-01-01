@@ -1,0 +1,25 @@
+id: amazon-cognito
+name: Amazon Cognito
+categories: [identity]
+types: [login-sso]
+kind: service
+operator: aws
+website: https://aws.amazon.com/cognito/
+description: Customer sign-up, sign-in and access management service of Amazon Web Services.
+hosting: [US, CA, MX, BR, IE, GB, FR, DE, CH, IT, ES, SE, IL, AE, BH, ZA, IN, HK, TW, JP, KR, SG, ID, MY, TH, AU, NZ]
+hosting_mode: customer-choice
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Each user pool stores user profile data only in the AWS Region where it is created; optional features can send data to other Regions. The AWS contracting company depends on the account country.
+sources:
+  - url: https://docs.aws.amazon.com/cognito/latest/developerguide/security-cognito-regional-data-considerations.html
+    updated_at: 2027-01-01
+  - url: https://docs.aws.amazon.com/general/latest/gr/cognito.html
+    updated_at: 2027-01-01
+  - url: https://docs.aws.amazon.com/cognito/latest/developerguide/data-protection.html
+    updated_at: 2027-01-01
+  - url: https://aws.amazon.com/agreement/
+    updated_at: 2027-01-01

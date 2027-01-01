@@ -1,0 +1,14 @@
+id: idnow
+name: IDnow GmbH
+country: DE
+kind: company
+owners:
+  - org: corsair-capital
+    share: "majority"
+website: https://idnow.io
+notes: Based in Munich. Corsair Capital announced in March 2025 that it would acquire a majority stake from existing shareholders.
+sources:
+  - url: https://idnow.io/legal-notice/
+    updated_at: 2027-01-01
+  - url: https://idnow.io/insights/pr/idnow-announces-strategic-majority-investment-from-corsair-capital/
+    updated_at: 2027-01-01

@@ -1,0 +1,51 @@
+id: backblaze
+name: Backblaze
+brands: [Backblaze Computer Backup, Backblaze Personal Backup, Backblaze Business Backup]
+categories: [cloud-storage]
+types: [backup]
+kind: service
+operator: backblaze
+website: https://www.backblaze.com
+description: Online backup service for Mac and Windows computers.
+hosting: [US, CA, NL]
+hosting_mode: customer-choice
+dependencies:
+  - org: coresite
+    role: hosting
+    data: content
+    notes: Data centre for the US-East region.
+    sources: [{ url: https://www.backblaze.com/company/policy/subprocessors, updated_at: 2027-01-01 }]
+  - org: cyrusone
+    role: hosting
+    data: content
+    notes: Data centre for the US-West region.
+    sources: [{ url: https://www.backblaze.com/company/policy/subprocessors, updated_at: 2027-01-01 }]
+  - org: digital-realty-trust
+    role: hosting
+    data: content
+    notes: Interxion Netherlands, data centre for the EU-Central region.
+    sources: [{ url: https://www.backblaze.com/company/policy/subprocessors, updated_at: 2027-01-01 }]
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    notes: Content distribution, web application security and DNS.
+    sources: [{ url: https://www.backblaze.com/company/policy/subprocessors, updated_at: 2027-01-01 }]
+  - org: aws
+    role: other
+    data: metadata
+    notes: Internal data storage and backup of account data.
+    sources: [{ url: https://www.backblaze.com/company/policy/subprocessors, updated_at: 2027-01-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The account's data region (US East, US West, EU Central in Amsterdam or CA East in Toronto) is chosen at sign-up and cannot be changed. Files are encrypted before they leave the computer; a private encryption key is optional.
+sources:
+  - url: https://www.backblaze.com/docs/cloud-storage-data-regions
+    updated_at: 2027-01-01
+  - url: https://www.backblaze.com/company/policy/subprocessors
+    updated_at: 2027-01-01
+  - url: https://www.backblaze.com/cloud-backup/personal
+    updated_at: 2027-01-01
+  - url: https://www.backblaze.com/company/policy/terms-of-service
+    updated_at: 2027-01-01

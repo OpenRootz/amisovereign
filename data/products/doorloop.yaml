@@ -1,0 +1,24 @@
+id: doorloop
+name: DoorLoop
+categories: [real-estate]
+types: [property-management]
+kind: service
+operator: doorloop
+website: https://www.doorloop.com
+description: Property management software for landlords and property managers.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.doorloop.com/security", updated_at: 2027-01-01 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Hosted on AWS across several availability zones; the cited sources name no country.
+sources:
+  - url: https://www.doorloop.com/about
+    updated_at: 2027-01-01
+  - url: https://www.doorloop.com/security
+    updated_at: 2027-01-01

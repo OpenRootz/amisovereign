@@ -1,0 +1,13 @@
+id: tealium
+name: Tealium Inc.
+country: US
+kind: company
+website: https://tealium.com
+owners:
+  - { org: zeta-global, share: "majority (stake not stated)" }
+sources:
+  - url: https://tealium.com/privacy-notice/
+    updated_at: 2027-01-01
+  - url: https://www.zetaglobal.com/news/zeta-global-completes-acquisition-of-tealium/
+    updated_at: 2027-01-01
+notes: Based in San Diego. Zeta Global completed its acquisition of Tealium in December 2026.

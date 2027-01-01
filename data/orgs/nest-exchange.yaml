@@ -1,0 +1,13 @@
+id: nest-exchange
+name: Nest Exchange Limited
+country: AE
+kind: company
+website: https://www.binance.com
+owners:
+  - { org: binance, share: "majority (stake not stated)" }
+sources:
+  - url: https://fxnewsgroup.com/forex-news/cryptocurrency/binance-updates-on-adgm-launch/
+    updated_at: 2027-01-01
+  - url: https://www.adgm.com/media/announcements/binance-becomes-first-crypto-exchange-to-secure-a-global-license-under-adgm-framework-setting-a-new-standard-in-digital-asset-regulation
+    updated_at: 2027-01-01
+notes: Binance company licensed in the Abu Dhabi Global Market, formerly Nest Services Limited.

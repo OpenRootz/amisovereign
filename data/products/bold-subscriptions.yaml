@@ -1,0 +1,21 @@
+id: bold-subscriptions
+name: Bold Subscriptions
+categories: [billing]
+types: [subscription-billing]
+kind: service
+operator: bold-innovation-group
+website: https://boldcommerce.com
+description: Subscription billing app for Shopify stores.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+extends: [shopify]
+notes: The privacy statement says personal data may be housed on servers in various locations, including Canada, the United States and the EEA.
+sources:
+  - url: https://boldcommerce.com/privacy-statement
+    updated_at: 2027-01-01
+  - url: https://apps.shopify.com/bold-subscriptions
+    updated_at: 2027-01-01

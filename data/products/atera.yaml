@@ -1,0 +1,42 @@
+id: atera
+name: Atera
+categories: [it-management]
+types: [remote-monitoring]
+kind: service
+operator: atera
+website: https://www.atera.com
+description: Remote monitoring and management platform for IT departments and managed service providers.
+hosting: []
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://trust.atera.com/subprocessors", updated_at: 2027-01-01 }]
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://trust.atera.com/subprocessors", updated_at: 2027-01-01 }]
+  - org: mongodb
+    role: hosting
+    data: content
+    sources: [{ url: "https://trust.atera.com/subprocessors", updated_at: 2027-01-01 }]
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources: [{ url: "https://trust.atera.com/subprocessors", updated_at: 2027-01-01 }]
+  - org: openai
+    role: ai
+    data: content
+    sources: [{ url: "https://trust.atera.com/subprocessors", updated_at: 2027-01-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The trust centre says data is encrypted at rest; the cited sources name no storage location.
+sources:
+  - url: https://trust.atera.com/subprocessors
+    updated_at: 2027-01-01
+  - url: https://trust.atera.com/controls
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/Atera_Networks
+    updated_at: 2027-01-01

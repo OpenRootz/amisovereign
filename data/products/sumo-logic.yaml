@@ -1,0 +1,31 @@
+id: sumo-logic
+name: Sumo Logic
+categories: [monitoring]
+types: [observability]
+kind: service
+operator: sumo-logic
+website: https://www.sumologic.com
+description: "Cloud service for log management, observability and security analytics."
+hosting: [US, CA, DE, IE, JP, KR, AU, CH]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.sumologic.com/legal/subprocessors
+        updated_at: 2027-01-01
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Sumo Logic runs regional deployments on AWS; the countries come from its FAQ and its announcement of a Swiss region."
+sources:
+  - url: https://www.sumologic.com/legal/privacy-statement
+    updated_at: 2027-01-01
+  - url: https://www.sumologic.com/legal/subprocessors
+    updated_at: 2027-01-01
+  - url: https://www.sumologic.com/faqs
+    updated_at: 2027-01-01
+  - url: https://www.sumologic.com/newsroom/sumo-logic-expands-emea-footprint-with-aws-european-sovereign-cloud-swiss-data-center
+    updated_at: 2027-01-01

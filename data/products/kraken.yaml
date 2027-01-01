@@ -1,0 +1,18 @@
+id: kraken
+name: Kraken
+categories: [banking]
+types: [crypto-trading]
+kind: service
+operator: kraken
+website: https://www.kraken.com
+description: Cryptocurrency exchange platform.
+hosting: [EU, GB]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy notice says client data is primarily hosted within European and UK data centres and is also stored and processed in the European Union, Australia, the United Kingdom, the United States and elsewhere. The contracting entity depends on the customer's residence and the service.
+sources:
+  - url: https://www.kraken.com/legal/privacy
+    updated_at: 2027-01-01

@@ -1,0 +1,18 @@
+id: factset
+name: FactSet
+categories: [banking]
+types: [market-data]
+kind: service
+operator: factset
+website: https://www.factset.com
+description: Financial data and software platform for investment professionals.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Data storage locations are not stated in the cited sources.
+sources:
+  - url: https://en.wikipedia.org/wiki/FactSet
+    updated_at: 2027-01-01

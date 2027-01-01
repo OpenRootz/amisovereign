@@ -1,0 +1,41 @@
+id: vanilla-forums
+name: Higher Logic Vanilla
+brands: [Vanilla Forums]
+categories: [forums]
+types: [forum]
+kind: service
+operator: vanilla
+website: https://www.higherlogic.com/vanilla/
+description: Cloud-based online community and forum platform from Higher Logic.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.higherlogic.com/legal/subprocessors/", updated_at: 2027-01-01 }]
+  - org: vexxhost
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.higherlogic.com/legal/subprocessors/", updated_at: 2027-01-01 }]
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources: [{ url: "https://www.higherlogic.com/legal/subprocessors/", updated_at: 2027-01-01 }]
+  - org: twilio
+    role: email-delivery
+    data: content
+    sources: [{ url: "https://www.higherlogic.com/legal/subprocessors/", updated_at: 2027-01-01 }]
+  - org: openai
+    role: ai
+    data: content
+    sources: [{ url: "https://www.higherlogic.com/legal/subprocessors/", updated_at: 2027-01-01 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The sub-processor list gives processing locations for the providers, not where community data is stored.
+sources:
+  - url: https://www.higherlogic.com/wp-content/uploads/2023/11/Vanilla-MSA-10-1-22.pdf
+    updated_at: 2027-01-01
+  - url: https://www.higherlogic.com/legal/subprocessors/
+    updated_at: 2027-01-01

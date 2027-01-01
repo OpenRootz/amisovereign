@@ -1,0 +1,17 @@
+id: greetly
+name: Greetly Software Inc.
+country: US
+kind: company
+owners:
+  - org: officespace-software
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://www.officespacesoftware.com/news/news-officespace-software-acquires-greetly-visitor-management/
+        updated_at: 2027-01-01
+website: https://www.greetly.com
+notes: OfficeSpace Software announced the acquisition of Greetly in May 2023. The announcement is datelined Atlanta and Denver.
+sources:
+  - url: https://www.greetly.com/privacy-policy
+    updated_at: 2027-01-01
+  - url: https://www.officespacesoftware.com/news/news-officespace-software-acquires-greetly-visitor-management/
+    updated_at: 2027-01-01

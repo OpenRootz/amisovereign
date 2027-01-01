@@ -1,0 +1,21 @@
+id: keap
+name: Keap
+brands: [Infusionsoft]
+categories: [crm]
+types: [crm]
+kind: service
+operator: keap
+website: https://keap.com
+description: CRM and marketing automation software for small businesses, formerly sold as Infusionsoft.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Storage location and sub-processors are not stated in the cited sources."
+sources:
+  - url: https://www.silicon.co.uk/press-release/thryv-holdings-announces-closing-of-strategic-acquisition-of-keap
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/Keap
+    updated_at: 2027-01-01

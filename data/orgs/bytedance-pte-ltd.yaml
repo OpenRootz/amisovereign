@@ -1,0 +1,17 @@
+id: bytedance-pte-ltd
+name: Bytedance Pte. Ltd.
+country: SG
+kind: company
+owners:
+  - org: bytedance
+    share: presumed majority (CapCut is described as developed by ByteDance; stake not stated)
+    certainty: presumed
+    sources:
+      - url: https://en.wikipedia.org/wiki/CapCut
+        updated_at: 2027-01-01
+website: https://www.capcut.com
+sources:
+  - url: https://www.capcut.com/clause/terms-of-service
+    updated_at: 2027-01-01
+  - url: https://www.capcut.com/clause/privacy-policy
+    updated_at: 2027-01-01

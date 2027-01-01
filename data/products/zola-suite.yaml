@@ -1,0 +1,25 @@
+id: zola-suite
+name: CARET Legal
+brands: [Zola Suite]
+categories: [legal]
+types: [law-practice]
+kind: service
+operator: abacus-data-systems
+website: https://caretlegal.com
+description: Cloud-based legal practice management software for law firms.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Renamed from Zola Suite in 2023. The privacy policy says personal information may be stored and processed in the United States and potentially other countries.
+sources:
+  - url: https://caretlegal.com/terms-of-service/
+    updated_at: 2027-01-01
+  - url: https://caretlegal.com/security/
+    updated_at: 2027-01-01
+  - url: https://caretlegal.com/blog/zola-suite-is-now-caret-legal/
+    updated_at: 2027-01-01
+  - url: https://caretlegal.com/privacy-policy/
+    updated_at: 2027-01-01

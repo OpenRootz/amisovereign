@@ -1,0 +1,20 @@
+id: bloomberg-law
+name: Bloomberg Law
+categories: [legal]
+types: [legal-research]
+kind: service
+operator: bloomberg-industry-group
+website: https://pro.bloomberglaw.com
+description: Legal research platform with news, analysis and practice tools.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy says personal information may be transferred to and processed in various countries, including the United States; a storage location is not stated.
+sources:
+  - url: https://pro.bloomberglaw.com/
+    updated_at: 2027-01-01
+  - url: https://www.bloombergindustry.com/privacy-policy/
+    updated_at: 2027-01-01

@@ -1,0 +1,23 @@
+id: swipedon
+name: SwipedOn
+categories: [it-management]
+types: [visitor-management]
+kind: service
+operator: swipedon
+website: https://www.swipedon.com
+description: Visitor and employee sign-in system for workplaces.
+hosting: [US, CA, SG, AU, GB, DE]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The customer chooses the storage country when setting up the account; it cannot be changed later. The maker states that SwipedOn is joining Sign In App in a new combined platform.
+sources:
+  - url: https://www.swipedon.com/privacy-policy
+    updated_at: 2027-01-01
+  - url: https://www.swipedon.com/terms-of-service
+    updated_at: 2027-01-01
+  - url: https://www.swipedon.com
+    updated_at: 2027-01-01

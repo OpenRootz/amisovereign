@@ -1,0 +1,36 @@
+id: bluemail
+name: BlueMail
+categories: [email-client]
+types: [email-client]
+kind: software
+operator: blix-inc
+website: https://bluemail.me
+description: Email app for existing accounts that syncs directly between the device and the email provider.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://bluemail.me/privacy/", updated_at: 2027-01-01 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://bluemail.me/privacy/", updated_at: 2027-01-01 }]
+  - org: digitalocean
+    role: hosting
+    data: content
+    sources: [{ url: "https://bluemail.me/privacy/", updated_at: 2027-01-01 }]
+  - org: openai
+    role: ai
+    data: content
+    sources: [{ url: "https://bluemail.me/privacy/", updated_at: 2027-01-01 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Emails are not stored on BlueMail's servers, apart from optional features such as shared Convo content. The privacy policy names no storage country."
+sources:
+  - url: https://bluemail.me/privacy/
+    updated_at: 2027-01-01
+  - url: https://bluemail.me/security/
+    updated_at: 2027-01-01

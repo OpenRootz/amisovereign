@@ -1,0 +1,14 @@
+id: wolt
+name: Wolt Oy
+country: FI
+kind: company
+owners:
+  - org: doordash
+    share: "majority (stake not stated)"
+website: https://wolt.com
+notes: Headquartered in Helsinki. DoorDash completed the acquisition on 31 May 2022.
+sources:
+  - url: https://explore.wolt.com/en/fin/privacy
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/Wolt
+    updated_at: 2027-01-01

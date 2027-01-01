@@ -1,0 +1,28 @@
+id: neovim
+name: Neovim
+categories: [developer]
+types: [code-editor]
+kind: software
+website: https://neovim.io
+description: Extensible text editor that is a refactored fork of Vim.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: Apache-2.0 (parts under the Vim license)
+self_hostable: true
+data_export: open-format
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/neovim/neovim/releases
+      updated_at: 2027-01-01
+notes: "Community open-source project; no company or foundation is named as its operator in the cited sources. Its funds are handled through Open Collective."
+sources:
+  - url: https://github.com/neovim/neovim
+    updated_at: 2027-01-01
+  - url: https://github.com/neovim/neovim/blob/master/LICENSE.txt
+    updated_at: 2027-01-01
+  - url: https://neovim.io/sponsors/
+    updated_at: 2027-01-01

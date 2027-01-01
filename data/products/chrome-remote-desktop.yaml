@@ -1,0 +1,20 @@
+id: chrome-remote-desktop
+name: Chrome Remote Desktop
+categories: [it-management]
+types: [remote-desktop]
+kind: service
+operator: google
+website: https://remotedesktop.google.com
+description: Remote access and screen sharing service from Google that runs through the Chrome browser and mobile apps.
+hosting: []
+dependencies: []
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Google's help page says all remote desktop sessions are encrypted. The privacy policy names Google LLC or Google Ireland Limited as controller depending on where the user is based, and no storage location for this service.
+sources:
+  - url: https://support.google.com/chrome/answer/1649523
+    updated_at: 2027-01-01
+  - url: https://policies.google.com/privacy
+    updated_at: 2027-01-01

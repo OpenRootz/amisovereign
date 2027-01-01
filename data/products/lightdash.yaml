@@ -1,0 +1,29 @@
+id: lightdash
+name: Lightdash
+categories: [data]
+types: [business-intelligence]
+kind: software
+operator: lightdash
+website: https://www.lightdash.com
+description: Open-source business intelligence tool that works with dbt projects, also offered as a hosted cloud service.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: MIT
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2027-01"
+  sources:
+    - url: https://github.com/lightdash/lightdash/releases
+      updated_at: 2027-01-01
+notes: "Code outside the enterprise directories is MIT-licensed. The sub-processor list for Lightdash's services places Google Cloud storage and infrastructure in the United States and European Union."
+sources:
+  - url: https://github.com/lightdash/lightdash/blob/main/LICENSE
+    updated_at: 2027-01-01
+  - url: https://www.lightdash.com/sub-processors
+    updated_at: 2027-01-01
+  - url: https://www.lightdash.com/terms-of-service
+    updated_at: 2027-01-01

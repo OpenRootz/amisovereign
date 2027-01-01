@@ -1,0 +1,18 @@
+id: sumsub
+name: Sum and Substance Ltd
+aliases: [Sumsub]
+country: GB
+kind: company
+owners:
+  - org: raritex-trade
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://sumsub.com/newsroom/statement-on-recent-media-allegations/
+        updated_at: 2027-01-01
+website: https://sumsub.com
+notes: The privacy notice names this English company as Sumsub. The terms name other Sumsub entities for customers elsewhere, among them in the United Arab Emirates and the United States.
+sources:
+  - url: https://sumsub.com/privacy-notice-service/
+    updated_at: 2027-01-01
+  - url: https://sumsub.com/terms-and-conditions/
+    updated_at: 2027-01-01

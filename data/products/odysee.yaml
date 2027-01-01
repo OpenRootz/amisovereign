@@ -1,0 +1,23 @@
+id: odysee
+name: Odysee
+categories: [streaming]
+types: [video-platform]
+kind: service
+operator: odysee
+website: https://odysee.com
+description: Video hosting platform that uses the Arweave blockchain.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: clients
+license: MIT
+self_hostable: false
+data_export: unknown
+notes: "The code of the web front end is published under the MIT licence. It moved from the LBRY blockchain to Arweave after the 2024 acquisition."
+sources:
+  - url: https://apps.apple.com/us/app/odysee/id1539444143
+    updated_at: 2027-01-02
+  - url: https://en.wikipedia.org/wiki/Odysee
+    updated_at: 2027-01-02
+  - url: https://github.com/OdyseeTeam/odysee-frontend
+    updated_at: 2027-01-02

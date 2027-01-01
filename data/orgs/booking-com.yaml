@@ -1,0 +1,13 @@
+id: booking-com
+name: Booking.com B.V.
+country: NL
+kind: company
+owners:
+  - org: booking-holdings
+    share: "majority (stake not stated)"
+website: https://www.booking.com
+sources:
+  - url: https://www.booking.com/content/privacy.html
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/Booking.com
+    updated_at: 2027-01-01

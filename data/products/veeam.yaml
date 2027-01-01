@@ -1,0 +1,21 @@
+id: veeam
+name: Veeam
+brands: [Veeam Backup & Replication, Veeam Data Platform]
+categories: [cloud-storage]
+types: [backup]
+kind: software
+operator: veeam
+website: https://www.veeam.com
+description: Backup and replication software for virtual, physical and cloud workloads.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Installed and run by the customer. Veeam also offers the hosted Veeam Data Cloud services."
+sources:
+  - url: https://en.wikipedia.org/wiki/Veeam
+    updated_at: 2027-01-01
+  - url: https://www.veeam.com/legal/contracting-entities
+    updated_at: 2027-01-01

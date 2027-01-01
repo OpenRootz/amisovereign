@@ -1,0 +1,50 @@
+id: rakuten
+name: Rakuten Advertising
+categories: [advertising]
+types: [affiliate]
+kind: service
+operator: rakuten-advertising
+website: https://rakutenadvertising.com
+description: Affiliate marketing network of Rakuten Group.
+hosting: [US, JP, GB, AU]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://rakutenadvertising.com/legal-notices/sub-processors/
+        updated_at: 2027-01-01
+  - org: impact
+    role: other
+    data: content
+    sources:
+      - url: https://rakutenadvertising.com/legal-notices/sub-processors/
+        updated_at: 2027-01-01
+  - org: snowflake
+    role: other
+    data: content
+    sources:
+      - url: https://rakutenadvertising.com/legal-notices/sub-processors/
+        updated_at: 2027-01-01
+  - org: sendgrid
+    role: email-delivery
+    data: content
+    sources:
+      - url: https://rakutenadvertising.com/legal-notices/sub-processors/
+        updated_at: 2027-01-01
+  - org: zendesk
+    role: support
+    data: content
+    sources:
+      - url: https://rakutenadvertising.com/legal-notices/sub-processors/
+        updated_at: 2027-01-01
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The sub-processor list gives primary storage locations; Google Cloud is listed for the United States, Japan, the United Kingdom and Australia. It names impact.com as provider of affiliate network technology and tracking.
+sources:
+  - url: https://rakutenadvertising.com/privacy-policy/
+    updated_at: 2027-01-01
+  - url: https://rakutenadvertising.com/legal-notices/sub-processors/
+    updated_at: 2027-01-01

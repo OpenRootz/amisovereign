@@ -1,0 +1,24 @@
+id: wordfast
+name: Wordfast
+brands: [Wordfast Pro, Wordfast Classic, Wordfast Anywhere, Wordfast Server]
+categories: [translation]
+types: [cat-tools]
+kind: software
+operator: wordfast
+website: https://www.wordfast.com
+description: Translation memory software for translators, language service providers and companies.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+license: Proprietary
+self_hostable: true
+data_export: unknown
+notes: Wordfast Server is a translation memory and glossary server that customers host themselves. Wordfast Anywhere is used from a web browser.
+sources:
+  - url: https://www.wordfast.com/about_whatwedo
+    updated_at: 2027-01-01
+  - url: https://www.wordfast.com/products_wordfast_server
+    updated_at: 2027-01-01
+  - url: https://www.wordfast.com/products_wordfast_anywhere
+    updated_at: 2027-01-01

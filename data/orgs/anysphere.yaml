@@ -1,0 +1,15 @@
+id: anysphere
+name: Anysphere, Inc.
+country: US
+kind: company
+website: https://cursor.com
+owners:
+  - { org: spacex, share: "majority (stake not stated)" }
+notes: "Maker of Cursor, now sold as Grok Build. SpaceX completed its acquisition in August 2026."
+sources:
+  - url: https://cursor.com/blog/joining-spacex
+    updated_at: 2027-01-01
+  - url: https://cursor.com/terms-of-service
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/Cursor_(code_editor)
+    updated_at: 2027-01-01

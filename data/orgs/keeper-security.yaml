@@ -1,0 +1,16 @@
+id: keeper-security
+name: Keeper Security, Inc.
+country: US
+kind: company
+owners:
+  - { org: insight-partners, share: "minority", control: false }
+  - { org: summit-partners, share: "minority", control: false }
+website: https://www.keepersecurity.com
+notes: Delaware company with its address in Chicago. Insight Partners invested in 2020 and Summit Partners made a minority investment announced in May 2023.
+sources:
+  - url: https://www.keepersecurity.com/legal/terms-of-use/
+    updated_at: 2027-01-02
+  - url: https://www.keepersecurity.com/company/about/
+    updated_at: 2027-01-02
+  - url: https://www.insightpartners.com/ideas/keeper-security-announces-minority-growth-equity-investment-from-summit-partners/
+    updated_at: 2027-01-02

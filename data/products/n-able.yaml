@@ -1,0 +1,24 @@
+id: n-able
+name: N-able N-central
+categories: [it-management]
+types: [remote-monitoring]
+kind: service
+operator: n-able
+website: https://www.n-able.com/products/n-central
+description: Remote monitoring and management platform for service providers, available hosted by N-able or on-premises.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://documentation.n-able.com/N-central/userguide/Content/Further_Reading/Security/Security_Architecture.html", updated_at: 2027-01-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: The hosted option runs on Amazon Web Services. A white paper says organisations can choose regional data centres; the cited sources do not name them.
+sources:
+  - url: https://documentation.n-able.com/N-central/userguide/Content/Further_Reading/Security/Security_Architecture.html
+    updated_at: 2027-01-01
+  - url: https://documentation.n-able.com/N-central/White_Papers/Architecture_Security_White_Paper.pdf
+    updated_at: 2027-01-01

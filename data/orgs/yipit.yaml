@@ -1,0 +1,17 @@
+id: yipit
+name: Yipit LLC
+aliases: [YipitData]
+country: US
+kind: company
+website: https://www.yipitdata.com
+owners:
+  - org: carlyle-group
+    share: "joint control"
+  - org: norwest-venture-partners
+    share: "joint control"
+notes: "Headquartered in New York. Ireland's competition authority cleared Carlyle's acquisition of joint control of Yipit Holdings, Inc. with Norwest Venture Partners (case M/22/013)."
+sources:
+  - url: https://www.yipitdata.com/about
+    updated_at: 2027-01-01
+  - url: https://www.ccpc.ie/enforcement-and-regulation/mergers/find-a-merger-case/details/carlyle-nvp-yipit-jv
+    updated_at: 2027-01-01

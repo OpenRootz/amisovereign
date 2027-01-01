@@ -1,0 +1,33 @@
+id: mosyle
+name: Mosyle
+brands: [Mosyle Business, Mosyle Fuse]
+categories: [it-management]
+types: [device-management]
+kind: service
+operator: mosyle
+website: https://business.mosyle.com
+description: Apple device management and security service for businesses and schools.
+hosting: []
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://business.mosyle.com/legal/", updated_at: 2027-01-01 }]
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources: [{ url: "https://business.mosyle.com/legal/", updated_at: 2027-01-01 }]
+  - org: sinch
+    role: email-delivery
+    data: content
+    sources: [{ url: "https://business.mosyle.com/legal/", updated_at: 2027-01-01 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The terms say Mosyle performs the services in the United States; they name no storage location.
+sources:
+  - url: https://business.mosyle.com/legal/
+    updated_at: 2027-01-01
+  - url: https://business.mosyle.com/legal/privacy
+    updated_at: 2027-01-01

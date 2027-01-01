@@ -1,0 +1,45 @@
+id: sumsub
+name: Sumsub
+categories: [identity]
+types: [identity-verification]
+kind: service
+operator: sumsub
+website: https://sumsub.com
+description: Identity verification platform for KYC, AML and fraud prevention checks.
+hosting: [DE]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://docs.sumsub.com/docs/third-party-processors-and-affiliates", updated_at: 2027-01-01 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://docs.sumsub.com/docs/third-party-processors-and-affiliates", updated_at: 2027-01-01 }]
+  - org: microsoft
+    role: ai
+    data: content
+    sources: [{ url: "https://docs.sumsub.com/docs/third-party-processors-and-affiliates", updated_at: 2027-01-01 }]
+  - org: servers-com-bv
+    role: hosting
+    data: metadata
+    sources: [{ url: "https://docs.sumsub.com/docs/third-party-processors-and-affiliates", updated_at: 2027-01-01 }]
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources: [{ url: "https://docs.sumsub.com/docs/third-party-processors-and-affiliates", updated_at: 2027-01-01 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "By default end-user data is stored on Amazon Web Services, primarily in Frankfurt; other countries and regions are available on request. Google Cloud hosts data where an AWS region is unavailable. The contracting Sumsub entity depends on where the customer is incorporated."
+sources:
+  - url: https://sumsub.com/privacy-notice-service/
+    updated_at: 2027-01-01
+  - url: https://sumsub.com/terms-and-conditions/
+    updated_at: 2027-01-01
+  - url: https://docs.sumsub.com/docs/third-party-processors-and-affiliates
+    updated_at: 2027-01-01
+  - url: https://sumsub.com/newsroom/statement-on-recent-media-allegations/
+    updated_at: 2027-01-01

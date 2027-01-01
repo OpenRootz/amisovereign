@@ -1,0 +1,22 @@
+id: trulioo
+name: Trulioo
+categories: [identity]
+types: [identity-verification]
+kind: service
+operator: trulioo
+website: https://www.trulioo.com
+description: Identity and business verification service for customer onboarding and fraud prevention.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.trulioo.com/services-privacy-policy", updated_at: 2027-01-01 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy says the services are hosted on Amazon Web Services data centres around the world; it names no storage location.
+sources:
+  - url: https://www.trulioo.com/services-privacy-policy
+    updated_at: 2027-01-01

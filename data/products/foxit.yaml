@@ -1,0 +1,20 @@
+id: foxit
+name: Foxit PDF Editor
+categories: [office]
+types: [pdf-tools]
+kind: software
+operator: foxit
+website: https://www.foxit.com/pdf-editor/
+description: PDF editor for desktop, mobile and web from Foxit.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: open-format
+notes: The privacy policy covers the desktop applications, cloud services and mobile applications together. It says files uploaded to Foxit cloud services are deleted after processing unless the user chooses to store them on a Foxit server, and names no storage country for them.
+sources:
+  - url: https://www.foxit.com/pdf-editor/
+    updated_at: 2027-01-01
+  - url: https://www.foxit.com/company/privacy-policy/
+    updated_at: 2027-01-01

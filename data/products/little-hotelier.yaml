@@ -1,0 +1,18 @@
+id: little-hotelier
+name: Little Hotelier
+categories: [hospitality]
+types: [hotel-management]
+kind: service
+operator: siteminder
+website: https://www.littlehotelier.com
+description: SiteMinder's management and booking software for small accommodation providers.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Storage locations and infrastructure providers are not covered by the cited sources.
+sources:
+  - url: https://en.wikipedia.org/wiki/Siteminder
+    updated_at: 2027-01-01

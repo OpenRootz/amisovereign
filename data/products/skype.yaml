@@ -1,0 +1,27 @@
+id: skype
+name: Skype
+categories: [video, messaging, telephony]
+types: [video-meetings, messenger, business-phone]
+kind: service
+operator: microsoft
+website: https://support.microsoft.com/en-us/skype
+description: Microsoft's former consumer calling and messaging service, retired in May 2025.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+maintenance:
+  status: discontinued
+  end_date: "2025-05-05"
+  successor: microsoft-teams
+  sources:
+    - url: https://support.microsoft.com/en-us/skype
+      updated_at: 2027-01-01
+notes: Microsoft retired Skype on 5 May 2025 and points users to Microsoft Teams Free. Skype for Business is not affected by the retirement.
+sources:
+  - url: https://support.microsoft.com/en-us/skype
+    updated_at: 2027-01-01
+  - url: https://www.microsoft.com/en-us/microsoft-365/blog/2025/02/28/the-next-chapter-moving-from-skype-to-microsoft-teams/
+    updated_at: 2027-01-01

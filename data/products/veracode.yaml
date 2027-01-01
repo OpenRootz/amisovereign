@@ -1,0 +1,41 @@
+id: veracode
+name: Veracode
+categories: [security]
+types: [app-security]
+kind: service
+operator: veracode
+website: https://www.veracode.com
+description: Cloud-based application security testing platform.
+hosting: [US, DE]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.veracode.com/legal-privacy/subprocessors-notification/, updated_at: 2027-01-01 }]
+  - org: okta
+    role: other
+    data: metadata
+    sources: [{ url: https://www.veracode.com/legal-privacy/subprocessors-notification/, updated_at: 2027-01-01 }]
+  - org: splunk
+    role: other
+    data: metadata
+    sources: [{ url: https://www.veracode.com/legal-privacy/subprocessors-notification/, updated_at: 2027-01-01 }]
+  - org: pendo
+    role: analytics
+    data: metadata
+    sources: [{ url: https://www.veracode.com/legal-privacy/subprocessors-notification/, updated_at: 2027-01-01 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Accounts are hosted in a commercial, European or US federal region; Veracode describes the European Region as an EU data center in Frankfurt on AWS. The privacy statement says personal data Veracode collects is stored in the United States. The subprocessor list was last updated in April 2024."
+sources:
+  - url: https://www.veracode.com/legal-privacy/privacy-statement
+    updated_at: 2027-01-01
+  - url: https://docs.veracode.com/r/Region_Domains_for_Veracode_APIs
+    updated_at: 2027-01-01
+  - url: https://www.veracode.com/emea-instance
+    updated_at: 2027-01-01
+  - url: https://www.veracode.com/legal-privacy/subprocessors-notification/
+    updated_at: 2027-01-01

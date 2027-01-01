@@ -1,0 +1,39 @@
+id: hexnode
+name: Hexnode UEM
+brands: [Hexnode]
+categories: [it-management]
+types: [device-management]
+kind: service
+operator: hexnode
+website: https://www.hexnode.com
+description: Unified endpoint management for phones, computers and kiosks, offered as a cloud service or on-premises.
+hosting: [US, EU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.hexnode.com/legal/sub-processors/", updated_at: 2027-01-01 }]
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources: [{ url: "https://www.hexnode.com/legal/sub-processors/", updated_at: 2027-01-01 }]
+  - org: twilio
+    role: email-delivery
+    data: content
+    sources: [{ url: "https://www.hexnode.com/legal/sub-processors/", updated_at: 2027-01-01 }]
+  - org: intercom
+    role: support
+    data: metadata
+    sources: [{ url: "https://www.hexnode.com/legal/sub-processors/", updated_at: 2027-01-01 }]
+encryption: transport
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: Hexnode hosts its cloud servers on Amazon Web Services and names US and EU data centres. An on-premises edition is sold under annual or perpetual licences.
+sources:
+  - url: https://www.hexnode.com/security-and-compliance/
+    updated_at: 2027-01-01
+  - url: https://www.hexnode.com/legal/privacy-policy/
+    updated_at: 2027-01-01
+  - url: https://www.hexnode.com/mobile-device-management/on-premises-solution/
+    updated_at: 2027-01-01

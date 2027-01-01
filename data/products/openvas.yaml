@@ -1,0 +1,21 @@
+id: openvas
+name: OpenVAS
+categories: [security]
+types: [vulnerability-management]
+kind: software
+operator: greenbone
+website: https://www.openvas.org
+description: Open-source vulnerability scanner developed by Greenbone.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: GPL-2.0
+self_hostable: true
+data_export: unknown
+notes: "The scanner fetches its vulnerability tests from a feed with daily updates. It is the scan engine of the Greenbone Community Edition and of the commercial OPENVAS SCAN appliances."
+sources:
+  - url: https://www.openvas.org/
+    updated_at: 2027-01-01
+  - url: https://github.com/greenbone/openvas-scanner
+    updated_at: 2027-01-01

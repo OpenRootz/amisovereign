@@ -1,0 +1,35 @@
+id: samsung-internet
+name: Samsung Browser
+brands: [Samsung Internet]
+categories: [devices]
+types: [web-browser]
+kind: software
+operator: samsung-electronics
+website: https://browser.samsung.com
+description: Samsung's web browser for Galaxy and other devices, including Windows PCs, formerly called Samsung Internet.
+hosting: []
+dependencies:
+  - org: google
+    role: analytics
+    data: metadata
+    notes: The US privacy notice of 2018 says third-party analytics services, including Google Analytics, may be used.
+    sources:
+      - url: https://developer.samsung.com/browser/privacy-policy-us.html
+        updated_at: 2027-01-01
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://developer.samsung.com/browser/release-note/windows-release-note.html
+      updated_at: 2027-01-01
+sources:
+  - url: https://browser.samsung.com/
+    updated_at: 2027-01-01
+  - url: https://developer.samsung.com/browser/terms-of-service.html
+    updated_at: 2027-01-01
+  - url: https://developer.samsung.com/browser/privacy-policy-us.html
+    updated_at: 2027-01-01

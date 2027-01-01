@@ -1,0 +1,19 @@
+id: microsoft-intune
+name: Microsoft Intune
+categories: [it-management]
+types: [device-management]
+kind: service
+operator: microsoft
+website: https://www.microsoft.com/en-us/security/business/microsoft-intune
+description: Cloud service from Microsoft for managing devices and applications.
+hosting: [US, EU, CH, AU, HK, IN, JP, SG, KR]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The tenant's data is hosted in the geography matching its directory country, which cannot be changed later: North America (United States), Europe (EU and EFTA) or Asia Pacific, with local geographies for Australia, India and Switzerland. Exceptions include support and features that operate globally."
+sources:
+  - url: https://learn.microsoft.com/en-us/intune/privacy/data-handling/data-storage-processing
+    updated_at: 2027-01-01

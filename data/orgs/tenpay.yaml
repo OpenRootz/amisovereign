@@ -1,0 +1,15 @@
+id: tenpay
+name: Tenpay Payment Technology Co., Ltd.
+aliases: [财付通支付科技有限公司]
+country: CN
+kind: company
+owners:
+  - org: tencent-holdings
+    share: "subsidiary (stake not stated)"
+website: https://www.tenpay.com
+notes: Registered in Qianhai, Shenzhen, and operates the payment services behind Weixin Pay. Reporting on a 2023 fine by the People's Bank of China calls Tenpay a payments subsidiary of Tencent.
+sources:
+  - url: https://posts.tenpay.com/posts/18ed0968618e3db204d4931651708953.html
+    updated_at: 2027-01-02
+  - url: https://techcrunch.com/2023/07/07/china-wraps-up-fintech-crackdown-with-big-fines-on-tencent-and-alibaba/
+    updated_at: 2027-01-02

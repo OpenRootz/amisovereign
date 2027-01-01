@@ -1,0 +1,21 @@
+id: ibm-qradar
+name: IBM QRadar SIEM
+brands: [IBM QRadar]
+categories: [security]
+types: [siem]
+kind: software
+operator: ibm
+website: https://www.ibm.com/products/qradar-siem
+description: Security information and event management (SIEM) software by IBM.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "IBM sold its QRadar software-as-a-service assets to Palo Alto Networks in 2024. Customers who stay on QRadar on-premises continue to receive IBM features and support."
+sources:
+  - url: https://www.ibm.com/products/qradar-siem
+    updated_at: 2027-01-01
+  - url: https://www.paloaltonetworks.com/company/press/2024/palo-alto-networks--closes-acquisition-of-ibm-s-qradar-saas-assets
+    updated_at: 2027-01-01

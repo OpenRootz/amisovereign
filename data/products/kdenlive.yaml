@@ -1,0 +1,29 @@
+id: kdenlive
+name: Kdenlive
+categories: [media-software]
+types: [video-editor]
+kind: software
+operator: kde-ev
+website: https://kdenlive.org
+description: "Free and open-source video editor made by the KDE community."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: GPL-3.0-or-later
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://kdenlive.org/news/releases/26.12.0/
+      updated_at: 2027-01-01
+notes: "Kdenlive is a KDE application; KDE e.V. is the registered association that represents the KDE community."
+sources:
+  - url: https://kdenlive.org/about/
+    updated_at: 2027-01-01
+  - url: https://ev.kde.org/whatiskdeev/
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/Kdenlive
+    updated_at: 2027-01-01

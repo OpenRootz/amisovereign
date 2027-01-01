@@ -1,0 +1,20 @@
+id: kagi
+name: Kagi
+categories: [search]
+types: [web-search]
+kind: service
+operator: kagi-inc
+website: https://kagi.com
+description: Paid, ad-free web search engine.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: "The privacy rights addendum says Kagi's servers are located in the United States, and that personal data can be requested as JSON or CSV. Search queries are logged only temporarily for debugging."
+sources:
+  - url: https://kagi.com/privacy
+    updated_at: 2027-01-01
+  - url: https://kagi.com/privacy/rights
+    updated_at: 2027-01-01

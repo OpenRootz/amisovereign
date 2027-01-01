@@ -1,0 +1,44 @@
+id: writesonic
+name: Writesonic
+categories: [ai, social-media]
+types: [ai-writing, seo-tools]
+kind: service
+operator: writesonic
+website: https://writesonic.com
+description: Platform for tracking brand visibility in AI search and writing marketing content with AI.
+hosting: [US]
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: Microsoft Azure, primary cloud hosting and storage.
+    sources: [{ url: https://writesonic.com/legal/dpa, updated_at: 2027-01-01 }]
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://writesonic.com/legal/dpa, updated_at: 2027-01-01 }]
+  - org: openai
+    role: ai
+    data: content
+    sources: [{ url: https://writesonic.com/legal/dpa, updated_at: 2027-01-01 }]
+  - org: mongodb
+    role: hosting
+    data: content
+    notes: Document database for customer data, via Azure Marketplace.
+    sources: [{ url: https://writesonic.com/legal/dpa, updated_at: 2027-01-01 }]
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    sources: [{ url: https://writesonic.com/legal/dpa, updated_at: 2027-01-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://writesonic.com/legal/dpa
+    updated_at: 2027-01-01
+  - url: https://writesonic.com/legal/privacy-policy
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/Writesonic
+    updated_at: 2027-01-01
+notes: The data processing agreement lists United States regions for its sub-processors, including the customer database. Anthropic, Google and other model providers are also listed.

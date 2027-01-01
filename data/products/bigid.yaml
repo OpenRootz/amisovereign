@@ -1,0 +1,18 @@
+id: bigid
+name: BigID
+categories: [privacy]
+types: [privacy-management]
+kind: service
+operator: bigid
+website: https://bigid.com
+description: Data security, privacy and compliance platform that discovers and classifies sensitive data.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Storage locations are not stated in the cited sources.
+sources:
+  - url: https://www.prnewswire.com/news-releases/ai-security-market-fuels-a-60m-growth-round-for-unicorn-bigid-to-accelerate-ai-data-security-innovation-and-power-acquisitions-302091045.html
+    updated_at: 2027-01-01

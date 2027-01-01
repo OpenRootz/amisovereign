@@ -1,0 +1,13 @@
+id: pia-private-internet-access
+name: PIA Private Internet Access, Inc.
+country: US
+kind: company
+owners:
+  - { org: kape-technologies, share: "majority (stake not stated)" }
+website: https://www.privateinternetaccess.com
+notes: Gives an address in Denver, Colorado. Kape Technologies acquired Private Internet Access in November 2019.
+sources:
+  - url: https://www.privateinternetaccess.com/about-us
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/Private_Internet_Access
+    updated_at: 2027-01-01

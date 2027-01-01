@@ -1,0 +1,20 @@
+id: checkmarx
+name: Checkmarx Ltd.
+country: IL
+kind: company
+owners:
+  - org: hellman-and-friedman
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://en.globes.co.il/en/article-hellman-friedman-buys-israels-checkmarx-at-115b-valuation-1001322047
+        updated_at: 2027-01-01
+      - url: https://en.wikipedia.org/wiki/Checkmarx
+        updated_at: 2027-01-01
+  - { org: insight-partners, share: "minority", control: false }
+website: https://checkmarx.com
+notes: "Registered office in Ramat Gan, Israel. Hellman & Friedman bought control from Insight Partners in 2020; Insight Partners kept a minority interest."
+sources:
+  - url: https://checkmarx.com/legal/privacy-policy/
+    updated_at: 2027-01-01
+  - url: https://en.globes.co.il/en/article-hellman-friedman-buys-israels-checkmarx-at-115b-valuation-1001322047
+    updated_at: 2027-01-01

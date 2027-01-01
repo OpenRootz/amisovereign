@@ -1,0 +1,18 @@
+id: coresite
+name: CoreSite
+categories: [servers]
+types: [colocation]
+kind: service
+operator: coresite
+website: https://www.coresite.com
+description: Colocation and interconnection provider with data centres in US markets.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Colocation, where customers run their own systems. The data centre page lists US markets only.
+sources:
+  - url: https://www.coresite.com/data-centers
+    updated_at: 2027-01-01

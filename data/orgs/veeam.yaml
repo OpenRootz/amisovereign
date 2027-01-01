@@ -1,0 +1,20 @@
+id: veeam
+name: Veeam Software Group GmbH
+country: CH
+kind: company
+website: https://www.veeam.com
+owners:
+  - org: insight-partners
+    share: "presumed majority (acquired in 2020; largest shareholder after a 2024 secondary sale)"
+    certainty: presumed
+    sources:
+      - url: https://en.wikipedia.org/wiki/Veeam
+        updated_at: 2027-01-01
+notes: "Registered in Baar, Switzerland, with headquarters in Kirkland, Washington (US). The contracting entity depends on the customer's country, for example Veeam Software Corporation (US) for the Americas and Veeam Software GmbH for Germany."
+sources:
+  - url: https://www.veeam.com/legal/privacy-notice.html
+    updated_at: 2027-01-01
+  - url: https://www.veeam.com/legal/contracting-entities
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/Veeam
+    updated_at: 2027-01-01

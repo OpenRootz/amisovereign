@@ -1,0 +1,22 @@
+id: apple-calendar
+name: Apple Calendar
+categories: [scheduling]
+types: [calendar]
+kind: software
+operator: apple
+website: https://support.apple.com/guide/calendar/welcome/mac
+description: Calendar app by Apple that manages events from iCloud, Google and other calendar accounts.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: true
+data_export: open-format
+notes: "Calendars synced through iCloud are encrypted in transit and on Apple's servers with keys held by Apple, also when Advanced Data Protection is on. Calendars can be exported as .ics files."
+sources:
+  - url: https://support.apple.com/guide/calendar/welcome/mac
+    updated_at: 2027-01-01
+  - url: https://support.apple.com/en-us/102651
+    updated_at: 2027-01-01
+  - url: https://support.apple.com/guide/calendar/import-or-export-calendars-icl1023/mac
+    updated_at: 2027-01-01

@@ -1,0 +1,23 @@
+id: onenote
+name: Microsoft OneNote
+brands: [OneNote]
+categories: [knowledge]
+types: [notes]
+kind: software
+operator: microsoft
+website: https://www.microsoft.com/en-us/microsoft-365/onenote
+description: Microsoft's digital note-taking app, included in Microsoft 365.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Notebooks can be kept in OneDrive. The Microsoft privacy statement says personal data may be stored and processed in the customer's region, the United States and other countries.
+sources:
+  - url: https://www.microsoft.com/en-us/servicesagreement
+    updated_at: 2027-01-01
+  - url: https://www.microsoft.com/en-us/privacy/privacystatement
+    updated_at: 2027-01-01
+  - url: https://support.microsoft.com/en-us/onenote/export-and-import-onenote-notebooks
+    updated_at: 2027-01-01

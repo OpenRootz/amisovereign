@@ -1,0 +1,44 @@
+id: rollbar
+name: Rollbar
+categories: [monitoring]
+types: [error-tracking]
+kind: service
+operator: rollbar
+website: https://rollbar.com
+description: "Error tracking and debugging service for software applications."
+hosting: [US]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://docs.rollbar.com/docs/security
+        updated_at: 2027-01-01
+      - url: https://docs.rollbar.com/docs/data-subprocessors
+        updated_at: 2027-01-01
+  - org: sinch
+    role: email-delivery
+    data: content
+    sources:
+      - url: https://docs.rollbar.com/docs/data-subprocessors
+        updated_at: 2027-01-01
+  - org: openai
+    role: ai
+    data: content
+    sources:
+      - url: https://docs.rollbar.com/docs/data-subprocessors
+        updated_at: 2027-01-01
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The security page says the primary data centre, on Google Cloud Platform, is in the Iowa region. Transactional email is sent through Mailgun."
+sources:
+  - url: https://docs.rollbar.com/docs/privacy-policy
+    updated_at: 2027-01-01
+  - url: https://docs.rollbar.com/docs/terms-of-service
+    updated_at: 2027-01-01
+  - url: https://docs.rollbar.com/docs/security
+    updated_at: 2027-01-01
+  - url: https://docs.rollbar.com/docs/data-subprocessors
+    updated_at: 2027-01-01

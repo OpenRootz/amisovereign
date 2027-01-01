@@ -1,0 +1,23 @@
+id: pdf24
+name: PDF24
+brands: [PDF24 Creator, PDF24 Tools]
+categories: [office]
+types: [pdf-tools]
+kind: software
+operator: pdf24
+website: https://tools.pdf24.org/en/
+description: Free PDF tools offered online and as the PDF24 Creator software for Windows.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: open-format
+notes: PDF24 Creator works offline so files stay on the PC. For the online tools, PDF24 says its servers are located in Germany and files are deleted after one hour.
+sources:
+  - url: https://tools.pdf24.org/en/creator
+    updated_at: 2027-01-02
+  - url: https://tools.pdf24.org/en/
+    updated_at: 2027-01-02
+  - url: https://www.pdf24.org/en/legal-notice
+    updated_at: 2027-01-02

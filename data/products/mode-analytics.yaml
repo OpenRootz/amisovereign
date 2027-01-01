@@ -1,0 +1,21 @@
+id: mode-analytics
+name: Mode
+brands: [Mode Analytics]
+categories: [data]
+types: [business-intelligence]
+kind: service
+operator: mode
+website: https://mode.com
+description: Business intelligence platform combining a SQL editor, notebooks and dashboards.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Storage location and sub-processors are not stated in the cited sources."
+sources:
+  - url: https://mode.com/legal/tos/
+    updated_at: 2027-01-01
+  - url: https://mode.com/security/
+    updated_at: 2027-01-01

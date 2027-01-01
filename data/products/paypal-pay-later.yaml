@@ -1,0 +1,18 @@
+id: paypal-pay-later
+name: PayPal Pay Later
+categories: [bnpl]
+types: [buy-now-pay-later]
+kind: service
+operator: paypal
+website: https://www.paypal.com/us/webapps/mpp/paylater
+description: PayPal's buy now, pay later offers, including the interest-free Pay in 4 instalment plan.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: In September 2025 PayPal agreed to sell US Pay in 4 loan receivables to funds managed by Blue Owl while remaining responsible for underwriting and servicing. Data storage locations are not stated in the cited sources.
+sources:
+  - url: https://newsroom.paypal-corp.com/2025-09-24-PayPal-Announces-a-Multi-Year-Relationship-for-US-Buy-Now-Pay-Later-Receivables-with-Funds-Managed-by-Blue-Owl-Capital
+    updated_at: 2027-01-01

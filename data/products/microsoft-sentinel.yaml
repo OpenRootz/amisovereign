@@ -1,0 +1,21 @@
+id: microsoft-sentinel
+name: Microsoft Sentinel
+categories: [security]
+types: [siem]
+kind: service
+operator: microsoft
+website: https://azure.microsoft.com/en-us/products/microsoft-sentinel
+description: Cloud SIEM and security data platform by Microsoft.
+hosting: [US, CA, BR, IL, IN, JP, KR, QA, AE, EU, FR, DE, IT, "NO", SE, CH, GB, AU, ZA]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Data is stored in the region of the associated Azure Log Analytics workspace, which the customer chooses; regions in East and Southeast Asia are also offered. For workspaces outside Europe and Israel, data is processed in a US region. After 31 March 2027 Sentinel is only available in the Microsoft Defender portal, not the Azure portal."
+sources:
+  - url: https://learn.microsoft.com/en-us/azure/sentinel/geographical-availability-data-residency
+    updated_at: 2027-01-01
+  - url: https://learn.microsoft.com/en-us/azure/sentinel/overview
+    updated_at: 2027-01-01

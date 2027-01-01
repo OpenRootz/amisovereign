@@ -1,0 +1,25 @@
+id: groq
+name: Groq
+brands: [GroqCloud]
+categories: [ai]
+types: [ai-model-api]
+kind: service
+operator: groq
+website: https://groq.com
+description: Cloud API that runs AI models on Groq's own inference chips.
+hosting: [US]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://console.groq.com/docs/your-data, updated_at: 2027-01-01 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://console.groq.com/docs/your-data
+    updated_at: 2027-01-01
+  - url: https://console.groq.com/docs/legal/services-agreement
+    updated_at: 2027-01-01
+notes: Inference inputs and outputs are not retained by default. Retained customer data is stored in Google Cloud in the United States. Customers in the EEA and Switzerland contract with Groq UK Limited.

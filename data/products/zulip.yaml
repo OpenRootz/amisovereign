@@ -1,0 +1,33 @@
+id: zulip
+name: Zulip
+categories: [messaging]
+types: [team-chat]
+kind: software
+operator: zulip
+website: https://zulip.com
+description: "Open-source team chat that organises conversations into topics."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: Apache-2.0
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/zulip/zulip/releases/tag/13.5
+      updated_at: 2027-01-01
+notes: "The hosted Zulip Cloud is run by Kandra Labs; its privacy policy says the services are hosted and operated in the United States, and its sub-processor list names Amazon Web Services, DigitalOcean and Google for infrastructure. The sub-processor list also covers the Zulip push notification service."
+sources:
+  - url: https://github.com/zulip/zulip
+    updated_at: 2027-01-01
+  - url: https://zulip.com/policies/terms
+    updated_at: 2027-01-01
+  - url: https://zulip.com/policies/privacy
+    updated_at: 2027-01-01
+  - url: https://zulip.com/policies/subprocessors
+    updated_at: 2027-01-01
+  - url: https://blog.zulip.com/2026/05/15/announcing-zulip-foundation/
+    updated_at: 2027-01-01

@@ -1,0 +1,17 @@
+id: hyper-v
+name: Microsoft Hyper-V
+categories: [servers]
+types: [virtualization]
+kind: software
+operator: microsoft
+website: https://www.microsoft.com/en-us/windows-server/hyper-v
+description: Hypervisor built into Windows Server and Windows.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+sources:
+  - url: https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/overview
+    updated_at: 2027-01-01

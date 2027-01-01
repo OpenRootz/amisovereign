@@ -1,0 +1,13 @@
+id: replicate
+name: Replicate, LLC
+country: US
+kind: company
+website: https://replicate.com
+owners:
+  - { org: cloudflare, share: "majority (stake not stated)" }
+sources:
+  - url: https://replicate.com/privacy
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/Cloudflare
+    updated_at: 2027-01-01
+notes: Based in San Francisco. Cloudflare acquired the company in November 2025; it continues as its own brand.

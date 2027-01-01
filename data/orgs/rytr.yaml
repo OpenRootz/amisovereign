@@ -1,0 +1,17 @@
+id: rytr
+name: Rytr LLC
+country: US
+kind: company
+website: https://rytr.me
+owners:
+  - org: copysmith
+    share: "presumed majority (acquisition announced in 2022; current site does not mention it)"
+    certainty: presumed
+    sources:
+      - url: https://www.prnewswire.com/news-releases/copysmith-announces-acquisition-of-frase--rytr-launches-copyrytr-301640694.html
+        updated_at: 2027-01-01
+sources:
+  - url: https://rytr.me/terms-of-use
+    updated_at: 2027-01-01
+  - url: https://rytr.me/privacy-policy
+    updated_at: 2027-01-01

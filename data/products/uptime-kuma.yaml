@@ -1,0 +1,26 @@
+id: uptime-kuma
+name: Uptime Kuma
+categories: [monitoring]
+types: [uptime-monitoring]
+kind: software
+website: https://uptime.kuma.pet
+description: "Open-source self-hosted uptime monitoring tool."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/louislam/uptime-kuma/releases/tag/2.5.14
+      updated_at: 2027-01-01
+notes: "Published as an open-source repository; no legal entity is named in the cited sources."
+sources:
+  - url: https://uptime.kuma.pet
+    updated_at: 2027-01-01
+  - url: https://github.com/louislam/uptime-kuma
+    updated_at: 2027-01-01

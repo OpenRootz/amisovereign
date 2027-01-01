@@ -1,0 +1,24 @@
+id: microsoft-entra-id
+name: Microsoft Entra ID
+brands: [Azure Active Directory]
+categories: [identity]
+types: [workforce-sso, login-sso]
+kind: service
+operator: microsoft
+website: https://www.microsoft.com/en-us/security/business/microsoft-entra
+description: Cloud identity and access management service from Microsoft.
+hosting: [EU, US, AU, JP]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The location chosen when the tenant is created sets its geo-location (Australia, Asia/Pacific, EMEA, Japan, North America or Worldwide) and cannot be changed. For EU and EFTA tenants most customer data stays in the EU Data Boundary. Separate US government and China clouds exist.
+sources:
+  - url: https://learn.microsoft.com/en-us/entra/fundamentals/data-residency
+    updated_at: 2027-01-01
+  - url: https://learn.microsoft.com/en-us/entra/fundamentals/data-storage-eu
+    updated_at: 2027-01-01
+  - url: https://learn.microsoft.com/en-us/entra/fundamentals/new-name
+    updated_at: 2027-01-01

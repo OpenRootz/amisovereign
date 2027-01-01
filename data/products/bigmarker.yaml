@@ -1,0 +1,55 @@
+id: bigmarker
+name: BigMarker
+categories: [video]
+types: [webinars]
+kind: service
+operator: bigmarker
+website: https://www.bigmarker.com
+description: Webinar and online events platform.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://kb.bigmarker.com/knowledge/list-of-bigmarker-sub-processors
+        updated_at: 2027-01-01
+      - url: https://get.bigmarker.com/legal/privacy-policy
+        updated_at: 2027-01-01
+  - org: microsoft
+    role: hosting
+    data: content
+    sources:
+      - url: https://kb.bigmarker.com/knowledge/list-of-bigmarker-sub-processors
+        updated_at: 2027-01-01
+      - url: https://get.bigmarker.com/legal/privacy-policy
+        updated_at: 2027-01-01
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://kb.bigmarker.com/knowledge/list-of-bigmarker-sub-processors
+        updated_at: 2027-01-01
+  - org: postmark
+    role: email-delivery
+    data: metadata
+    sources:
+      - url: https://kb.bigmarker.com/knowledge/list-of-bigmarker-sub-processors
+        updated_at: 2027-01-01
+  - org: salesforce
+    role: other
+    data: metadata
+    notes: Listed as CRM.
+    sources:
+      - url: https://kb.bigmarker.com/knowledge/list-of-bigmarker-sub-processors
+        updated_at: 2027-01-01
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy says data may be stored and processed in any country where its cloud providers have facilities.
+sources:
+  - url: https://get.bigmarker.com/legal/privacy-policy
+    updated_at: 2027-01-01
+  - url: https://kb.bigmarker.com/knowledge/list-of-bigmarker-sub-processors
+    updated_at: 2027-01-01

@@ -1,0 +1,21 @@
+id: cyberpanel
+name: CyberPanel
+categories: [hosting]
+types: [hosting-panel]
+kind: software
+operator: cyberpanel
+website: https://cyberpanel.net
+description: Web hosting control panel that runs on OpenLiteSpeed, with optional paid add-ons and hosted services.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: GPL-3.0
+self_hostable: true
+data_export: unknown
+notes: The panel with OpenLiteSpeed is free and open source; premium add-ons and hosted services are sold separately.
+sources:
+  - url: https://cyberpanel.net/
+    updated_at: 2027-01-01
+  - url: https://github.com/usmannasir/cyberpanel
+    updated_at: 2027-01-01

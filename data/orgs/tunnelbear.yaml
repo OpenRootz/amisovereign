@@ -1,0 +1,17 @@
+id: tunnelbear
+name: TunnelBear LLC
+country: CA
+kind: company
+owners:
+  - { org: mcafee, share: "majority (stake not stated)" }
+website: https://www.tunnelbear.com
+notes: Based in Toronto. McAfee announced the acquisition in March 2018.
+sources:
+  - url: https://www.tunnelbear.com/about
+    updated_at: 2027-01-01
+  - url: https://www.tunnelbear.com/privacy-policy
+    updated_at: 2027-01-01
+  - url: https://techcrunch.com/2018/03/08/mcafee-acquires-vpn-company-tunnelbear/
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/TunnelBear
+    updated_at: 2027-01-01

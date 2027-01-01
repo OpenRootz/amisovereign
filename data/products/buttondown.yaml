@@ -1,0 +1,45 @@
+id: buttondown
+name: Buttondown
+categories: [newsletters]
+types: [newsletter]
+kind: service
+operator: buttondown
+website: https://buttondown.com
+description: Newsletter service for writing and sending email to subscribers.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://buttondown.com/legal/subprocessors, updated_at: 2027-01-01 }]
+  - org: postmark
+    role: email-delivery
+    data: content
+    sources: [{ url: https://buttondown.com/legal/subprocessors, updated_at: 2027-01-01 }]
+  - org: sinch
+    role: email-delivery
+    data: content
+    notes: Mailgun.
+    sources: [{ url: https://buttondown.com/legal/subprocessors, updated_at: 2027-01-01 }]
+  - org: heroku
+    role: hosting
+    data: metadata
+    notes: Legacy domain ingress and TLS termination.
+    sources: [{ url: https://buttondown.com/legal/subprocessors, updated_at: 2027-01-01 }]
+  - org: functional-software
+    role: other
+    data: metadata
+    notes: Sentry, error monitoring and performance tracking.
+    sources: [{ url: https://buttondown.com/legal/subprocessors, updated_at: 2027-01-01 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: The sub-processor list says subscriber data is stored in the United States, in the AWS us-west-2 (Oregon) region. Subscriber and email exports are CSV files.
+sources:
+  - url: https://buttondown.com/legal/subprocessors
+    updated_at: 2027-01-01
+  - url: https://buttondown.com/legal/privacy
+    updated_at: 2027-01-01
+  - url: https://docs.buttondown.com/data-exports-email
+    updated_at: 2027-01-01

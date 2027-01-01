@@ -1,0 +1,27 @@
+id: elasticsearch
+name: Elasticsearch
+categories: [cloud, site-search]
+types: [search-engine, site-search]
+kind: software
+operator: elastic
+website: https://www.elastic.co/elasticsearch
+description: Distributed search and analytics engine developed by Elastic.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: AGPL-3.0 OR SSPL-1.0 OR Elastic-2.0
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/elastic/elasticsearch/releases
+      updated_at: 2027-01-01
+notes: Source code is offered under AGPL-3.0, SSPL or the Elastic License 2.0, except that the x-pack folder is under the Elastic License 2.0 only.
+sources:
+  - url: https://github.com/elastic/elasticsearch/blob/main/LICENSE.txt
+    updated_at: 2027-01-01
+  - url: https://github.com/elastic/elasticsearch
+    updated_at: 2027-01-01

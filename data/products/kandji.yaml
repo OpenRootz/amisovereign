@@ -1,0 +1,43 @@
+id: kandji
+name: Iru Endpoint Management
+brands: [Kandji]
+categories: [it-management]
+types: [device-management]
+kind: service
+operator: kandji
+website: https://www.iru.com/kandji-mdm
+description: Device management and security platform, formerly Kandji.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.iru.com/legal/service-providers", updated_at: 2027-01-01 }]
+  - org: fastly-inc
+    role: cdn
+    data: content
+    sources: [{ url: "https://www.iru.com/legal/service-providers", updated_at: 2027-01-01 }]
+  - org: datadog
+    role: other
+    data: content
+    sources: [{ url: "https://www.iru.com/legal/service-providers", updated_at: 2027-01-01 }]
+  - org: openai
+    role: ai
+    data: content
+    sources: [{ url: "https://www.iru.com/legal/service-providers", updated_at: 2027-01-01 }]
+  - org: anthropic
+    role: ai
+    data: content
+    sources: [{ url: "https://www.iru.com/legal/service-providers", updated_at: 2027-01-01 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The sub-processor list names Amazon Web Services as hosting provider with locations in the United States and Germany; it does not say where a customer's data is stored.
+sources:
+  - url: https://www.iru.com/kandji-mdm
+    updated_at: 2027-01-01
+  - url: https://www.iru.com/legal/privacy
+    updated_at: 2027-01-01
+  - url: https://www.iru.com/legal/service-providers
+    updated_at: 2027-01-01

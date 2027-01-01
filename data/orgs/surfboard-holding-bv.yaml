@@ -1,0 +1,17 @@
+id: surfboard-holding-bv
+name: Surfboard Holding BV
+country: NL
+kind: company
+owners:
+  - org: system1-inc
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://en.wikipedia.org/wiki/Startpage.com
+        updated_at: 2027-01-01
+      - url: https://www.morningstar.com/news/business-wire/20261112149276/system1-announces-third-quarter-2026-financial-results
+        updated_at: 2027-01-01
+website: https://www.startpage.com
+notes: "Owns and operates Startpage from The Hague. System1 invested through its subsidiary Privacy One Group and names Startpage among the businesses it operates."
+sources:
+  - url: https://www.startpage.com/en/privacy-policy/
+    updated_at: 2027-01-01

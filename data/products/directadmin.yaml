@@ -1,0 +1,25 @@
+id: directadmin
+name: DirectAdmin
+categories: [hosting]
+types: [hosting-panel]
+kind: software
+operator: directadmin
+website: https://www.directadmin.com
+description: Licensed web hosting control panel installed on the customer's own Linux server.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://docs.directadmin.com/changelog/version-1.718.html
+      updated_at: 2027-01-01
+sources:
+  - url: https://www.directadmin.com/
+    updated_at: 2027-01-01
+  - url: https://docs.directadmin.com/changelog/version-1.718.html
+    updated_at: 2027-01-01

@@ -1,0 +1,22 @@
+id: teamcity
+name: TeamCity
+categories: [developer]
+types: [ci-cd]
+kind: software
+operator: jetbrains
+website: https://www.jetbrains.com/teamcity/
+description: CI/CD server from JetBrains that teams install and run themselves.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: TeamCity On-Premises is installed and run by the customer. A free Professional licence is offered.
+sources:
+  - url: https://www.jetbrains.com/help/teamcity/teamcity-documentation.html
+    updated_at: 2027-01-01
+  - url: https://www.jetbrains.com/teamcity/buy/
+    updated_at: 2027-01-01
+  - url: https://www.jetbrains.com/legal/docs/toolbox/user/
+    updated_at: 2027-01-01

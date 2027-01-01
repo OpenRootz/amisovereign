@@ -1,0 +1,18 @@
+id: facetime
+name: FaceTime
+categories: [video]
+types: [video-meetings]
+kind: service
+operator: apple
+website: https://www.apple.com/ios/facetime/
+description: Apple's audio and video calling service for its devices, which people on Windows or Android can join through a web link.
+hosting: []
+dependencies: []
+encryption: e2e
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Apple says FaceTime is end-to-end encrypted, that it never stores the content of calls, and that it keeps limited information about use for up to 30 days.
+sources:
+  - url: https://www.apple.com/legal/privacy/data/en/face-time/
+    updated_at: 2027-01-01

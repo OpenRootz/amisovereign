@@ -1,0 +1,11 @@
+id: groq
+name: Groq LLC
+country: US
+kind: company
+website: https://groq.com
+sources:
+  - url: https://console.groq.com/docs/legal/services-agreement
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/Groq
+    updated_at: 2027-01-01
+notes: Private company headquartered in Mountain View, California. In December 2025 it agreed a non-exclusive technology licence with Nvidia and stated that it would stay independent. No controlling owner is named in the cited sources.

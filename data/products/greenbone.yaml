@@ -1,0 +1,21 @@
+id: greenbone
+name: Greenbone
+brands: [OPENVAS SCAN, OPENVAS BASIC]
+categories: [security]
+types: [vulnerability-management]
+kind: software
+operator: greenbone
+website: https://www.greenbone.net
+description: Commercial vulnerability management appliances built on the OpenVAS scanner, sold as hardware or virtual machines.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+self_hostable: true
+data_export: unknown
+notes: "OPENVAS SCAN appliances use a subscription feed of vulnerability tests (OPENVAS ENTERPRISE FEED) that may not be redistributed as a whole; individual tests and data objects carry GPL or AGPL licences."
+sources:
+  - url: https://www.greenbone.net/en/products/
+    updated_at: 2027-01-01
+  - url: https://www.greenbone.net/en/license-information/
+    updated_at: 2027-01-01

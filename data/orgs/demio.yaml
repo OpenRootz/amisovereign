@@ -1,0 +1,13 @@
+id: demio
+name: Demio Holding, Inc.
+country: US
+kind: company
+owners:
+  - { org: parabolic-technologies, share: "majority (stake not stated)" }
+website: https://www.demio.com
+notes: A Delaware corporation. Its terms and website say Demio is part of Banzai, which was renamed Parabolic Technologies in October 2026.
+sources:
+  - url: https://www.demio.com/terms-and-conditions
+    updated_at: 2027-01-01
+  - url: https://www.demio.com/
+    updated_at: 2027-01-01

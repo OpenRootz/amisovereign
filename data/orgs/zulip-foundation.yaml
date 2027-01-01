@@ -1,0 +1,11 @@
+id: zulip-foundation
+name: "Zulip Foundation"
+country: US
+kind: nonprofit
+website: https://zulip.com
+notes: "Independent non-profit steward of the Zulip project. In November 2026 it was applying for US federal 501(c)(3) status."
+sources:
+  - url: https://blog.zulip.com/2026/05/15/announcing-zulip-foundation/
+    updated_at: 2027-01-01
+  - url: https://blog.zulip.com/2026/11/03/zulip-foundation-updates/
+    updated_at: 2027-01-01

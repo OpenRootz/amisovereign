@@ -1,0 +1,43 @@
+id: betterworks
+name: Betterworks
+categories: [hr]
+types: [performance-management]
+kind: service
+operator: betterworks
+website: https://www.betterworks.com
+description: Performance management software covering goals, feedback, reviews and employee engagement.
+hosting: [US, IE]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.betterworks.com/sub-processors", updated_at: 2027-01-01 }]
+  - org: mongodb
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.betterworks.com/sub-processors", updated_at: 2027-01-01 }]
+  - org: salesforce
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.betterworks.com/sub-processors", updated_at: 2027-01-01 }]
+  - org: twilio
+    role: email-delivery
+    data: content
+    sources: [{ url: "https://www.betterworks.com/sub-processors", updated_at: 2027-01-01 }]
+  - org: openai
+    role: ai
+    data: content
+    sources: [{ url: "https://www.betterworks.com/sub-processors", updated_at: 2027-01-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Data centres are in the United States (North Virginia) and Ireland; the EU location is used for customers who require it. Salesforce appears as Heroku; OpenAI is listed as an optional service.
+sources:
+  - url: https://www.betterworks.com/security
+    updated_at: 2027-01-01
+  - url: https://www.betterworks.com/sub-processors
+    updated_at: 2027-01-01
+  - url: https://www.betterworks.com/privacy-notice
+    updated_at: 2027-01-01

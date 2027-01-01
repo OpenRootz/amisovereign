@@ -1,0 +1,15 @@
+id: splitit
+name: Splitit USA Inc.
+country: US
+kind: company
+owners:
+  - { org: motive-partners, share: "controlling stake" }
+website: https://www.splitit.com
+notes: The Splitit group also includes Splitit Ltd. and Splitit UK Limited. The group left the Australian Securities Exchange in 2023 and moved its headquarters from Israel to the Cayman Islands.
+sources:
+  - url: https://www.splitit.com/legals/shopper-terms-conditions/united-states-english/
+    updated_at: 2027-01-01
+  - url: https://finovate.com/splitit-goes-private-motive-partners-acquires-controling-stake/
+    updated_at: 2027-01-01
+  - url: https://smallcaps.com.au/article/splitit-payments-delist-asx-re-establish-private-company-cayman-islands
+    updated_at: 2027-01-01

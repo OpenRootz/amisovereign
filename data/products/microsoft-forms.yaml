@@ -1,0 +1,23 @@
+id: microsoft-forms
+name: Microsoft Forms
+categories: [forms]
+types: [form-builder, survey]
+kind: service
+operator: microsoft
+website: https://forms.office.com
+description: Online form, quiz and survey builder from Microsoft.
+hosting: [US, EU, AU]
+hosting_mode: customer-choice
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The storage location follows the tenant's default geography: EU and EFTA tenants are stored in the EU/EFTA region, other European tenants in the Europe region, Australian tenants that provisioned Forms after 12 October 2022 in Australia, and other tenants, including older Australian ones, in the United States."
+sources:
+  - url: https://learn.microsoft.com/en-us/microsoft-365/data-residency/m365-dr-service-other
+    updated_at: 2027-01-01
+  - url: https://support.microsoft.com/en-us/forms/security-and-privacy-in-microsoft-forms
+    updated_at: 2027-01-01
+  - url: https://www.microsoft.com/en-us/privacy/privacystatement
+    updated_at: 2027-01-01

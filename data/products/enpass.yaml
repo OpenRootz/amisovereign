@@ -1,0 +1,22 @@
+id: enpass
+name: Enpass
+categories: [passwords]
+types: [password-manager]
+kind: software
+operator: enpass
+website: https://www.enpass.io
+description: Password manager that keeps vaults on the user's devices, with optional sync through the user's own cloud storage.
+hosting: []
+dependencies: []
+encryption: zero-access
+open_source: none
+self_hostable: true
+data_export: open-format
+notes: Enpass says vault data is not saved on its servers unless a business customer uses the Enpass-hosted Hub, which stores additional data there; optional sync goes through the user's own iCloud, Dropbox, Google Drive, OneDrive or WebDAV storage. It uses the open-source SQLCipher engine. Vaults can be exported as JSON.
+sources:
+  - url: https://www.enpass.io/security/
+    updated_at: 2027-01-02
+  - url: https://www.enpass.io/privacy-notice/
+    updated_at: 2027-01-02
+  - url: https://help.enpass.io/personal/latest/all/importing-from-enpass
+    updated_at: 2027-01-02

@@ -1,0 +1,20 @@
+id: wheniwork
+name: When I Work, Inc.
+country: US
+kind: company
+owners:
+  - org: bain-capital
+    share: "presumed majority (press describes the 2021 deal as a majority growth investment)"
+    certainty: presumed
+    sources:
+      - url: https://techcrunch.com/2021/11/01/when-i-work-an-messaging-app-that-lets-shift-based-teams-schedule-work-and-more-raises-200m/
+        updated_at: 2027-01-01
+      - url: https://www.baincapital.com/news/when-i-work-secures-200-million-growth-investment-bain-capital-tech-opportunities
+        updated_at: 2027-01-01
+website: https://wheniwork.com
+notes: Based in Minneapolis. The privacy notice uses the name When I Work, LLC. Bain Capital Tech Opportunities invested in November 2021.
+sources:
+  - url: https://wheniwork.com/terms
+    updated_at: 2027-01-01
+  - url: https://wheniwork.com/privacy
+    updated_at: 2027-01-01

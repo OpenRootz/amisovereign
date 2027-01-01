@@ -1,0 +1,31 @@
+id: kaspersky-lab
+name: AO Kaspersky Lab
+country: RU
+kind: company
+sanctions:
+  - regime: ua
+    since: 2024-05-22
+    program: "Ukraine NSDC decision enacted by presidential decree 340/2024; until 2034-05-22. INN 7713140469. First listed in 2015"
+    sources:
+      - url: https://www.opensanctions.org/entities/NK-YkZzXzB3APczJmA7UKw5QC/
+        updated_at: 2027-01-02
+restrictions:
+  - regime: us-fcc-covered
+    since: 2022-03-25
+    program: "Information security products and services supplied by AO Kaspersky Lab or its affiliates (Secure Networks Act)"
+    sources:
+      - url: https://www.fcc.gov/supplychain/coveredlist
+        updated_at: 2027-01-02
+  - regime: us-bis-entity
+    since: 2024-06-24
+    program: "Entity List: listed as AO Kaspersky Lab; OOO Kaspersky Group and Kaspersky Labs Limited (UK) are listed too"
+    sources:
+      - url: https://www.govinfo.gov/content/pkg/FR-2024-06-24/html/2024-13695.htm
+        updated_at: 2027-01-01
+website: https://www.kaspersky.com
+notes: Based in Moscow. A private individual holds 75% or more of Kaspersky Labs Limited (UK); the cited sources do not state how that company and AO Kaspersky Lab are linked.
+sources:
+  - url: https://www.kaspersky.com/products-and-services-privacy-policy
+    updated_at: 2027-01-01
+  - url: https://find-and-update.company-information.service.gov.uk/company/04249748/persons-with-significant-control
+    updated_at: 2027-01-01

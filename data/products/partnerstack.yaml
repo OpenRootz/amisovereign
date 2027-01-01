@@ -1,0 +1,54 @@
+id: partnerstack
+name: PartnerStack
+categories: [advertising]
+types: [affiliate]
+kind: service
+operator: partnerstack
+website: https://partnerstack.com
+description: Partner relationship and affiliate management platform for business software companies.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://partnerstack.com/legal/sub-processors
+        updated_at: 2027-01-01
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://partnerstack.com/legal/sub-processors
+        updated_at: 2027-01-01
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources:
+      - url: https://partnerstack.com/legal/sub-processors
+        updated_at: 2027-01-01
+  - org: sendgrid
+    role: email-delivery
+    data: content
+    sources:
+      - url: https://partnerstack.com/legal/sub-processors
+        updated_at: 2027-01-01
+  - org: zendesk
+    role: support
+    data: content
+    sources:
+      - url: https://partnerstack.com/legal/sub-processors
+        updated_at: 2027-01-01
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The sub-processor list gives processing locations, including the United States; no storage location is stated in the cited sources.
+sources:
+  - url: https://partnerstack.com/legal/privacy-policy
+    updated_at: 2027-01-01
+  - url: https://partnerstack.com/legal/partner
+    updated_at: 2027-01-01
+  - url: https://partnerstack.com/legal/sub-processors
+    updated_at: 2027-01-01
+  - url: https://partnerstack.com/legal/security
+    updated_at: 2027-01-01

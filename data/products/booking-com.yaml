@@ -1,0 +1,18 @@
+id: booking-com
+name: Booking.com
+categories: [marketplaces]
+types: [marketplace]
+kind: service
+operator: booking-com
+website: https://www.booking.com
+description: Online travel platform for booking accommodation and other travel services.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy notice says personal data could be accessible from, transferred to or stored in countries with other data protection laws; storage countries are not stated.
+sources:
+  - url: https://www.booking.com/content/privacy.html
+    updated_at: 2027-01-01

@@ -1,0 +1,15 @@
+id: glovo
+name: Glovoapp23, S.A.
+aliases: [Glovo]
+country: ES
+kind: company
+owners:
+  - org: delivery-hero
+    share: "about 94% (at closing in July 2022)"
+website: https://glovoapp.com
+notes: Trades as Glovo, headquartered in Barcelona. Under the agreement for Uber's takeover of Delivery Hero, Glovo's businesses in Spain, Poland, Portugal, Romania and Moldova are to be sold to SSW Partners once the offer completes.
+sources:
+  - url: https://en.wikipedia.org/wiki/Glovo
+    updated_at: 2027-01-01
+  - url: https://www.businessday.co.za/companies/2026-07-16-prosus-finally-sells-delivery-hero-for-nearly-15m-as-uber-swoops-in/
+    updated_at: 2027-01-01

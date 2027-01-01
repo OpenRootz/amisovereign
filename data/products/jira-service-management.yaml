@@ -1,0 +1,43 @@
+id: jira-service-management
+name: Jira Service Management
+categories: [it-management]
+types: [it-service-management]
+kind: service
+operator: atlassian
+website: https://www.atlassian.com/software/jira/service-management
+description: IT service management platform by Atlassian for service desks, incidents and assets.
+hosting: [US, IE, DE, GB, CH, AU, CA, IN, JP, SG, KR]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.atlassian.com/legal/sub-processors", updated_at: 2027-01-01 }]
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources: [{ url: "https://www.atlassian.com/legal/sub-processors", updated_at: 2027-01-01 }]
+  - org: mongodb
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.atlassian.com/legal/sub-processors", updated_at: 2027-01-01 }]
+  - org: twilio
+    role: email-delivery
+    data: content
+    sources: [{ url: "https://www.atlassian.com/legal/sub-processors", updated_at: 2027-01-01 }]
+  - org: sinch
+    role: email-delivery
+    data: content
+    sources: [{ url: "https://www.atlassian.com/legal/sub-processors", updated_at: 2027-01-01 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Data residency pins in-scope app data to a chosen region on Amazon Web Services; without a choice data may move between regions. The self-managed Data Center edition has not been sold to new customers since March 2026 and reaches end of life in March 2029."
+sources:
+  - url: https://support.atlassian.com/security-and-access-policies/docs/understand-data-residency/
+    updated_at: 2027-01-01
+  - url: https://www.atlassian.com/legal/sub-processors
+    updated_at: 2027-01-01
+  - url: https://www.atlassian.com/licensing/data-center-end-of-life
+    updated_at: 2027-01-01

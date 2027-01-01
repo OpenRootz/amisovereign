@@ -1,0 +1,41 @@
+id: envoy
+name: Envoy
+categories: [it-management]
+types: [visitor-management]
+kind: service
+operator: envoy
+website: https://envoy.com
+description: Workplace platform for visitor management, desk and room booking and deliveries.
+hosting: [US, DE]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://envoy.com/legal/subprocessors", updated_at: 2027-01-01 }]
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources: [{ url: "https://envoy.com/legal/security-and-privacy", updated_at: 2027-01-01 }]
+  - org: datadog
+    role: other
+    data: content
+    sources: [{ url: "https://envoy.com/legal/subprocessors", updated_at: 2027-01-01 }]
+  - org: twilio
+    role: other
+    data: content
+    sources: [{ url: "https://envoy.com/legal/subprocessors", updated_at: 2027-01-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: Most customer data is stored on Amazon Web Services in Virginia, California and Oregon; data of EU accounts is stored in Frankfurt. Visitor data can be downloaded as CSV.
+sources:
+  - url: https://envoy.help/en/articles/3330093-customer-data-storage
+    updated_at: 2027-01-01
+  - url: https://envoy.help/en/articles/9221726-eu-data-settings-for-visitors
+    updated_at: 2027-01-01
+  - url: https://envoy.com/legal/security-and-privacy
+    updated_at: 2027-01-01
+  - url: https://slack.com/marketplace/A026TMMGZ-envoy
+    updated_at: 2027-01-01

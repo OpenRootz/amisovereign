@@ -1,0 +1,21 @@
+id: opera-pms
+name: OPERA Cloud
+brands: [Opera PMS, OPERA Cloud Property Management]
+categories: [hospitality]
+types: [hotel-management]
+kind: service
+operator: oracle
+website: https://www.oracle.com/hospitality/hotel-property-management/
+description: Oracle Hospitality's cloud property management system for hotels, covering reservations, rooms, rates, billing and guest data.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Storage locations are not stated in the cited sources.
+sources:
+  - url: https://www.oracle.com/hospitality/hotel-property-management/
+    updated_at: 2027-01-01
+  - url: https://www.oracle.com/legal/privacy/services-privacy-policy/
+    updated_at: 2027-01-01

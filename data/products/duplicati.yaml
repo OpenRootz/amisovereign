@@ -1,0 +1,27 @@
+id: duplicati
+name: Duplicati
+categories: [cloud-storage]
+types: [backup]
+kind: software
+operator: duplicati
+website: https://duplicati.com
+description: Backup client that stores encrypted, incremental backups on cloud storage services and remote file servers.
+hosting: []
+dependencies: []
+encryption: e2e
+open_source: open-core
+license: MIT
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/duplicati/duplicati/releases
+      updated_at: 2027-01-01
+notes: The core is MIT-licensed and the proprietary folder is under a Duplicati software licence. Backups are encrypted with AES-256 or GNU Privacy Guard before upload. The maker also offers an optional hosted console and backup storage.
+sources:
+  - url: https://github.com/duplicati/duplicati
+    updated_at: 2027-01-01
+  - url: https://duplicati.com/pricing
+    updated_at: 2027-01-01

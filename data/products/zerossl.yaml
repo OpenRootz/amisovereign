@@ -1,0 +1,42 @@
+id: zerossl
+name: ZeroSSL
+categories: [certificates]
+types: [tls-certificates]
+kind: service
+operator: zerossl
+website: https://zerossl.com
+description: Service issuing free and paid TLS certificates, with ACME automation.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://zerossl.com/legal/privacy, updated_at: 2027-01-01 }]
+  - org: zendesk
+    role: support
+    data: content
+    sources: [{ url: https://zerossl.com/legal/privacy, updated_at: 2027-01-01 }]
+  - org: intuit
+    role: email-delivery
+    data: metadata
+    notes: Mailchimp.
+    sources: [{ url: https://zerossl.com/legal/privacy, updated_at: 2027-01-01 }]
+  - org: functional-software
+    role: other
+    data: metadata
+    notes: Sentry error tracking.
+    sources: [{ url: https://zerossl.com/legal/privacy, updated_at: 2027-01-01 }]
+  - org: stripe
+    role: payments
+    data: none
+    sources: [{ url: https://zerossl.com/legal/privacy, updated_at: 2027-01-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy lists encrypted transmission and encrypted storage and names no storage location.
+sources:
+  - url: https://zerossl.com/legal/privacy
+    updated_at: 2027-01-01
+  - url: https://zerossl.com/legal/terms
+    updated_at: 2027-01-01

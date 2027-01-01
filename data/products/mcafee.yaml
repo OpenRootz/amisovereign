@@ -1,0 +1,21 @@
+id: mcafee
+name: McAfee
+categories: [vpn]
+types: [consumer-antivirus]
+kind: software
+operator: mcafee
+website: https://www.mcafee.com
+description: Consumer security software including antivirus.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+license: Proprietary
+self_hostable: false
+data_export: unknown
+notes: McAfee's privacy notice says information may be stored on servers in the United States and wherever McAfee and its service providers have facilities.
+sources:
+  - url: https://home.mcafee.com/mobile/privacy.htm
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/McAfee
+    updated_at: 2027-01-01

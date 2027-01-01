@@ -1,0 +1,13 @@
+id: nutshell
+name: Nutshell, Inc.
+country: US
+kind: company
+website: https://www.nutshell.com
+owners:
+  - { org: webfx, share: "majority (stake not stated)" }
+notes: "WebFX announced in 2022 that it had acquired Nutshell."
+sources:
+  - url: https://www.nutshell.com/legal/privacy
+    updated_at: 2027-01-01
+  - url: https://www.nutshell.com/blog/webfx-partnership
+    updated_at: 2027-01-01

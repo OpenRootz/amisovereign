@@ -1,0 +1,14 @@
+id: qlik
+name: QlikTech International AB
+aliases: [Qlik]
+country: SE
+kind: company
+website: https://www.qlik.com
+owners:
+  - { org: thoma-bravo, share: "majority (stake not stated)" }
+notes: "Founded in Lund, Sweden; Qlik is now based in King of Prussia, Pennsylvania. Thoma Bravo completed its acquisition of Qlik in August 2016."
+sources:
+  - url: https://www.qlik.com/us/legal/privacy-and-cookie-notice
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/Qlik
+    updated_at: 2027-01-01

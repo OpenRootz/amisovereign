@@ -1,0 +1,29 @@
+id: jenkins
+name: Jenkins
+categories: [developer]
+types: [ci-cd]
+kind: software
+operator: linux-foundation
+website: https://www.jenkins.io
+description: Open-source automation server for continuous integration and delivery that users run themselves.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://www.jenkins.io/changelog/
+      updated_at: 2027-01-01
+notes: "The project is part of the Continuous Delivery Foundation; Linux Foundation legal entities own the project assets. The Jenkins trademark is held by LF Charities, Inc. Plugins may use other open-source licences."
+sources:
+  - url: https://www.jenkins.io/project/governance/
+    updated_at: 2027-01-01
+  - url: https://www.jenkins.io/press/
+    updated_at: 2027-01-01
+  - url: https://www.jenkins.io/changelog/
+    updated_at: 2027-01-01

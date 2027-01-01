@@ -1,0 +1,20 @@
+id: cloudflare-turnstile
+name: Cloudflare Turnstile
+categories: [security]
+types: [captcha]
+kind: service
+operator: cloudflare
+website: https://www.cloudflare.com/products/turnstile/
+description: CAPTCHA replacement by Cloudflare that checks whether website visitors are human without visual puzzles.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Turnstile processes signals such as IP address, TLS fingerprint and user agent. Cloudflare acts as processor for website operators and as controller when it uses the signals to improve bot detection. It can be used without Cloudflare's CDN."
+sources:
+  - url: https://www.cloudflare.com/turnstile-privacy-policy/
+    updated_at: 2027-01-01
+  - url: https://developers.cloudflare.com/turnstile/
+    updated_at: 2027-01-01

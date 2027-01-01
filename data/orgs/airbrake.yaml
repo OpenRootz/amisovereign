@@ -1,0 +1,18 @@
+id: airbrake
+name: "Airbrake Technologies, Inc."
+country: US
+kind: company
+owners:
+  - org: logicmonitor
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://www.airbrake.io/about-us
+        updated_at: 2027-01-01
+website: https://airbrake.io
+sources:
+  - url: https://www.airbrake.io/terms
+    updated_at: 2027-01-01
+  - url: https://www.airbrake.io/privacy
+    updated_at: 2027-01-01
+  - url: https://www.airbrake.io/about-us
+    updated_at: 2027-01-01

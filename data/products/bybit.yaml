@@ -1,0 +1,20 @@
+id: bybit
+name: Bybit
+categories: [banking]
+types: [crypto-trading]
+kind: service
+operator: bybit
+website: https://www.bybit.com
+description: Cryptocurrency exchange.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://www.bybit.com/common-static/compliance/legal/BYBIT/27aeccddff202896cb366e3de5897d17.pdf
+    updated_at: 2027-01-01
+  - url: https://www.bybit.com/common-static/compliance/legal/BYBIT/e4fc739f23ca334a136074f58a6c58ea.pdf
+    updated_at: 2027-01-01
+notes: The privacy policy says personal information is processed in Seychelles and may be stored where the company's main offices are, without naming a storage location. Some regions are served by separate Bybit companies, for example in the United Arab Emirates. The terms exclude users in the United States and several other countries.

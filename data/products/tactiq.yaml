@@ -1,0 +1,42 @@
+id: tactiq
+name: Tactiq
+categories: [ai]
+types: [ai-notetaker]
+kind: service
+operator: tactiq
+website: https://tactiq.io
+description: Browser extension and web app that transcribes online meetings and summarises them with AI.
+hosting: []
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://trust.tactiq.io/subprocessors, updated_at: 2027-01-01 }]
+  - org: microsoft
+    role: ai
+    data: content
+    notes: Azure OpenAI.
+    sources: [{ url: https://trust.tactiq.io/subprocessors, updated_at: 2027-01-01 }]
+  - org: datadog
+    role: other
+    data: metadata
+    notes: Monitoring and logging.
+    sources: [{ url: https://trust.tactiq.io/subprocessors, updated_at: 2027-01-01 }]
+  - org: intercom
+    role: support
+    data: content
+    sources: [{ url: https://trust.tactiq.io/subprocessors, updated_at: 2027-01-01 }]
+  - org: mixpanel
+    role: analytics
+    data: metadata
+    sources: [{ url: https://trust.tactiq.io/subprocessors, updated_at: 2027-01-01 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://tactiq.io/privacy/privacy
+    updated_at: 2027-01-01
+  - url: https://trust.tactiq.io/subprocessors
+    updated_at: 2027-01-01
+notes: The privacy policy says data is stored in Google Cloud and names no region. Users can control where transcripts are stored through settings and integrations.

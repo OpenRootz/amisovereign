@@ -1,0 +1,20 @@
+id: apple-notes
+name: Apple Notes
+categories: [knowledge]
+types: [notes]
+kind: software
+operator: apple
+website: https://apps.apple.com/us/app/notes/id1110145109
+description: Apple's note-taking app, with sync through iCloud.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: With iCloud standard data protection, the default, synced data is encrypted but Apple can decrypt it. Notes are end-to-end encrypted if the user turns on Advanced Data Protection.
+sources:
+  - url: https://apps.apple.com/us/app/notes/id1110145109
+    updated_at: 2027-01-01
+  - url: https://support.apple.com/en-us/102651
+    updated_at: 2027-01-01

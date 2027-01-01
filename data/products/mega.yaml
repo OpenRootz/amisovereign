@@ -1,0 +1,23 @@
+id: mega
+name: MEGA
+categories: [cloud-storage]
+types: [cloud-storage]
+kind: service
+operator: mega
+website: https://mega.io
+description: Cloud storage and file sharing service with user-controlled end-to-end encryption.
+hosting: [JP, CA, EU]
+dependencies: []
+encryption: e2e
+open_source: none
+license: MEGA Limited Code Review Licence
+self_hostable: false
+data_export: unknown
+notes: "The terms name primary data centres in Japan, Canada and/or the European Union; data may transit or be temporarily stored in other countries. The client source code is published for review under MEGA's own source-available licence."
+sources:
+  - url: https://mega.io/terms
+    updated_at: 2027-01-01
+  - url: https://mega.io/security
+    updated_at: 2027-01-01
+  - url: https://github.com/meganz/webclient/blob/master/LICENCE.md
+    updated_at: 2027-01-01

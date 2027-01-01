@@ -1,0 +1,13 @@
+id: opera-limited
+name: Opera Limited
+country: KY
+kind: company
+owners:
+  - { org: kunlun-tech, share: "68%" }
+website: https://investor.opera.com
+notes: "Cayman Islands company with American Depositary Shares listed in the US. Kunlun holds its stake indirectly; the annual report for 2025 describes Opera as a consolidated subsidiary of Kunlun."
+sources:
+  - url: https://www.sec.gov/Archives/edgar/data/1737450/000173745026000005/opra-20251231.htm
+    updated_at: 2027-01-01
+screening_cleared:
+  - { regime: us-ofac, reference: "34058", note: "Holding company OPERA registered in the Democratic Republic of the Congo; unrelated to Opera Limited" }

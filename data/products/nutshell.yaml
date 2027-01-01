@@ -1,0 +1,26 @@
+id: nutshell
+name: Nutshell
+categories: [crm]
+types: [crm]
+kind: service
+operator: nutshell
+website: https://www.nutshell.com
+description: CRM and email marketing software for B2B sales teams.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.nutshell.com/security, updated_at: 2027-01-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "CRM data is stored on Amazon Web Services; the security page and DPA name no storage country. The DPA allows processing in the United States and other countries."
+sources:
+  - url: https://www.nutshell.com/security
+    updated_at: 2027-01-01
+  - url: https://www.nutshell.com/legal/dpa
+    updated_at: 2027-01-01
+  - url: https://www.nutshell.com/legal/terms
+    updated_at: 2027-01-01

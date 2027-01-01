@@ -1,0 +1,25 @@
+id: foobar2000
+name: foobar2000
+categories: [media-software]
+types: [media-player]
+kind: software
+website: https://www.foobar2000.org
+description: Freeware audio player for Windows, macOS, Android and iOS.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://www.foobar2000.org/news
+      updated_at: 2027-01-01
+notes: Developed by a private individual. The licence permits redistribution of unmodified binaries only.
+sources:
+  - url: https://www.foobar2000.org/
+    updated_at: 2027-01-01
+  - url: https://www.foobar2000.org/license
+    updated_at: 2027-01-01

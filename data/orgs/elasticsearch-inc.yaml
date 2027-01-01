@@ -1,0 +1,13 @@
+id: elasticsearch-inc
+name: "Elasticsearch, Inc."
+country: US
+kind: company
+owners:
+  - { org: elastic-nv, share: "majority (stake not stated; listed as a subsidiary)" }
+website: https://www.elastic.co
+notes: "Delaware corporation with its principal place of business in Mountain View, California."
+sources:
+  - url: https://www.elastic.co/agreements/inc/swiftype-site-search
+    updated_at: 2027-01-01
+  - url: https://www.sec.gov/Archives/edgar/data/1707753/000170775325000021/a25q4ex211.htm
+    updated_at: 2027-01-01

@@ -1,0 +1,20 @@
+id: fontsource
+name: Fontsource
+categories: [fonts-media]
+types: [web-fonts]
+kind: software
+website: https://fontsource.org
+description: Collection of open-source fonts packaged on NPM for self-hosting on websites.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT
+self_hostable: true
+data_export: unknown
+notes: "No company or foundation behind the project is named in the cited sources. The MIT licence covers the repository; individual fonts carry their own licences."
+sources:
+  - url: https://fontsource.org/docs/getting-started/introduction
+    updated_at: 2027-01-01
+  - url: https://github.com/fontsource/fontsource
+    updated_at: 2027-01-01

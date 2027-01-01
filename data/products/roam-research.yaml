@@ -1,0 +1,18 @@
+id: roam-research
+name: Roam Research
+categories: [knowledge]
+types: [notes]
+kind: service
+operator: roam-research
+website: https://roamresearch.com
+description: Note-taking tool for networked notes with links between pages.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Terms, privacy policy and storage location are not covered by the cited sources.
+sources:
+  - url: https://en.wikipedia.org/wiki/Roam_(software)
+    updated_at: 2027-01-01

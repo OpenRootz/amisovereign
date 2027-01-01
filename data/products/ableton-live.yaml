@@ -1,0 +1,25 @@
+id: ableton-live
+name: Ableton Live
+categories: [media-software]
+types: [audio-editor]
+kind: software
+operator: ableton
+website: https://www.ableton.com/live/
+description: Digital audio workstation for music production and live performance.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://www.ableton.com/en/release-notes/live-12/
+      updated_at: 2027-01-01
+sources:
+  - url: https://www.ableton.com/en/release-notes/live-12/
+    updated_at: 2027-01-01
+  - url: https://www.ableton.com/en/privacy/
+    updated_at: 2027-01-01

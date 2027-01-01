@@ -1,0 +1,11 @@
+id: kodi
+name: "XBMC Foundation"
+country: US
+kind: nonprofit
+website: https://kodi.tv
+notes: "Non-profit organisation that runs the Kodi media centre project."
+sources:
+  - url: https://github.com/xbmc/xbmc
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/Kodi_(software)
+    updated_at: 2027-01-01

@@ -1,0 +1,13 @@
+id: contractbook
+name: Contractbook ApS
+country: DK
+kind: company
+owners:
+  - { org: scrive-ab, share: "majority (stake not stated)" }
+website: https://contractbook.com
+notes: "Copenhagen-based company, registered under CVR number 36890649; its website footer shows that number with the name Scrive ApS. Scrive announced its acquisition in June 2025."
+sources:
+  - url: https://contractbook.com/legal/privacy-policy
+    updated_at: 2027-01-01
+  - url: https://www.scrive.com/resources/knowledge-hub/news/scrive-and-contractbook
+    updated_at: 2027-01-01

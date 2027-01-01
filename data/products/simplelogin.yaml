@@ -1,0 +1,35 @@
+id: simplelogin
+name: SimpleLogin
+categories: [mailbox]
+types: [email-forwarding]
+kind: service
+operator: proton-ag
+website: https://simplelogin.io
+description: Open-source email alias service from Proton.
+hosting: [DE, CH, NL, FR]
+dependencies:
+  - org: upcloud
+    role: hosting
+    data: content
+    sources:
+      - url: https://simplelogin.io/privacy/
+        updated_at: 2027-01-01
+encryption: at-rest
+open_source: full
+license: AGPL-3.0
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/simple-login/app/releases
+      updated_at: 2027-01-01
+notes: Servers are provided by Proton and UpCloud. Databases and backups are encrypted at rest; the service can read metadata and unencrypted incoming messages in transit.
+sources:
+  - url: https://simplelogin.io/privacy/
+    updated_at: 2027-01-01
+  - url: https://simplelogin.io/terms/
+    updated_at: 2027-01-01
+  - url: https://github.com/simple-login/app
+    updated_at: 2027-01-01

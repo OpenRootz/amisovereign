@@ -1,0 +1,20 @@
+id: checkmarx
+name: Checkmarx
+categories: [security]
+types: [app-security]
+kind: service
+operator: checkmarx
+website: https://checkmarx.com
+description: Application security testing platform for source code and software supply chains.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Storage locations for customer data are not stated in the cited sources."
+sources:
+  - url: https://checkmarx.com/legal/privacy-policy/
+    updated_at: 2027-01-01
+  - url: https://checkmarx.com/company/about-checkmarx/
+    updated_at: 2027-01-01

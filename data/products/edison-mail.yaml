@@ -1,0 +1,20 @@
+id: edison-mail
+name: Edison Mail
+categories: [email-client]
+types: [email-client]
+kind: software
+operator: edison-software
+website: https://www.edisonmail.com
+description: Free email app whose maker funds it by selling research based on de-identified user data.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says information is processed in the United States or elsewhere and that de-identified data, including commercial data drawn from the service, is sold to business subscribers. It names no storage location."
+sources:
+  - url: https://www.edisonmail.com/privacy
+    updated_at: 2027-01-01
+  - url: https://www.edisonmail.com/security-privacy
+    updated_at: 2027-01-01

@@ -1,0 +1,22 @@
+id: just-eat
+name: Just Eat
+categories: [hospitality]
+types: [food-delivery]
+kind: service
+operator: just-eat-takeaway
+website: https://www.justeat.com
+description: Online food ordering and delivery platform of Just Eat Takeaway.com.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy statement names Takeaway.com Group B.V. in the Netherlands as data controller; the Irish website terms are issued by Just-Eat Ireland Limited. Personal data may be transferred outside the EEA, Switzerland, Israel, Australia and the UK.
+sources:
+  - url: https://www.just-eat.ie/privacy-policy
+    updated_at: 2027-01-01
+  - url: https://www.just-eat.ie/terms-and-conditions
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/Just_Eat
+    updated_at: 2027-01-01

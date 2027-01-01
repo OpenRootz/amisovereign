@@ -1,0 +1,26 @@
+id: connectwise-automate
+name: ConnectWise Automate
+categories: [it-management]
+types: [remote-monitoring]
+kind: service
+operator: connectwise
+website: https://www.connectwise.com/platform/automate
+description: Remote monitoring and management platform for managed service providers, offered in the cloud or on-premises.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.connectwise.com/globalassets/media/documents/soc3/connectwise-rmm-2023-soc3-type-ii-report-final.pdf", updated_at: 2027-01-01 }]
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: A 2023 SOC 3 report says the cloud version of Automate is hosted in AWS; the cited sources name no storage region.
+sources:
+  - url: https://www.connectwise.com/company/privacy-policy
+    updated_at: 2027-01-01
+  - url: https://www.connectwise.com/platform/automate
+    updated_at: 2027-01-01
+  - url: https://www.connectwise.com/globalassets/media/documents/soc3/connectwise-rmm-2023-soc3-type-ii-report-final.pdf
+    updated_at: 2027-01-01

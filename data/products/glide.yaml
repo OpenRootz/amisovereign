@@ -1,0 +1,52 @@
+id: glide
+name: Glide
+categories: [developer]
+types: [low-code]
+kind: service
+operator: glide
+website: https://www.glideapps.com
+description: No-code platform for building apps on top of business data such as spreadsheets.
+hosting: [US]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.glideapps.com/legal/subprocessors
+        updated_at: 2027-01-01
+  - org: anthropic
+    role: ai
+    data: content
+    sources:
+      - url: https://www.glideapps.com/legal/subprocessors
+        updated_at: 2027-01-01
+  - org: openai
+    role: ai
+    data: content
+    sources:
+      - url: https://www.glideapps.com/legal/subprocessors
+        updated_at: 2027-01-01
+  - org: formagrid
+    role: other
+    data: content
+    sources:
+      - url: https://www.glideapps.com/legal/subprocessors
+        updated_at: 2027-01-01
+  - org: cloudinary-ltd
+    role: other
+    data: content
+    sources:
+      - url: https://www.glideapps.com/legal/subprocessors
+        updated_at: 2027-01-01
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Glide's security whitepaper says customer data and servers are hosted on Google Cloud Platform in the US. Glide holds the encryption keys."
+sources:
+  - url: https://www.glideapps.com/privacy
+    updated_at: 2027-01-01
+  - url: https://glideapps.com/security-center/security-whitepaper
+    updated_at: 2027-01-01
+  - url: https://www.glideapps.com/legal/subprocessors
+    updated_at: 2027-01-01

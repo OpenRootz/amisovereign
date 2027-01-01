@@ -1,0 +1,19 @@
+id: bloomberg-industry-group
+name: Bloomberg Industry Group, Inc.
+country: US
+kind: company
+owners:
+  - org: bloomberg
+    share: majority (stake not stated)
+    sources:
+      - url: https://en.wikipedia.org/wiki/Bloomberg_Industry_Group
+        updated_at: 2027-01-01
+website: https://www.bloombergindustry.com
+notes: Formerly Bloomberg BNA; based in Arlington, Virginia.
+sources:
+  - url: https://www.bloombergindustry.com/privacy-policy/
+    updated_at: 2027-01-01
+  - url: https://www.bloombergindustry.com/terms-and-conditions/
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/Bloomberg_Industry_Group
+    updated_at: 2027-01-01

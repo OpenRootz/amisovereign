@@ -1,0 +1,18 @@
+id: glovo
+name: Glovo
+categories: [hospitality]
+types: [food-delivery]
+kind: service
+operator: glovo
+website: https://glovoapp.com
+description: On-demand delivery app for food, groceries and other goods from local businesses.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Storage locations and infrastructure providers are not stated in the cited sources.
+sources:
+  - url: https://en.wikipedia.org/wiki/Glovo
+    updated_at: 2027-01-01

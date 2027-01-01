@@ -1,0 +1,50 @@
+id: olark
+name: Olark
+categories: [support]
+types: [live-chat]
+kind: service
+operator: olark
+website: https://www.olark.com
+description: Live chat software for websites.
+hosting: [US]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.olark.com/gdpr/
+        updated_at: 2027-01-02
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.olark.com/gdpr/
+        updated_at: 2027-01-02
+  - org: openai
+    role: ai
+    data: content
+    sources:
+      - url: https://www.olark.com/gdpr/
+        updated_at: 2027-01-02
+  - org: twilio
+    role: email-delivery
+    data: content
+    sources:
+      - url: https://www.olark.com/gdpr/
+        updated_at: 2027-01-02
+  - org: functional-software
+    role: other
+    data: content
+    sources:
+      - url: https://www.olark.com/gdpr/
+        updated_at: 2027-01-02
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says data is primarily stored on servers in the United States."
+sources:
+  - url: https://www.olark.com/privacy-policy
+    updated_at: 2027-01-02
+  - url: https://www.olark.com/gdpr/
+    updated_at: 2027-01-02

@@ -1,0 +1,18 @@
+id: monzo
+name: Monzo
+categories: [banking]
+types: [consumer-banking]
+kind: service
+operator: monzo
+website: https://monzo.com
+description: App-based bank based in the United Kingdom.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy notice says data may be stored or transferred outside the UK; it names no storage location.
+sources:
+  - url: https://monzo.com/legal/privacy-notice
+    updated_at: 2027-01-01

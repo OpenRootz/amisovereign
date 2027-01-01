@@ -1,0 +1,30 @@
+id: split-io
+name: Harness Feature Management & Experimentation
+brands: [Split, Split.io, Harness FME]
+categories: [developer, analytics]
+types: [feature-flags, ab-testing]
+kind: service
+operator: harness
+website: https://www.harness.io/products/feature-management-experimentation
+description: Feature flag and experimentation service from Harness, formerly called Split.
+hosting: [US, EU]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://developer.harness.io/release-notes/more-products/feature-management-experimentation
+      updated_at: 2027-01-01
+notes: "Harness completed the acquisition of Split Software on 11 June 2024. Accounts are provisioned in a US or an EU region; Harness's documentation names no countries."
+sources:
+  - url: https://developer.harness.io/feature-management-experimentation/new-to-fme/get-started
+    updated_at: 2027-01-01
+  - url: https://www.harness.io/jp/press-and-news/harness-completes-acquisition-of-split-software
+    updated_at: 2027-01-01
+  - url: https://www.harness.io/legal/privacy
+    updated_at: 2027-01-01

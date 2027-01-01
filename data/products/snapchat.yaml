@@ -1,0 +1,34 @@
+id: snapchat
+name: Snapchat
+categories: [social, messaging]
+types: [social-network, messenger]
+kind: service
+operator: snap-inc
+website: https://www.snapchat.com
+description: Messaging and social networking app by Snap Inc.
+hosting: []
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://s25.q4cdn.com/442043304/files/doc_financials/2025/q4/2025-Annual-Report.pdf
+        updated_at: 2027-01-02
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://s25.q4cdn.com/442043304/files/doc_financials/2025/q4/2025-Annual-Report.pdf
+        updated_at: 2027-01-02
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "US users contract with Snap Inc., users elsewhere with Snap Group Limited. The privacy policy says data is stored and processed in the United States or other countries; no fixed storage location is stated."
+sources:
+  - url: https://www.snap.com/terms
+    updated_at: 2027-01-02
+  - url: "https://values.snap.com/privacy/privacy-policy?lang=en-US"
+    updated_at: 2027-01-02
+  - url: https://s25.q4cdn.com/442043304/files/doc_financials/2025/q4/2025-Annual-Report.pdf
+    updated_at: 2027-01-02

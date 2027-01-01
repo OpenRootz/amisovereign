@@ -1,0 +1,32 @@
+id: tealium
+name: Tealium
+categories: [analytics]
+types: [tag-management, customer-data]
+kind: service
+operator: tealium
+website: https://tealium.com
+description: Customer data platform and tag management system, owned by Zeta Global.
+hosting: [US, DE, IE, JP, AU, SG, HK, AE]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://tealium.com/subprocessors/, updated_at: 2027-01-01 }]
+  - org: databricks
+    role: ai
+    data: content
+    notes: Analytics, data management and optional AI features.
+    sources: [{ url: https://tealium.com/subprocessors/, updated_at: 2027-01-01 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://tealium.com/subprocessors/
+    updated_at: 2027-01-01
+  - url: https://tealium.com/privacy-notice/
+    updated_at: 2027-01-01
+  - url: https://www.zetaglobal.com/news/zeta-global-completes-acquisition-of-tealium/
+    updated_at: 2027-01-01
+notes: Customers choose an AWS location at deployment from the United States, Germany, Ireland, Japan, Australia, Singapore, Hong Kong and Dubai. The sub-processor list says customer user data and the web console are hosted in the United States.

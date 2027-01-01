@@ -1,0 +1,34 @@
+id: codewhisperer
+name: Amazon Q Developer
+brands: [Amazon CodeWhisperer]
+categories: [developer]
+types: [ai-coding-agent]
+kind: service
+operator: aws
+website: https://aws.amazon.com/q/developer/
+description: AI coding assistant from AWS for IDEs, the command line and the AWS console, formerly Amazon CodeWhisperer.
+hosting: [US, DE]
+hosting_mode: customer-choice
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+maintenance:
+  status: ending
+  end_date: "2027-04-30"
+  sources:
+    - url: https://aws.amazon.com/blogs/devops/amazon-q-developer-end-of-support-announcement/
+      updated_at: 2027-01-01
+notes: "The IDE plugins and paid subscriptions reach end of support on 30 April 2027; AWS points customers to Kiro. Free tier content is stored in a US Region; Pro profiles can be created in US East (N. Virginia) or Europe (Frankfurt), and some Pro features still store content in the US."
+sources:
+  - url: https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/service-rename.html
+    updated_at: 2027-01-01
+  - url: https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/data-storage.html
+    updated_at: 2027-01-01
+  - url: https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/q-admin-setup-subscribe-regions.html
+    updated_at: 2027-01-01
+  - url: https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/data-encryption.html
+    updated_at: 2027-01-01
+  - url: https://aws.amazon.com/agreement/
+    updated_at: 2027-01-01

@@ -1,0 +1,45 @@
+id: superhuman
+name: Superhuman Mail
+brands: [Superhuman]
+categories: [email-client]
+types: [email-client]
+kind: service
+operator: grammarly
+website: https://superhuman.com/products/mail
+description: Paid email app with AI features from Superhuman, the company formerly named Grammarly.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://superhuman.com/legal/subprocessors", updated_at: 2027-01-01 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://superhuman.com/legal/subprocessors", updated_at: 2027-01-01 }]
+  - org: microsoft
+    role: ai
+    data: content
+    sources: [{ url: "https://superhuman.com/legal/subprocessors", updated_at: 2027-01-01 }]
+  - org: openai
+    role: ai
+    data: content
+    sources: [{ url: "https://superhuman.com/legal/subprocessors", updated_at: 2027-01-01 }]
+  - org: anthropic
+    role: ai
+    data: content
+    sources: [{ url: "https://superhuman.com/legal/subprocessors", updated_at: 2027-01-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The United States storage location is stated for Superhuman Enterprise data. The sub-processor list covers all Superhuman Platform products."
+sources:
+  - url: https://superhuman.com/legal/terms
+    updated_at: 2027-01-01
+  - url: https://superhuman.com/enterprise
+    updated_at: 2027-01-01
+  - url: https://superhuman.com/legal/subprocessors
+    updated_at: 2027-01-01
+  - url: https://blog.superhuman.com/superhuman-soc-2-compliant-data-privacy/
+    updated_at: 2027-01-01

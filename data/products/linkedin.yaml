@@ -1,0 +1,46 @@
+id: linkedin
+name: LinkedIn
+categories: [social]
+types: [social-network]
+kind: service
+operator: linkedin
+website: https://www.linkedin.com
+description: Professional social network owned by Microsoft.
+hosting: [US]
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.linkedin.com/legal/l/customer-subprocessors
+        updated_at: 2027-01-02
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.linkedin.com/legal/l/customer-subprocessors
+        updated_at: 2027-01-02
+  - org: box
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.linkedin.com/legal/l/customer-subprocessors
+        updated_at: 2027-01-02
+  - org: akamai
+    role: cdn
+    data: content
+    sources:
+      - url: https://www.linkedin.com/legal/l/customer-subprocessors
+        updated_at: 2027-01-02
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Users in the Designated Countries, which include the EU, contract with LinkedIn Ireland Unlimited Company, others with LinkedIn Corporation. The sub-processor list is the one for business customers."
+sources:
+  - url: https://www.linkedin.com/legal/privacy-policy
+    updated_at: 2027-01-02
+  - url: https://www.linkedin.com/help/linkedin/answer/62533
+    updated_at: 2027-01-02
+  - url: https://www.linkedin.com/legal/l/customer-subprocessors
+    updated_at: 2027-01-02

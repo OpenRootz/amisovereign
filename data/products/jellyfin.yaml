@@ -1,0 +1,30 @@
+id: jellyfin
+name: Jellyfin
+categories: [media-software]
+types: [media-player]
+kind: software
+website: https://jellyfin.org
+description: "Free software media server that streams a personal media collection to client apps."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: GPL-2.0
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-10"
+  sources:
+    - url: https://github.com/jellyfin/jellyfin/releases/tag/v12.4
+      updated_at: 2027-01-01
+notes: "Published by the Jellyfin project, which names no legal entity in the cited sources. Its Open Collective page lists Open Source Collective as fiscal host for donations."
+sources:
+  - url: https://jellyfin.org
+    updated_at: 2027-01-01
+  - url: https://jellyfin.org/docs/general/about/
+    updated_at: 2027-01-01
+  - url: https://opencollective.com/jellyfin
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/Jellyfin
+    updated_at: 2027-01-01

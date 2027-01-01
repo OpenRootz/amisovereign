@@ -1,0 +1,27 @@
+id: casetext
+name: Casetext
+categories: [legal]
+types: [legal-research, legal-ai]
+kind: service
+operator: thomson-reuters
+website: https://casetext.com
+description: Former AI-assisted legal research platform, acquired by Thomson Reuters in 2023.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+maintenance:
+  status: discontinued
+  sources:
+    - url: https://www.law360.com/articles/2533434
+      updated_at: 2027-01-01
+    - url: https://www.pymnts.com/cpi-posts/thomson-reuters-faces-antitrust-suit-over-650-million-casetext-acquisition/
+      updated_at: 2027-01-01
+notes: Thomson Reuters completed the acquisition of Casetext, Inc. in August 2023. Reporting on a 2026 antitrust complaint says the platform has since been shut down. Its key products included the CoCounsel AI assistant.
+sources:
+  - url: https://www.thomsonreuters.com/en/press-releases/2023/august/thomson-reuters-completes-acquisition-of-casetext-inc
+    updated_at: 2027-01-01
+  - url: https://www.law360.com/articles/2533434
+    updated_at: 2027-01-01

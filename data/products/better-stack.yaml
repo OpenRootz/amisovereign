@@ -1,0 +1,54 @@
+id: better-stack
+name: Better Stack
+categories: [monitoring]
+types: [uptime-monitoring, observability, error-tracking]
+kind: service
+operator: better-stack
+website: https://betterstack.com
+description: "Service for uptime monitoring, incident management, error tracking and log management."
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://betterstack.com/dpa/schedules
+        updated_at: 2027-01-01
+  - org: hetzner
+    role: hosting
+    data: content
+    sources:
+      - url: https://betterstack.com/dpa/schedules
+        updated_at: 2027-01-01
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://betterstack.com/dpa/schedules
+        updated_at: 2027-01-01
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources:
+      - url: https://betterstack.com/dpa/schedules
+        updated_at: 2027-01-01
+  - org: backblaze
+    role: hosting
+    data: content
+    sources:
+      - url: https://betterstack.com/dpa/schedules
+        updated_at: 2027-01-01
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The security page says data is stored in ISO 27001-certified data centres but names no country. The sub-processor schedule also lists AI services from OpenAI, Anthropic and OpenRouter."
+sources:
+  - url: https://betterstack.com/terms
+    updated_at: 2027-01-01
+  - url: https://betterstack.com/privacy
+    updated_at: 2027-01-01
+  - url: https://betterstack.com/security
+    updated_at: 2027-01-01
+  - url: https://betterstack.com/dpa/schedules
+    updated_at: 2027-01-01

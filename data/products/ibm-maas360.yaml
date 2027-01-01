@@ -1,0 +1,37 @@
+id: ibm-maas360
+name: IBM MaaS360
+brands: [MaaS360]
+categories: [it-management]
+types: [device-management]
+kind: service
+operator: ibm
+website: https://www.ibm.com/products/maas360
+description: Unified endpoint management service from IBM for phones, tablets and computers.
+hosting: [US, DE, NL, FR, SG, IN]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://public.dhe.ibm.com/software/security/products/maas360/PrivacyRegulations/IBM_MaaS360_Data_Map.pdf", updated_at: 2027-01-01 }]
+  - org: google
+    role: other
+    data: metadata
+    sources: [{ url: "https://public.dhe.ibm.com/software/security/products/maas360/PrivacyRegulations/IBM_MaaS360_Data_Map.pdf", updated_at: 2027-01-01 }]
+  - org: apple
+    role: other
+    data: metadata
+    sources: [{ url: "https://public.dhe.ibm.com/software/security/products/maas360/PrivacyRegulations/IBM_MaaS360_Data_Map.pdf", updated_at: 2027-01-01 }]
+  - org: microsoft
+    role: other
+    data: metadata
+    sources: [{ url: "https://public.dhe.ibm.com/software/security/products/maas360/PrivacyRegulations/IBM_MaaS360_Data_Map.pdf", updated_at: 2027-01-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: IBM's undated privacy data map lists primary, backup and offsite storage in the United States, Germany, the Netherlands, France, Singapore and India, and says client data is not moved across geographic regions apart from backups and limited sharing with third parties.
+sources:
+  - url: https://public.dhe.ibm.com/software/security/products/maas360/PrivacyRegulations/IBM_MaaS360_Data_Map.pdf
+    updated_at: 2027-01-01
+  - url: https://www.ibm.com/products/maas360
+    updated_at: 2027-01-01

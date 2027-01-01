@@ -1,0 +1,23 @@
+id: final-cut-pro
+name: Final Cut Pro
+categories: [media-software]
+types: [video-editor]
+kind: software
+operator: apple
+website: https://www.apple.com/final-cut-pro/
+description: Apple's professional video editing software for Mac and iPad.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://apps.apple.com/us/app/final-cut-pro/id424389933?mt=12
+      updated_at: 2027-01-01
+sources:
+  - url: https://apps.apple.com/us/app/final-cut-pro/id424389933?mt=12
+    updated_at: 2027-01-01

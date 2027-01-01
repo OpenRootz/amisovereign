@@ -1,0 +1,26 @@
+id: omegat
+name: OmegaT
+categories: [translation]
+types: [cat-tools]
+kind: software
+website: https://omegat.org
+description: Free and open-source computer-assisted translation tool written in Java.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: GPL-3.0-or-later
+self_hostable: true
+data_export: open-format
+maintenance:
+  status: active
+  last_update: "2026-08"
+  sources:
+    - url: https://sourceforge.net/projects/omegat/files/OmegaT%20-%20Standard/
+      updated_at: 2027-01-01
+notes: Community project; no legal entity is named as operator in the cited sources. Translation memories are kept in the TMX format.
+sources:
+  - url: https://github.com/omegat-org/omegat
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/OmegaT
+    updated_at: 2027-01-01

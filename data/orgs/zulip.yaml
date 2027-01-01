@@ -1,0 +1,17 @@
+id: zulip
+name: "Kandra Labs, Inc."
+country: US
+kind: company
+owners:
+  - org: zulip-foundation
+    share: "100%"
+    sources:
+      - url: https://blog.zulip.com/2026/05/15/announcing-zulip-foundation/
+        updated_at: 2027-01-01
+website: https://zulip.com
+notes: "Company behind the Zulip project; runs Zulip Cloud."
+sources:
+  - url: https://zulip.com/policies/terms
+    updated_at: 2027-01-01
+  - url: https://zulip.com/policies/privacy
+    updated_at: 2027-01-01

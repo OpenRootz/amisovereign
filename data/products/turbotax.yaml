@@ -1,0 +1,20 @@
+id: turbotax
+name: TurboTax
+categories: [accounting]
+types: [tax-preparation]
+kind: service
+operator: intuit
+website: https://turbotax.intuit.com
+description: Tax preparation software from Intuit, offered online and as a desktop program.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: Intuit states that US tax return information is processed and stored in the United States unless the user consents to a transfer. The TurboTax Desktop edition requires an Intuit account and an internet connection to install and activate.
+sources:
+  - url: https://www.intuit.com/privacy/statement/
+    updated_at: 2027-01-01
+  - url: https://turbotax.intuit.com/personal-taxes/cd-download/
+    updated_at: 2027-01-01

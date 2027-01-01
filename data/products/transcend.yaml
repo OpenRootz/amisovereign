@@ -1,0 +1,33 @@
+id: transcend
+name: Transcend
+categories: [privacy]
+types: [privacy-management]
+kind: service
+operator: transcend
+website: https://transcend.io
+description: Data privacy platform for consent, data subject requests and data governance.
+hosting: [US, EU]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://docs.transcend.io/docs/security/transcends-subprocessors", updated_at: 2027-01-01 }]
+  - org: openai
+    role: ai
+    data: content
+    sources: [{ url: "https://docs.transcend.io/docs/security/transcends-subprocessors", updated_at: 2027-01-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Transcend offers US-only or EU-only hosting on AWS. OpenAI is used only for opt-in AI features and may process data outside the selected region. The Sombra gateway can run inside the customer's environment.
+sources:
+  - url: https://transcend.io/legal/online-services-agreement
+    updated_at: 2027-01-01
+  - url: https://transcend.io/legal/data-processing-addendum
+    updated_at: 2027-01-01
+  - url: https://docs.transcend.io/docs/security/transcends-subprocessors
+    updated_at: 2027-01-01
+  - url: https://transcend.io/security
+    updated_at: 2027-01-01

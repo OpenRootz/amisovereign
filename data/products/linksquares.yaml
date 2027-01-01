@@ -1,0 +1,24 @@
+id: linksquares
+name: LinkSquares
+categories: [e-signature]
+types: [contract-management]
+kind: service
+operator: linksquares
+website: https://linksquares.com
+description: Contract lifecycle management platform with AI-based contract analysis.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://linksquares.com/security/", updated_at: 2027-01-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "LinkSquares states that the platform is built on US-based AWS infrastructure. The privacy policy says information may also be stored in other countries."
+sources:
+  - url: https://linksquares.com/security/
+    updated_at: 2027-01-01
+  - url: https://linksquares.com/privacy-policy/
+    updated_at: 2027-01-01

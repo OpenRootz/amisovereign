@@ -1,0 +1,31 @@
+id: unleash
+name: Unleash
+categories: [developer]
+types: [feature-flags]
+kind: software
+operator: unleash
+website: https://www.getunleash.io
+description: Open-source feature flag platform that can be self-hosted.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: AGPL-3.0
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/Unleash/unleash/releases
+      updated_at: 2027-01-01
+notes: "Unleash can be installed and run by the customer. A cloud-hosted Enterprise option is also sold; Bricks Software says it uses Amazon Web Services to host its application. A self-hosted instance periodically checks the vendor's version server and sends an anonymous instance ID by default."
+sources:
+  - url: https://github.com/Unleash/unleash
+    updated_at: 2027-01-01
+  - url: https://docs.getunleash.io/using-unleash/deploy/getting-started
+    updated_at: 2027-01-01
+  - url: https://www.getunleash.io/public-security
+    updated_at: 2027-01-01
+  - url: https://github.com/Unleash/unleash/releases
+    updated_at: 2027-01-01

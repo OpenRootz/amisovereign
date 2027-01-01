@@ -1,0 +1,20 @@
+id: okx
+name: OKX
+categories: [banking]
+types: [crypto-trading]
+kind: service
+operator: okx
+website: https://www.okx.com
+description: Cryptocurrency exchange platform.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The contracting entity depends on the user's residence and registration date, for example OKX Europe Limited in Malta for the European Economic Area and Aux Cayes FinTech Co. Ltd. in Seychelles for users not covered by a local entity. The privacy notice names no storage location.
+sources:
+  - url: https://www.okx.com/help/terms-of-service
+    updated_at: 2027-01-01
+  - url: https://www.okx.com/help/privacy-policy-statement
+    updated_at: 2027-01-01

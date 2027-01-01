@@ -1,0 +1,46 @@
+id: plivo
+name: Plivo
+categories: [developer-apis]
+types: [communication-api]
+kind: service
+operator: plivo
+website: https://www.plivo.com
+description: Cloud communications APIs for voice calls and messaging.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.plivo.com/legal/subprocessors/
+        updated_at: 2027-01-01
+  - org: sinch
+    role: email-delivery
+    data: content
+    sources:
+      - url: https://www.plivo.com/legal/subprocessors/
+        updated_at: 2027-01-01
+  - org: zendesk
+    role: support
+    data: content
+    sources:
+      - url: https://www.plivo.com/legal/subprocessors/
+        updated_at: 2027-01-01
+  - org: salesforce
+    role: other
+    data: metadata
+    sources:
+      - url: https://www.plivo.com/legal/subprocessors/
+        updated_at: 2027-01-01
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Plivo's sub-processor list says Amazon Web Services provides its cloud infrastructure and storage of customer data in the USA. Email is delivered through Mailgun, owned by Sinch."
+sources:
+  - url: https://www.plivo.com/legal/privacy/
+    updated_at: 2027-01-01
+  - url: https://www.plivo.com/legal/subprocessors/
+    updated_at: 2027-01-01
+  - url: https://www.plivo.com/security/
+    updated_at: 2027-01-01

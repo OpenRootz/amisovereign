@@ -1,0 +1,21 @@
+id: powerpoint
+name: Microsoft PowerPoint
+brands: [PowerPoint]
+categories: [design]
+types: [presentations]
+kind: software
+operator: microsoft
+website: https://www.microsoft.com/en-us/microsoft-365/powerpoint
+description: Presentation software by Microsoft for Windows, macOS, mobile and the web.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: open-format
+notes: "Presentations can be saved as PowerPoint Open XML (.pptx) or OpenDocument (.odp) files."
+sources:
+  - url: https://support.microsoft.com/en-us/powerpoint/file-formats-that-are-supported-in-powerpoint
+    updated_at: 2027-01-01
+  - url: https://www.microsoft.com/en-us/servicesagreement
+    updated_at: 2027-01-01

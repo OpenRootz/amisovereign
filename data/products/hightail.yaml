@@ -1,0 +1,21 @@
+id: hightail
+name: Hightail
+brands: [YouSendIt]
+categories: [cloud-storage]
+types: [file-transfer]
+kind: service
+operator: opentext
+website: https://www.hightail.com
+description: File sharing and creative collaboration service from OpenText.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: OpenText acquired Hightail, formerly YouSendIt, in 2018. Data storage locations are not stated in the cited sources.
+sources:
+  - url: https://www.hightail.com
+    updated_at: 2027-01-01
+  - url: https://www.hightail.com/about-us
+    updated_at: 2027-01-01

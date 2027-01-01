@@ -1,0 +1,20 @@
+id: tumblr
+name: Tumblr
+categories: [social, cms]
+types: [social-network, publishing]
+kind: service
+operator: tumblr-inc
+website: https://www.tumblr.com
+description: Microblogging and social network platform run by Tumblr, Inc., an Automattic subsidiary.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says blogs can be exported and names no storage location."
+sources:
+  - url: https://www.tumblr.com/policy/en/terms-of-service
+    updated_at: 2027-01-02
+  - url: https://www.tumblr.com/privacy/en
+    updated_at: 2027-01-02

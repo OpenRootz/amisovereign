@@ -1,0 +1,13 @@
+id: taxwell
+name: Taxwell
+kind: company
+owners:
+  - org: cinven
+    share: majority (stake not stated)
+website: https://taxwell.com
+notes: Holding company for TaxAct and Drake Software, in the Cinven portfolio. Country not stated in the cited sources.
+sources:
+  - url: https://www.cinven.com/portfolio/taxwell/
+    updated_at: 2027-01-01
+  - url: https://www.cinven.com/news-insights/cinven-to-acquire-taxact/
+    updated_at: 2027-01-01

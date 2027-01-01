@@ -1,0 +1,18 @@
+id: coinbase
+name: Coinbase
+categories: [banking]
+types: [crypto-trading]
+kind: service
+operator: coinbase-global
+website: https://www.coinbase.com
+description: Cryptocurrency exchange platform for buying, selling and holding crypto assets.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Data storage locations are not stated in the cited sources.
+sources:
+  - url: https://en.wikipedia.org/wiki/Coinbase
+    updated_at: 2027-01-01

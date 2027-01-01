@@ -1,0 +1,21 @@
+id: oracle-micros
+name: Oracle Simphony
+brands: [Oracle MICROS]
+categories: [pos, hospitality]
+types: [point-of-sale, restaurant-pos]
+kind: service
+operator: oracle
+website: https://www.oracle.com/food-beverage/micros/
+description: Cloud point of sale system for restaurants, hotels and other hospitality and retail venues.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Oracle also supports on-premise point of sale customers. Storage locations are not stated in the cited sources.
+sources:
+  - url: https://www.oracle.com/food-beverage/micros/
+    updated_at: 2027-01-01
+  - url: https://www.oracle.com/legal/privacy/services-privacy-policy/
+    updated_at: 2027-01-01

@@ -1,0 +1,20 @@
+id: transperfect
+name: TransPerfect
+categories: [translation]
+types: [translation-services]
+kind: service
+operator: transperfect
+website: https://www.transperfect.com
+description: Translation, localisation and language technology services company.
+hosting: [US, EU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy notice for clients and technology users says data is stored in TransPerfect data centres in the United States and/or Europe.
+sources:
+  - url: https://www.transperfect.com/privacy
+    updated_at: 2027-01-01
+  - url: https://www.transperfect.com/privacy/technology
+    updated_at: 2027-01-01

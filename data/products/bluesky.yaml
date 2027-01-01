@@ -1,0 +1,25 @@
+id: bluesky
+name: Bluesky
+categories: [social]
+types: [social-network]
+kind: service
+operator: bluesky-social-pbc
+website: https://bsky.app
+description: Social network built on the AT Protocol, run by Bluesky Social, PBC.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT
+self_hostable: false
+data_export: open-format
+notes: "The AT Protocol lets users move their account to another Personal Data Server; the repository can be fetched as a CAR file. The privacy policy says data may be processed and stored anywhere in the world and names no country."
+sources:
+  - url: https://bsky.social/about/support/privacy-policy
+    updated_at: 2027-01-02
+  - url: https://github.com/bluesky-social/atproto
+    updated_at: 2027-01-02
+  - url: https://github.com/bluesky-social/social-app
+    updated_at: 2027-01-02
+  - url: https://atproto.com/guides/account-migration
+    updated_at: 2027-01-02

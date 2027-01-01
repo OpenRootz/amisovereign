@@ -1,0 +1,20 @@
+id: shutterstock
+name: Shutterstock
+categories: [fonts-media]
+types: [stock-media]
+kind: service
+operator: shutterstock
+website: https://www.shutterstock.com
+description: Marketplace for licensing stock photos, footage, music and editing tools.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "A merger with Getty Images announced in January 2025 was called off in July 2026. No storage location is stated in the cited sources."
+sources:
+  - url: https://en.wikipedia.org/wiki/Shutterstock
+    updated_at: 2027-01-01
+  - url: https://investor.shutterstock.com/
+    updated_at: 2027-01-01

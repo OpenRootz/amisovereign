@@ -1,0 +1,39 @@
+id: deepnote
+name: Deepnote
+categories: [data]
+types: [business-intelligence]
+kind: service
+operator: deepnote
+website: https://deepnote.com
+description: Collaborative data notebook workspace for data science and analytics.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://deepnote.com/security, updated_at: 2027-01-01 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://deepnote.com/security, updated_at: 2027-01-01 }]
+  - org: anthropic
+    role: ai
+    data: content
+    sources: [{ url: https://deepnote.com/security, updated_at: 2027-01-01 }]
+  - org: openai
+    role: ai
+    data: content
+    sources: [{ url: https://deepnote.com/security, updated_at: 2027-01-01 }]
+encryption: at-rest
+open_source: open-core
+license: Apache-2.0
+self_hostable: true
+data_export: open-format
+notes: "Notebook format and tooling are released under Apache-2.0. Deepnote offers hosted, own-VPC and on-premises deployment, including an EU region; the cited sources state no default storage country."
+sources:
+  - url: https://deepnote.com/about
+    updated_at: 2027-01-01
+  - url: https://deepnote.com/security
+    updated_at: 2027-01-01
+  - url: https://deepnote.com/terms
+    updated_at: 2027-01-01

@@ -1,0 +1,24 @@
+id: youtube-music
+name: YouTube Music
+categories: [streaming]
+types: [music-streaming]
+kind: service
+operator: google
+website: https://music.youtube.com
+description: Music streaming service developed by YouTube.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Google's privacy policy says data may be processed on servers outside the user's country and names no storage location."
+sources:
+  - url: "https://en.wikipedia.org/wiki/YouTube_Music"
+    updated_at: 2027-01-02
+  - url: "https://www.youtube.com/t/terms?gl=US&hl=en"
+    updated_at: 2027-01-02
+  - url: "https://www.youtube.com/t/terms_paidservice?gl=US&hl=en"
+    updated_at: 2027-01-02
+  - url: "https://policies.google.com/privacy?hl=en-US&gl=US"
+    updated_at: 2027-01-02

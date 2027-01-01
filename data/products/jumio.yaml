@@ -1,0 +1,18 @@
+id: jumio
+name: Jumio
+categories: [identity]
+types: [identity-verification]
+kind: service
+operator: jumio
+website: https://www.jumio.com
+description: Identity verification, authentication and fraud prevention service for businesses.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy notice says personal information may be transferred to and processed in the United States; it names no storage location.
+sources:
+  - url: https://www.jumio.com/privacy-center/privacy-notices/online-services-notice/
+    updated_at: 2027-01-01

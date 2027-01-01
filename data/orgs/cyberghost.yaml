@@ -1,0 +1,13 @@
+id: cyberghost
+name: CyberGhost S.R.L.
+country: RO
+kind: company
+owners:
+  - { org: kape-technologies, share: "majority (stake not stated)" }
+website: https://www.cyberghostvpn.com
+notes: The privacy policy names Kape Technologies PLC as the ultimate holding company.
+sources:
+  - url: https://www.cyberghostvpn.com/imprint
+    updated_at: 2027-01-01
+  - url: https://www.cyberghostvpn.com/privacypolicy
+    updated_at: 2027-01-01

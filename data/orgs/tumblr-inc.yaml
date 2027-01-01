@@ -1,0 +1,13 @@
+id: tumblr-inc
+name: "Tumblr, Inc."
+country: US
+kind: company
+owners:
+  - { org: automattic, share: "100%" }
+website: https://www.tumblr.com
+notes: "Delaware corporation and wholly-owned subsidiary of Automattic Inc."
+sources:
+  - url: https://www.tumblr.com/policy/en/terms-of-service
+    updated_at: 2027-01-02
+  - url: https://www.tumblr.com/privacy/en
+    updated_at: 2027-01-02

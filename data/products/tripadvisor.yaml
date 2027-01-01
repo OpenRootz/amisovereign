@@ -1,0 +1,20 @@
+id: tripadvisor
+name: Tripadvisor
+categories: [reviews]
+types: [review-portals]
+kind: service
+operator: tripadvisor
+website: https://www.tripadvisor.com
+description: Travel review site with booking of hotels, experiences and restaurants.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The service is provided by Tripadvisor LLC, a subsidiary of Tripadvisor, Inc. The privacy statement says personal information may be stored or transferred outside the EEA and the UK and names no storage location.
+sources:
+  - url: https://tripadvisor.mediaroom.com/us-terms-of-use
+    updated_at: 2027-01-01
+  - url: https://tripadvisor.mediaroom.com/us-privacy-policy
+    updated_at: 2027-01-01

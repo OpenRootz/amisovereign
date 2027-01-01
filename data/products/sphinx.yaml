@@ -1,0 +1,28 @@
+id: sphinx
+name: Sphinx Search
+categories: [cloud]
+types: [search-engine]
+kind: software
+operator: sphinxsearch
+website: http://sphinxsearch.com
+description: Full-text search server that has been distributed without public source code since version 3.0.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+maintenance:
+  status: active
+  last_update: "2025-12"
+  sources:
+    - url: http://sphinxsearch.com/downloads/
+      updated_at: 2027-01-01
+self_hostable: true
+data_export: unknown
+notes: "Versions up to 2.x remain available under the GPL. From 3.0 the binaries are free to use and the source is available to commercial customers only."
+sources:
+  - url: http://sphinxsearch.com/downloads/
+    updated_at: 2027-01-01
+  - url: http://sphinxsearch.com/about/company/
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/Sphinx_(search_engine)
+    updated_at: 2027-01-01

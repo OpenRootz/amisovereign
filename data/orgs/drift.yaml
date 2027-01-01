@@ -1,0 +1,12 @@
+id: drift
+name: "Drift.com, Inc."
+kind: company
+owners:
+  - { org: salesloft, share: "majority (stake not stated; part of Salesloft)" }
+website: https://www.drift.com
+notes: "Salesloft acquired Drift in February 2024. The Drift terms name Drift.com, Inc.; its country is not stated in the cited sources."
+sources:
+  - url: https://www.salesloft.com/legal/drift/terms-of-service
+    updated_at: 2027-01-02
+  - url: https://martech.org/drift-acquired-by-sales-engagement-platform-salesloft/
+    updated_at: 2027-01-02

@@ -1,0 +1,22 @@
+id: sdl-trados
+name: Trados Studio
+brands: [SDL Trados, Trados]
+categories: [translation]
+types: [cat-tools]
+kind: software
+operator: rws-holdings
+website: https://www.trados.com
+description: Computer-assisted translation software for Windows, developed by RWS.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+license: Proprietary
+self_hostable: true
+data_export: unknown
+notes: RWS says its cloud-based Trados products are hosted on Amazon Web Services, with options in Germany and Canada.
+sources:
+  - url: https://en.wikipedia.org/wiki/Trados_Studio
+    updated_at: 2027-01-01
+  - url: https://www.rws.com/legal/privacy/privacy-notice-for-trados-products/
+    updated_at: 2027-01-01

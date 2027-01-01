@@ -1,0 +1,26 @@
+id: jetbrains-ide
+name: JetBrains IDEs
+brands: [IntelliJ IDEA, PyCharm, WebStorm]
+categories: [developer]
+types: [code-editor]
+kind: software
+operator: jetbrains
+website: https://www.jetbrains.com/ides/
+description: Family of integrated development environments from JetBrains, installed on the developer's own computer.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: Apache-2.0 (open-source builds of IntelliJ IDEA and PyCharm)
+self_hostable: true
+data_export: unknown
+notes: "JetBrains says its IDEs run on the customer's hardware and that it has no access to the data processed with them unless the user shares it. The open-source builds of IntelliJ IDEA and PyCharm are under Apache 2.0; the intellij-community repository is only the open-source part of the codebase."
+sources:
+  - url: https://www.jetbrains.com/legal/docs/privacy/third-parties/
+    updated_at: 2027-01-01
+  - url: https://github.com/JetBrains/intellij-community
+    updated_at: 2027-01-01
+  - url: https://github.com/JetBrains/intellij-community/blob/master/LICENSE.txt
+    updated_at: 2027-01-01
+  - url: https://www.jetbrains.com/legal/docs/toolbox/user/
+    updated_at: 2027-01-01

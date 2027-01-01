@@ -1,0 +1,11 @@
+id: quora
+name: Quora, Inc.
+country: US
+kind: company
+website: https://www.quora.com
+sources:
+  - url: https://poe.com/pages/tos
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/Quora
+    updated_at: 2027-01-01
+notes: Private company headquartered in Mountain View, California. No controlling owner is named in the cited sources.

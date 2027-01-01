@@ -1,0 +1,20 @@
+id: rumble
+name: Rumble
+categories: [streaming]
+types: [video-platform]
+kind: service
+operator: rumble
+website: https://rumble.com
+description: Video sharing and live streaming platform.
+hosting: [CA, US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says the services are run from the United States and Canada, where the servers are located."
+sources:
+  - url: https://rumble.com/s/terms
+    updated_at: 2027-01-02
+  - url: https://rumble.com/s/privacy
+    updated_at: 2027-01-02

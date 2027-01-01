@@ -1,0 +1,42 @@
+id: workos
+name: WorkOS
+categories: [identity]
+types: [login-sso, workforce-sso]
+kind: service
+operator: workos
+website: https://workos.com
+description: Developer platform that adds single sign-on, directory sync and user management to business software.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://trust.workos.com/subprocessors", updated_at: 2027-01-01 }]
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources: [{ url: "https://trust.workos.com/subprocessors", updated_at: 2027-01-01 }]
+  - org: datadog
+    role: other
+    data: content
+    sources: [{ url: "https://trust.workos.com/subprocessors", updated_at: 2027-01-01 }]
+  - org: clickhouse
+    role: analytics
+    data: metadata
+    sources: [{ url: "https://trust.workos.com/subprocessors", updated_at: 2027-01-01 }]
+  - org: postmark
+    role: email-delivery
+    data: content
+    sources: [{ url: "https://trust.workos.com/subprocessors", updated_at: 2027-01-01 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The data processing addendum covers transfers of personal data to the United States; the cited sources name no storage location.
+sources:
+  - url: https://workos.com/legal/privacy
+    updated_at: 2027-01-01
+  - url: https://workos.com/legal/data-processing-addendum
+    updated_at: 2027-01-01
+  - url: https://trust.workos.com/subprocessors
+    updated_at: 2027-01-01

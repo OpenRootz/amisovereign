@@ -1,0 +1,52 @@
+id: freeagent
+name: FreeAgent
+categories: [accounting]
+types: [bookkeeping]
+kind: service
+operator: freeagent
+website: https://www.freeagent.com
+description: Online accounting and bookkeeping software for small businesses, freelancers and accountants.
+hosting: [IE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.freeagent.com/privacy/freeagent-subprocessors
+        updated_at: 2027-01-01
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.freeagent.com/privacy/freeagent-subprocessors
+        updated_at: 2027-01-01
+  - org: digitalocean
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.freeagent.com/privacy/freeagent-subprocessors
+        updated_at: 2027-01-01
+  - org: zendesk
+    role: support
+    data: content
+    sources:
+      - url: https://www.freeagent.com/privacy/freeagent-subprocessors
+        updated_at: 2027-01-01
+  - org: postmark
+    role: email-delivery
+    data: content
+    sources:
+      - url: https://www.freeagent.com/privacy/freeagent-subprocessors
+        updated_at: 2027-01-01
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: Customer information is held in data centres in Ireland. The sub-processor list also names the United States and the United Kingdom as locations for Amazon Web Services.
+sources:
+  - url: https://www.freeagent.com/company/terms/
+    updated_at: 2027-01-01
+  - url: https://www.freeagent.com/features/security/
+    updated_at: 2027-01-01
+  - url: https://www.freeagent.com/privacy/general-privacy-notice/
+    updated_at: 2027-01-01

@@ -1,0 +1,29 @@
+id: givewp
+name: Give
+brands: [GiveWP]
+categories: [nonprofit]
+types: [donations]
+kind: software
+extends: [wordpress]
+operator: liquid-web
+website: https://givewp.com
+description: WordPress donation and fundraising plugin from Liquid Web.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: GPL-3.0
+self_hostable: true
+data_export: unknown
+notes: The product page names it Give. Liquid Web announced its acquisition of GiveWP in May 2021. The plugin's license file releases GiveWP under GPLv3, and Liquid Web's terms say plugins and add-ons are licensed under the GPL 2.0 or later unless otherwise stated.
+sources:
+  - url: https://www.liquidweb.com/software/give/
+    updated_at: 2027-01-01
+  - url: https://www.liquidweb.com/press-releases/liquid-web-acquires-givewp/
+    updated_at: 2027-01-01
+  - url: https://github.com/impress-org/givewp/blob/develop/license.txt
+    updated_at: 2027-01-01
+  - url: https://www.liquidweb.com/policies/terms-of-service/
+    updated_at: 2027-01-01
+  - url: https://www.liquidweb.com/policies/give-privacy-policy-2/
+    updated_at: 2027-01-01

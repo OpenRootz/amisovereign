@@ -1,0 +1,12 @@
+id: tidal
+name: TIDAL Music AS
+country: "NO"
+kind: company
+owners:
+  - { org: block, share: "majority (86.8% reported for 2022)" }
+website: https://tidal.com
+sources:
+  - url: https://en.wikipedia.org/wiki/Tidal_(service)
+    updated_at: 2027-01-02
+  - url: https://s29.q4cdn.com/628966176/files/doc_financials/2026/ar/Block-Inc-2025-ARS.pdf
+    updated_at: 2027-01-02

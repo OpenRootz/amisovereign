@@ -1,0 +1,43 @@
+id: addy-io
+name: Addy.io
+brands: [AnonAddy]
+categories: [mailbox]
+types: [email-forwarding]
+kind: service
+website: https://addy.io
+description: Open-source service that forwards email through anonymous aliases.
+hosting: [NL]
+dependencies:
+  - org: upcloud
+    role: hosting
+    data: content
+    sources:
+      - url: https://addy.io/privacy/
+        updated_at: 2027-01-01
+  - org: aws
+    role: email-delivery
+    data: metadata
+    sources:
+      - url: https://addy.io/privacy/
+        updated_at: 2027-01-01
+encryption: at-rest
+open_source: full
+license: AGPL-3.0
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/anonaddy/anonaddy/releases
+      updated_at: 2027-01-01
+notes: Run by a private individual based in the United Kingdom; no operating company is named in the cited sources. Selected database fields are encrypted, and users can have forwarded email encrypted with their own OpenPGP key. Amazon SES is used for newsletters.
+sources:
+  - url: https://addy.io/privacy/
+    updated_at: 2027-01-01
+  - url: https://addy.io/faq/
+    updated_at: 2027-01-01
+  - url: https://github.com/anonaddy/anonaddy
+    updated_at: 2027-01-01
+  - url: https://addy.io/terms/
+    updated_at: 2027-01-01

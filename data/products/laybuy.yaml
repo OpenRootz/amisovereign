@@ -1,0 +1,20 @@
+id: laybuy
+name: Laybuy
+categories: [bnpl]
+types: [buy-now-pay-later]
+kind: service
+operator: klarna
+website: https://www.laybuy.com
+description: Buy now, pay later service in New Zealand, relaunched by Klarna as Laybuy by Klarna.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The former Laybuy business ceased operating in June 2024. Klarna acquired its New Zealand assets in August 2024 and relaunched the service in April 2025. The contracting entity and storage locations are not stated in the cited sources.
+sources:
+  - url: https://www.klarna.com/international/press/klarna-acquires-laybuy-in-new-zealand/
+    updated_at: 2027-01-01
+  - url: https://www.klarna.com/international/press/laybuy-returns-powered-by-klarna/
+    updated_at: 2027-01-01

@@ -1,0 +1,44 @@
+id: nitro-pdf
+name: Nitro PDF
+brands: [Nitro PDF Pro]
+categories: [office]
+types: [pdf-tools]
+kind: software
+operator: nitro
+website: https://www.gonitro.com
+description: PDF editor for Windows, Mac and iOS with editing, conversion, signing and OCR.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.gonitro.com/security-compliance/data-protection/subprocessors-and-subcontractors, updated_at: 2027-01-02 }]
+  - org: microsoft
+    role: ai
+    data: content
+    notes: Azure OpenAI.
+    sources: [{ url: https://www.gonitro.com/security-compliance/data-protection/subprocessors-and-subcontractors, updated_at: 2027-01-02 }]
+  - org: cloudflare
+    role: cdn
+    data: content
+    notes: Web application firewall.
+    sources: [{ url: https://www.gonitro.com/security-compliance/data-protection/subprocessors-and-subcontractors, updated_at: 2027-01-02 }]
+  - org: okta
+    role: other
+    data: metadata
+    notes: Auth0, authentication services.
+    sources: [{ url: https://www.gonitro.com/security-compliance/data-protection/subprocessors-and-subcontractors, updated_at: 2027-01-02 }]
+  - org: snowflake
+    role: other
+    data: metadata
+    sources: [{ url: https://www.gonitro.com/security-compliance/data-protection/subprocessors-and-subcontractors, updated_at: 2027-01-02 }]
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: open-format
+notes: Nitro's sub-processor list for Nitro PDF names data centres in the EU, the United States and Australia for its Amazon Web Services hosting.
+sources:
+  - url: https://www.gonitro.com/security-compliance/data-protection/subprocessors-and-subcontractors
+    updated_at: 2027-01-02
+  - url: https://www.gonitro.com/legal/privacy-policy
+    updated_at: 2027-01-02

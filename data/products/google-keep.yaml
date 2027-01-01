@@ -1,0 +1,22 @@
+id: google-keep
+name: Google Keep
+categories: [knowledge]
+types: [notes]
+kind: service
+operator: google
+website: https://keep.google.com
+description: Google's service for notes and lists.
+hosting: []
+dependencies: []
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The Google privacy policy says information may be processed on servers outside the user's country; a storage location is not stated. Data can be downloaded from the account.
+sources:
+  - url: https://policies.google.com/privacy?hl=en-US
+    updated_at: 2027-01-01
+  - url: https://support.google.com/keep/answer/10017039?hl=en
+    updated_at: 2027-01-01
+  - url: https://apps.apple.com/us/app/google-keep-notes-and-lists/id1029207872
+    updated_at: 2027-01-01

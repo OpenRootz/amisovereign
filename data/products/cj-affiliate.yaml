@@ -1,0 +1,20 @@
+id: cj-affiliate
+name: CJ Affiliate
+categories: [advertising]
+types: [affiliate]
+kind: service
+operator: commission-junction
+website: https://www.cj.com
+description: Affiliate marketing network connecting advertisers and publishers.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Operated by Commission Junction LLC, part of Publicis Groupe.
+sources:
+  - url: https://www.cj.com/legal/privacy-policy-services
+    updated_at: 2027-01-01
+  - url: https://www.cj.com/legal/terms
+    updated_at: 2027-01-01

@@ -1,0 +1,20 @@
+id: g2
+name: G2
+categories: [reviews]
+types: [review-portals]
+kind: service
+operator: g2-inc
+website: https://www.g2.com
+description: Review site for business software.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: G2 also owns or operates Capterra, Software Advice and GetApp. The privacy policy says personal data is stored on servers in the United States.
+sources:
+  - url: https://legal.g2.com/terms-of-use
+    updated_at: 2027-01-01
+  - url: https://legal.g2.com/privacy-policy
+    updated_at: 2027-01-01

@@ -1,0 +1,13 @@
+id: global-infrastructure-partners
+name: Global Infrastructure Partners, LLC
+country: US
+kind: company
+owners:
+  - { org: blackrock, share: "100% (acquisition completed)" }
+website: https://www.global-infra.com
+notes: Infrastructure investor acquired by BlackRock on 1 October 2024.
+sources:
+  - url: https://www.blackrock.com/corporate/newsroom/media/press-releases/blackrock-completes-acquisition-of-global-infrastructure-partners
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/Global_Infrastructure_Partners
+    updated_at: 2027-01-01

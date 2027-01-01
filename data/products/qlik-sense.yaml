@@ -1,0 +1,20 @@
+id: qlik-sense
+name: Qlik Sense
+categories: [data]
+types: [business-intelligence]
+kind: software
+operator: qlik
+website: https://www.qlik.com/us/products/qlik-sense
+description: Business intelligence and data visualization software, available in Qlik Cloud or as client-managed Qlik Sense Enterprise on Windows.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Qlik Sense Enterprise on Windows is run by the customer; Qlik Cloud is the hosted edition."
+sources:
+  - url: https://help.qlik.com/en-US/sense-admin/May2025/Subsystems/DeployAdministerQSE/Content/Sense_DeployAdminister/QSEoW/Deploy_QSEoW/Qlik-Sense-installation.htm
+    updated_at: 2027-01-01
+  - url: https://www.qlik.com/us/legal/privacy-and-cookie-notice
+    updated_at: 2027-01-01

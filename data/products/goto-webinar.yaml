@@ -1,0 +1,55 @@
+id: goto-webinar
+name: GoTo Webinar
+categories: [video]
+types: [webinars]
+kind: service
+operator: goto-group
+website: https://www.goto.com/webinar
+description: Webinar hosting service from GoTo.
+hosting: [US, EU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://edge.sitecorecloud.io/gototechnol00e8-mktglobalxm07e7-mktglobalpr9498-b870/media/goto/pdfs/trust-resource-center/gtm-gtw-gtt_subprocessor-list.pdf
+        updated_at: 2027-01-01
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: Microsoft including Azure; also optional AI features.
+    sources:
+      - url: https://edge.sitecorecloud.io/gototechnol00e8-mktglobalxm07e7-mktglobalpr9498-b870/media/goto/pdfs/trust-resource-center/gtm-gtw-gtt_subprocessor-list.pdf
+        updated_at: 2027-01-01
+  - org: oracle
+    role: hosting
+    data: content
+    notes: Oracle Cloud Infrastructure.
+    sources:
+      - url: https://edge.sitecorecloud.io/gototechnol00e8-mktglobalxm07e7-mktglobalpr9498-b870/media/goto/pdfs/trust-resource-center/gtm-gtw-gtt_subprocessor-list.pdf
+        updated_at: 2027-01-01
+  - org: akamai
+    role: cdn
+    data: metadata
+    notes: Rate limiting, request filtering and DDoS protection.
+    sources:
+      - url: https://edge.sitecorecloud.io/gototechnol00e8-mktglobalxm07e7-mktglobalpr9498-b870/media/goto/pdfs/trust-resource-center/gtm-gtw-gtt_subprocessor-list.pdf
+        updated_at: 2027-01-01
+  - org: sendgrid
+    role: email-delivery
+    data: metadata
+    sources:
+      - url: https://edge.sitecorecloud.io/gototechnol00e8-mktglobalxm07e7-mktglobalpr9498-b870/media/goto/pdfs/trust-resource-center/gtm-gtw-gtt_subprocessor-list.pdf
+        updated_at: 2027-01-01
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: GoTo's sub-processor list names data hosting locations in the United States and Europe, and one of its providers also in the Asia-Pacific region. Which GoTo company contracts depends on the customer's country.
+sources:
+  - url: https://edge.sitecorecloud.io/gototechnol00e8-mktglobalxm07e7-mktglobalpr9498-b870/media/goto/pdfs/trust-resource-center/gtm-gtw-gtt_subprocessor-list.pdf
+    updated_at: 2027-01-01
+  - url: https://edge.sitecorecloud.io/gototechnol00e8-mktglobalxm07e7-mktglobalpr9498-b870/media/goto/pdfs/trust-resource-center/oct-2025-gtm-w-t-toms.pdf
+    updated_at: 2027-01-01
+  - url: https://edge.sitecorecloud.io/gototechnol00e8-mktglobalxm07e7-mktglobalpr9498-b870/media/goto/pdfs/legal/contracting-entities/goto-contracting-entities-table-april-2026.pdf
+    updated_at: 2027-01-01

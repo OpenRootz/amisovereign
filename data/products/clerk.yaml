@@ -1,0 +1,20 @@
+id: clerk
+name: Clerk
+categories: [identity]
+types: [login-sso]
+kind: service
+operator: clerk
+website: https://clerk.com
+description: Authentication and user management service for web and mobile applications.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: clients
+self_hostable: false
+data_export: unknown
+notes: Clerk says information may be stored and processed anywhere in the world, including the United States. Its JavaScript SDKs are MIT-licensed. Sub-processors are not covered by the cited sources.
+sources:
+  - url: https://clerk.com/legal/privacy
+    updated_at: 2027-01-01
+  - url: https://github.com/clerk/javascript
+    updated_at: 2027-01-01

@@ -1,0 +1,24 @@
+id: redmine
+name: Redmine
+categories: [project-management]
+types: [issue-tracking]
+kind: software
+website: https://www.redmine.org
+description: Open-source project management and issue tracking web application that you install and run yourself.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: GPL-2.0
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://www.redmine.org
+      updated_at: 2027-01-01
+notes: No company or foundation is named as the developer in the cited sources.
+sources:
+  - url: https://www.redmine.org
+    updated_at: 2027-01-01

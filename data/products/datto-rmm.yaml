@@ -1,0 +1,25 @@
+id: datto-rmm
+name: Datto RMM
+categories: [it-management]
+types: [remote-monitoring]
+kind: service
+operator: datto
+website: https://www.datto.com/products/rmm/
+description: Cloud remote monitoring and management platform for IT service providers, sold by Kaseya.
+hosting: [IE, US, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://rmm.datto.com/help/en/Content/1INTRODUCTION/Infrastructure/INFRASTRUCTUREANDSECURITY.htm", updated_at: 2027-01-01 }]
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Data is stored in the platform region chosen at sign-up, on Amazon Web Services; EU platforms store it in Ireland, US platforms in Virginia or Oregon, Asia-Pacific in Sydney.
+sources:
+  - url: https://rmm.datto.com/help/en/Content/1INTRODUCTION/Infrastructure/INFRASTRUCTUREANDSECURITY.htm
+    updated_at: 2027-01-01
+  - url: https://www.kaseya.com/legal/kaseya-privacy-statement/
+    updated_at: 2027-01-01

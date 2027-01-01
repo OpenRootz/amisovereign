@@ -1,0 +1,25 @@
+id: google-slides
+name: Google Slides
+categories: [design]
+types: [presentations]
+kind: service
+operator: google
+website: https://workspace.google.com/products/slides/
+description: Web and mobile application for creating and editing presentations, part of Google Workspace.
+hosting: [US, EU]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: "Data regions (United States or European Union) cover Slides file content only on supported Google Workspace editions; other users have no region choice."
+sources:
+  - url: https://knowledge.workspace.google.com/admin/compliance/choose-a-geographic-location-for-your-data
+    updated_at: 2027-01-01
+  - url: https://knowledge.workspace.google.com/admin/compliance/data-covered-by-data-regions
+    updated_at: 2027-01-01
+  - url: https://developers.google.com/workspace/drive/api/guides/ref-export-formats
+    updated_at: 2027-01-01
+  - url: https://policies.google.com/privacy
+    updated_at: 2027-01-01

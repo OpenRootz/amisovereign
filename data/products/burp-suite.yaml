@@ -1,0 +1,22 @@
+id: burp-suite
+name: Burp Suite
+categories: [security]
+types: [app-security]
+kind: software
+operator: portswigger
+website: https://portswigger.net/burp
+description: Web application security testing toolkit with a proxy and vulnerability scanner.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: open-format
+notes: "Proprietary software with a free Community Edition. Installed copies need an internet connection for activation. By default the Collaborator feature of the Professional edition uses a public server run by PortSwigger; a private server or none can be chosen. Scan results can be exported as XML or HTML."
+sources:
+  - url: https://portswigger.net/burp/eula
+    updated_at: 2027-01-01
+  - url: https://portswigger.net/burp/documentation/desktop/settings/project/collaborator
+    updated_at: 2027-01-01
+  - url: https://portswigger.net/burp/documentation/desktop/running-scans/reporting
+    updated_at: 2027-01-01

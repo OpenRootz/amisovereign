@@ -1,0 +1,47 @@
+id: kameleoon
+name: Kameleoon
+categories: [analytics]
+types: [ab-testing]
+kind: service
+operator: kameleoon
+website: https://www.kameleoon.com
+description: Experimentation, feature flag and personalisation platform for websites and apps.
+hosting: [DE, FI, US]
+hosting_mode: customer-choice
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    notes: Clients with an EU contract.
+    sources: [{ url: https://security.kameleoon.com/subprocessors, updated_at: 2027-01-01 }]
+  - org: ovhcloud
+    role: hosting
+    data: content
+    notes: Clients with a US contract.
+    sources: [{ url: https://security.kameleoon.com/subprocessors, updated_at: 2027-01-01 }]
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    sources: [{ url: https://security.kameleoon.com/subprocessors, updated_at: 2027-01-01 }]
+  - org: openai
+    role: ai
+    data: content
+    notes: Optional AI features, enabled by the customer.
+    sources: [{ url: https://security.kameleoon.com/subprocessors, updated_at: 2027-01-01 }]
+  - org: mixpanel
+    role: analytics
+    data: metadata
+    notes: Usage of the Kameleoon application.
+    sources: [{ url: https://security.kameleoon.com/subprocessors, updated_at: 2027-01-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://www.kameleoon.com/legal-notice
+    updated_at: 2027-01-01
+  - url: https://security.kameleoon.com/subprocessors
+    updated_at: 2027-01-01
+  - url: https://www.kameleoon.com/platform/privacy-security
+    updated_at: 2027-01-01
+notes: The sub-processor list assigns clients with an EU contract to Hetzner in Germany and Finland and clients with a US contract to OVHcloud in the United States.

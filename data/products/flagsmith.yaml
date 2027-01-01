@@ -1,0 +1,29 @@
+id: flagsmith
+name: Flagsmith
+categories: [developer]
+types: [feature-flags]
+kind: software
+operator: flagsmith
+website: https://www.flagsmith.com
+description: Open-source feature flag and remote config software, also offered as a hosted service.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: BSD-3-Clause
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/Flagsmith/flagsmith/releases
+      updated_at: 2027-01-01
+notes: "Most of the platform is BSD-3-Clause licensed. The hosted Edge API runs in AWS regions in several countries."
+sources:
+  - url: https://github.com/Flagsmith/flagsmith
+    updated_at: 2027-01-01
+  - url: https://www.flagsmith.com/about-us
+    updated_at: 2027-01-01
+  - url: https://docs.flagsmith.com/performance/edge-api
+    updated_at: 2027-01-01

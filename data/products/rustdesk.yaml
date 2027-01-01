@@ -1,0 +1,31 @@
+id: rustdesk
+name: RustDesk
+categories: [it-management]
+types: [remote-desktop]
+kind: software
+operator: rustdesk
+website: https://rustdesk.com
+description: Open-source remote desktop software with self-hostable ID and relay servers.
+hosting: []
+dependencies: []
+encryption: e2e
+open_source: open-core
+license: AGPL-3.0
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/rustdesk/rustdesk/releases
+      updated_at: 2027-01-01
+notes: The client and RustDesk Server OSS are open source; RustDesk Server Pro is commercial. The maker also operates public ID and relay servers, which process personal data in the United States and other countries.
+sources:
+  - url: https://github.com/rustdesk/rustdesk
+    updated_at: 2027-01-01
+  - url: https://rustdesk.com/docs/en/self-host/rustdesk-server-pro/
+    updated_at: 2027-01-01
+  - url: https://rustdesk.com/docs/it/
+    updated_at: 2027-01-01
+  - url: https://rustdesk.com/privacy/
+    updated_at: 2027-01-01

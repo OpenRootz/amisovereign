@@ -1,0 +1,26 @@
+id: moss
+name: Moss
+categories: [accounting]
+types: [expense-management]
+kind: service
+operator: moss
+website: https://www.getmoss.com
+description: Spend management platform with company cards, provided by Nufin GmbH.
+hosting: [DE]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.getmoss.com/security
+        updated_at: 2027-01-01
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Customer data is hosted on Google Cloud Platform in Frankfurt. Cards are issued by the affiliated e-money institution Moss GmbH.
+sources:
+  - url: https://www.getmoss.com/imprint
+    updated_at: 2027-01-01
+  - url: https://www.getmoss.com/security
+    updated_at: 2027-01-01

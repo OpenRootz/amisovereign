@@ -1,0 +1,33 @@
+id: proxyclick
+name: Eptura Visitor
+brands: [Proxyclick]
+categories: [it-management]
+types: [visitor-management]
+kind: service
+operator: eptura
+website: https://eptura.com/proxyclick/
+description: Visitor management system by Eptura, formerly Proxyclick.
+hosting: []
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://eptura.com/terms/subprocessors/", updated_at: 2027-01-01 }]
+  - org: twilio
+    role: other
+    data: content
+    sources: [{ url: "https://eptura.com/terms/subprocessors/", updated_at: 2027-01-01 }]
+  - org: intercom
+    role: support
+    data: metadata
+    sources: [{ url: "https://eptura.com/terms/subprocessors/", updated_at: 2027-01-01 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The sub-processor list names Microsoft Azure for the primary data centre and backups, with a data centre location that depends on the product and can in some cases be selected by the customer.
+sources:
+  - url: https://eptura.com/proxyclick/
+    updated_at: 2027-01-01
+  - url: https://eptura.com/terms/subprocessors/
+    updated_at: 2027-01-01

@@ -1,0 +1,26 @@
+id: midjourney
+name: Midjourney
+categories: [ai]
+types: [ai-media]
+kind: service
+operator: midjourney
+website: https://www.midjourney.com
+description: AI image generation service used through its website or Discord.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://en.wikipedia.org/wiki/Midjourney
+      updated_at: 2027-01-01
+sources:
+  - url: https://docs.midjourney.com/hc/en-us/articles/32083055291277-Terms-of-Service
+    updated_at: 2027-01-01
+  - url: https://web.archive.org/web/20261223165409/https://docs.midjourney.com/hc/en-us/articles/32083472637453-Privacy-Policy
+    updated_at: 2026-12-23
+notes: The privacy policy names no storage location and says data may be processed and kept outside the user's country.

@@ -1,0 +1,23 @@
+id: windscribe
+name: Windscribe
+categories: [vpn]
+types: [consumer-vpn]
+kind: service
+operator: windscribe
+website: https://windscribe.com
+description: Consumer VPN service with free and paid plans and open-source apps.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: clients
+license: GPL-2.0
+self_hostable: false
+data_export: unknown
+notes: The privacy policy says no history of VPN sessions, source IP or visited sites is stored. It names no storage country.
+sources:
+  - url: https://windscribe.com/privacy
+    updated_at: 2027-01-01
+  - url: https://windscribe.com/terms
+    updated_at: 2027-01-01
+  - url: https://github.com/Windscribe/Desktop-App
+    updated_at: 2027-01-01

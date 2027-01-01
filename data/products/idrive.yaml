@@ -1,0 +1,40 @@
+id: idrive
+name: IDrive
+categories: [cloud-storage]
+types: [backup]
+kind: service
+operator: idrive
+website: https://www.idrive.com
+description: Online backup and cloud storage service for computers, servers and mobile devices.
+hosting: [US]
+dependencies:
+  - org: sendgrid
+    role: email-delivery
+    data: metadata
+    sources: [{ url: https://www.idrive.com/authorized-sub-processor, updated_at: 2027-01-01 }]
+  - org: google
+    role: other
+    data: metadata
+    sources: [{ url: https://www.idrive.com/authorized-sub-processor, updated_at: 2027-01-01 }]
+  - org: talkdesk
+    role: support
+    data: metadata
+    sources: [{ url: https://www.idrive.com/authorized-sub-processor, updated_at: 2027-01-01 }]
+  - org: text-inc
+    role: support
+    data: metadata
+    sources: [{ url: https://www.idrive.com/authorized-sub-processor, updated_at: 2027-01-01 }]
+  - org: stripe
+    role: payments
+    data: none
+    sources: [{ url: https://www.idrive.com/authorized-sub-processor, updated_at: 2027-01-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Files are encrypted with AES-256, by default with a key held by the service; a user-defined private key, which IDrive does not store, is optional."
+sources:
+  - url: https://www.idrive.com/online-backup-security
+    updated_at: 2027-01-01
+  - url: https://www.idrive.com/terms-and-conditions
+    updated_at: 2027-01-01

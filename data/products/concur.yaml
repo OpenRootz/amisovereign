@@ -1,0 +1,27 @@
+id: concur
+name: SAP Concur
+brands: [Concur]
+categories: [accounting]
+types: [expense-management]
+kind: service
+operator: concur-technologies
+website: https://www.concur.com
+description: Travel, expense and invoice management software from SAP.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.concur.com.au/blog/article/sap-concur-solutions-security-and-privacy
+        updated_at: 2027-01-01
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: SAP states that SAP Concur application, customer data and backup services run on AWS; no storage country is stated in the cited sources.
+sources:
+  - url: https://www.concur.com/about/privacy-policy
+    updated_at: 2027-01-01
+  - url: https://www.concur.com.au/blog/article/sap-concur-solutions-security-and-privacy
+    updated_at: 2027-01-01

@@ -1,0 +1,27 @@
+id: imovie
+name: iMovie
+categories: [media-software]
+types: [video-editor]
+kind: software
+operator: apple
+website: https://www.apple.com/imovie/
+description: "Video editing app by Apple for Mac, iPhone and iPad."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://apps.apple.com/us/app/imovie/id408981434
+      updated_at: 2027-01-01
+sources:
+  - url: https://support.apple.com/imovie
+    updated_at: 2027-01-01
+  - url: https://apps.apple.com/us/app/imovie/id408981434
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/IMovie
+    updated_at: 2027-01-01

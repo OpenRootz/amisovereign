@@ -1,0 +1,28 @@
+id: yahoo-search
+name: Yahoo Search
+categories: [search]
+types: [web-search]
+kind: service
+operator: yahoo-inc
+website: https://search.yahoo.com
+description: Web search engine by Yahoo that draws results and search advertising from partners such as Microsoft Bing.
+hosting: []
+dependencies:
+  - org: microsoft
+    role: other
+    data: content
+    sources:
+      - url: https://en.wikipedia.org/wiki/Yahoo_Search
+        updated_at: 2027-01-01
+      - url: https://legal.yahoo.com/us/en/yahoo/privacy/products/searchservices/index.html
+        updated_at: 2027-01-01
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Yahoo says search queries, IP address and browser identifiers may be shared with its search partners; Wikipedia names Microsoft Bing as the source of results."
+sources:
+  - url: https://legal.yahoo.com/us/en/yahoo/privacy/index.html
+    updated_at: 2027-01-01
+  - url: https://legal.yahoo.com/us/en/yahoo/privacy/products/searchservices/index.html
+    updated_at: 2027-01-01

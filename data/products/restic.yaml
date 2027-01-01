@@ -1,0 +1,26 @@
+id: restic
+name: restic
+categories: [cloud-storage]
+types: [backup]
+kind: software
+website: https://restic.net
+description: Open-source command-line backup program that stores encrypted, deduplicated backups on local or remote storage.
+hosting: []
+dependencies: []
+encryption: e2e
+open_source: full
+license: BSD-2-Clause
+self_hostable: true
+data_export: open-format
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://restic.net
+      updated_at: 2027-01-01
+notes: "Published by the restic project, which names no legal entity. Users choose the storage backend, self-hosted or an online service."
+sources:
+  - url: https://restic.net
+    updated_at: 2027-01-01
+  - url: https://github.com/restic/restic
+    updated_at: 2027-01-01

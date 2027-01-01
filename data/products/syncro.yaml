@@ -1,0 +1,23 @@
+id: syncro
+name: Syncro
+brands: [SyncroMSP]
+categories: [it-management]
+types: [remote-monitoring]
+kind: service
+operator: syncro
+website: https://syncrosecure.com
+description: Remote monitoring, management and professional services automation platform for managed service providers and IT teams.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy says personal information of users outside the United States is transferred to the United States; a storage location is not stated. The list of sub-processors is given on request.
+sources:
+  - url: https://syncrosecure.com/terms-of-service/
+    updated_at: 2027-01-01
+  - url: https://syncrosecure.com/privacy-policy/
+    updated_at: 2027-01-01
+  - url: https://mainsailpartners.com/company/syncro/
+    updated_at: 2027-01-01

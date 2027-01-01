@@ -1,0 +1,37 @@
+id: logseq
+name: Logseq
+categories: [knowledge]
+types: [notes]
+kind: software
+operator: logseq
+website: https://logseq.com
+description: Open-source knowledge base and note-taking app that can store data locally.
+hosting: []
+dependencies:
+  - org: functional-software
+    role: analytics
+    data: metadata
+    sources:
+      - url: https://blog.logseq.com/privacy-policy/
+        updated_at: 2027-01-01
+encryption: unknown
+open_source: full
+license: AGPL-3.0
+self_hostable: true
+data_export: open-format
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/logseq/logseq/releases
+      updated_at: 2027-01-01
+notes: Works with Markdown and Org-mode files. The privacy policy names Sentry for error data and says Logseq does not store users' notes.
+sources:
+  - url: https://github.com/logseq/logseq
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/Logseq
+    updated_at: 2027-01-01
+  - url: https://blog.logseq.com/privacy-policy/
+    updated_at: 2027-01-01
+  - url: https://blog.logseq.com/terms/
+    updated_at: 2027-01-01

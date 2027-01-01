@@ -1,0 +1,23 @@
+id: datagrail
+name: DataGrail
+categories: [privacy]
+types: [privacy-management]
+kind: service
+operator: datagrail
+website: https://www.datagrail.io
+description: Privacy management platform for data subject requests, data mapping and compliance.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.datagrail.io/security/", updated_at: 2027-01-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://www.datagrail.io/privacy-policy/
+    updated_at: 2027-01-01
+  - url: https://www.datagrail.io/security/
+    updated_at: 2027-01-01

@@ -1,0 +1,20 @@
+id: ofx
+name: OFX
+categories: [payments]
+types: [business-fx]
+kind: service
+operator: ofx
+website: https://www.ofx.com
+description: International money transfer, foreign exchange and multi-currency payments service.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy says information may be transferred to and stored outside the country of residence, and lists the United States, Canada, the United Kingdom, EEA countries, Australia, New Zealand, Hong Kong and Singapore as likely destinations. It names no fixed storage country.
+sources:
+  - url: https://www.ofx.com/en-au/legal/privacy-policy/
+    updated_at: 2027-01-02
+  - url: https://www.ofx.com/en-au/about-us/
+    updated_at: 2027-01-02

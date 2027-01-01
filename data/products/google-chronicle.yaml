@@ -1,0 +1,24 @@
+id: google-chronicle
+name: Google Security Operations
+brands: [Google Chronicle, Chronicle, Google SecOps]
+categories: [security]
+types: [siem]
+kind: service
+operator: google
+website: https://cloud.google.com/security/products/security-operations
+description: Cloud security operations platform from Google Cloud with SIEM and SOAR functions.
+hosting: [US, CA, EU, SG, GB, AU, IL, DE, CH, SA, IN, JP, QA, IT, FR, BR, ID, ZA, KR, TW, PL]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Customers can choose the region or multi-region where SIEM and SOAR data is located. The Google contracting entity depends on the customer's billing address, for example Google LLC or Google Cloud EMEA Limited."
+sources:
+  - url: https://cloud.google.com/security/products/security-operations
+    updated_at: 2027-01-01
+  - url: https://cloud.google.com/terms/secops/data-residency
+    updated_at: 2027-01-01
+  - url: https://cloud.google.com/terms/google-entity
+    updated_at: 2027-01-01

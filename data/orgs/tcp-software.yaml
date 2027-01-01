@@ -1,0 +1,15 @@
+id: tcp-software
+name: TimeClock Plus, LLC
+aliases: [TCP Software]
+country: US
+kind: company
+owners:
+  - org: providence-equity-partners
+    share: "majority"
+website: https://tcpsoftware.com
+notes: Trades as TCP Software. Providence Equity Partners announced a majority investment in September 2019.
+sources:
+  - url: https://tcpsoftware.com/privacy-policy/
+    updated_at: 2027-01-01
+  - url: https://tcpsoftware.com/blog/tcp-partners-with-providence-equity/
+    updated_at: 2027-01-01

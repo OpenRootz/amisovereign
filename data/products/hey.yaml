@@ -1,0 +1,45 @@
+id: hey
+name: Hey
+brands: [HEY]
+categories: [email-client, mailbox]
+types: [email-client, email-provider]
+kind: service
+operator: 37signals
+website: https://www.hey.com
+description: Paid email service with its own apps and screening of first-time senders, made by 37signals.
+hosting: [US]
+dependencies:
+  - org: cloudflare
+    role: other
+    data: content
+    sources: [{ url: "https://37signals.com/policies/privacy/hey-subprocessors", updated_at: 2027-01-01 }]
+  - org: digitalocean
+    role: support
+    data: content
+    sources: [{ url: "https://37signals.com/policies/privacy/hey-subprocessors", updated_at: 2027-01-01 }]
+  - org: postmark
+    role: email-delivery
+    data: content
+    sources: [{ url: "https://37signals.com/policies/privacy/hey-subprocessors", updated_at: 2027-01-01 }]
+  - org: help-scout
+    role: support
+    data: content
+    sources: [{ url: "https://37signals.com/policies/privacy/hey-subprocessors", updated_at: 2027-01-01 }]
+  - org: functional-software
+    role: other
+    data: metadata
+    sources: [{ url: "https://37signals.com/policies/privacy/hey-subprocessors", updated_at: 2027-01-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: "37signals says its main data infrastructure is located in the United States. Email is not end-to-end encrypted. Mail can be exported as MBOX and contacts as vCard."
+sources:
+  - url: https://www.hey.com/security/
+    updated_at: 2027-01-01
+  - url: https://37signals.com/policies/terms
+    updated_at: 2027-01-01
+  - url: https://37signals.com/policies/privacy/hey-subprocessors
+    updated_at: 2027-01-01
+  - url: https://www.hey.com/faqs/
+    updated_at: 2027-01-01

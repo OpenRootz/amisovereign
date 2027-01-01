@@ -1,0 +1,39 @@
+id: buildkite
+name: Buildkite
+categories: [developer]
+types: [ci-cd]
+kind: service
+operator: buildkite
+website: https://buildkite.com
+description: Hosted CI/CD platform whose build agents run on your own infrastructure or on Buildkite hosted agents.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://buildkite.com/about/legal/subprocessors/, updated_at: 2027-01-01 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://buildkite.com/about/legal/subprocessors/, updated_at: 2027-01-01 }]
+  - org: clickhouse
+    role: hosting
+    data: metadata
+    sources: [{ url: https://buildkite.com/about/legal/subprocessors/, updated_at: 2027-01-01 }]
+  - org: datadog
+    role: other
+    data: metadata
+    sources: [{ url: https://buildkite.com/about/legal/subprocessors/, updated_at: 2027-01-01 }]
+encryption: at-rest
+open_source: clients
+license: MIT
+self_hostable: false
+data_export: unknown
+notes: "Service servers are located in the United States; hosted agents may run in the United States or Europe. The build agent is open source under the MIT licence."
+sources:
+  - url: https://buildkite.com/about/legal/privacy-policy/
+    updated_at: 2027-01-01
+  - url: https://buildkite.com/about/security/
+    updated_at: 2027-01-01
+  - url: https://github.com/buildkite/agent
+    updated_at: 2027-01-01

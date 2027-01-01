@@ -1,0 +1,24 @@
+id: you-com
+name: You.com
+categories: [search]
+types: [web-search]
+kind: service
+operator: you-com-inc
+website: https://you.com
+description: AI search and answer service that also offers web search APIs.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://you.com/privacy, updated_at: 2027-01-01 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says SuSea, Inc. is registered as a data broker in California, Texas, Oregon and Vermont. The terms say the services are provided from the United States; no storage country is stated."
+sources:
+  - url: https://you.com/terms
+    updated_at: 2027-01-01
+  - url: https://you.com/privacy
+    updated_at: 2027-01-01

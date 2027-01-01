@@ -1,0 +1,37 @@
+id: cursor
+name: Grok Build
+brands: [Cursor]
+categories: [developer]
+types: [code-editor, ai-coding-agent]
+kind: software
+operator: anysphere
+website: https://cursor.com
+description: AI code editor and coding agent, formerly named Cursor.
+hosting: []
+dependencies:
+  - org: anthropic
+    role: ai
+    data: content
+    sources: [{ url: https://docs.grok.com/build/agents-window/enterprise/privacy-and-data-governance, updated_at: 2027-01-01 }]
+  - org: google
+    role: ai
+    data: content
+    sources: [{ url: https://docs.grok.com/build/agents-window/enterprise/privacy-and-data-governance, updated_at: 2027-01-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://grok.com/news/cursor-is-now-grok-build
+      updated_at: 2027-01-01
+notes: "Cursor was renamed Grok Build on 30 November 2026. AI features send prompts and code context to model providers; Cloud Agents store code. Enterprise teams can enable US-only data residency."
+sources:
+  - url: https://grok.com/news/cursor-is-now-grok-build
+    updated_at: 2027-01-01
+  - url: https://docs.grok.com/build/agents-window/enterprise/privacy-and-data-governance
+    updated_at: 2027-01-01
+  - url: https://cursor.com/terms-of-service
+    updated_at: 2027-01-01

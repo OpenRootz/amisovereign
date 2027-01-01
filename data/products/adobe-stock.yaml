@@ -1,0 +1,20 @@
+id: adobe-stock
+name: Adobe Stock
+categories: [fonts-media]
+types: [stock-media]
+kind: service
+operator: adobe
+website: https://stock.adobe.com
+description: Marketplace from Adobe for licensing stock images, videos, audio and templates.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Adobe's contracting entity depends on the customer's residence: Adobe Inc. in North America, Adobe KK in Japan and Adobe Systems Software Ireland Limited elsewhere. The cited pages name no storage location."
+sources:
+  - url: https://www.adobe.com/legal/terms.html
+    updated_at: 2027-01-01
+  - url: https://stock.adobe.com/license-terms
+    updated_at: 2027-01-01

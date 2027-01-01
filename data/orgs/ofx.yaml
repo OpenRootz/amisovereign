@@ -1,0 +1,13 @@
+id: ofx
+name: OFX Group Limited
+country: AU
+kind: company
+website: https://www.ofx.com
+notes: Listed on the Australian Securities Exchange. Subsidiaries include OzForex Limited (Australia), USForex Inc. and CanadianForex Limited. On 14 December 2026 OFX ended talks on a proposed acquisition by Equals without a binding offer.
+sources:
+  - url: https://www.ofx.com/en-au/about-us/
+    updated_at: 2027-01-02
+  - url: https://www.ofx.com/en-au/legal/privacy-policy/
+    updated_at: 2027-01-02
+  - url: https://announcements.asx.com.au/asxpdf/20261214/pdf/077stfc1nl2cdg.pdf
+    updated_at: 2027-01-02
