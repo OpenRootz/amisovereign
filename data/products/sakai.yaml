@@ -1,0 +1,26 @@
+id: sakai
+name: Sakai
+categories: [education]
+types: [learning-management]
+kind: software
+operator: apereo-foundation
+website: https://www.sakailms.org
+description: Open-source learning management system for higher education, run by the Apereo Foundation community.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: ECL-2.0
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-06"
+  sources:
+    - url: https://github.com/sakaiproject/sakai/tags
+      updated_at: 2027-01-01
+sources:
+  - url: https://www.sakailms.org
+    updated_at: 2027-01-01
+  - url: https://github.com/sakaiproject/sakai
+    updated_at: 2027-01-01

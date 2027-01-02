@@ -1,0 +1,34 @@
+id: stripe-radar
+name: Stripe Radar
+categories: [payments]
+types: [fraud-prevention]
+kind: service
+operator: stripe
+website: https://stripe.com/radar
+description: Fraud prevention service that is part of the Stripe payments platform.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://stripe.com/de/legal/service-providers, updated_at: 2027-01-02 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://stripe.com/de/legal/service-providers, updated_at: 2027-01-02 }]
+  - org: snowflake
+    role: hosting
+    data: content
+    sources: [{ url: https://stripe.com/de/legal/service-providers, updated_at: 2027-01-02 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Stripe's privacy centre names data centres in the United States and India for authentication and account security data; no storage location for Radar is stated.
+sources:
+  - url: https://docs.stripe.com/radar
+    updated_at: 2027-01-02
+  - url: https://stripe.com/de/legal/privacy-center
+    updated_at: 2027-01-02
+  - url: https://stripe.com/de/legal/service-providers
+    updated_at: 2027-01-02

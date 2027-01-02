@@ -335,6 +335,8 @@ types:
   - { id: rich-text-editor, category: developer, name: "Rich-text editors" }
   - { id: feature-flags, category: developer, name: "Feature flags" }
   - { id: low-code, category: developer, name: "Low-code app builders" }
+  - { id: code-editor, category: developer, name: "Code editors & IDEs" }
+  - { id: ai-coding-agent, category: developer, name: "AI coding agents" }
   # passwords
   - { id: password-manager, category: passwords, name: "Password managers" }
   # vpn
@@ -342,6 +344,12 @@ types:
   - { id: consumer-vpn, category: vpn, name: "VPN services" }
   # email-client
   - { id: email-client, category: email-client, name: "Email clients" }
+  # smart-home
+  - { id: smart-home-platform, category: smart-home, name: "Smart home platforms" }
+  # media-software
+  - { id: media-player, category: media-software, name: "Media players" }
+  - { id: video-editor, category: media-software, name: "Video editors" }
+  - { id: audio-editor, category: media-software, name: "Audio editors" }
   # healthcare
   - { id: medical-records, category: healthcare, name: "Medical records & practice software" }
   - { id: therapy-practice, category: healthcare, name: "Therapy & allied health practice software" }

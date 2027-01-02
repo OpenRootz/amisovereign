@@ -1,0 +1,16 @@
+id: commission-junction
+name: Commission Junction LLC
+country: US
+kind: company
+owners:
+  - org: publicis-groupe
+    share: majority (stake not stated)
+website: https://www.cj.com
+notes: Trades as CJ Affiliate; part of Publicis Groupe per its privacy notice. Headquartered in Santa Barbara, California, per Wikipedia.
+sources:
+  - url: https://en.wikipedia.org/wiki/CJ_Affiliate
+    updated_at: 2027-01-02
+  - url: https://www.cj.com/legal/privacy-policy-services
+    updated_at: 2027-01-01
+  - url: https://www.cj.com/legal/terms
+    updated_at: 2027-01-01

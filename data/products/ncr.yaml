@@ -1,0 +1,21 @@
+id: ncr
+name: NCR Voyix
+brands: [NCR]
+categories: [pos, hospitality]
+types: [point-of-sale, restaurant-pos]
+kind: service
+operator: ncr
+website: https://www.ncrvoyix.com
+description: Point of sale and commerce platform for retailers and restaurants.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy says personal data may be transferred to other countries and names no storage location.
+sources:
+  - url: https://www.ncrvoyix.com/legal/privacy-policy
+    updated_at: 2027-01-01
+  - url: https://www.ncrvoyix.com/company
+    updated_at: 2027-01-01

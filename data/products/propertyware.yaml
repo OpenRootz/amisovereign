@@ -1,0 +1,22 @@
+id: propertyware
+name: Propertyware
+categories: [real-estate]
+types: [property-management]
+kind: service
+operator: realpage
+website: https://www.propertyware.com
+description: Property management software for single-family rental portfolios.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: RealPage's privacy policy states US storage only for its resident screening products; no storage location for Propertyware data is stated in the cited sources.
+sources:
+  - url: https://www.propertyware.com
+    updated_at: 2027-01-01
+  - url: https://www.propertyware.com/about-us/
+    updated_at: 2027-01-01
+  - url: https://www.propertyware.com/privacy-policy/
+    updated_at: 2027-01-01

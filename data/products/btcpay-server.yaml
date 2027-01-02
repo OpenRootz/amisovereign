@@ -1,0 +1,24 @@
+id: btcpay-server
+name: BTCPay Server
+categories: [payments]
+types: [crypto-payments]
+kind: software
+website: https://btcpayserver.org
+description: Free, open-source, self-hosted Bitcoin payment processor.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT
+self_hostable: true
+data_export: open-format
+notes: The documentation describes BTCPay Server as a self-hosted software stack and not a company, developed by a community and contributors; no legal entity is named as its operator. A BTCPay Server Foundation supports its development. Invoices can be exported in different formats.
+sources:
+  - url: https://docs.btcpayserver.org/FAQ/General/
+    updated_at: 2027-01-02
+  - url: https://github.com/btcpayserver/btcpayserver
+    updated_at: 2027-01-02
+  - url: https://btcpayserver.org/
+    updated_at: 2027-01-02
+  - url: https://foundation.btcpayserver.org/
+    updated_at: 2027-01-02

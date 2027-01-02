@@ -1,0 +1,33 @@
+id: shotcut
+name: Shotcut
+categories: [media-software]
+types: [video-editor]
+kind: software
+operator: meltytech
+website: https://shotcut.org
+description: Free and open source cross-platform video editor built on the MLT framework.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: GPL-3.0-or-later
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://shotcut.org/blog/
+      updated_at: 2027-01-01
+notes: "Shotcut's site states 'Copyright © 2011-2026 by Meltytech, LLC' and that Shotcut is a trademark of Meltytech, LLC; Meltytech describes itself as the copyright holder and licensor for Shotcut. New versions are released about every two months and version numbers are based on the release date; the newest stable release is 26.11.15 (the v26.12.26 tag in the GitHub repository is an alpha pre-release). Licensed under the GNU GPL version 3 or later."
+sources:
+  - url: https://shotcut.org/
+    updated_at: 2027-01-01
+  - url: https://shotcut.org/blog/
+    updated_at: 2027-01-01
+  - url: https://meltytech.com/
+    updated_at: 2027-01-01
+  - url: https://github.com/mltframework/shotcut
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/Shotcut
+    updated_at: 2027-01-01

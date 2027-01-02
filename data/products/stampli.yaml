@@ -1,0 +1,28 @@
+id: stampli
+name: Stampli
+categories: [accounting]
+types: [accounts-payable]
+kind: service
+operator: stampli
+website: https://www.stampli.com
+description: Accounts payable automation software for invoice processing, approvals and payments.
+hosting: [IE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.stampli.com/security-policy-and-practices/
+        updated_at: 2027-01-01
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The security policy states that databases are stored on AWS in Ireland. The privacy policy says servers are located in Europe and the United States.
+sources:
+  - url: https://www.stampli.com/terms/
+    updated_at: 2027-01-01
+  - url: https://www.stampli.com/security-policy-and-practices/
+    updated_at: 2027-01-01
+  - url: https://www.stampli.com/privacy-policy/
+    updated_at: 2027-01-01

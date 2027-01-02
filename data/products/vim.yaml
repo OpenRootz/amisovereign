@@ -1,0 +1,28 @@
+id: vim
+name: Vim
+categories: [developer]
+types: [code-editor]
+kind: software
+website: https://www.vim.org
+description: Configurable open-source text editor, an improved version of the Unix editor Vi.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: Vim
+self_hostable: true
+data_export: open-format
+maintenance:
+  status: active
+  last_update: "2027-01"
+  sources:
+    - url: https://github.com/vim/vim/tags
+      updated_at: 2027-01-01
+notes: No company or foundation is named as the operator of Vim in the cited sources.
+sources:
+  - url: https://github.com/vim/vim
+    updated_at: 2027-01-01
+  - url: https://www.vim.org/about.php
+    updated_at: 2027-01-01
+  - url: https://github.com/vim/vim/tags
+    updated_at: 2027-01-01

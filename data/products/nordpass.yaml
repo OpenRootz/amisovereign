@@ -1,0 +1,40 @@
+id: nordpass
+name: NordPass
+categories: [passwords]
+types: [password-manager]
+kind: service
+operator: nordvpn-sa
+website: https://nordpass.com
+description: Password manager with apps and browser extensions, offered under the Nord Security brand.
+hosting: []
+dependencies:
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    notes: Security features provider.
+    sources: [{ url: https://my.nordaccount.com/legal/privacy-policy/, updated_at: 2027-01-02 }]
+  - org: zendesk
+    role: support
+    data: metadata
+    sources: [{ url: https://my.nordaccount.com/legal/privacy-policy/, updated_at: 2027-01-02 }]
+  - org: twilio
+    role: email-delivery
+    data: metadata
+    notes: Transactional and marketing messages.
+    sources: [{ url: https://my.nordaccount.com/legal/privacy-policy/, updated_at: 2027-01-02 }]
+encryption: zero-access
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The consumer terms and privacy policy name nordvpn S.A. of Panama. NordPass Business customers contract with Nord Security Inc., whose business privacy policy says it took over from nordvpn s.a. on 1 January 2023. No storage location for vaults is stated in the cited sources.
+sources:
+  - url: https://my.nordaccount.com/legal/terms-of-service/
+    updated_at: 2027-01-02
+  - url: https://my.nordaccount.com/legal/privacy-policy/
+    updated_at: 2027-01-02
+  - url: https://my.nordaccount.com/legal/privacy-policy/nordpass/
+    updated_at: 2027-01-02
+  - url: https://business.nordsec.com/legal/terms-of-service
+    updated_at: 2027-01-02
+  - url: https://business.nordsec.com/legal/privacy-policy
+    updated_at: 2027-01-02

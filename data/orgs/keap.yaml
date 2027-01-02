@@ -1,0 +1,14 @@
+id: keap
+name: Infusion Software, Inc.
+aliases: [Keap, Infusionsoft]
+country: US
+kind: company
+website: https://keap.com
+owners:
+  - { org: thryv, share: "majority (stake not stated)" }
+notes: "Trades as Keap. Thryv Holdings announced the closing of its acquisition of the company on 31 October 2024."
+sources:
+  - url: https://www.silicon.co.uk/press-release/thryv-holdings-announces-closing-of-strategic-acquisition-of-keap
+    updated_at: 2027-01-01
+  - url: https://dallasinnovates.com/dallas-thryv-holdings-closes-80m-acquisition-of-arizona-based-saas-solutions-provider-keap/
+    updated_at: 2027-01-01

@@ -1,0 +1,35 @@
+id: batteryincluded
+name: BatteryIncluded
+brands: [Volt Search]
+categories: [site-search]
+types: [site-search]
+kind: service
+operator: batteryincluded-gmbh
+website: https://batteryincluded.ai
+description: "AI-powered product search for online shops (hybrid LLM search and recommendations), integrated server-side without cookies or tracking scripts."
+hosting: [DE]
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    notes: "All product and search data is stored and processed exclusively in Hetzner data centres in Germany."
+    sources: [{ url: https://batteryincluded.ai/trust, updated_at: 2027-01-01 }]
+  - org: google
+    role: ai
+    data: content
+    notes: "Hybrid LLM Search sends the live search query to Google Gemini via a paid API access; Reasoning sends only aggregated search data without personal reference. No IP addresses or user IDs are collected, and product/schema data stays at Hetzner."
+    sources: [{ url: https://batteryincluded.ai/trust, updated_at: 2027-01-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "All product and search data is held exclusively in Hetzner data centres in Germany; the shop-facing framework sets no cookies and reads only aggregated metadata from tracking systems the shop already operates. Customer GA4 tracking data is stored encrypted on servers in Germany, and a data processing agreement (AVV) is available. The privacy policy covers the marketing website separately (hosted at Vercel in the US; Google Analytics and HubSpot used with consent)."
+sources:
+  - url: https://batteryincluded.ai/
+    updated_at: 2027-01-01
+  - url: https://batteryincluded.ai/trust
+    updated_at: 2027-01-01
+  - url: https://batteryincluded.ai/datenschutz
+    updated_at: 2027-01-01
+  - url: https://batteryincluded.ai/impressum
+    updated_at: 2027-01-01

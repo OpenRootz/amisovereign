@@ -1,0 +1,30 @@
+id: openhab
+name: openHAB
+categories: [smart-home]
+types: [smart-home-platform]
+kind: software
+operator: openhab
+website: https://www.openhab.org
+description: Open-source home automation software supported by the openHAB Foundation.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: EPL-2.0
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/openhab/openhab-distro/releases/latest
+      updated_at: 2027-01-01
+self_hostable: true
+data_export: unknown
+sources:
+  - url: https://www.openhab.org
+    updated_at: 2027-01-01
+  - url: https://www.openhabfoundation.org/imprint
+    updated_at: 2027-01-01
+  - url: https://github.com/openhab/openhab-distro
+    updated_at: 2027-01-01
+  - url: https://github.com/openhab/openhab-distro/releases/latest
+    updated_at: 2027-01-01

@@ -1,0 +1,49 @@
+id: uipath
+name: UiPath
+categories: [automation]
+types: [workflow-automation]
+kind: service
+operator: uipath
+website: https://www.uipath.com
+description: Platform for robotic process automation and AI agents, offered as a cloud service or installed on the customer's own infrastructure.
+hosting: [EU, US, JP, CA, AU, SG, GB, IN, CH, AE, KR]
+hosting_mode: customer-choice
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: Infrastructure and AI models.
+    sources: [{ url: https://assets.ctfassets.net/5965pury2lcm/3MgR815xOJmx2r6UgXAqtp/6d90f0482a5040d32cb49891ef90ab20/2026December_UiPath_Subprocessors_List.pdf, updated_at: 2027-01-01 }]
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://assets.ctfassets.net/5965pury2lcm/3MgR815xOJmx2r6UgXAqtp/6d90f0482a5040d32cb49891ef90ab20/2026December_UiPath_Subprocessors_List.pdf, updated_at: 2027-01-01 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://assets.ctfassets.net/5965pury2lcm/3MgR815xOJmx2r6UgXAqtp/6d90f0482a5040d32cb49891ef90ab20/2026December_UiPath_Subprocessors_List.pdf, updated_at: 2027-01-01 }]
+  - org: openai
+    role: ai
+    data: content
+    sources: [{ url: https://assets.ctfassets.net/5965pury2lcm/3MgR815xOJmx2r6UgXAqtp/6d90f0482a5040d32cb49891ef90ab20/2026December_UiPath_Subprocessors_List.pdf, updated_at: 2027-01-01 }]
+  - org: snowflake
+    role: other
+    data: content
+    notes: Data warehouse for long-term storage and analysis.
+    sources: [{ url: https://assets.ctfassets.net/5965pury2lcm/3MgR815xOJmx2r6UgXAqtp/6d90f0482a5040d32cb49891ef90ab20/2026December_UiPath_Subprocessors_List.pdf, updated_at: 2027-01-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: true
+data_export: unknown
+sources:
+  - url: https://www.uipath.com/legal/trust-and-security/privacy-policy
+    updated_at: 2027-01-01
+  - url: https://docs.uipath.com/automation-cloud/automation-cloud/latest/admin-guide/global-cloud-regions
+    updated_at: 2027-01-01
+  - url: https://assets.ctfassets.net/5965pury2lcm/3MgR815xOJmx2r6UgXAqtp/6d90f0482a5040d32cb49891ef90ab20/2026December_UiPath_Subprocessors_List.pdf
+    updated_at: 2027-01-01
+  - url: https://docs.uipath.com/automation-cloud/automation-cloud/latest/admin-guide/encryption
+    updated_at: 2027-01-01
+  - url: https://docs.uipath.com/automation-suite
+    updated_at: 2027-01-01
+notes: Automation Cloud regions depend on the plan; community and free organisations are stored in the European Union. AI features may route data temporarily to another region for processing. Automation Suite is the version customers install themselves.

@@ -1,0 +1,18 @@
+id: partnerstack
+name: PartnerStack LLC
+country: CA
+kind: company
+owners:
+  - org: appdirect
+    share: majority (stake not stated)
+website: https://partnerstack.com
+notes: Toronto company, acquired by AppDirect (announced April 2026). The privacy policy names PartnerStack LLC; the partner terms name PartnerStack Inc. under the law of Ontario.
+sources:
+  - url: https://partnerstack.com/legal/privacy-policy
+    updated_at: 2027-01-01
+  - url: https://partnerstack.com/legal/partner
+    updated_at: 2027-01-01
+  - url: https://appdirect.com/about/press/releases/appdirect-acquires-partnerstack-creating-the-unified-subscription-commerce-platform-for-partner-led-growth
+    updated_at: 2027-01-01
+  - url: https://betakit.com/appdirect-acquires-partnerstack-to-build-unified-platform-for-partner-led-growth/
+    updated_at: 2027-01-01

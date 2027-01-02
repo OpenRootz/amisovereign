@@ -1,0 +1,23 @@
+id: spamexperts
+name: SpamExperts
+brands: [N-able SpamExperts]
+categories: [email-security]
+types: [email-security]
+kind: service
+operator: spamexperts
+website: https://www.spamexperts.com
+description: Inbound and outbound email filtering and archiving for web hosts, internet providers and telecoms.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "The 2017 acquisition announcement says the software can be deployed in the cloud or on-premises. The cited pages name no storage location."
+sources:
+  - url: https://www.spamexperts.com
+    updated_at: 2027-01-01
+  - url: https://www.spamexperts.com/about-us
+    updated_at: 2027-01-01
+  - url: https://www.generation-nt.com/communiques-presse/solarwinds-msp-acquires-spamexperts-to-enhance-its-growing-product-1945466
+    updated_at: 2027-01-01

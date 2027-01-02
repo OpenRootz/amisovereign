@@ -1,0 +1,35 @@
+id: configcat
+name: ConfigCat
+categories: [developer]
+types: [feature-flags]
+kind: service
+operator: configcat
+website: https://configcat.com
+description: Feature flag and configuration management service, also offered as a self-hosted on-premise plan.
+hosting: []
+dependencies:
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    sources: [{ url: https://configcat.com/policies/subprocessors/, updated_at: 2027-01-01 }]
+  - org: digitalocean
+    role: hosting
+    data: metadata
+    sources: [{ url: https://configcat.com/policies/subprocessors/, updated_at: 2027-01-01 }]
+  - org: aws
+    role: hosting
+    data: metadata
+    sources: [{ url: https://configcat.com/policies/subprocessors/, updated_at: 2027-01-01 }]
+encryption: unknown
+open_source: clients
+license: MIT
+self_hostable: true
+data_export: unknown
+notes: "Config files are delivered over Cloudflare's network, with an EU-only delivery option. The cited sources state no storage country for account data."
+sources:
+  - url: https://configcat.com/docs/advanced/data-governance/
+    updated_at: 2027-01-01
+  - url: https://configcat.com/on-premise/
+    updated_at: 2027-01-01
+  - url: https://github.com/configcat/js-sdk
+    updated_at: 2027-01-01

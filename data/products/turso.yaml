@@ -1,0 +1,50 @@
+id: turso
+name: Turso
+categories: [cloud]
+types: [app-database]
+kind: service
+operator: supabase
+website: https://turso.tech
+description: Managed database platform for SQLite-compatible databases, built around the open-source Turso and libSQL engines.
+hosting: [US, IE, JP, IN]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Cloud provider; backups are stored in S3.
+    sources: [{ url: https://supabase.com/legal/subprocessor-list/Turso-December-8-2026.pdf, updated_at: 2027-01-01 }]
+  - org: fly-io
+    role: hosting
+    data: content
+    notes: Database infrastructure and cloud hosting.
+    sources: [{ url: https://supabase.com/legal/subprocessor-list/Turso-December-8-2026.pdf, updated_at: 2027-01-01 }]
+  - org: resend
+    role: email-delivery
+    data: metadata
+    sources: [{ url: https://supabase.com/legal/subprocessor-list/Turso-December-8-2026.pdf, updated_at: 2027-01-01 }]
+  - org: functional-software
+    role: other
+    data: metadata
+    notes: Sentry monitoring.
+    sources: [{ url: https://supabase.com/legal/subprocessor-list/Turso-December-8-2026.pdf, updated_at: 2027-01-01 }]
+  - org: clerk
+    role: other
+    data: metadata
+    notes: Authentication to the Turso platform.
+    sources: [{ url: https://supabase.com/legal/subprocessor-list/Turso-December-8-2026.pdf, updated_at: 2027-01-01 }]
+encryption: unknown
+open_source: open-core
+license: MIT
+self_hostable: false
+data_export: unknown
+notes: Supabase announced the acquisition of Turso in October 2026, and Turso is now governed by the Supabase terms of service. The database engines are published under the MIT licence.
+sources:
+  - url: https://supabase.com/blog/supabase-is-acquiring-turso
+    updated_at: 2027-01-01
+  - url: https://supabase.com/terms
+    updated_at: 2027-01-01
+  - url: https://docs.turso.tech/api-reference/locations/list
+    updated_at: 2027-01-01
+  - url: https://github.com/tursodatabase/libsql
+    updated_at: 2027-01-01

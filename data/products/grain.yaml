@@ -1,0 +1,29 @@
+id: grain
+name: Grain
+categories: [ai]
+types: [ai-notetaker]
+kind: service
+operator: grain
+website: https://grain.com
+description: AI meeting notetaker that records, transcribes and summarises calls.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://grain.com/security, updated_at: 2027-01-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://grain.com/release-notes
+      updated_at: 2027-01-01
+sources:
+  - url: https://grain.com/terms
+    updated_at: 2027-01-01
+  - url: https://grain.com/security
+    updated_at: 2027-01-01

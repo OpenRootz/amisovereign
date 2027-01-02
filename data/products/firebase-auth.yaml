@@ -1,0 +1,20 @@
+id: firebase-auth
+name: Firebase Authentication
+categories: [identity]
+types: [login-sso]
+kind: service
+operator: google
+website: https://firebase.google.com/products/auth
+description: Sign-in and user account service of Google's Firebase platform.
+hosting: [US]
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: Google states the service runs only from US data centres. User accounts can be exported to JSON or CSV files with the Firebase CLI.
+sources:
+  - url: https://firebase.google.com/support/privacy
+    updated_at: 2027-01-01
+  - url: https://firebase.google.com/docs/auth/import-export-users-cli
+    updated_at: 2027-01-01

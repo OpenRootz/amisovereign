@@ -1,0 +1,31 @@
+id: nodebb
+name: NodeBB
+categories: [forums]
+types: [forum]
+kind: software
+operator: nodebb
+website: https://nodebb.org
+description: Forum software built on Node.js that can be self-hosted or run as a hosted service by NodeBB, Inc.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: GPL-3.0
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/NodeBB/NodeBB/releases
+      updated_at: 2027-01-01
+notes: For its hosted service the company lists DigitalOcean data centres in the United States, Canada, the Netherlands, Germany, the United Kingdom, India and Singapore, selected by the client.
+sources:
+  - url: https://nodebb.org/tos
+    updated_at: 2027-01-01
+  - url: https://nodebb.org/gdpr-subprocessors
+    updated_at: 2027-01-01
+  - url: https://github.com/NodeBB/NodeBB
+    updated_at: 2027-01-01
+  - url: https://github.com/NodeBB/NodeBB/releases
+    updated_at: 2027-01-01

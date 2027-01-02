@@ -1,0 +1,22 @@
+id: wps-office
+name: WPS Office
+categories: [office]
+types: [office-suite]
+kind: software
+operator: wps-software
+website: https://www.wps.com
+description: Office suite from Kingsoft Office with word processing, spreadsheet, presentation and PDF tools.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: The privacy policy says WPS has data centres in Singapore, France, Japan, the United States and India and that users' information is stored in one or more of them. It also says some data is stored locally on the device when the downloadable applications are used.
+sources:
+  - url: https://www.wps.com/about-us/
+    updated_at: 2027-01-02
+  - url: https://www.wps.com/privacy-policy/
+    updated_at: 2027-01-02
+  - url: https://www.wps.com/terms-of-use/
+    updated_at: 2027-01-02

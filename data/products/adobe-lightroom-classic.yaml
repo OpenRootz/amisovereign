@@ -1,0 +1,29 @@
+id: adobe-lightroom-classic
+name: Adobe Lightroom Classic
+categories: [design]
+types: [graphic-design]
+kind: software
+operator: adobe
+website: https://www.adobe.com/products/photoshop-lightroom-classic.html
+description: Desktop photo editor with a local catalog; photo originals stay on the user's hard drive.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+related: [adobe-lightroom]
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://helpx.adobe.com/lightroom-classic/desktop/introduction-to-lightroom-classic/release-notes.html
+      updated_at: 2027-01-01
+notes: "Desktop application with a local catalog that runs locally after sign-in with an Adobe account; Adobe's General Terms of Use state that the software is licensed, not sold. Adobe's product page states that Lightroom Classic is desktop-only, keeps originals on the local hard drive and includes no automatic backup, in contrast to Lightroom, whose originals are located in the cloud. Optional cloud features use Adobe's servers: sync with Lightroom can be enabled in Lightroom Classic, and generative AI features such as Generative Remove can be turned on or off in Preferences (December 2026 release, version 16.1). The providers of these generative AI features and storage locations for cloud features are not stated per app in the cited sources."
+sources:
+  - url: https://www.adobe.com/products/photoshop-lightroom-classic.html
+    updated_at: 2027-01-01
+  - url: https://helpx.adobe.com/lightroom-cc/faq.html
+    updated_at: 2027-01-01
+  - url: https://www.adobe.com/legal/terms.html
+    updated_at: 2027-01-01

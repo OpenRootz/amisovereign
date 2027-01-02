@@ -1,0 +1,33 @@
+id: artcraft-pdfcraft
+name: PdfCraft
+categories: [office]
+types: [pdf-tools]
+kind: software
+operator: learning-machines
+website: https://getartcraft.com/apps/pdfcraft
+description: Open-source PDF workbench written in Rust for reading, organizing, combining, splitting and securing PDF documents, with incremental atomic saves and support for RC4 to AES-256 encryption.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT OR Apache-2.0
+self_hostable: true
+data_export: open-format
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/storytold/pdfcraft/releases/tag/v0.23.2-nightly.20261231.52928607274.1.g04ca55ba5130
+      updated_at: 2027-01-01
+    - url: https://github.com/storytold/pdfcraft/releases/tag/v0.23.2
+      updated_at: 2027-01-01
+notes: "Native app written in Rust for macOS, Windows and Linux, with a WebAssembly web build offered to host yourself; the app page lists it as early alpha and states no account, no telemetry and no cloud. All document work happens in the local app on PDF files, an open standard. Distributed via the ArtCraft Launcher or standalone installers; the GitHub repository states the licence as MIT OR Apache-2.0. The newest tagged build is a nightly pre-release from 2026-12-31; the newest stable release is v0.23.2 from 2026-12-02."
+sources:
+  - url: https://getartcraft.com/apps/pdfcraft
+    updated_at: 2027-01-01
+  - url: https://getartcraft.com/apps
+    updated_at: 2027-01-01
+  - url: https://github.com/storytold/pdfcraft
+    updated_at: 2027-01-01
+  - url: https://github.com/storytold/pdfcraft/releases/tag/v0.23.2
+    updated_at: 2027-01-01

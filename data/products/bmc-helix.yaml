@@ -1,0 +1,21 @@
+id: bmc-helix
+name: Helix
+brands: [BMC Helix]
+categories: [it-management]
+types: [it-service-management]
+kind: service
+operator: helixops
+website: https://www.helixops.ai
+description: IT service and operations management platform, formerly part of BMC Software as BMC Helix.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Helix was carved out of BMC Software in October 2026. The cited sources name no storage location.
+sources:
+  - url: https://docs.helixops.ai/bin/Service-Management/Enterprise-Service-Management/BMC-Helix-Field-Service-Management/fsm263/Setting-up-and-going-live/Privacy-policy-for-the-BMC-Helix-FSM-mobile-apps/
+    updated_at: 2027-01-01
+  - url: https://montagu.com/helix-completes-carve-out-from-bmc-software/
+    updated_at: 2027-01-01

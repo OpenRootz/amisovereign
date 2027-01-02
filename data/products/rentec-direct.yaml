@@ -1,0 +1,20 @@
+id: rentec-direct
+name: Rentec Direct
+categories: [real-estate]
+types: [property-management, landlord-software]
+kind: service
+operator: rentec
+website: https://www.rentecdirect.com
+description: Online software for managing rental properties and homeowner associations.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Customers can export their files and ledgers themselves; the cited sources name no storage location.
+sources:
+  - url: https://www.rentecdirect.com/terms
+    updated_at: 2027-01-01
+  - url: https://www.rentecdirect.com/legal/
+    updated_at: 2027-01-01

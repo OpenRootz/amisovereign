@@ -1,0 +1,14 @@
+id: taxact
+name: TaxAct, LLC
+country: US
+kind: company
+owners:
+  - org: taxwell
+    share: majority (stake not stated)
+website: https://www.taxact.com
+notes: Based in Dallas, Texas; a Taxwell company.
+sources:
+  - url: https://www.taxact.com/privacy-notice
+    updated_at: 2027-01-01
+  - url: https://www.taxact.com/terms-of-service
+    updated_at: 2027-01-01

@@ -1,0 +1,31 @@
+id: filezilla
+name: FileZilla
+brands: [FileZilla Client]
+categories: [cloud-storage]
+types: [file-transfer]
+kind: software
+website: https://filezilla-project.org
+description: Free and open source FTP, FTPS and SFTP client.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: GPL-3.0-or-later
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://svn.filezilla-project.org/svn/FileZilla3/trunk/NEWS
+      updated_at: 2027-01-01
+notes: "The source repository names a private individual as project leader (AUTHORS file) and copyright holder (README, 2004-2026); no legal entity is named in the repository. The README states the client is licensed under the GNU GPL version 3 or later."
+sources:
+  - url: https://filezilla-project.org/
+    updated_at: 2027-01-01
+  - url: https://svn.filezilla-project.org/svn/FileZilla3/trunk/README
+    updated_at: 2027-01-01
+  - url: https://svn.filezilla-project.org/svn/FileZilla3/trunk/AUTHORS
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/FileZilla
+    updated_at: 2027-01-01

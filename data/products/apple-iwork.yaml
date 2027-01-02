@@ -1,0 +1,23 @@
+id: apple-iwork
+name: Apple iWork
+brands: [Pages, Numbers, Keynote]
+categories: [office]
+types: [office-suite]
+kind: software
+operator: apple
+website: https://www.apple.com/apps/
+description: Apple's document, spreadsheet and presentation apps Pages, Numbers and Keynote for Mac, iPad and iPhone.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: open-format
+notes: Files can be converted to Microsoft Office formats and PDF. An Apple Creator Studio subscription adds premium content and AI features to Pages, Numbers and Keynote.
+sources:
+  - url: https://www.apple.com/apps/
+    updated_at: 2027-01-01
+  - url: https://support.apple.com/en-us/105050
+    updated_at: 2027-01-01
+  - url: https://www.apple.com/newsroom/2026/01/introducing-apple-creator-studio-an-inspiring-collection-of-creative-apps/
+    updated_at: 2027-01-01

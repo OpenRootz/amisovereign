@@ -1,0 +1,28 @@
+id: grafana
+name: Grafana
+categories: [monitoring]
+types: [observability]
+kind: software
+operator: grafana-labs
+website: https://grafana.com
+description: "Visualisation and monitoring platform for metrics, logs and traces."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: AGPL-3.0
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/grafana/grafana/releases/tag/v13.4.1
+      updated_at: 2027-01-01
+sources:
+  - url: https://github.com/grafana/grafana
+    updated_at: 2027-01-01
+  - url: https://grafana.com/legal/privacy-policy/
+    updated_at: 2027-01-01
+  - url: https://grafana.com/products/enterprise/grafana/
+    updated_at: 2027-01-01

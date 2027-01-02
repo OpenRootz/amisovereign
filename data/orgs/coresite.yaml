@@ -1,0 +1,16 @@
+id: coresite
+name: CoreSite, L.L.C.
+country: US
+kind: company
+owners:
+  - { org: american-tower, share: "majority (about 71% of the common equity of the US data centre business)" }
+  - { org: stonepeak, share: "minority (about 29% of the common equity of the US data centre business)", control: false }
+website: https://www.coresite.com
+notes: American Tower acquired CoreSite in December 2021. American Tower reports a controlling common equity interest in its US data centre business; Stonepeak holds the rest and preferred equity.
+sources:
+  - url: https://www.coresite.com/privacy
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/CoreSite
+    updated_at: 2027-01-01
+  - url: https://www.sec.gov/Archives/edgar/data/1053507/000105350725000149/amt-20250930.htm
+    updated_at: 2027-01-01

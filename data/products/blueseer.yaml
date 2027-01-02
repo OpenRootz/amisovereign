@@ -1,0 +1,32 @@
+id: blueseer
+name: BlueSeer
+categories: [erp]
+types: [erp-manufacturing]
+kind: software
+website: https://blueseer.com
+description: Free open-source ERP and EDI application for the manufacturing community, written in Java and installed on the customer's own Windows or Linux server.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-06"
+  sources:
+    - url: https://github.com/BlueSeerERP/blueseer/releases
+      updated_at: 2027-01-01
+notes: "Published via the BlueSeerERP project on GitHub, which names no legal entity; the MIT licence copyright line names a private individual. The site offers paid managed hosting, EDI SaaS, implementation and training services through a services contact, but names no company and no data location. The homepage states there are no community vs enterprise editions and that it primarily targets small to medium size businesses; the GitHub repository description and the contact page frame it for the manufacturing community."
+sources:
+  - url: https://blueseer.com/
+    updated_at: 2027-01-01
+  - url: https://blueseer.com/contact.html
+    updated_at: 2027-01-01
+  - url: https://blueseer.com/services.html
+    updated_at: 2027-01-01
+  - url: https://github.com/BlueSeerERP/blueseer
+    updated_at: 2027-01-01
+  - url: https://github.com/BlueSeerERP/blueseer/blob/master/LICENSE
+    updated_at: 2027-01-01

@@ -1,0 +1,12 @@
+id: worldfirst
+name: World First UK Limited
+country: GB
+kind: company
+owners:
+  - org: ant-group
+    share: "majority (stake not stated)"
+website: https://www.worldfirst.com
+notes: UK-registered electronic money institution. Its privacy policy describes the WorldFirst group companies as owned, wholly or partly, by Ant Group.
+sources:
+  - url: https://www.worldfirst.com/uk/privacy-policy/
+    updated_at: 2027-01-01

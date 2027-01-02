@@ -1,0 +1,45 @@
+id: sejda
+name: Sejda
+categories: [office]
+types: [pdf-tools]
+kind: service
+operator: sejda
+website: https://www.sejda.com
+description: Online PDF editor and converter, also offered as a downloadable desktop product.
+hosting: []
+dependencies:
+  - org: digitalocean
+    role: hosting
+    data: content
+    sources: [{ url: https://www.sejda.com/privacy, updated_at: 2027-01-02 }]
+  - org: google
+    role: hosting
+    data: content
+    notes: Google Cloud, cloud hosting and AI processing.
+    sources: [{ url: https://www.sejda.com/privacy, updated_at: 2027-01-02 }]
+  - org: cloudflare
+    role: cdn
+    data: content
+    notes: Cloud hosting and security.
+    sources: [{ url: https://www.sejda.com/privacy, updated_at: 2027-01-02 }]
+  - org: sinch
+    role: email-delivery
+    data: metadata
+    notes: Mailgun, customer support and communication.
+    sources: [{ url: https://www.sejda.com/privacy, updated_at: 2027-01-02 }]
+  - org: postmark
+    role: email-delivery
+    data: metadata
+    sources: [{ url: https://www.sejda.com/privacy, updated_at: 2027-01-02 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: The privacy policy's sub-processor list gives the United States and Europe as locations for its cloud hosting providers and names no storage country. It says uploaded and processed files are deleted permanently and are not backed up.
+sources:
+  - url: https://www.sejda.com/privacy
+    updated_at: 2027-01-02
+  - url: https://www.sejda.com/security
+    updated_at: 2027-01-02
+  - url: https://www.sejda.com/terms
+    updated_at: 2027-01-02

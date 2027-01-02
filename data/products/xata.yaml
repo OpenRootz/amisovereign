@@ -1,0 +1,41 @@
+id: xata
+name: Xata
+brands: [Xata Cloud]
+categories: [cloud]
+types: [app-database]
+kind: service
+operator: xata
+website: https://xata.io
+description: Managed PostgreSQL platform with copy-on-write database branching and scale-to-zero.
+hosting: [US, DE]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://xata.io/dpa, updated_at: 2027-01-01 }]
+  - org: google
+    role: hosting
+    data: content
+    notes: Google Cloud Platform.
+    sources: [{ url: https://xata.io/dpa, updated_at: 2027-01-01 }]
+  - org: clickhouse
+    role: other
+    data: content
+    notes: ClickHouse companies are listed as affiliated sub-processors.
+    sources: [{ url: https://xata.io/dpa, updated_at: 2027-01-01 }]
+encryption: at-rest
+open_source: open-core
+license: Apache-2.0
+self_hostable: true
+data_export: unknown
+notes: The platform is also published as open source for self-hosting, with some multi-tenancy security features kept closed. Xata says it will eventually migrate customers to ClickHouse Managed Postgres.
+sources:
+  - url: https://xata.io/docs/changelog
+    updated_at: 2027-01-01
+  - url: https://xata.io/security
+    updated_at: 2027-01-01
+  - url: https://github.com/xataio/xata
+    updated_at: 2027-01-01
+  - url: https://xata.io/blog/xata-is-joining-clickhouse
+    updated_at: 2027-01-01

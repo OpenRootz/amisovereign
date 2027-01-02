@@ -1,0 +1,36 @@
+id: together-ai
+name: Together AI
+categories: [ai]
+types: [ai-model-api]
+kind: service
+operator: together-ai
+website: https://www.together.ai
+description: Cloud platform for running, fine-tuning and training open AI models.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://trust.together.ai/subprocessors, updated_at: 2027-01-01 }]
+  - org: google
+    role: other
+    data: content
+    notes: Google Workspace for email, collaboration and file storage.
+    sources: [{ url: https://trust.together.ai/subprocessors, updated_at: 2027-01-01 }]
+  - org: okta
+    role: other
+    data: metadata
+    notes: User authentication.
+    sources: [{ url: https://trust.together.ai/subprocessors, updated_at: 2027-01-01 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://www.together.ai/terms-of-service
+    updated_at: 2027-01-01
+  - url: https://docs.together.ai/docs/administration/privacy
+    updated_at: 2027-01-01
+  - url: https://trust.together.ai/subprocessors
+    updated_at: 2027-01-01
+notes: Prompts and responses are not stored unless an organisation turns prompt storage on. The sub-processor list names several GPU cloud providers besides Amazon Web Services. Storage location is not stated in the cited sources.

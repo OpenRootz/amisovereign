@@ -1,0 +1,24 @@
+id: hubstaff
+name: Hubstaff
+categories: [scheduling]
+types: [time-tracking]
+kind: service
+operator: hubstaff
+website: https://hubstaff.com
+description: Time tracking and workforce management software with activity monitoring, screenshots and GPS location.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://hubstaff.com/privacy, updated_at: 2027-01-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says screenshots are uploaded to Amazon S3; no storage country is stated."
+sources:
+  - url: https://hubstaff.com/privacy
+    updated_at: 2027-01-01
+  - url: https://hubstaff.com/security
+    updated_at: 2027-01-01

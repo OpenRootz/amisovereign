@@ -1,0 +1,24 @@
+id: roboform
+name: RoboForm
+categories: [passwords]
+types: [password-manager]
+kind: service
+operator: siber-systems
+website: https://www.roboform.com
+description: Password manager and form filler from Siber Systems.
+hosting: [US]
+dependencies: []
+encryption: zero-access
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: The licence says customer data is stored on Siber servers in a data centre in the United States. RoboForm says decryption happens on the user's device and not on its servers. Logins can be exported as a CSV or HTML file.
+sources:
+  - url: https://www.roboform.com/license
+    updated_at: 2027-01-02
+  - url: https://www.roboform.com/privacy-policy
+    updated_at: 2027-01-02
+  - url: https://www.roboform.com/security
+    updated_at: 2027-01-02
+  - url: https://www.roboform.com/manual
+    updated_at: 2027-01-02

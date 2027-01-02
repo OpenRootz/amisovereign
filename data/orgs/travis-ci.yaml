@@ -1,0 +1,13 @@
+id: travis-ci
+name: Travis CI GmbH
+country: DE
+kind: company
+owners:
+  - { org: idera-inc, share: "majority (stake not stated)" }
+website: https://www.travis-ci.com
+notes: "Berlin-registered company. Idera lists Travis CI among its affiliates and Travis CI Corporation among its US subsidiaries."
+sources:
+  - url: https://docs.travis-ci.com/legal/terms-of-service
+    updated_at: 2027-01-01
+  - url: https://www.ideracorp.com/privacystatement
+    updated_at: 2027-01-01

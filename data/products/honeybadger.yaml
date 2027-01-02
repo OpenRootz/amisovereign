@@ -1,0 +1,31 @@
+id: honeybadger
+name: Honeybadger
+categories: [monitoring]
+types: [error-tracking, uptime-monitoring]
+kind: service
+operator: honeybadger
+website: https://www.honeybadger.io
+description: "Error tracking and uptime monitoring service for developers."
+hosting: [US, DE]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://docs.honeybadger.io/resources/data-residency/
+        updated_at: 2027-01-01
+      - url: https://www.honeybadger.io/security/
+        updated_at: 2027-01-01
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Customers choose a US region (default, AWS us-east-1) or an EU region (AWS eu-central-1, Frankfurt)."
+sources:
+  - url: https://www.honeybadger.io/terms/
+    updated_at: 2027-01-01
+  - url: https://docs.honeybadger.io/resources/data-residency/
+    updated_at: 2027-01-01
+  - url: https://www.honeybadger.io/security/
+    updated_at: 2027-01-01

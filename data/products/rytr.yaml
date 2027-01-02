@@ -1,0 +1,20 @@
+id: rytr
+name: Rytr
+categories: [ai]
+types: [ai-writing, ai-assistant]
+kind: service
+operator: rytr
+website: https://rytr.me
+description: AI assistant that keeps track of professional relationships and drafts messages in the user's voice.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://rytr.me/privacy-policy
+    updated_at: 2027-01-01
+  - url: https://rytr.me/about
+    updated_at: 2027-01-01
+notes: Started as an AI writing tool and now presents itself as a relationship and follow-up assistant. It can connect to email, Slack, calendars and meeting notes. The privacy policy says its servers are in the United States and does not name its AI providers.

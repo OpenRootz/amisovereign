@@ -1,0 +1,26 @@
+id: adobe-incopy
+name: Adobe InCopy
+categories: [design]
+types: [graphic-design]
+kind: software
+operator: adobe
+website: https://www.adobe.com/products/incopy.html
+description: Editorial companion app to InDesign that lets copywriters and editors style text, track changes and make simple layout edits while designers work on the same document simultaneously in InDesign.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://helpx.adobe.com/incopy/desktop/what-s-new/incopy-cc-release-notes.html
+      updated_at: 2027-01-01
+notes: "Desktop companion app to Adobe InDesign; the two apps work on the same document simultaneously without overwriting each other's contributions."
+sources:
+  - url: https://www.adobe.com/products/incopy.html
+    updated_at: 2027-01-01
+  - url: https://helpx.adobe.com/incopy/desktop/what-s-new/incopy-cc-release-notes.html
+    updated_at: 2027-01-01

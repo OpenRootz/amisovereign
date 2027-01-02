@@ -1,0 +1,14 @@
+id: postmark
+name: AC PM, LLC
+aliases: [Postmark]
+country: US
+kind: company
+website: https://postmarkapp.com
+owners:
+  - { org: activecampaign, share: "majority (stake not stated)" }
+notes: "Operates Postmark and DMARC Digests. ActiveCampaign's privacy policy lists AC PM LLC among its related bodies corporate."
+sources:
+  - url: https://postmarkapp.com/terms-of-service
+    updated_at: 2027-01-01
+  - url: https://www.activecampaign.com/legal/privacy-policy
+    updated_at: 2027-01-01

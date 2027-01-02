@@ -1,0 +1,18 @@
+id: worldfirst
+name: WorldFirst
+categories: [payments]
+types: [business-fx]
+kind: service
+operator: worldfirst
+website: https://www.worldfirst.com
+description: International payments and currency exchange service for businesses.
+hosting: [EEA]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The UK privacy policy says personal data is stored in the EEA and that customer service staff in China and Singapore have remote access. Other regions contract with other group companies, including WorldFirst Netherlands B.V. for the EU, WorldFirst Pty Ltd in Australia and WorldFirst Asia Pte Ltd in Singapore.
+sources:
+  - url: https://www.worldfirst.com/uk/privacy-policy/
+    updated_at: 2027-01-01

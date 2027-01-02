@@ -1,0 +1,30 @@
+id: artcraft-craft-anything
+name: Craft Anything
+categories: [developer]
+kind: software
+operator: learning-machines
+website: https://getartcraft.com/apps/craft-anything
+description: Open-source software exploration and creation app written in pure Rust that inspects websites, apps, games and files with evidence-backed tools and works with a coding agent to build and check a new project.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: "MIT OR Apache-2.0"
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2027-01"
+  sources:
+    - url: https://github.com/storytold/craft-anything/releases/tag/v0.8.0-nightly.20270101.53107475032.1.g496d42c751dc
+      updated_at: 2027-01-01
+notes: "The apps page states that every Crafting App runs locally on the user's own files with no cloud round-trips. The app page offers standalone installers for macOS, Windows and Linux and a WebAssembly web build to host yourself. The repository README states Craft Anything is dual-licensed under MIT or Apache-2.0 at your option. Inspecting a target runs locally and needs no AI; building a project requires a coding agent installed and signed in on the user's own computer (Claude Code is supported first, with adapters for other agents), and the README states that Craft Anything runs the user's own unmodified agent program, never sees or handles the user's account with that agent, and that the user's use of the agent falls under their own agreement with the agent's provider. API keys for Anthropic, OpenAI, OpenRouter, xAI or local OpenAI-compatible servers can optionally be configured in the app's settings for questions and analysis."
+sources:
+  - url: https://getartcraft.com/apps/craft-anything
+    updated_at: 2027-01-01
+  - url: https://getartcraft.com/apps
+    updated_at: 2027-01-01
+  - url: https://github.com/storytold/craft-anything
+    updated_at: 2027-01-01
+  - url: https://github.com/storytold/craft-anything/releases/tag/v0.8.0
+    updated_at: 2027-01-01

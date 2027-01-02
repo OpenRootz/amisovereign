@@ -1,0 +1,19 @@
+id: greetly
+name: Greetly
+categories: [it-management]
+types: [visitor-management]
+kind: service
+operator: greetly
+website: https://www.greetly.com
+description: Visitor management and digital receptionist system for offices.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://www.greetly.com/privacy-policy
+    updated_at: 2027-01-01
+  - url: https://www.officespacesoftware.com/news/news-officespace-software-acquires-greetly-visitor-management/
+    updated_at: 2027-01-01

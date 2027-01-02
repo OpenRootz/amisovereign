@@ -1,0 +1,19 @@
+id: abacus-data-systems
+name: Abacus Data Systems, Inc.
+country: US
+kind: company
+owners:
+  - org: thomas-h-lee-partners
+    share: majority
+    sources:
+      - url: https://thl.com/articles/abacusnext-announces-acquisition-by-thomas-h-lee-partners/
+        updated_at: 2027-01-01
+website: https://caretlegal.com
+notes: Does business as CARET, formerly AbacusNext.
+sources:
+  - url: https://caretlegal.com/terms-of-service/
+    updated_at: 2027-01-01
+  - url: https://caretlegal.com/privacy-policy/
+    updated_at: 2027-01-01
+  - url: https://thl.com/articles/abacusnext-announces-acquisition-by-thomas-h-lee-partners/
+    updated_at: 2027-01-01

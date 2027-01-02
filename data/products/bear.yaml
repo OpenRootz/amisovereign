@@ -1,0 +1,30 @@
+id: bear
+name: Bear
+categories: [knowledge]
+types: [notes]
+kind: software
+operator: shiny-frog
+website: https://bear.app
+description: Markdown note-taking app for Mac, iPhone and iPad, with a web version.
+hosting: []
+dependencies:
+  - org: apple
+    role: sync
+    data: content
+    sources:
+      - url: https://bear.app/faq/bear-web/
+        updated_at: 2027-01-01
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: open-format
+notes: Notes sync through the user's private iCloud storage. Individual notes can be encrypted. Export formats include Markdown and plain text.
+sources:
+  - url: https://bear.app/
+    updated_at: 2027-01-01
+  - url: https://bear.app/terms/
+    updated_at: 2027-01-01
+  - url: https://www.iubenda.com/privacy-policy/7945401
+    updated_at: 2027-01-01
+  - url: https://bear.app/faq/bear-web/
+    updated_at: 2027-01-01

@@ -1,0 +1,22 @@
+id: beehiiv
+name: beehiiv
+categories: [newsletters]
+types: [newsletter]
+kind: service
+operator: beehiiv
+website: https://www.beehiiv.com
+description: "Newsletter publishing platform for creators and publishers."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names no storage location. The sub-processor list is not covered by the cited sources."
+sources:
+  - url: https://www.beehiiv.com/tou
+    updated_at: 2027-01-01
+  - url: https://www.beehiiv.com/privacy
+    updated_at: 2027-01-01
+  - url: https://www.beehiiv.com/dpa
+    updated_at: 2027-01-01

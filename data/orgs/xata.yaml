@@ -1,0 +1,14 @@
+id: xata
+name: Xatabase, Inc.
+kind: company
+owners:
+  - { org: clickhouse, share: "majority (stake not stated)" }
+website: https://xata.io
+notes: ClickHouse announced the acquisition of Xata in November 2026. The country of incorporation is not stated in the cited sources.
+sources:
+  - url: https://xata.io/privacy
+    updated_at: 2027-01-01
+  - url: https://www.itpro.com/business/acquisition/clickhouse-expands-enterprise-platform-with-xata-acquisition
+    updated_at: 2027-01-01
+  - url: https://xata.io/blog/xata-is-joining-clickhouse
+    updated_at: 2027-01-01

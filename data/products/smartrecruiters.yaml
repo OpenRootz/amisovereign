@@ -1,0 +1,43 @@
+id: smartrecruiters
+name: SmartRecruiters
+categories: [recruiting]
+types: [applicant-tracking]
+kind: service
+operator: smartrecruiters
+website: https://www.smartrecruiters.com
+description: Applicant tracking and recruiting platform.
+hosting: [DE, US, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.smartrecruiters.com/legal/subprocessors/", updated_at: 2027-01-01 }]
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources: [{ url: "https://www.smartrecruiters.com/legal/subprocessors/", updated_at: 2027-01-01 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.smartrecruiters.com/legal/subprocessors/", updated_at: 2027-01-01 }]
+  - org: twilio
+    role: email-delivery
+    data: content
+    sources: [{ url: "https://www.smartrecruiters.com/legal/subprocessors/", updated_at: 2027-01-01 }]
+  - org: microsoft
+    role: other
+    data: content
+    sources: [{ url: "https://www.smartrecruiters.com/legal/subprocessors/", updated_at: 2027-01-01 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The default hosting location is Frankfurt, Germany, unless an order form names another; AWS locations listed are Frankfurt, Ohio and Sydney. Depending on the order form, customers contract with SmartRecruiters, Inc. or a subsidiary such as SmartRecruiters GmbH.
+sources:
+  - url: https://www.smartrecruiters.com/legal/general-privacy-policy/
+    updated_at: 2027-01-01
+  - url: https://www.smartrecruiters.com/legal/subprocessors/
+    updated_at: 2027-01-01
+  - url: https://www.smartrecruiters.com/legal/terms-and-conditions/
+    updated_at: 2027-01-01

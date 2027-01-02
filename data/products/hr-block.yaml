@@ -1,0 +1,20 @@
+id: hr-block
+name: H&R Block
+categories: [accounting]
+types: [tax-preparation]
+kind: service
+operator: h-and-r-block
+website: https://www.hrblock.com
+description: Tax preparation service with online and in-office tax filing.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The website terms are a contract with HRB Digital LLC; the privacy notice covers H&R Block and its corporate affiliates and names no storage location.
+sources:
+  - url: https://www.hrblock.com/universal/terms/
+    updated_at: 2027-01-01
+  - url: https://www.hrblock.com/privacy/
+    updated_at: 2027-01-01

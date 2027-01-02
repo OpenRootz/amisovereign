@@ -1,0 +1,13 @@
+id: edison-software
+name: Edison Software
+country: US
+kind: company
+website: https://www.edisonmail.com
+owners:
+  - { org: yipit, share: "majority (stake not stated)" }
+notes: "Based in Cupertino, California. Acquired by Yipit (YipitData); the privacy policy calls it an affiliate of Yipit LLC."
+sources:
+  - url: https://www.edisonmail.com/privacy
+    updated_at: 2027-01-01
+  - url: https://www.edisonmail.com/blog/edison-acquired-by-yipit-to-accelerate-mission-of-offering-independent-privacy-focused-email-products
+    updated_at: 2027-01-01

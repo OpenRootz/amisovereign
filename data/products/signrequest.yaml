@@ -1,0 +1,34 @@
+id: signrequest
+name: SignRequest
+categories: [e-signature]
+types: [e-signature]
+kind: service
+operator: signrequest
+website: https://signrequest.com
+description: Electronic signature service owned by Box.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://signrequest.com/en/privacy-notice", updated_at: 2027-01-01 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://signrequest.com/en/privacy-notice", updated_at: 2027-01-01 }]
+  - org: zendesk
+    role: support
+    data: content
+    sources: [{ url: "https://signrequest.com/en/privacy-notice", updated_at: 2027-01-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Data is stored on AWS; the sub-processor table gives Ireland, Germany and the United States as places of processing and names no storage country. Customers resident in the United States contract with a different entity than others."
+sources:
+  - url: https://signrequest.com/en/privacy-notice
+    updated_at: 2027-01-01
+  - url: https://signrequest.com/en/terms-of-service
+    updated_at: 2027-01-01
+  - url: https://signrequest.com/en/security-electronic-signatures
+    updated_at: 2027-01-01

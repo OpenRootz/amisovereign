@@ -1,0 +1,11 @@
+id: snap-inc
+name: Snap Inc.
+country: US
+kind: company
+website: https://www.snap.com
+notes: "Publicly traded. The 2025 annual report says the two co-founders control over 99% of the voting power."
+sources:
+  - url: https://www.snap.com/terms
+    updated_at: 2027-01-02
+  - url: https://s25.q4cdn.com/442043304/files/doc_financials/2025/q4/2025-Annual-Report.pdf
+    updated_at: 2027-01-02

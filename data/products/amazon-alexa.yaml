@@ -1,0 +1,23 @@
+id: amazon-alexa
+name: Amazon Alexa
+brands: [Alexa, Alexa+]
+categories: [smart-home]
+types: [smart-home-platform]
+kind: service
+operator: amazon
+website: https://www.amazon.com/alexa
+description: Amazon's voice and smart-home platform; Alexa+ on Echo devices and in the Alexa app handles voice requests and smart-home control, processed in Amazon's cloud.
+hosting: []
+dependencies: []
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Alexa's privacy page says a voice request travels from the device to Amazon's secure cloud. The Amazon.com Privacy Notice (last updated December 31, 2026) lists voice recordings when you speak to Alexa among the information collected, names no storage country, and says personal information is protected during transmission by using encryption protocols and software. Third-party skills can be granted permissions to Alexa data."
+sources:
+  - url: https://www.amazon.com/alexa
+    updated_at: 2027-01-01
+  - url: https://www.amazon.com/alexaprivacy
+    updated_at: 2027-01-01
+  - url: "https://www.amazon.com/gp/help/customer/display.html?nodeId=468496"
+    updated_at: 2027-01-01

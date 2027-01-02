@@ -1,0 +1,72 @@
+id: frappe-cloud
+name: Frappe Cloud
+categories: [erp, crm, ecommerce]
+types: [erp, crm, online-shop]
+kind: service
+operator: frappe
+website: https://frappe.io/cloud
+description: Managed hosting for ERPNext and other Frappe framework applications, operated by Frappe Technologies Pvt. Ltd.
+hosting: [IN, SG, ID, AU, SA, AE, ZA, DE, CH, GB, US, CA]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Most offsite backup buckets are on AWS S3; Amazon Web Services is named in the data processors list for cloud storage."
+    sources:
+      - url: https://docs.frappe.io/cloud/sites/backups
+        updated_at: 2027-01-01
+      - url: https://docs.frappe.io/legal/data-protection/data-processors
+        updated_at: 2027-01-01
+  - org: oracle
+    role: hosting
+    data: content
+    notes: "Offsite backups for the Jeddah and Dubai site regions are stored on Oracle Cloud (OCI); Oracle Cloud is named in the data processors list for cloud storage."
+    sources:
+      - url: https://docs.frappe.io/cloud/sites/backups
+        updated_at: 2027-01-01
+      - url: https://docs.frappe.io/legal/data-protection/data-processors
+        updated_at: 2027-01-01
+  - org: hetzner
+    role: hosting
+    data: content
+    notes: "Named in the data processors list as a cloud storage provider."
+    sources:
+      - url: https://docs.frappe.io/legal/data-protection/data-processors
+        updated_at: 2027-01-01
+  - org: digitalocean
+    role: hosting
+    data: content
+    notes: "Named in the data processors list as a cloud storage provider."
+    sources:
+      - url: https://docs.frappe.io/legal/data-protection/data-processors
+        updated_at: 2027-01-01
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    notes: "Named in the data processors list for DNS, CDN and network security."
+    sources:
+      - url: https://docs.frappe.io/legal/data-protection/data-processors
+        updated_at: 2027-01-01
+encryption: at-rest
+open_source: full
+license: GPL-3.0
+self_hostable: false
+data_export: unknown
+related: [erpnext]
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://docs.frappe.io/legal/data-protection/data-processors
+      updated_at: 2027-01-01
+notes: "Customers select the site region when deploying or moving a site. Documented site regions: Mumbai and Navi Mumbai (IN), Singapore (SG), Jakarta (ID), Sydney (AU), Jeddah (SA), Dubai and UAE (AE), Cape Town and Johannesburg (ZA), Frankfurt, Falkenstein and Nuremberg (DE), Zurich (CH), London (GB), N. Virginia and Ashburn (US), Toronto (CA); sites in all other regions back up to Mumbai. The privacy policy states that all offsite backups are stored in India, while the Site Backups documentation lists offsite backup buckets in or near each site region (mostly AWS S3, Oracle Cloud OCI for Jeddah and Dubai). The data processors list also names Scaleway for cloud storage, Mailgun and Twilio SendGrid for sending emails, and Stripe, Razorpay, PayPal and Safaricom M-Pesa as payment processors. Hosted sites run ERPNext, which is GPL-3.0; offsite backups can be downloaded from the dashboard only on certain plans, and backup encryption is opt-in."
+sources:
+  - url: https://docs.frappe.io/legal/terms/frappe-cloud-terms
+    updated_at: 2027-01-01
+  - url: https://docs.frappe.io/legal/policies/privacy-policy
+    updated_at: 2027-01-01
+  - url: https://docs.frappe.io/cloud/sites/backups
+    updated_at: 2027-01-01
+  - url: https://docs.frappe.io/cloud/site/site-migrations/move-site-to-different-region
+    updated_at: 2027-01-01

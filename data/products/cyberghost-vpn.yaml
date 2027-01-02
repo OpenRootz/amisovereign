@@ -1,0 +1,20 @@
+id: cyberghost-vpn
+name: CyberGhost VPN
+categories: [vpn]
+types: [consumer-vpn]
+kind: service
+operator: cyberghost
+website: https://www.cyberghostvpn.com
+description: Consumer VPN service from CyberGhost, part of the Kape Technologies group.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy says traffic data and connection logs are not stored. Storage location of account data not stated in the cited sources.
+sources:
+  - url: https://www.cyberghostvpn.com/privacypolicy
+    updated_at: 2027-01-01
+  - url: https://www.cyberghostvpn.com/imprint
+    updated_at: 2027-01-01

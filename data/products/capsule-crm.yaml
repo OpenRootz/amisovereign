@@ -1,0 +1,43 @@
+id: capsule-crm
+name: Capsule CRM
+brands: [Capsule]
+categories: [crm]
+types: [crm]
+kind: service
+operator: capsulecrm
+website: https://capsulecrm.com
+description: Online customer relationship management service for small businesses.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://capsulecrm.com/dpa/subprocessors/, updated_at: 2027-01-01 }]
+  - org: google
+    role: other
+    data: content
+    sources: [{ url: https://capsulecrm.com/dpa/subprocessors/, updated_at: 2027-01-01 }]
+  - org: sendgrid
+    role: email-delivery
+    data: content
+    sources: [{ url: https://capsulecrm.com/dpa/subprocessors/, updated_at: 2027-01-01 }]
+  - org: openai
+    role: ai
+    data: content
+    sources: [{ url: https://capsulecrm.com/dpa/subprocessors/, updated_at: 2027-01-01 }]
+  - org: anthropic
+    role: ai
+    data: content
+    sources: [{ url: https://capsulecrm.com/dpa/subprocessors/, updated_at: 2027-01-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: "Data is hosted on Amazon Web Services; the security page and DPA name no storage country. The sub-processor list places the listed providers, including AWS, in the US."
+sources:
+  - url: https://capsulecrm.com/security/
+    updated_at: 2027-01-01
+  - url: https://capsulecrm.com/privacy/
+    updated_at: 2027-01-01
+  - url: https://capsulecrm.com/terms/
+    updated_at: 2027-01-01

@@ -1,0 +1,24 @@
+id: pa11y
+name: Pa11y
+categories: [accessibility]
+types: [accessibility-tools]
+kind: software
+operator: pa11y
+website: https://pa11y.org
+description: Open-source command-line tool that runs automated accessibility tests on web pages.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: LGPL-3.0-only
+self_hostable: true
+data_export: open-format
+maintenance:
+  status: active
+  last_update: "2026-08"
+  sources:
+    - url: https://github.com/pa11y/pa11y/releases/tag/10.0.0
+      updated_at: 2027-01-01
+sources:
+  - url: https://github.com/pa11y/pa11y
+    updated_at: 2027-01-01

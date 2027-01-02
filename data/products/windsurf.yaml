@@ -1,0 +1,31 @@
+id: windsurf
+name: Devin Desktop
+brands: [Windsurf, Codeium]
+categories: [developer]
+types: [code-editor, ai-coding-agent]
+kind: software
+operator: cognition-ai
+website: https://devin.ai
+description: AI code editor from Cognition, formerly called Windsurf.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://docs.devin.ai/admin/security
+        updated_at: 2027-01-01
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Windsurf was renamed Devin Desktop on 2 June 2026; the company formerly called Codeium had renamed itself Windsurf in April 2025. Some users still license it from Exafunction, Inc. The privacy policy says personal information may be transferred, stored and processed throughout the world."
+sources:
+  - url: https://docs.devin.ai/desktop/devin-desktop-faq
+    updated_at: 2027-01-01
+  - url: https://devin.ai/blog/windsurf-rebrand-announcement
+    updated_at: 2027-01-01
+  - url: https://cognition.com/legal/platform-terms-of-service
+    updated_at: 2027-01-01
+  - url: https://cognition.com/legal/privacy-policy
+    updated_at: 2027-01-01

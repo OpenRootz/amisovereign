@@ -1,0 +1,27 @@
+id: appsmith
+name: Appsmith
+categories: [developer]
+types: [low-code]
+kind: software
+operator: appsmith
+website: https://www.appsmith.com
+description: Open-source low-code platform for building internal tools, admin panels and dashboards.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: Apache-2.0
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/appsmithorg/appsmith/releases
+      updated_at: 2027-01-01
+notes: "The Community Edition is licensed under the Apache License 2.0; other editions are sold under a subscription agreement."
+sources:
+  - url: https://github.com/appsmithorg/appsmith
+    updated_at: 2027-01-01
+  - url: https://www.appsmith.com/terms-and-conditions
+    updated_at: 2027-01-01

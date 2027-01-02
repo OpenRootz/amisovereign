@@ -1,0 +1,25 @@
+id: shareasale
+name: ShareASale
+categories: [advertising]
+types: [affiliate]
+kind: service
+operator: awin-ag
+website: https://www.shareasale.com
+description: Former affiliate marketing network that Awin merged into its own platform in 2025.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+maintenance:
+  status: discontinued
+  end_date: "2025"
+  successor: awin
+  sources:
+    - url: https://www.awin.com/us/getting-started-sas
+      updated_at: 2027-01-01
+notes: Awin acquired ShareASale in 2017; ShareASale's standalone platform is closed and upgraded accounts moved to Awin. The page is published by Awin Inc., part of the Awin Group.
+sources:
+  - url: https://www.awin.com/us/getting-started-sas
+    updated_at: 2027-01-01

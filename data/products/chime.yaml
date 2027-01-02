@@ -1,0 +1,24 @@
+id: chime
+name: Chime
+categories: [banking]
+types: [consumer-banking]
+kind: service
+operator: chime
+website: https://www.chime.com
+description: US mobile banking app run by a financial technology company, with accounts provided by partner banks.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.sec.gov/Archives/edgar/data/1795586/000179558626000013/chym-20251231.htm, updated_at: 2027-01-01 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://www.sec.gov/Archives/edgar/data/1795586/000179558626000013/chym-20251231.htm
+    updated_at: 2027-01-01
+  - url: https://www.sec.gov/Archives/edgar/data/1795586/000179558626000056/chym-20260930.htm
+    updated_at: 2027-01-01
+notes: Chime is not a bank; accounts are provided by The Bancorp Bank and Stride Bank. In September 2026 it agreed to acquire the parent company of Stride Bank, with closing expected in the first half of 2027.

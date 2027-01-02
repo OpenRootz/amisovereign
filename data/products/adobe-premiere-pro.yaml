@@ -1,0 +1,31 @@
+id: adobe-premiere-pro
+name: Adobe Premiere
+brands: [Premiere Pro]
+categories: [media-software]
+types: [video-editor]
+kind: software
+operator: adobe
+website: https://www.adobe.com/products/premiere.html
+description: Professional desktop video editor for Windows and macOS with AI-assisted editing, color grading and audio tools.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://helpx.adobe.com/premiere/desktop/whats-new/release-notes.html
+      updated_at: 2027-01-01
+notes: "Desktop application for Windows and macOS; the system requirements page states that an internet connection, Adobe ID and acceptance of the licence agreement are required to activate and use it. Renamed from Adobe Premiere Pro to Adobe Premiere with the 26.0 release in 2026. The product page lists cloud-connected features: a companion mobile app, generative AI using models such as Firefly, Kling and Google Veo, an AI Assistant, automatic transcription, captioning and translation, and Frame.io for review; storage locations for these cloud features are not specified for this app in the cited sources. The product page offers a standalone plan that includes the desktop and mobile apps and integration with other Creative Cloud apps."
+sources:
+  - url: https://www.adobe.com/products/premiere.html
+    updated_at: 2027-01-01
+  - url: https://helpx.adobe.com/premiere-pro/system-requirements.html
+    updated_at: 2027-01-01
+  - url: https://www.adobe.com/privacy/policy.html
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/Adobe_Premiere_Pro
+    updated_at: 2027-01-01

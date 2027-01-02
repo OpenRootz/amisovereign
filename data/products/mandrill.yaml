@@ -1,0 +1,32 @@
+id: mandrill
+name: Mailchimp Transactional
+brands: [Mandrill]
+categories: [developer-apis]
+types: [transactional-email]
+kind: service
+operator: intuit
+website: https://mailchimp.com/features/transactional-email/
+description: Transactional email API from Mailchimp, formerly called Mandrill.
+hosting: [US]
+dependencies:
+  - org: amazon
+    role: hosting
+    data: content
+    notes: Listed for delivery and temporary storage in Mailchimp's general sub-processor list.
+    sources:
+      - url: https://mailchimp.com/legal/subprocessors/
+        updated_at: 2027-01-01
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Renamed from Mandrill in autumn 2025. The terms are concluded with The Rocket Science Group LLC (Mailchimp), part of the Intuit group. Mailchimp says it and its affiliates run servers in the United States and that vendors also process data elsewhere."
+sources:
+  - url: https://mailchimp.com/features/transactional-email/
+    updated_at: 2027-01-01
+  - url: https://mailchimp.com/legal/terms/
+    updated_at: 2027-01-01
+  - url: https://mailchimp.com/en/help/mailchimp-intuit-privacy-faq/
+    updated_at: 2027-01-01
+  - url: https://mailchimp.com/legal/subprocessors/
+    updated_at: 2027-01-01

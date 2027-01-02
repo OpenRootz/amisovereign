@@ -1,0 +1,28 @@
+id: mpv
+name: mpv
+categories: [media-software]
+types: [media-player]
+kind: software
+website: https://mpv.io
+description: "Free and open-source video player for Linux, BSD, macOS and Windows, forked from mplayer2."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: GPL-2.0-or-later
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://github.com/mpv-player/mpv/releases/tag/v0.42.0
+      updated_at: 2027-01-01
+notes: "Published by the mpv project, which names no legal entity in the cited sources. Parts of the code are licensed under LGPL-2.1 or later."
+sources:
+  - url: https://mpv.io
+    updated_at: 2027-01-01
+  - url: https://github.com/mpv-player/mpv
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/Mpv_(media_player)
+    updated_at: 2027-01-01

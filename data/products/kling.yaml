@@ -1,0 +1,19 @@
+id: kling
+name: Kling
+brands: [Kling AI]
+categories: [ai]
+types: [ai-media]
+kind: service
+operator: kling-ai
+website: https://kling.ai
+description: AI video and image generation service from the Kling AI business started by Kuaishou.
+hosting: [SG]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://kling.ai/docs/privacy-policy
+    updated_at: 2027-01-01
+notes: The privacy policy says data is stored on servers in Singapore and that support, engineering and content moderation teams work around the world. It names no infrastructure providers.

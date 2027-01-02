@@ -1,0 +1,48 @@
+id: supabase-auth
+name: Supabase Auth
+categories: [identity]
+types: [login-sso]
+kind: service
+operator: supabase
+website: https://supabase.com/auth
+description: Authentication service of the Supabase platform, storing users in the project's Postgres database.
+hosting: [US, CA, IE, GB, FR, DE, CH, SE, IN, SG, JP, KR, AU, BR]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://supabase.com/legal/subprocessor-list/December-30-2026.pdf", updated_at: 2027-01-01 }]
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources: [{ url: "https://supabase.com/legal/subprocessor-list/December-30-2026.pdf", updated_at: 2027-01-01 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://supabase.com/legal/subprocessor-list/December-30-2026.pdf", updated_at: 2027-01-01 }]
+encryption: unknown
+open_source: full
+license: MIT
+self_hostable: true
+data_export: open-format
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/supabase/auth/releases/tag/v2.201.0
+      updated_at: 2027-01-01
+notes: Each project has a primary region chosen by the customer, which determines where the primary project data is stored. The Auth server is published under the MIT licence.
+sources:
+  - url: https://supabase.com/docs/guides/platform/regions
+    updated_at: 2027-01-01
+  - url: https://github.com/supabase/auth
+    updated_at: 2027-01-01
+  - url: https://supabase.com/docs/guides/self-hosting/docker
+    updated_at: 2027-01-01
+  - url: https://supabase.com/terms
+    updated_at: 2027-01-01
+  - url: https://supabase.com/legal/subprocessor-list/December-30-2026.pdf
+    updated_at: 2027-01-01
+  - url: https://supabase.com/docs/guides/auth
+    updated_at: 2027-01-01

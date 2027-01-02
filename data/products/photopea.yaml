@@ -1,0 +1,47 @@
+id: photopea
+name: Photopea
+categories: [design]
+types: [graphic-design]
+kind: service
+website: https://www.photopea.com
+description: Browser-based raster and vector image editor with full PSD support; files opened in it are processed entirely on the user's device.
+hosting: []
+related: [photopea-self-hosted]
+dependencies:
+  - org: dezgo
+    role: ai
+    data: content
+    notes: "Powers the AI features (Remove BG, Magic Replace): the API documentation states that some features are done by third parties and names Dezgo for these features, and a tutorial documents use of the user's own Dezgo account and API key for them. All other editing runs on the user's device."
+    sources:
+      - url: https://www.photopea.com/api
+        updated_at: 2027-01-01
+      - url: https://www.photopea.com/tuts/get-unlimited-ai-inside-photopea/
+        updated_at: 2027-01-01
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: open-format
+maintenance:
+  status: active
+  last_update: "2024-04"
+  sources:
+    - url: https://blog.photopea.com/photopea-5-6-advanced-color-depth.html
+      updated_at: 2027-01-01
+notes: "The privacy policy states that files opened in Photopea never leave the user's device and are processed completely inside the device by the user's own hardware; the learn pages add that the editor keeps working offline. Logging in is optional: account data (name, email, a copy of the preferences record, payment details) is stored on Photopea's server, and logged-in users get Peadrive, Photopea's own cloud storage with team sharing; no storage country is named in the cited sources. Optional cloud-storage integrations (Google Drive, Dropbox, OneDrive) transfer files directly between the device and the chosen provider, and all such transfers are encrypted (HTTPS) per the privacy policy; login via third-party services (Google, Facebook) is also offered. The AI features (Remove BG, Magic Replace) are processed by the third-party service Dezgo, unlike the rest of the editor. The GitHub repository states that Photopea is not fully open-source, and the API accounts page documents that a self-hosted package of the complete editor is offered. No legal entity is named in the cited sources. Files can be downloaded from the editor in many formats (PSD, PNG, JPG, SVG, PDF and others)."
+sources:
+  - url: https://www.photopea.com/privacy.html
+    updated_at: 2027-01-01
+  - url: https://www.photopea.com/
+    updated_at: 2027-01-01
+  - url: https://www.photopea.com/api
+    updated_at: 2027-01-01
+  - url: https://www.photopea.com/api/accounts
+    updated_at: 2027-01-01
+  - url: https://www.photopea.com/learn
+    updated_at: 2027-01-01
+  - url: https://www.photopea.com/learn/storages
+    updated_at: 2027-01-01
+  - url: https://www.photopea.com/tuts/get-unlimited-ai-inside-photopea/
+    updated_at: 2027-01-01
+  - url: https://github.com/photopea/photopea
+    updated_at: 2027-01-01

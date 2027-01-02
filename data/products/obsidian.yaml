@@ -1,0 +1,24 @@
+id: obsidian
+name: Obsidian
+categories: [knowledge]
+types: [notes]
+kind: software
+operator: obsidian
+website: https://obsidian.md
+description: Note-taking app that keeps notes as local Markdown files.
+hosting: []
+dependencies: []
+encryption: e2e
+open_source: none
+self_hostable: true
+data_export: open-format
+notes: Data is saved on the user's device. The optional Obsidian Sync service is end-to-end encrypted. Free to use; the app is not open source.
+sources:
+  - url: https://obsidian.md/
+    updated_at: 2027-01-01
+  - url: https://obsidian.md/privacy
+    updated_at: 2027-01-01
+  - url: https://obsidian.md/terms
+    updated_at: 2027-01-01
+  - url: https://obsidian.md/pricing
+    updated_at: 2027-01-01

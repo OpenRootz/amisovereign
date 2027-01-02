@@ -1,0 +1,25 @@
+id: logicmonitor
+name: "LogicMonitor, Inc."
+country: US
+kind: company
+owners:
+  - org: vista-equity-partners
+    share: "majority (controlling shareholder)"
+    sources:
+      - url: https://www.logicmonitor.com/about-us/vista-equity-partners
+        updated_at: 2027-01-01
+      - url: https://www.apmdigest.com/logicmonitor-announces-800-million-strategic-investment
+        updated_at: 2027-01-01
+  - org: psg-equity
+    share: "minority (stake not stated)"
+    control: false
+    sources:
+      - url: https://www.logicmonitor.com/about-us/vista-equity-partners
+        updated_at: 2027-01-01
+website: https://www.logicmonitor.com
+notes: "Observability software company headquartered in Santa Barbara, California; parent of Airbrake."
+sources:
+  - url: https://www.logicmonitor.com/legal/privacy-policy
+    updated_at: 2027-01-01
+  - url: https://www.apmdigest.com/vista-equity-to-acquire-logicmonitor
+    updated_at: 2027-01-01

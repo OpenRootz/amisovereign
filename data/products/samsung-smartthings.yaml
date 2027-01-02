@@ -1,0 +1,18 @@
+id: samsung-smartthings
+name: Samsung SmartThings
+categories: [smart-home]
+types: [smart-home-platform]
+kind: service
+operator: samsung-electronics
+website: https://www.smartthings.com
+description: Smart home platform and app by Samsung Electronics for connected devices.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The US privacy notice names no storage location.
+sources:
+  - url: https://eula.samsungiotcloud.com/legal/us/en/pps.html
+    updated_at: 2027-01-02

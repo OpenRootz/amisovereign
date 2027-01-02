@@ -1,0 +1,45 @@
+id: databricks
+name: Databricks
+categories: [data, cloud]
+types: [business-intelligence, data-integration, cloud-platform]
+kind: service
+operator: databricks
+website: https://www.databricks.com
+description: Cloud platform for data engineering, analytics and AI that runs on AWS, Microsoft Azure and Google Cloud.
+hosting: [US, CA, BR, IE, GB, FR, DE, JP, KR, IN, SG, AU, ID]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.databricks.com/legal/databricks-subprocessors, updated_at: 2027-01-01 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: https://www.databricks.com/legal/databricks-subprocessors, updated_at: 2027-01-01 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://www.databricks.com/legal/databricks-subprocessors, updated_at: 2027-01-01 }]
+  - org: anthropic
+    role: ai
+    data: content
+    sources: [{ url: https://www.databricks.com/legal/databricks-subprocessors, updated_at: 2027-01-01 }]
+  - org: openai
+    role: ai
+    data: content
+    sources: [{ url: https://www.databricks.com/legal/databricks-subprocessors, updated_at: 2027-01-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The listed countries are the AWS regions Databricks supports; regions on Azure and Google Cloud are listed separately. The platform builds on open-source projects such as Apache Spark, Delta Lake and MLflow."
+sources:
+  - url: https://docs.databricks.com/aws/en/resources/supported-regions
+    updated_at: 2027-01-01
+  - url: https://www.databricks.com/legal/mcsa
+    updated_at: 2027-01-01
+  - url: https://www.databricks.com/legal/security-addendum
+    updated_at: 2027-01-01
+  - url: https://www.databricks.com/company/about-us
+    updated_at: 2027-01-01

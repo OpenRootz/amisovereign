@@ -1,0 +1,42 @@
+id: icertis
+name: Icertis
+categories: [e-signature]
+types: [contract-management]
+kind: service
+operator: icertis
+website: https://www.icertis.com
+description: Contract lifecycle management platform for enterprises.
+hosting: []
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.icertis.com/information/foundation/microsoftmarketplace/", updated_at: 2027-01-01 }]
+  - org: google
+    role: ai
+    data: content
+    notes: Listed for the Vera Engage product for subscribers in Europe.
+    sources: [{ url: "https://www.icertis.com/globalassets/pdf/foundation/icertis-list-of-standard-subprocessor-version-may-26-2026.pdf", updated_at: 2027-01-01 }]
+  - org: anthropic
+    role: ai
+    data: content
+    notes: Listed for the Vera Engage product for subscribers outside Europe.
+    sources: [{ url: "https://www.icertis.com/globalassets/pdf/foundation/icertis-list-of-standard-subprocessor-version-may-26-2026.pdf", updated_at: 2027-01-01 }]
+  - org: twilio
+    role: email-delivery
+    data: content
+    sources: [{ url: "https://www.icertis.com/globalassets/pdf/foundation/icertis-list-of-standard-subprocessor-version-may-26-2026.pdf", updated_at: 2027-01-01 }]
+  - org: servicenow
+    role: support
+    data: metadata
+    sources: [{ url: "https://www.icertis.com/globalassets/pdf/foundation/icertis-list-of-standard-subprocessor-version-may-26-2026.pdf", updated_at: 2027-01-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Icertis states that data is stored in a Microsoft Azure data centre that the subscriber may select; the countries on offer are not named."
+sources:
+  - url: https://www.icertis.com/information/foundation/microsoftmarketplace/
+    updated_at: 2027-01-01
+  - url: https://www.icertis.com/globalassets/pdf/foundation/icertis-list-of-standard-subprocessor-version-may-26-2026.pdf
+    updated_at: 2027-01-01

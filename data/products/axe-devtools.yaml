@@ -1,0 +1,29 @@
+id: axe-devtools
+name: axe DevTools
+categories: [accessibility]
+types: [accessibility-tools]
+kind: software
+operator: deque
+website: https://www.deque.com/axe/devtools/
+description: Accessibility testing browser extension built on the open-source axe-core engine.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: MPL-2.0
+self_hostable: true
+data_export: open-format
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://github.com/dequelabs/axe-core/releases/tag/v4.14.1
+      updated_at: 2027-01-01
+notes: The axe-core engine is published under MPL-2.0; saving, exporting and guided tests in the extension need a paid Pro subscription and an axe account. Deque lists on-premises, private cloud and offline deployment options.
+sources:
+  - url: https://www.deque.com/axe/devtools/extension/
+    updated_at: 2027-01-01
+  - url: https://docs.deque.com/devtools-for-web/4/en/devtools-extension
+    updated_at: 2027-01-01
+  - url: https://github.com/dequelabs/axe-core
+    updated_at: 2027-01-01

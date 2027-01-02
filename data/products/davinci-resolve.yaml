@@ -1,0 +1,30 @@
+id: davinci-resolve
+name: DaVinci Resolve
+categories: [media-software]
+types: [video-editor]
+kind: software
+operator: blackmagic-design
+website: https://www.blackmagicdesign.com/products/davinciresolve
+description: Proprietary video editor combining editing, color correction, visual effects, motion graphics and audio post-production.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-09"
+  sources:
+    - url: https://www.blackmagicdesign.com/media/release/20260908-03
+      updated_at: 2027-01-01
+    - url: https://en.wikipedia.org/wiki/DaVinci_Resolve
+      updated_at: 2027-01-01
+notes: "Offered as a free version and as the paid DaVinci Resolve Studio ($295 on the product page). Optional Blackmagic Cloud features let users host and access projects and media online; the privacy policy states that for Blackmagic Cloud Blackmagic acts as processor for customer Content, that providing personal information is required to download software and updates and to use Blackmagic Cloud, and that device information may be collected for registration or activation of the software. The policy names no storage country for Blackmagic Cloud content and states that the marketing database is operated from California, USA."
+sources:
+  - url: https://www.blackmagicdesign.com/products/davinciresolve
+    updated_at: 2027-01-01
+  - url: https://www.blackmagicdesign.com/privacy
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/DaVinci_Resolve
+    updated_at: 2027-01-01

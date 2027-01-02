@@ -1,0 +1,28 @@
+id: clear-books
+name: Clear Books
+categories: [accounting]
+types: [bookkeeping]
+kind: service
+operator: clear-books
+website: https://www.clearbooks.co.uk
+description: Cloud accounting software for UK sole traders and small businesses.
+hosting: [IE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.clearbooks.co.uk/terms/privacy/
+        updated_at: 2027-01-01
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy states that the service is hosted on AWS servers located in Ireland.
+sources:
+  - url: https://www.clearbooks.co.uk/terms/usage/
+    updated_at: 2027-01-01
+  - url: https://www.clearbooks.co.uk/terms/privacy/
+    updated_at: 2027-01-01
+  - url: https://www.clearbooks.co.uk/terms/security/
+    updated_at: 2027-01-01

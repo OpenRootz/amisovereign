@@ -1,0 +1,33 @@
+id: artcraft-effectcraft
+name: EffectCraft
+categories: [media-software]
+types: [video-editor]
+kind: software
+operator: learning-machines
+website: https://getartcraft.com/apps/effectcraft
+description: Open-source motion graphics and visual effects app written in Rust, with keyframe animation, 259 effects, 3D layers with cameras and lights, and JavaScript expressions.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT OR Apache-2.0
+self_hostable: true
+data_export: open-format
+maintenance:
+  status: active
+  last_update: "2027-01"
+  sources:
+    - url: https://github.com/storytold/effectcraft/releases/tag/v0.27.0-nightly.20270101.53072945180.1.gf04a5c405404
+      updated_at: 2027-01-01
+    - url: https://github.com/storytold/effectcraft/releases/tag/v0.27.0
+      updated_at: 2027-01-01
+notes: "Native app written in Rust for macOS, Windows and Linux, with a WebAssembly web build offered to host yourself; the app page lists it as in development. Compositing and rendering run locally; export formats include H.264 and ProRes with alpha, PNG, TIFF and 32-bit EXR sequences, GIF, and Lottie import and export. Distributed via the ArtCraft Launcher or standalone installers; the GitHub repository states the licence as MIT OR Apache-2.0. The newest tagged build is a nightly pre-release from 2027-01-01; the newest stable release is v0.27.0 from 2026-12-20."
+sources:
+  - url: https://getartcraft.com/apps/effectcraft
+    updated_at: 2027-01-01
+  - url: https://getartcraft.com/apps
+    updated_at: 2027-01-01
+  - url: https://github.com/storytold/effectcraft
+    updated_at: 2027-01-01
+  - url: https://github.com/storytold/effectcraft/releases/tag/v0.27.0
+    updated_at: 2027-01-01

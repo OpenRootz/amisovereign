@@ -1,0 +1,28 @@
+id: reaper
+name: REAPER
+categories: [media-software]
+types: [audio-editor]
+kind: software
+operator: cockos
+website: https://www.reaper.fm
+description: "Digital audio workstation for multitrack audio and MIDI recording and production."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://www.reaper.fm/download.php
+      updated_at: 2027-01-01
+notes: "Proprietary software sold with a licence key after a free evaluation period."
+sources:
+  - url: https://www.cockos.com
+    updated_at: 2027-01-01
+  - url: https://www.reaper.fm/purchase.php
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/REAPER
+    updated_at: 2027-01-01

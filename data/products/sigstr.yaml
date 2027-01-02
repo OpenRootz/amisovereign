@@ -1,0 +1,22 @@
+id: sigstr
+name: Sigstr
+categories: [mailbox]
+types: [email-signature]
+kind: service
+operator: demand-science-group
+website: https://demandscience.com
+description: Email signature marketing platform for businesses.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Terminus acquired Sigstr in 2019, and Terminus merged into DemandScience in 2024. The cited sources do not state whether the email signature product is still offered.
+sources:
+  - url: https://www.highalpha.com/news/terminus-acquires-sigstr-to-power-the-next-generation-b2b-marketing-platform
+    updated_at: 2027-01-01
+  - url: https://demandscience.com/press-releases/terminus/
+    updated_at: 2027-01-01
+  - url: https://demandscience.com/privacy-policy/
+    updated_at: 2027-01-01

@@ -1,0 +1,46 @@
+id: adobe-express
+name: Adobe Express
+categories: [design]
+types: [graphic-design]
+kind: service
+operator: adobe
+website: https://www.adobe.com/express/
+description: "Web and mobile design application for creating social posts, images, videos, flyers and pages, with generative AI features."
+hosting: [US, EU, JP]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: "Adobe's Creative Cloud hosting-locations page names AWS as the host for Creative Cloud for enterprise applications, including Adobe Express, with data centers in North America, Europe and Japan."
+    sources:
+      - url: https://www.adobe.com/trust/creative-cloud-hosting-locations.html
+        updated_at: 2027-01-01
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: "Adobe's sub-processor list names Microsoft Azure as a cloud hosting provider for Adobe Creative Cloud, the cloud that includes Adobe Express."
+    sources:
+      - url: https://www.adobe.com/privacy/sub-processors.html
+        updated_at: 2027-01-01
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://helpx.adobe.com/express/using/whats-new.html
+      updated_at: 2027-01-01
+notes: "Web application (Adobe Express on desktop web, plus mobile apps) whose projects and generative AI features run on Adobe's servers. Adobe's Creative Cloud hosting-locations page states that Creative Cloud for enterprise applications, including Adobe Express, are hosted on AWS with data centers in North America, Europe and Japan, and that user-generated content is stored in the regional data store assigned when the user is provisioned; exact countries within those regions are not listed. Adobe's privacy policy names the US and India as the main locations where it processes personal information. The newest documented release is the December 2026 release of Adobe Express on desktop web."
+sources:
+  - url: https://www.adobe.com/express/
+    updated_at: 2027-01-01
+  - url: https://helpx.adobe.com/express/using/whats-new.html
+    updated_at: 2027-01-01
+  - url: https://www.adobe.com/trust/creative-cloud-hosting-locations.html
+    updated_at: 2027-01-01
+  - url: https://www.adobe.com/privacy/policy.html
+    updated_at: 2027-01-01
+  - url: https://www.adobe.com/privacy/sub-processors.html
+    updated_at: 2027-01-01

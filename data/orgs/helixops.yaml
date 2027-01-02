@@ -1,0 +1,24 @@
+id: helixops
+name: HelixOps, Inc.
+aliases: [BMC Helix]
+country: US
+kind: company
+owners:
+  - org: montagu-private-equity
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://montagu.com/helix-completes-carve-out-from-bmc-software/
+        updated_at: 2027-01-01
+  - org: kkr
+    share: "minority (stake not stated)"
+    control: false
+    sources:
+      - url: https://montagu.com/helix-completes-carve-out-from-bmc-software/
+        updated_at: 2027-01-01
+website: https://www.helixops.ai
+notes: Announced from Sunnyvale. Montagu completed its acquisition of a majority stake in Helix in October 2026; funds managed by KKR, which keep BMC Software, retain a minority stake.
+sources:
+  - url: https://docs.helixops.ai/bin/Service-Management/Enterprise-Service-Management/BMC-Helix-Field-Service-Management/fsm263/Setting-up-and-going-live/Privacy-policy-for-the-BMC-Helix-FSM-mobile-apps/
+    updated_at: 2027-01-01
+  - url: https://montagu.com/helix-completes-carve-out-from-bmc-software/
+    updated_at: 2027-01-01

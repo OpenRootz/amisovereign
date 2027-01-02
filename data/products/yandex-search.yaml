@@ -1,0 +1,20 @@
+id: yandex-search
+name: Yandex Search
+categories: [search]
+types: [web-search]
+kind: service
+operator: yandex-llc
+website: https://yandex.com
+description: Web search engine by Yandex.
+hosting: [RU]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy names YANDEX LLC, a Russian company, or its affiliates for particular services. It says personal data of Russian citizens is stored in databases in Russia and that data of users in the EEA is transferred to Russia."
+sources:
+  - url: https://yandex.com/legal/confidential/en/?lang=en
+    updated_at: 2027-01-01
+  - url: https://yandex.com/legal/rules/
+    updated_at: 2027-01-01

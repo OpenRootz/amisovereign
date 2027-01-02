@@ -1,0 +1,30 @@
+id: vs-code
+name: Visual Studio Code
+brands: [VS Code]
+categories: [developer]
+types: [code-editor]
+kind: software
+operator: microsoft
+website: https://code.visualstudio.com
+description: Code editor from Microsoft for Windows, macOS and Linux.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: "MIT (source code); Microsoft licence (product)"
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://code.visualstudio.com/updates
+      updated_at: 2027-01-01
+notes: "The source code (Code - OSS) is MIT-licensed, while the Visual Studio Code product is distributed under Microsoft's own licence. It collects usage data; the licence says users can opt out of many, but not all, of these scenarios."
+sources:
+  - url: https://code.visualstudio.com/License
+    updated_at: 2027-01-01
+  - url: https://github.com/microsoft/vscode
+    updated_at: 2027-01-01
+  - url: https://code.visualstudio.com/updates
+    updated_at: 2027-01-01

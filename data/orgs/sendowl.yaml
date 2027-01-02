@@ -1,0 +1,21 @@
+id: sendowl
+name: Concept Den Ltd.
+aliases: [SendOwl]
+country: GB
+kind: company
+website: https://www.sendowl.com
+owners:
+  - org: sendowl-holdings
+    share: "presumed majority (privacy policy calls it a subsidiary)"
+    certainty: presumed
+    sources:
+      - url: https://www.sendowl.com/privacy
+        updated_at: 2027-01-01
+notes: "Private limited company with its registered office in London (company number 06807274), trading as SendOwl. The privacy policy calls it a subsidiary of SendOwl Holdings, Inc., while the UK register of persons with significant control lists a private individual."
+sources:
+  - url: https://www.sendowl.com/privacy
+    updated_at: 2027-01-01
+  - url: https://find-and-update.company-information.service.gov.uk/company/06807274
+    updated_at: 2027-01-01
+  - url: https://find-and-update.company-information.service.gov.uk/company/06807274/persons-with-significant-control
+    updated_at: 2027-01-01

@@ -1,0 +1,25 @@
+id: smartbear
+name: "SmartBear Software Inc."
+country: US
+kind: company
+owners:
+  - org: francisco-partners
+    share: "equal co-owner (joint with Vista Equity Partners)"
+    sources:
+      - url: https://smartbear.com/news/news-releases/smartbear-announces-investment-from-vista-equity/
+        updated_at: 2027-01-01
+      - url: https://smartbear.com/news/news-releases/smartbear-completes-investment-transaction/
+        updated_at: 2027-01-01
+  - org: vista-equity-partners
+    share: "equal co-owner (joint with Francisco Partners)"
+    sources:
+      - url: https://smartbear.com/news/news-releases/smartbear-announces-investment-from-vista-equity/
+        updated_at: 2027-01-01
+      - url: https://smartbear.com/news/news-releases/smartbear-completes-investment-transaction/
+        updated_at: 2027-01-01
+website: https://smartbear.com
+sources:
+  - url: https://smartbear.com/terms-of-use/
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/SmartBear_Software
+    updated_at: 2027-01-01

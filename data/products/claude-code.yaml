@@ -1,0 +1,45 @@
+id: claude-code
+name: Claude Code
+categories: [developer]
+types: [ai-coding-agent]
+kind: software
+operator: anthropic
+website: https://claude.com/product/claude-code
+description: "Anthropic's agentic coding tool: a CLI, desktop app and IDE extensions that run on the user's machine and send code, prompts and tool results to Claude models."
+hosting: []
+dependencies:
+  - org: anthropic
+    role: ai
+    data: content
+    notes: "Claude Code sends the user's code, prompts and tool results to Claude models. The privacy policy collects Inputs and Outputs and says they may be used to train and improve Anthropic's models unless the user opts out in the account settings."
+    sources:
+      - url: https://code.claude.com/docs/en/how-claude-code-works
+        updated_at: 2027-01-01
+      - url: https://www.anthropic.com/privacy
+        updated_at: 2027-01-01
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://code.claude.com/docs/en/changelog
+      updated_at: 2027-01-01
+notes: "Runs on macOS, Windows and Linux and requires an internet connection; model inference happens on Anthropic's servers or a cloud provider the user configures, so it does not run fully on the user's machine. Authentication: a claude.ai account (Pro, Max or Ultra subscription), an Anthropic Console API key, or a cloud provider (Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry) with the user's own credential. Use is governed by the Consumer Terms (Free, Pro, Max, Ultra) or the Commercial Terms (Team, Enterprise, API). The privacy policy says personal data is transferred to Anthropic's servers in the US or to other countries outside the EEA and the UK. The CLI binary is proprietary: the legal page says it must be installed and run as published by Anthropic. Cloud sessions (uploading a local repository) and Remote Control also exist. The changelog documents releases up to 2.1.358 (December 24, 2026)."
+sources:
+  - url: https://claude.com/product/claude-code
+    updated_at: 2027-01-01
+  - url: https://code.claude.com/docs/en/how-claude-code-works
+    updated_at: 2027-01-01
+  - url: https://code.claude.com/docs/en/authentication
+    updated_at: 2027-01-01
+  - url: https://code.claude.com/docs/en/legal-and-compliance
+    updated_at: 2027-01-01
+  - url: https://code.claude.com/docs/en/setup
+    updated_at: 2027-01-01
+  - url: https://code.claude.com/docs/en/changelog
+    updated_at: 2027-01-01
+  - url: https://www.anthropic.com/privacy
+    updated_at: 2027-01-01

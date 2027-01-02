@@ -1,0 +1,59 @@
+id: idun-blue
+name: Idun Blue
+categories: [site-builders, education, newsletters, ecommerce, scheduling]
+types: [site-builder, online-courses, newsletter, online-shop, appointment-booking]
+kind: service
+operator: idunblue-ab
+website: https://idunblue.com
+description: "All-in-one platform for creators and small businesses: website builder, bookings, online courses, checkout and email marketing, with a built-in online shop."
+hosting: [SE, EU]
+dependencies:
+  - org: hostup-ab
+    role: hosting
+    data: content
+    notes: "Hosts the platform, live database, queue, media files, audio transcription and live sessions on Idun Blue's own server in Sweden."
+    sources: [{ url: https://idunblue.com/en/legal/privacy/, updated_at: 2027-01-01 }]
+  - org: contabo
+    role: hosting
+    data: content
+    notes: "Live sessions are recorded and relayed on Idun Blue's server with Contabo in the EU."
+    sources: [{ url: https://idunblue.com/en/legal/privacy/, updated_at: 2027-01-01 }]
+  - org: cloudflare
+    role: cdn
+    data: content
+    notes: "Proxy, CDN and DDoS protection for all traffic; stores podcast audio and off-server database backups (30 days, within the EU)."
+    sources: [{ url: https://idunblue.com/en/legal/privacy/, updated_at: 2027-01-01 }]
+  - org: microsoft
+    role: ai
+    data: content
+    notes: "Azure (Microsoft Ireland Operations) runs the language model behind Idun AI in EU regions, routed via Requesty Ltd., which keeps no prompt or completion content."
+    sources: [{ url: https://idunblue.com/en/legal/privacy/, updated_at: 2027-01-01 }]
+  - org: resend
+    role: email-delivery
+    data: content
+    notes: "Delivers transactional email and broadcasts; processing may take place outside the EEA (US)."
+    sources: [{ url: https://idunblue.com/en/legal/privacy/, updated_at: 2027-01-01 }]
+  - org: stripe
+    role: payments
+    data: metadata
+    notes: "Payments, subscriptions and payouts (EU/US). Card details go straight to Stripe and never pass through Idun Blue's servers; Idun Blue stores transaction references, amounts and billing details for accounting and VAT, so Stripe sees payment data but no user content."
+    sources: [{ url: https://idunblue.com/en/legal/privacy/, updated_at: 2027-01-01 }]
+  - org: oracle
+    role: email-delivery
+    data: content
+    notes: "Delivers part of creators' newsletters via OCI Email Delivery in Stockholm; the privacy policy notes that Oracle is a US company."
+    sources: [{ url: https://idunblue.com/en/legal/privacy/, updated_at: 2027-01-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The platform and live database run on Hostup AB servers in Stockholm; live sessions are recorded and relayed on servers with Contabo GmbH in the EU, and off-server backups are kept with Cloudflare within the EU. Podcast audio and selected media may also be staged in Cloudflare object storage, whose location is not stated by country. The privacy policy's sub-processor list also names Google LLC (Gmail SMTP) as a fallback for email delivery when Resend is unavailable (US), OpenEmail SA for optional creator inboxes on their own domain (Switzerland), Requesty Ltd. for AI routing with zero retention (EU region, UK company), TensorX Ltd. as AI backup (EU infrastructure, Ireland), Anthropic PBC (Claude) for AI text drafts (US), Sentry for error monitoring (EU region in Germany, US provider), and optional creator-enabled integrations (Meta, TikTok, Google YouTube and Analytics, OpenAI with the creator's own key, push notifications via Apple, Google and Mozilla). Database backups are encrypted before off-server storage. Contacts, orders and invoices can be exported as files under Settings; the export format is not specified."
+sources:
+  - url: https://idunblue.com/en/
+    updated_at: 2027-01-01
+  - url: https://idunblue.com/en/legal/privacy/
+    updated_at: 2027-01-01
+  - url: https://idunblue.com/en/legal/dpa/
+    updated_at: 2027-01-01
+  - url: https://idunblue.com/en/legal/terms/
+    updated_at: 2027-01-01

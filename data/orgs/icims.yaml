@@ -1,0 +1,18 @@
+id: icims
+name: iCIMS, Inc.
+country: US
+kind: company
+owners:
+  - org: vista-equity-partners
+    share: "joint (equal economic ownership with TA Associates)"
+  - org: ta-associates
+    share: "joint (equal economic ownership with Vista Equity Partners)"
+website: https://www.icims.com
+notes: Headquartered in Holmdel, New Jersey. Vista Equity Partners first invested in 2018; TA Associates joined in 2022.
+sources:
+  - url: https://www.icims.com/legal/terms-of-use/
+    updated_at: 2027-01-01
+  - url: https://www.vistaequitypartners.com/news/ta-associates-joins-vista-equity-partners-to-accelerate-value-creation-at-icims/
+    updated_at: 2027-01-02
+  - url: https://www.vistaequitypartners.com/news/icims-vista-equity-partners-and-ta-associates-complete-transaction/
+    updated_at: 2027-01-01

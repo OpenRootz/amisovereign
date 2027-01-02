@@ -1,0 +1,20 @@
+id: splitit
+name: Splitit
+categories: [bnpl]
+types: [buy-now-pay-later]
+kind: service
+operator: splitit
+website: https://www.splitit.com
+description: Installment payment service that splits a purchase on the shopper's existing credit card.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy says personal data is held on servers located in the US. The contracting entity differs by region, with Splitit USA Inc. in the United States, Splitit UK Limited for the United Kingdom and Europe and Splitit Australia Pty Ltd in Australia.
+sources:
+  - url: https://www.splitit.com/legals/privacy-policy/global-english/
+    updated_at: 2027-01-01
+  - url: https://www.splitit.com/legals/platform-agreement/united-states/
+    updated_at: 2027-01-01

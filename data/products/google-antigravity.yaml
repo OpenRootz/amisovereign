@@ -1,0 +1,50 @@
+id: google-antigravity
+name: Google Antigravity
+brands: [Antigravity IDE, Antigravity App, Antigravity CLI]
+categories: [developer]
+types: [ai-coding-agent]
+kind: software
+operator: google
+website: https://antigravity.google/
+description: Google's agent-first development platform (IDE, desktop app, CLI and SDK) in which AI agents write, run and test code, powered by Gemini models.
+hosting: []
+dependencies:
+  - org: google
+    role: ai
+    data: content
+    notes: 'Code, prompts and tool results are sent to Google''s Gemini models. The terms say Google records and stores user data, interaction data, related metadata and feedback ("Interactions"), and that Google employees and contractors may access, view and review them.'
+    sources:
+      - url: https://antigravity.google/terms/
+        updated_at: 2027-01-01
+      - url: https://antigravity.google/docs/overview/
+        updated_at: 2027-01-01
+  - org: anthropic
+    role: ai
+    data: content
+    notes: "When the user selects a third-party Anthropic model (the terms name Anthropic Fable 5 and 5.1 in the consumer version), that provider logs and retains Interactions for a 30-day safety retention period; these models are ineligible for Zero Data Retention."
+    sources:
+      - url: https://antigravity.google/terms/
+        updated_at: 2027-01-01
+encryption: unknown
+open_source: none
+license: Proprietary
+self_hostable: false
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://en.wikipedia.org/wiki/Google_Antigravity
+      updated_at: 2027-01-01
+notes: "Released on November 18, 2025 alongside the Gemini 3 model as a free public preview for Windows, macOS and Linux; the editor is derived from VS Code and the licence is proprietary (per Wikipedia). Current surfaces are the Antigravity App (desktop), Mobile, Web, CLI, IDE extensions and a Python SDK, with stable releases documented up to December 2026. The privacy page says the free tier, Google AI Pro and Ultra subscriptions and Team plans are governed by the Google Privacy Policy, and Gemini for business by the Google Cloud Privacy Notice; no storage location is stated on those pages. The terms say Interactions are used to evaluate, develop and improve Google and Alphabet products unless the user changes the setting (off by default for Team plans in Gemini for business), that third-party or open-source models selected by the user are subject to that provider's terms, and that deletion of Interactions can be requested via antigravity-support@google.com or in the settings for Remote Agents."
+sources:
+  - url: https://antigravity.google/
+    updated_at: 2027-01-01
+  - url: https://antigravity.google/privacy/
+    updated_at: 2027-01-01
+  - url: https://antigravity.google/terms/
+    updated_at: 2027-01-01
+  - url: https://antigravity.google/docs/overview/
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/Google_Antigravity
+    updated_at: 2027-01-01

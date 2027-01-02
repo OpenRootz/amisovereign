@@ -1,0 +1,17 @@
+id: red-hat
+name: Red Hat, LLC
+country: US
+kind: company
+owners:
+  - org: ibm
+    share: "100%"
+    sources:
+      - url: https://en.wikipedia.org/wiki/Red_Hat
+        updated_at: 2027-01-01
+website: https://www.redhat.com
+notes: "Formerly Red Hat, Inc.; the privacy policy gives the address 100 East Davie Street, Raleigh, North Carolina, United States. Became a subsidiary of IBM when the acquisition closed in 2019. Sponsor of the Fedora Project."
+sources:
+  - url: https://www.redhat.com/en/about/privacy-policy
+    updated_at: 2027-01-01
+  - url: https://fedoraproject.org/legal/
+    updated_at: 2027-01-01

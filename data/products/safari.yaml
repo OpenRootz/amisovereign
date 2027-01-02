@@ -1,0 +1,30 @@
+id: safari
+name: Safari
+categories: [devices]
+types: [web-browser]
+kind: software
+operator: apple
+website: https://www.apple.com/safari/
+description: Apple's web browser for its own devices.
+hosting: []
+dependencies:
+  - org: google
+    role: other
+    data: metadata
+    notes: Safari may send information calculated from a website address to Google Safe Browsing to check for fraud or malware.
+    sources:
+      - url: https://www.apple.com/legal/privacy/data/en/safari/
+        updated_at: 2027-01-01
+encryption: unknown
+open_source: open-core
+license: LGPL and BSD (WebKit engine)
+self_hostable: true
+data_export: unknown
+notes: "The WebKit engine is open source; Apple does not publish Safari as a whole as open source in the cited sources. Safari data such as history and bookmarks can be synced through iCloud, which users can turn off."
+sources:
+  - url: https://www.apple.com/safari/
+    updated_at: 2027-01-01
+  - url: https://www.apple.com/legal/privacy/data/en/safari/
+    updated_at: 2027-01-01
+  - url: https://webkit.org/licensing-webkit/
+    updated_at: 2027-01-01

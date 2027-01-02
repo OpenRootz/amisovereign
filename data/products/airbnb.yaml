@@ -1,0 +1,20 @@
+id: airbnb
+name: Airbnb
+categories: [hospitality, marketplaces]
+types: [vacation-rental, marketplace]
+kind: service
+operator: airbnb
+website: https://www.airbnb.com
+description: Online marketplace for booking accommodation, experiences and services from hosts.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The contracting company depends on residence and activity; many users outside the United States contract with Airbnb Ireland UC. The privacy policy says Airbnb, Inc. in the United States provides the platform's technical infrastructure and receives personal information from all countries.
+sources:
+  - url: https://www.airbnb.com/help/article/2908
+    updated_at: 2027-01-01
+  - url: https://www.airbnb.com/help/article/3175
+    updated_at: 2027-01-01

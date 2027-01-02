@@ -1,0 +1,16 @@
+id: sumo-logic
+name: "Sumo Logic, Inc."
+country: US
+kind: company
+owners:
+  - org: francisco-partners
+    share: "100%"
+    sources:
+      - url: https://www.sumologic.com/newsroom/francisco-partners-completes-acquisition-of-sumo-logic
+        updated_at: 2027-01-01
+website: https://www.sumologic.com
+sources:
+  - url: https://www.sumologic.com/legal/privacy-statement
+    updated_at: 2027-01-01
+  - url: https://www.sumologic.com/newsroom/francisco-partners-completes-acquisition-of-sumo-logic
+    updated_at: 2027-01-01

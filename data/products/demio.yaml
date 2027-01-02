@@ -1,0 +1,40 @@
+id: demio
+name: Demio
+categories: [video]
+types: [webinars]
+kind: service
+operator: demio
+website: https://www.demio.com
+description: Browser-based webinar platform for marketers.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.banzai.io/legal/subprocessors
+        updated_at: 2027-01-01
+  - org: heroku
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.banzai.io/legal/subprocessors
+        updated_at: 2027-01-01
+  - org: sendgrid
+    role: email-delivery
+    data: metadata
+    sources:
+      - url: https://www.banzai.io/legal/subprocessors
+        updated_at: 2027-01-01
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Storage location not stated in the cited sources. The sub-processor list is dated June 2022.
+sources:
+  - url: https://www.demio.com/terms-and-conditions
+    updated_at: 2027-01-01
+  - url: https://www.banzai.io/legal/privacy-policy
+    updated_at: 2027-01-01
+  - url: https://www.banzai.io/legal/subprocessors
+    updated_at: 2027-01-01

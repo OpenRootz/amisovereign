@@ -1,0 +1,23 @@
+id: wechat-pay
+name: WeChat Pay
+brands: [Weixin Pay, 微信支付]
+categories: [payments]
+types: [payment-method]
+kind: service
+operator: tenpay
+website: https://pay.weixin.qq.com
+description: Mobile payment service built into Weixin and WeChat.
+hosting: [CN]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The Tenpay privacy policy says personal information collected in mainland China is stored there, with separate rules for cross-border payments. WeChat Pay Hong Kong Limited is named on the Hong Kong WeChat Pay site.
+sources:
+  - url: https://posts.tenpay.com/posts/18ed0968618e3db204d4931651708953.html
+    updated_at: 2027-01-02
+  - url: https://pay.weixin.qq.com/index.php/public/wechatpay_en
+    updated_at: 2027-01-02
+  - url: https://pay.wechat.com/zh_hk/index.shtml
+    updated_at: 2027-01-02

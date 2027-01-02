@@ -1,0 +1,38 @@
+id: signnow
+name: SignNow
+categories: [e-signature]
+types: [e-signature]
+kind: service
+operator: airslate
+website: https://www.signnow.com
+description: Electronic signature and document workflow service from airSlate.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://legal.signnow.com/subprocessors", updated_at: 2027-01-01 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://legal.signnow.com/subprocessors", updated_at: 2027-01-01 }]
+  - org: akamai
+    role: cdn
+    data: content
+    sources: [{ url: "https://legal.signnow.com/subprocessors", updated_at: 2027-01-01 }]
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources: [{ url: "https://legal.signnow.com/subprocessors", updated_at: 2027-01-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The sub-processor list gives the United States, Germany and Australia for AWS and says that some products let customers pick the country at set-up; it does not say which products."
+sources:
+  - url: https://legal.signnow.com/contracting-entity-table
+    updated_at: 2027-01-01
+  - url: https://legal.signnow.com/subprocessors
+    updated_at: 2027-01-01
+  - url: https://www.signnow.com/security
+    updated_at: 2027-01-01

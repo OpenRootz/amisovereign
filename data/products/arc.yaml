@@ -1,0 +1,26 @@
+id: arc
+name: Arc
+categories: [devices]
+types: [web-browser]
+kind: software
+operator: the-browser-company
+website: https://arc.net
+description: Web browser from The Browser Company, discontinued for macOS and Windows in December 2026.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+maintenance:
+  status: discontinued
+  end_date: "2026-12-22"
+  sources:
+    - url: https://arc.net/
+      updated_at: 2027-01-01
+notes: "Arc for macOS and Windows was deprecated on 22 December 2026 and no longer works or receives updates; Arc accounts were deactivated. The Browser Company now builds the Dia browser. Its privacy policy says the services were hosted and operated in the United States."
+sources:
+  - url: https://arc.net/
+    updated_at: 2027-01-01
+  - url: https://arc.net/privacy
+    updated_at: 2027-01-01

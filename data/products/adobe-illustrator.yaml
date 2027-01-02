@@ -1,0 +1,38 @@
+id: adobe-illustrator
+name: Adobe Illustrator
+categories: [design]
+types: [graphic-design]
+kind: software
+operator: adobe
+website: https://www.adobe.com/products/illustrator.html
+description: Vector graphics editor for illustrations, logos and editable vector artwork, with generative AI features such as text-to-vector graphics.
+hosting: []
+dependencies:
+  - org: google
+    role: ai
+    data: content
+    notes: Adobe's sub-processor list names Google (Alphabet) for Illustrator; Google's Gemini and Veo models support aspects of text-to-vector graphics in Illustrator.
+    sources: [{ url: "https://www.adobe.com/privacy/sub-processors.html", updated_at: 2027-01-01 }]
+  - org: openai
+    role: ai
+    data: content
+    notes: Adobe's sub-processor list names OpenAI for Illustrator; OpenAI's GPT image models are available within Adobe Firefly and support aspects of text-to-vector graphics in Illustrator.
+    sources: [{ url: "https://www.adobe.com/privacy/sub-processors.html", updated_at: 2027-01-01 }]
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://blog.adobe.com/en/publish/2026/11/10/explore-new-ways-create-across-creative-cloud-adobe-firefly-while-advancing-craft-precision-choice-control
+      updated_at: 2027-01-01
+notes: "Desktop application that runs locally after sign-in with an Adobe account; Adobe's General Terms of Use state that the software is licensed, not sold. Optional cloud features use Adobe's servers, including generative AI such as text-to-vector graphics; Adobe's sub-processor list names Google and OpenAI models as supporting text-to-vector graphics in Illustrator. The MAX 2026 update (November 2026) added refreshed content libraries and on-canvas Blend controls. Storage locations for these cloud features are not specified per app in the cited sources."
+sources:
+  - url: https://www.adobe.com/products/illustrator.html
+    updated_at: 2027-01-01
+  - url: https://www.adobe.com/legal/terms.html
+    updated_at: 2027-01-01
+  - url: https://www.adobe.com/privacy/sub-processors.html
+    updated_at: 2027-01-01

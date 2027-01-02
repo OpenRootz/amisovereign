@@ -1,0 +1,26 @@
+id: sora
+name: Sora
+categories: [ai]
+types: [ai-media]
+kind: service
+operator: openai
+website: https://openai.com/sora/
+description: OpenAI's discontinued AI video generator.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+maintenance:
+  status: discontinued
+  end_date: "2026-09-24"
+  sources:
+    - url: https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation
+      updated_at: 2027-01-01
+sources:
+  - url: https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation
+    updated_at: 2027-01-01
+  - url: https://openai.com/policies/row-privacy-policy/
+    updated_at: 2027-01-01
+notes: The web and app versions ended on 26 April 2026 and the API on 24 September 2026.

@@ -1,0 +1,22 @@
+id: carbonite
+name: Carbonite
+categories: [cloud-storage]
+types: [backup]
+kind: service
+operator: carbonite
+website: https://www.carbonite.com
+description: Online backup service for home and business computers.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: In December 2026 OpenText agreed to sell its small and medium business and consumer cybersecurity businesses, including Carbonite, to Securonix; the sale is expected to close in OpenText's 2027 fiscal year. Data storage locations are not stated in the cited sources.
+sources:
+  - url: https://www.carbonite.com/terms-of-use/product-terms-of-service/
+    updated_at: 2027-01-01
+  - url: https://www.carbonite.com/personal/backup/
+    updated_at: 2027-01-01
+  - url: https://betakit.com/opentext-to-sell-its-cybersecurity-businesses-to-securonix-for-800-million/
+    updated_at: 2027-01-01

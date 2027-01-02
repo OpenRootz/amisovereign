@@ -1,0 +1,33 @@
+id: artcraft-lightcraft
+name: LightCraft
+categories: [design]
+types: [graphic-design]
+kind: software
+operator: learning-machines
+website: https://getartcraft.com/apps/lightcraft
+description: Open-source photo library and raw developer written in Rust, with a non-destructive 32-bit float pipeline, pure-Rust raw decoders and a catalog with albums, ratings and flags, running on the user's machine.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT OR Apache-2.0
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/storytold/lightcraft/releases/tag/v0.24.0-nightly.20261228.52248509354.1.g14129a20a920
+      updated_at: 2027-01-01
+    - url: https://github.com/storytold/lightcraft/releases/tag/v0.24.0
+      updated_at: 2027-01-01
+notes: "Native app written in Rust for macOS, Windows and Linux, with a WebAssembly web build offered to host yourself; the app page lists it as in development and states no account, no cloud and no telemetry. Raw decoding (DNG, CR2, ARW, NEF, RAF, RW2, PEF, ORF) and the GPU develop pipeline run locally and originals are never modified. Distributed via the ArtCraft Launcher or standalone installers; the GitHub repository states the licence as MIT OR Apache-2.0. The newest tagged build is a nightly pre-release from 2026-12-28; the newest stable release is v0.24.0 from 2026-12-25."
+sources:
+  - url: https://getartcraft.com/apps/lightcraft
+    updated_at: 2027-01-01
+  - url: https://getartcraft.com/apps
+    updated_at: 2027-01-01
+  - url: https://github.com/storytold/lightcraft
+    updated_at: 2027-01-01
+  - url: https://github.com/storytold/lightcraft/releases/tag/v0.24.0
+    updated_at: 2027-01-01

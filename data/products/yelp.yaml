@@ -1,0 +1,20 @@
+id: yelp
+name: Yelp
+categories: [reviews]
+types: [review-portals, local-reputation]
+kind: service
+operator: yelp
+website: https://www.yelp.com
+description: Review site for local businesses, with pages that businesses can manage.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Users in the EEA and Switzerland contract with Yelp Ireland Ltd. and users in the United Kingdom with Yelp UK Ltd. as data controller. The policy says their data may be transferred to, processed and stored in the United States.
+sources:
+  - url: https://terms.yelp.com/tos/en_us/
+    updated_at: 2027-01-01
+  - url: https://terms.yelp.com/privacy/en_us/
+    updated_at: 2027-01-01

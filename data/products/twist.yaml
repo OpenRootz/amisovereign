@@ -1,0 +1,50 @@
+id: twist
+name: Twist
+categories: [messaging]
+types: [team-chat]
+kind: service
+operator: doist
+website: https://twist.com
+description: "Team communication app for asynchronous work by Doist."
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://twist.com/security
+        updated_at: 2027-01-01
+      - url: https://www.todoist.com/privacy
+        updated_at: 2027-01-01
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.todoist.com/privacy
+        updated_at: 2027-01-01
+  - org: microsoft
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.todoist.com/privacy
+        updated_at: 2027-01-01
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+maintenance:
+  status: ending
+  end_date: "2027-03-01"
+  sources:
+    - url: https://twist.com/home
+      updated_at: 2027-01-01
+    - url: https://twist.com/security
+      updated_at: 2027-01-01
+notes: "Doist has announced that Twist closes on March 1, 2027 and names Todoist Comms as its replacement. The privacy policy says data is transferred to the United States for storage and processing."
+sources:
+  - url: https://www.todoist.com/privacy
+    updated_at: 2027-01-01
+  - url: https://www.todoist.com/terms-of-service
+    updated_at: 2027-01-01
+  - url: https://twist.com/security
+    updated_at: 2027-01-01

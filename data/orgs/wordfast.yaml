@@ -1,0 +1,13 @@
+id: wordfast
+name: Wordfast, LLC
+country: US
+kind: company
+owners:
+  - { org: transperfect, share: "majority (stake not stated)" }
+website: https://www.wordfast.com
+notes: TransPerfect lists Wordfast, LLC among its subsidiaries. The company describes itself as a US company; the software was first developed in France.
+sources:
+  - url: https://www.transperfect.com/privacy
+    updated_at: 2027-01-01
+  - url: https://www.wordfast.com/about_whatwedo
+    updated_at: 2027-01-01

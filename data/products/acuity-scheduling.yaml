@@ -1,0 +1,20 @@
+id: acuity-scheduling
+name: Acuity Scheduling
+categories: [scheduling]
+types: [appointment-booking]
+kind: service
+operator: squarespace
+website: https://acuityscheduling.com
+description: Online appointment scheduling software.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Squarespace's terms cover Acuity Scheduling. Users outside the US contract with Squarespace Ireland Limited. The privacy policy says personal information may be transferred to Squarespace's servers in the US.
+sources:
+  - url: https://www.squarespace.com/terms-of-service
+    updated_at: 2027-01-01
+  - url: https://www.squarespace.com/privacy
+    updated_at: 2027-01-01

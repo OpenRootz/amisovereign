@@ -1,0 +1,27 @@
+id: openfire
+name: Openfire
+categories: [messaging]
+types: [chat-server]
+kind: software
+operator: igniterealtime
+website: https://www.igniterealtime.org/projects/openfire/
+description: "Open-source real-time collaboration server using the XMPP protocol."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: Apache-2.0
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-08"
+  sources:
+    - url: https://github.com/igniterealtime/Openfire/releases/tag/v5.1.2
+      updated_at: 2027-01-01
+notes: "Developed by the Ignite Realtime open-source community."
+sources:
+  - url: https://www.igniterealtime.org/projects/openfire/
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/Openfire
+    updated_at: 2027-01-01

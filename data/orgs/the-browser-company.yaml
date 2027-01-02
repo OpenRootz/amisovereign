@@ -1,0 +1,13 @@
+id: the-browser-company
+name: The Browser Company of New York Inc.
+country: US
+kind: company
+owners:
+  - { org: atlassian, share: "100%" }
+website: https://www.diabrowser.com
+notes: "Maker of the Arc and Dia browsers. Atlassian acquired all of its shares on 20 October 2025."
+sources:
+  - url: https://www.sec.gov/Archives/edgar/data/1650372/000165037226000011/R15.htm
+    updated_at: 2027-01-01
+  - url: https://www.diabrowser.com/terms-of-use
+    updated_at: 2027-01-01

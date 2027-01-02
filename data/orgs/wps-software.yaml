@@ -1,0 +1,20 @@
+id: wps-software
+name: WPS Software Pte. Ltd.
+country: SG
+kind: company
+owners:
+  - org: beijing-kingsoft-office
+    share: "presumed subsidiary (WPS presents the company under the Kingsoft Office Software name; stake not stated)"
+    certainty: presumed
+    sources:
+      - url: https://www.wps.com/about-us/
+        updated_at: 2027-01-02
+website: https://www.wps.com
+notes: Named as the WPS contracting company in the terms of use and privacy policy. The terms name Kingsoft Office Software India Private Limited for users in India.
+sources:
+  - url: https://www.wps.com/terms-of-use/
+    updated_at: 2027-01-02
+  - url: https://www.wps.com/privacy-policy/
+    updated_at: 2027-01-02
+  - url: https://www.wps.com/about-us/
+    updated_at: 2027-01-02

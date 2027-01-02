@@ -1,0 +1,38 @@
+id: checkly
+name: Checkly
+categories: [monitoring]
+types: [uptime-monitoring]
+kind: service
+operator: checkly
+website: https://www.checklyhq.com
+description: "Synthetic monitoring service for APIs and web applications."
+hosting: [IE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.checklyhq.com/security/
+        updated_at: 2027-01-01
+      - url: https://www.checklyhq.com/privacy/
+        updated_at: 2027-01-01
+  - org: okta
+    role: other
+    data: metadata
+    sources:
+      - url: https://www.checklyhq.com/security/
+        updated_at: 2027-01-01
+encryption: at-rest
+open_source: clients
+self_hostable: false
+data_export: unknown
+notes: "The security page says the primary database is on AWS in Ireland, checks run in the locations the customer selects and some processing may take place in the United States. Sign-in uses Auth0. The command-line client is open source under Apache-2.0."
+sources:
+  - url: https://www.checklyhq.com/terms/
+    updated_at: 2027-01-01
+  - url: https://www.checklyhq.com/privacy/
+    updated_at: 2027-01-01
+  - url: https://www.checklyhq.com/security/
+    updated_at: 2027-01-01
+  - url: https://github.com/checkly/checkly-cli
+    updated_at: 2027-01-01

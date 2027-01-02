@@ -1,0 +1,24 @@
+id: eptura
+name: Eptura, Inc.
+country: US
+kind: company
+owners:
+  - org: thoma-bravo
+    share: "presumed joint control (named as a primary investor)"
+    certainty: presumed
+    sources:
+      - url: https://www.thomabravo.com/press-releases/condeco-and-ioffice-spaceiq-merge-to-create-eptura-the-leading-worktech-software-solution
+        updated_at: 2027-01-01
+  - org: jmi-equity
+    share: "presumed joint control (named as a primary investor)"
+    certainty: presumed
+    sources:
+      - url: https://www.thomabravo.com/press-releases/condeco-and-ioffice-spaceiq-merge-to-create-eptura-the-leading-worktech-software-solution
+        updated_at: 2027-01-01
+website: https://eptura.com
+notes: Atlanta company formed in October 2022 from Condeco and iOffice + SpaceIQ.
+sources:
+  - url: https://eptura.com/terms/privacy-policy/
+    updated_at: 2027-01-01
+  - url: https://www.thomabravo.com/press-releases/condeco-and-ioffice-spaceiq-merge-to-create-eptura-the-leading-worktech-software-solution
+    updated_at: 2027-01-01

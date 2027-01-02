@@ -1,0 +1,23 @@
+id: power-automate
+name: Microsoft Power Automate
+categories: [automation]
+types: [workflow-automation]
+kind: service
+operator: microsoft
+website: https://www.microsoft.com/en-us/power-platform/products/power-automate
+description: Microsoft's workflow automation service, part of the Power Platform.
+hosting: [US, CA, BR, EU, FR, DE, CH, "NO", GB, AE, ZA, IN, JP, KR, SG, AU]
+hosting_mode: customer-choice
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://learn.microsoft.com/en-us/power-automate/regions-overview
+    updated_at: 2027-01-01
+  - url: https://learn.microsoft.com/en-us/power-platform/admin/wp-compliance-data-privacy
+    updated_at: 2027-01-01
+  - url: https://www.microsoft.com/en-us/privacy/privacystatement
+    updated_at: 2027-01-01
+notes: Flows are stored and run in the region of the Power Platform environment they are created in. An on-premises data gateway can connect flows to local systems.

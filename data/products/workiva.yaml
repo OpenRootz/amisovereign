@@ -1,0 +1,29 @@
+id: workiva
+name: Workiva
+categories: [accounting]
+types: [financial-close]
+kind: service
+operator: workiva
+website: https://www.workiva.com
+description: Cloud platform for financial reporting, audit, risk and sustainability reporting.
+hosting: [US, IE, CA, JP]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.workiva.com/legal/sub-processors
+        updated_at: 2027-01-01
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Workiva lists four data hosting locations for customer data on AWS: United States, Ireland, Canada and Japan."
+sources:
+  - url: https://www.workiva.com/legal
+    updated_at: 2027-01-01
+  - url: https://www.workiva.com/security
+    updated_at: 2027-01-01
+  - url: https://www.workiva.com/legal/sub-processors
+    updated_at: 2027-01-01

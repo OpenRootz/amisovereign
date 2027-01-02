@@ -1,0 +1,24 @@
+id: seven-senders
+name: Seven Senders
+categories: [shipping]
+types: [shipping-platform]
+kind: service
+operator: seven-senders-gmbh
+website: https://sevensenders.com
+description: "Pan-European multi-carrier shipping platform for online shops: label booking, tracking, returns, customs clearance and claims handling for cross-border parcel delivery."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The platform connects over 100 carriers. The public data protection notice describes processing on the marketing website (Google Analytics, HubSpot, Salesforce CRM, Meta pixel) and names no storage location for customer platform data; no sub-processor list for the platform is published."
+sources:
+  - url: https://sevensenders.com/
+    updated_at: 2027-01-01
+  - url: https://sevensenders.com/imprint
+    updated_at: 2027-01-01
+  - url: https://sevensenders.com/data-protection-notice/
+    updated_at: 2027-01-01
+  - url: https://sevensenders.com/about-us/
+    updated_at: 2027-01-01

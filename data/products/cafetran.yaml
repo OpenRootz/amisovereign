@@ -1,0 +1,23 @@
+id: cafetran
+name: CafeTran Espresso
+brands: [CafeTran]
+categories: [translation]
+types: [cat-tools]
+kind: software
+operator: collaborative-translation-networks
+website: https://www.cafetran.com
+description: Computer-assisted translation tool with translation memory for macOS, Windows and Linux.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+license: Proprietary
+self_hostable: true
+data_export: unknown
+sources:
+  - url: https://www.cafetran.com
+    updated_at: 2027-01-01
+  - url: https://www.cafetran.com/contact/
+    updated_at: 2027-01-01
+  - url: https://www.cafetran.com/end-user-license-agreement/
+    updated_at: 2027-01-01

@@ -1,0 +1,17 @@
+id: onfido
+name: Onfido Ltd
+country: GB
+kind: company
+owners:
+  - org: entrust-corporation
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://www.uktech.news/growth-strategy/exit-strategy/entrust-completes-onfido-acquisition-20240409
+        updated_at: 2027-01-01
+website: https://onfido.com
+notes: Registered in London. Entrust completed its acquisition of Onfido in April 2024.
+sources:
+  - url: https://find-and-update.company-information.service.gov.uk/company/07479524
+    updated_at: 2027-01-01
+  - url: https://www.uktech.news/growth-strategy/exit-strategy/entrust-completes-onfido-acquisition-20240409
+    updated_at: 2027-01-01

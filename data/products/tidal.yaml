@@ -1,0 +1,20 @@
+id: tidal
+name: Tidal
+categories: [streaming]
+types: [music-streaming]
+kind: service
+operator: tidal
+website: https://tidal.com
+description: Music streaming service majority-owned by Block.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "A storage location is not stated in the cited sources."
+sources:
+  - url: https://en.wikipedia.org/wiki/Tidal_(service)
+    updated_at: 2027-01-02
+  - url: https://s29.q4cdn.com/628966176/files/doc_financials/2026/ar/Block-Inc-2025-ARS.pdf
+    updated_at: 2027-01-02

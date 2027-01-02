@@ -1,0 +1,23 @@
+id: stable-diffusion
+name: Stable Diffusion
+categories: [ai]
+types: [ai-media, ai-models]
+kind: software
+operator: stability-ai
+website: https://stability.ai
+description: Stability AI's image generation models, with downloadable weights.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+license: Stability AI Community License
+self_hostable: true
+data_export: unknown
+sources:
+  - url: https://stability.ai/license
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/Stable_Diffusion
+    updated_at: 2027-01-01
+  - url: https://stability.ai/2025-terms-of-service
+    updated_at: 2027-01-01
+notes: Code and model weights are published and can be run on consumer hardware. The Community License is not an open-source licence; organisations above USD 1 million in annual revenue need an Enterprise License for commercial use. Stability AI also offers the models through hosted services.

@@ -1,0 +1,15 @@
+id: tabnine
+name: Tabnine Ltd.
+country: IL
+kind: company
+owners:
+  - { org: tricentis, share: "majority (stake not stated)" }
+website: https://www.tabnine.com
+notes: "Tricentis announced the acquisition of Tabnine on 30 July 2026. The privacy policy is governed by the law of Israel. Headquartered in Tel Aviv per Wikipedia."
+sources:
+  - url: https://en.wikipedia.org/wiki/Tabnine
+    updated_at: 2027-01-02
+  - url: https://be.tricentis.com/media-assets/pdf/legal-tabnine-privacy-policy.pdf
+    updated_at: 2027-01-01
+  - url: https://www.tricentis.com/news/tricentis-acquires-tabnine
+    updated_at: 2027-01-01

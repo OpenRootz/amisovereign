@@ -1,0 +1,19 @@
+id: nutanix
+name: Nutanix
+categories: [servers, cloud]
+types: [virtualization, managed-cloud]
+kind: software
+operator: nutanix
+website: https://www.nutanix.com
+description: Software for virtualisation, data centres and hybrid multicloud.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+sources:
+  - url: https://www.nutanix.com/legal/privacy-statement
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/Nutanix
+    updated_at: 2027-01-01

@@ -1,0 +1,42 @@
+id: bugsnag
+name: BugSnag
+categories: [monitoring]
+types: [error-tracking]
+kind: service
+operator: smartbear
+website: https://www.bugsnag.com
+description: "Error and application performance monitoring service by SmartBear."
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://smartbear.com/legal/smartbear-subprocessors/
+        updated_at: 2027-01-01
+  - org: microsoft
+    role: hosting
+    data: content
+    sources:
+      - url: https://smartbear.com/legal/smartbear-subprocessors/
+        updated_at: 2027-01-01
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://smartbear.com/legal/smartbear-subprocessors/
+        updated_at: 2027-01-01
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "SmartBear also offers BugSnag On-premise, a self-hosted version. The sub-processor list covers SmartBear solutions as a whole."
+sources:
+  - url: https://www.bugsnag.com
+    updated_at: 2027-01-01
+  - url: https://smartbear.com/terms-of-use/
+    updated_at: 2027-01-01
+  - url: https://smartbear.com/legal/smartbear-subprocessors/
+    updated_at: 2027-01-01
+  - url: https://docs.bugsnag.com/on-premise/
+    updated_at: 2027-01-01

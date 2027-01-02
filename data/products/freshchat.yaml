@@ -1,0 +1,53 @@
+id: freshchat
+name: Freshchat
+categories: [support]
+types: [live-chat]
+kind: service
+operator: freshworks
+website: https://www.freshworks.com/live-chat-software/
+description: Live chat and messaging software by Freshworks.
+hosting: [US, EU, IN, AU, AE]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.freshworks.com/privacy/sub-processor/
+        updated_at: 2027-01-02
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources:
+      - url: https://www.freshworks.com/privacy/sub-processor/
+        updated_at: 2027-01-02
+  - org: microsoft
+    role: ai
+    data: content
+    sources:
+      - url: https://www.freshworks.com/privacy/sub-processor/
+        updated_at: 2027-01-02
+  - org: databricks
+    role: other
+    data: content
+    sources:
+      - url: https://www.freshworks.com/privacy/sub-processor/
+        updated_at: 2027-01-02
+  - org: google
+    role: ai
+    data: content
+    sources:
+      - url: https://www.freshworks.com/privacy/sub-processor/
+        updated_at: 2027-01-02
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The sub-processor list gives Amazon Web Services regions in the US, EU, Australia, India and the Middle East for Freshchat. A Freshworks help article names the UAE and says customers choose their data location at sign-up."
+sources:
+  - url: https://www.freshworks.com/terms/
+    updated_at: 2027-01-02
+  - url: https://www.freshworks.com/privacy/sub-processor/
+    updated_at: 2027-01-02
+  - url: https://support.freshdesk.com/support/solutions/articles/235810-where-is-your-data-servers-located-
+    updated_at: 2027-01-02

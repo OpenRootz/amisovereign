@@ -1,0 +1,30 @@
+id: idnow
+name: IDnow
+categories: [identity]
+types: [identity-verification]
+kind: service
+operator: idnow
+website: https://idnow.io
+description: Identity verification and trust services platform with automated and agent-assisted checks and electronic signatures.
+hosting: [DE, FR]
+dependencies:
+  - org: noris-network
+    role: hosting
+    data: content
+    sources: [{ url: "https://trust.idnow.io/", updated_at: 2027-01-01 }]
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://trust.idnow.io/", updated_at: 2027-01-01 }]
+  - org: deutsche-telekom
+    role: hosting
+    data: content
+    sources: [{ url: "https://trust.idnow.io/", updated_at: 2027-01-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Data centre locations depend on the product, in Germany and France; the Trust Platform runs on AWS in Frankfurt and Paris. IDnow says master encryption keys are kept in its own hardware security modules, and it also lists BLUE SAS and q.beyond as data centre providers.
+sources:
+  - url: https://trust.idnow.io/
+    updated_at: 2027-01-01

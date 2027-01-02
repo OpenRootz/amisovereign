@@ -1,0 +1,28 @@
+id: dall-e
+name: DALL-E
+categories: [ai]
+types: [ai-media]
+kind: service
+operator: openai
+website: https://openai.com/index/dall-e-3/
+description: OpenAI's discontinued family of text-to-image models.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+maintenance:
+  status: discontinued
+  end_date: "2026-05-12"
+  sources:
+    - url: https://developers.openai.com/api/docs/deprecations
+      updated_at: 2027-01-01
+sources:
+  - url: https://developers.openai.com/api/docs/deprecations
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/DALL-E
+    updated_at: 2027-01-01
+  - url: https://openai.com/policies/row-privacy-policy/
+    updated_at: 2027-01-01
+notes: GPT Image replaced DALL-E 3 in ChatGPT in March 2025, and the DALL-E models were removed from the API on 12 May 2026.

@@ -1,0 +1,23 @@
+id: divvy
+name: BILL Spend & Expense
+brands: [Divvy, BILL Divvy Card]
+categories: [accounting]
+types: [expense-management]
+kind: service
+operator: bill-holdings
+website: https://www.bill.com/product/spend-and-expense
+description: Expense management software with company cards from BILL.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Formerly Divvy; provided by DivvyPay, LLC, a BILL subsidiary in Utah. The privacy notice says personal information may be transferred to the United States or other countries; no storage location is stated.
+sources:
+  - url: https://www.bill.com/legal/spend-expense-terms-of-service
+    updated_at: 2027-01-01
+  - url: https://www.bill.com/privacy
+    updated_at: 2027-01-01
+  - url: https://www.bill.com/product/spend-and-expense
+    updated_at: 2027-01-01

@@ -1,0 +1,12 @@
+id: monzo
+name: Monzo Bank Limited
+country: GB
+kind: company
+owners:
+  - { org: monzo-bank-holding-group, share: "75% or more" }
+website: https://monzo.com
+sources:
+  - url: https://monzo.com/legal/privacy-notice
+    updated_at: 2027-01-01
+  - url: https://find-and-update.company-information.service.gov.uk/company/09446231/persons-with-significant-control
+    updated_at: 2027-01-01

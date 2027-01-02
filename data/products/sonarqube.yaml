@@ -1,0 +1,24 @@
+id: sonarqube
+name: SonarQube
+brands: [SonarQube Server, SonarQube Community Build]
+categories: [security]
+types: [app-security]
+kind: software
+operator: sonarsource
+website: https://www.sonarsource.com/products/sonarqube/
+description: Self-managed platform for automated code quality and security analysis.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: LGPL-3.0
+self_hostable: true
+data_export: unknown
+notes: "The Community Build is free and open source; SonarQube Server editions are commercial and add languages, branch and pull request analysis and software composition analysis."
+sources:
+  - url: https://github.com/SonarSource/sonarqube
+    updated_at: 2027-01-01
+  - url: https://www.sonarsource.com/open-source-editions/
+    updated_at: 2027-01-01
+  - url: https://www.sonarsource.com/company/privacy/
+    updated_at: 2027-01-01

@@ -1,0 +1,42 @@
+id: missive
+name: Missive
+categories: [email-client]
+types: [email-client]
+kind: service
+operator: missive-inc
+website: https://missiveapp.com
+description: Shared inbox and team chat app that connects to existing email accounts and messaging channels.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://missiveapp.com/gdpr", updated_at: 2027-01-01 }]
+  - org: crunchy-data
+    role: hosting
+    data: content
+    sources: [{ url: "https://missiveapp.com/gdpr", updated_at: 2027-01-01 }]
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources: [{ url: "https://missiveapp.com/gdpr", updated_at: 2027-01-01 }]
+  - org: google
+    role: other
+    data: content
+    sources: [{ url: "https://missiveapp.com/gdpr", updated_at: 2027-01-01 }]
+  - org: rollbar
+    role: other
+    data: metadata
+    sources: [{ url: "https://missiveapp.com/gdpr", updated_at: 2027-01-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "User data is stored on Missive's servers in third-party data centres. The cited pages name no storage country; the sub-processor list gives vendor locations only."
+sources:
+  - url: https://missiveapp.com/privacy
+    updated_at: 2027-01-01
+  - url: https://missiveapp.com/security
+    updated_at: 2027-01-01
+  - url: https://missiveapp.com/gdpr
+    updated_at: 2027-01-01

@@ -1,0 +1,28 @@
+id: mcafee
+name: McAfee, LLC
+country: US
+kind: company
+owners:
+  - org: advent-international
+    share: "presumed joint control (co-leads the investor group that acquired McAfee in March 2022)"
+    certainty: presumed
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1783317/000119312522060146/d319834dex991.htm
+        updated_at: 2027-01-01
+      - url: https://en.wikipedia.org/wiki/McAfee
+        updated_at: 2027-01-01
+  - org: permira
+    share: "presumed joint control (co-leads the investor group that acquired McAfee in March 2022)"
+    certainty: presumed
+    sources:
+      - url: https://www.sec.gov/Archives/edgar/data/1783317/000119312522060146/d319834dex991.htm
+        updated_at: 2027-01-01
+      - url: https://en.wikipedia.org/wiki/McAfee
+        updated_at: 2027-01-01
+website: https://www.mcafee.com
+notes: McAfee Corp. left Nasdaq in March 2022 after an investor group led by Advent International and funds advised by Permira acquired it. The group also includes Crosspoint Capital, CPP Investments, GIC and ADIA.
+sources:
+  - url: https://home.mcafee.com/mobile/privacy.htm
+    updated_at: 2027-01-01
+  - url: https://www.sec.gov/Archives/edgar/data/1783317/000119312522060146/d319834dex991.htm
+    updated_at: 2027-01-01

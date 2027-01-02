@@ -1,0 +1,31 @@
+id: gimp
+name: GIMP
+categories: [design]
+types: [graphic-design]
+kind: software
+operator: wlbr
+website: https://www.gimp.org
+description: Free and open source cross-platform image editor (GNU Image Manipulation Program).
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: GPL-3.0-or-later
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://www.gimp.org/news/2026/11/02/gimp-3-2-8-released/
+      updated_at: 2027-01-01
+notes: "Developed as a community project. The About page names two supporting non-profit entities: WLBR, a French association loi 1901 (RNA W262008434), described as the project's main organization, and the GNOME Foundation, a US 501(c)(3) that remains a fiscal host for donations. Licensed under the GNU GPL version 3 or later."
+sources:
+  - url: https://www.gimp.org/
+    updated_at: 2027-01-01
+  - url: https://www.gimp.org/about/
+    updated_at: 2027-01-01
+  - url: https://www.gimp.org/about/COPYING
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/GIMP
+    updated_at: 2027-01-01

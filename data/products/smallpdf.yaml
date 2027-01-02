@@ -1,0 +1,34 @@
+id: smallpdf
+name: Smallpdf
+categories: [office]
+types: [pdf-tools]
+kind: service
+operator: smallpdf
+website: https://smallpdf.com
+description: Online PDF tools for converting, compressing and editing PDFs.
+hosting: []
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    notes: Processes files uploaded by users, which may be stored temporarily on servers in the European Union.
+    sources: [{ url: https://smallpdf.com/privacy, updated_at: 2027-01-02 }]
+  - org: cloudflare
+    role: cdn
+    data: metadata
+    notes: Authentication-related data of users accessing the services from the United States.
+    sources: [{ url: https://smallpdf.com/privacy, updated_at: 2027-01-02 }]
+  - org: google
+    role: analytics
+    data: metadata
+    sources: [{ url: https://smallpdf.com/privacy, updated_at: 2027-01-02 }]
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: The privacy notice says uploaded files may be stored temporarily on Hetzner servers in the European Union, without permanent storage. No storage country for account data is stated.
+sources:
+  - url: https://smallpdf.com/privacy
+    updated_at: 2027-01-02
+  - url: https://smallpdf.com/imprint
+    updated_at: 2027-01-02

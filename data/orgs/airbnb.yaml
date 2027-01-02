@@ -1,0 +1,11 @@
+id: airbnb
+name: Airbnb, Inc.
+country: US
+kind: company
+website: https://www.airbnb.com
+notes: Nasdaq-listed (ABNB). The founders hold most of the voting power (per Wikipedia).
+sources:
+  - url: https://www.airbnb.com/help/article/3175
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/Airbnb
+    updated_at: 2027-01-01

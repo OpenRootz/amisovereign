@@ -1,0 +1,13 @@
+id: mode
+name: Mode Analytics, Inc.
+country: US
+kind: company
+website: https://mode.com
+owners:
+  - { org: thoughtspot, share: "majority (stake not stated)" }
+notes: "ThoughtSpot announced on 19 July 2023 that it had completed its acquisition of Mode Analytics."
+sources:
+  - url: https://www.thoughtspot.com/press-releases/thoughtspot-completes-200m-acquisition-of-mode-analytics
+    updated_at: 2027-01-01
+  - url: https://mode.com/legal/privacy/
+    updated_at: 2027-01-01

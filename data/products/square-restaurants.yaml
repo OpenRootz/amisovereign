@@ -1,0 +1,20 @@
+id: square-restaurants
+name: Square for Restaurants
+categories: [hospitality, pos]
+types: [restaurant-pos, point-of-sale]
+kind: service
+operator: block
+website: https://squareup.com/us/en/point-of-sale/restaurants
+description: Square's point-of-sale system for restaurants.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The Square entity depends on the country of residence; for the United States it is Block, Inc. Storage locations are not stated in the cited sources.
+sources:
+  - url: https://squareup.com/us/en/point-of-sale/restaurants
+    updated_at: 2027-01-01
+  - url: https://squareup.com/us/en/legal/general/privacy
+    updated_at: 2027-01-01

@@ -1,0 +1,33 @@
+id: projectfacts
+name: projectfacts
+categories: [erp, project-management, crm, accounting, scheduling]
+types: [erp, project-management, crm, bookkeeping, time-tracking]
+kind: software
+operator: 5-point-ag
+website: https://www.projectfacts.com
+description: "Configurable all-in-one business software for service providers: project management, time recording, invoicing, CRM, ticket system and personnel management."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+related: [projectfacts-cloud]
+maintenance:
+  status: active
+  last_update: "2026-10"
+  sources:
+    - url: https://www.projectfacts.com/blog/changelog-2026-3/
+      updated_at: 2027-01-01
+notes: "Sold as a per-user licence; 5 POINT AG also operates projectfacts as a hosted service in German data centres, and customers can run it on their own servers (own hosting model). Modules include personnel management (master data, vacations, absences); no payroll module is documented. Documented integrations include DATEV export, a bank interface, Outlook sync via Microsoft Graph and an MCP server for Claude or ChatGPT using the customer's own AI access."
+sources:
+  - url: https://www.projectfacts.com/
+    updated_at: 2027-01-01
+  - url: https://www.projectfacts.com/prices/
+    updated_at: 2027-01-01
+  - url: https://www.projectfacts.com/imprint/
+    updated_at: 2027-01-01
+  - url: https://www.projectfacts.com/gtc/
+    updated_at: 2027-01-01
+  - url: https://www.5point.de/
+    updated_at: 2027-01-01

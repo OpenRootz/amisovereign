@@ -1,0 +1,41 @@
+id: hunter-io
+name: Hunter
+brands: [Hunter.io]
+categories: [crm]
+types: [sales-intelligence]
+kind: service
+operator: hunter-io
+website: https://hunter.io
+description: Service for finding and verifying professional email addresses and sending sales outreach.
+hosting: [BE]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://hunter.io/subprocessors, updated_at: 2027-01-01 }]
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://hunter.io/subprocessors, updated_at: 2027-01-01 }]
+  - org: ovhcloud
+    role: hosting
+    data: content
+    sources: [{ url: https://hunter.io/subprocessors, updated_at: 2027-01-01 }]
+  - org: openai
+    role: ai
+    data: content
+    sources: [{ url: https://hunter.io/subprocessors, updated_at: 2027-01-01 }]
+  - org: anthropic
+    role: support
+    data: content
+    sources: [{ url: https://hunter.io/subprocessors, updated_at: 2027-01-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The security policy says the services are hosted on Google Cloud Platform in Belgium. Hunter also compiles professional contact data from public web pages."
+sources:
+  - url: https://hunter.io/security-policy
+    updated_at: 2027-01-01
+  - url: https://hunter.io/privacy-policy
+    updated_at: 2027-01-01

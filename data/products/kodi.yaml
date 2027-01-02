@@ -1,0 +1,27 @@
+id: kodi
+name: Kodi
+brands: [XBMC]
+categories: [media-software]
+types: [media-player]
+kind: software
+operator: kodi
+website: https://kodi.tv
+description: "Free and open-source media centre application for local and network media."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: GPL-2.0-or-later
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://github.com/xbmc/xbmc/releases
+      updated_at: 2027-01-01
+sources:
+  - url: https://github.com/xbmc/xbmc
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/Kodi_(software)
+    updated_at: 2027-01-01

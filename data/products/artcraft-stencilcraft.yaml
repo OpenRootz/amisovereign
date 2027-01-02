@@ -1,0 +1,30 @@
+id: artcraft-stencilcraft
+name: StencilCraft
+categories: [design]
+kind: software
+operator: learning-machines
+website: https://getartcraft.com/apps/stencilcraft
+description: Open-source stencil and cut-preparation app written in pure Rust for laser, vinyl and blade cutters, with kerf compensation, sheet tiling, layered cut operations and G-code preview.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: "MIT OR Apache-2.0"
+self_hostable: true
+data_export: open-format
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/storytold/stencilcraft/releases/tag/v0.1.1-nightly.20261231.52932495546.1.gcc1835330e6e
+      updated_at: 2027-01-01
+notes: "The apps page states that every Crafting App runs locally on the user's own files with no cloud round-trips. The app page offers standalone installers for macOS, Windows and Linux; unlike the other Crafting Apps it offers no web build, and the repository README lists a WebAssembly browser build as planned. Documents are plain JSON .stencilcraft files, with SVG import and export, DXF R2000 and G-code output. The repository README states StencilCraft is dual-licensed under MIT or Apache-2.0 at your option, and that sending a job to cutter hardware is always an explicit step while the CLI without a device flag is a dry run that never touches hardware."
+sources:
+  - url: https://getartcraft.com/apps/stencilcraft
+    updated_at: 2027-01-01
+  - url: https://getartcraft.com/apps
+    updated_at: 2027-01-01
+  - url: https://github.com/storytold/stencilcraft
+    updated_at: 2027-01-01
+  - url: https://github.com/storytold/stencilcraft/releases/tag/v0.1.1
+    updated_at: 2027-01-01

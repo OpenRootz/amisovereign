@@ -1,0 +1,29 @@
+id: netmaker
+name: Netmaker
+categories: [security]
+types: [mesh-vpn]
+kind: software
+operator: netmaker
+website: https://www.netmaker.io
+description: Platform for building mesh virtual private networks based on WireGuard.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: Apache-2.0
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/gravitl/netmaker/releases/tag/v1.8.5
+      updated_at: 2027-01-01
+notes: "Code outside the pro/ directory is Apache-2.0; the Pro features have a separate commercial licence. A hosted SaaS version is also offered."
+sources:
+  - url: https://github.com/gravitl/netmaker
+    updated_at: 2027-01-01
+  - url: https://github.com/gravitl/netmaker/blob/master/LICENSE.md
+    updated_at: 2027-01-01
+  - url: https://www.netmaker.io/terms-and-conditions
+    updated_at: 2027-01-01

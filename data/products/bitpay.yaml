@@ -1,0 +1,22 @@
+id: bitpay
+name: BitPay
+categories: [payments]
+types: [crypto-payments]
+kind: service
+operator: bitpay
+website: https://bitpay.com
+description: Cryptocurrency payment processing service for merchants.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Payment processing is provided by BitPay Inc. and BitPay B.V. of Amsterdam, which is authorised as a crypto-asset service provider in the EU. The EU privacy notice mentions cloud infrastructure providers without naming them and states no storage country.
+sources:
+  - url: https://www.bitpay.com/about
+    updated_at: 2027-01-02
+  - url: https://www.bitpay.com/bv/legal/terms-of-use
+    updated_at: 2027-01-02
+  - url: https://www.bitpay.com/bv/legal/privacy
+    updated_at: 2027-01-02

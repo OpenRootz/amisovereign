@@ -1,0 +1,20 @@
+id: trustradius
+name: TrustRadius
+categories: [reviews]
+types: [review-portals]
+kind: service
+operator: trustradius
+website: https://www.trustradius.com
+description: Review site for business technology with buyer intent data for vendors.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: HG Insights' privacy policy says users consent to their information being transferred to the United States; no storage location is stated.
+sources:
+  - url: https://hginsights.com/privacy-page/
+    updated_at: 2027-01-01
+  - url: https://hginsights.com/news/press-release-hg-insights-acquires-trustradius/
+    updated_at: 2027-01-01

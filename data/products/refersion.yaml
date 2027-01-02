@@ -1,0 +1,20 @@
+id: refersion
+name: Refersion
+categories: [advertising]
+types: [affiliate]
+kind: service
+operator: refersion
+website: https://www.refersion.com
+description: Affiliate marketing and tracking platform for online merchants.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: No storage location is stated in the cited sources.
+sources:
+  - url: https://www.refersion.com/terms/
+    updated_at: 2027-01-01
+  - url: https://www.refersion.com/privacy/
+    updated_at: 2027-01-01

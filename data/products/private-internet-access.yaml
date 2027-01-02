@@ -1,0 +1,24 @@
+id: private-internet-access
+name: Private Internet Access
+brands: [PIA]
+categories: [vpn]
+types: [consumer-vpn]
+kind: service
+operator: pia-private-internet-access
+website: https://www.privateinternetaccess.com
+description: Consumer VPN service with open-source apps.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: clients
+license: GPL-3.0-or-later
+self_hostable: false
+data_export: unknown
+notes: The privacy policy says VPN usage data is not logged or stored. Storage location of account data not stated in the cited sources.
+sources:
+  - url: https://www.privateinternetaccess.com/privacy-policy
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/Private_Internet_Access
+    updated_at: 2027-01-01
+  - url: https://github.com/pia-foss/desktop
+    updated_at: 2027-01-01

@@ -1,0 +1,11 @@
+id: openhab
+name: openHAB Foundation e.V.
+country: DE
+kind: nonprofit
+website: https://www.openhabfoundation.org
+notes: "Registered non-profit association in Ober-Ramstadt that supports openHAB and its development."
+sources:
+  - url: https://www.openhabfoundation.org/imprint
+    updated_at: 2027-01-01
+  - url: https://www.openhab.org
+    updated_at: 2027-01-01

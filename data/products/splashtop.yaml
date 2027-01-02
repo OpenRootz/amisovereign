@@ -1,0 +1,42 @@
+id: splashtop
+name: Splashtop
+categories: [it-management]
+types: [remote-desktop]
+kind: service
+operator: splashtop
+website: https://www.splashtop.com
+description: Remote access and remote support software, offered as a cloud service or on-premises.
+hosting: [US, DE, AU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.splashtop.com/legal/subprocessors", updated_at: 2027-01-01 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.splashtop.com/legal/subprocessors", updated_at: 2027-01-01 }]
+  - org: google
+    role: hosting
+    data: metadata
+    sources: [{ url: "https://www.splashtop.com/legal/subprocessors", updated_at: 2027-01-01 }]
+  - org: oracle
+    role: hosting
+    data: metadata
+    sources: [{ url: "https://www.splashtop.com/legal/subprocessors", updated_at: 2027-01-01 }]
+  - org: openai
+    role: ai
+    data: content
+    sources: [{ url: "https://www.splashtop.com/legal/subprocessors", updated_at: 2027-01-01 }]
+encryption: e2e
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: The sub-processor list gives database hosting in the United States, Germany and Australia. The screen stream of remote sessions is described as end-to-end encrypted and not stored.
+sources:
+  - url: https://www.splashtop.com/legal/subprocessors
+    updated_at: 2027-01-01
+  - url: https://www.splashtop.com/security
+    updated_at: 2027-01-01
+  - url: https://www.splashtop.com/legal/privacy-policy
+    updated_at: 2027-01-01

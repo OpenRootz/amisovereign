@@ -1,0 +1,18 @@
+id: sendowl
+name: SendOwl
+categories: [ecommerce]
+types: [digital-products]
+kind: service
+operator: sendowl
+website: https://www.sendowl.com
+description: Service for selling and delivering digital products.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy says data may be processed by offices and service providers in the United States. It names no storage location."
+sources:
+  - url: https://www.sendowl.com/privacy
+    updated_at: 2027-01-01

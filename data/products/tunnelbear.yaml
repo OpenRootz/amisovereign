@@ -1,0 +1,18 @@
+id: tunnelbear
+name: TunnelBear
+categories: [vpn]
+types: [consumer-vpn]
+kind: service
+operator: tunnelbear
+website: https://www.tunnelbear.com
+description: Consumer VPN service from TunnelBear.
+hosting: [CA]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy says TunnelBear does not store personal data outside Canada, although its servers are located in many countries.
+sources:
+  - url: https://www.tunnelbear.com/privacy-policy
+    updated_at: 2027-01-01

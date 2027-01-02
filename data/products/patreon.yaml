@@ -1,0 +1,18 @@
+id: patreon
+name: Patreon
+categories: [billing]
+types: [creator-support]
+kind: service
+operator: patreon
+website: https://www.patreon.com
+description: Membership platform where creators receive recurring payments and sell digital products.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Data storage locations are not stated in the cited sources. For payments by fans outside the United States, the terms also name Patreon DLC Limited (United Kingdom) or Patreon Ireland Limited.
+sources:
+  - url: https://www.patreon.com/policy/legal
+    updated_at: 2027-01-01

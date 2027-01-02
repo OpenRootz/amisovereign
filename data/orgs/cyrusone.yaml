@@ -1,0 +1,14 @@
+id: cyrusone
+name: CyrusOne LP
+country: US
+kind: company
+owners:
+  - { org: kkr, share: "joint control with Global Infrastructure Partners (stake not stated)" }
+  - { org: global-infrastructure-partners, share: "joint control with KKR (stake not stated)" }
+website: https://www.cyrusone.com
+notes: Funds managed by KKR and Global Infrastructure Partners completed the acquisition of CyrusOne in March 2022.
+sources:
+  - url: https://www.cyrusone.com/privacy-policy
+    updated_at: 2027-01-01
+  - url: https://www.sec.gov/Archives/edgar/data/1553023/000110465922038090/tm229713d1_ex99-1.htm
+    updated_at: 2027-01-01

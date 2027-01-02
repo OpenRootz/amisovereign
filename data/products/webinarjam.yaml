@@ -1,0 +1,47 @@
+id: webinarjam
+name: WebinarJam
+categories: [video]
+types: [webinars]
+kind: service
+operator: webinarjam
+website: https://webinarjam.com
+description: Webinar hosting service from Genesis Digital.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://webinarjam.com/dpa/
+        updated_at: 2027-01-01
+  - org: sendgrid
+    role: email-delivery
+    data: metadata
+    sources:
+      - url: https://webinarjam.com/dpa/
+        updated_at: 2027-01-01
+  - org: sinch
+    role: email-delivery
+    data: metadata
+    notes: Mailgun.
+    sources:
+      - url: https://webinarjam.com/dpa/
+        updated_at: 2027-01-01
+      - url: https://sinch.com/news/sinch-acquires-mailgun-and-mailjet/
+        updated_at: 2027-01-01
+  - org: fingerprintjs-inc
+    role: other
+    data: metadata
+    sources:
+      - url: https://webinarjam.com/dpa/
+        updated_at: 2027-01-01
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Storage location not stated in the cited sources. The data processing addendum also lists Pusher and Quriobot as sub-processors.
+sources:
+  - url: https://webinarjam.com/privacy-policy/
+    updated_at: 2027-01-01
+  - url: https://webinarjam.com/dpa/
+    updated_at: 2027-01-01

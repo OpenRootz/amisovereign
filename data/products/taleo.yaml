@@ -1,0 +1,20 @@
+id: taleo
+name: Oracle Taleo
+categories: [recruiting]
+types: [applicant-tracking]
+kind: service
+operator: oracle
+website: https://www.oracle.com/human-capital-management/taleo/
+description: Talent acquisition suite for sourcing, recruiting and onboarding candidates.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Storage locations are not stated in the cited sources.
+sources:
+  - url: https://www.oracle.com/human-capital-management/taleo/
+    updated_at: 2027-01-01
+  - url: https://www.oracle.com/legal/privacy/services-privacy-policy/
+    updated_at: 2027-01-01

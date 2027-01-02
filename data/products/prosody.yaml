@@ -1,0 +1,26 @@
+id: prosody
+name: Prosody
+categories: [messaging]
+types: [chat-server]
+kind: software
+website: https://prosody.im
+description: "Open-source XMPP communication server."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://prosody.im/
+      updated_at: 2027-01-01
+notes: "Published by the Prosody project, which names no legal entity in the cited sources."
+sources:
+  - url: https://prosody.im/
+    updated_at: 2027-01-01
+  - url: https://prosody.im/source
+    updated_at: 2027-01-01

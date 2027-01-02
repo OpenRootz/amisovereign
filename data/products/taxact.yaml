@@ -1,0 +1,20 @@
+id: taxact
+name: TaxAct
+categories: [accounting]
+types: [tax-preparation]
+kind: service
+operator: taxact
+website: https://www.taxact.com
+description: Tax preparation and filing software for US tax returns.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy notice says information may be stored or processed in the United States or other countries where TaxAct or its vendors operate; no storage location is fixed.
+sources:
+  - url: https://www.taxact.com/terms-of-service
+    updated_at: 2027-01-01
+  - url: https://www.taxact.com/privacy-notice
+    updated_at: 2027-01-01

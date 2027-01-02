@@ -1,0 +1,15 @@
+id: opera-norway-as
+name: Opera Norway AS
+country: "NO"
+kind: company
+owners:
+  - { org: opera-limited, share: "majority (stake not stated)" }
+website: https://www.opera.com
+notes: "Norwegian company of the Opera group that develops and publishes the Opera browsers."
+sources:
+  - url: https://www.opera.com/legal/eula-computers
+    updated_at: 2027-01-01
+  - url: https://www.opera.com/legal/privacy
+    updated_at: 2027-01-01
+  - url: https://www.sec.gov/Archives/edgar/data/1737450/000173745026000005/opra-20251231.htm
+    updated_at: 2027-01-01

@@ -1,0 +1,13 @@
+id: portswigger
+name: PortSwigger Ltd
+country: GB
+kind: company
+owners:
+  - { org: brighton-park-capital, share: "minority", control: false }
+website: https://portswigger.net
+notes: "Based in Knutsford, England. Brighton Park Capital invested in 2024 as a minority shareholder; PortSwigger says it retains control of the business."
+sources:
+  - url: https://portswigger.net/privacy
+    updated_at: 2027-01-01
+  - url: https://portswigger.net/blog/investing-to-deliver-more
+    updated_at: 2027-01-01

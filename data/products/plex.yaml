@@ -1,0 +1,22 @@
+id: plex
+name: Plex
+categories: [media-software]
+types: [media-player]
+kind: service
+operator: plex
+website: https://www.plex.tv
+description: "Media server software and streaming service for personal media collections and Plex-provided content."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "The terms name Plex GmbH and its affiliates, including Plex, Inc., and say the service is operated from offices in the United States. The privacy policy says personal data is processed primarily in the United States and names no storage location. Plex Media Server runs on the user's own hardware."
+sources:
+  - url: https://www.plex.tv/about/privacy-legal/plex-terms-of-service/
+    updated_at: 2027-01-01
+  - url: https://www.plex.tv/about/privacy-legal/
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/Plex_(software)
+    updated_at: 2027-01-01

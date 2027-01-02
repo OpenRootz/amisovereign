@@ -1,0 +1,41 @@
+id: hex
+name: Hex
+categories: [data]
+types: [business-intelligence]
+kind: service
+operator: hex
+website: https://hex.tech
+description: Collaborative workspace for data analysis, notebooks and data apps.
+hosting: [US, EU]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://learn.hex.tech/docs/legal/subprocessors, updated_at: 2027-01-01 }]
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources: [{ url: https://learn.hex.tech/docs/legal/subprocessors, updated_at: 2027-01-01 }]
+  - org: datadog
+    role: other
+    data: metadata
+    sources: [{ url: https://learn.hex.tech/docs/legal/subprocessors, updated_at: 2027-01-01 }]
+  - org: anthropic
+    role: ai
+    data: content
+    sources: [{ url: https://learn.hex.tech/docs/legal/subprocessors, updated_at: 2027-01-01 }]
+  - org: openai
+    role: ai
+    data: content
+    sources: [{ url: https://learn.hex.tech/docs/legal/subprocessors, updated_at: 2027-01-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Multi-tenant customers choose a United States or European Union hosting region. Single-tenant deployments can be placed in another AWS region."
+sources:
+  - url: https://learn.hex.tech/docs/legal/subprocessors
+    updated_at: 2027-01-01
+  - url: https://hex.tech/security/
+    updated_at: 2027-01-01

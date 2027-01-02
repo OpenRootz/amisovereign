@@ -1,0 +1,13 @@
+id: dezgo
+name: Dezgo SAS
+country: FR
+kind: company
+website: https://dezgo.com
+notes: "Simplified joint-stock company (SAS) with a capital of EUR 1,000, registered under no. 951 132 968 RCS Paris, registered office 60 rue François 1er, 75008 Paris, France, per the legal information section of its terms page; its terms are governed by French law and disputes are arbitrated in France. Owner not stated in the cited sources. Dezgo runs dezgo.com and provides an AI image generation and editing API (text-to-image, inpainting, background removal, upscaling)."
+sources:
+  - url: https://dezgo.com/terms
+    updated_at: 2027-01-01
+  - url: https://dezgo.com/privacy
+    updated_at: 2027-01-01
+  - url: https://dev.dezgo.com/
+    updated_at: 2027-01-01

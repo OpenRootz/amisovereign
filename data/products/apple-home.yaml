@@ -1,0 +1,23 @@
+id: apple-home
+name: Apple Home
+brands: [Home app, HomeKit]
+categories: [smart-home]
+types: [smart-home-platform]
+kind: service
+operator: apple
+website: https://www.apple.com/home-app/
+description: Apple's smart-home platform; the Home app on Apple devices controls HomeKit and Matter accessories and automations, with Home data synced through iCloud.
+hosting: []
+dependencies: []
+encryption: e2e
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Home app brings control of HomeKit and Matter accessories together across Apple devices; automations run around time of day, location or sensor data, on the device or a home hub, and Home data syncs through iCloud. Apple's privacy policy says personal data collected by Apple or an Apple-affiliated company worldwide is generally stored by Apple Inc. in the United States; no storage location is stated for Home data itself. Apple's iCloud data security overview lists Home data as end-to-end encrypted under both standard data protection and Advanced Data Protection, with encryption keys held on trusted devices, so not even Apple can access it."
+sources:
+  - url: https://www.apple.com/home-app/
+    updated_at: 2027-01-01
+  - url: https://support.apple.com/en-us/102651
+    updated_at: 2027-01-01
+  - url: https://www.apple.com/legal/privacy/en-ww/
+    updated_at: 2027-01-01

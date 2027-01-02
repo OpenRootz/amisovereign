@@ -1,0 +1,20 @@
+id: apple-maps
+name: Apple Maps
+categories: [maps]
+types: [navigation, maps-api]
+kind: service
+operator: apple
+website: https://www.apple.com/maps/
+description: Apple's map and navigation service.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Synced data such as pinned locations and visited places is end-to-end encrypted. In China, Apple Maps uses mapping services from Amap. A storage location is not stated.
+sources:
+  - url: https://www.apple.com/legal/internet-services/maps/terms-en.html
+    updated_at: 2027-01-01
+  - url: https://www.apple.com/legal/privacy/data/en/apple-maps/
+    updated_at: 2027-01-01

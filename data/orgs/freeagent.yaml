@@ -1,0 +1,12 @@
+id: freeagent
+name: FreeAgent Central Limited
+country: GB
+kind: company
+owners:
+  - org: natwest
+    share: "100%"
+website: https://www.freeagent.com
+notes: Registered in Scotland; a wholly owned subsidiary of NatWest Group Plc.
+sources:
+  - url: https://www.freeagent.com/company/terms/
+    updated_at: 2027-01-01

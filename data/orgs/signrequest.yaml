@@ -1,0 +1,13 @@
+id: signrequest
+name: SignRequest B.V.
+country: NL
+kind: company
+website: https://signrequest.com
+owners:
+  - { org: box, share: "majority (stake not stated)" }
+notes: "Registered in Amsterdam. Its privacy notice calls Box, Inc. the parent company."
+sources:
+  - url: https://signrequest.com/en/privacy-notice
+    updated_at: 2027-01-01
+  - url: https://signrequest.com/en/terms-of-service
+    updated_at: 2027-01-01

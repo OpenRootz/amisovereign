@@ -1,0 +1,12 @@
+id: convex
+name: Convex, Inc.
+aliases: ["Convex Systems, Inc."]
+country: US
+kind: company
+website: https://www.convex.dev
+notes: The terms of service give a San Francisco address; the privacy policy names Convex Systems, Inc. Owner not stated in the cited sources.
+sources:
+  - url: https://www.convex.dev/legal/documents/tos.html
+    updated_at: 2027-01-01
+  - url: https://www.convex.dev/legal/documents/privacy.html
+    updated_at: 2027-01-01

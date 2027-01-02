@@ -1,0 +1,23 @@
+id: humanity
+name: Humanity Schedule
+brands: [Humanity]
+categories: [hr]
+types: [shift-planning]
+kind: service
+operator: tcp-software
+website: https://tcpsoftware.com/products/humanity/
+description: Cloud-based employee scheduling software from TCP Software.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: TCP Software acquired Humanity in December 2020. Its privacy policy says personal data may be stored and processed in the United States.
+sources:
+  - url: https://tcpsoftware.com/products/humanity/
+    updated_at: 2027-01-01
+  - url: https://tcpsoftware.com/blog/tcp-acquires-humanity/
+    updated_at: 2027-01-01
+  - url: https://tcpsoftware.com/privacy-policy/
+    updated_at: 2027-01-01

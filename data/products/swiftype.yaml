@@ -1,0 +1,33 @@
+id: swiftype
+name: Swiftype
+categories: [site-search]
+types: [website-search, site-search]
+kind: service
+operator: elasticsearch-inc
+website: https://swiftype.com
+description: Hosted site search for websites, run by Elastic.
+hosting: [US]
+dependencies:
+  - org: ibm
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.elastic.co/agreements/external_subprocessors
+        updated_at: 2027-01-01
+  - org: aws
+    role: hosting
+    data: content
+    notes: Backup.
+    sources:
+      - url: https://www.elastic.co/agreements/external_subprocessors
+        updated_at: 2027-01-01
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Elastic's sub-processor list places Swiftype (Site Search) hosting on IBM Cloud and backups on Amazon Web Services, both in the United States."
+sources:
+  - url: https://www.elastic.co/agreements/inc/swiftype-site-search
+    updated_at: 2027-01-01
+  - url: https://www.elastic.co/agreements/external_subprocessors
+    updated_at: 2027-01-01

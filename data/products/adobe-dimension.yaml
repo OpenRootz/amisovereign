@@ -1,0 +1,30 @@
+id: adobe-dimension
+name: Adobe Dimension
+categories: [design]
+types: [graphic-design]
+kind: software
+operator: adobe
+website: https://www.adobe.com/products/dimension.html
+description: 3D design app for compositing 2D graphics onto 3D models with materials and lighting to create product mockups, brand visualizations and illustrations.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-01"
+  sources:
+    - url: https://helpx.adobe.com/dimension/release-notes.html
+      updated_at: 2027-01-01
+    - url: https://helpx.adobe.com/dimension/desktop/about-the-new-dimension.html
+      updated_at: 2027-01-01
+notes: "Desktop app, still offered on Adobe's product page as part of Creative Cloud plans. The newest release is 4.1.7 (January 2026); recent 4.1.x releases contain security fixes, and the release notes state that Creative Cloud Libraries support ends inside Dimension. Adobe states that Dimension has been rebuilt on a new 3D engine based on OpenUSD and OpenPBR: a beta of the new Dimension is planned at or after Adobe MAX 2026 with general availability planned for 2027, and current Dimension subscribers will keep access through their existing plans."
+sources:
+  - url: https://www.adobe.com/products/dimension.html
+    updated_at: 2027-01-01
+  - url: https://helpx.adobe.com/dimension/release-notes.html
+    updated_at: 2027-01-01
+  - url: https://helpx.adobe.com/dimension/desktop/about-the-new-dimension.html
+    updated_at: 2027-01-01

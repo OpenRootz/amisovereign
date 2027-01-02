@@ -1,0 +1,13 @@
+id: rumble
+name: Rumble Canada Inc.
+country: CA
+kind: company
+owners:
+  - { org: rum-group, share: "majority (stake not stated; named as a subsidiary)" }
+website: https://rumble.com
+notes: "Operates rumble.com; based in Toronto."
+sources:
+  - url: https://rumble.com/s/terms
+    updated_at: 2027-01-02
+  - url: https://rumble.com/s/privacy
+    updated_at: 2027-01-02

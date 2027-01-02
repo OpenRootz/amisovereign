@@ -1,0 +1,45 @@
+id: sinch
+name: Sinch
+categories: [developer-apis]
+types: [communication-api]
+kind: service
+operator: sinch
+website: https://sinch.com
+description: Cloud communications APIs for messaging, voice and verification.
+hosting: [US, IE, SE, AU, BR, CA]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://sinch.com/legal/data-protection-agreement-sub-processors/
+        updated_at: 2027-01-01
+  - org: equinix
+    role: hosting
+    data: content
+    notes: Messaging hosting in one US region.
+    sources:
+      - url: https://sinch.com/legal/data-protection-agreement-sub-processors/
+        updated_at: 2027-01-01
+  - org: google
+    role: hosting
+    data: content
+    notes: Listed for Chatlayer, Engage Classic and Contact Pro.
+    sources:
+      - url: https://sinch.com/legal/data-protection-agreement-sub-processors/
+        updated_at: 2027-01-01
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Storage locations are those documented for the SMS API, which uses the US by default; other regions are set up on request. The Conversation API offers US, EU and Brazil regions."
+sources:
+  - url: https://developers.sinch.com/docs/sms/api-reference
+    updated_at: 2027-01-01
+  - url: https://sinch.com/messaging/conversation-api/multi-region-deployment/
+    updated_at: 2027-01-01
+  - url: https://sinch.com/privacy-notice/
+    updated_at: 2027-01-01
+  - url: https://sinch.com/legal/data-protection-agreement-sub-processors/
+    updated_at: 2027-01-01

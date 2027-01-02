@@ -1,0 +1,42 @@
+id: flywheel
+name: Flywheel
+categories: [hosting]
+types: [managed-wordpress]
+kind: service
+operator: wp-engine
+website: https://getflywheel.com
+description: Managed WordPress hosting brand of WP Engine.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://wpengine.com/legal/sub-processor-list/", updated_at: 2027-01-01 }]
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://wpengine.com/legal/sub-processor-list/", updated_at: 2027-01-01 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://wpengine.com/legal/sub-processor-list/", updated_at: 2027-01-01 }]
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources: [{ url: "https://wpengine.com/legal/sub-processor-list/", updated_at: 2027-01-01 }]
+  - org: fastly-inc
+    role: cdn
+    data: content
+    sources: [{ url: "https://wpengine.com/legal/sub-processor-list/", updated_at: 2027-01-01 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: WP Engine agreed to acquire Flywheel in June 2019. The dependencies come from WP Engine's sub-processor list, which is not split by product; storage countries are not stated.
+sources:
+  - url: https://getflywheel.com/
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/WP_Engine
+    updated_at: 2027-01-01
+  - url: https://wpengine.com/legal/sub-processor-list/
+    updated_at: 2027-01-01

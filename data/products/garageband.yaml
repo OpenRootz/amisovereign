@@ -1,0 +1,23 @@
+id: garageband
+name: GarageBand
+categories: [media-software]
+types: [audio-editor]
+kind: software
+operator: apple
+website: https://www.apple.com/mac/garageband/
+description: Apple's music creation app and recording studio.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-10"
+  sources:
+    - url: https://apps.apple.com/us/app/garageband/id408709785
+      updated_at: 2027-01-01
+sources:
+  - url: https://apps.apple.com/us/app/garageband/id408709785
+    updated_at: 2027-01-01

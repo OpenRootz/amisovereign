@@ -1,0 +1,48 @@
+id: camtasia
+name: Camtasia
+categories: [video, media-software]
+types: [async-video, video-editor]
+kind: software
+operator: techsmith
+website: https://www.techsmith.com/camtasia/
+description: Screen recording and video editing software for Windows and macOS.
+hosting: []
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    notes: Microsoft Azure, cloud hosting for all TechSmith products.
+    sources:
+      - url: https://trust.techsmith.com/?to=Sub-Processors
+        updated_at: 2027-01-01
+  - org: akamai
+    role: cdn
+    data: metadata
+    sources:
+      - url: https://trust.techsmith.com/?to=Sub-Processors
+        updated_at: 2027-01-01
+  - org: amplitude
+    role: analytics
+    data: metadata
+    sources:
+      - url: https://trust.techsmith.com/?to=Sub-Processors
+        updated_at: 2027-01-01
+encryption: unknown
+open_source: none
+license: Proprietary
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-04"
+  sources:
+    - url: https://www.techsmith.com/camtasia/whats-new/
+      updated_at: 2027-01-01
+notes: Installed software; TechSmith lists Nalpieron for product activation and offers cloud features.
+sources:
+  - url: https://www.techsmith.com/camtasia/whats-new/
+    updated_at: 2027-01-01
+  - url: https://www.techsmith.com/trust-center/privacy-policy/
+    updated_at: 2027-01-01
+  - url: https://trust.techsmith.com/?to=Sub-Processors
+    updated_at: 2027-01-01

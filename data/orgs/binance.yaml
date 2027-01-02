@@ -1,0 +1,13 @@
+id: binance
+name: Binance Holdings Limited
+country: KY
+kind: company
+website: https://www.binance.com
+owners:
+  - { org: mgx, share: "minority (stake not stated)", control: false }
+sources:
+  - url: https://www.govinfo.gov/content/pkg/USCOURTS-dcd-1_23-cv-01599/pdf/USCOURTS-dcd-1_23-cv-01599-0.pdf
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/Binance
+    updated_at: 2027-01-01
+notes: Cayman Islands company. Wikipedia reports that Binance has no official headquarters and that MGX made a minority investment in March 2025. Controlling owner not stated in the cited sources.

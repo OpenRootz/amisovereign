@@ -1,0 +1,20 @@
+id: every-org
+name: Every.org
+categories: [nonprofit]
+types: [donations]
+kind: service
+operator: every-org
+website: https://www.every.org
+description: Donation platform run by a US public charity, through which donors give to other nonprofits.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Every.org says it is the legal recipient of donations made through its platform and does not make money from charging fees. No storage location is stated in the cited sources.
+sources:
+  - url: https://support.every.org/hc/en-us/articles/360058165794-How-is-Every-org-funded
+    updated_at: 2027-01-01
+  - url: https://support.every.org/hc/en-us/articles/5715755336083-What-is-the-501-c-3-tax-exempt-status-of-Every-org
+    updated_at: 2027-01-01

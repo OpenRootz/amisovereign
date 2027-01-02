@@ -1,0 +1,15 @@
+id: odysee
+name: Odysee Holdings Inc
+country: US
+kind: company
+owners:
+  - { org: forward-research, share: "majority (stake not stated; acquired in June 2024)" }
+website: https://odysee.com
+notes: "Seller of the Odysee app. Odysee is headquartered in Las Vegas."
+sources:
+  - url: https://apps.apple.com/us/app/odysee/id1539444143
+    updated_at: 2027-01-02
+  - url: https://en.wikipedia.org/wiki/Odysee
+    updated_at: 2027-01-02
+  - url: https://www.theblock.co/post/298888/decentralized-youtube-alternative-odysee-acquired-by-forward-research-despite-content-concerns
+    updated_at: 2027-01-02

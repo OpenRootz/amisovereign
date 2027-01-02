@@ -1,0 +1,13 @@
+id: kayako
+name: Kayako Ltd.
+country: GB
+kind: company
+owners:
+  - { org: esw-capital, share: "majority (stake not stated; acquired in 2018)" }
+website: https://www.kayako.com
+notes: "Per Wikipedia the company is headquartered in London."
+sources:
+  - url: https://en.wikipedia.org/wiki/Kayako
+    updated_at: 2027-01-02
+  - url: https://www.prnewswire.com/news-releases/kayako-acquired-by-esw-capital-300613886.html
+    updated_at: 2027-01-02

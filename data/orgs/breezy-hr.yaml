@@ -1,0 +1,16 @@
+id: breezy-hr
+name: Breezy HR, Inc.
+country: US
+kind: company
+owners:
+  - org: learning-technologies-group
+    share: "majority (stake not stated)"
+website: https://breezy.hr
+notes: Based in Jacksonville, Florida. Acquired by Learning Technologies Group in 2019.
+sources:
+  - url: https://breezy.hr/privacy
+    updated_at: 2027-01-01
+  - url: https://breezy.hr/about
+    updated_at: 2027-01-01
+  - url: https://ltgplc.com/news/ltg-acquires-breezy-hr/
+    updated_at: 2027-01-01

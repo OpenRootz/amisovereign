@@ -1,0 +1,20 @@
+id: salesforce-nonprofit
+name: Salesforce Nonprofit Cloud
+categories: [nonprofit]
+types: [donor-management]
+kind: service
+operator: salesforce
+website: https://www.salesforce.com/nonprofit/cloud/
+description: Salesforce service for nonprofits covering fundraising, programme, volunteer and outcome management.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Salesforce's infrastructure and sub-processor document does not name Nonprofit Cloud. Its storage location and sub-processors are not stated in the cited sources.
+sources:
+  - url: https://www.salesforce.com/nonprofit/cloud/
+    updated_at: 2027-01-01
+  - url: https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/misc/salesforce-infrastructure-and-subprocessors.pdf
+    updated_at: 2027-01-01

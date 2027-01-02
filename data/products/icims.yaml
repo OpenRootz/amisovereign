@@ -1,0 +1,36 @@
+id: icims
+name: iCIMS
+categories: [recruiting]
+types: [applicant-tracking]
+kind: service
+operator: icims
+website: https://www.icims.com
+description: Cloud talent acquisition and applicant tracking platform.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.icims.com/subprocessors/", updated_at: 2027-01-01 }]
+  - org: microsoft
+    role: hosting
+    data: content
+    sources: [{ url: "https://www.icims.com/subprocessors/", updated_at: 2027-01-01 }]
+  - org: google
+    role: other
+    data: metadata
+    sources: [{ url: "https://www.icims.com/subprocessors/", updated_at: 2027-01-01 }]
+  - org: twilio
+    role: other
+    data: content
+    sources: [{ url: "https://www.icims.com/subprocessors/", updated_at: 2027-01-01 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The sub-processor list gives processing regions (United States, EU and Canada for AWS; EU only for Microsoft in applicant tracking, onboarding and offer management); it does not state where customer data is stored."
+sources:
+  - url: https://www.icims.com/legal/privacy-notice-website/
+    updated_at: 2027-01-01
+  - url: https://www.icims.com/subprocessors/
+    updated_at: 2027-01-01

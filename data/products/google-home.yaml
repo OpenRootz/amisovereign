@@ -1,0 +1,25 @@
+id: google-home
+name: Google Home
+brands: [Google Home app]
+categories: [smart-home]
+types: [smart-home-platform]
+kind: service
+operator: google
+website: https://home.google.com/
+description: Google's smart-home platform; the Google Home app and web app control compatible devices, routines and automations, with the platform logic running in Google's cloud.
+hosting: []
+dependencies: []
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Google Home app is a client; device control and automations run in Google's cloud. Automations and routines are created and managed in the Google Home app, and Google's site presents Gemini for Home as the voice assistant, with a footnote that Google Assistant may be required for full functionality. The privacy policy says information may be processed on servers located outside of the country where the user lives and that encryption is used to keep data private in transit; it names no storage country and no sub-processors."
+sources:
+  - url: https://home.google.com/
+    updated_at: 2027-01-01
+  - url: https://home.google.com/intl/en_en/the-latest/
+    updated_at: 2027-01-01
+  - url: "https://support.google.com/googlehome/answer/16214649?hl=en"
+    updated_at: 2027-01-01
+  - url: "https://policies.google.com/privacy?hl=en"
+    updated_at: 2027-01-01

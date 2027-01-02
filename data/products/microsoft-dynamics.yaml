@@ -1,0 +1,23 @@
+id: microsoft-dynamics
+name: Microsoft Dynamics 365
+categories: [erp, crm]
+types: [erp-enterprise, crm]
+kind: service
+operator: microsoft
+website: https://dynamics.microsoft.com
+description: Microsoft's suite of cloud ERP and CRM applications.
+hosting: [US, EU, FR, "NO", ZA, CH, AE]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Customer data is stored at rest in the macro-region geography the customer selects. The storage countries are the geographies Microsoft names for the finance and operations apps; other apps of the suite may offer further regions."
+sources:
+  - url: https://learn.microsoft.com/en-us/dynamics365/get-started/data-residency
+    updated_at: 2027-01-01
+  - url: https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/deployment/deployment-options-geo
+    updated_at: 2027-01-01
+  - url: https://www.microsoft.com/en-us/privacy/privacystatement
+    updated_at: 2027-01-01

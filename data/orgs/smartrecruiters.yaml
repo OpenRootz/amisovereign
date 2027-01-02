@@ -1,0 +1,16 @@
+id: smartrecruiters
+name: SmartRecruiters, Inc.
+country: US
+kind: company
+owners:
+  - org: sap
+    share: "majority (stake not stated)"
+website: https://www.smartrecruiters.com
+notes: SAP announced the completion of its acquisition of SmartRecruiters in September 2025. SmartRecruiters, Inc. is the sole shareholder of SmartRecruiters GmbH, SmartRecruiters Ltd and SmartRecruiters SARL.
+sources:
+  - url: https://www.smartrecruiters.com/legal/general-privacy-policy/
+    updated_at: 2027-01-01
+  - url: https://www.smartrecruiters.com/legal/subprocessors/
+    updated_at: 2027-01-01
+  - url: https://news.sap.com/2025/09/sap-completes-smartrecruiters-acquisition/
+    updated_at: 2027-01-01

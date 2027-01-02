@@ -1,0 +1,20 @@
+id: crashplan
+name: CrashPlan
+categories: [cloud-storage]
+types: [backup]
+kind: service
+operator: crashplan
+website: https://www.crashplan.com
+description: Backup and recovery service for endpoints, servers and SaaS applications.
+hosting: []
+dependencies: []
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: CrashPlan says data is encrypted in transit and at rest and that customers control the encryption keys and where data is stored. Storage countries are not stated in the cited sources.
+sources:
+  - url: https://www.crashplan.com/terms-conditions/
+    updated_at: 2027-01-01
+  - url: https://www.crashplan.com/resources/security-privacy-and-compliance/
+    updated_at: 2027-01-01

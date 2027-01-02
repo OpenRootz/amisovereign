@@ -1,0 +1,20 @@
+id: kayako
+name: Kayako
+categories: [support]
+types: [help-desk]
+kind: service
+operator: kayako
+website: https://www.kayako.com
+description: Help desk and customer service software.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Per Wikipedia the company behind it is Kayako Ltd. A storage location is not stated in the cited sources."
+sources:
+  - url: https://en.wikipedia.org/wiki/Kayako
+    updated_at: 2027-01-02
+  - url: https://www.prnewswire.com/news-releases/kayako-acquired-by-esw-capital-300613886.html
+    updated_at: 2027-01-02

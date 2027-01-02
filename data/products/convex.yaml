@@ -1,0 +1,53 @@
+id: convex
+name: Convex
+categories: [cloud]
+types: [app-database]
+kind: service
+operator: convex
+website: https://www.convex.dev
+description: Backend platform with a reactive database and server functions for web and mobile apps.
+hosting: [US, IE, CA, AU]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.convex.dev/legal/documents/subprocessors.html
+        updated_at: 2027-01-01
+      - url: https://www.convex.dev/security
+        updated_at: 2027-01-01
+  - org: datadog
+    role: other
+    data: metadata
+    notes: Infrastructure observability.
+    sources: [{ url: https://www.convex.dev/legal/documents/subprocessors.html, updated_at: 2027-01-01 }]
+  - org: functional-software
+    role: other
+    data: metadata
+    notes: Sentry, infrastructure observability.
+    sources: [{ url: https://www.convex.dev/legal/documents/subprocessors.html, updated_at: 2027-01-01 }]
+  - org: resend
+    role: email-delivery
+    data: metadata
+    sources: [{ url: https://www.convex.dev/legal/documents/subprocessors.html, updated_at: 2027-01-01 }]
+  - org: google
+    role: other
+    data: metadata
+    notes: Email and office applications.
+    sources: [{ url: https://www.convex.dev/legal/documents/subprocessors.html, updated_at: 2027-01-01 }]
+encryption: at-rest
+open_source: none
+license: FSL-1.1-Apache-2.0
+self_hostable: true
+data_export: open-format
+notes: The backend source is published under the Functional Source License, which converts to Apache 2.0 after two years, and a self-hosted version is available. Data can be exported as a ZIP file.
+sources:
+  - url: https://docs.convex.dev/production/regions
+    updated_at: 2027-01-01
+  - url: https://www.convex.dev/security
+    updated_at: 2027-01-01
+  - url: https://github.com/get-convex/convex-backend
+    updated_at: 2027-01-01
+  - url: https://docs.convex.dev/database/import-export/export
+    updated_at: 2027-01-01

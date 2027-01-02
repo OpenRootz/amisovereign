@@ -1,0 +1,21 @@
+id: impact
+name: impact.com
+brands: [Impact, Impact Radius]
+categories: [advertising]
+types: [affiliate]
+kind: service
+operator: impact
+website: https://impact.com
+description: Platform for managing affiliate, influencer and other marketing partnerships.
+hosting: [US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy states that servers are located in data centres in the United States and other jurisdictions where the company does business; those others are not named.
+sources:
+  - url: https://impact.com/privacy-policy/
+    updated_at: 2027-01-01
+  - url: https://impact.com/terms-of-use/
+    updated_at: 2027-01-01

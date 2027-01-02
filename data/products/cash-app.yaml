@@ -1,0 +1,20 @@
+id: cash-app
+name: Cash App
+categories: [banking, payments]
+types: [consumer-banking, payment-method]
+kind: service
+operator: block
+website: https://cash.app
+description: Block's app for sending money, card spending and saving in the United States.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://cash.app/us/en/legal/tos
+    updated_at: 2027-01-01
+  - url: https://cash.app/us/en/legal/privacy
+    updated_at: 2027-01-01
+notes: Cash App is not itself a bank; account and card services are provided with partner banks such as Sutton Bank, Wells Fargo and The Bancorp Bank. The privacy notice names no storage location.

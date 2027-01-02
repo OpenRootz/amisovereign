@@ -1,0 +1,40 @@
+id: hoxhunt
+name: Hoxhunt
+categories: [privacy]
+types: [security-awareness]
+kind: service
+operator: hoxhunt
+website: https://hoxhunt.com
+description: Security awareness training platform with simulated phishing.
+hosting: []
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: "https://hoxhunt.com/legal/subprocessors", updated_at: 2027-01-01 }]
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://hoxhunt.com/legal/subprocessors", updated_at: 2027-01-01 }]
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources: [{ url: "https://hoxhunt.com/legal/subprocessors", updated_at: 2027-01-01 }]
+  - org: mongodb
+    role: hosting
+    data: content
+    sources: [{ url: "https://hoxhunt.com/legal/subprocessors", updated_at: 2027-01-01 }]
+  - org: zendesk
+    role: support
+    data: content
+    sources: [{ url: "https://hoxhunt.com/legal/subprocessors", updated_at: 2027-01-01 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Customers in the US and Canada contract with Hoxhunt Inc., customers in Germany with Hoxhunt GmbH, others with Hoxhunt Oy. The sub-processor list gives the EEA as the default processing location at Google Cloud, AWS and MongoDB, with the United States optional; it does not state a storage location.
+sources:
+  - url: https://hoxhunt.com/legal/terms
+    updated_at: 2027-01-01
+  - url: https://hoxhunt.com/legal/subprocessors
+    updated_at: 2027-01-01

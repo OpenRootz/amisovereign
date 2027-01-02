@@ -1,0 +1,22 @@
+id: replicate
+name: Replicate
+categories: [ai]
+types: [ai-model-api]
+kind: service
+operator: replicate
+website: https://replicate.com
+description: Cloudflare-owned platform for running and fine-tuning AI models through an API.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://replicate.com/terms
+    updated_at: 2027-01-01
+  - url: https://replicate.com/privacy
+    updated_at: 2027-01-01
+  - url: https://replicate.com/blog/replicate-cloudflare
+    updated_at: 2027-01-01
+notes: The privacy policy names no storage location or infrastructure provider. Replicate publishes the open-source Cog tool for packaging models, but the platform itself is not open source.

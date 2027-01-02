@@ -1,0 +1,20 @@
+id: binance
+name: Binance
+categories: [banking]
+types: [crypto-trading]
+kind: service
+operator: nest-exchange
+website: https://www.binance.com
+description: Cryptocurrency exchange.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://fxnewsgroup.com/forex-news/cryptocurrency/binance-updates-on-adgm-launch/
+    updated_at: 2027-01-01
+  - url: https://www.adgm.com/media/announcements/binance-becomes-first-crypto-exchange-to-secure-a-global-license-under-adgm-framework-setting-a-new-standard-in-digital-asset-regulation
+    updated_at: 2027-01-01
+notes: Since 5 January 2026 the Binance.com platform is provided by three companies licensed in the Abu Dhabi Global Market, Nest Exchange Limited (exchange), Nest Clearing and Custody Limited (clearing and custody) and Nest Trading Limited (broker-dealer). Storage location is not stated in the cited sources.

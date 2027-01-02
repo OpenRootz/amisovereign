@@ -1,0 +1,23 @@
+id: zoho-desk
+name: Zoho Desk
+categories: [support]
+types: [help-desk]
+kind: service
+operator: zoho-corporation
+website: https://www.zoho.com/desk/
+description: Help desk and customer support software by Zoho.
+hosting: [US, CA, IN, SG, NL, IE, GB, AU, CN, JP, SA, AE]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The countries are those of Zoho's company-wide data centre page, which says the data centre follows the country chosen at sign-up; availability per product is not stated."
+sources:
+  - url: https://www.zoho.com/terms.html
+    updated_at: 2027-01-02
+  - url: https://www.zoho.com/know-your-datacenter.html
+    updated_at: 2027-01-02
+  - url: https://www.zoho.com/desk/
+    updated_at: 2027-01-02

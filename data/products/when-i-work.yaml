@@ -1,0 +1,24 @@
+id: when-i-work
+name: When I Work
+categories: [hr]
+types: [shift-planning]
+kind: service
+operator: wheniwork
+website: https://wheniwork.com
+description: Employee scheduling, time tracking and team messaging software for shift-based workplaces.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: "https://wheniwork.com/security", updated_at: 2027-01-01 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Primary data centres are in the United States; data may also be processed where affiliates or service providers have facilities.
+sources:
+  - url: https://wheniwork.com/privacy
+    updated_at: 2027-01-01
+  - url: https://wheniwork.com/security
+    updated_at: 2027-01-01

@@ -1,0 +1,28 @@
+id: drift
+name: Drift
+categories: [support]
+types: [live-chat]
+kind: service
+operator: drift
+website: https://www.drift.com
+description: Conversational marketing chat platform, being retired by its maker Salesloft.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+maintenance:
+  status: ending
+  end_date: "2027-01-31"
+  sources:
+    - url: https://help.salesloft.com/s/article/Drift-Sunset-FAQ
+      updated_at: 2027-01-02
+self_hostable: false
+data_export: unknown
+notes: "Salesloft retires Drift on 31 January 2027 and refers existing customers to 1mind. A storage location is not stated in the cited sources."
+sources:
+  - url: https://www.salesloft.com/legal/drift/terms-of-service
+    updated_at: 2027-01-02
+  - url: https://help.salesloft.com/s/article/Drift-Sunset-FAQ
+    updated_at: 2027-01-02
+  - url: https://www.salesloft.com/company/newsroom/1-mind-partnership
+    updated_at: 2027-01-02

@@ -1,0 +1,13 @@
+id: spamexperts
+name: SpamExperts B.V.
+country: NL
+kind: company
+website: https://www.spamexperts.com
+owners:
+  - { org: n-able, share: "majority (stake not stated)" }
+notes: "Founded in 2005 and based in Amsterdam; acquired in 2017 by SolarWinds MSP, which became N-able in 2021."
+sources:
+  - url: https://www.spamexperts.com/about-us
+    updated_at: 2027-01-01
+  - url: https://www.generation-nt.com/communiques-presse/solarwinds-msp-acquires-spamexperts-to-enhance-its-growing-product-1945466
+    updated_at: 2027-01-01

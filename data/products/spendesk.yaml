@@ -1,0 +1,28 @@
+id: spendesk
+name: Spendesk
+categories: [accounting]
+types: [expense-management]
+kind: service
+operator: spendesk
+website: https://www.spendesk.com
+description: Expense and spend management platform for businesses.
+hosting: [EU]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.spendesk.com/spendesk-security/
+        updated_at: 2027-01-01
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy states that personal data is hosted on servers within the European Union. Payment services are provided with the affiliated Spendesk Financial Services SAS.
+sources:
+  - url: https://www.spendesk.com/legals/terms/
+    updated_at: 2027-01-01
+  - url: https://www.spendesk.com/legals/privacy/
+    updated_at: 2027-01-01
+  - url: https://www.spendesk.com/spendesk-security/
+    updated_at: 2027-01-01

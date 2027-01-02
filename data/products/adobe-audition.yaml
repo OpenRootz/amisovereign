@@ -1,0 +1,28 @@
+id: adobe-audition
+name: Adobe Audition
+categories: [media-software]
+types: [audio-editor]
+kind: software
+operator: adobe
+website: https://www.adobe.com/products/audition.html
+description: Desktop audio workstation for multitrack, waveform and spectral editing, mixing, restoration and podcast production.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://helpx.adobe.com/audition/using/whats-new.html
+      updated_at: 2027-01-01
+notes: "Desktop application for Windows and macOS; the system requirements page states that an internet connection, Adobe ID and acceptance of the licence agreement are required to activate and use it. The product page describes multitrack, waveform and spectral display editing, audio restoration, podcast production and the Remix feature, and its integration with Adobe Premiere. No cloud storage locations are stated for this app in the cited sources."
+sources:
+  - url: https://www.adobe.com/products/audition.html
+    updated_at: 2027-01-01
+  - url: https://helpx.adobe.com/audition/system-requirements.html
+    updated_at: 2027-01-01
+  - url: https://www.adobe.com/privacy/policy.html
+    updated_at: 2027-01-01

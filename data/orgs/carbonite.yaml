@@ -1,0 +1,14 @@
+id: carbonite
+name: Carbonite, LLC
+aliases: ["Carbonite, Inc."]
+country: US
+kind: company
+owners:
+  - { org: opentext, share: "majority (stake not stated)" }
+website: https://www.carbonite.com
+notes: Based in Boston and acquired by OpenText in 2019. OpenText agreed in December 2026 to sell Carbonite to Securonix; the sale had not been reported as completed.
+sources:
+  - url: https://www.carbonite.com/terms-of-use/product-terms-of-service/
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/Carbonite_(online_backup)
+    updated_at: 2027-01-01

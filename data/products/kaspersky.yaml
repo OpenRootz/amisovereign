@@ -1,0 +1,23 @@
+id: kaspersky
+name: Kaspersky
+categories: [vpn]
+types: [consumer-antivirus]
+kind: software
+operator: kaspersky-lab
+website: https://www.kaspersky.com
+description: Antivirus and internet security software.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+license: Proprietary
+self_hostable: false
+data_export: unknown
+notes: Kaspersky says threat-related data from users in Europe, North and Latin America, the Middle East and parts of Asia-Pacific is processed and stored in Switzerland. The United States banned sales from 20 July 2024 and software updates from 29 September 2024.
+sources:
+  - url: https://www.kaspersky.com/products-and-services-privacy-policy
+    updated_at: 2027-01-01
+  - url: https://www.kaspersky.com/transparency-center
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/Kaspersky_Lab
+    updated_at: 2027-01-01

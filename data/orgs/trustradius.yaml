@@ -1,0 +1,15 @@
+id: trustradius
+name: T-Radius Holdings, Inc.
+aliases: [TrustRadius]
+country: US
+kind: company
+owners:
+  - org: hg-insights
+    share: "majority (stake not stated)"
+website: https://www.trustradius.com
+notes: Trades as TrustRadius. US subsidiary of HG Insights, which announced the acquisition in June 2025.
+sources:
+  - url: https://hginsights.com/privacy-page/
+    updated_at: 2027-01-01
+  - url: https://hginsights.com/news/press-release-hg-insights-acquires-trustradius/
+    updated_at: 2027-01-01

@@ -1,0 +1,27 @@
+id: bugzilla
+name: Bugzilla
+categories: [project-management]
+types: [issue-tracking]
+kind: software
+operator: zarro-boogs
+website: https://www.bugzilla.org
+description: Open-source web-based bug tracking system that you install and run yourself.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MPL-2.0
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2024-09"
+  sources:
+    - url: https://www.bugzilla.org/blog/
+      updated_at: 2027-01-01
+notes: The project is managed by Zarro Boogs Corporation and uses the Bugzilla trademarks under licence from the Mozilla Foundation.
+sources:
+  - url: https://www.bugzilla.org/about/
+    updated_at: 2027-01-01
+  - url: https://www.bugzilla.org/download/
+    updated_at: 2027-01-01

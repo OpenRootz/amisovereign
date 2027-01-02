@@ -1,0 +1,13 @@
+id: hubstaff
+name: Netsoft Holdings, LLC
+country: US
+kind: company
+owners:
+  - { org: westview-capital-partners, share: "minority", control: false }
+website: https://hubstaff.com
+notes: "Does business as Hubstaff. WestView Capital Partners made a growth investment in 2023 and lists its stake as minority."
+sources:
+  - url: https://hubstaff.com/privacy
+    updated_at: 2027-01-01
+  - url: https://wvcapital.com/portfolio/hubstaff/
+    updated_at: 2027-01-01

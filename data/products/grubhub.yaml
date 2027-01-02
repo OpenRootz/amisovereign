@@ -1,0 +1,18 @@
+id: grubhub
+name: Grubhub
+categories: [hospitality]
+types: [food-delivery]
+kind: service
+operator: grubhub
+website: https://www.grubhub.com
+description: Online and mobile platform for ordering food from restaurants for delivery or pickup.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Storage locations and infrastructure providers are not stated in the cited sources.
+sources:
+  - url: https://www.grubhub.com/legal/privacy-policy
+    updated_at: 2027-01-01

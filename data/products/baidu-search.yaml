@@ -1,0 +1,18 @@
+id: baidu-search
+name: Baidu Search
+categories: [search]
+types: [web-search]
+kind: service
+operator: beijing-baidu-netcom
+website: https://www.baidu.com
+description: Web search engine by Baidu, used mainly in China.
+hosting: [CN]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The Baidu privacy policy names Beijing Baidu Netcom Science Technology Co., Ltd. and says personal information is generally stored within the People's Republic of China, with transfers abroad where a product or service involves them."
+sources:
+  - url: https://privacy.baidu.com/policy
+    updated_at: 2027-01-01

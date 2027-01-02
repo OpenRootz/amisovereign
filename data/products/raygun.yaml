@@ -1,0 +1,32 @@
+id: raygun
+name: Raygun
+categories: [monitoring]
+types: [error-tracking]
+kind: service
+operator: raygun
+website: https://raygun.com
+description: "Crash reporting, real user and application performance monitoring service."
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://raygun.com/gdpr
+        updated_at: 2027-01-01
+      - url: https://raygun.com/security
+        updated_at: 2027-01-01
+encryption: transport
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The GDPR page says all Raygun data is stored in the AWS US-EAST-1 region."
+sources:
+  - url: https://raygun.com/terms
+    updated_at: 2027-01-01
+  - url: https://raygun.com/privacy
+    updated_at: 2027-01-01
+  - url: https://raygun.com/gdpr
+    updated_at: 2027-01-01
+  - url: https://raygun.com/security
+    updated_at: 2027-01-01

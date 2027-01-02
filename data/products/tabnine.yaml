@@ -1,0 +1,20 @@
+id: tabnine
+name: Tabnine
+categories: [developer]
+types: [ai-coding-agent]
+kind: service
+operator: tabnine
+website: https://www.tabnine.com
+description: AI coding assistant, offered as a hosted service or as a private installation run by the customer.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Customers can use Tabnine's hosted service or, on some enterprise plans, host the server in their own cloud network or on premises. The cited sources name no storage country."
+sources:
+  - url: https://docs.tabnine.com/main/welcome/readme/architecture
+    updated_at: 2027-01-01
+  - url: https://be.tricentis.com/media-assets/pdf/legal-tabnine-privacy-policy.pdf
+    updated_at: 2027-01-01

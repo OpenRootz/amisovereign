@@ -1,0 +1,58 @@
+id: github-copilot
+name: GitHub Copilot
+categories: [developer]
+types: [ai-coding-agent]
+kind: service
+operator: github
+website: https://github.com/features/copilot
+description: GitHub's AI coding assistant and agent for IDEs, the command line and the web.
+hosting: [US]
+dependencies:
+  - org: microsoft
+    role: hosting
+    data: content
+    sources:
+      - url: https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors
+        updated_at: 2027-01-01
+  - org: aws
+    role: ai
+    data: content
+    notes: Hosts Anthropic models.
+    sources:
+      - url: https://docs.github.com/en/copilot/reference/ai-models/model-hosting
+        updated_at: 2027-01-01
+  - org: google
+    role: ai
+    data: content
+    notes: Hosts Gemini and Anthropic models.
+    sources:
+      - url: https://docs.github.com/en/copilot/reference/ai-models/model-hosting
+        updated_at: 2027-01-01
+  - org: openai
+    role: ai
+    data: content
+    sources:
+      - url: https://docs.github.com/en/copilot/reference/ai-models/model-hosting
+        updated_at: 2027-01-01
+  - org: anthropic
+    role: ai
+    data: content
+    sources:
+      - url: https://docs.github.com/en/copilot/reference/ai-models/model-hosting
+        updated_at: 2027-01-01
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "GitHub's privacy statement says personal data is stored and processed in several places, including the user's local region and the United States. Models can also be run locally with the user's own setup (bring your own key). The Copilot Chat extension for VS Code is MIT-licensed."
+sources:
+  - url: https://github.com/features/copilot
+    updated_at: 2027-01-01
+  - url: https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement
+    updated_at: 2027-01-01
+  - url: https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors
+    updated_at: 2027-01-01
+  - url: https://docs.github.com/en/copilot/reference/ai-models/model-hosting
+    updated_at: 2027-01-01
+  - url: https://code.visualstudio.com/docs/supporting/faq
+    updated_at: 2027-01-01

@@ -1,0 +1,15 @@
+id: zerossl
+name: ZeroSSL GmbH
+country: AT
+kind: company
+owners:
+  - { org: vista-equity-partners, share: "majority (stake not stated)" }
+website: https://zerossl.com
+notes: Registered in Vienna. HID acquired ZeroSSL in January 2024. ASSA ABLOY later sold HID's PKI business, which includes ZeroSSL, to Vista Equity Partners and reported the sale as completed in December 2026.
+sources:
+  - url: https://zerossl.com/legal/privacy
+    updated_at: 2027-01-01
+  - url: https://www.securityinfowatch.com/cybersecurity/news/55413004/assa-abloy-to-sell-hids-pki-business-to-vista-equity-partners
+    updated_at: 2027-01-01
+  - url: https://www.biometricupdate.com/202612/assa-abloy-completes-hids-pki-sale-increases-stake-in-swiftconnect
+    updated_at: 2027-01-01

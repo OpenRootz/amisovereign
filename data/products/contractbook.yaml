@@ -1,0 +1,52 @@
+id: contractbook
+name: Contractbook
+categories: [e-signature]
+types: [contract-management]
+kind: service
+operator: contractbook
+website: https://contractbook.com
+description: Contract management platform for creating, signing and storing contracts, part of Scrive.
+hosting: [EU]
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://contractbook.com/legal/subprocessors
+        updated_at: 2027-01-01
+  - org: microsoft
+    role: ai
+    data: content
+    sources:
+      - url: https://contractbook.com/legal/subprocessors
+        updated_at: 2027-01-01
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources:
+      - url: https://contractbook.com/legal/subprocessors
+        updated_at: 2027-01-01
+  - org: twilio
+    role: email-delivery
+    data: content
+    sources:
+      - url: https://contractbook.com/legal/subprocessors
+        updated_at: 2027-01-01
+  - org: scrive-ab
+    role: support
+    data: content
+    sources:
+      - url: https://contractbook.com/legal/subprocessors
+        updated_at: 2027-01-01
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The sub-processor list says Google Cloud Platform stores and hosts platform data, with data location EU, and that Microsoft Azure hosts the language model used for AI features. Notification email goes through SendGrid, part of Twilio."
+sources:
+  - url: https://contractbook.com/legal/terms
+    updated_at: 2027-01-01
+  - url: https://contractbook.com/legal/privacy-policy
+    updated_at: 2027-01-01
+  - url: https://contractbook.com/legal/subprocessors
+    updated_at: 2027-01-01

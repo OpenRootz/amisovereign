@@ -1,0 +1,13 @@
+id: capsulecrm
+name: Zestia Limited
+country: GB
+kind: company
+website: https://capsulecrm.com
+owners:
+  - { org: bidco-koru, share: "75% or more" }
+notes: "Registered in England (No. 06418281), with its registered office in Manchester. Offers the Capsule CRM service."
+sources:
+  - url: https://capsulecrm.com/terms/
+    updated_at: 2027-01-01
+  - url: https://find-and-update.company-information.service.gov.uk/company/06418281/persons-with-significant-control
+    updated_at: 2027-01-01

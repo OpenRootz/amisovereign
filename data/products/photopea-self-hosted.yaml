@@ -1,0 +1,24 @@
+id: photopea-self-hosted
+name: Photopea Self-Hosted
+categories: [design]
+types: [graphic-design]
+kind: software
+website: https://www.photopea.com
+description: Self-hosted package of the complete Photopea editor, running on the customer's own server with no server-side technologies.
+hosting: []
+related: [photopea]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: open-format
+notes: "The API accounts page documents a self-hosted package with the complete editor (an HTML file, a CSS file and several JS files, around 2 MB in total) that runs on the customer's own server, needs no server-side technologies and can run in a local network without internet access. The GitHub repository states that Photopea is not fully open-source. The editor's API documentation states that some features (Magic Replace, Remove BG) are done by the third party Dezgo and can be configured with a Dezgo API key. No legal entity is named in the cited sources. Files can be saved in many formats (PSD, PNG, JPG, SVG, PDF and others)."
+sources:
+  - url: https://www.photopea.com/api/accounts
+    updated_at: 2027-01-01
+  - url: https://www.photopea.com/api
+    updated_at: 2027-01-01
+  - url: https://www.photopea.com/
+    updated_at: 2027-01-01
+  - url: https://github.com/photopea/photopea
+    updated_at: 2027-01-01

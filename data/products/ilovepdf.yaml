@@ -1,0 +1,42 @@
+id: ilovepdf
+name: iLovePDF
+categories: [office]
+types: [pdf-tools]
+kind: service
+operator: ilovepdf
+website: https://www.ilovepdf.com
+description: Online PDF tools for merging, splitting, converting and signing PDFs.
+hosting: []
+dependencies:
+  - org: hetzner
+    role: hosting
+    data: content
+    sources: [{ url: https://www.ilovepdf.com/help/privacy/subprocessors, updated_at: 2027-01-02 }]
+  - org: ovhcloud
+    role: hosting
+    data: content
+    sources: [{ url: https://www.ilovepdf.com/help/privacy/subprocessors, updated_at: 2027-01-02 }]
+  - org: cloudscale-ch
+    role: hosting
+    data: content
+    sources: [{ url: https://www.ilovepdf.com/help/privacy/subprocessors, updated_at: 2027-01-02 }]
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources: [{ url: https://www.ilovepdf.com/help/privacy/subprocessors, updated_at: 2027-01-02 }]
+  - org: openai
+    role: ai
+    data: content
+    sources: [{ url: https://www.ilovepdf.com/help/privacy/subprocessors, updated_at: 2027-01-02 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: The security page says files go to iLovePDF's servers in the European Economic Area by default, that users outside it may be processed closer to them, and that files are deleted within two hours, except signed documents, which are kept for five years. No storage country for those or for account data is stated.
+sources:
+  - url: https://www.ilovepdf.com/help/security
+    updated_at: 2027-01-02
+  - url: https://www.ilovepdf.com/help/privacy/subprocessors
+    updated_at: 2027-01-02
+  - url: https://www.ilovepdf.com/help/privacy
+    updated_at: 2027-01-02

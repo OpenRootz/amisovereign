@@ -1,0 +1,27 @@
+id: keynote
+name: Apple Keynote
+brands: [Keynote]
+categories: [design]
+types: [presentations]
+kind: software
+operator: apple
+website: https://www.apple.com/keynote/
+description: Presentation app by Apple for Mac, iPad, iPhone and Apple Vision Pro.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: open-format
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://apps.apple.com/us/app/keynote-design-presentations/id361285480
+      updated_at: 2027-01-01
+notes: "Presentations can be exported to PowerPoint, PDF and other formats. Sharing and collaboration use iCloud or Box."
+sources:
+  - url: https://apps.apple.com/us/app/keynote-design-presentations/id361285480
+    updated_at: 2027-01-01
+  - url: https://support.apple.com/keynote
+    updated_at: 2027-01-01

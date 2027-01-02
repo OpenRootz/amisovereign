@@ -1,0 +1,29 @@
+id: prometheus
+name: Prometheus
+categories: [monitoring]
+types: [observability]
+kind: software
+operator: cloud-native-computing-foundation
+website: https://prometheus.io
+description: "Open-source monitoring and alerting toolkit with a time series database."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: Apache-2.0
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/prometheus/prometheus/releases/tag/v3.17.0
+      updated_at: 2027-01-01
+notes: "A Cloud Native Computing Foundation graduated project; The Linux Foundation holds the trademarks."
+sources:
+  - url: https://prometheus.io
+    updated_at: 2027-01-01
+  - url: https://prometheus.io/governance/
+    updated_at: 2027-01-01
+  - url: https://github.com/prometheus/prometheus
+    updated_at: 2027-01-01

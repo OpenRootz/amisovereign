@@ -1,0 +1,32 @@
+id: keepass
+name: KeePass
+brands: [KeePass Password Safe]
+categories: [passwords]
+types: [password-manager]
+kind: software
+website: https://keepass.info/
+description: Free open-source password manager for Windows that stores passwords in an encrypted offline database file.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: GPL-2.0-or-later
+self_hostable: true
+data_export: unknown
+related: [keepassxc]
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://keepass.info/
+      updated_at: 2027-01-01
+notes: "The developer named on keepass.info is an individual; no company or other legal entity is named. KeePass runs fully offline on the user's own device. keepass.info lists a large third-party plugin and extension ecosystem, including backup, SFTP/SCP synchronisation and cloud storage support."
+sources:
+  - url: https://keepass.info/download.html
+    updated_at: 2027-01-01
+  - url: https://keepass.info/features.html
+    updated_at: 2027-01-01
+  - url: https://keepass.info/help/v2/license.html
+    updated_at: 2027-01-01
+  - url: https://keepass.info/plugins.html
+    updated_at: 2027-01-01

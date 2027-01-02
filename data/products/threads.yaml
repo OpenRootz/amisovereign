@@ -1,0 +1,20 @@
+id: threads
+name: Threads
+categories: [social]
+types: [social-network]
+kind: service
+operator: meta-platforms
+website: https://www.threads.com
+description: Text-based social network by Meta, tied to Instagram accounts.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Public accounts can be shared with the fediverse. A storage location is not stated in the cited sources."
+sources:
+  - url: https://en.wikipedia.org/wiki/Threads_(social_network)
+    updated_at: 2027-01-02
+  - url: https://about.fb.com/news/2023/07/introducing-threads-new-app-text-sharing/
+    updated_at: 2027-01-02

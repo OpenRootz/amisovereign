@@ -1,0 +1,23 @@
+id: google-forms
+name: Google Forms
+categories: [forms]
+types: [form-builder, survey]
+kind: service
+operator: google
+website: https://workspace.google.com/products/forms/
+description: Online form and survey builder from Google, part of Google Workspace.
+hosting: [US, EU]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Data regions (US or Europe) cover Forms text, images and responses on supported Google Workspace editions only; other accounts have no region choice. Users in the EEA and Switzerland are served by Google Ireland Limited."
+sources:
+  - url: https://knowledge.workspace.google.com/admin/compliance/data-covered-by-data-regions
+    updated_at: 2027-01-01
+  - url: https://knowledge.workspace.google.com/admin/compliance/choose-a-geographic-location-for-your-data
+    updated_at: 2027-01-01
+  - url: https://policies.google.com/terms
+    updated_at: 2027-01-01

@@ -1,0 +1,18 @@
+id: kling-ai
+name: Kling AI Pte. Ltd.
+country: SG
+kind: company
+website: https://kling.ai
+owners:
+  - org: kuaishou
+    share: "presumed majority (Kuaishou keeps about 68% of the Kling AI business after its 2026 funding round)"
+    certainty: presumed
+    sources:
+      - url: https://thenextweb.com/news/kling-ai-2-billion-kuaishou-spinoff-video
+        updated_at: 2027-01-01
+sources:
+  - url: https://kling.ai/docs/privacy-policy
+    updated_at: 2027-01-01
+  - url: https://thenextweb.com/news/kling-ai-2-billion-kuaishou-spinoff-video
+    updated_at: 2027-01-01
+notes: In 2026 Kuaishou spun off its Kling AI business and raised outside funding for it. The cited report on the spin-off does not name the Singapore company.

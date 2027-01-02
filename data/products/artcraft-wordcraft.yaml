@@ -1,0 +1,32 @@
+id: artcraft-wordcraft
+name: WordCraft
+categories: [office]
+kind: software
+operator: learning-machines
+website: https://getartcraft.com/apps/wordcraft
+description: Open-source word processor written in pure Rust that reads and writes .docx files, with styles, track changes, references, mail merge and offline spelling and grammar.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: "MIT OR Apache-2.0"
+self_hostable: true
+data_export: open-format
+maintenance:
+  status: active
+  last_update: "2027-01"
+  sources:
+    - url: https://github.com/storytold/wordcraft/releases/tag/v0.22.0-nightly.20270101.53104191538.1.gfe0abc2444c1
+      updated_at: 2027-01-01
+notes: "The desktop privacy policy in the repository states that it describes the WordCraft desktop app distributed by Learning Machines LLC. That policy states that documents are processed locally, no account is required for local editing, and documents and local diagnostic logs are not automatically uploaded; it also states that stable builds with update checks enabled contact a signed release catalog on getartcraft.com, falling back to GitHub release information, and that these requests can expose the IP address and an app-identifying user-agent to the server contacted, and that optional language-pack and font downloads are fetched from GitHub. The apps page states that every Crafting App runs locally on the user's own files with no cloud round-trips. The app page offers standalone installers for macOS, Windows and Linux and a WebAssembly web build to host yourself. The repository README states WordCraft is dual-licensed under MIT or Apache-2.0 at your option."
+sources:
+  - url: https://getartcraft.com/apps/wordcraft
+    updated_at: 2027-01-01
+  - url: https://getartcraft.com/apps
+    updated_at: 2027-01-01
+  - url: https://github.com/storytold/wordcraft
+    updated_at: 2027-01-01
+  - url: https://github.com/storytold/wordcraft/blob/main/PRIVACY.md
+    updated_at: 2027-01-01
+  - url: https://github.com/storytold/wordcraft/releases/tag/v0.22.0
+    updated_at: 2027-01-01

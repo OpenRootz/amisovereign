@@ -1,0 +1,34 @@
+id: opera
+name: Opera
+categories: [devices]
+types: [web-browser]
+kind: software
+operator: opera-norway-as
+website: https://www.opera.com
+description: Web browser from Opera with built-in VPN and AI chat features.
+hosting: []
+dependencies:
+  - org: openai
+    role: ai
+    data: content
+    notes: Answers prompts sent to the built-in AI chat.
+    sources:
+      - url: https://www.opera.com/legal/privacy
+        updated_at: 2027-01-01
+  - org: google
+    role: ai
+    data: content
+    notes: Answers prompts sent to the built-in AI chat; Safe Browsing lists check visited domains.
+    sources:
+      - url: https://www.opera.com/legal/privacy
+        updated_at: 2027-01-01
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: "Google is the default search engine in most cases. AI chat history is stored on Opera's servers; the privacy statement names no storage country."
+sources:
+  - url: https://www.opera.com/legal/privacy
+    updated_at: 2027-01-01
+  - url: https://www.opera.com/legal/eula-computers
+    updated_at: 2027-01-01

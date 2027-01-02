@@ -77,6 +77,8 @@ categories:
   - { id: passwords, group: personal, name: "Password managers", description: "Password managers and authenticator apps." }
   - { id: vpn, group: personal, name: "VPN & antivirus", description: "VPNs, antivirus, firewalls and ad blockers for your own devices." }
   - { id: email-client, group: personal, name: "Email clients", description: "Apps you read email with. Your provider’s exposure still applies." }
+  - { id: smart-home, group: personal, name: "Smart home", description: "Platforms and hubs that connect and automate devices at home." }
+  - { id: media-software, group: personal, name: "Media players & editors", description: "Media players and audio and video editors you run on your own devices." }
   - { id: healthcare, group: industry, name: "Healthcare", description: "Electronic medical records, practice management and virtual care." }
   - { id: legal, group: industry, name: "Legal", description: "Practice management, legal research, e-discovery and board portals." }
   - { id: education, group: industry, name: "Education", description: "Learning management, student information systems and classroom tools." }

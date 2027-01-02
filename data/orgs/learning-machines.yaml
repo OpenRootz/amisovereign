@@ -1,0 +1,28 @@
+id: learning-machines
+name: "Learning Machines, Inc"
+aliases: [Learning Machines, Learning Machines LLC, Learning Machines Inc, Storyteller, Storyteller.ai, ArtCraft]
+country: US
+kind: company
+website: https://getartcraft.com
+notes: "Publisher of ArtCraft, formerly Storyteller. The legal name Learning Machines, Inc is presumed: the storyteller.ai terms of use and the Windows code-signing certificate for official releases name it, while PhotoCraft's Windows installer, the WordCraft desktop privacy policy and the macOS signing identity name Learning Machines LLC. The Georgia company register lists that LLC (control number 20110898, formed on 13 July 2020) with the status 'Converted' and 2022 as its last annual registration year; no register entry for the Inc is among the cited sources. Per Wikidata and Pebblebed's portfolio page the company was founded in 2022; Pebblebed invested in 2023. No controlling owner is stated in the cited sources."
+sources:
+  - url: https://ecorp.sos.ga.gov/BusinessSearch
+    updated_at: 2027-01-02
+  - url: https://github.com/storytold/photocraft/blob/main/packaging/windows/photocraft.wxs
+    updated_at: 2027-01-01
+  - url: https://github.com/storytold/wordcraft/blob/main/PRIVACY.md
+    updated_at: 2027-01-01
+  - url: https://github.com/storytold/photocraft/blob/main/packaging/nightly-release-tests.py
+    updated_at: 2027-01-01
+  - url: https://github.com/storytold/artcraft/blob/main/.github/workflows/artcraft-macos-publish.yml
+    updated_at: 2027-01-01
+  - url: https://github.com/storytold/artcraft-services
+    updated_at: 2027-01-01
+  - url: https://storyteller.ai/terms
+    updated_at: 2027-01-01
+  - url: https://pebblebed.com/portfolio/artcraft
+    updated_at: 2027-01-01
+  - url: https://www.wikidata.org/wiki/Q141674505
+    updated_at: 2027-01-01
+  - url: https://getartcraft.com/support
+    updated_at: 2027-01-01

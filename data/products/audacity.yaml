@@ -1,0 +1,35 @@
+id: audacity
+name: Audacity
+categories: [media-software]
+types: [audio-editor]
+kind: software
+operator: musecy-sm-ltd
+website: https://www.audacityteam.org
+description: Free and open source cross-platform audio editor and recorder.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: GPL-3.0
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-11"
+  sources:
+    - url: https://github.com/audacity/audacity/releases/tag/Audacity-4.0.2
+      updated_at: 2027-01-01
+notes: "The Desktop Privacy Notice (last updated 23 December 2026) names MuseCY SM Ltd. of Limassol, Cyprus as data controller and states that no account is required to use the app. All network features are optional: update checking is on by default but can be disabled (it shares IP address, OS and Audacity version; the IP is anonymised immediately and only the first three octets are stored), error reporting is opt-in (IP address discarded), and UUID creation is opt-in (the UUID is stored on servers in the Netherlands and shared with Audio.com only if the user registers there). Update and error report data is deleted within 12 months. The site offers an optional cloud saving platform that uses an Audio.com account (cloud storage, sharing, AI-powered transcription) and OpenVINO AI plugins that run locally without an internet connection. MuseHub is described as the official distributor of Audacity plugins, with a 'Download without MuseHub' option. The repository LICENSE.txt states Audacity is released under GPLv3, with many individual source files under GPLv2 or later."
+sources:
+  - url: https://www.audacityteam.org/
+    updated_at: 2027-01-01
+  - url: https://www.audacityteam.org/legal/privacy-notice
+    updated_at: 2027-01-01
+  - url: https://www.audacityteam.org/cloud-saving
+    updated_at: 2027-01-01
+  - url: https://www.audacityteam.org/blog/openvino-mac
+    updated_at: 2027-01-01
+  - url: https://github.com/audacity/audacity
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/Audacity_(audio_editor)
+    updated_at: 2027-01-01

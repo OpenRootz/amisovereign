@@ -1,0 +1,45 @@
+id: cal-com
+name: Cal.com
+categories: [scheduling]
+types: [appointment-booking]
+kind: service
+operator: cal-com
+website: https://cal.com
+description: Online scheduling and appointment booking platform.
+hosting: [US, EU]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://trust.cal.com/subprocessors, updated_at: 2027-01-01 }]
+  - org: vercel
+    role: hosting
+    data: content
+    sources: [{ url: https://trust.cal.com/subprocessors, updated_at: 2027-01-01 }]
+  - org: cloudflare
+    role: cdn
+    data: content
+    sources: [{ url: https://trust.cal.com/subprocessors, updated_at: 2027-01-01 }]
+  - org: twilio
+    role: other
+    data: content
+    sources: [{ url: https://trust.cal.com/subprocessors, updated_at: 2027-01-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Cal.com has moved its production code to closed source and publishes a separate MIT-licensed community edition, Cal.diy, for self-hosting. The Cal.diy readme also mentions invitation-only on-premises enterprise access. European data residency (Cal.eu) is offered from the Organizations plan."
+sources:
+  - url: https://cal.com/terms
+    updated_at: 2027-01-01
+  - url: https://trust.cal.com/subprocessors
+    updated_at: 2027-01-01
+  - url: https://trust.cal.com
+    updated_at: 2027-01-01
+  - url: https://cal.com/europe
+    updated_at: 2027-01-01
+  - url: https://cal.com/blog/cal-com-goes-closed-source-why
+    updated_at: 2027-01-01
+  - url: https://github.com/calcom/cal.diy
+    updated_at: 2027-01-01

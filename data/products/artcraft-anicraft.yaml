@@ -1,0 +1,33 @@
+id: artcraft-anicraft
+name: AniCraft
+categories: [design]
+types: [graphic-design]
+kind: software
+operator: learning-machines
+website: https://getartcraft.com/apps/anicraft
+description: Open-source 2D vector animation app written in Rust, with tweens, symbols and scenes, .fla/.xfl document support, and an MCP server that exposes every action to an AI agent.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT OR Apache-2.0
+self_hostable: true
+data_export: open-format
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/storytold/anicraft/releases/tag/v0.4.0-nightly.20261231.52869001918.1.gf61d51f8d7e0
+      updated_at: 2027-01-01
+    - url: https://github.com/storytold/anicraft/releases/tag/v0.4.0
+      updated_at: 2027-01-01
+notes: "Native app written in Rust for macOS, Windows and Linux, with a WebAssembly web build offered to host yourself; the app page lists it as early alpha. Animation work runs locally; it opens .fla and .xfl documents and imports SVG, and exports PNG sequences, GIF, SVG frames, sprite sheets, Lottie, and WebM or MP4 through the user's own FFmpeg. Every action is an engine command exposed via a CLI, a JSON-lines channel and an MCP server for the user's own AI agent. Distributed via the ArtCraft Launcher or standalone installers; the GitHub repository states the licence as MIT OR Apache-2.0. The newest tagged build is a nightly pre-release from 2026-12-31; the newest stable release is v0.4.0 from 2026-12-30."
+sources:
+  - url: https://getartcraft.com/apps/anicraft
+    updated_at: 2027-01-01
+  - url: https://getartcraft.com/apps
+    updated_at: 2027-01-01
+  - url: https://github.com/storytold/anicraft
+    updated_at: 2027-01-01
+  - url: https://github.com/storytold/anicraft/releases/tag/v0.4.0
+    updated_at: 2027-01-01

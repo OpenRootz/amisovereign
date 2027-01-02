@@ -1,0 +1,20 @@
+id: breezy-hr
+name: Breezy HR
+categories: [recruiting]
+types: [applicant-tracking]
+kind: service
+operator: breezy-hr
+website: https://breezy.hr
+description: Applicant tracking and hiring software.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The terms say the service is controlled and operated from facilities in the United States. The privacy notice says the server location depends on the product and on what is agreed with the customer.
+sources:
+  - url: https://breezy.hr/privacy
+    updated_at: 2027-01-01
+  - url: https://breezy.hr/policies/terms
+    updated_at: 2027-01-01

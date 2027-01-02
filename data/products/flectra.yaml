@@ -1,0 +1,33 @@
+id: flectra
+name: Flectra
+categories: [erp, crm]
+types: [erp, crm]
+kind: software
+operator: flectrahq
+website: https://flectrahq.com
+description: Open-core ERP and CRM system with an LGPLv3 community edition and a proprietary professional edition, developed by FlectraHQ Inc.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: LGPL-3.0
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://gitlab.com/flectra-hq/flectra
+      updated_at: 2027-01-01
+notes: "The GitLab repository describes Flectra as an open-source ERP and CRM system, and the website presents it as open-source ERP and CRM software. The documentation states that the community edition is licensed under LGPLv3 and the professional edition under the proprietary Flectra Professional Edition License v1.0. The repository COPYRIGHT file attributes most files to Odoo S.A. (2004-2015), and the legal page links a statement titled Odoo vs Flectra Copyright Suit. Development continues on the 3.0 branch with commits in December 2026; the release notes present version 3.0 (Blue Wing)."
+sources:
+  - url: https://flectrahq.com/
+    updated_at: 2027-01-01
+  - url: https://doc.flectrahq.com/legal/licenses.html
+    updated_at: 2027-01-01
+  - url: https://flectrahq.com/compare-editions
+    updated_at: 2027-01-01
+  - url: https://flectrahq.com/flectra-release-note
+    updated_at: 2027-01-01
+  - url: https://flectrahq.com/legal
+    updated_at: 2027-01-01

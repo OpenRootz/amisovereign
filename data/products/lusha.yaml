@@ -1,0 +1,40 @@
+id: lusha
+name: Lusha
+categories: [crm]
+types: [sales-intelligence]
+kind: service
+operator: lusha
+website: https://www.lusha.com
+description: Sales intelligence service providing business contact and company data.
+hosting: [US]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://www.lusha.com/subprocessors/, updated_at: 2027-01-01 }]
+  - org: anthropic
+    role: ai
+    data: content
+    sources: [{ url: https://www.lusha.com/subprocessors/, updated_at: 2027-01-01 }]
+  - org: oracle
+    role: hosting
+    data: content
+    sources: [{ url: https://www.lusha.com/subprocessors/, updated_at: 2027-01-01 }]
+  - org: salesforce
+    role: other
+    data: metadata
+    sources: [{ url: https://www.lusha.com/subprocessors/, updated_at: 2027-01-01 }]
+  - org: intercom
+    role: support
+    data: metadata
+    sources: [{ url: https://www.lusha.com/subprocessors/, updated_at: 2027-01-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy notice says data is stored on Amazon Web Services in the United States; the sub-processor list gives Ireland as the location for Amazon Web Services. Lusha also compiles a business contact database about people."
+sources:
+  - url: https://www.lusha.com/legal/privacy-notice/
+    updated_at: 2027-01-01
+  - url: https://www.lusha.com/legal/transfer-impact-assessment/
+    updated_at: 2027-01-01

@@ -1,0 +1,26 @@
+id: flarum
+name: Flarum
+categories: [forums]
+types: [forum]
+kind: software
+operator: flarum
+website: https://flarum.org
+description: Open-source forum software written in PHP, governed by the Flarum Foundation.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/flarum/framework/releases
+      updated_at: 2027-01-01
+sources:
+  - url: https://flarum.org
+    updated_at: 2027-01-01
+  - url: https://flarum.org/foundation/about
+    updated_at: 2027-01-01

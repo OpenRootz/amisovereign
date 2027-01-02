@@ -1,0 +1,39 @@
+id: keeper
+name: Keeper
+categories: [passwords]
+types: [password-manager]
+kind: service
+operator: keeper-security
+website: https://www.keepersecurity.com
+description: Password manager and secrets vault from Keeper Security.
+hosting: [US, EU, AU, JP, CA]
+hosting_mode: customer-choice
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    notes: Vault data is stored as ciphertext in the region the customer chooses.
+    sources:
+      - { url: https://www.keepersecurity.com/legal/sub-processors/, updated_at: 2027-01-02 }
+      - { url: https://docs.keeper.io/enterprise-guide/keeper-encryption-model, updated_at: 2027-01-02 }
+  - org: salesforce
+    role: other
+    data: metadata
+    notes: Email and account licence information.
+    sources: [{ url: https://www.keepersecurity.com/legal/sub-processors/, updated_at: 2027-01-02 }]
+  - org: servicenow
+    role: support
+    data: metadata
+    sources: [{ url: https://www.keepersecurity.com/legal/sub-processors/, updated_at: 2027-01-02 }]
+encryption: zero-access
+open_source: none
+self_hostable: false
+data_export: open-format
+notes: Keeper's documentation lists AWS regions in the United States, Europe, Australia, Japan and Canada, plus separate government regions, and says customer data is isolated to the chosen region. The vault can be exported as CSV, JSON, PDF or KDBX.
+sources:
+  - url: https://docs.keeper.io/enterprise-guide/keeper-encryption-model
+    updated_at: 2027-01-02
+  - url: https://www.keepersecurity.com/legal/sub-processors/
+    updated_at: 2027-01-02
+  - url: https://docs.keeper.io/user-guides/export-and-reports/vault-export
+    updated_at: 2027-01-02

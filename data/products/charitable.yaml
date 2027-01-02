@@ -1,0 +1,22 @@
+id: charitable
+name: Charitable
+categories: [nonprofit]
+types: [donations]
+kind: software
+extends: [wordpress]
+operator: charitable
+website: https://www.wpcharitable.com
+description: WordPress plugin for donation forms and fundraising campaigns, with a paid Pro edition.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: GPL-2.0-or-later
+self_hostable: true
+data_export: open-format
+notes: The terms license the Charitable WordPress plugin under the GNU GPL version 2.0 or later. The free plugin is the Lite version of Charitable Pro. Donation details can be exported as CSV.
+sources:
+  - url: https://wordpress.org/plugins/charitable/
+    updated_at: 2027-01-01
+  - url: https://www.wpcharitable.com/legal/terms-and-conditions/
+    updated_at: 2027-01-01

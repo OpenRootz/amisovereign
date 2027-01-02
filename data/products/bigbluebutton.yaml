@@ -1,0 +1,28 @@
+id: bigbluebutton
+name: BigBlueButton
+categories: [video]
+types: [video-meetings]
+kind: software
+operator: bigbluebutton-inc
+website: https://bigbluebutton.org
+description: Open-source virtual classroom and web conferencing system with real-time sharing of audio, video and slides.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: LGPL-3.0
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/bigbluebutton/bigbluebutton/releases/tag/v4.0.8
+      updated_at: 2027-01-01
+sources:
+  - url: https://github.com/bigbluebutton/bigbluebutton
+    updated_at: 2027-01-01
+  - url: https://docs.bigbluebutton.org/support/faq/
+    updated_at: 2027-01-01
+  - url: https://bigbluebutton.org/trademark/
+    updated_at: 2027-01-01

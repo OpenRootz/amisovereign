@@ -1,0 +1,22 @@
+id: onfido
+name: Entrust Identity Verification
+brands: [Onfido]
+categories: [identity]
+types: [identity-verification]
+kind: service
+operator: onfido
+website: https://onfido.com
+description: Identity verification service that checks documents, biometrics and databases, formerly sold as Onfido.
+hosting: [IE, DE, US, CA]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The API documentation offers EU, US and Canada environments that store account data at rest in the region; EU data is stored in Ireland with backup storage in Germany.
+sources:
+  - url: https://documentation.identity.entrust.com/api/latest/
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/Onfido
+    updated_at: 2027-01-01

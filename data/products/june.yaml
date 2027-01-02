@@ -1,0 +1,26 @@
+id: june
+name: June
+categories: [analytics]
+types: [product-analytics]
+kind: service
+operator: june
+website: https://www.june.so
+description: Discontinued product and customer analytics service for B2B SaaS companies.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+maintenance:
+  status: discontinued
+  successor: amplitude
+  sources:
+    - url: https://www.june.so/
+      updated_at: 2027-01-01
+sources:
+  - url: https://www.june.so/
+    updated_at: 2027-01-01
+  - url: https://web.archive.org/web/20260120015159/https://help.june.so/en/articles/6823521-privacy-policy
+    updated_at: 2026-01-20
+notes: In August 2025 June announced that its team was joining Amplitude and that it was giving up the June product.

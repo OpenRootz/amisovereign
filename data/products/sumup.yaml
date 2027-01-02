@@ -1,0 +1,20 @@
+id: sumup
+name: SumUp
+categories: [payments, pos]
+types: [payment-gateway, card-terminals]
+kind: service
+operator: sumup
+website: https://www.sumup.com
+description: Card readers and payment services for merchants.
+hosting: [EEA]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy says personal data for the European business is stored within the European Economic Area and may be transferred to group companies and third parties in other countries.
+sources:
+  - url: https://www.sumup.com/en-gb/privacy/
+    updated_at: 2027-01-02
+  - url: https://www.sumup.com/en-ie/legal/
+    updated_at: 2027-01-02

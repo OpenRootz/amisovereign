@@ -1,0 +1,54 @@
+id: stadia-maps
+name: Stadia Maps
+categories: [maps]
+types: [maps-api]
+kind: service
+operator: stadia-maps
+website: https://stadiamaps.com
+description: Map tile, routing and geocoding APIs for applications.
+hosting: []
+dependencies:
+  - org: linode
+    role: hosting
+    data: content
+    sources:
+      - url: https://stadiamaps.com/legal/subprocessors/
+        updated_at: 2027-01-01
+  - org: fastmail-pty-ltd
+    role: other
+    data: content
+    sources:
+      - url: https://stadiamaps.com/legal/subprocessors/
+        updated_at: 2027-01-01
+  - org: help-scout
+    role: support
+    data: content
+    sources:
+      - url: https://stadiamaps.com/legal/subprocessors/
+        updated_at: 2027-01-01
+  - org: functional-software
+    role: other
+    data: metadata
+    sources:
+      - url: https://stadiamaps.com/legal/subprocessors/
+        updated_at: 2027-01-01
+  - org: grafana-labs
+    role: other
+    data: metadata
+    sources:
+      - url: https://stadiamaps.com/legal/subprocessors/
+        updated_at: 2027-01-01
+encryption: at-rest
+open_source: none
+self_hostable: true
+data_export: unknown
+notes: An on-premises version is offered. Akamai (Linode) is listed for cloud infrastructure with a global location; a storage location is not stated.
+sources:
+  - url: https://stadiamaps.com/terms-of-service/
+    updated_at: 2027-01-01
+  - url: https://stadiamaps.com/legal/subprocessors/
+    updated_at: 2027-01-01
+  - url: https://stadiamaps.com/legal/data-processing-addendum/
+    updated_at: 2027-01-01
+  - url: https://stadiamaps.com/products/on-prem-embedded/
+    updated_at: 2027-01-01

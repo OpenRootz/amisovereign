@@ -1,0 +1,18 @@
+id: deliveroo
+name: Deliveroo
+categories: [hospitality]
+types: [food-delivery]
+kind: service
+operator: deliveroo
+website: https://deliveroo.com
+description: Online delivery platform for food from restaurants and for groceries and other goods.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Storage locations and infrastructure providers are not stated in the cited sources.
+sources:
+  - url: https://en.wikipedia.org/wiki/Deliveroo
+    updated_at: 2027-01-01

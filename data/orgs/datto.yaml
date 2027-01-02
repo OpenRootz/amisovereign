@@ -1,0 +1,17 @@
+id: datto
+name: Datto, LLC
+country: US
+kind: company
+owners:
+  - org: kaseya
+    share: "majority (stake not stated)"
+    sources:
+      - url: https://en.wikipedia.org/wiki/Kaseya
+        updated_at: 2027-01-01
+website: https://www.datto.com
+notes: Kaseya acquired Datto in 2022. Datto was founded in Norwalk, Connecticut.
+sources:
+  - url: https://www.kaseya.com/legal/kaseya-privacy-statement/
+    updated_at: 2027-01-01
+  - url: "https://en.wikipedia.org/wiki/Datto_(company)"
+    updated_at: 2027-01-01

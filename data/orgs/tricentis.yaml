@@ -1,0 +1,24 @@
+id: tricentis
+name: Tricentis
+country: US
+kind: company
+owners:
+  - org: insight-partners
+    share: "presumed joint control (majority stake taken in 2017, equal board seats with GTCR)"
+    certainty: presumed
+    sources:
+      - url: https://www.tricentis.com/news/gtcr-makes-1-33-billion-investment-in-tricentis
+        updated_at: 2027-01-01
+  - org: gtcr
+    share: "presumed joint control (convertible preferred equity, equal board seats with Insight Partners)"
+    certainty: presumed
+    sources:
+      - url: https://www.tricentis.com/news/gtcr-makes-1-33-billion-investment-in-tricentis
+        updated_at: 2027-01-01
+      - url: https://www.gtcr.com/wp-content/uploads/2025/04/gtcr-tmt-2025-leadership-newsletter.pdf
+        updated_at: 2027-01-01
+website: https://www.tricentis.com
+notes: "Software testing company headquartered in Austin, Texas. GTCR completed its investment in February 2025. Stakes are not stated in the cited sources."
+sources:
+  - url: https://www.tricentis.com/company
+    updated_at: 2027-01-01

@@ -1,0 +1,46 @@
+id: delta
+name: Delta
+categories: [developer]
+types: [ai-coding-agent]
+kind: service
+operator: zed-industries
+website: https://delta.dev
+description: Collaborative workspace for coding agents by Zed Industries; agents work in isolated checkouts of a repository and sync through DeltaDB, hosted by Delta by default.
+hosting: [US, EU]
+dependencies:
+  - org: cloudflare
+    role: hosting
+    data: content
+    notes: "Delta stores and synchronizes repository contents, thread history and metadata on Cloudflare (R2, Durable Objects, KV, D1); Cloudflare processes this data globally."
+    sources:
+      - { url: https://delta.dev/docs/privacy-and-security/data-storage, updated_at: 2027-01-01 }
+  - org: e2b
+    role: hosting
+    data: content
+    notes: "Cloud Runner sandboxes, which hold checkouts of the thread's worktrees, run on E2B in us-west-1 or eu-west-1; Delta assigns the region per thread."
+    sources:
+      - { url: https://delta.dev/docs/privacy-and-security/data-storage, updated_at: 2027-01-01 }
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://delta.dev/docs/whats-in-the-latest
+      updated_at: 2027-01-01
+notes: "Delta is in public beta and requires a Zed account; clients are the Delta desktop app (macOS, Linux, Windows), a CLI and Delta on the web. Delta stores repository contents, thread deltas and account metadata on its servers; Cloud Runner sandbox regions are us-west-1 (US) or eu-west-1 (EU), assigned by Delta per thread, and Cloudflare processes stored data globally. Agent conversations are sent through Zed Cloud to the chosen model provider. Delta also uses the subprocessors on Zed's subprocessor list. Data stored by Delta is encrypted at rest. The DeltaDB page invites teams to run DeltaDB on their own infrastructure through a contact form; no self-hosted package or licence terms are published in the cited sources."
+sources:
+  - url: https://delta.dev
+    updated_at: 2027-01-01
+  - url: https://delta.dev/terms
+    updated_at: 2027-01-01
+  - url: https://delta.dev/docs/installation
+    updated_at: 2027-01-01
+  - url: https://delta.dev/docs/privacy-and-security/data-storage
+    updated_at: 2027-01-01
+  - url: https://delta.dev/docs/whats-in-the-latest
+    updated_at: 2027-01-01
+  - url: https://zed.dev/subprocessors
+    updated_at: 2027-01-01

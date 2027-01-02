@@ -1,0 +1,22 @@
+id: capcut
+name: CapCut
+categories: [media-software]
+types: [video-editor]
+kind: service
+operator: bytedance-pte-ltd
+website: https://www.capcut.com
+description: Video editor from ByteDance for mobile, desktop and web.
+hosting: [MY, SG, US]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy, covering the apps and the web version, says collected information is stored on servers in Malaysia, Singapore and the United States.
+sources:
+  - url: https://www.capcut.com/clause/terms-of-service
+    updated_at: 2027-01-01
+  - url: https://www.capcut.com/clause/privacy-policy
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/CapCut
+    updated_at: 2027-01-01

@@ -1,0 +1,20 @@
+id: character-ai
+name: Character.AI
+categories: [ai]
+types: [ai-assistant]
+kind: service
+operator: character-technologies
+website: https://character.ai
+description: AI chat platform for creating and talking to AI characters.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Character Technologies filed for Chapter 11 in October 2026. A court order of 22 December 2026 approved the sale of the platform, including user data, to Smirks and Pangs Acquisition LLC, which says it will keep operating it; closing is not confirmed in the cited sources. No storage location is stated in the cited sources.
+sources:
+  - url: https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/
+    updated_at: 2027-01-01
+  - url: https://ppc.land/judge-clears-character-ais-24-7m-sale-with-51-chaperones-for-the-chats/
+    updated_at: 2027-01-01

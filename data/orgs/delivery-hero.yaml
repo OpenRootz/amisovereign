@@ -1,0 +1,18 @@
+id: delivery-hero
+name: Delivery Hero SE
+country: DE
+kind: company
+owners:
+  - org: uber
+    share: "presumed majority (takeover offer secured about 87%; completion pending)"
+    certainty: presumed
+    sources:
+      - url: https://www.verdictfoodservice.com/news/uber-secures-87-of-delivery-hero-shares-following-takeover-offer/
+        updated_at: 2027-01-01
+website: https://www.deliveryhero.com
+notes: Headquartered in Berlin. Uber's takeover offer secured about 87% of the share capital by 24 November 2026; completion is subject to regulatory clearances and expected in the second half of 2027.
+sources:
+  - url: https://en.wikipedia.org/wiki/Delivery_Hero
+    updated_at: 2027-01-01
+  - url: https://finance.yahoo.com/news/uber-secures-87-delivery-hero-145957501.html
+    updated_at: 2027-01-01

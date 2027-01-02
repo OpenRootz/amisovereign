@@ -1,0 +1,21 @@
+id: shiftboard
+name: UKG Shiftboard
+brands: [Shiftboard]
+categories: [hr]
+types: [shift-planning]
+kind: service
+operator: ukg
+website: https://www.shiftboard.com
+description: Employee scheduling software for oil and gas, energy and manufacturing operations.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: UKG completed the acquisition of Shiftboard on 30 May 2025. The contracting entity, storage locations and infrastructure providers are not stated in the cited sources.
+sources:
+  - url: https://www.ukg.com/company/newsroom/ukg-acquires-shiftboard-leading-energy-and-manufacturing-employee-scheduling-solutions-provider
+    updated_at: 2027-01-01
+  - url: https://www.ukg.com/information-shiftboard-customers
+    updated_at: 2027-01-01

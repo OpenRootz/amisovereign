@@ -1,0 +1,21 @@
+id: veracode
+name: Veracode, Inc.
+country: US
+kind: company
+owners:
+  - org: ta-associates
+    share: "presumed majority (Thoma Bravo, the previous majority investor, kept a minority position)"
+    certainty: presumed
+    sources:
+      - url: https://www.ta.com/news/veracode-announces-significant-growth-investment-from-ta-associates/
+        updated_at: 2027-01-01
+      - url: https://www.ta.com/portfolio/investments/veracode/
+        updated_at: 2027-01-01
+  - { org: thoma-bravo, share: "minority", control: false }
+website: https://www.veracode.com
+notes: "Based in Burlington, Massachusetts. TA Associates agreed in 2022 to make a significant growth investment, with Thoma Bravo retaining a minority position; TA lists Veracode as a current investment."
+sources:
+  - url: https://www.veracode.com/legal-privacy/privacy-statement
+    updated_at: 2027-01-01
+  - url: https://www.ta.com/news/veracode-announces-significant-growth-investment-from-ta-associates/
+    updated_at: 2027-01-01

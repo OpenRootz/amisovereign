@@ -1,0 +1,42 @@
+id: rescuetime
+name: RescueTime
+categories: [scheduling]
+types: [time-tracking]
+kind: service
+operator: rescuetime
+website: https://www.rescuetime.com
+description: Automatic time tracking service that records which applications and websites are used.
+hosting: []
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources: [{ url: https://help.rescuetime.com/article/122-what-are-your-sub-processors-as-defined-by-the-gdpr, updated_at: 2027-01-01 }]
+  - org: help-scout
+    role: support
+    data: content
+    sources: [{ url: https://help.rescuetime.com/article/122-what-are-your-sub-processors-as-defined-by-the-gdpr, updated_at: 2027-01-01 }]
+  - org: peaberry-software
+    role: other
+    data: metadata
+    sources: [{ url: https://help.rescuetime.com/article/122-what-are-your-sub-processors-as-defined-by-the-gdpr, updated_at: 2027-01-01 }]
+  - org: google
+    role: analytics
+    data: metadata
+    sources: [{ url: https://help.rescuetime.com/article/122-what-are-your-sub-processors-as-defined-by-the-gdpr, updated_at: 2027-01-01 }]
+  - org: openai
+    role: ai
+    data: content
+    sources: [{ url: https://help.rescuetime.com/article/122-what-are-your-sub-processors-as-defined-by-the-gdpr, updated_at: 2027-01-01 }]
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "Use of OpenAI is opt-in. The security page says its resources are in Amazon's EC2 data center without naming a country."
+sources:
+  - url: https://www.rescuetime.com/privacy
+    updated_at: 2027-01-01
+  - url: https://www.rescuetime.com/security
+    updated_at: 2027-01-01
+  - url: https://help.rescuetime.com/article/122-what-are-your-sub-processors-as-defined-by-the-gdpr
+    updated_at: 2027-01-01

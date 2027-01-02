@@ -1,0 +1,25 @@
+id: zoho-books
+name: Zoho Books
+categories: [accounting]
+types: [bookkeeping]
+kind: service
+operator: zoho-corporation
+website: https://www.zoho.com/books/
+description: Cloud accounting and bookkeeping software from Zoho.
+hosting: [US, EU, IN, AU, CA, SA]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Zoho assigns a data centre at sign-up according to the customer's country; the account's domain shows which one holds the data. Data in the EU data centre may be accessed from India for technical support.
+sources:
+  - url: https://www.zoho.com/en-in/terms.html
+    updated_at: 2027-01-01
+  - url: https://www.zoho.com/privacy/privacy-faq.html
+    updated_at: 2027-01-01
+  - url: https://www.zoho.com/know-your-datacenter.html
+    updated_at: 2027-01-01
+  - url: https://www.zoho.com/in/books/kb/gdpr/gdpr-dc.html
+    updated_at: 2027-01-01

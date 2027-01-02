@@ -1,0 +1,20 @@
+id: poe
+name: Poe
+categories: [ai]
+types: [ai-assistant]
+kind: service
+operator: quora
+website: https://poe.com
+description: Quora's app for chatting with AI models and bots from many providers.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+sources:
+  - url: https://poe.com/pages/privacy
+    updated_at: 2027-01-01
+  - url: https://poe.com/pages/tos
+    updated_at: 2027-01-01
+notes: Chats and uploaded files are shared with the AI model providers and developers behind the bots used; developers may store chats on their own servers and train models on them. The privacy policy names no storage location.

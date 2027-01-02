@@ -1,0 +1,21 @@
+id: postmark-dmarc
+name: DMARC Digests
+brands: [Postmark DMARC]
+categories: [email-security]
+types: [dmarc]
+kind: service
+operator: postmark
+website: https://dmarcdigests.com
+description: DMARC report monitoring service from Postmark that summarises how a domain's email authenticates.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The ActiveCampaign privacy policy says DMARC Digests is owned and operated by AC PM LLC. The cited pages name no storage location for DMARC report data."
+sources:
+  - url: https://dmarcdigests.com
+    updated_at: 2027-01-01
+  - url: https://www.activecampaign.com/legal/privacy-policy
+    updated_at: 2027-01-01

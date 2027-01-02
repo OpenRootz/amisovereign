@@ -1,0 +1,27 @@
+id: lighthouse
+name: Lighthouse
+categories: [accessibility]
+types: [accessibility-tools]
+kind: software
+operator: google
+website: https://developer.chrome.com/docs/lighthouse
+description: Open-source automated tool from Google that audits web pages for accessibility, performance and best practices.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: Apache-2.0
+self_hostable: true
+data_export: open-format
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/GoogleChrome/lighthouse/releases/tag/v13.9.1
+      updated_at: 2027-01-01
+notes: Runs locally against a local Chrome browser; reports can be written as JSON, HTML or CSV.
+sources:
+  - url: https://github.com/GoogleChrome/lighthouse
+    updated_at: 2027-01-01
+  - url: https://github.com/GoogleChrome/lighthouse/blob/main/core/index.js
+    updated_at: 2027-01-01

@@ -1,0 +1,26 @@
+id: headscale
+name: Headscale
+categories: [security]
+types: [mesh-vpn]
+kind: software
+website: https://headscale.net
+description: Open-source, self-hosted implementation of the Tailscale control server.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: BSD-3-Clause
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/juanfont/headscale/releases/tag/v0.29.9
+      updated_at: 2027-01-01
+notes: "Community project maintained by the Headscale authors; no legal entity is named. It says it is not associated with Tailscale Inc., although one active maintainer is employed by Tailscale. Devices connect with Tailscale clients."
+sources:
+  - url: https://github.com/juanfont/headscale
+    updated_at: 2027-01-01
+  - url: https://headscale.net/stable/
+    updated_at: 2027-01-01

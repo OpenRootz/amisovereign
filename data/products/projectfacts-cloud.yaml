@@ -1,0 +1,27 @@
+id: projectfacts-cloud
+name: projectfacts Cloud
+categories: [erp, project-management, crm, accounting, scheduling]
+types: [erp, project-management, crm, bookkeeping, time-tracking]
+kind: service
+operator: 5-point-ag
+website: https://www.projectfacts.com
+description: "projectfacts operated by 5 POINT AG as a hosted service in German data centres, with basic and standard hosting tiers."
+hosting: [DE]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+related: [projectfacts]
+maintenance:
+  status: active
+  last_update: "2026-10"
+  sources:
+    - url: https://www.projectfacts.com/blog/changelog-2026-3/
+      updated_at: 2027-01-01
+notes: "Hosting is sold in tiers: basic hosting for smaller teams and standard hosting with a dedicated server for larger ones; the data center is described as GDPR-compliant and ISO 27001 certified. Customers can alternatively run projectfacts on their own servers (own hosting model)."
+sources:
+  - url: https://www.projectfacts.com/prices/
+    updated_at: 2027-01-01
+  - url: https://www.projectfacts.com/gtc/
+    updated_at: 2027-01-01

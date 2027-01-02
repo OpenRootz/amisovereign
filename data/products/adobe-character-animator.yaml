@@ -1,0 +1,26 @@
+id: adobe-character-animator
+name: Adobe Character Animator
+categories: [design]
+types: [graphic-design]
+kind: software
+operator: adobe
+website: https://www.adobe.com/products/character-animator.html
+description: Live 2D character animation app that turns webcam and microphone performances into lip-synced character animation with face and body tracking.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-01"
+  sources:
+    - url: https://helpx.adobe.com/adobe-character-animator/release-notes.html
+      updated_at: 2027-01-01
+notes: "Desktop app that captures performances from webcam and microphone with automatic lip sync and face and body tracking. Adobe's release notes state that an internet connection and Adobe ID may be required to activate and use the product, and that it may integrate with or allow access to Adobe or third-party hosted online services."
+sources:
+  - url: https://www.adobe.com/products/character-animator.html
+    updated_at: 2027-01-01
+  - url: https://helpx.adobe.com/adobe-character-animator/release-notes.html
+    updated_at: 2027-01-01

@@ -1,0 +1,21 @@
+id: cyrusone
+name: CyrusOne
+categories: [servers]
+types: [colocation]
+kind: service
+operator: cyrusone
+website: https://www.cyrusone.com
+description: Data centre and colocation provider with sites in the United States and Europe.
+hosting: [US, GB, DE, FR, IE, NL, ES]
+hosting_mode: customer-choice
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Colocation, where customers run their own systems. The country list follows the data centre page and leaves out Italy and Japan, where it marks sites as in development.
+sources:
+  - url: https://www.cyrusone.com/data-centers
+    updated_at: 2027-01-01
+  - url: https://www.cyrusone.com/privacy-policy
+    updated_at: 2027-01-01

@@ -1,0 +1,18 @@
+id: doordash
+name: DoorDash
+categories: [hospitality]
+types: [food-delivery]
+kind: service
+operator: doordash
+website: https://www.doordash.com
+description: Marketplace and delivery platform for orders from restaurants and shops.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: The privacy policy says personal information may be stored and processed on servers outside the user's jurisdiction; storage countries and infrastructure providers are not named.
+sources:
+  - url: https://help.doordash.com/en-us/legal/article/cx-privacy-policy
+    updated_at: 2027-01-01

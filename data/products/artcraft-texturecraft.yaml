@@ -1,0 +1,32 @@
+id: artcraft-texturecraft
+name: TextureCraft
+categories: [design]
+kind: software
+operator: learning-machines
+website: https://getartcraft.com/apps/texturecraft
+description: Open-source 3D texture painting app written in Rust, for painting PBR materials onto models in layers with masks, baking mesh maps on the GPU and path-traced rendering.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: full
+license: MIT OR Apache-2.0
+self_hostable: true
+data_export: open-format
+maintenance:
+  status: active
+  last_update: "2027-01"
+  sources:
+    - url: https://github.com/storytold/texturecraft/releases/tag/v0.7.4-nightly.20270101.53098396308.1.gf686eb022037
+      updated_at: 2027-01-01
+    - url: https://github.com/storytold/texturecraft/releases/tag/v0.7.4
+      updated_at: 2027-01-01
+notes: "Native app written in Rust for macOS, Windows and Linux, with a WebAssembly web build offered to host yourself; the app page lists it as in development and describes it as open source and offline. Painting, baking and rendering run locally on the GPU, and textures are exported for any engine through export presets and output templates. Materials from MaterialCraft can be sent over as a .mcmat fill layer with live inputs. Every menu item and tool is a command exposed via a CLI, a JSON control channel and an MCP server. Distributed via the ArtCraft Launcher or standalone installers; the GitHub repository states the licence as MIT OR Apache-2.0. The newest tagged build is a nightly pre-release from 2027-01-01; the newest stable release is v0.7.4 from 2026-12-18."
+sources:
+  - url: https://getartcraft.com/apps/texturecraft
+    updated_at: 2027-01-01
+  - url: https://getartcraft.com/apps
+    updated_at: 2027-01-01
+  - url: https://github.com/storytold/texturecraft
+    updated_at: 2027-01-01
+  - url: https://github.com/storytold/texturecraft/releases/tag/v0.7.4
+    updated_at: 2027-01-01

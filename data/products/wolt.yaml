@@ -1,0 +1,18 @@
+id: wolt
+name: Wolt
+categories: [hospitality]
+types: [food-delivery]
+kind: service
+operator: wolt
+website: https://wolt.com
+description: Delivery platform for food, groceries and other goods from restaurants and merchants.
+hosting: [EEA]
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Wolt says it stores personal data primarily within the European Economic Area and may transfer or process it elsewhere. Wolt Oy is joint controller with the local Wolt company in each country.
+sources:
+  - url: https://explore.wolt.com/en/fin/privacy
+    updated_at: 2027-01-01

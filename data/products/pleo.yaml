@@ -1,0 +1,52 @@
+id: pleo
+name: Pleo
+categories: [accounting]
+types: [expense-management]
+kind: service
+operator: pleo
+website: https://www.pleo.io
+description: Spend management platform with company cards and expense tracking for businesses.
+hosting: [IE]
+dependencies:
+  - org: aws
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.pleo.io/en/sub-processors
+        updated_at: 2027-01-01
+  - org: google
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.pleo.io/en/sub-processors
+        updated_at: 2027-01-01
+  - org: microsoft
+    role: hosting
+    data: content
+    sources:
+      - url: https://www.pleo.io/en/sub-processors
+        updated_at: 2027-01-01
+  - org: anthropic
+    role: ai
+    data: content
+    sources:
+      - url: https://www.pleo.io/en/sub-processors
+        updated_at: 2027-01-01
+  - org: freshworks
+    role: support
+    data: content
+    sources:
+      - url: https://www.pleo.io/en/sub-processors
+        updated_at: 2027-01-01
+encryption: at-rest
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: Customer data is stored and processed in data centres in Ireland (AWS eu-west-1).
+sources:
+  - url: https://www.pleo.io/en/legal
+    updated_at: 2027-01-01
+  - url: https://www.pleo.io/en/trust-and-security
+    updated_at: 2027-01-01
+  - url: https://www.pleo.io/en/sub-processors
+    updated_at: 2027-01-01

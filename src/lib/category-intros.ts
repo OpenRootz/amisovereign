@@ -140,6 +140,10 @@ export const CATEGORY_INTROS: Record<string, string> = {
   vpn: 'A VPN or antivirus sees everything your device sends or opens. You move trust from your network to the provider, so its owner and the country it answers to count more than its speed.',
   'email-client':
     'An email client is the app you read your mail with. Some connect straight to your provider, others pass messages through servers of their own, which adds a second company that can see them.',
+  'smart-home':
+    'A smart-home platform sits between you and every device it connects: it hears what you say to it, knows which devices you own and when you are home. Look at who runs the cloud behind it, where that data is stored, and whether the hub works without the vendor’s servers.',
+  'media-software':
+    'Players and editors run on your own device, so the main questions are who develops them, where updates and any cloud features come from, and which accounts or online services they ask for.',
 
   // Industry software
   healthcare:

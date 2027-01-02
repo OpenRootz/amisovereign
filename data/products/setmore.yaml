@@ -1,0 +1,22 @@
+id: setmore
+name: Setmore
+categories: [scheduling]
+types: [appointment-booking]
+kind: service
+operator: setmore
+website: https://www.setmore.com
+description: Online appointment scheduling service for businesses.
+hosting: []
+dependencies:
+  - org: google
+    role: hosting
+    data: content
+    sources: [{ url: https://www.setmore.com/privacy, updated_at: 2027-01-01 }]
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+notes: "The privacy policy (effective May 2018) names Google App Engine as the host of the platform and no storage country. Data records can be requested in writing."
+sources:
+  - url: https://www.setmore.com/privacy
+    updated_at: 2027-01-01

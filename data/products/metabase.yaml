@@ -1,0 +1,29 @@
+id: metabase
+name: Metabase
+categories: [data]
+types: [business-intelligence]
+kind: software
+operator: metabase
+website: https://www.metabase.com
+description: Open-source business intelligence tool, also offered as a hosted cloud service.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: open-core
+license: AGPL-3.0
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://github.com/metabase/metabase/releases
+      updated_at: 2027-01-01
+notes: "The Open Source Edition is AGPL-licensed; commercial editions use the Metabase Commercial Software License. Metabase Cloud customers can choose US West (Oregon) or Europe (Frankfurt) as the hosting region."
+sources:
+  - url: https://github.com/metabase/metabase
+    updated_at: 2027-01-01
+  - url: https://www.metabase.com/docs/latest/cloud/change-region
+    updated_at: 2027-01-01
+  - url: https://www.metabase.com/hosting/privacy_policy
+    updated_at: 2027-01-01

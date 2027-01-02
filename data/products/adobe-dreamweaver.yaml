@@ -1,0 +1,28 @@
+id: adobe-dreamweaver
+name: Adobe Dreamweaver
+categories: [developer]
+types: [code-editor]
+kind: software
+operator: adobe
+website: https://www.adobe.com/products/dreamweaver.html
+description: "Web design and development IDE for creating, coding and publishing websites with HTML, CSS, JavaScript and more."
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: true
+data_export: unknown
+maintenance:
+  status: active
+  last_update: "2026-12"
+  sources:
+    - url: https://helpx.adobe.com/dreamweaver/using/whats-new.html
+      updated_at: 2027-01-01
+notes: "Installed desktop application whose core coding, design and publishing features run on the user's machine; a Creative Cloud subscription account (Adobe ID) activates Dreamweaver on up to two machines. Cloud-connected features: assets from Creative Cloud Libraries and Adobe Stock can be brought into sites. The settings-sync feature with Creative Cloud was disabled from the Dreamweaver 21.4 release and the service was discontinued across all versions after April 2025; settings can still be exported and imported offline. The newest documented release is the December 2026 release (version 21.8.3)."
+sources:
+  - url: https://www.adobe.com/products/dreamweaver.html
+    updated_at: 2027-01-01
+  - url: https://helpx.adobe.com/dreamweaver/using/whats-new.html
+    updated_at: 2027-01-01
+  - url: https://helpx.adobe.com/dreamweaver/desktop/dreamweaver-and-creative-cloud/synchronizing-dreamweaver-settings-creative-cloud.html
+    updated_at: 2027-01-01

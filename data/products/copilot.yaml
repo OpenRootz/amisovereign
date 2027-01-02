@@ -1,0 +1,30 @@
+id: copilot
+name: Microsoft Copilot
+categories: [ai]
+types: [ai-assistant]
+kind: service
+operator: microsoft
+website: https://copilot.microsoft.com
+description: AI assistant from Microsoft for web, desktop and mobile.
+hosting: []
+dependencies: []
+encryption: unknown
+open_source: none
+self_hostable: false
+data_export: unknown
+maintenance:
+  status: active
+  last_update: 2026-08
+  sources:
+    - url: https://support.microsoft.com/en-us/privacy/microsoft-copilot/overview
+      updated_at: 2027-01-01
+notes: Personal use requires a Microsoft account. The privacy statement says personal data may be stored and processed in your region, in the United States and elsewhere; no fixed storage location is stated.
+sources:
+  - url: https://www.microsoft.com/en-us/microsoft-copilot/for-individuals/termsofuse
+    updated_at: 2027-01-01
+  - url: https://www.microsoft.com/en-us/servicesagreement
+    updated_at: 2027-01-01
+  - url: https://www.microsoft.com/en-us/privacy/privacystatement
+    updated_at: 2027-01-01
+  - url: https://support.microsoft.com/en-us/privacy/microsoft-copilot/overview
+    updated_at: 2027-01-01

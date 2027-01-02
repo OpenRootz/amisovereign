@@ -1,0 +1,22 @@
+id: jumio
+name: Jumio Corporation
+country: US
+kind: company
+owners:
+  - org: great-hill-partners
+    share: "presumed majority (only an M&A database says Great Hill owns the company)"
+    certainty: presumed
+    sources:
+      - url: https://mergr.com/company/jumio
+        updated_at: 2027-01-01
+website: https://www.jumio.com
+notes: Headquartered in Sunnyvale, California. Centana Growth Partners acquired Jumio in 2016. In March 2021 Jumio announced a USD 150 million investment from Great Hill Partners, with Centana and Millennium Technology Value Partners also on the board; the stake size was not disclosed.
+sources:
+  - url: https://www.jumio.com/privacy-center/privacy-notices/online-services-notice/
+    updated_at: 2027-01-01
+  - url: https://en.wikipedia.org/wiki/Jumio
+    updated_at: 2027-01-01
+  - url: https://www.jumio.com/about/press-releases/great-hill-partners/
+    updated_at: 2027-01-01
+  - url: https://www.paymentsdive.com/news/jumio-great-hill-partners-investment-digital-identity-verification/597201/
+    updated_at: 2027-01-01
